@@ -110,6 +110,8 @@ export interface StudySession {
   subjectId: string;
   dayOfWeek: DayOfWeek;
   date: string;
+  /** Horodatage ISO de création de la séance (évite de pénaliser un créneau déjà passé le jour même d'un import d'EDT) */
+  createdAt?: string;
   startTime: string;
   endTime: string;
   durationMinutes: number;
@@ -224,6 +226,9 @@ export interface UserAccount {
   privacyPolicyAccepted?: boolean;
   privacyPolicyAcceptedAt?: string;
   pdfImportsCount?: number; // Nombre d'extractions/imports d'EDT via PDF effectuées
+  /** Batterie & humeur de la mascotte KONÉ (0 à 100, par défaut 100) */
+  koneBattery?: number;
+  koneBatteryUpdatedAt?: string;
   fcmToken?: string;
   fcmTokenUpdatedAt?: string;
   lastSyncedAt: string;

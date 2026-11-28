@@ -1,20 +1,15 @@
 /**
- * Peluche KONAN animée : icône officielle du mode « Je ne comprends pas » (choix du fondateur, 2026-11-22).
+ * Peluche KONÉ animée : icône officielle du mode « Je ne comprends pas » et compagnon flottant.
  *
- * Vraie animation image par image (comme un dessin animé en stop-motion) : 26 images de la peluche
- * (public/konan-plush/anim, générées à partir de la peluche officielle, ~14 Ko chacune) enchaînées avec
- * des fondus courts. On VOIT les gestes se faire :
- *   idle      : repos, clignements au hasard, petit coucou de la main de temps en temps ;
- *   listen    : la main monte jusqu'à l'oreille (l'élève écrit) ;
- *   think     : la main monte jusqu'au menton, regard en l'air, petits tapotements (KONAN réfléchit) ;
- *   happy     : pouce levé + clin d'œil (l'élève a compris) — pas de saut, pas d'étoiles ;
- *   encourage : mains ouvertes, hoche la tête (l'élève s'est trompé) ;
- *   celebrate : applaudit (l'élève maîtrise la notion) ;
- *   talk      : la bouche bouge avec la voix (`talkLevel` = volume du son, 0 à 1).
- *
- * variant « bust » : buste dans un rond (bouton flottant, en-tête) ; « body » : peluche entière.
+ * Vraie animation image par image (stop-motion) + rendus 3D studio officiels selon la batterie (`battery`, 0 à 100) :
+ *   - 50 % à 100 % (happy)   : Bleu / En forme (souriant, `public/konan-plush/anim/*.webp`)
+ *   - 6 % à 49 %  (annoyed) : Orange / Agacé (`public/konan-plush/moods/annoyed.png`)
+ *   - 1 % à 5 %   (angry)   : Rouge / Très fâché (`public/konan-plush/moods/angry.png`)
+ *   - 0 %         (strike)  : Rouge foncé / En grève, tourne le dos (`public/konan-plush/moods/strike.png` + cadenas)
  */
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { Lock } from 'lucide-react';
+import { getKoneMoodTier, type KoneMoodTier } from '../../lib/gamification/koneBattery';
 import './konanPlush.css';
 
 export type PlushMood = 'idle' | 'listen' | 'think' | 'happy' | 'encourage' | 'celebrate' | 'talk';
@@ -32,10 +27,15 @@ const FRAMES = [
 type Frame = typeof FRAMES[number];
 const src = (f: Frame) => `/konan-plush/anim/${f}.webp`;
 
+const STUDIO_MOOD_SRC: Record<Exclude<KoneMoodTier, 'happy'>, string> = {
+  annoyed: '/konan-plush/moods/annoyed.png',
+  angry: '/konan-plush/moods/angry.png',
+  strike: '/konan-plush/moods/strike.png',
+};
+
 interface Step { f: Frame; ms: number }
 interface Gesture { intro: Frame[]; loop: Step[] }
 
-/** Images intermédiaires : ~90 ms chacune (la main qui monte). Boucle : la pose tenue et ses petites variations. */
 const GESTURES: Record<'listen' | 'think' | 'happy' | 'encourage' | 'celebrate' | 'wave', Gesture> = {
   listen: { intro: ['ecoute1', 'ecoute2'], loop: [{ f: 'ecoute3', ms: 1600 }, { f: 'ecoute4', ms: 1800 }] },
   think: {
@@ -55,7 +55,9 @@ interface Props {
   /** Largeur en pixels */
   size: number;
   mood?: PlushMood;
-  /** Volume de la voix (0 à 1) pendant que KONAN parle : choisit la forme de la bouche */
+  /** Niveau de batterie de KONÉ (0 à 100). Par défaut 100 (Bleu / En forme). */
+  battery?: number;
+  /** Volume de la voix (0 à 1) pendant que KONÉ parle : choisit la forme de la bouche */
   talkLevel?: number;
   /** Petit coucou de la main de temps en temps au repos (bouton flottant, accueil) */
   waves?: boolean;
@@ -69,15 +71,32 @@ interface Props {
 }
 
 export const KonanPlush: React.FC<Props> = ({
-  variant = 'body', size, mood = 'idle', talkLevel, waves = false, boing = 0, enter = false, preload = 'all', className = '', children,
+  variant = 'body',
+  size,
+  mood = 'idle',
+  battery = 100,
+  talkLevel,
+  waves = false,
+  boing = 0,
+  enter = false,
+  preload = 'all',
+  className = '',
+  children,
 }) => {
+  const batteryTier = getKoneMoodTier(battery);
+  const effectiveWaves = batteryTier === 'happy' ? waves : false;
+  const effectiveMood: PlushMood = useMemo(() => {
+    if (batteryTier === 'strike') return 'idle';
+    if (batteryTier === 'happy') return mood;
+    if (mood === 'happy' || mood === 'celebrate' || mood === 'encourage') return 'idle';
+    return mood;
+  }, [batteryTier, mood]);
+
   const [frame, setFrame] = useState<Frame>('repos');
-  // Image précédente : reste bien visible SOUS la nouvelle pendant son court fondu (sinon la peluche
-  // devenait transparente entre deux images), puis disparaît (sinon un bras levé resterait en dessous).
   const [prevFrame, setPrevFrame] = useState<Frame | null>(null);
   const [boingOn, setBoingOn] = useState(false);
   const frameRef = useRef<Frame>('repos');
-  const gestureRef = useRef<Gesture | null>(null); // geste en cours (pour redescendre la main avant le suivant)
+  const gestureRef = useRef<Gesture | null>(null);
   const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   const prevTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   const talkRef = useRef(talkLevel);
@@ -94,7 +113,6 @@ export const KonanPlush: React.FC<Props> = ({
   };
   const later = (ms: number, fn: () => void) => { timer.current = setTimeout(fn, ms); };
 
-  /** Joue une liste d'images (90 ms chacune) puis appelle `then`. */
   const playFrames = (list: Frame[], then: () => void) => {
     const [first, ...rest] = list;
     if (!first) { then(); return; }
@@ -102,7 +120,6 @@ export const KonanPlush: React.FC<Props> = ({
     later(STEP_MS, () => playFrames(rest, then));
   };
 
-  /** Boucle d'un geste tant que l'humeur ne change pas. */
   const loopSteps = (steps: Step[], i = 0) => {
     const s = steps[i % steps.length];
     show(s.f);
@@ -111,18 +128,18 @@ export const KonanPlush: React.FC<Props> = ({
 
   useEffect(() => {
     clearTimeout(timer.current);
-    // 1. Le geste précédent se défait (la main redescend), sauf si on garde le même
     const prev = gestureRef.current;
     const back: Frame[] = prev ? [...prev.intro].reverse() : [];
 
     const startIdle = () => {
       gestureRef.current = null;
       show('repos');
+      // Pour les humeurs non-bleues (Agacé, Très fâché, En grève), on affiche le rendu 3D studio dédié au repos
+      if (batteryTier !== 'happy') return;
       const scheduleIdle = () => {
         const wait = 2200 + Math.random() * 3800;
         later(wait, () => {
-          if (waves && Math.random() < 0.28) {
-            // Petit coucou : la main monte, se balance trois fois, redescend
+          if (effectiveWaves && Math.random() < 0.28) {
             const g = GESTURES.wave;
             playFrames(g.intro, () => {
               const seq: Frame[] = ['coucou2', 'coucou3', 'coucou2', 'coucou3', 'coucou2', 'coucou3'];
@@ -135,7 +152,6 @@ export const KonanPlush: React.FC<Props> = ({
             });
             return;
           }
-          // Clignement (parfois deux de suite)
           show('cligne');
           later(130, () => {
             show('repos');
@@ -169,18 +185,17 @@ export const KonanPlush: React.FC<Props> = ({
       playFrames(g.intro, () => loopSteps(g.loop));
     };
 
-    const next = mood === 'idle' ? startIdle
-      : mood === 'talk' ? startTalk
-      : () => startGesture(GESTURES[mood]);
+    const next = effectiveMood === 'idle' ? startIdle
+      : effectiveMood === 'talk' ? startTalk
+      : () => startGesture(GESTURES[effectiveMood]);
 
     playFrames(back, next);
     return () => clearTimeout(timer.current);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [mood, waves]);
+  }, [effectiveMood, effectiveWaves, batteryTier]);
 
-  // Coucou d'arrivée (bouton flottant, accueil de la discussion)
   useEffect(() => {
-    if (!enter || !waves || mood !== 'idle') return;
+    if (!enter || !effectiveWaves || effectiveMood !== 'idle') return;
     const t = setTimeout(() => {
       clearTimeout(timer.current);
       const seq: Frame[] = ['coucou1', 'coucou2', 'coucou3', 'coucou2', 'coucou3', 'coucou1', 'repos'];
@@ -203,11 +218,10 @@ export const KonanPlush: React.FC<Props> = ({
     return () => { cancelAnimationFrame(a); clearTimeout(t); };
   }, [boing]);
 
-  // Images présentes dans la page (préchargées) : toutes dans la discussion, seulement le repos pour le bouton
   const frames = useMemo<Frame[]>(() => (preload === 'all' ? [...FRAMES] : IDLE_SET), [preload]);
   const shown = frames.includes(frame) ? frame : 'repos';
+  const showStudioMoodImage = batteryTier !== 'happy' && (batteryTier === 'strike' || effectiveMood === 'idle');
 
-  // Buste : on agrandit la peluche dans un rond pour bien voir le visage et les mains
   const bust = variant === 'bust';
   const zoom = bust ? 1.42 : 1;
   const imgSize = Math.round(size * zoom);
@@ -215,28 +229,50 @@ export const KonanPlush: React.FC<Props> = ({
     ? { width: imgSize, height: imgSize, left: (size - imgSize) / 2, top: Math.round(size / 2 - 0.45 * imgSize) }
     : { width: size, height: size, left: 0, top: 0 };
 
+  const badgeSize = Math.max(20, Math.round(size * (bust ? 0.34 : 0.26)));
+
   return (
     <span
-      className={`kp kp--${variant} kp--${mood}${boingOn ? ' is-boing' : ''}${enter ? ' kp-enter' : ''} ${className}`}
+      className={`kp kp--${variant} kp--${effectiveMood} kp--tier-${batteryTier}${boingOn ? ' is-boing' : ''}${enter ? ' kp-enter' : ''} ${className}`}
       style={{ width: size, height: size, fontSize: Math.max(10, size / 6) }}
       aria-hidden="true"
     >
       {children}
       <span className={`kp-stage${bust ? ' kp-stage--bust' : ''}`}>
         <span className="kp-body">
-          {frames.map((f) => (
+          {showStudioMoodImage ? (
             <img
-              key={f}
-              className={`kp-frame${f === shown ? ' is-on' : f === prevFrame ? ' is-prev' : ''}`}
-              src={src(f)}
+              className="kp-frame is-on"
+              src={STUDIO_MOOD_SRC[batteryTier]}
               alt=""
               draggable={false}
               decoding="async"
               style={imgStyle}
             />
-          ))}
+          ) : (
+            frames.map((f) => (
+              <img
+                key={f}
+                className={`kp-frame${batteryTier !== 'happy' ? ' kp-frame--gesture' : ''}${f === shown ? ' is-on' : f === prevFrame ? ' is-prev' : ''}`}
+                src={src(f)}
+                alt=""
+                draggable={false}
+                decoding="async"
+                style={imgStyle}
+              />
+            ))
+          )}
         </span>
       </span>
+      {/* Icône de cadenas visible lorsque KONÉ est à 0 % (En grève) */}
+      {batteryTier === 'strike' && (
+        <span
+          className="absolute right-0 bottom-0 z-10 rounded-full bg-red-900 text-amber-200 border-2 border-white dark:border-slate-950 shadow-lg flex items-center justify-center pointer-events-none"
+          style={{ width: badgeSize, height: badgeSize }}
+        >
+          <Lock style={{ width: Math.round(badgeSize * 0.54), height: Math.round(badgeSize * 0.54) }} />
+        </span>
+      )}
     </span>
   );
 };
