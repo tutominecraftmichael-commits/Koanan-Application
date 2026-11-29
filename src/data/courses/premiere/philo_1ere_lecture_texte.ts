@@ -22,7 +22,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
       "order": 1,
       "title": "Présenter la méthode de lecture de texte",
       "summary": "Définir la méthode de lecture de texte et connaître ses quatre étapes.",
-      "conceptExplanation": "La méthode de lecture de texte est un ensemble de techniques ou de procédés permettant de dégager le sens d’un texte.\nElle comprend quatre étapes : l’explication littérale, la problématique du texte, l’explication méthodique du texte et la critique du texte.\nLa situation d’apprentissage de la leçon est celle des élèves de la Première A3 du Lycée Moderne de Grand-Bassam qui, en début d’année scolaire, découvrent cette méthode dans leur programme et cherchent à la connaître et à l’appliquer à un texte.",
+      "conceptExplanation": "La méthode de lecture de texte est un ensemble de techniques ou de procédés permettant de dégager le sens d’un texte.\nElle comprend quatre étapes : l’explication littérale, la problématique du texte, l’explication méthodique du texte et la critique du texte.\nEn début de Première, on découvre cette méthode au programme : il s’agit de la connaître, puis de l’appliquer à un texte.",
       "keyRule": "Retiens les quatre étapes dans l’ordre : explication littérale, problématique, explication méthodique, critique.",
       "formulas": [],
       "workedExample": {
@@ -103,14 +103,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "propriete",
-          "stepTitle": "La situation d’apprentissage",
-          "stepTheme": "La situation d’apprentissage",
-          "stepBadge": "La situation d’apprentissage",
-          "paragraphText": "Dans la situation d’apprentissage, les élèves de la Première A3 du Lycée Moderne de Grand-Bassam découvrent la méthode de lecture de texte dans leur programme.\nIls cherchent à la connaître et à l’appliquer à un texte.",
+          "stepTitle": "L’objectif de la méthode",
+          "stepTheme": "L’objectif de la méthode",
+          "stepBadge": "L’objectif de la méthode",
+          "paragraphText": "En début de Première, les élèves découvrent la méthode de lecture de texte dans leur programme.\nIls cherchent à la connaître et à l’appliquer à un texte.",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p01_q4",
             "type": "mcq",
-            "prompt": "Dans la situation d’apprentissage, les élèves cherchent à :",
+            "prompt": "Des élèves de Première découvrent la méthode de lecture de texte philosophique. Leur objectif est de :",
             "options": [
               "Connaître la méthode de lecture et l’appliquer à un texte",
               "Rédiger une dissertation",
@@ -160,7 +160,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
               "De la grandeur de l’homme selon Pascal"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé de l’application donne pour thème la tenue du philosophe et de son disciple."
+            "explanation": "Le texte d’Epictète a pour thème la tenue du philosophe et de son disciple."
           }
         }
       ],
@@ -207,7 +207,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p01_q4",
           "type": "mcq",
-          "prompt": "Dans la situation d’apprentissage, les élèves cherchent à :",
+          "prompt": "Des élèves de Première découvrent la méthode de lecture de texte philosophique. Leur objectif est de :",
           "options": [
             "Connaître la méthode de lecture et l’appliquer à un texte",
             "Rédiger une dissertation",
@@ -241,7 +241,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
             "De la grandeur de l’homme selon Pascal"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé de l’application donne pour thème la tenue du philosophe et de son disciple."
+          "explanation": "Le texte d’Epictète a pour thème la tenue du philosophe et de son disciple."
         }
       ]
     },
@@ -254,7 +254,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
       "keyRule": "Distingue difficile et essentiel, et définis toujours les mots selon le contexte du texte.",
       "formulas": [],
       "workedExample": {
-        "title": "Définir les mots du texte d’Epictète (application corrigée)",
+        "title": "Définir les mots du texte d’Epictète",
         "statement": "Relève et définis les mots et expressions difficiles ou essentiels du texte d’Epictète : cachot, débiter, maximes, disciple.",
         "methodSteps": [
           "Cachot : prison.",
@@ -335,11 +335,11 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "stepTitle": "Cachot, débiter, maximes",
           "stepTheme": "Cachot, débiter, maximes",
           "stepBadge": "Cachot, débiter, maximes",
-          "paragraphText": "Exemples du corrigé sur le texte d’Epictète.\n• Cachot : prison\n• Débiter : réciter mécaniquement\n• Maximes : principes, règles morales",
+          "paragraphText": "Exemples de définitions selon le contexte, dans un texte d’Epictète sur le philosophe malpropre.\n• Cachot : prison\n• Débiter : réciter mécaniquement\n• Maximes : principes, règles morales",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p02_q4",
             "type": "mcq",
-            "prompt": "Dans le corrigé, « maximes » est défini comme :",
+            "prompt": "Dans un texte d’Epictète sur la tenue du philosophe, le mot « maximes » se définit, selon le contexte, comme :",
             "options": [
               "Qualité morale, vertu",
               "Principes, règles morales",
@@ -377,11 +377,11 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "stepTitle": "Beauté intérieure et disciple",
           "stepTheme": "Beauté intérieure et disciple",
           "stepBadge": "Beauté intérieure et disciple",
-          "paragraphText": "Autres définitions du corrigé.\n• Beauté intérieure : qualité morale, vertu\n• Disciple : celui qui épouse les idées de son maître\n• Séant : convenable ; honnête : juste, correct",
+          "paragraphText": "Autres définitions selon le contexte du texte d’Epictète.\n• Beauté intérieure : qualité morale, vertu\n• Disciple : celui qui épouse les idées de son maître\n• Séant : convenable ; honnête : juste, correct",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p02_q6",
             "type": "mcq",
-            "prompt": "Dans le corrigé, la « beauté intérieure » désigne :",
+            "prompt": "Dans un texte d’Epictète qui oppose la beauté du corps à la beauté intérieure, cette « beauté intérieure » désigne :",
             "options": [
               "Les bonnes habitudes vestimentaires",
               "La prison",
@@ -436,7 +436,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p02_q4",
           "type": "mcq",
-          "prompt": "Dans le corrigé, « maximes » est défini comme :",
+          "prompt": "Dans un texte d’Epictète sur la tenue du philosophe, le mot « maximes » se définit, selon le contexte, comme :",
           "options": [
             "Qualité morale, vertu",
             "Principes, règles morales",
@@ -462,7 +462,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p02_q6",
           "type": "mcq",
-          "prompt": "Dans le corrigé, la « beauté intérieure » désigne :",
+          "prompt": "Dans un texte d’Epictète qui oppose la beauté du corps à la beauté intérieure, cette « beauté intérieure » désigne :",
           "options": [
             "Les bonnes habitudes vestimentaires",
             "La prison",
@@ -479,11 +479,11 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
       "order": 3,
       "title": "Les connecteurs logiques et leurs fonctions",
       "summary": "Recenser les connecteurs logiques essentiels et déterminer leur fonction dans le texte.",
-      "conceptExplanation": "Les connecteurs logiques sont des termes ou expressions qui servent à relier deux mots, deux idées, des paragraphes et assurent la cohérence du discours.\nIls remplissent des fonctions bien déterminées dans un texte, telles que la négation, l’opposition, la comparaison, l’addition.\nLe tableau annexe de la leçon classe notamment les connecteurs d’alternative, de but, de cause, de comparaison, de concession, de conclusion, de condition ou supposition, de conséquence, de classification ou énumération, d’explication, d’illustration, d’addition, de justification, d’opposition, de restriction, d’exclusion et de temps.\nDans le texte d’Epictète, le corrigé relève : si marque la supposition, et marque l’addition ou énumération, comme marque la comparaison, donc marque la conséquence, car marque la justification, et ne… que marque la restriction.",
+      "conceptExplanation": "Les connecteurs logiques sont des termes ou expressions qui servent à relier deux mots, deux idées, des paragraphes et assurent la cohérence du discours.\nIls remplissent des fonctions bien déterminées dans un texte, telles que la négation, l’opposition, la comparaison, l’addition.\nOn distingue notamment les connecteurs d’alternative, de but, de cause, de comparaison, de concession, de conclusion, de condition ou supposition, de conséquence, de classification ou énumération, d’explication, d’illustration, d’addition, de justification, d’opposition, de restriction, d’exclusion et de temps.\nExemple, dans un texte d’Epictète : si marque la supposition, et marque l’addition ou énumération, comme marque la comparaison, donc marque la conséquence, car marque la justification, et ne… que marque la restriction.",
       "keyRule": "Un connecteur relie et assure la cohérence : identifie-le, puis dis sa fonction précise dans le texte.",
       "formulas": [],
       "workedExample": {
-        "title": "Fonctions des connecteurs du texte d’Epictète (application corrigée)",
+        "title": "Fonctions des connecteurs du texte d’Epictète",
         "statement": "Relève les connecteurs logiques essentiels du texte d’Epictète et détermine leur fonction.",
         "methodSteps": [
           "Si : supposition.",
@@ -493,7 +493,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "Car : justification.",
           "Ne… que : restriction."
         ],
-        "conclusion": "Six connecteurs essentiels sont relevés avec leur fonction dans le corrigé."
+        "conclusion": "Six connecteurs essentiels sont relevés avec leur fonction : si, et, comme, donc, car, ne… que."
       },
       "structuredSteps": [
         {
@@ -544,7 +544,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "stepTitle": "Si, donc et car chez Epictète",
           "stepTheme": "Si, donc et car chez Epictète",
           "stepBadge": "Si, donc et car chez Epictète",
-          "paragraphText": "Corrigé de l’application sur le texte d’Epictète.\n• Si : supposition\n• Donc : conséquence\n• Car : justification",
+          "paragraphText": "Connecteurs relevés dans un texte d’Epictète.\n• Si : supposition\n• Donc : conséquence\n• Car : justification",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p03_q3",
             "type": "mcq",
@@ -556,7 +556,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
               "La justification"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Car : justification, selon le corrigé."
+            "explanation": "« Car » introduit une raison : il marque la justification."
           }
         },
         {
@@ -565,7 +565,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "stepTitle": "Comme, et et ne… que",
           "stepTheme": "Comme, et et ne… que",
           "stepBadge": "Comme, et et ne… que",
-          "paragraphText": "Suite du corrigé.\n• Comme : comparaison\n• Et : addition, énumération\n• Ne… que : restriction",
+          "paragraphText": "Autres connecteurs du même texte.\n• Comme : comparaison\n• Et : addition, énumération\n• Ne… que : restriction",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p03_q4",
             "type": "mcq",
@@ -577,7 +577,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
               "La cause"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Ne… que : restriction, selon le corrigé de l’application."
+            "explanation": "« Ne… que » limite la portée de l’affirmation : il marque la restriction."
           }
         },
         {
@@ -607,7 +607,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "stepTitle": "Donner une fonction au hasard",
           "stepTheme": "Donner une fonction au hasard",
           "stepBadge": "Donner une fonction au hasard",
-          "paragraphText": "Piège : attribuer à un connecteur une fonction qu’il n’a pas dans le texte.\nDans le corrigé, « donc » marque la conséquence et non la cause ; « comme » marque la comparaison.",
+          "paragraphText": "Piège : attribuer à un connecteur une fonction qu’il n’a pas dans le texte.\nDans le texte d’Epictète, « donc » marque la conséquence et non la cause ; « comme » marque la comparaison.",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p03_q6",
             "type": "mcq",
@@ -619,7 +619,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
               "La concession"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Donc : conséquence, selon le corrigé."
+            "explanation": "« Donc » introduit ce qui découle de ce qui précède : il marque la conséquence."
           }
         }
       ],
@@ -661,7 +661,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
             "La justification"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Car : justification, selon le corrigé."
+          "explanation": "« Car » introduit une raison : il marque la justification."
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p03_q4",
@@ -674,7 +674,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
             "La cause"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Ne… que : restriction, selon le corrigé de l’application."
+          "explanation": "« Ne… que » limite la portée de l’affirmation : il marque la restriction."
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p03_q5",
@@ -700,7 +700,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
             "La concession"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Donc : conséquence, selon le corrigé."
+          "explanation": "« Donc » introduit ce qui découle de ce qui précède : il marque la conséquence."
         }
       ]
     },
@@ -713,7 +713,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
       "keyRule": "Pour chaque item, pars de sa question et de ses indices dans le texte, jamais d’une impression générale.",
       "formulas": [],
       "workedExample": {
-        "title": "Dégager la problématique du texte d’Epictète (application corrigée)",
+        "title": "Dégager la problématique du texte d’Epictète",
         "statement": "À partir des indices, dégage le thème, le problème, la thèse et l’antithèse du texte d’Epictète.",
         "methodSteps": [
           "Indices du thème : philosophe malpropre, philosophie, malpropre, disciple. Thème : la tenue du philosophe et de son disciple.",
@@ -814,11 +814,11 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "stepTitle": "Thème et thèse chez Epictète",
           "stepTheme": "Thème et thèse chez Epictète",
           "stepBadge": "Thème et thèse chez Epictète",
-          "paragraphText": "Application corrigée sur le texte d’Epictète.\n• Thème : la tenue du philosophe et de son disciple\n• Thèse : le philosophe et son disciple doivent prendre soin de leur corps et de leur âme",
+          "paragraphText": "Problématique d’un texte d’Epictète sur le philosophe malpropre.\n• Thème : la tenue du philosophe et de son disciple\n• Thèse : le philosophe et son disciple doivent prendre soin de leur corps et de leur âme",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p04_q5",
             "type": "mcq",
-            "prompt": "La thèse du texte d’Epictète, selon le corrigé, est :",
+            "prompt": "Dans un texte d’Epictète sur la tenue du philosophe, qui conclut « ayons donc de la propreté et de la décence », la thèse est :",
             "options": [
               "Le philosophe doit négliger son apparence",
               "Le philosophe et son disciple doivent prendre soin de leur corps et de leur âme",
@@ -907,7 +907,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p04_q5",
           "type": "mcq",
-          "prompt": "La thèse du texte d’Epictète, selon le corrigé, est :",
+          "prompt": "Dans un texte d’Epictète sur la tenue du philosophe, qui conclut « ayons donc de la propreté et de la décence », la thèse est :",
           "options": [
             "Le philosophe doit négliger son apparence",
             "Le philosophe et son disciple doivent prendre soin de leur corps et de leur âme",
@@ -942,7 +942,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Intention, enjeu et structure du texte d’Epictète",
-        "statement": "Dégage l’intention, l’enjeu et la structure logique du texte d’Epictète à partir des indices du corrigé.",
+        "statement": "Dégage l’intention, l’enjeu et la structure logique d’un texte d’Epictète qui, sur un ton ironique et polémique, invite le philosophe et son disciple à la propreté et à la décence.",
         "methodSteps": [
           "Indices de l’intention : le ton ironique et polémique de l’auteur dans les premières lignes. Intention : amener le philosophe à améliorer son statut social.",
           "Indices de l’enjeu : l’intention, la thèse et le ton du texte. Enjeu : la valeur de la philosophie.",
@@ -1021,11 +1021,11 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "stepTitle": "L’intention chez Epictète",
           "stepTheme": "L’intention chez Epictète",
           "stepBadge": "L’intention chez Epictète",
-          "paragraphText": "Application corrigée : l’intention est repérée grâce au ton ironique et polémique de l’auteur.\nIntention dégagée : amener le philosophe à améliorer son statut social.",
+          "paragraphText": "Exemple : dans le texte d’Epictète, l’intention est repérée grâce au ton ironique et polémique de l’auteur.\nIntention dégagée : amener le philosophe à améliorer son statut social.",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p05_q4",
             "type": "mcq",
-            "prompt": "L’intention du texte d’Epictète, selon le corrigé, est :",
+            "prompt": "Sur un ton ironique et polémique, Epictète reproche au philosophe sa malpropreté. L’intention de son texte est de :",
             "options": [
               "Amener le philosophe à améliorer son statut social",
               "Montrer la valeur de la philosophie",
@@ -1033,7 +1033,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
               "Défendre la négligence du philosophe"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est l’objectif immédiat dégagé dans le corrigé, à partir du ton ironique et polémique."
+            "explanation": "C’est l’objectif immédiat de l’auteur, repéré grâce au ton ironique et polémique."
           }
         },
         {
@@ -1054,7 +1054,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
               "La critique des cyniques"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé énonce ainsi l’idée principale du deuxième mouvement."
+            "explanation": "L’idée principale du deuxième mouvement est la primauté de la beauté intérieure sur la beauté du corps."
           }
         },
         {
@@ -1122,7 +1122,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p05_q4",
           "type": "mcq",
-          "prompt": "L’intention du texte d’Epictète, selon le corrigé, est :",
+          "prompt": "Sur un ton ironique et polémique, Epictète reproche au philosophe sa malpropreté. L’intention de son texte est de :",
           "options": [
             "Amener le philosophe à améliorer son statut social",
             "Montrer la valeur de la philosophie",
@@ -1130,7 +1130,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
             "Défendre la négligence du philosophe"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est l’objectif immédiat dégagé dans le corrigé, à partir du ton ironique et polémique."
+          "explanation": "C’est l’objectif immédiat de l’auteur, repéré grâce au ton ironique et polémique."
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p05_q5",
@@ -1143,7 +1143,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
             "La critique des cyniques"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé énonce ainsi l’idée principale du deuxième mouvement."
+          "explanation": "L’idée principale du deuxième mouvement est la primauté de la beauté intérieure sur la beauté du corps."
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p05_q6",
@@ -1169,7 +1169,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
       "keyRule": "Explication méthodique : clarifier sans déformer. Critique : interne d’abord, externe ensuite.",
       "formulas": [],
       "workedExample": {
-        "title": "Idées principales et secondaires chez Epictète (application corrigée)",
+        "title": "Idées principales et secondaires chez Epictète",
         "statement": "Dégage, à partir de l’idée principale de chaque mouvement du texte d’Epictète, les idées secondaires.",
         "methodSteps": [
           "Idée principale du premier mouvement : la nécessité de la décence chez le philosophe et son disciple.",
@@ -1312,11 +1312,11 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "stepTitle": "Les idées secondaires du premier mouvement",
           "stepTheme": "Les idées secondaires du premier mouvement",
           "stepBadge": "Les idées secondaires du premier mouvement",
-          "paragraphText": "Exemple corrigé sur Epictète : idée principale du premier mouvement, la nécessité de la décence.\nIdées secondaires : identifié à un criminel, le philosophe malpropre inspire répugnance ; exhortation à la propreté et à la décence.",
+          "paragraphText": "Exemple dans le texte d’Epictète : idée principale du premier mouvement, la nécessité de la décence.\nIdées secondaires : identifié à un criminel, le philosophe malpropre inspire répugnance ; exhortation à la propreté et à la décence.",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p06_q7",
             "type": "mcq",
-            "prompt": "Dans le corrigé, une idée secondaire du premier mouvement est :",
+            "prompt": "Le premier mouvement du texte d’Epictète porte sur la nécessité de la décence chez le philosophe. Une idée secondaire de ce mouvement est :",
             "options": [
               "La primauté de la beauté intérieure",
               "La beauté du corps présuppose la beauté intérieure",
@@ -1410,7 +1410,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p06_q7",
           "type": "mcq",
-          "prompt": "Dans le corrigé, une idée secondaire du premier mouvement est :",
+          "prompt": "Le premier mouvement du texte d’Epictète porte sur la nécessité de la décence chez le philosophe. Une idée secondaire de ce mouvement est :",
           "options": [
             "La primauté de la beauté intérieure",
             "La beauté du corps présuppose la beauté intérieure",

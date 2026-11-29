@@ -20,17 +20,17 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
       "order": 1,
       "title": "Deux voies de production d'énergie : respiration et fermentation",
       "summary": "Comparer l'expérience des levures en milieu oxygéné et non oxygéné et citer les sources organiques d'énergie de la cellule.",
-      "conceptExplanation": "Dans deux milieux de culture identiques contenant de l'eau et du glucose, on cultive la même quantité de levures de bière ; certaines sont ensuite placées en milieu oxygéné et les autres en milieu non oxygéné.\nEn milieu oxygéné, les levures se développent très bien : elles oxydent le glucose, dont la dégradation est totale, avec une production d'énergie importante (le document indique 2815 KJ pour le glucose dégradé), une baisse de la quantité de dioxygène du milieu et un dégagement de dioxyde de carbone. La voie de production d'énergie en présence de dioxygène est la voie aérobie : la respiration.\nEn milieu privé d'oxygène, les levures se développent très peu car elles disposent de moins d'énergie ; le glucose est partiellement dégradé, ce qui produit de l'alcool éthylique (éthanol) et du dioxyde de carbone, avec une faible production d'énergie (167 KJ selon le document). La voie en absence de dioxygène est la voie anaérobie : la fermentation, ici la fermentation alcoolique.\nLes sources de production d'énergie sont les composés organiques : les glucides, dont la dégradation produit du glucose (1 gramme de glucide fournit 17 KJ) ; les protides (1 gramme fournit 17 KJ) ; les lipides, dont la dégradation produit des acides gras et du glycérol (1 gramme fournit 38 KJ). La dégradation du glucose, des acides gras et des acides aminés libère de l'énergie stockée sous forme chimique appelée ATP (adénosine triphosphate).",
+      "conceptExplanation": "Dans deux milieux de culture identiques contenant de l'eau et du glucose, on cultive la même quantité de levures de bière ; certaines sont ensuite placées en milieu oxygéné et les autres en milieu non oxygéné.\nEn milieu oxygéné, les levures se développent très bien : elles oxydent le glucose, dont la dégradation est totale, avec une production d'énergie importante (2815 KJ pour une mole de glucose dégradée), une baisse de la quantité de dioxygène du milieu et un dégagement de dioxyde de carbone. La voie de production d'énergie en présence de dioxygène est la voie aérobie : la respiration.\nEn milieu privé d'oxygène, les levures se développent très peu car elles disposent de moins d'énergie ; le glucose est partiellement dégradé, ce qui produit de l'alcool éthylique (éthanol) et du dioxyde de carbone, avec une faible production d'énergie (167 KJ). La voie en absence de dioxygène est la voie anaérobie : la fermentation, ici la fermentation alcoolique.\nLes sources de production d'énergie sont les composés organiques : les glucides, dont la dégradation produit du glucose (1 gramme de glucide fournit 17 KJ) ; les protides (1 gramme fournit 17 KJ) ; les lipides, dont la dégradation produit des acides gras et du glycérol (1 gramme fournit 38 KJ). La dégradation du glucose, des acides gras et des acides aminés libère de l'énergie stockée sous forme chimique appelée ATP (adénosine triphosphate).",
       "keyRule": "Avec dioxygène : respiration, dégradation totale et beaucoup d'énergie ; sans dioxygène : fermentation alcoolique, dégradation partielle, éthanol et peu d'énergie.",
       "formulas": [],
       "workedExample": {
-        "title": "Lire le document 1 de l'expérience des levures",
+        "title": "Comparer les deux cultures de levures",
         "statement": "Compare les deux milieux de culture à la fin de l'expérience : développement des levures, énergie produite et produits formés.",
         "methodSteps": [
           "En milieu oxygéné, les levures se développent très bien, la production d'énergie est importante, le dioxygène du milieu baisse et du dioxyde de carbone se dégage.",
           "En milieu non oxygéné, les levures se développent peu, la production d'énergie est faible, de l'alcool éthylique apparaît et du dioxyde de carbone se dégage."
         ],
-        "conclusion": "Analyse et interprétation du document 1 : respiration en milieu oxygéné, fermentation en milieu non oxygéné."
+        "conclusion": "En milieu oxygéné, respiration : levures nombreuses, dégradation totale, beaucoup d'énergie. En milieu non oxygéné, fermentation : levures peu développées, éthanol et peu d'énergie."
       },
       "structuredSteps": [
         {
@@ -51,7 +51,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
               "La mise en réserve"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Interprétation du document 1."
+            "explanation": "En présence de dioxygène, la levure respire : c'est la voie aérobie."
           }
         },
         {
@@ -72,7 +72,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
               "Aucune voie, elle meurt toujours"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Interprétation du document 1."
+            "explanation": "En présence de dioxygène, la levure respire : c'est la voie aérobie."
           }
         },
         {
@@ -93,7 +93,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
               "Partiellement dégradé, avec production d'éthanol et de dioxyde de carbone"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Interprétation du document 1."
+            "explanation": "En présence de dioxygène, la levure respire : c'est la voie aérobie."
           }
         },
         {
@@ -114,7 +114,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
               "Produisent plus d'énergie"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Analyse et interprétation du document 1."
+            "explanation": "Sans dioxygène, la fermentation fournit peu d'énergie : les levures se développent peu mais vivent."
           }
         },
         {
@@ -135,7 +135,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
               "La lumière uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Interprétation du document 1, fin de la partie I-A."
+            "explanation": "Glucides, protides et lipides sont les composés organiques dont la dégradation fournit l'énergie."
           }
         },
         {
@@ -156,7 +156,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
               "Le lipide, avec 38 KJ"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Valeurs données dans l'interprétation du document 1."
+            "explanation": "1 gramme de lipide fournit 38 KJ, contre 17 KJ pour 1 gramme de glucide ou de protide."
           }
         }
       ],
@@ -172,7 +172,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
             "La mise en réserve"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Interprétation du document 1."
+          "explanation": "En présence de dioxygène, la levure respire : c'est la voie aérobie."
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p01_q2",
@@ -185,7 +185,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
             "Aucune voie, elle meurt toujours"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Interprétation du document 1."
+          "explanation": "En présence de dioxygène, la levure respire : c'est la voie aérobie."
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p01_q3",
@@ -198,7 +198,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
             "Partiellement dégradé, avec production d'éthanol et de dioxyde de carbone"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Interprétation du document 1."
+          "explanation": "En présence de dioxygène, la levure respire : c'est la voie aérobie."
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p01_q4",
@@ -211,7 +211,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
             "Produisent plus d'énergie"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Analyse et interprétation du document 1."
+          "explanation": "Sans dioxygène, la fermentation fournit peu d'énergie : les levures se développent peu mais vivent."
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p01_q5",
@@ -224,7 +224,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
             "La lumière uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Interprétation du document 1, fin de la partie I-A."
+          "explanation": "Glucides, protides et lipides sont les composés organiques dont la dégradation fournit l'énergie."
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p01_q6",
@@ -237,7 +237,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
             "Le lipide, avec 38 KJ"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Valeurs données dans l'interprétation du document 1."
+          "explanation": "1 gramme de lipide fournit 38 KJ, contre 17 KJ pour 1 gramme de glucide ou de protide."
         }
       ]
     },
@@ -250,13 +250,13 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
       "keyRule": "Le glucose commence dans le hyaloplasme (acide pyruvique) et finit dans la mitochondrie ; acides gras et acides aminés sont dégradés dans la mitochondrie.",
       "formulas": [],
       "workedExample": {
-        "title": "Associer processus, voie et lieu (activité d'application)",
+        "title": "Associer processus, voie et lieu",
         "statement": "Associe la fermentation et la respiration à leur voie et à leurs lieux de production parmi : voie aérobie, voie anaérobie, hyaloplasme, mitochondrie.",
         "methodSteps": [
           "La fermentation est la voie anaérobie et se déroule dans le hyaloplasme.",
           "La respiration est la voie aérobie : elle débute dans le hyaloplasme et s'achève dans la mitochondrie."
         ],
-        "conclusion": "Schéma du corrigé de l'activité d'application de la partie I."
+        "conclusion": "Fermentation : voie anaérobie, dans le hyaloplasme. Respiration : voie aérobie, dans le hyaloplasme puis la mitochondrie."
       },
       "structuredSteps": [
         {
@@ -277,7 +277,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
               "Dans l'intestin uniquement"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Analyse du document 2, partie I-B."
+            "explanation": "Le glucose est d'abord dégradé dans le cytoplasme en acide pyruvique, qui entre ensuite dans la mitochondrie."
           }
         },
         {
@@ -298,7 +298,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
               "Hors de la cellule"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Analyse du document 2, partie I-B."
+            "explanation": "Le glucose est d'abord dégradé dans le cytoplasme en acide pyruvique, qui entre ensuite dans la mitochondrie."
           }
         },
         {
@@ -319,7 +319,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
               "D'ATP (adénosine triphosphate)"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Fin de l'interprétation du document 1."
+            "explanation": "L'énergie libérée par la dégradation des nutriments est stockée sous forme d'ATP."
           }
         },
         {
@@ -328,7 +328,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
           "stepTitle": "La production d'énergie ne se fait pas que dans la mitochondrie",
           "stepTheme": "La production d'énergie ne se fait pas que dans la mitochondrie",
           "stepBadge": "La production d'énergie ne se fait pas que dans la mitochondrie",
-          "paragraphText": "Piège corrigé par l'exercice 1 de consolidation : affirmer que la production d'énergie se déroule uniquement dans la mitochondrie est faux.\nElle se déroule dans le cytoplasme (hyaloplasme) et dans la mitochondrie.",
+          "paragraphText": "Piège : affirmer que la production d'énergie se déroule uniquement dans la mitochondrie est faux.\nElle se déroule dans le cytoplasme (hyaloplasme) et dans la mitochondrie.",
           "exercise": {
             "id": "premiere_a1_svt_l08_production_energie_cellule_p02_q4",
             "type": "mcq",
@@ -340,7 +340,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
               "Uniquement dans le sang"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Conclusion de la partie I-B et exercice 1 (affirmation 1 fausse)."
+            "explanation": "La glycolyse a lieu dans le hyaloplasme et la suite de la respiration dans la mitochondrie."
           }
         },
         {
@@ -361,20 +361,20 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
               "Uniquement l'eau"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Analyse du document 2 : les aliments sont transformés en glucose, acides gras et acides aminés."
+            "explanation": "La digestion transforme les aliments en glucose, acides gras et acides aminés, qui passent dans la cellule."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Affirmations vraies de l'exercice 1",
-          "stepTheme": "Affirmations vraies de l'exercice 1",
-          "stepBadge": "Affirmations vraies de l'exercice 1",
-          "paragraphText": "L'exercice 1 de consolidation juge des affirmations sur les zones et les voies de production d'énergie.\nSon corrigé retient comme vraies : la dégradation du glucose débute dans le hyaloplasme, et la fermentation du glucose produit de l'éthanol.",
+          "stepTitle": "Vrai ou faux sur la production d'énergie",
+          "stepTheme": "Vrai ou faux sur la production d'énergie",
+          "stepBadge": "Vrai ou faux sur la production d'énergie",
+          "paragraphText": "Deux affirmations à retenir comme vraies : la dégradation du glucose débute dans le hyaloplasme, et la fermentation du glucose produit de l'éthanol.\nEn revanche, la production d'énergie n'a pas lieu uniquement dans la mitochondrie.",
           "exercise": {
             "id": "premiere_a1_svt_l08_production_energie_cellule_p02_q6",
             "type": "mcq",
-            "prompt": "Selon le corrigé de l'exercice 1, la fermentation du glucose :",
+            "prompt": "Concernant la fermentation alcoolique du glucose, quelle affirmation est vraie ?",
             "options": [
               "Produit de l'éthanol : affirmation vraie",
               "Est une dégradation totale en présence de dioxygène",
@@ -382,7 +382,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
               "Se déroule uniquement dans la mitochondrie"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Corrigé des évaluations : exercice 1, affirmations 2 et 5 vraies."
+            "explanation": "La fermentation alcoolique dégrade partiellement le glucose en éthanol et dioxyde de carbone, dans le hyaloplasme, avec un peu d'énergie."
           }
         }
       ],
@@ -398,7 +398,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
             "Dans l'intestin uniquement"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Analyse du document 2, partie I-B."
+          "explanation": "Le glucose est d'abord dégradé dans le cytoplasme en acide pyruvique, qui entre ensuite dans la mitochondrie."
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p02_q2",
@@ -411,7 +411,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
             "Hors de la cellule"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Analyse du document 2, partie I-B."
+          "explanation": "Le glucose est d'abord dégradé dans le cytoplasme en acide pyruvique, qui entre ensuite dans la mitochondrie."
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p02_q3",
@@ -424,7 +424,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
             "D'ATP (adénosine triphosphate)"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Fin de l'interprétation du document 1."
+          "explanation": "L'énergie libérée par la dégradation des nutriments est stockée sous forme d'ATP."
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p02_q4",
@@ -437,7 +437,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
             "Uniquement dans le sang"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Conclusion de la partie I-B et exercice 1 (affirmation 1 fausse)."
+          "explanation": "La glycolyse a lieu dans le hyaloplasme et la suite de la respiration dans la mitochondrie."
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p02_q5",
@@ -450,12 +450,12 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
             "Uniquement l'eau"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Analyse du document 2 : les aliments sont transformés en glucose, acides gras et acides aminés."
+          "explanation": "La digestion transforme les aliments en glucose, acides gras et acides aminés, qui passent dans la cellule."
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p02_q6",
           "type": "mcq",
-          "prompt": "Selon le corrigé de l'exercice 1, la fermentation du glucose :",
+          "prompt": "Concernant la fermentation alcoolique du glucose, quelle affirmation est vraie ?",
           "options": [
             "Produit de l'éthanol : affirmation vraie",
             "Est une dégradation totale en présence de dioxygène",
@@ -463,7 +463,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
             "Se déroule uniquement dans la mitochondrie"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Corrigé des évaluations : exercice 1, affirmations 2 et 5 vraies."
+          "explanation": "La fermentation alcoolique dégrade partiellement le glucose en éthanol et dioxyde de carbone, dans le hyaloplasme, avec un peu d'énergie."
         }
       ]
     },
@@ -472,7 +472,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
       "order": 3,
       "title": "Le mécanisme de la respiration : glycolyse, cycle de Krebs et phosphorylation oxydative",
       "summary": "Décrire les trois étapes de la respiration cellulaire et son bilan de 38 ATP par mole de glucose.",
-      "conceptExplanation": "La respiration débute par la glycolyse, qui se déroule dans le hyaloplasme : la molécule de glucose est dégradée en deux molécules d'acide pyruvique, avec production de 2 ATP.\nAu niveau de la mitochondrie, dans la matrice mitochondriale, l'acide pyruvique subit une suite de décarboxylations oxydatives sous l'action d'enzymes, avec production d'ATP et de composés réduits et libération de dioxyde de carbone : c'est le cycle de Krebs. L'activité d'application précise que l'acide pyruvique est d'abord transformé en acétylcoenzyme A, qui entre dans le cycle de Krebs.\nDans la membrane interne de la mitochondrie, les composés réduits sont oxydés par le dioxygène, accepteur final des électrons et des protons : ces oxydations, couplées à une production importante d'ATP, constituent la phosphorylation oxydative. L'ensemble de ces phénomènes au niveau de la mitochondrie est appelé oxydations respiratoires.\nBilan de la leçon : la respiration cellulaire conduit à la formation de 38 molécules d'ATP par mole de glucose, dont 2 ATP issus de la glycolyse et 36 ATP issus des oxydations respiratoires ; il y a consommation de dioxygène et rejet de dioxyde de carbone.",
+      "conceptExplanation": "La respiration débute par la glycolyse, qui se déroule dans le hyaloplasme : la molécule de glucose est dégradée en deux molécules d'acide pyruvique, avec production de 2 ATP.\nAu niveau de la mitochondrie, dans la matrice mitochondriale, l'acide pyruvique est d'abord transformé en acétylcoenzyme A, qui entre dans le cycle de Krebs : une suite de décarboxylations oxydatives sous l'action d'enzymes, avec production d'ATP et de composés réduits et libération de dioxyde de carbone.\nDans la membrane interne de la mitochondrie, les composés réduits sont oxydés par le dioxygène, accepteur final des électrons et des protons : ces oxydations, couplées à une production importante d'ATP, constituent la phosphorylation oxydative. L'ensemble de ces phénomènes au niveau de la mitochondrie est appelé oxydations respiratoires.\nBilan : la respiration cellulaire conduit à la formation de 38 molécules d'ATP par mole de glucose, dont 2 ATP issus de la glycolyse et 36 ATP issus des oxydations respiratoires ; il y a consommation de dioxygène et rejet de dioxyde de carbone.",
       "keyRule": "Glycolyse dans le hyaloplasme (2 ATP), cycle de Krebs dans la matrice, phosphorylation oxydative dans la membrane interne : bilan 38 ATP par glucose.",
       "formulas": [
         {
@@ -482,13 +482,13 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Compléter le texte de la respiration cellulaire (activité d'application)",
+        "title": "Compléter le texte de la respiration cellulaire",
         "statement": "Complète le texte : le processus commence par la … au cours de laquelle le glucose est transformé en deux molécules … ; elle produit … d'ATP ; dans la mitochondrie se déroulent les … qui commencent par la transformation de l'acide pyruvique en … qui entre dans le …",
         "methodSteps": [
           "Le processus commence par la glycolyse, qui transforme le glucose en deux molécules d'acide pyruvique et produit 2 molécules d'ATP.",
           "Dans la mitochondrie se déroulent les oxydations respiratoires, qui commencent par la transformation de l'acide pyruvique en acétylcoenzyme A, qui entre dans le cycle de Krebs."
         ],
-        "conclusion": "Corrigé de l'activité d'application de la partie II."
+        "conclusion": "Glycolyse, acide pyruvique, 2 molécules d'ATP, oxydations respiratoires, acétylcoenzyme A, cycle de Krebs."
       },
       "structuredSteps": [
         {
@@ -602,19 +602,19 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
           "stepTitle": "L'équation bilan comporte 6 molécules d'eau",
           "stepTheme": "L'équation bilan comporte 6 molécules d'eau",
           "stepBadge": "L'équation bilan comporte 6 molécules d'eau",
-          "paragraphText": "L'exercice 2 de consolidation propose une équation avec seulement 2 molécules d'eau et la juge fausse.\nL'équation bilan de la leçon comporte 6 molécules d'eau produites, pour 6 molécules de dioxyde de carbone.",
+          "paragraphText": "Piège : une équation de la respiration avec seulement 2 molécules d'eau est fausse.\nL'équation bilan comporte 6 molécules d'eau produites, pour 6 molécules de dioxyde de carbone.",
           "exercise": {
             "id": "premiere_a1_svt_l08_production_energie_cellule_p03_q6",
             "type": "mcq",
-            "prompt": "Dans l'équation bilan de la respiration de la leçon, l'eau produite représente :",
+            "prompt": "Dans l'équation bilan C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + … H₂O + 38 ATP, l'eau produite représente :",
             "options": [
               "6 molécules d'eau, comme le dioxyde de carbone",
-              "2 molécules, comme dans la proposition jugée fausse",
+              "2 molécules seulement",
               "Aucune molécule",
               "38 molécules"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Équation bilan de la leçon et exercice 2 (affirmation 4 fausse)."
+            "explanation": "Les 12 hydrogènes du glucose donnent 6 H₂O, comme il y a 6 CO₂."
           }
         }
       ],
@@ -687,15 +687,15 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p03_q6",
           "type": "mcq",
-          "prompt": "Dans l'équation bilan de la respiration de la leçon, l'eau produite représente :",
+          "prompt": "Dans l'équation bilan C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + … H₂O + 38 ATP, l'eau produite représente :",
           "options": [
             "6 molécules d'eau, comme le dioxyde de carbone",
-            "2 molécules, comme dans la proposition jugée fausse",
+            "2 molécules seulement",
             "Aucune molécule",
             "38 molécules"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Équation bilan de la leçon et exercice 2 (affirmation 4 fausse)."
+          "explanation": "Les 12 hydrogènes du glucose donnent 6 H₂O, comme il y a 6 CO₂."
         }
       ]
     },
@@ -704,13 +704,13 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
       "order": 4,
       "title": "La fermentation alcoolique et la comparaison des deux voies",
       "summary": "Décrire la fermentation alcoolique, son bilan de 2 ATP, et comparer respiration et fermentation dans un tableau.",
-      "conceptExplanation": "La fermentation débute, comme la respiration, par la glycolyse dans le hyaloplasme, mais elle s'y achève : la respiration débute dans le hyaloplasme et s'achève dans la mitochondrie, alors que la fermentation débute et s'achève dans le hyaloplasme.\nDans la fermentation alcoolique, l'acide pyruvique issu de la glycolyse se transforme en éthanol (alcool éthylique) en absence d'oxygène. Une molécule de glucose produit au total, au cours de la fermentation, 2 ATP seulement.\nLa conclusion compare les deux phénomènes : la respiration est une réaction complète se déroulant en milieu aérobie, dont les produits sont l'eau, le dioxyde de carbone et 38 ATP ; la fermentation est une réaction incomplète se déroulant en milieu anaérobie, dont les produits sont le dioxyde de carbone et 2 ATP (avec l'éthanol pour la fermentation alcoolique).\nLe tableau comparatif de la situation d'évaluation ajoute : respiration avec diminution du dioxygène et pas d'éthanol ; fermentation sans dioxygène, avec production d'une grande quantité d'éthanol et de dioxyde de carbone. Les levures cultivées en milieu aérobie contiennent de nombreuses mitochondries de grande taille avec crêtes développées, contre peu de mitochondries à crêtes très petites ou absentes en milieu anaérobie.",
+      "conceptExplanation": "La fermentation débute, comme la respiration, par la glycolyse dans le hyaloplasme, mais elle s'y achève : la respiration débute dans le hyaloplasme et s'achève dans la mitochondrie, alors que la fermentation débute et s'achève dans le hyaloplasme.\nDans la fermentation alcoolique, l'acide pyruvique issu de la glycolyse se transforme en éthanol (alcool éthylique) en absence d'oxygène. Une molécule de glucose produit au total, au cours de la fermentation, 2 ATP seulement.\nComparaison : la respiration est une réaction complète se déroulant en milieu aérobie, dont les produits sont l'eau, le dioxyde de carbone et 38 ATP ; la fermentation est une réaction incomplète se déroulant en milieu anaérobie, dont les produits sont le dioxyde de carbone et 2 ATP (avec l'éthanol pour la fermentation alcoolique).\nOn observe aussi : respiration avec diminution du dioxygène et pas d'éthanol ; fermentation sans dioxygène, avec production d'une grande quantité d'éthanol et de dioxyde de carbone. Les levures cultivées en milieu aérobie contiennent de nombreuses mitochondries de grande taille avec crêtes développées, contre peu de mitochondries à crêtes très petites ou absentes en milieu anaérobie.",
       "keyRule": "Même départ (glycolyse), deux fins : respiration complète et rentable (38 ATP), fermentation incomplète et peu rentable (2 ATP) mais possible sans oxygène.",
       "formulas": [
         {
           "name": "Équation bilan simplifiée de la fermentation alcoolique",
           "formula": "C_6H_{12}O_6 \\rightarrow 2CH_3CH_2OH + 2CO_2 + 2\\,ATP",
-          "note": "Équation retenue au corrigé de l'exercice 2 de consolidation de la leçon."
+          "note": "Bilan pour une molécule de glucose : 2 éthanol, 2 CO₂ et 2 ATP."
         }
       ],
       "workedExample": {
@@ -720,7 +720,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
           "Respiration : diminution progressive du dioxygène, pas de production d'éthanol, production d'une grande quantité d'ATP (38 ATP).",
           "Fermentation alcoolique : absence de dioxygène, production d'une grande quantité d'éthanol et de dioxyde de carbone, production d'une faible quantité d'ATP (2 ATP)."
         ],
-        "conclusion": "Corrigé de la situation d'évaluation, question 3."
+        "conclusion": "Respiration : dioxygène consommé, pas d'éthanol, 38 ATP. Fermentation alcoolique : pas de dioxygène, éthanol et CO₂ produits, 2 ATP."
       },
       "structuredSteps": [
         {
@@ -771,7 +771,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
           "stepTitle": "Une phase initiale commune",
           "stepTheme": "Une phase initiale commune",
           "stepBadge": "Une phase initiale commune",
-          "paragraphText": "La respiration et la fermentation débutent toutes deux par la glycolyse dans le hyaloplasme.\nL'exercice 2 juge donc fausse l'affirmation qui fait de la dégradation du pyruvate leur phase initiale commune : la phase commune est la glycolyse, qui produit le pyruvate.",
+          "paragraphText": "La respiration et la fermentation débutent toutes deux par la glycolyse dans le hyaloplasme.\nIl est donc faux de dire que leur phase initiale commune est la dégradation du pyruvate : la phase commune est la glycolyse, qui produit le pyruvate.",
           "exercise": {
             "id": "premiere_a1_svt_l08_production_energie_cellule_p04_q3",
             "type": "mcq",
@@ -783,7 +783,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
               "La formation d'éthanol"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Analyse du document 5 et exercice 2 (affirmation 2 fausse)."
+            "explanation": "La glycolyse, qui transforme le glucose en acide pyruvique, est la phase commune aux deux voies."
           }
         },
         {
@@ -792,11 +792,11 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
           "stepTitle": "La fermentation n'est pas plus rentable que la respiration",
           "stepTheme": "La fermentation n'est pas plus rentable que la respiration",
           "stepBadge": "La fermentation n'est pas plus rentable que la respiration",
-          "paragraphText": "Piège de l'exercice 2 : affirmer que la fermentation est plus rentable que la respiration est faux.\nAvec 2 ATP contre 38 ATP par glucose, la respiration est beaucoup plus rentable.",
+          "paragraphText": "Piège : affirmer que la fermentation est plus rentable que la respiration est faux.\nAvec 2 ATP contre 38 ATP par glucose, la respiration est beaucoup plus rentable.",
           "exercise": {
             "id": "premiere_a1_svt_l08_production_energie_cellule_p04_q4",
             "type": "mcq",
-            "prompt": "La comparaison des rendements donne :",
+            "prompt": "Pour une molécule de glucose, la comparaison des rendements de la respiration et de la fermentation donne :",
             "options": [
               "La fermentation plus rentable, avec 38 ATP",
               "Des rendements rigoureusement égaux",
@@ -804,7 +804,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
               "La respiration plus rentable, avec 38 ATP contre 2 ATP pour la fermentation"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Exercice 2 de consolidation (affirmations 3 vraie et 6 fausse) et conclusion de la partie II."
+            "explanation": "38 ATP pour la respiration contre 2 ATP pour la fermentation : la respiration est bien plus rentable."
           }
         },
         {
@@ -825,7 +825,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
               "Des mitochondries plus grandes qu'en milieu aérobie"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Corrigé de la situation d'évaluation, question 4."
+            "explanation": "Sans oxygène, les mitochondries ne servent pas : elles sont peu nombreuses, à crêtes réduites ou absentes."
           }
         },
         {
@@ -888,12 +888,12 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
             "La formation d'éthanol"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Analyse du document 5 et exercice 2 (affirmation 2 fausse)."
+          "explanation": "La glycolyse, qui transforme le glucose en acide pyruvique, est la phase commune aux deux voies."
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p04_q4",
           "type": "mcq",
-          "prompt": "La comparaison des rendements donne :",
+          "prompt": "Pour une molécule de glucose, la comparaison des rendements de la respiration et de la fermentation donne :",
           "options": [
             "La fermentation plus rentable, avec 38 ATP",
             "Des rendements rigoureusement égaux",
@@ -901,7 +901,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
             "La respiration plus rentable, avec 38 ATP contre 2 ATP pour la fermentation"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Exercice 2 de consolidation (affirmations 3 vraie et 6 fausse) et conclusion de la partie II."
+          "explanation": "38 ATP pour la respiration contre 2 ATP pour la fermentation : la respiration est bien plus rentable."
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p04_q5",
@@ -914,7 +914,7 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
             "Des mitochondries plus grandes qu'en milieu aérobie"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Corrigé de la situation d'évaluation, question 4."
+          "explanation": "Sans oxygène, les mitochondries ne servent pas : elles sont peu nombreuses, à crêtes réduites ou absentes."
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p04_q6",
