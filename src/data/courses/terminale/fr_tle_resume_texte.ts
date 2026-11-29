@@ -22,12 +22,12 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
       "order": 1,
       "title": "Répondre aux questions de compréhension",
       "summary": "Identifier le thème, reformuler la thèse et déterminer la visée argumentative d'un texte.",
-      "conceptExplanation": "Avant de résumer un texte argumentatif, la première séance apprend à répondre aux consignes de compréhension. Trois questions structurent ce travail.\n• Le thème : le sujet général dont parle le texte. Pour le texte 1 d'IMANI Ghana (revue « Contrepoints » du 12 février 2014), le thème est l'immigration clandestine ; pour le texte 2 de Clément WINSAVI (Fraternité Matin du 9 octobre 2013), c'est la dépigmentation.\n• La thèse : le point de vue que l'auteur défend et qu'il faut reformuler. Dans le texte 1, la réduction de la pauvreté est présentée comme le meilleur moyen de lutter efficacement contre l'immigration clandestine.\n• La visée argumentative : ce que l'auteur cherche à obtenir. Dans le texte 1, l'auteur interpelle les gouvernants pour qu'ils mettent en place les conditions de maintien de la jeunesse par la création d'emplois. Dans le texte 2, Clément WINSAVI veut convaincre les femmes et les hommes de conserver leur teint naturel.",
+      "conceptExplanation": "Avant de résumer un texte argumentatif, on apprend à répondre aux consignes de compréhension. Trois questions structurent ce travail.\n• Le thème : le sujet général dont parle le texte. Pour un texte d'IMANI Ghana sur l'immigration africaine vers l'Occident (revue « Contrepoints » du 12 février 2014), le thème est l'immigration clandestine ; pour un texte de Clément WINSAVI (Fraternité Matin du 9 octobre 2013), c'est la dépigmentation.\n• La thèse : le point de vue que l'auteur défend et qu'il faut reformuler. Chez IMANI Ghana, la réduction de la pauvreté est présentée comme le meilleur moyen de lutter efficacement contre l'immigration clandestine.\n• La visée argumentative : ce que l'auteur cherche à obtenir. IMANI Ghana interpelle les gouvernants pour qu'ils mettent en place les conditions de maintien de la jeunesse par la création d'emplois. Clément WINSAVI veut convaincre les femmes et les hommes de conserver leur teint naturel.",
       "keyRule": "Trois réponses avant tout résumé : le thème (de quoi parle le texte), la thèse (ce que l'auteur défend) et la visée (ce qu'il veut obtenir).",
       "formulas": [],
       "workedExample": {
-        "title": "Répondre aux questions sur le texte 1 (corrigé de la séance 1)",
-        "statement": "Le texte 1 d'IMANI Ghana traite de l'immigration africaine vers l'Occident. Réponds aux trois questions de compréhension : thème, thèse reformulée, visée argumentative.",
+        "title": "Répondre aux questions sur le texte d'IMANI Ghana",
+        "statement": "Un texte d'IMANI Ghana traite de l'immigration africaine vers l'Occident : l'auteur montre que les jeunes Africains risquent leur vie pour fuir la pauvreté et demande aux gouvernants de créer des emplois. Réponds aux trois questions de compréhension : thème, thèse reformulée, visée argumentative.",
         "methodSteps": [
           "Thème du texte : l'immigration, et plus précisément l'immigration clandestine.",
           "Thèse reformulée : la réduction de la pauvreté est le meilleur moyen pour lutter efficacement contre l'immigration clandestine.",
@@ -42,11 +42,11 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "stepTitle": "Le thème du texte",
           "stepTheme": "Le thème du texte",
           "stepBadge": "Le thème du texte",
-          "paragraphText": "• Thème : sujet général dont parle un texte, exprimé en quelques mots.\nDans le texte 1 d'IMANI Ghana, le thème est l'immigration clandestine ; dans le texte 2 de Clément WINSAVI, le thème est la dépigmentation.",
+          "paragraphText": "• Thème : sujet général dont parle un texte, exprimé en quelques mots.\nDans le texte d'IMANI Ghana sur les migrants africains, le thème est l'immigration clandestine ; dans le texte de Clément WINSAVI sur les produits éclaircissants, le thème est la dépigmentation.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p01_q1",
             "type": "mcq",
-            "prompt": "Quel est le thème du texte 1 d'IMANI Ghana ?",
+            "prompt": "Un texte d'IMANI Ghana décrit des jeunes Africains qui risquent leur vie en traversant l'Atlantique pour gagner l'Europe. Quel est son thème ?",
             "options": [
               "La dépigmentation",
               "L'immigration clandestine",
@@ -54,7 +54,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
               "Le développement industriel de l'Europe"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé de la séance 1 donne pour thème du texte 1 l'immigration, c'est-à-dire l'immigration clandestine. La dépigmentation est le thème du texte 2."
+            "explanation": "Le texte parle des migrants qui partent sans autorisation : son thème est l'immigration clandestine. La dépigmentation est le thème d'un autre texte."
           }
         },
         {
@@ -63,11 +63,11 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "stepTitle": "La thèse de l'auteur",
           "stepTheme": "La thèse de l'auteur",
           "stepBadge": "La thèse de l'auteur",
-          "paragraphText": "• Thèse : point de vue que l'auteur défend dans son texte et que la consigne demande de reformuler.\nPour le texte 1, la thèse est : « Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ».",
+          "paragraphText": "• Thèse : point de vue que l'auteur défend dans son texte et que la consigne demande de reformuler.\nPour le texte d'IMANI Ghana, la thèse est : « Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ».",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p01_q2",
             "type": "mcq",
-            "prompt": "Quelle reformulation correspond à la thèse du texte 1 ?",
+            "prompt": "IMANI Ghana défend l'idée que réduire la pauvreté en Afrique est le moyen le plus efficace de lutter contre l'immigration clandestine. Quelle reformulation correspond à cette thèse ?",
             "options": [
               "Les migrants doivent être renvoyés chez eux",
               "Les Occidentaux doivent fermer leurs frontières",
@@ -75,7 +75,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
               "L'Afrique doit importer davantage de produits industriels"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la reformulation donnée dans le corrigé : réduire la pauvreté en Afrique est le moyen le plus efficace contre l'immigration clandestine."
+            "explanation": "La thèse est le point de vue défendu : réduire la pauvreté en Afrique est le moyen le plus efficace contre l'immigration clandestine."
           }
         },
         {
@@ -84,11 +84,11 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "stepTitle": "La visée argumentative",
           "stepTheme": "La visée argumentative",
           "stepBadge": "La visée argumentative",
-          "paragraphText": "• Visée argumentative : effet que l'auteur cherche à produire sur son lecteur ou sur les personnes qu'il interpelle.\nDans le texte 1, l'auteur interpelle les gouvernants à mettre en place les conditions de maintien de la jeunesse par la création d'emplois.",
+          "paragraphText": "• Visée argumentative : effet que l'auteur cherche à produire sur son lecteur ou sur les personnes qu'il interpelle.\nDans le texte d'IMANI Ghana, l'auteur interpelle les gouvernants à mettre en place les conditions de maintien de la jeunesse par la création d'emplois.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p01_q3",
             "type": "mcq",
-            "prompt": "Quelle est la visée argumentative de l'auteur du texte 1 ?",
+            "prompt": "IMANI Ghana s'adresse aux gouvernants africains et leur demande de créer des emplois pour que les jeunes restent au pays. Quelle est sa visée argumentative ?",
             "options": [
               "Divertir les lecteurs par un récit de voyage",
               "Interpeller les gouvernants à créer les conditions de maintien de la jeunesse par la création d'emplois",
@@ -96,7 +96,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
               "Encourager les jeunes à émigrer"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé précise que l'auteur interpelle les gouvernants pour le maintien de la jeunesse, grâce à la création d'emplois."
+            "explanation": "L'auteur cherche à agir sur les gouvernants : qu'ils retiennent la jeunesse en créant des emplois."
           }
         },
         {
@@ -105,7 +105,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "stepTitle": "Les trois questions dans l'ordre",
           "stepTheme": "Les trois questions dans l'ordre",
           "stepBadge": "Les trois questions dans l'ordre",
-          "paragraphText": "Méthode de la séance 1 : répondre aux consignes de compréhension dans l'ordre posé par le sujet.\n• Question 1 : quel est le thème du texte ?\n• Question 2 : reformulez la thèse de l'auteur.\n• Question 3 : quelle est la visée argumentative de l'auteur ?",
+          "paragraphText": "Méthode : répondre aux consignes de compréhension dans l'ordre posé par le sujet.\n• Question 1 : quel est le thème du texte ?\n• Question 2 : reformulez la thèse de l'auteur.\n• Question 3 : quelle est la visée argumentative de l'auteur ?",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p01_q4",
             "type": "mcq",
@@ -144,14 +144,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Le texte 2 sur la dépigmentation",
-          "stepTheme": "Le texte 2 sur la dépigmentation",
-          "stepBadge": "Le texte 2 sur la dépigmentation",
-          "paragraphText": "Dans le corrigé du texte 2, le thème est la dépigmentation et la thèse est que les utilisateurs des produits pour la dépigmentation exposent leur vie et doivent prendre conscience de cela.\nLa structure du texte y est aussi dégagée : paragraphes 1 et 2, la généralisation de la dépigmentation ; paragraphes 3, 4 et 5, les effets néfastes de la dépigmentation.",
+          "stepTitle": "Le texte sur la dépigmentation",
+          "stepTheme": "Le texte sur la dépigmentation",
+          "stepBadge": "Le texte sur la dépigmentation",
+          "paragraphText": "Dans le texte de Clément WINSAVI, le thème est la dépigmentation et la thèse est que les utilisateurs des produits pour la dépigmentation exposent leur vie et doivent prendre conscience de cela.\nLa structure du texte se dégage ainsi : paragraphes 1 et 2, la généralisation de la dépigmentation ; paragraphes 3, 4 et 5, les effets néfastes de la dépigmentation.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p01_q6",
             "type": "mcq",
-            "prompt": "Selon le corrigé, quelle est la visée argumentative du texte 2 ?",
+            "prompt": "Clément WINSAVI décrit les dangers des produits éclaircissants et affirme que leurs utilisateurs exposent leur vie. Quelle est la visée argumentative de son texte ?",
             "options": [
               "Convaincre les femmes et les hommes de conserver leur teint naturel",
               "Promouvoir les produits éclaircissants",
@@ -167,7 +167,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p01_q1",
           "type": "mcq",
-          "prompt": "Quel est le thème du texte 1 d'IMANI Ghana ?",
+          "prompt": "Un texte d'IMANI Ghana décrit des jeunes Africains qui risquent leur vie en traversant l'Atlantique pour gagner l'Europe. Quel est son thème ?",
           "options": [
             "La dépigmentation",
             "L'immigration clandestine",
@@ -175,12 +175,12 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "Le développement industriel de l'Europe"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé de la séance 1 donne pour thème du texte 1 l'immigration, c'est-à-dire l'immigration clandestine. La dépigmentation est le thème du texte 2."
+          "explanation": "Le texte parle des migrants qui partent sans autorisation : son thème est l'immigration clandestine. La dépigmentation est le thème d'un autre texte."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p01_q2",
           "type": "mcq",
-          "prompt": "Quelle reformulation correspond à la thèse du texte 1 ?",
+          "prompt": "IMANI Ghana défend l'idée que réduire la pauvreté en Afrique est le moyen le plus efficace de lutter contre l'immigration clandestine. Quelle reformulation correspond à cette thèse ?",
           "options": [
             "Les migrants doivent être renvoyés chez eux",
             "Les Occidentaux doivent fermer leurs frontières",
@@ -188,12 +188,12 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "L'Afrique doit importer davantage de produits industriels"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la reformulation donnée dans le corrigé : réduire la pauvreté en Afrique est le moyen le plus efficace contre l'immigration clandestine."
+          "explanation": "La thèse est le point de vue défendu : réduire la pauvreté en Afrique est le moyen le plus efficace contre l'immigration clandestine."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p01_q3",
           "type": "mcq",
-          "prompt": "Quelle est la visée argumentative de l'auteur du texte 1 ?",
+          "prompt": "IMANI Ghana s'adresse aux gouvernants africains et leur demande de créer des emplois pour que les jeunes restent au pays. Quelle est sa visée argumentative ?",
           "options": [
             "Divertir les lecteurs par un récit de voyage",
             "Interpeller les gouvernants à créer les conditions de maintien de la jeunesse par la création d'emplois",
@@ -201,7 +201,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "Encourager les jeunes à émigrer"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé précise que l'auteur interpelle les gouvernants pour le maintien de la jeunesse, grâce à la création d'emplois."
+          "explanation": "L'auteur cherche à agir sur les gouvernants : qu'ils retiennent la jeunesse en créant des emplois."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p01_q4",
@@ -232,7 +232,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p01_q6",
           "type": "mcq",
-          "prompt": "Selon le corrigé, quelle est la visée argumentative du texte 2 ?",
+          "prompt": "Clément WINSAVI décrit les dangers des produits éclaircissants et affirme que leurs utilisateurs exposent leur vie. Quelle est la visée argumentative de son texte ?",
           "options": [
             "Convaincre les femmes et les hommes de conserver leur teint naturel",
             "Promouvoir les produits éclaircissants",
@@ -249,12 +249,12 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
       "order": 2,
       "title": "Identifier la situation d'argumentation et la stratégie argumentative",
       "summary": "Repérer thème, thèse et visée, puis analyser les indices d'énonciation, les connecteurs et la structure du texte.",
-      "conceptExplanation": "La séance 2 apprend à identifier la situation d'argumentation d'un texte : son thème, la thèse de l'auteur et sa visée argumentative.\n• La stratégie argumentative : c'est l'ensemble des procédés d'écriture utilisé par l'auteur pour soutenir son point de vue ou réfuter un point de vue. Elle inclut son mode de raisonnement. Dans le texte 1, elle s'observe au niveau des indices d'énonciation, des indices de temps, des connecteurs logiques et des modalisateurs.\n• Les indices d'énonciation : les pronoms personnels (« ils » renvoie aux migrants ; « on » et « nous » sont des pronoms inclusifs traduisant tout le monde, y compris l'auteur ; « elle » renvoie à l'Afrique) et les adjectifs possessifs comme « leur ». Les indices temporels sont le passé composé, le présent de l'indicatif et le futur antérieur.\n• La structure du texte : c'est l'articulation ou l'organisation du texte ; elle permet de repérer les séquences argumentatives. Pour la dégager, on peut se laisser guider par les paragraphes, les connecteurs logiques ou les indices d'énonciation. Le texte 1 compte trois parties : l'immigration clandestine et ses conséquences, les causes de l'immigration clandestine, puis les propositions de solutions.",
+      "conceptExplanation": "On apprend ensuite à identifier la situation d'argumentation d'un texte : son thème, la thèse de l'auteur et sa visée argumentative.\n• La stratégie argumentative : c'est l'ensemble des procédés d'écriture utilisé par l'auteur pour soutenir son point de vue ou réfuter un point de vue. Elle inclut son mode de raisonnement. Dans le texte d'IMANI Ghana, elle s'observe au niveau des indices d'énonciation, des indices de temps, des connecteurs logiques et des modalisateurs.\n• Les indices d'énonciation : les pronoms personnels (« ils » renvoie aux migrants ; « on » et « nous » sont des pronoms inclusifs traduisant tout le monde, y compris l'auteur ; « elle » renvoie à l'Afrique) et les adjectifs possessifs comme « leur ». Les indices temporels sont le passé composé, le présent de l'indicatif et le futur antérieur.\n• La structure du texte : c'est l'articulation ou l'organisation du texte ; elle permet de repérer les séquences argumentatives. Pour la dégager, on peut se laisser guider par les paragraphes, les connecteurs logiques ou les indices d'énonciation. Le texte d'IMANI Ghana compte trois parties : l'immigration clandestine et ses conséquences, les causes de l'immigration clandestine, puis les propositions de solutions.",
       "keyRule": "La stratégie argumentative se repère dans les indices d'énonciation, les indices de temps, les connecteurs logiques et la structure du texte.",
       "formulas": [],
       "workedExample": {
-        "title": "Analyser la situation d'argumentation du texte 1",
-        "statement": "À partir du texte 1 sur l'immigration clandestine, identifie la situation d'argumentation puis relève des indices de la stratégie argumentative.",
+        "title": "Analyser la situation d'argumentation d'un texte",
+        "statement": "Un texte d'IMANI Ghana sur l'immigration clandestine présente le phénomène et ses conséquences, en analyse les causes (la pauvreté) puis propose des solutions (créer des emplois). Identifie sa situation d'argumentation, puis cite des indices de la stratégie argumentative à observer.",
         "methodSteps": [
           "Situation d'argumentation : thème, l'immigration clandestine ; thèse, « Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine » ; visée, convaincre les gouvernants de créer les conditions de maintien de la jeunesse par la création d'emplois.",
           "Indices d'énonciation : « ils » désigne les migrants, « on » et « nous » incluent tout le monde et l'auteur, « elle » désigne l'Afrique.",
@@ -270,7 +270,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "stepTitle": "La situation d'argumentation",
           "stepTheme": "La situation d'argumentation",
           "stepBadge": "La situation d'argumentation",
-          "paragraphText": "• Situation d'argumentation : ensemble formé par le thème du texte, la thèse de l'auteur et sa visée argumentative.\nL'identifier est la première partie du travail de la séance 2, avant l'étude de la stratégie argumentative.",
+          "paragraphText": "• Situation d'argumentation : ensemble formé par le thème du texte, la thèse de l'auteur et sa visée argumentative.\nL'identifier est la première partie du travail, avant l'étude de la stratégie argumentative.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p02_q1",
             "type": "mcq",
@@ -282,7 +282,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
               "Ses paragraphes sans les lire"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La séance 2 commence par la compréhension du texte : thème, thèse et visée argumentative."
+            "explanation": "On commence par la compréhension du texte : thème, thèse et visée argumentative."
           }
         },
         {
@@ -303,7 +303,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
               "La liste de ses exemples uniquement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la définition donnée dans les traces écrites de la séance 2."
+            "explanation": "La stratégie argumentative regroupe les procédés d'écriture qui servent à défendre ou à réfuter un point de vue."
           }
         },
         {
@@ -312,11 +312,11 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "stepTitle": "Les indices d'énonciation",
           "stepTheme": "Les indices d'énonciation",
           "stepBadge": "Les indices d'énonciation",
-          "paragraphText": "• Indices d'énonciation : marques de la présence des personnes dans le texte, pronoms personnels et adjectifs possessifs.\nDans le texte 1 : « ils » renvoie aux migrants ; « on » et « nous » sont inclusifs et traduisent tout le monde, y compris l'auteur ; « elle » renvoie à l'Afrique ; « leur » est un adjectif possessif.",
+          "paragraphText": "• Indices d'énonciation : marques de la présence des personnes dans le texte, pronoms personnels et adjectifs possessifs.\nDans le texte d'IMANI Ghana sur l'immigration : « ils » renvoie aux migrants ; « on » et « nous » sont inclusifs et traduisent tout le monde, y compris l'auteur ; « elle » renvoie à l'Afrique ; « leur » est un adjectif possessif.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p02_q3",
             "type": "mcq",
-            "prompt": "Dans le texte 1, à quoi renvoie le pronom « ils » ?",
+            "prompt": "Dans un texte sur l'immigration clandestine, l'auteur écrit à propos des jeunes Africains qui traversent l'Atlantique : « ils se lancent dans la traversée ». À qui renvoie le pronom « ils » ?",
             "options": [
               "Aux gouvernants européens",
               "Aux migrants",
@@ -324,7 +324,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
               "Aux syndicats"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les traces écrites précisent le référent : « ils » renvoie aux migrants. « Elle » renvoie à l'Afrique."
+            "explanation": "« Ils » désigne les personnes dont parle le texte : les migrants. « Elle » renvoie à l'Afrique."
           }
         },
         {
@@ -345,7 +345,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
               "Le nombre de pages"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les trois repères donnés dans les traces écrites de la séance 2."
+            "explanation": "Les paragraphes, les connecteurs logiques et les indices d'énonciation sont les trois repères pour dégager la structure d'un texte."
           }
         },
         {
@@ -354,11 +354,11 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "stepTitle": "Opposition ou addition : ne pas confondre les connecteurs",
           "stepTheme": "Opposition ou addition : ne pas confondre les connecteurs",
           "stepBadge": "Opposition ou addition : ne pas confondre les connecteurs",
-          "paragraphText": "Piège : attribuer la même valeur à tous les connecteurs logiques.\nDans le texte 1 : « mais » et « or » expriment l'opposition, une rupture d'une logique ; « aussi » et « de plus » expriment l'addition ; « parce que » la cause ; « donc » la conséquence ; « si même » évoque une évidence.",
+          "paragraphText": "Piège : attribuer la même valeur à tous les connecteurs logiques.\nPar exemple : « mais » et « or » expriment l'opposition, une rupture d'une logique ; « aussi » et « de plus » expriment l'addition ; « parce que » la cause ; « donc » la conséquence ; « si même » marque une concession.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p02_q5",
             "type": "mcq",
-            "prompt": "Dans le texte 1, quelle valeur exprime le connecteur « or » ?",
+            "prompt": "Quelle valeur exprime le connecteur « or » dans un texte argumentatif ?",
             "options": [
               "L'addition",
               "La cause",
@@ -375,11 +375,11 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "stepTitle": "Le champ lexical de l'immigration",
           "stepTheme": "Le champ lexical de l'immigration",
           "stepBadge": "Le champ lexical de l'immigration",
-          "paragraphText": "Le champ lexical propre au thème se relève dans le texte même.\nPour le texte 1 : les immigrants, gagner les Canaries, les clandestins, se lance, la traversée, barque de pêche, ce voyage, leur destination, préférer l'exode, afflux d'immigrés, vers l'Occident.",
+          "paragraphText": "Le champ lexical propre au thème se relève dans le texte même.\nDans le texte d'IMANI Ghana sur l'immigration : les immigrants, gagner les Canaries, les clandestins, se lance, la traversée, barque de pêche, ce voyage, leur destination, préférer l'exode, afflux d'immigrés, vers l'Occident.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p02_q6",
             "type": "mcq",
-            "prompt": "Lequel de ces mots appartient au champ lexical de l'immigration dans le texte 1 ?",
+            "prompt": "Lequel de ces mots appartient au champ lexical de l'immigration ?",
             "options": [
               "La traversée",
               "La dépigmentation",
@@ -387,7 +387,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
               "Les boutons incolores"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "« La traversée » figure dans le relevé du champ lexical du texte 1. Les autres mots relèvent du texte 2 sur la dépigmentation."
+            "explanation": "« La traversée » évoque le voyage des migrants ; les autres mots relèvent de la dépigmentation."
           }
         }
       ],
@@ -403,7 +403,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "Ses paragraphes sans les lire"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La séance 2 commence par la compréhension du texte : thème, thèse et visée argumentative."
+          "explanation": "On commence par la compréhension du texte : thème, thèse et visée argumentative."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p02_q2",
@@ -416,12 +416,12 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "La liste de ses exemples uniquement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la définition donnée dans les traces écrites de la séance 2."
+          "explanation": "La stratégie argumentative regroupe les procédés d'écriture qui servent à défendre ou à réfuter un point de vue."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p02_q3",
           "type": "mcq",
-          "prompt": "Dans le texte 1, à quoi renvoie le pronom « ils » ?",
+          "prompt": "Dans un texte sur l'immigration clandestine, l'auteur écrit à propos des jeunes Africains qui traversent l'Atlantique : « ils se lancent dans la traversée ». À qui renvoie le pronom « ils » ?",
           "options": [
             "Aux gouvernants européens",
             "Aux migrants",
@@ -429,7 +429,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "Aux syndicats"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les traces écrites précisent le référent : « ils » renvoie aux migrants. « Elle » renvoie à l'Afrique."
+          "explanation": "« Ils » désigne les personnes dont parle le texte : les migrants. « Elle » renvoie à l'Afrique."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p02_q4",
@@ -442,12 +442,12 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "Le nombre de pages"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les trois repères donnés dans les traces écrites de la séance 2."
+          "explanation": "Les paragraphes, les connecteurs logiques et les indices d'énonciation sont les trois repères pour dégager la structure d'un texte."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p02_q5",
           "type": "mcq",
-          "prompt": "Dans le texte 1, quelle valeur exprime le connecteur « or » ?",
+          "prompt": "Quelle valeur exprime le connecteur « or » dans un texte argumentatif ?",
           "options": [
             "L'addition",
             "La cause",
@@ -460,7 +460,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p02_q6",
           "type": "mcq",
-          "prompt": "Lequel de ces mots appartient au champ lexical de l'immigration dans le texte 1 ?",
+          "prompt": "Lequel de ces mots appartient au champ lexical de l'immigration ?",
           "options": [
             "La traversée",
             "La dépigmentation",
@@ -468,7 +468,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "Les boutons incolores"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "« La traversée » figure dans le relevé du champ lexical du texte 1. Les autres mots relèvent du texte 2 sur la dépigmentation."
+          "explanation": "« La traversée » évoque le voyage des migrants ; les autres mots relèvent de la dépigmentation."
         }
       ]
     },
@@ -477,12 +477,12 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
       "order": 3,
       "title": "Sélectionner les idées essentielles et leur enchaînement logique",
       "summary": "Supprimer l'accessoire dans chaque séquence, conserver les idées essentielles et les relier par des connecteurs.",
-      "conceptExplanation": "La sélection des idées essentielles consiste à supprimer les arguments illustratifs et à conserver les idées essentielles de chaque séquence argumentative.\n• À supprimer : les exemples illustratifs, les digressions, les commentaires, les parenthèses, les insistances et les répétitions, les citations et les expansions.\n• À conserver : les idées essentielles du texte. Pour le texte 1, la leçon en retient treize, depuis « dans les dernières années, l'océan Atlantique est devenu le cimetière de milliers d'émigrants » jusqu'à la thèse « réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine » et l'appel aux États africains à cesser d'agir comme dans les années de prospérité.\n• L'enchaînement logique : les idées essentielles retenues sont ensuite reliées par des connecteurs appropriés, par exemple « mais », « néanmoins » ou « cependant » pour l'opposition, « de plus » ou « en outre » pour l'addition, « par conséquent » pour la conclusion.",
+      "conceptExplanation": "La sélection des idées essentielles consiste à supprimer les arguments illustratifs et à conserver les idées essentielles de chaque séquence argumentative.\n• À supprimer : les exemples illustratifs, les digressions, les commentaires, les parenthèses, les insistances et les répétitions, les citations et les expansions.\n• À conserver : les idées essentielles du texte. Pour le texte d'IMANI Ghana, on en retient treize, depuis « dans les dernières années, l'océan Atlantique est devenu le cimetière de milliers d'émigrants » jusqu'à la thèse « réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine » et l'appel aux États africains à cesser d'agir comme dans les années de prospérité.\n• L'enchaînement logique : les idées essentielles retenues sont ensuite reliées par des connecteurs appropriés, par exemple « mais », « néanmoins » ou « cependant » pour l'opposition, « de plus » ou « en outre » pour l'addition, « par conséquent » pour la conclusion.",
       "keyRule": "Sélectionner, c'est supprimer exemples, digressions, commentaires, parenthèses, répétitions, citations et expansions, puis relier les idées essentielles par des connecteurs logiques.",
       "formulas": [],
       "workedExample": {
-        "title": "Sélectionner les idées essentielles du texte 2",
-        "statement": "Sélectionne les idées essentielles du texte 2 sur la dépigmentation, paragraphe par paragraphe, comme dans le corrigé de la séance 2.",
+        "title": "Sélectionner les idées essentielles d'un texte sur la dépigmentation",
+        "statement": "Un texte de Clément WINSAVI montre d'abord que la dépigmentation est devenue un phénomène de société en Afrique (paragraphes 1 et 2), puis en décrit les effets néfastes (paragraphes 3 à 5). Explique comment sélectionner ses idées essentielles, paragraphe par paragraphe.",
         "methodSteps": [
           "Paragraphe 1 : la dépigmentation artificielle est devenue un véritable phénomène de société ; en Afrique, le teint clair est considéré comme un critère de beauté et le signe d'une certaine aisance sociale ; le phénomène reste difficile à extirper du subconscient.",
           "Paragraphe 2 : telles les femmes, des hommes se dépigmentent la peau ; la dépigmentation se généralise et se pratique par les femmes en majorité, mais aussi par les hommes qui ignorent ses conséquences.",
@@ -510,7 +510,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
               "Réécrire le texte avec ses propres idées"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition donnée au début de la partie sur la sélection, dans la séance 2."
+            "explanation": "Sélectionner, c'est supprimer les arguments illustratifs et ne garder que les idées essentielles."
           }
         },
         {
@@ -519,7 +519,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "stepTitle": "Ce qu'il faut supprimer",
           "stepTheme": "Ce qu'il faut supprimer",
           "stepBadge": "Ce qu'il faut supprimer",
-          "paragraphText": "La conclusion de la séance 2 liste ce qu'il faut supprimer dans chaque séquence argumentative.\n• Les exemples illustratifs\n• Les digressions\n• Les commentaires\n• Les parenthèses\n• Les insistances et les répétitions\n• Les citations\n• Les expansions",
+          "paragraphText": "Voici ce qu'il faut supprimer dans chaque séquence argumentative.\n• Les exemples illustratifs\n• Les digressions\n• Les commentaires\n• Les parenthèses\n• Les insistances et les répétitions\n• Les citations\n• Les expansions",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p03_q2",
             "type": "mcq",
@@ -540,11 +540,11 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "stepTitle": "Ce que l'on conserve : l'idée essentielle",
           "stepTheme": "Ce que l'on conserve : l'idée essentielle",
           "stepBadge": "Ce que l'on conserve : l'idée essentielle",
-          "paragraphText": "Une idée essentielle porte le raisonnement de l'auteur, sans détail illustratif.\nExemple dans le texte 1 : « les difficultés qu'ils rencontrent dans leurs pays poussent des milliers de jeunes Africains à préférer l'exode, même clandestin ».",
+          "paragraphText": "Une idée essentielle porte le raisonnement de l'auteur, sans détail illustratif.\nExemple dans le texte d'IMANI Ghana sur l'immigration : « les difficultés qu'ils rencontrent dans leurs pays poussent des milliers de jeunes Africains à préférer l'exode, même clandestin ».",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p03_q3",
             "type": "mcq",
-            "prompt": "Laquelle de ces phrases est une idée essentielle retenue pour le texte 1 ?",
+            "prompt": "Dans un texte sur l'immigration clandestine, laquelle de ces phrases est une idée essentielle (et non un détail illustratif) ?",
             "options": [
               "Les clandestins sont entassés à 40 ou 50 sur des barques de pêche",
               "Une panne de moteur ou une trop grosse vague seront souvent mortelles",
@@ -552,7 +552,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
               "Les difficultés rencontrées dans leurs pays poussent des milliers de jeunes Africains à préférer l'exode, même clandestin"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est l'idée essentielle numéro 2 de la sélection de la leçon. Les autres phrases sont des détails illustratifs à supprimer."
+            "explanation": "Cette phrase porte le raisonnement (la cause de l'exode) ; les autres sont des détails illustratifs à supprimer."
           }
         },
         {
@@ -565,7 +565,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p03_q4",
             "type": "mcq",
-            "prompt": "Dans l'enchaînement logique de la leçon, quel connecteur introduit la thèse, dernière idée essentielle du texte 1 ?",
+            "prompt": "Dans l'enchaînement logique des idées essentielles d'un texte sur l'immigration, quel connecteur introduit la thèse, présentée comme la conclusion du raisonnement ?",
             "options": [
               "Depuis",
               "Par conséquent",
@@ -573,7 +573,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
               "Même si"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon place « par conséquent » avant l'idée essentielle qui énonce la thèse : réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine."
+            "explanation": "« Par conséquent » introduit une conclusion : il convient pour amener la thèse, « réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine »."
           }
         },
         {
@@ -600,14 +600,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Une idée essentielle du texte 2",
-          "stepTheme": "Une idée essentielle du texte 2",
-          "stepBadge": "Une idée essentielle du texte 2",
-          "paragraphText": "Dans la sélection du texte 2, le paragraphe 3 livre une seule idée essentielle.\n« La dépigmentation n'est donc pas sans conséquences diverses. Au premier rang, l'esthétique qu'elle escomptait est dégradée. »",
+          "stepTitle": "Une idée essentielle sur la dépigmentation",
+          "stepTheme": "Une idée essentielle sur la dépigmentation",
+          "stepBadge": "Une idée essentielle sur la dépigmentation",
+          "paragraphText": "Dans un texte de Clément WINSAVI sur la dépigmentation, le paragraphe 3 livre une seule idée essentielle.\n« La dépigmentation n'est donc pas sans conséquences diverses. Au premier rang, l'esthétique qu'elle escomptait est dégradée. »",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p03_q6",
             "type": "mcq",
-            "prompt": "Quelle idée essentielle la sélection retient-elle pour le paragraphe 3 du texte 2 ?",
+            "prompt": "Le paragraphe 3 d'un texte sur la dépigmentation dit : « La dépigmentation n'est donc pas sans conséquences diverses. Au premier rang, l'esthétique qu'elle escomptait est dégradée. » Quelle idée essentielle faut-il retenir ?",
             "options": [
               "La dépigmentation est un critère de beauté en Afrique",
               "Les hommes se dépigmentent par plaisir",
@@ -615,7 +615,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
               "Les femmes doivent accepter leur peau naturelle"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est l'idée retenue dans le corrigé pour le paragraphe 3. Les autres idées appartiennent aux paragraphes 1, 2 et 5."
+            "explanation": "Le paragraphe affirme que la dépigmentation a des conséquences et que la beauté recherchée se dégrade : c'est l'idée essentielle."
           }
         }
       ],
@@ -631,7 +631,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "Réécrire le texte avec ses propres idées"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition donnée au début de la partie sur la sélection, dans la séance 2."
+          "explanation": "Sélectionner, c'est supprimer les arguments illustratifs et ne garder que les idées essentielles."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p03_q2",
@@ -649,7 +649,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p03_q3",
           "type": "mcq",
-          "prompt": "Laquelle de ces phrases est une idée essentielle retenue pour le texte 1 ?",
+          "prompt": "Dans un texte sur l'immigration clandestine, laquelle de ces phrases est une idée essentielle (et non un détail illustratif) ?",
           "options": [
             "Les clandestins sont entassés à 40 ou 50 sur des barques de pêche",
             "Une panne de moteur ou une trop grosse vague seront souvent mortelles",
@@ -657,12 +657,12 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "Les difficultés rencontrées dans leurs pays poussent des milliers de jeunes Africains à préférer l'exode, même clandestin"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est l'idée essentielle numéro 2 de la sélection de la leçon. Les autres phrases sont des détails illustratifs à supprimer."
+          "explanation": "Cette phrase porte le raisonnement (la cause de l'exode) ; les autres sont des détails illustratifs à supprimer."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p03_q4",
           "type": "mcq",
-          "prompt": "Dans l'enchaînement logique de la leçon, quel connecteur introduit la thèse, dernière idée essentielle du texte 1 ?",
+          "prompt": "Dans l'enchaînement logique des idées essentielles d'un texte sur l'immigration, quel connecteur introduit la thèse, présentée comme la conclusion du raisonnement ?",
           "options": [
             "Depuis",
             "Par conséquent",
@@ -670,7 +670,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "Même si"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon place « par conséquent » avant l'idée essentielle qui énonce la thèse : réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine."
+          "explanation": "« Par conséquent » introduit une conclusion : il convient pour amener la thèse, « réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine »."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p03_q5",
@@ -688,7 +688,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p03_q6",
           "type": "mcq",
-          "prompt": "Quelle idée essentielle la sélection retient-elle pour le paragraphe 3 du texte 2 ?",
+          "prompt": "Le paragraphe 3 d'un texte sur la dépigmentation dit : « La dépigmentation n'est donc pas sans conséquences diverses. Au premier rang, l'esthétique qu'elle escomptait est dégradée. » Quelle idée essentielle faut-il retenir ?",
           "options": [
             "La dépigmentation est un critère de beauté en Afrique",
             "Les hommes se dépigmentent par plaisir",
@@ -696,7 +696,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "Les femmes doivent accepter leur peau naturelle"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est l'idée retenue dans le corrigé pour le paragraphe 3. Les autres idées appartiennent aux paragraphes 1, 2 et 5."
+          "explanation": "Le paragraphe affirme que la dépigmentation a des conséquences et que la beauté recherchée se dégrade : c'est l'idée essentielle."
         }
       ]
     },
@@ -705,11 +705,11 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
       "order": 4,
       "title": "Reformuler les idées essentielles",
       "summary": "Reprendre les idées essentielles dans une expression personnelle, sans en altérer le sens.",
-      "conceptExplanation": "La séance 3 définit la reformulation : reformuler les idées essentielles d'un texte, revient à les reprendre dans une expression personnelle sans en altérer le sens.\n• On peut utiliser des mots synonymes.\n• On peut utiliser des mots englobants ou génériques pour les énumérations.\n• On peut transformer des phrases complexes en phrases simples.\n• On peut transformer des phrases interrogatives directes en phrases interrogatives indirectes.\nAinsi, les deux premières idées essentielles du texte 1 deviennent : « depuis quelque temps, de nombreux Africains conscients des risques et au péril de leur vie préfèrent émigrer en Europe pour fuir les problèmes rencontrés chez eux ». Et pour le texte 2, le paragraphe 1 devient : « En Afrique, la dépigmentation est un symbole de beauté et de réussite sociale » et « le phénomène est ancré dans la conscience collective féminine ».",
+      "conceptExplanation": "Reformuler les idées essentielles d'un texte revient à les reprendre dans une expression personnelle sans en altérer le sens.\n• On peut utiliser des mots synonymes.\n• On peut utiliser des mots englobants ou génériques pour les énumérations.\n• On peut transformer des phrases complexes en phrases simples.\n• On peut transformer des phrases interrogatives directes en phrases interrogatives indirectes.\nAinsi, les deux premières idées essentielles du texte d'IMANI Ghana deviennent : « depuis quelque temps, de nombreux Africains conscients des risques et au péril de leur vie préfèrent émigrer en Europe pour fuir les problèmes rencontrés chez eux ». Et pour le texte de Clément WINSAVI, le paragraphe 1 devient : « En Afrique, la dépigmentation est un symbole de beauté et de réussite sociale » et « le phénomène est ancré dans la conscience collective féminine ».",
       "keyRule": "Reformuler, c'est dire la même chose avec ses propres mots : synonymes, mots englobants, phrases simplifiées, sans jamais altérer le sens.",
       "formulas": [],
       "workedExample": {
-        "title": "Reformuler les deux premières idées essentielles du texte 1",
+        "title": "Reformuler deux idées essentielles",
         "statement": "Les idées sélectionnées disent que l'océan Atlantique est devenu le cimetière de milliers d'émigrants et que les difficultés rencontrées dans leurs pays poussent des milliers de jeunes Africains à préférer l'exode, même clandestin. Reformule-les.",
         "methodSteps": [
           "On garde le sens des deux idées : des Africains émigrent au péril de leur vie pour fuir leurs difficultés.",
@@ -726,7 +726,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "stepTitle": "Reformuler une idée essentielle",
           "stepTheme": "Reformuler une idée essentielle",
           "stepBadge": "Reformuler une idée essentielle",
-          "paragraphText": "• Reformuler : reprendre une idée essentielle dans une expression personnelle sans en altérer le sens.\nC'est le travail de la séance 3, entre la sélection des idées et la rédaction du résumé.",
+          "paragraphText": "• Reformuler : reprendre une idée essentielle dans une expression personnelle sans en altérer le sens.\nC'est l'étape qui se situe entre la sélection des idées et la rédaction du résumé.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p04_q1",
             "type": "mcq",
@@ -738,7 +738,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
               "La raccourcir en supprimant son sens"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition exacte donnée au début de la séance 3."
+            "explanation": "Reformuler, c'est reprendre l'idée avec ses propres mots, sans en changer le sens."
           }
         },
         {
@@ -747,7 +747,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "stepTitle": "Utiliser des mots synonymes",
           "stepTheme": "Utiliser des mots synonymes",
           "stepBadge": "Utiliser des mots synonymes",
-          "paragraphText": "Premier procédé de la séance 3 : remplacer les mots du texte par des mots synonymes.\nExemple de la leçon : « préférer l'exode » devient « préfèrent émigrer en Europe », et les difficultés du pays deviennent « les problèmes rencontrés chez eux ».",
+          "paragraphText": "Premier procédé : remplacer les mots du texte par des mots synonymes.\nExemple : « préférer l'exode » devient « préfèrent émigrer en Europe », et les difficultés du pays deviennent « les problèmes rencontrés chez eux ».",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p04_q2",
             "type": "mcq",
@@ -768,7 +768,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "stepTitle": "Utiliser des mots englobants",
           "stepTheme": "Utiliser des mots englobants",
           "stepBadge": "Utiliser des mots englobants",
-          "paragraphText": "Deuxième procédé : utiliser des mots englobants ou génériques pour les énumérations.\nAu lieu d'énumérer longuement, la reformulation regroupe : les droits humains, la démocratie, le syndicalisme et la protection de l'environnement deviennent, dans le résumé de la leçon, la création d'un climat favorable sur les plans politique, social et économique.",
+          "paragraphText": "Deuxième procédé : utiliser des mots englobants ou génériques pour les énumérations.\nAu lieu d'énumérer longuement, la reformulation regroupe : les droits humains, la démocratie, le syndicalisme et la protection de l'environnement deviennent la création d'un climat favorable sur les plans politique, social et économique.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p04_q3",
             "type": "mcq",
@@ -776,11 +776,11 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "options": [
               "À citer le texte exactement",
               "À remplacer les énumérations par un terme qui les regroupe",
-              "À allonger le résumé",
+              "À allonger le texte",
               "À changer le sens des idées"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La séance 3 les présente comme le moyen de reprendre les énumérations sous un terme générique qui les englobe."
+            "explanation": "Un mot englobant remplace toute une énumération par un terme générique qui la résume."
           }
         },
         {
@@ -789,11 +789,11 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "stepTitle": "Transformer les phrases",
           "stepTheme": "Transformer les phrases",
           "stepBadge": "Transformer les phrases",
-          "paragraphText": "La séance 3 autorise deux transformations de phrases.\n• Transformer des phrases complexes en phrases simples.\n• Transformer des phrases interrogatives directes en phrases interrogatives indirectes.\nAinsi, la question du texte « si même le risque de mort ne dissuade pas les clandestins, comment agir ? » devient, une fois reformulée, l'idée qu'il faut envisager des solutions au phénomène de l'immigration clandestine.",
+          "paragraphText": "Deux transformations de phrases sont possibles.\n• Transformer des phrases complexes en phrases simples.\n• Transformer des phrases interrogatives directes en phrases interrogatives indirectes.\nAinsi, la question « si même le risque de mort ne dissuade pas les clandestins, comment agir ? » devient, une fois reformulée, l'idée qu'il faut envisager des solutions au phénomène de l'immigration clandestine.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p04_q4",
             "type": "mcq",
-            "prompt": "Quelle transformation la séance 3 propose-t-elle pour les phrases interrogatives directes ?",
+            "prompt": "Quelle transformation peut-on appliquer aux phrases interrogatives directes quand on reformule ?",
             "options": [
               "Les supprimer",
               "Les garder telles quelles entre guillemets",
@@ -801,7 +801,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
               "Les mettre en style télégraphique"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est l'une des deux transformations de phrases indiquées dans la séance 3, avec le passage des phrases complexes aux phrases simples."
+            "explanation": "On transforme les interrogatives directes en interrogatives indirectes ; on peut aussi simplifier les phrases complexes."
           }
         },
         {
@@ -828,14 +828,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Reformuler le paragraphe 1 du texte 2",
-          "stepTheme": "Reformuler le paragraphe 1 du texte 2",
-          "stepBadge": "Reformuler le paragraphe 1 du texte 2",
-          "paragraphText": "Le corrigé de la séance 3 reformule le paragraphe 1 du texte 2 en deux phrases.\n« En Afrique, la dépigmentation est un symbole de beauté et de réussite sociale. »\n« Le phénomène est ancré dans la conscience collective féminine. »",
+          "stepTitle": "Reformuler un paragraphe sur la dépigmentation",
+          "stepTheme": "Reformuler un paragraphe sur la dépigmentation",
+          "stepBadge": "Reformuler un paragraphe sur la dépigmentation",
+          "paragraphText": "Exemple : le paragraphe 1 d'un texte de Clément WINSAVI sur la dépigmentation se reformule en deux phrases.\n« En Afrique, la dépigmentation est un symbole de beauté et de réussite sociale. »\n« Le phénomène est ancré dans la conscience collective féminine. »",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p04_q6",
             "type": "mcq",
-            "prompt": "Quelle phrase est la reformulation du paragraphe 1 du texte 2 dans le corrigé ?",
+            "prompt": "Un paragraphe affirme qu'en Afrique, le teint clair est considéré comme un critère de beauté et le signe d'une certaine aisance sociale. Quelle phrase en est une bonne reformulation ?",
             "options": [
               "Le teint clair est considéré comme un critère de beauté et le signe d'une certaine aisance sociale",
               "En Afrique, la dépigmentation est un symbole de beauté et de réussite sociale",
@@ -843,7 +843,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
               "Des femmes analphabètes à celles lettrées, toutes semblent ne pas pouvoir résister"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la reformulation du corrigé : « symbole de beauté et de réussite sociale » reprend, en expression personnelle, le critère de beauté et l'aisance sociale du texte."
+            "explanation": "« Symbole de beauté et de réussite sociale » reprend, avec d'autres mots, le critère de beauté et l'aisance sociale ; la première proposition recopie le texte."
           }
         }
       ],
@@ -859,7 +859,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "La raccourcir en supprimant son sens"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition exacte donnée au début de la séance 3."
+          "explanation": "Reformuler, c'est reprendre l'idée avec ses propres mots, sans en changer le sens."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p04_q2",
@@ -881,16 +881,16 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "options": [
             "À citer le texte exactement",
             "À remplacer les énumérations par un terme qui les regroupe",
-            "À allonger le résumé",
+            "À allonger le texte",
             "À changer le sens des idées"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La séance 3 les présente comme le moyen de reprendre les énumérations sous un terme générique qui les englobe."
+          "explanation": "Un mot englobant remplace toute une énumération par un terme générique qui la résume."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p04_q4",
           "type": "mcq",
-          "prompt": "Quelle transformation la séance 3 propose-t-elle pour les phrases interrogatives directes ?",
+          "prompt": "Quelle transformation peut-on appliquer aux phrases interrogatives directes quand on reformule ?",
           "options": [
             "Les supprimer",
             "Les garder telles quelles entre guillemets",
@@ -898,7 +898,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "Les mettre en style télégraphique"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est l'une des deux transformations de phrases indiquées dans la séance 3, avec le passage des phrases complexes aux phrases simples."
+          "explanation": "On transforme les interrogatives directes en interrogatives indirectes ; on peut aussi simplifier les phrases complexes."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p04_q5",
@@ -916,7 +916,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p04_q6",
           "type": "mcq",
-          "prompt": "Quelle phrase est la reformulation du paragraphe 1 du texte 2 dans le corrigé ?",
+          "prompt": "Un paragraphe affirme qu'en Afrique, le teint clair est considéré comme un critère de beauté et le signe d'une certaine aisance sociale. Quelle phrase en est une bonne reformulation ?",
           "options": [
             "Le teint clair est considéré comme un critère de beauté et le signe d'une certaine aisance sociale",
             "En Afrique, la dépigmentation est un symbole de beauté et de réussite sociale",
@@ -924,7 +924,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "Des femmes analphabètes à celles lettrées, toutes semblent ne pas pouvoir résister"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la reformulation du corrigé : « symbole de beauté et de réussite sociale » reprend, en expression personnelle, le critère de beauté et l'aisance sociale du texte."
+          "explanation": "« Symbole de beauté et de réussite sociale » reprend, avec d'autres mots, le critère de beauté et l'aisance sociale ; la première proposition recopie le texte."
         }
       ]
     },
@@ -933,32 +933,32 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
       "order": 5,
       "title": "Rédiger le résumé au quart de sa longueur",
       "summary": "Calculer le nombre de mots attendu, appliquer la marge de tolérance et respecter les contraintes de l'exercice.",
-      "conceptExplanation": "La séance 4 est consacrée à la rédaction du résumé. Avant de rédiger, il faut calculer le nombre de mots qu'il doit comporter.\n• Le texte 1 fait 801 mots. La réduction au quart revient à 200 mots.\n• La marge de tolérance est de plus ou moins 10 pour cent, soit 20 mots en moins ou en plus : le résumé doit être compris entre 180 et 220 mots. Le résumé rédigé collectivement dans la leçon compte 194 mots.\n• Les contraintes de l'exercice : respecter l'ordre des idées du texte ; rédiger dans une expression personnelle ; éviter le style télégraphique ; respecter le système énonciatif, c'est-à-dire utiliser les indices de personne du texte et respecter le système verbal ; se conformer à la consigne du nombre de mots à respecter ; présenter sa production en un bloc, c'est-à-dire sans faire des paragraphes.",
+      "conceptExplanation": "Vient enfin la rédaction. Avant de rédiger, il faut calculer le nombre de mots que le texte final doit comporter.\n• Par exemple, un texte de 801 mots se réduit au quart en 200 mots.\n• La marge de tolérance est de plus ou moins 10 pour cent, soit 20 mots en moins ou en plus : la production doit être comprise entre 180 et 220 mots. Un modèle rédigé en classe compte 194 mots.\n• Les contraintes de l'exercice : respecter l'ordre des idées du texte ; rédiger dans une expression personnelle ; éviter le style télégraphique ; respecter le système énonciatif, c'est-à-dire utiliser les indices de personne du texte et respecter le système verbal ; se conformer à la consigne du nombre de mots à respecter ; présenter sa production en un bloc, c'est-à-dire sans faire des paragraphes.",
       "keyRule": "Avant d'écrire : calculer le quart du texte, appliquer la marge de plus ou moins 10 pour cent, puis rédiger en un seul bloc, dans l'ordre des idées et en expression personnelle.",
       "formulas": [],
       "workedExample": {
-        "title": "Rédiger le résumé du texte 1 (rédaction collective de la séance 4)",
-        "statement": "Le texte 1 compte 801 mots. Calcule la longueur du résumé attendu, puis indique comment la leçon le rédige.",
+        "title": "Rédiger le résumé d'un texte de 801 mots",
+        "statement": "Un texte argumentatif compte 801 mots. Calcule la longueur attendue pour sa réduction au quart, puis indique les règles de rédaction à respecter.",
         "methodSteps": [
           "Calcul : le quart de 801 mots donne 200 mots.",
           "Marge de tolérance de plus ou moins 10 pour cent : 20 mots en moins ou en plus, donc un résumé compris entre 180 et 220 mots.",
           "Rédaction : les idées essentielles reformulées sont enchaînées dans l'ordre du texte, reliées par des connecteurs comme « toutefois » et « par conséquent », en expression personnelle.",
           "Présentation : le résumé est écrit en un seul bloc, sans paragraphes ; il compte 194 mots, donc dans la fourchette autorisée."
         ],
-        "conclusion": "Le résumé de la leçon fait 194 mots : il respecte la longueur, l'ordre des idées et la présentation en un bloc."
+        "conclusion": "Le quart de 801 mots fait environ 200 mots, avec une marge de 180 à 220 mots. On rédige dans l'ordre des idées, en expression personnelle, sans style télégraphique et en un seul bloc."
       },
       "structuredSteps": [
         {
           "stepNumber": 1,
           "stepKind": "methode",
-          "stepTitle": "Calculer le nombre de mots du résumé",
-          "stepTheme": "Calculer le nombre de mots du résumé",
-          "stepBadge": "Calculer le nombre de mots du résumé",
-          "paragraphText": "Première opération de la séance 4 : avant de rédiger, calculer le nombre de mots que le résumé doit comporter.\nLe texte 1 fait 801 mots ; sa réduction au quart revient à 200 mots.",
+          "stepTitle": "Calculer le nombre de mots attendu",
+          "stepTheme": "Calculer le nombre de mots attendu",
+          "stepBadge": "Calculer le nombre de mots attendu",
+          "paragraphText": "Première opération : avant de rédiger, calculer le nombre de mots que la production doit comporter.\nPour un texte de 801 mots, la réduction au quart revient à 200 mots.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05_q1",
             "type": "mcq",
-            "prompt": "Le texte 1 compte 801 mots. Combien de mots son résumé au quart doit-il comporter ?",
+            "prompt": "Un texte argumentatif compte 801 mots. Combien de mots sa réduction au quart doit-elle comporter ?",
             "options": [
               "100 mots",
               "200 mots",
@@ -966,7 +966,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
               "801 mots"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon calcule le quart de 801 mots et obtient 200 mots pour le résumé."
+            "explanation": "801 divisé par 4 ≈ 200 mots."
           }
         },
         {
@@ -975,11 +975,11 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "stepTitle": "La marge de tolérance",
           "stepTheme": "La marge de tolérance",
           "stepBadge": "La marge de tolérance",
-          "paragraphText": "La marge de tolérance est de plus ou moins 10 pour cent.\nPour un résumé de 200 mots, cela fait 20 mots en moins ou en plus : le résumé doit être compris entre 180 et 220 mots.",
+          "paragraphText": "La marge de tolérance est de plus ou moins 10 pour cent.\nPour une production de 200 mots, cela fait 20 mots en moins ou en plus : elle doit être comprise entre 180 et 220 mots.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05_q2",
             "type": "mcq",
-            "prompt": "Avec la marge de tolérance, entre quels nombres de mots le résumé du texte 1 doit-il être compris ?",
+            "prompt": "La réduction au quart d'un texte doit compter 200 mots, avec une marge de tolérance de plus ou moins 10 pour cent. Entre quels nombres de mots doit-elle être comprise ?",
             "options": [
               "Entre 200 et 220 mots",
               "Entre 100 et 200 mots",
@@ -1008,7 +1008,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
               "Supprimer tous les pronoms"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la formulation exacte de la contrainte donnée dans la séance 4."
+            "explanation": "Respecter le système énonciatif, c'est garder les indices de personne du texte et son système de temps."
           }
         },
         {
@@ -1017,7 +1017,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "stepTitle": "Le style télégraphique est à éviter",
           "stepTheme": "Le style télégraphique est à éviter",
           "stepBadge": "Le style télégraphique est à éviter",
-          "paragraphText": "Parmi les contraintes de l'exercice, la leçon demande d'éviter le style télégraphique.\nLe résumé se rédige en phrases complètes et liées, dans une expression personnelle, et non en notes abrégées.",
+          "paragraphText": "Parmi les contraintes de l'exercice, il faut éviter le style télégraphique.\nOn rédige en phrases complètes et liées, dans une expression personnelle, et non en notes abrégées.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05_q4",
             "type": "mcq",
@@ -1029,16 +1029,16 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
               "L'expression personnelle"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "« Éviter le style télégraphique » figure dans la liste des contraintes de l'exercice de la séance 4."
+            "explanation": "On écrit des phrases complètes et liées : le style télégraphique (notes abrégées) est à éviter."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "methode",
-          "stepTitle": "Présenter le résumé en un bloc",
-          "stepTheme": "Présenter le résumé en un bloc",
-          "stepBadge": "Présenter le résumé en un bloc",
-          "paragraphText": "Dernière contrainte de présentation : présenter sa production en un bloc, c'est-à-dire sans faire des paragraphes.\nLe résumé de la leçon illustre cette règle : un seul bloc de texte, du début à la fin.",
+          "stepTitle": "Présenter sa production en un bloc",
+          "stepTheme": "Présenter sa production en un bloc",
+          "stepBadge": "Présenter sa production en un bloc",
+          "paragraphText": "Dernière contrainte de présentation : présenter sa production en un bloc, c'est-à-dire sans faire des paragraphes.\nUn seul bloc de texte, du début à la fin.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05_q5",
             "type": "mcq",
@@ -1050,20 +1050,20 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
               "En tableau de deux colonnes"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La contrainte est explicite dans la séance 4 : présenter sa production en un bloc, sans paragraphes."
+            "explanation": "La consigne est explicite : la production se présente en un seul bloc, sans paragraphes."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Le résumé modèle compte 194 mots",
-          "stepTheme": "Le résumé modèle compte 194 mots",
-          "stepBadge": "Le résumé modèle compte 194 mots",
-          "paragraphText": "Le résumé rédigé collectivement dans la leçon commence ainsi : « Depuis plusieurs années, de nombreux jeunes africains conscients des risques et au péril de leur vie, préfèrent émigrer en Europe pour fuir les problèmes rencontrés chez eux ».\nIl compte 194 mots : il est donc conforme à la fourchette de 180 à 220 mots.",
+          "stepTitle": "Un modèle de 194 mots",
+          "stepTheme": "Un modèle de 194 mots",
+          "stepBadge": "Un modèle de 194 mots",
+          "paragraphText": "Un modèle rédigé en classe pour un texte de 801 mots sur l'immigration commence ainsi : « Depuis plusieurs années, de nombreux jeunes africains conscients des risques et au péril de leur vie, préfèrent émigrer en Europe pour fuir les problèmes rencontrés chez eux ».\nIl compte 194 mots : il est donc conforme à la fourchette de 180 à 220 mots.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05_q6",
             "type": "mcq",
-            "prompt": "Le résumé modèle de la leçon compte 194 mots. Est-il conforme à la consigne ?",
+            "prompt": "La réduction au quart d'un texte de 801 mots doit compter entre 180 et 220 mots. Une production de 194 mots est-elle conforme à la consigne ?",
             "options": [
               "Non, car il dépasse 220 mots",
               "Non, car il est en dessous de 180 mots",
@@ -1071,7 +1071,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
               "Oui, car tout nombre de mots est accepté"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "194 se situe entre 180 et 220 : le résumé modèle respecte la longueur au quart avec sa marge de tolérance."
+            "explanation": "194 se situe entre 180 et 220 : la longueur respecte le quart avec sa marge de tolérance."
           }
         }
       ],
@@ -1079,7 +1079,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05_q1",
           "type": "mcq",
-          "prompt": "Le texte 1 compte 801 mots. Combien de mots son résumé au quart doit-il comporter ?",
+          "prompt": "Un texte argumentatif compte 801 mots. Combien de mots sa réduction au quart doit-elle comporter ?",
           "options": [
             "100 mots",
             "200 mots",
@@ -1087,12 +1087,12 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "801 mots"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon calcule le quart de 801 mots et obtient 200 mots pour le résumé."
+          "explanation": "801 divisé par 4 ≈ 200 mots."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05_q2",
           "type": "mcq",
-          "prompt": "Avec la marge de tolérance, entre quels nombres de mots le résumé du texte 1 doit-il être compris ?",
+          "prompt": "La réduction au quart d'un texte doit compter 200 mots, avec une marge de tolérance de plus ou moins 10 pour cent. Entre quels nombres de mots doit-elle être comprise ?",
           "options": [
             "Entre 200 et 220 mots",
             "Entre 100 et 200 mots",
@@ -1113,7 +1113,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "Supprimer tous les pronoms"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la formulation exacte de la contrainte donnée dans la séance 4."
+          "explanation": "Respecter le système énonciatif, c'est garder les indices de personne du texte et son système de temps."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05_q4",
@@ -1126,7 +1126,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "L'expression personnelle"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "« Éviter le style télégraphique » figure dans la liste des contraintes de l'exercice de la séance 4."
+          "explanation": "On écrit des phrases complètes et liées : le style télégraphique (notes abrégées) est à éviter."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05_q5",
@@ -1139,12 +1139,12 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "En tableau de deux colonnes"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La contrainte est explicite dans la séance 4 : présenter sa production en un bloc, sans paragraphes."
+          "explanation": "La consigne est explicite : la production se présente en un seul bloc, sans paragraphes."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05_q6",
           "type": "mcq",
-          "prompt": "Le résumé modèle de la leçon compte 194 mots. Est-il conforme à la consigne ?",
+          "prompt": "La réduction au quart d'un texte de 801 mots doit compter entre 180 et 220 mots. Une production de 194 mots est-elle conforme à la consigne ?",
           "options": [
             "Non, car il dépasse 220 mots",
             "Non, car il est en dessous de 180 mots",
@@ -1152,7 +1152,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "Oui, car tout nombre de mots est accepté"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "194 se situe entre 180 et 220 : le résumé modèle respecte la longueur au quart avec sa marge de tolérance."
+          "explanation": "194 se situe entre 180 et 220 : la longueur respecte le quart avec sa marge de tolérance."
         }
       ]
     }

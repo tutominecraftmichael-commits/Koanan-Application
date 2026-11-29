@@ -20,18 +20,18 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
       "order": 1,
       "title": "Le phénomène de diffraction",
       "summary": "Un faisceau qui traverse un orifice étroit s'étale : c'est la diffraction, manifestation caractéristique des ondes, sensible quand l'ouverture est de l'ordre de λ.",
-      "conceptExplanation": "En considérant le modèle du rayon lumineux, on pourrait penser « extraire » un rayon en dirigeant un faisceau sur un orifice très étroit ; mais le faisceau s'étale à la traversée de l'orifice.\nC'est une manifestation du phénomène de diffraction, caractéristique des ondes.\nCe phénomène se manifeste lorsque les dimensions d'une ouverture ou d'un obstacle sont inférieures ou de l'ordre de grandeur de la longueur d'onde.\nLa documentation ajoute deux remarques : plus l'ouverture est petite, plus le phénomène de diffraction est marqué ; et la diffraction met en défaut le principe de propagation rectiligne de la lumière dans un milieu homogène.",
+      "conceptExplanation": "En considérant le modèle du rayon lumineux, on pourrait penser « extraire » un rayon en dirigeant un faisceau sur un orifice très étroit ; mais le faisceau s'étale à la traversée de l'orifice.\nC'est une manifestation du phénomène de diffraction, caractéristique des ondes.\nCe phénomène se manifeste lorsque les dimensions d'une ouverture ou d'un obstacle sont inférieures ou de l'ordre de grandeur de la longueur d'onde.\nDeux remarques : plus l'ouverture est petite, plus le phénomène de diffraction est marqué ; et la diffraction met en défaut le principe de propagation rectiligne de la lumière dans un milieu homogène.",
       "keyRule": "Diffraction ⇔ ouverture ou obstacle de dimension ≲ λ ; elle signe le caractère ondulatoire.",
       "formulas": [],
       "workedExample": {
-        "title": "La phrase à compléter de l'exercice 2",
-        "statement": "Complète : « Le phénomène observé sur l'écran s'appelle ………. ; son importance est liée au rapport de la largeur a de la fente sur la …………… ».",
+        "title": "Compléter une phrase sur la diffraction",
+        "statement": "Une fente de largeur a est éclairée par un laser ; sur l'écran, la tache lumineuse est élargie. Complète : « Le phénomène observé sur l'écran s'appelle ………. ; son importance est liée au rapport de la largeur a de la fente sur la …………… ».",
         "methodSteps": [
           "L'étalement du faisceau laser après la fente est le phénomène étudié dans toute la leçon.",
           "Il est d'autant plus important que la fente est étroite devant la longueur d'onde.",
           "La solution complète : la diffraction ; la longueur d'onde."
         ],
-        "conclusion": "C'est la réponse à la question 1 de l'exercice 2."
+        "conclusion": "« Le phénomène observé sur l'écran s'appelle la diffraction ; son importance est liée au rapport de la largeur a de la fente sur la longueur d'onde λ »."
       },
       "structuredSteps": [
         {
@@ -52,7 +52,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "La dispersion par un prisme"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le phénomène décrit en ouverture du résumé et de la documentation."
+            "explanation": "L'étalement d'un faisceau à la traversée d'un orifice étroit est la diffraction."
           }
         },
         {
@@ -73,7 +73,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "Indépendantes de la longueur d'onde"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la condition énoncée dans le résumé de la leçon."
+            "explanation": "La diffraction n'est notable que si l'ouverture (ou l'obstacle) a une taille inférieure ou de l'ordre de la longueur d'onde."
           }
         },
         {
@@ -94,7 +94,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "L'existence de l'éther"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé dit que la diffraction est « caractéristique des ondes »."
+            "explanation": "Seules les ondes se diffractent : la diffraction de la lumière prouve son caractère ondulatoire."
           }
         },
         {
@@ -103,7 +103,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "stepTitle": "Plus l'ouverture est petite, plus c'est marqué",
           "stepTheme": "Plus l'ouverture est petite, plus c'est marqué",
           "stepBadge": "Plus l'ouverture est petite, plus c'est marqué",
-          "paragraphText": "La première remarque de la documentation relie l'ampleur de l'étalement à la taille de l'ouverture.\nL'expérience 3 de la situation d'évaluation le confirme : avec une fente plus étroite (a₃ < a₁), la tache centrale s'élargit (L₃ > L₁).",
+          "paragraphText": "Plus l'ouverture est petite, plus l'étalement est grand.\nExpérience : avec une fente plus étroite (a₃ < a₁), la tache centrale s'élargit (L₃ > L₁).",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p01_q4",
             "type": "mcq",
@@ -115,7 +115,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "S'élargit : le phénomène est plus marqué"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la remarque de la documentation, vérifiée par l'expérience 3 de la situation (a₃ < a₁ ⇒ L₃ > L₁)."
+            "explanation": "Plus la fente est étroite, plus la diffraction est marquée : la tache centrale s'élargit (L = 2λD/a augmente quand a diminue)."
           }
         },
         {
@@ -124,7 +124,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "stepTitle": "La propagation rectiligne mise en défaut",
           "stepTheme": "La propagation rectiligne mise en défaut",
           "stepBadge": "La propagation rectiligne mise en défaut",
-          "paragraphText": "Si la lumière suivait strictement des rayons droits, l'écran ne recevrait que l'image géométrique de l'ouverture.\nL'étalement observé contredit cette prédiction : c'est la seconde remarque de la documentation.",
+          "paragraphText": "Si la lumière suivait strictement des rayons droits, l'écran ne recevrait que l'image géométrique de l'ouverture.\nL'étalement observé contredit cette prédiction : la diffraction met en défaut la propagation rectiligne.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p01_q5",
             "type": "mcq",
@@ -136,7 +136,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "Le principe d'inertie"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la remarque de la documentation sur la diffraction."
+            "explanation": "La lumière diffractée ne va plus tout droit : le principe de propagation rectiligne est mis en défaut."
           }
         },
         {
@@ -145,7 +145,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "stepTitle": "Fente ou trou : pas la même figure",
           "stepTheme": "Fente ou trou : pas la même figure",
           "stepBadge": "Fente ou trou : pas la même figure",
-          "paragraphText": "Piège : la figure de diffraction dépend de la forme de l'ouverture — une fente donne des franges parallèles, un trou circulaire donne des anneaux.\nLe résumé présente les deux cas : diffraction par un trou et diffraction par une fente.",
+          "paragraphText": "Piège : la figure de diffraction dépend de la forme de l'ouverture — une fente donne des franges parallèles, un trou circulaire donne des anneaux.\nOn distingue donc la diffraction par un trou et la diffraction par une fente.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p01_q6",
             "type": "mcq",
@@ -157,7 +157,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "De la température"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé distingue la diffraction par un trou et celle par une fente, avec des figures différentes."
+            "explanation": "Une fente donne des taches alignées, un trou circulaire des anneaux : la figure dépend de la forme et de la taille de l'ouverture."
           }
         }
       ],
@@ -173,7 +173,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "La dispersion par un prisme"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le phénomène décrit en ouverture du résumé et de la documentation."
+          "explanation": "L'étalement d'un faisceau à la traversée d'un orifice étroit est la diffraction."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p01_q2",
@@ -186,7 +186,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "Indépendantes de la longueur d'onde"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la condition énoncée dans le résumé de la leçon."
+          "explanation": "La diffraction n'est notable que si l'ouverture (ou l'obstacle) a une taille inférieure ou de l'ordre de la longueur d'onde."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p01_q3",
@@ -199,7 +199,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "L'existence de l'éther"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé dit que la diffraction est « caractéristique des ondes »."
+          "explanation": "Seules les ondes se diffractent : la diffraction de la lumière prouve son caractère ondulatoire."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p01_q4",
@@ -212,7 +212,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "S'élargit : le phénomène est plus marqué"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la remarque de la documentation, vérifiée par l'expérience 3 de la situation (a₃ < a₁ ⇒ L₃ > L₁)."
+          "explanation": "Plus la fente est étroite, plus la diffraction est marquée : la tache centrale s'élargit (L = 2λD/a augmente quand a diminue)."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p01_q5",
@@ -225,7 +225,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "Le principe d'inertie"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la remarque de la documentation sur la diffraction."
+          "explanation": "La lumière diffractée ne va plus tout droit : le principe de propagation rectiligne est mis en défaut."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p01_q6",
@@ -238,7 +238,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "De la température"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé distingue la diffraction par un trou et celle par une fente, avec des figures différentes."
+          "explanation": "Une fente donne des taches alignées, un trou circulaire des anneaux : la figure dépend de la forme et de la taille de l'ouverture."
         }
       ]
     },
@@ -247,7 +247,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
       "order": 2,
       "title": "Diffraction par une fente : θ = λ/a et tache centrale L = 2λD/a",
       "summary": "L'écart angulaire θ vaut λ/a ; la tache centrale, large de L = 2λD/a, permet de mesurer une longueur d'onde ou une largeur de fente.",
-      "conceptExplanation": "L'écart angulaire θc est l'angle sous lequel on voit la moitié de la tache centrale de diffraction ; son expression est θc = λ/a.\nPar l'approximation des petits angles (tan θc ≈ θc), la demi-largeur de la tache vaut L/2 = D·θc, d'où la largeur de la tache centrale L = 2λD/a.\nLe TP du résumé (fente de 0,10 mm, laser de 632,8 nm, écran à 2,0 m) donne ainsi une tache centrale de 2,5 cm.\nLa relation sert aussi à mesurer : dans la deuxième situation, la tache de 12,6 mm obtenue avec une fente de 0,200 mm à 2,00 m donne θ = 3,15 × 10⁻³ rad et λ = 630 nm ; dans la situation d'évaluation, les taches de 3,2 cm (λ = 543 nm) et 4,0 cm (même fente) donnent λ₀ = 679 nm pour le pointeur rouge, dans l'intervalle 660–680 nm de sa notice.",
+      "conceptExplanation": "L'écart angulaire θc est l'angle sous lequel on voit la moitié de la tache centrale de diffraction ; son expression est θc = λ/a.\nPar l'approximation des petits angles (tan θc ≈ θc), la demi-largeur de la tache vaut L/2 = D·θc, d'où la largeur de la tache centrale L = 2λD/a.\nExemple : une fente de 0,10 mm, un laser de 632,8 nm et un écran à 2,0 m donnent une tache centrale de 2,5 cm.\nLa relation sert aussi à mesurer : une tache de 12,6 mm obtenue avec une fente de 0,200 mm à 2,00 m donne θ = 3,15 × 10⁻³ rad et λ = 630 nm ; avec une même fente, des taches de 3,2 cm (λ = 543 nm) et 4,0 cm donnent λ₀ = 679 nm pour un pointeur rouge, dans l'intervalle 660–680 nm de sa notice.",
       "keyRule": "θ = λ/a (rad) ; L = 2λD/a : la tache grandit avec λ et D, et rétrécit quand a grandit.",
       "formulas": [
         {
@@ -262,14 +262,14 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le TP du résumé : une tache de 2,5 cm",
+        "title": "Une tache de 2,5 cm",
         "statement": "Une fente de largeur a = 0,10 mm est éclairée par un laser de longueur d'onde λ = 632,8 nm ; l'écran est à D = 2,0 m. Calcule l'écart angulaire et la largeur de la tache centrale.",
         "methodSteps": [
           "Écart angulaire : θc = λ/a.",
           "Largeur de la tache : L = 2λD/a, le double du produit de θc par D.",
           "La solution obtient L = 2,5 × 10⁻² m."
         ],
-        "conclusion": "Ce sont les résultats des questions 2 et 3.2 de l'exercice de TP."
+        "conclusion": "θ = λ/a = 632,8 × 10⁻⁹ / 0,10 × 10⁻³ ≈ 6,3 × 10⁻³ rad ; L = 2λD/a = 2 × 6,33 × 10⁻³ × 2,0 ≈ 2,5 × 10⁻² m = 2,5 cm."
       },
       "structuredSteps": [
         {
@@ -278,7 +278,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "stepTitle": "L'écart angulaire θc",
           "stepTheme": "L'écart angulaire θc",
           "stepBadge": "L'écart angulaire θc",
-          "paragraphText": "• Écart angulaire θc : angle sous lequel on voit la moitié de la tache centrale de diffraction, depuis la fente.\nC'est la définition demandée à la question 1 de l'exercice de TP.",
+          "paragraphText": "• Écart angulaire θc : angle sous lequel on voit la moitié de la tache centrale de diffraction, depuis la fente.\nIl se mesure en radians.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p02_q1",
             "type": "mcq",
@@ -290,7 +290,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "L'écran entier"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition de la question 1 de l'exercice de TP."
+            "explanation": "θc est l'angle, vu depuis la fente, entre le centre et le bord de la tache centrale : il correspond à la moitié de cette tache."
           }
         },
         {
@@ -311,7 +311,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "θ = D/a"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'expression des questions 2 et 3.1 des exercices du résumé."
+            "explanation": "Pour une fente de largeur a, l'écart angulaire vaut θ = λ/a (en radians)."
           }
         },
         {
@@ -320,7 +320,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "stepTitle": "La largeur de la tache centrale L = 2λD/a",
           "stepTheme": "La largeur de la tache centrale L = 2λD/a",
           "stepBadge": "La largeur de la tache centrale L = 2λD/a",
-          "paragraphText": "La géométrie donne tan θc = (L/2)/D ; aux petits angles, tan θc ≈ θc = λ/a.\nEn combinant, la tache centrale mesure L = 2λD/a : c'est l'expression à établir dans la situation d'évaluation.",
+          "paragraphText": "La géométrie donne tan θc = (L/2)/D ; aux petits angles, tan θc ≈ θc = λ/a.\nEn combinant, la tache centrale mesure L = 2λD/a.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p02_q3",
             "type": "mcq",
@@ -332,7 +332,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "L = 2aD/λ"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est l'expression des questions 3.1 du TP et 2 de la situation d'évaluation."
+            "explanation": "tan θ = (L/2)/D ≈ θ = λ/a, donc L = 2λD/a."
           }
         },
         {
@@ -341,11 +341,11 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "stepTitle": "Mesurer λ avec une tache : 630 nm",
           "stepTheme": "Mesurer λ avec une tache : 630 nm",
           "stepBadge": "Mesurer λ avec une tache : 630 nm",
-          "paragraphText": "Dans la deuxième situation, l = 12,6 mm, D = 2,00 m et a = 0,200 mm.\nL'angle vaut θ = l/(2D) = 3,15 × 10⁻³ rad, et λ = θ × a donne 630 nm : une mesure complète de longueur d'onde par la diffraction.",
+          "paragraphText": "Exemple : une tache de largeur l = 12,6 mm est obtenue avec D = 2,00 m et a = 0,200 mm.\nL'angle vaut θ = l/(2D) = 3,15 × 10⁻³ rad, et λ = θ × a donne 630 nm : une mesure complète de longueur d'onde par la diffraction.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p02_q4",
             "type": "mcq",
-            "prompt": "La longueur d'onde mesurée dans la deuxième situation (tache de 12,6 mm ; a = 0,200 mm ; D = 2,00 m) vaut :",
+            "prompt": "Une fente de largeur a = 0,200 mm, éclairée par un laser, donne sur un écran à D = 2,00 m une tache centrale de 12,6 mm. La longueur d'onde du laser vaut :",
             "options": [
               "543 nm",
               "679 nm",
@@ -353,7 +353,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "630 nm"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "λ = 6,30 × 10⁻⁷ m dans la solution ; 543 nm et 679 nm appartiennent à la situation d'évaluation."
+            "explanation": "θ = l/(2D) = 12,6 × 10⁻³ / 4,00 = 3,15 × 10⁻³ rad ; λ = θ × a = 3,15 × 10⁻³ × 0,200 × 10⁻³ = 6,30 × 10⁻⁷ m = 630 nm."
           }
         },
         {
@@ -374,7 +374,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "850 nm"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "λ₀ = λ₁ × L₂/L₁ : c'est le résultat des questions 3.2 et 3.3 de la situation."
+            "explanation": "À fente et distance égales, L est proportionnelle à λ : λ₀ = λ₁ × L₂/L₁ = 543 × 4,0/3,2 ≈ 679 nm."
           }
         },
         {
@@ -383,7 +383,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "stepTitle": "Cas du trou circulaire : θ = 1,22 λ/a",
           "stepTheme": "Cas du trou circulaire : θ = 1,22 λ/a",
           "stepBadge": "Cas du trou circulaire : θ = 1,22 λ/a",
-          "paragraphText": "La documentation donne le résultat analogue pour un trou de diamètre a : l'écart angulaire vaut 1,22 λ/a.\nLe facteur 1,22 vient de la géométrie circulaire de l'ouverture.",
+          "paragraphText": "Pour un trou circulaire de diamètre a, le résultat est analogue : l'écart angulaire vaut 1,22 λ/a.\nLe facteur 1,22 vient de la géométrie circulaire de l'ouverture.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p02_q6",
             "type": "mcq",
@@ -395,7 +395,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "θ = λ/(2a)"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la formule donnée à la fin de la documentation."
+            "explanation": "Pour un trou circulaire, θ = 1,22 λ/a (le facteur 1,22 vient de la forme circulaire)."
           }
         }
       ],
@@ -411,7 +411,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "L'écran entier"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition de la question 1 de l'exercice de TP."
+          "explanation": "θc est l'angle, vu depuis la fente, entre le centre et le bord de la tache centrale : il correspond à la moitié de cette tache."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p02_q2",
@@ -424,7 +424,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "θ = D/a"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'expression des questions 2 et 3.1 des exercices du résumé."
+          "explanation": "Pour une fente de largeur a, l'écart angulaire vaut θ = λ/a (en radians)."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p02_q3",
@@ -437,12 +437,12 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "L = 2aD/λ"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est l'expression des questions 3.1 du TP et 2 de la situation d'évaluation."
+          "explanation": "tan θ = (L/2)/D ≈ θ = λ/a, donc L = 2λD/a."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p02_q4",
           "type": "mcq",
-          "prompt": "La longueur d'onde mesurée dans la deuxième situation (tache de 12,6 mm ; a = 0,200 mm ; D = 2,00 m) vaut :",
+          "prompt": "Une fente de largeur a = 0,200 mm, éclairée par un laser, donne sur un écran à D = 2,00 m une tache centrale de 12,6 mm. La longueur d'onde du laser vaut :",
           "options": [
             "543 nm",
             "679 nm",
@@ -450,7 +450,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "630 nm"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "λ = 6,30 × 10⁻⁷ m dans la solution ; 543 nm et 679 nm appartiennent à la situation d'évaluation."
+          "explanation": "θ = l/(2D) = 12,6 × 10⁻³ / 4,00 = 3,15 × 10⁻³ rad ; λ = θ × a = 3,15 × 10⁻³ × 0,200 × 10⁻³ = 6,30 × 10⁻⁷ m = 630 nm."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p02_q5",
@@ -463,7 +463,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "850 nm"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "λ₀ = λ₁ × L₂/L₁ : c'est le résultat des questions 3.2 et 3.3 de la situation."
+          "explanation": "À fente et distance égales, L est proportionnelle à λ : λ₀ = λ₁ × L₂/L₁ = 543 × 4,0/3,2 ≈ 679 nm."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p02_q6",
@@ -476,7 +476,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "θ = λ/(2a)"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la formule donnée à la fin de la documentation."
+          "explanation": "Pour un trou circulaire, θ = 1,22 λ/a (le facteur 1,22 vient de la forme circulaire)."
         }
       ]
     },
@@ -485,7 +485,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
       "order": 3,
       "title": "Les interférences lumineuses : les fentes d'Young",
       "summary": "Deux trous éclairés par la même source se comportent comme deux sources ponctuelles : la superposition des ondes diffractées crée des franges brillantes et sombres.",
-      "conceptExplanation": "Dans le dispositif d'Young, les ondes issues de la source se propagent jusqu'aux deux trous S₁ et S₂.\nAu niveau de chacun d'eux, l'onde qui passe est diffractée : les trous se comportent comme deux sources ponctuelles, synchrones car issues de la même source.\nEn se superposant sur l'écran, les deux ondes interfèrent et forment des franges alternativement brillantes et sombres.\nLe résumé donne la condition générale : on a interférence lorsque deux ondes, de même nature et de fréquence identique, se superposent.",
+      "conceptExplanation": "Dans le dispositif d'Young, les ondes issues de la source se propagent jusqu'aux deux trous S₁ et S₂.\nAu niveau de chacun d'eux, l'onde qui passe est diffractée : les trous se comportent comme deux sources ponctuelles, synchrones car issues de la même source.\nEn se superposant sur l'écran, les deux ondes interfèrent et forment des franges alternativement brillantes et sombres.\nCondition générale : on a interférence lorsque deux ondes, de même nature et de fréquence identique, se superposent.",
       "keyRule": "Interférences = superposition de deux ondes de même nature et de même fréquence, issues de sources cohérentes.",
       "formulas": [],
       "workedExample": {
@@ -496,7 +496,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "Les deux ondes émises ont même fréquence et une relation de phase constante.",
           "Leur superposition produit des interférences : des franges brillantes et sombres alternées."
         ],
-        "conclusion": "C'est l'interprétation du §2.1 du résumé."
+        "conclusion": "On observe des franges alternativement brillantes et sombres : chaque trou diffracte la lumière et se comporte comme une source ponctuelle ; les deux ondes, issues de la même source, se superposent et interfèrent."
       },
       "structuredSteps": [
         {
@@ -538,7 +538,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "Deux écrans"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'interprétation du §2.1.2 du résumé."
+            "explanation": "Chaque trou diffracte l'onde reçue : S₁ et S₂ deviennent deux sources ponctuelles synchrones, car elles sont éclairées par la même source."
           }
         },
         {
@@ -559,7 +559,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "Arrête l'onde"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé souligne que l'onde passant par chaque trou est diffractée."
+            "explanation": "La diffraction par chaque trou étale les deux ondes, qui peuvent alors se recouvrir et interférer."
           }
         },
         {
@@ -580,7 +580,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "Des franges brillantes et sombres alternées"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est l'observation du §2.1.2, quantifiée au point suivant."
+            "explanation": "On observe des franges brillantes (ondes en phase) et sombres (ondes en opposition de phase) qui alternent."
           }
         },
         {
@@ -651,7 +651,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "Deux écrans"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'interprétation du §2.1.2 du résumé."
+          "explanation": "Chaque trou diffracte l'onde reçue : S₁ et S₂ deviennent deux sources ponctuelles synchrones, car elles sont éclairées par la même source."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p03_q3",
@@ -664,7 +664,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "Arrête l'onde"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé souligne que l'onde passant par chaque trou est diffractée."
+          "explanation": "La diffraction par chaque trou étale les deux ondes, qui peuvent alors se recouvrir et interférer."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p03_q4",
@@ -677,7 +677,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "Des franges brillantes et sombres alternées"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est l'observation du §2.1.2, quantifiée au point suivant."
+          "explanation": "On observe des franges brillantes (ondes en phase) et sombres (ondes en opposition de phase) qui alternent."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p03_q5",
@@ -712,7 +712,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
       "order": 4,
       "title": "Différence de marche et interfrange i = λD/a",
       "summary": "δ = a·y/D : franges brillantes si δ = kλ, sombres si δ = (2k+1)λ/2 ; la distance entre deux franges de même nature est l'interfrange i = λD/a.",
-      "conceptExplanation": "La différence de marche δ (en mètres) est la différence des distances parcourues par les deux ondes : δ = S₂P − S₁P, et pour un point d'abscisse y sur l'écran, δ = a·y/D.\nSi δ = kλ (k entier relatif), il y a interférences constructives : franges brillantes aux positions y = k·λD/a.\nSi δ = (2k+1)·λ/2, il y a interférences destructives : franges sombres aux positions y = (2k+1)·λD/(2a).\nLa distance entre deux franges brillantes — et aussi entre deux franges sombres — est l'interfrange i = λD/a. Dans l'exercice 1 (a = 0,2 mm, D = 1 m), la 3e frange brillante à 7,5 mm donne i = 2,5 mm et λ = 0,5 µm ; la 3e frange sombre à 7,5 mm, située à 2,5 interfranges du centre, donne λ = 0,6 µm.",
+      "conceptExplanation": "La différence de marche δ (en mètres) est la différence des distances parcourues par les deux ondes : δ = S₂P − S₁P, et pour un point d'abscisse y sur l'écran, δ = a·y/D.\nSi δ = kλ (k entier relatif), il y a interférences constructives : franges brillantes aux positions y = k·λD/a.\nSi δ = (2k+1)·λ/2, il y a interférences destructives : franges sombres aux positions y = (2k+1)·λD/(2a).\nLa distance entre deux franges brillantes — et aussi entre deux franges sombres — est l'interfrange i = λD/a. Exemple : avec a = 0,2 mm et D = 1 m, une 3e frange brillante à 7,5 mm donne i = 2,5 mm et λ = 0,5 µm ; une 3e frange sombre à 7,5 mm, située à 2,5 interfranges du centre, donne λ = 0,6 µm.",
       "keyRule": "δ = kλ ⇒ brillant ; δ = (2k+1)λ/2 ⇒ sombre ; i = λD/a sert à mesurer λ.",
       "formulas": [
         {
@@ -727,14 +727,14 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'exercice 1 : mesurer λ par les franges brillantes",
+        "title": "Mesurer λ par les franges brillantes",
         "statement": "Deux fentes d'Young sont distantes de 0,2 mm, l'écran est à 1 m. La 3e frange brillante est à 7,5 mm de la frange centrale. Calcule la longueur d'onde.",
         "methodSteps": [
           "La 3e frange brillante est à 3 interfranges du centre : i = 2,5 mm.",
           "On inverse la formule de l'interfrange : λ = a·i/D.",
           "La solution obtient λ = 0,5 µm."
         ],
-        "conclusion": "C'est la réponse à la question 1 de l'exercice 1."
+        "conclusion": "La 3e frange brillante est à 3 interfranges du centre : i = 7,5/3 = 2,5 mm. Donc λ = a·i/D = 0,2 × 10⁻³ × 2,5 × 10⁻³ / 1 = 5 × 10⁻⁷ m = 0,5 µm."
       },
       "structuredSteps": [
         {
@@ -755,7 +755,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "δ = λ × D"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition et l'expression du §3 du résumé."
+            "explanation": "δ = S₂P − S₁P ; pour les fentes d'Young, δ = a·y/D."
           }
         },
         {
@@ -776,7 +776,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "δ = 0 uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la condition des interférences constructives du §3 ; δ = 0 n'en est que le cas k = 0 (frange centrale)."
+            "explanation": "Franges brillantes si δ = kλ (k entier relatif) ; δ = 0 n'en est que le cas k = 0, la frange centrale."
           }
         },
         {
@@ -797,7 +797,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "δ = λ seulement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la condition des interférences destructives du §3."
+            "explanation": "Franges sombres si δ = (2k+1)λ/2 : les deux ondes arrivent en opposition de phase."
           }
         },
         {
@@ -818,20 +818,20 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "i = λD/a"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la formule du §3, valable pour les franges brillantes comme pour les franges sombres."
+            "explanation": "i = λD/a, valable entre deux franges brillantes comme entre deux franges sombres consécutives."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 1 : λ = 0,5 µm par la frange brillante",
-          "stepTheme": "L'exercice 1 : λ = 0,5 µm par la frange brillante",
-          "stepBadge": "L'exercice 1 : λ = 0,5 µm par la frange brillante",
+          "stepTitle": "λ = 0,5 µm par la frange brillante",
+          "stepTheme": "λ = 0,5 µm par la frange brillante",
+          "stepBadge": "λ = 0,5 µm par la frange brillante",
           "paragraphText": "La 3e frange brillante étant à 7,5 mm du centre, l'interfrange vaut le tiers de cette distance : 2,5 mm.\nAvec a = 0,2 mm et D = 1 m, la longueur d'onde calculée est 0,5 µm.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p04_q5",
             "type": "mcq",
-            "prompt": "La longueur d'onde trouvée à la question 1 de l'exercice 1 vaut :",
+            "prompt": "Deux fentes d'Young distantes de a = 0,2 mm éclairent un écran placé à D = 1 m. La 3e frange brillante est à 7,5 mm de la frange centrale. La longueur d'onde vaut :",
             "options": [
               "0,5 µm",
               "0,6 µm",
@@ -839,7 +839,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "0,2 mm"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "λ = a·i/D avec i = 2,5 mm : 0,5 µm ; 0,6 µm est la réponse de la question 2 (frange sombre)."
+            "explanation": "i = 7,5/3 = 2,5 mm et λ = a·i/D = 0,5 µm ; 0,6 µm serait obtenu si la frange à 7,5 mm était la 3e frange sombre."
           }
         },
         {
@@ -848,7 +848,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "stepTitle": "La 3e frange sombre est à 2,5 interfranges",
           "stepTheme": "La 3e frange sombre est à 2,5 interfranges",
           "stepBadge": "La 3e frange sombre est à 2,5 interfranges",
-          "paragraphText": "Piège : les franges sombres sont décalées d'une demi-interfrange par rapport aux brillantes.\nLa 3e frange sombre se trouve donc à 2,5 interfranges du centre : avec 7,5 mm, i' = 3 mm et λ' = 0,6 µm — exercice 1, question 2.",
+          "paragraphText": "Piège : les franges sombres sont décalées d'une demi-interfrange par rapport aux brillantes.\nLa 3e frange sombre se trouve donc à 2,5 interfranges du centre : à 7,5 mm, cela donne i' = 3 mm et λ' = 0,6 µm (a = 0,2 mm, D = 1 m).",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p04_q6",
             "type": "mcq",
@@ -860,7 +860,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "0,5 interfrange"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Position (2k+1)/2 = 2,5 interfranges pour k = 2 : c'est le calcul de la question 2 de l'exercice 1."
+            "explanation": "Position (2k+1)/2 = 2,5 interfranges pour k = 2."
           }
         }
       ],
@@ -876,7 +876,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "δ = λ × D"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition et l'expression du §3 du résumé."
+          "explanation": "δ = S₂P − S₁P ; pour les fentes d'Young, δ = a·y/D."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p04_q2",
@@ -889,7 +889,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "δ = 0 uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la condition des interférences constructives du §3 ; δ = 0 n'en est que le cas k = 0 (frange centrale)."
+          "explanation": "Franges brillantes si δ = kλ (k entier relatif) ; δ = 0 n'en est que le cas k = 0, la frange centrale."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p04_q3",
@@ -902,7 +902,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "δ = λ seulement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la condition des interférences destructives du §3."
+          "explanation": "Franges sombres si δ = (2k+1)λ/2 : les deux ondes arrivent en opposition de phase."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p04_q4",
@@ -915,12 +915,12 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "i = λD/a"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la formule du §3, valable pour les franges brillantes comme pour les franges sombres."
+          "explanation": "i = λD/a, valable entre deux franges brillantes comme entre deux franges sombres consécutives."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p04_q5",
           "type": "mcq",
-          "prompt": "La longueur d'onde trouvée à la question 1 de l'exercice 1 vaut :",
+          "prompt": "Deux fentes d'Young distantes de a = 0,2 mm éclairent un écran placé à D = 1 m. La 3e frange brillante est à 7,5 mm de la frange centrale. La longueur d'onde vaut :",
           "options": [
             "0,5 µm",
             "0,6 µm",
@@ -928,7 +928,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "0,2 mm"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "λ = a·i/D avec i = 2,5 mm : 0,5 µm ; 0,6 µm est la réponse de la question 2 (frange sombre)."
+          "explanation": "i = 7,5/3 = 2,5 mm et λ = a·i/D = 0,5 µm ; 0,6 µm serait obtenu si la frange à 7,5 mm était la 3e frange sombre."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p04_q6",
@@ -941,7 +941,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "0,5 interfrange"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Position (2k+1)/2 = 2,5 interfranges pour k = 2 : c'est le calcul de la question 2 de l'exercice 1."
+          "explanation": "Position (2k+1)/2 = 2,5 interfranges pour k = 2."
         }
       ]
     },
@@ -950,7 +950,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
       "order": 5,
       "title": "L'onde électromagnétique",
       "summary": "Vibration couplée d'un champ électrique et d'un champ magnétique variables ; elle se propage dans le vide à la célérité c, avec λ = c/ν et E = h·ν.",
-      "conceptExplanation": "Une onde électromagnétique est le résultat de la vibration couplée d'un champ électrique et d'un champ magnétique variables dans le temps.\nElle est susceptible de se propager dans l'air comme dans le vide, et elle est caractérisée par sa longueur d'onde λ (en mètres) et sa fréquence ν (en hertz), liées par ν = 1/T et λ = v·T, où v est la vitesse de l'onde — dans le vide, v = c.\nLa documentation précise : c = 299 792 458 m/s, on retiendra 3 × 10⁸ m/s ; cette célérité dans le vide ne dépend pas de la fréquence, et celle dans l'air lui est pratiquement égale.\nLes ondes électromagnétiques interagissent avec la matière différemment selon leur fréquence : plus la fréquence est grande, plus l'énergie transportée est grande, E = h·ν avec h = 6,62 × 10⁻³⁴ J·s, la constante de Planck.",
+      "conceptExplanation": "Une onde électromagnétique est le résultat de la vibration couplée d'un champ électrique et d'un champ magnétique variables dans le temps.\nElle est susceptible de se propager dans l'air comme dans le vide, et elle est caractérisée par sa longueur d'onde λ (en mètres) et sa fréquence ν (en hertz), liées par ν = 1/T et λ = v·T, où v est la vitesse de l'onde — dans le vide, v = c.\nLa valeur exacte est c = 299 792 458 m/s, on retiendra 3 × 10⁸ m/s ; cette célérité dans le vide ne dépend pas de la fréquence, et celle dans l'air lui est pratiquement égale.\nLes ondes électromagnétiques interagissent avec la matière différemment selon leur fréquence : plus la fréquence est grande, plus l'énergie transportée est grande, E = h·ν avec h = 6,62 × 10⁻³⁴ J·s, la constante de Planck.",
       "keyRule": "Onde EM : champs E et B couplés, propagation dans le vide à c, λ = c/ν, énergie E = h·ν.",
       "formulas": [
         {
@@ -965,14 +965,14 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'exercice 3 : λ = c/f pour quatre radiations",
+        "title": "λ = c/f pour quatre radiations",
         "statement": "On donne les fréquences de quatre radiations monochromatiques : 7,14 × 10¹⁴ Hz, 5,45 × 10¹⁴ Hz, 5,00 × 10¹⁴ Hz et 4,00 × 10¹⁴ Hz. Donne l'expression de λ et les valeurs en nanomètres.",
         "methodSteps": [
           "Expression : λ = c/f, avec c la célérité dans le vide.",
           "Les calculs donnent respectivement 420 nm, 550 nm, 600 nm et 750 nm.",
           "Ces quatre radiations sont le violet, le vert, le jaune et le rouge."
         ],
-        "conclusion": "C'est le tableau complété de l'exercice 3."
+        "conclusion": "λ = c/f : 7,14 × 10¹⁴ Hz → 420 nm (violet) ; 5,45 × 10¹⁴ Hz → 550 nm (vert) ; 5,00 × 10¹⁴ Hz → 600 nm (jaune) ; 4,00 × 10¹⁴ Hz → 750 nm (rouge)."
       },
       "structuredSteps": [
         {
@@ -993,7 +993,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "Une onde sonore de haute fréquence"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §4 du résumé."
+            "explanation": "Une onde électromagnétique est la vibration couplée d'un champ électrique et d'un champ magnétique variables."
           }
         },
         {
@@ -1014,7 +1014,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "Uniquement dans les fibres optiques"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la deuxième phrase de la définition du §4."
+            "explanation": "Une onde électromagnétique n'a pas besoin de support matériel : elle se propage dans l'air comme dans le vide."
           }
         },
         {
@@ -1035,7 +1035,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "λ = ν × T²"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "De λ = v·T et ν = 1/T avec v = c : λ = c/ν (§4)."
+            "explanation": "De λ = v·T et ν = 1/T avec v = c : λ = c/ν."
           }
         },
         {
@@ -1044,7 +1044,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "stepTitle": "La célérité c ≈ 3 × 10⁸ m/s, indépendante de ν",
           "stepTheme": "La célérité c ≈ 3 × 10⁸ m/s, indépendante de ν",
           "stepBadge": "La célérité c ≈ 3 × 10⁸ m/s, indépendante de ν",
-          "paragraphText": "La documentation donne la valeur exacte c = 299 792 458 m/s, et l'on retient 3 × 10⁸ m/s.\nRemarque importante : dans le vide, cette célérité ne dépend pas de la fréquence de l'onde, et elle est pratiquement la même dans l'air.",
+          "paragraphText": "La valeur exacte est c = 299 792 458 m/s, et l'on retient 3 × 10⁸ m/s.\nRemarque importante : dans le vide, cette célérité ne dépend pas de la fréquence de l'onde, et elle est pratiquement la même dans l'air.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p05_q4",
             "type": "mcq",
@@ -1056,7 +1056,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "Ne dépend pas de la fréquence de l'onde"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la remarque de la documentation « Interprétation ondulatoire »."
+            "explanation": "Dans le vide, toutes les ondes électromagnétiques vont à la même vitesse c, quelle que soit leur fréquence."
           }
         },
         {
@@ -1077,7 +1077,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "Toujours la même pour toutes les ondes"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la propriété du §4, avec la constante de Planck h = 6,62 × 10⁻³⁴ J·s."
+            "explanation": "E = h·ν : l'énergie est proportionnelle à la fréquence (h = 6,62 × 10⁻³⁴ J·s)."
           }
         },
         {
@@ -1086,7 +1086,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "stepTitle": "L'onde lumineuse : une onde EM visible",
           "stepTheme": "L'onde lumineuse : une onde EM visible",
           "stepBadge": "L'onde lumineuse : une onde EM visible",
-          "paragraphText": "• Onde lumineuse : une onde électromagnétique visible.\nC'est la définition demandée à la question 1 de la situation d'évaluation ; la lumière n'est qu'une petite partie du spectre électromagnétique.",
+          "paragraphText": "• Onde lumineuse : une onde électromagnétique visible.\nLa lumière n'est qu'une petite partie du spectre électromagnétique.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p05_q6",
             "type": "mcq",
@@ -1098,7 +1098,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "Un courant d'électrons"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition du §5 du résumé."
+            "explanation": "La lumière est une onde électromagnétique que l'œil peut percevoir."
           }
         }
       ],
@@ -1114,7 +1114,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "Une onde sonore de haute fréquence"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §4 du résumé."
+          "explanation": "Une onde électromagnétique est la vibration couplée d'un champ électrique et d'un champ magnétique variables."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p05_q2",
@@ -1127,7 +1127,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "Uniquement dans les fibres optiques"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la deuxième phrase de la définition du §4."
+          "explanation": "Une onde électromagnétique n'a pas besoin de support matériel : elle se propage dans l'air comme dans le vide."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p05_q3",
@@ -1140,7 +1140,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "λ = ν × T²"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "De λ = v·T et ν = 1/T avec v = c : λ = c/ν (§4)."
+          "explanation": "De λ = v·T et ν = 1/T avec v = c : λ = c/ν."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p05_q4",
@@ -1153,7 +1153,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "Ne dépend pas de la fréquence de l'onde"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la remarque de la documentation « Interprétation ondulatoire »."
+          "explanation": "Dans le vide, toutes les ondes électromagnétiques vont à la même vitesse c, quelle que soit leur fréquence."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p05_q5",
@@ -1166,7 +1166,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "Toujours la même pour toutes les ondes"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la propriété du §4, avec la constante de Planck h = 6,62 × 10⁻³⁴ J·s."
+          "explanation": "E = h·ν : l'énergie est proportionnelle à la fréquence (h = 6,62 × 10⁻³⁴ J·s)."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p05_q6",
@@ -1179,7 +1179,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "Un courant d'électrons"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition du §5 du résumé."
+          "explanation": "La lumière est une onde électromagnétique que l'œil peut percevoir."
         }
       ]
     },
@@ -1188,24 +1188,24 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
       "order": 6,
       "title": "Couleur, lumière monochromatique et importance des ondes électromagnétiques",
       "summary": "Une lumière monochromatique est une onde EM sinusoïdale de fréquence donnée : sa couleur est liée à sa fréquence ; les ondes EM servent dans l'industrie et les télécommunications.",
-      "conceptExplanation": "On appelle lumière monochromatique une onde électromagnétique progressive sinusoïdale de fréquence donnée ; la couleur de cette lumière est liée à la valeur de sa fréquence.\nComme toutes les ondes périodiques, les ondes électromagnétiques présentent une double périodicité, temporelle et spatiale ; la longueur d'onde dans le vide d'une radiation monochromatique se note λ₀ = c/f.\nLe tableau de l'exercice 3 illustre le lien fréquence-couleur : 420 nm pour le violet, 550 nm pour le vert, 600 nm pour le jaune, 750 nm pour le rouge.\nLa lumière émise par le laser peut être décrite comme une onde électromagnétique sinusoïdale de fréquence donnée, et plus largement on utilise les ondes électromagnétiques dans l'industrie et dans les télécommunications — ondes hertziennes des relais téléphoniques de la situation d'apprentissage.",
+      "conceptExplanation": "On appelle lumière monochromatique une onde électromagnétique progressive sinusoïdale de fréquence donnée ; la couleur de cette lumière est liée à la valeur de sa fréquence.\nComme toutes les ondes périodiques, les ondes électromagnétiques présentent une double périodicité, temporelle et spatiale ; la longueur d'onde dans le vide d'une radiation monochromatique se note λ₀ = c/f.\nExemples du lien fréquence-couleur : 420 nm pour le violet, 550 nm pour le vert, 600 nm pour le jaune, 750 nm pour le rouge.\nLa lumière émise par le laser peut être décrite comme une onde électromagnétique sinusoïdale de fréquence donnée, et plus largement on utilise les ondes électromagnétiques dans l'industrie et dans les télécommunications — par exemple les ondes hertziennes des relais téléphoniques.",
       "keyRule": "Monochromatique = une seule fréquence ; la couleur est la signature de cette fréquence.",
       "formulas": [
         {
           "name": "Longueur d'onde dans le vide",
           "formula": "\\lambda_0 = \\frac{c}{f}",
-          "note": "Notation λ₀ de la documentation pour une radiation monochromatique."
+          "note": "Notation λ₀ pour la longueur d'onde dans le vide d'une radiation monochromatique."
         }
       ],
       "workedExample": {
         "title": "Associer fréquence, longueur d'onde et couleur",
-        "statement": "Complète le tableau de l'exercice 3 : pour 7,14 × 10¹⁴ Hz, 5,45 × 10¹⁴ Hz, 5,00 × 10¹⁴ Hz et 4,00 × 10¹⁴ Hz, donne λ et la couleur.",
+        "statement": "Pour les fréquences 7,14 × 10¹⁴ Hz, 5,45 × 10¹⁴ Hz, 5,00 × 10¹⁴ Hz et 4,00 × 10¹⁴ Hz, calcule λ = c/f (c = 3 × 10⁸ m/s) et donne la couleur correspondante.",
         "methodSteps": [
           "On applique λ = c/f à chaque fréquence.",
           "On obtient 420 nm, 550 nm, 600 nm et 750 nm.",
           "Les couleurs correspondantes sont le violet, le vert, le jaune et le rouge : λ croît quand la fréquence décroît."
         ],
-        "conclusion": "C'est le tableau complété dans la solution de l'exercice 3."
+        "conclusion": "On obtient 420 nm (violet), 550 nm (vert), 600 nm (jaune) et 750 nm (rouge)."
       },
       "structuredSteps": [
         {
@@ -1226,7 +1226,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "Une onde mécanique sinusoïdale"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition de la documentation, « Couleur et longueur d'onde »."
+            "explanation": "Une lumière monochromatique est une onde électromagnétique sinusoïdale d'une seule fréquence."
           }
         },
         {
@@ -1247,7 +1247,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "La température de l'écran"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la phrase de la documentation sur la lumière monochromatique."
+            "explanation": "La couleur d'une radiation monochromatique est fixée par sa fréquence."
           }
         },
         {
@@ -1256,7 +1256,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "stepTitle": "Le tableau des couleurs : du violet au rouge",
           "stepTheme": "Le tableau des couleurs : du violet au rouge",
           "stepBadge": "Le tableau des couleurs : du violet au rouge",
-          "paragraphText": "Dans l'exercice 3 : 420 nm correspond au violet, 550 nm au vert, 600 nm au jaune, 750 nm au rouge.\nQuand la longueur d'onde augmente, la fréquence diminue et la couleur glisse du violet vers le rouge.",
+          "paragraphText": "Exemples : 420 nm correspond au violet, 550 nm au vert, 600 nm au jaune, 750 nm au rouge.\nQuand la longueur d'onde augmente, la fréquence diminue et la couleur glisse du violet vers le rouge.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p06_q3",
             "type": "mcq",
@@ -1268,7 +1268,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "Jaune, rouge, violet, vert"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le tableau complété de l'exercice 3."
+            "explanation": "λ = c/f : 7,14 × 10¹⁴ Hz → 420 nm (violet) ; 5,45 × 10¹⁴ Hz → 550 nm (vert) ; 5,00 × 10¹⁴ Hz → 600 nm (jaune) ; 4,00 × 10¹⁴ Hz → 750 nm (rouge)."
           }
         },
         {
@@ -1277,7 +1277,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "stepTitle": "La double périodicité des ondes EM",
           "stepTheme": "La double périodicité des ondes EM",
           "stepBadge": "La double périodicité des ondes EM",
-          "paragraphText": "Comme toutes les ondes périodiques, les ondes électromagnétiques présentent une double périodicité : temporelle (période T, fréquence ν) et spatiale (longueur d'onde λ).\nLa documentation note λ₀ = c/f la longueur d'onde dans le vide d'une radiation monochromatique.",
+          "paragraphText": "Comme toutes les ondes périodiques, les ondes électromagnétiques présentent une double périodicité : temporelle (période T, fréquence ν) et spatiale (longueur d'onde λ).\nOn note λ₀ = c/f la longueur d'onde dans le vide d'une radiation monochromatique.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p06_q4",
             "type": "mcq",
@@ -1289,7 +1289,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "Une double périodicité, temporelle et spatiale"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la remarque de la documentation, « Longueur d'onde »."
+            "explanation": "Une onde périodique se répète dans le temps (période T) et dans l'espace (longueur d'onde λ)."
           }
         },
         {
@@ -1298,7 +1298,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "stepTitle": "Le laser : une onde EM sinusoïdale de fréquence donnée",
           "stepTheme": "Le laser : une onde EM sinusoïdale de fréquence donnée",
           "stepBadge": "Le laser : une onde EM sinusoïdale de fréquence donnée",
-          "paragraphText": "La documentation le précise : la lumière émise par le laser peut être décrite comme une onde électromagnétique sinusoïdale de fréquence donnée.\nC'est ce qui la rend apte aux expériences de diffraction et d'interférences des points précédents.",
+          "paragraphText": "La lumière émise par un laser peut être décrite comme une onde électromagnétique sinusoïdale de fréquence donnée.\nC'est ce qui la rend apte aux expériences de diffraction et d'interférences.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p06_q5",
             "type": "mcq",
@@ -1310,7 +1310,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "Une suite d'éclairs sans périodicité"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la phrase de l'« Interprétation ondulatoire » de la documentation."
+            "explanation": "Un laser émet une lumière monochromatique : une onde électromagnétique sinusoïdale de fréquence donnée."
           }
         },
         {
@@ -1319,7 +1319,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "stepTitle": "L'importance des ondes électromagnétiques",
           "stepTheme": "L'importance des ondes électromagnétiques",
           "stepBadge": "L'importance des ondes électromagnétiques",
-          "paragraphText": "Le résumé conclut : on utilise les ondes électromagnétiques dans l'industrie, dans les télécommunications…\nLa situation d'apprentissage l'illustre par les pylônes relais d'ondes hertziennes de la téléphonie, avec leurs ondes courtes, moyennes et modulations de fréquence.",
+          "paragraphText": "On utilise les ondes électromagnétiques dans l'industrie, dans les télécommunications…\nLes pylônes relais d'ondes hertziennes de la téléphonie et de la radio (ondes courtes, moyennes, modulation de fréquence) en sont des exemples.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p06_q6",
             "type": "mcq",
@@ -1331,7 +1331,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
               "Uniquement pour chauffer les aliments"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la section « Importance de quelques ondes électromagnétiques » du résumé."
+            "explanation": "Les ondes électromagnétiques servent dans l'industrie et les télécommunications : relais hertziens, radio, téléphonie."
           }
         }
       ],
@@ -1347,7 +1347,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "Une onde mécanique sinusoïdale"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition de la documentation, « Couleur et longueur d'onde »."
+          "explanation": "Une lumière monochromatique est une onde électromagnétique sinusoïdale d'une seule fréquence."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p06_q2",
@@ -1360,7 +1360,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "La température de l'écran"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la phrase de la documentation sur la lumière monochromatique."
+          "explanation": "La couleur d'une radiation monochromatique est fixée par sa fréquence."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p06_q3",
@@ -1373,7 +1373,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "Jaune, rouge, violet, vert"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le tableau complété de l'exercice 3."
+          "explanation": "λ = c/f : 7,14 × 10¹⁴ Hz → 420 nm (violet) ; 5,45 × 10¹⁴ Hz → 550 nm (vert) ; 5,00 × 10¹⁴ Hz → 600 nm (jaune) ; 4,00 × 10¹⁴ Hz → 750 nm (rouge)."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p06_q4",
@@ -1386,7 +1386,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "Une double périodicité, temporelle et spatiale"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la remarque de la documentation, « Longueur d'onde »."
+          "explanation": "Une onde périodique se répète dans le temps (période T) et dans l'espace (longueur d'onde λ)."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p06_q5",
@@ -1399,7 +1399,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "Une suite d'éclairs sans périodicité"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la phrase de l'« Interprétation ondulatoire » de la documentation."
+          "explanation": "Un laser émet une lumière monochromatique : une onde électromagnétique sinusoïdale de fréquence donnée."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p06_q6",
@@ -1412,7 +1412,7 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "Uniquement pour chauffer les aliments"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la section « Importance de quelques ondes électromagnétiques » du résumé."
+          "explanation": "Les ondes électromagnétiques servent dans l'industrie et les télécommunications : relais hertziens, radio, téléphonie."
         }
       ]
     }
