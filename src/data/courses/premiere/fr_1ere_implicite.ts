@@ -512,11 +512,11 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "stepTitle": "Le dormeur du val : sommeil et mort",
           "stepTheme": "Le dormeur du val : sommeil et mort",
           "stepBadge": "Le dormeur du val : sommeil et mort",
-          "paragraphText": "Exemple d’exercice : dans « Le dormeur du val » de Rimbaud, le champ lexical souligné relève en sens explicite du sommeil.\nSa signification implicite, donnée par le corrigé de la leçon, est la mort.",
+          "paragraphText": "Exemple : dans « Le dormeur du val » de Rimbaud, un soldat est décrit couché dans l’herbe : « il dort », « il fait un somme », « Il dort dans le soleil ». Ce champ lexical relève, en sens explicite, du sommeil.\nSa signification implicite est la mort : le dernier vers révèle « deux trous rouges au côté droit ».",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p03_q5",
             "type": "mcq",
-            "prompt": "Dans l’exercice sur « Le dormeur du val », la signification implicite du champ lexical du sommeil est :",
+            "prompt": "Dans « Le dormeur du val » de Rimbaud, un soldat est décrit avec les mots « il dort », « il fait un somme », « Il dort dans le soleil », avant que le dernier vers ne révèle « deux trous rouges au côté droit ». La signification implicite de ce champ lexical du sommeil est :",
             "options": [
               "La fatigue après une marche",
               "La mort",
@@ -524,7 +524,7 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
               "La nuit qui tombe"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Corrigé de la leçon : sens explicite, le sommeil ; signification implicite, la mort."
+            "explanation": "Sens explicite : le sommeil ; signification implicite : la mort, que confirment les « deux trous rouges » du dernier vers."
           }
         }
       ],
@@ -584,7 +584,7 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p03_q5",
           "type": "mcq",
-          "prompt": "Dans l’exercice sur « Le dormeur du val », la signification implicite du champ lexical du sommeil est :",
+          "prompt": "Dans « Le dormeur du val » de Rimbaud, un soldat est décrit avec les mots « il dort », « il fait un somme », « Il dort dans le soleil », avant que le dernier vers ne révèle « deux trous rouges au côté droit ». La signification implicite de ce champ lexical du sommeil est :",
           "options": [
             "La fatigue après une marche",
             "La mort",
@@ -592,7 +592,7 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
             "La nuit qui tombe"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Corrigé de la leçon : sens explicite, le sommeil ; signification implicite, la mort."
+          "explanation": "Sens explicite : le sommeil ; signification implicite : la mort, que confirment les « deux trous rouges » du dernier vers."
         }
       ]
     },

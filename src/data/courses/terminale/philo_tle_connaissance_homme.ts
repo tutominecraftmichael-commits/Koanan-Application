@@ -807,7 +807,7 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "stepTitle": "La citation exacte de Freud",
           "stepTheme": "La citation exacte de Freud",
           "stepBadge": "La citation exacte de Freud",
-          "paragraphText": "Le corrigé du PDF écrit « la conscience n'est pas toujours maître dans sa propre maison ».\nLa formule exacte de Freud est : « Le moi n'est pas maître dans sa propre maison » (Une difficulté de la psychanalyse, 1917).",
+          "paragraphText": "On lit souvent « la conscience n'est pas toujours maître dans sa propre maison ».\nLa formule exacte de Freud est : « Le moi n'est pas maître dans sa propre maison » (Une difficulté de la psychanalyse, 1917).",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p04_q5",
             "type": "mcq",

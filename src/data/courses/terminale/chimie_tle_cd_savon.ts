@@ -30,14 +30,14 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Saponification de l'acétate d'éthyle par la soude (exercice 2)",
+        "title": "Saponification de l'acétate d'éthyle par la soude",
         "statement": "Écris l'équation-bilan de la saponification de l'acétate d'éthyle (éthanoate d'éthyle) par la soude.",
         "methodSteps": [
           "L'ester est CH₃–CO–O–CH₂–CH₃ et la base forte fournit les ions (Na⁺ + OH⁻).",
           "Le groupe –COO⁻ se retrouve dans l'acétate de sodium : (CH₃–COO⁻ + Na⁺).",
           "La partie alcool de l'ester est libérée : l'éthanol CH₃–CH₂–OH."
         ],
-        "conclusion": "CH₃–CO–O–CH₂–CH₃ + (Na⁺ + OH⁻) → (CH₃–COO⁻ + Na⁺) + CH₃–CH₂–OH, comme dans la résolution de l'exercice 2."
+        "conclusion": "CH₃–CO–O–CH₂–CH₃ + (Na⁺ + OH⁻) → (CH₃–COO⁻ + Na⁺) + CH₃–CH₂–OH : on obtient l'ion éthanoate (avec Na⁺) et l'éthanol."
       },
       "structuredSteps": [
         {
@@ -58,7 +58,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
               "Du dioxygène"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du résumé : l'ester réagit avec les ions OH⁻ d'une base forte."
+            "explanation": "Par définition, saponifier un ester, c'est le faire réagir avec les ions OH⁻ d'une base forte : on obtient un ion carboxylate et un alcool."
           }
         },
         {
@@ -79,7 +79,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
               "Lente et limitée"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé et l'exercice 2 donnent la même réponse : la saponification est lente et totale."
+            "explanation": "La saponification est lente (il faut chauffer longtemps) et totale (tout l'ester est transformé, sans équilibre)."
           }
         },
         {
@@ -130,7 +130,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "stepTitle": "La base forte utilisée : la soude",
           "stepTheme": "La base forte utilisée : la soude",
           "stepBadge": "La base forte utilisée : la soude",
-          "paragraphText": "Au laboratoire du résumé, la base forte utilisée est la soude, solution d'hydroxyde de sodium (Na⁺ + OH⁻).\nLes carboxylates obtenus sont alors des carboxylates de sodium : ce sont les savons durs.",
+          "paragraphText": "Au laboratoire, la base forte utilisée est la soude, solution d'hydroxyde de sodium (Na⁺ + OH⁻).\nLes carboxylates obtenus sont alors des carboxylates de sodium : ce sont les savons durs.",
           "exercise": {
             "id": "terminale_c_chimie_l05_savon_p01_q5",
             "type": "mcq",
@@ -142,7 +142,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
               "L'éthanol"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La description de la préparation du résumé utilise la soude comme base forte."
+            "explanation": "Au laboratoire, la base forte utilisée pour la saponification est la soude (Na⁺ + OH⁻) : c'est elle qui apporte les ions OH⁻."
           }
         },
         {
@@ -179,7 +179,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
             "Du dioxygène"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du résumé : l'ester réagit avec les ions OH⁻ d'une base forte."
+          "explanation": "Par définition, saponifier un ester, c'est le faire réagir avec les ions OH⁻ d'une base forte : on obtient un ion carboxylate et un alcool."
         },
         {
           "id": "terminale_c_chimie_l05_savon_p01_q2",
@@ -192,7 +192,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
             "Lente et limitée"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé et l'exercice 2 donnent la même réponse : la saponification est lente et totale."
+          "explanation": "La saponification est lente (il faut chauffer longtemps) et totale (tout l'ester est transformé, sans équilibre)."
         },
         {
           "id": "terminale_c_chimie_l05_savon_p01_q3",
@@ -231,7 +231,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
             "L'éthanol"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La description de la préparation du résumé utilise la soude comme base forte."
+          "explanation": "Au laboratoire, la base forte utilisée pour la saponification est la soude (Na⁺ + OH⁻) : c'est elle qui apporte les ions OH⁻."
         },
         {
           "id": "terminale_c_chimie_l05_savon_p01_q6",
@@ -253,7 +253,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
       "order": 2,
       "title": "Les triglycérides : les triesters des corps gras",
       "summary": "Les graisses et les huiles sont des triesters du glycérol et des acides gras.",
-      "conceptExplanation": "Les triesters, ou triglycérides, font partie des corps gras : ce sont les constituants des graisses et des huiles.\nIls proviennent des acides gras et du propan-1,2,3-triol (le glycérol) : chaque triglycéride associe trois acides gras à un glycérol.\nExemples d'acides gras du résumé : l'acide butyrique CH₃(CH₂)₂COOH et l'acide palmitique CH₃(CH₂)₁₄COOH.\nLa butyrine est le triglycéride de l'acide butyrique, et la palmitine celui de l'acide palmitique.",
+      "conceptExplanation": "Les triesters, ou triglycérides, font partie des corps gras : ce sont les constituants des graisses et des huiles.\nIls proviennent des acides gras et du propan-1,2,3-triol (le glycérol) : chaque triglycéride associe trois acides gras à un glycérol.\nExemples d'acides gras : l'acide butyrique CH₃(CH₂)₂COOH et l'acide palmitique CH₃(CH₂)₁₄COOH.\nLa butyrine est le triglycéride de l'acide butyrique, et la palmitine celui de l'acide palmitique.",
       "keyRule": "Triglycéride = glycérol + 3 acides gras ; c'est un triester, donc il réagira avec 3 ions OH⁻ en saponification.",
       "formulas": [
         {
@@ -268,14 +268,14 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La butyrine (exercice 3)",
+        "title": "Le savon issu de la butyrine",
         "statement": "La butyrine est le triester de l'acide butyrique et du glycérol. Quel savon obtient-on par sa saponification avec la soude ?",
         "methodSteps": [
           "La butyrine associe trois acides butyriques C₃H₇–COOH à un glycérol.",
           "La saponification coupe les trois liaisons ester et libère le glycérol.",
           "Chaque acide butyrique devient un ion butanoate, associé à Na⁺."
         ],
-        "conclusion": "Le savon obtenu est le butanoate de sodium, C₃H₇–COO⁻ + Na⁺, comme dans la solution de l'exercice 3."
+        "conclusion": "Le savon obtenu est le butanoate de sodium, C₃H₇–COO⁻ + Na⁺ : chaque chaîne d'acide butyrique (C₃H₇–COOH) devient un ion butanoate, associé à Na⁺, et le glycérol est libéré."
       },
       "structuredSteps": [
         {
@@ -296,7 +296,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
               "Des matières plastiques"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé indique que les triesters font partie des corps gras et constituent les graisses et les huiles."
+            "explanation": "Les triesters (triglycérides) font partie des corps gras : ce sont les constituants des graisses et des huiles."
           }
         },
         {
@@ -317,7 +317,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
               "C₆H₅–COOH"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le tableau du résumé donne CH₃(CH₂)₁₄COOH pour l'acide palmitique, et CH₃(CH₂)₂COOH pour l'acide butyrique."
+            "explanation": "L'acide palmitique a une longue chaîne de 15 carbones avant COOH : CH₃(CH₂)₁₄COOH. La formule CH₃(CH₂)₂COOH est celle de l'acide butyrique."
           }
         },
         {
@@ -368,7 +368,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "stepTitle": "L'huile de palme et la palmitine",
           "stepTheme": "L'huile de palme et la palmitine",
           "stepBadge": "L'huile de palme et la palmitine",
-          "paragraphText": "Le résumé prend l'exemple de l'huile de palme, qui contient la palmitine.\nSa saponification donne le palmitate de sodium, de formule (C₁₅H₃₁COO⁻ ; Na⁺).",
+          "paragraphText": "Prenons l'exemple de l'huile de palme, qui contient la palmitine.\nSa saponification donne le palmitate de sodium, de formule (C₁₅H₃₁COO⁻ ; Na⁺).",
           "exercise": {
             "id": "terminale_c_chimie_l05_savon_p02_q5",
             "type": "mcq",
@@ -401,7 +401,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
               "Une base forte"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'exercice 3 du résumé donne le glycérol comme le propane-1,2,3-triol, de formule HO–CH₂–CH(OH)–CH₂–OH."
+            "explanation": "Le glycérol est le propane-1,2,3-triol, de formule HO–CH₂–CH(OH)–CH₂–OH : il porte trois groupes –OH, c'est un trialcool."
           }
         }
       ],
@@ -417,7 +417,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
             "Des matières plastiques"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé indique que les triesters font partie des corps gras et constituent les graisses et les huiles."
+          "explanation": "Les triesters (triglycérides) font partie des corps gras : ce sont les constituants des graisses et des huiles."
         },
         {
           "id": "terminale_c_chimie_l05_savon_p02_q2",
@@ -430,7 +430,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
             "C₆H₅–COOH"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le tableau du résumé donne CH₃(CH₂)₁₄COOH pour l'acide palmitique, et CH₃(CH₂)₂COOH pour l'acide butyrique."
+          "explanation": "L'acide palmitique a une longue chaîne de 15 carbones avant COOH : CH₃(CH₂)₁₄COOH. La formule CH₃(CH₂)₂COOH est celle de l'acide butyrique."
         },
         {
           "id": "terminale_c_chimie_l05_savon_p02_q3",
@@ -482,7 +482,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
             "Une base forte"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'exercice 3 du résumé donne le glycérol comme le propane-1,2,3-triol, de formule HO–CH₂–CH(OH)–CH₂–OH."
+          "explanation": "Le glycérol est le propane-1,2,3-triol, de formule HO–CH₂–CH(OH)–CH₂–OH : il porte trois groupes –OH, c'est un trialcool."
         }
       ]
     },
@@ -508,7 +508,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "Les trois liaisons ester sont coupées : le glycérol est libéré.",
           "Les trois parties acides deviennent trois palmitates de sodium."
         ],
-        "conclusion": "On obtient le glycérol et le palmitate de sodium, le savon, comme dans la résolution de la situation d'évaluation."
+        "conclusion": "On obtient le glycérol et le palmitate de sodium, qui est le savon : chaque fonction ester de la palmitine réagit avec un ion OH⁻."
       },
       "structuredSteps": [
         {
@@ -517,7 +517,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "stepTitle": "Trois ions hydroxyde par triglycéride",
           "stepTheme": "Trois ions hydroxyde par triglycéride",
           "stepBadge": "Trois ions hydroxyde par triglycéride",
-          "paragraphText": "L'équation-bilan du résumé fait intervenir 3 (Na⁺ + OH⁻) pour un triglycéride.\nChaque fonction ester consomme un ion hydroxyde, et il y en a trois.",
+          "paragraphText": "L'équation-bilan de la saponification d'un triglycéride fait intervenir 3 (Na⁺ + OH⁻) pour un triglycéride.\nChaque fonction ester consomme un ion hydroxyde, et il y en a trois.",
           "exercise": {
             "id": "terminale_c_chimie_l05_savon_p03_q1",
             "type": "mcq",
@@ -538,7 +538,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "stepTitle": "Trois molécules de savon formées",
           "stepTheme": "Trois molécules de savon formées",
           "stepBadge": "Trois molécules de savon formées",
-          "paragraphText": "En conséquence, une mole de triglycéride donne trois moles de carboxylate de sodium (savon).\nLa relation s'écrit 3n(triglycéride) = n(savon), relation utilisée dans la situation d'évaluation.",
+          "paragraphText": "En conséquence, une mole de triglycéride donne trois moles de carboxylate de sodium (savon).\nLa relation s'écrit 3n(triglycéride) = n(savon) : elle sert à calculer la masse de savon obtenue.",
           "exercise": {
             "id": "terminale_c_chimie_l05_savon_p03_q2",
             "type": "mcq",
@@ -559,7 +559,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "stepTitle": "Le savon est un carboxylate de sodium",
           "stepTheme": "Le savon est un carboxylate de sodium",
           "stepBadge": "Le savon est un carboxylate de sodium",
-          "paragraphText": "• Savon : carboxylate de sodium (ou de potassium) d'un acide gras.\nLe résumé écrit le palmitate de sodium sous la forme (C₁₅H₃₁COO⁻ ; Na⁺).",
+          "paragraphText": "• Savon : carboxylate de sodium (ou de potassium) d'un acide gras.\nPar exemple, le palmitate de sodium s'écrit (C₁₅H₃₁COO⁻ ; Na⁺).",
           "exercise": {
             "id": "terminale_c_chimie_l05_savon_p03_q3",
             "type": "mcq",
@@ -601,7 +601,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "stepTitle": "Relation entre quantités de matière",
           "stepTheme": "Relation entre quantités de matière",
           "stepBadge": "Relation entre quantités de matière",
-          "paragraphText": "L'équation-bilan donne les relations : 3n(huile) = n(savon) et n(huile) = n(glycérol).\nCe sont elles qui permettent de calculer les masses de savon et de glycérol dans la situation d'évaluation.",
+          "paragraphText": "L'équation-bilan donne les relations : 3n(huile) = n(savon) et n(huile) = n(glycérol).\nCe sont elles qui permettent de calculer les masses de savon et de glycérol obtenues à partir d'une masse d'huile.",
           "exercise": {
             "id": "terminale_c_chimie_l05_savon_p03_q5",
             "type": "mcq",
@@ -619,10 +619,10 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Le stéarate de sodium (exercice 5)",
-          "stepTheme": "Le stéarate de sodium (exercice 5)",
-          "stepBadge": "Le stéarate de sodium (exercice 5)",
-          "paragraphText": "Dans l'exercice 5 du résumé, la stéarine (triglycéride de l'acide stéarique, à 18 carbones) est traitée par un excès de soude.\nLe produit solide, le stéarate de sodium, a pour nom d'usage : un savon.",
+          "stepTitle": "Le stéarate de sodium",
+          "stepTheme": "Le stéarate de sodium",
+          "stepBadge": "Le stéarate de sodium",
+          "paragraphText": "Exemple : la stéarine (triglycéride de l'acide stéarique, à 18 carbones) est traitée par un excès de soude.\nLe produit solide, le stéarate de sodium, a pour nom d'usage : un savon.",
           "exercise": {
             "id": "terminale_c_chimie_l05_savon_p03_q6",
             "type": "mcq",
@@ -634,7 +634,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
               "Un triglycéride"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La résolution de l'exercice 5 donne son nom d'usage : le stéarate de sodium est un savon."
+            "explanation": "Le stéarate de sodium est le carboxylate de sodium d'un acide gras (l'acide stéarique) : son nom d'usage est un savon."
           }
         }
       ],
@@ -715,7 +715,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
             "Un triglycéride"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La résolution de l'exercice 5 donne son nom d'usage : le stéarate de sodium est un savon."
+          "explanation": "Le stéarate de sodium est le carboxylate de sodium d'un acide gras (l'acide stéarique) : son nom d'usage est un savon."
         }
       ]
     },
@@ -723,7 +723,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
       "id": "terminale_c_chimie_l05_savon_p04",
       "order": 4,
       "title": "La préparation d'un savon au laboratoire",
-      "summary": "Reflux de l'huile avec la soude, relargage au chlorure de sodium, filtration : le protocole du résumé.",
+      "summary": "Reflux de l'huile avec la soude, relargage au chlorure de sodium, filtration : le protocole de laboratoire.",
       "conceptExplanation": "Au laboratoire, pour fabriquer un savon, on chauffe à reflux de l'huile additionnée de soude, en solution dans de l'alcool.\nÀ la fin du chauffage, le mélange obtenu est versé dans une solution concentrée de chlorure de sodium : le savon, très peu soluble dans ces conditions, précipite (c'est le relargage).\nAprès filtration et rinçage, on peut vérifier que le solide obtenu a des propriétés détergentes : il dissout la saleté.\nLe chauffage à reflux accélère la saponification, qui est une réaction lente.",
       "keyRule": "Reflux (huile + soude dans l'alcool), puis relargage dans l'eau salée concentrée, puis filtration et rinçage.",
       "formulas": [],
@@ -735,7 +735,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "Dans une solution concentrée de chlorure de sodium, le savon est très peu soluble.",
           "Il précipite donc en un solide, que l'on sépare par filtration, puis que l'on rince."
         ],
-        "conclusion": "L'eau salée concentrée fait précipiter le savon : c'est l'étape de relargage décrite dans le résumé."
+        "conclusion": "Le savon est très peu soluble dans l'eau salée concentrée : il y précipite et on peut le séparer. C'est l'étape de relargage."
       },
       "structuredSteps": [
         {
@@ -756,7 +756,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
               "Un ester avec de l'eau pure"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la première phrase de la description de la préparation du résumé."
+            "explanation": "On chauffe à reflux l'huile additionnée de soude en solution dans de l'alcool : c'est la première étape de la préparation."
           }
         },
         {
@@ -769,7 +769,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l05_savon_p04_q2",
             "type": "mcq",
-            "prompt": "Dans le protocole du résumé, la soude est utilisée :",
+            "prompt": "Dans la préparation d'un savon au laboratoire, la soude est utilisée :",
             "options": [
               "En poudre sèche",
               "En solution dans de l'alcool",
@@ -777,7 +777,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
               "En solution dans l'acide"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé précise que l'huile est additionnée de soude en solution dans de l'alcool."
+            "explanation": "L'huile est additionnée de soude en solution dans de l'alcool, ce qui favorise le contact entre l'huile et la base."
           }
         },
         {
@@ -798,7 +798,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
               "Dissoudre le savon"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé explique que le savon, très peu soluble dans l'eau salée concentrée, y précipite."
+            "explanation": "Le savon est très peu soluble dans l'eau salée concentrée : il y précipite, ce qui permet de le récupérer."
           }
         },
         {
@@ -819,7 +819,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
               "A des propriétés détergentes et dissout la saleté"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "La description du résumé se termine par ce test : le solide obtenu dissout la saleté, c'est bien un savon."
+            "explanation": "Le test final consiste à vérifier que le solide obtenu dissout la saleté : il a des propriétés détergentes, c'est bien un savon."
           }
         },
         {
@@ -849,11 +849,11 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "stepTitle": "Les usages industriels de la saponification",
           "stepTheme": "Les usages industriels de la saponification",
           "stepBadge": "Les usages industriels de la saponification",
-          "paragraphText": "D'après la documentation du résumé, la saponification des corps gras est utilisée industriellement pour fabriquer des savons, des résines glycérophtaliques, des produits cosmétiques et des explosifs.",
+          "paragraphText": "Dans l'industrie, la saponification des corps gras est utilisée pour fabriquer des savons, des résines glycérophtaliques, des produits cosmétiques et des explosifs.",
           "exercise": {
             "id": "terminale_c_chimie_l05_savon_p04_q6",
             "type": "mcq",
-            "prompt": "Selon la documentation du résumé, la saponification industrielle sert notamment à fabriquer :",
+            "prompt": "Dans l'industrie, la saponification des corps gras sert notamment à fabriquer :",
             "options": [
               "Des engrais",
               "Des savons et des produits cosmétiques",
@@ -861,7 +861,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
               "Des médicaments uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La documentation cite les savons, les résines glycérophtaliques, les produits cosmétiques et les explosifs."
+            "explanation": "La saponification industrielle sert à fabriquer des savons, des résines glycérophtaliques, des produits cosmétiques et des explosifs."
           }
         }
       ],
@@ -877,12 +877,12 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
             "Un ester avec de l'eau pure"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la première phrase de la description de la préparation du résumé."
+          "explanation": "On chauffe à reflux l'huile additionnée de soude en solution dans de l'alcool : c'est la première étape de la préparation."
         },
         {
           "id": "terminale_c_chimie_l05_savon_p04_q2",
           "type": "mcq",
-          "prompt": "Dans le protocole du résumé, la soude est utilisée :",
+          "prompt": "Dans la préparation d'un savon au laboratoire, la soude est utilisée :",
           "options": [
             "En poudre sèche",
             "En solution dans de l'alcool",
@@ -890,7 +890,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
             "En solution dans l'acide"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé précise que l'huile est additionnée de soude en solution dans de l'alcool."
+          "explanation": "L'huile est additionnée de soude en solution dans de l'alcool, ce qui favorise le contact entre l'huile et la base."
         },
         {
           "id": "terminale_c_chimie_l05_savon_p04_q3",
@@ -903,7 +903,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
             "Dissoudre le savon"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé explique que le savon, très peu soluble dans l'eau salée concentrée, y précipite."
+          "explanation": "Le savon est très peu soluble dans l'eau salée concentrée : il y précipite, ce qui permet de le récupérer."
         },
         {
           "id": "terminale_c_chimie_l05_savon_p04_q4",
@@ -916,7 +916,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
             "A des propriétés détergentes et dissout la saleté"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "La description du résumé se termine par ce test : le solide obtenu dissout la saleté, c'est bien un savon."
+          "explanation": "Le test final consiste à vérifier que le solide obtenu dissout la saleté : il a des propriétés détergentes, c'est bien un savon."
         },
         {
           "id": "terminale_c_chimie_l05_savon_p04_q5",
@@ -934,7 +934,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l05_savon_p04_q6",
           "type": "mcq",
-          "prompt": "Selon la documentation du résumé, la saponification industrielle sert notamment à fabriquer :",
+          "prompt": "Dans l'industrie, la saponification des corps gras sert notamment à fabriquer :",
           "options": [
             "Des engrais",
             "Des savons et des produits cosmétiques",
@@ -942,7 +942,7 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
             "Des médicaments uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La documentation cite les savons, les résines glycérophtaliques, les produits cosmétiques et les explosifs."
+          "explanation": "La saponification industrielle sert à fabriquer des savons, des résines glycérophtaliques, des produits cosmétiques et des explosifs."
         }
       ]
     }

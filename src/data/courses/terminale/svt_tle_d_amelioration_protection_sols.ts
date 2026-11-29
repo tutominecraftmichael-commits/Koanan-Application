@@ -102,7 +102,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "stepTitle": "Plus d’engrais ne veut pas dire plus de rendement",
           "stepTheme": "Plus d’engrais ne veut pas dire plus de rendement",
           "stepBadge": "Plus d’engrais ne veut pas dire plus de rendement",
-          "paragraphText": "Piège relevé dans l’activité d’application : affirmer qu’une quantité trop élevée d’engrais chimique est bénéfique est faux.\nAu-delà de 150 kg par hectare, le rendement diminue, de 80 quintaux par hectare jusqu’à 40 quintaux par hectare.",
+          "paragraphText": "Piège : affirmer qu’une quantité très élevée d’engrais chimique est bénéfique est faux.\nAu-delà de 150 kg par hectare, le rendement diminue, de 80 quintaux par hectare jusqu’à 40 quintaux par hectare.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p01_q4",
             "type": "mcq",
@@ -114,7 +114,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
               "Deviennent toxiques pour les plantes, d’où la baisse du rendement"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le corrigé de l’activité d’application confirme que, à doses élevées, l’engrais chimique devient toxique pour le sol et les plantes."
+            "explanation": "Le rendement augmente jusqu’à 150 kg d’engrais par hectare (80 quintaux par hectare), puis chute jusqu’à 40 quintaux par hectare : à doses élevées, l’engrais chimique devient toxique pour le sol et les plantes."
           }
         },
         {
@@ -144,7 +144,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "stepTitle": "L’effet immédiat mais bref des engrais chimiques",
           "stepTheme": "L’effet immédiat mais bref des engrais chimiques",
           "stepBadge": "L’effet immédiat mais bref des engrais chimiques",
-          "paragraphText": "L’activité d’application 3 de la leçon complète le portrait : les engrais chimiques se dissolvent dans la solution du sol et libèrent des éléments minéraux directement assimilables.\nLeur effet est immédiat, mais il ne dure que le temps d’une récolte.",
+          "paragraphText": "Les engrais chimiques se dissolvent dans la solution du sol et libèrent des éléments minéraux directement assimilables.\nLeur effet est immédiat, mais il ne dure que le temps d’une récolte.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p01_q6",
             "type": "mcq",
@@ -156,7 +156,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
               "Sans effet sur les plantes"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "D’après le texte à compléter corrigé dans la leçon, l’effet des engrais chimiques est immédiat mais ne dure que le temps d’une récolte."
+            "explanation": "Les éléments minéraux des engrais chimiques sont directement absorbés : l’effet est immédiat, mais ils sont vite consommés ou lessivés, donc l’effet ne dure que le temps d’une récolte."
           }
         }
       ],
@@ -211,7 +211,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
             "Deviennent toxiques pour les plantes, d’où la baisse du rendement"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le corrigé de l’activité d’application confirme que, à doses élevées, l’engrais chimique devient toxique pour le sol et les plantes."
+          "explanation": "Le rendement augmente jusqu’à 150 kg d’engrais par hectare (80 quintaux par hectare), puis chute jusqu’à 40 quintaux par hectare : à doses élevées, l’engrais chimique devient toxique pour le sol et les plantes."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p01_q5",
@@ -237,7 +237,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
             "Sans effet sur les plantes"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "D’après le texte à compléter corrigé dans la leçon, l’effet des engrais chimiques est immédiat mais ne dure que le temps d’une récolte."
+          "explanation": "Les éléments minéraux des engrais chimiques sont directement absorbés : l’effet est immédiat, mais ils sont vite consommés ou lessivés, donc l’effet ne dure que le temps d’une récolte."
         }
       ]
     },
@@ -384,7 +384,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
               "Être mélangés à la chaux"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "L’activité d’application 2 de la leçon retient comme juste l’affirmation : les engrais organiques sont minéralisés avant d’être assimilés."
+            "explanation": "La matière organique n’est pas directement assimilable : les micro-organismes du sol doivent d’abord la décomposer et la minéraliser pour libérer des éléments minéraux absorbables."
           }
         }
       ],
@@ -465,7 +465,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
             "Être mélangés à la chaux"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "L’activité d’application 2 de la leçon retient comme juste l’affirmation : les engrais organiques sont minéralisés avant d’être assimilés."
+          "explanation": "La matière organique n’est pas directement assimilable : les micro-organismes du sol doivent d’abord la décomposer et la minéraliser pour libérer des éléments minéraux absorbables."
         }
       ]
     },
@@ -849,7 +849,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "stepTitle": "L’intérêt de l’amendement calcaire en évaluation",
           "stepTheme": "L’intérêt de l’amendement calcaire en évaluation",
           "stepBadge": "L’intérêt de l’amendement calcaire en évaluation",
-          "paragraphText": "L’activité d’application 2 de la leçon retient comme juste l’affirmation : l’amendement calcaire élève le pH des sols acides.\nC’est exactement le problème du sol diagnostiqué, avec son pH de 4,5.",
+          "paragraphText": "L’amendement calcaire (apport de chaux ou de calcaire) élève le pH des sols acides.\nC’est exactement le remède pour un sol acide de pH 4,5.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p04_q7",
             "type": "mcq",
@@ -1059,7 +1059,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
               "De support et d’aliments aux micro-organismes du sol"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "L’activité d’application 2 retient comme juste que l’amendement humifère sert de support et d’aliments aux micro-organismes du sol."
+            "explanation": "L’amendement humifère sert de support et d’aliments aux micro-organismes du sol, qui améliorent ensuite sa structure."
           }
         },
         {
@@ -1068,19 +1068,19 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "stepTitle": "L’humus n’apporte pas que de l’humus",
           "stepTheme": "L’humus n’apporte pas que de l’humus",
           "stepBadge": "L’humus n’apporte pas que de l’humus",
-          "paragraphText": "Piège relevé dans l’activité d’application 2 : affirmer que les engrais organiques apportent uniquement de l’humus au sol est faux.\nLeur minéralisation fournit aussi des éléments minéraux assimilables par les plantes.",
+          "paragraphText": "Piège : affirmer que les engrais organiques apportent uniquement de l’humus au sol est faux.\nLeur minéralisation fournit aussi des éléments minéraux assimilables par les plantes.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p05_q5",
             "type": "mcq",
             "prompt": "L’affirmation « les engrais organiques apportent uniquement de l’humus au sol » est :",
             "options": [
               "Fausse, car leur minéralisation libère aussi des éléments minéraux",
-              "Vraie, selon le corrigé de la leçon",
+              "Vraie, car ils ne contiennent aucun élément minéral",
               "Vraie uniquement pour le fumier",
               "Sans lien avec la minéralisation"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le corrigé de l’activité d’application 2 ne retient pas cette affirmation parmi les justes : les affirmations justes sont 1, 2 et 3."
+            "explanation": "L’affirmation est fausse : en plus de l’humus, la minéralisation des engrais organiques libère des éléments minéraux assimilables par les plantes."
           }
         },
         {
@@ -1096,7 +1096,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
             "prompt": "Les amendements humifères sont :",
             "options": [
               "Des apports de chaux vive",
-              "La source de l’humus et le support des micro-organismes",
+              "Les apports qui donnent l’humus et nourrissent les micro-organismes",
               "Des engrais chimiques N, P, K",
               "Des cultures laissées au repos"
             ],
@@ -1156,7 +1156,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
             "De support et d’aliments aux micro-organismes du sol"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "L’activité d’application 2 retient comme juste que l’amendement humifère sert de support et d’aliments aux micro-organismes du sol."
+          "explanation": "L’amendement humifère sert de support et d’aliments aux micro-organismes du sol, qui améliorent ensuite sa structure."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p05_q5",
@@ -1164,12 +1164,12 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "prompt": "L’affirmation « les engrais organiques apportent uniquement de l’humus au sol » est :",
           "options": [
             "Fausse, car leur minéralisation libère aussi des éléments minéraux",
-            "Vraie, selon le corrigé de la leçon",
+            "Vraie, car ils ne contiennent aucun élément minéral",
             "Vraie uniquement pour le fumier",
             "Sans lien avec la minéralisation"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le corrigé de l’activité d’application 2 ne retient pas cette affirmation parmi les justes : les affirmations justes sont 1, 2 et 3."
+          "explanation": "L’affirmation est fausse : en plus de l’humus, la minéralisation des engrais organiques libère des éléments minéraux assimilables par les plantes."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p05_q6",
@@ -1177,7 +1177,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "prompt": "Les amendements humifères sont :",
           "options": [
             "Des apports de chaux vive",
-            "La source de l’humus et le support des micro-organismes",
+            "Les apports qui donnent l’humus et nourrissent les micro-organismes",
             "Des engrais chimiques N, P, K",
             "Des cultures laissées au repos"
           ],
@@ -1195,7 +1195,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
       "keyRule": "Paillage contre la battance et l’érosion, jachère pour le repos, assolement contre l’épuisement, terrassement contre le ruissellement, engazonnement pour couvrir.",
       "formulas": [],
       "workedExample": {
-        "title": "Choisir entre engrais azoté et engrais vert pour le riz (situation d’évaluation)",
+        "title": "Choisir entre engrais azoté et engrais vert pour le riz",
         "statement": "Des parcelles de riz donnent 2100 kg par hectare sans amélioration (témoin), 3800 kg par hectare avec 60 kg d’engrais azotés par hectare et 5900 kg par hectare avec une légumineuse comme engrais vert. Déduis la technique qui convient le mieux.",
         "methodSteps": [
           "La parcelle témoin, pauvre en éléments minéraux assimilables, donne le plus faible rendement.",
@@ -1316,7 +1316,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "stepTitle": "Associer chaque technique à sa description",
           "stepTheme": "Associer chaque technique à sa description",
           "stepBadge": "Associer chaque technique à sa description",
-          "paragraphText": "Piège : confondre paillage et jachère, qui protègent tous deux le sol mais différemment.\nL’activité d’application 1 donne les bonnes paires : assolement et alternance des cultures, jachère et mise au repos, paillage et matière végétale morte sur le sol, terrassement et bandes planes en travers d’une pente.",
+          "paragraphText": "Piège : confondre paillage et jachère, qui protègent tous deux le sol mais différemment.\nLes bonnes paires : assolement et alternance des cultures, jachère et mise au repos, paillage et matière végétale morte sur le sol, terrassement et bandes planes en travers d’une pente.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p06_q6",
             "type": "mcq",
@@ -1328,7 +1328,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
               "Le terrassement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé de l’activité d’application 1 associe la matière végétale morte sur le sol au paillage."
+            "explanation": "Le paillage consiste à couvrir le sol de matière végétale morte (paille, feuilles) ; la jachère, elle, est la mise au repos du sol."
           }
         },
         {
@@ -1337,7 +1337,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "stepTitle": "Le meilleur rendement du riz avec la légumineuse",
           "stepTheme": "Le meilleur rendement du riz avec la légumineuse",
           "stepBadge": "Le meilleur rendement du riz avec la légumineuse",
-          "paragraphText": "Dans la situation d’évaluation, le riz rend 2100 kg par hectare sur la parcelle témoin et 3800 kg par hectare avec l’engrais azoté.\nAvec la légumineuse comme engrais vert, le rendement atteint 5900 kg par hectare, le meilleur des trois.",
+          "paragraphText": "Des parcelles de riz rendent 2100 kg par hectare sans amélioration (témoin) et 3800 kg par hectare avec 60 kg d’engrais azotés par hectare.\nAvec une légumineuse comme engrais vert, le rendement atteint 5900 kg par hectare, le meilleur des trois.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p06_q7",
             "type": "mcq",
@@ -1349,7 +1349,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
               "Une dose de 300 kg par hectare d’engrais"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le tableau de la situation d’évaluation donne 5900 kg par hectare avec la légumineuse, contre 3800 avec l’engrais azoté et 2100 pour le témoin."
+            "explanation": "On compare les rendements : 5900 kg par hectare avec la légumineuse, contre 3800 avec l’engrais azoté et 2100 pour le témoin."
           }
         }
       ],
@@ -1430,7 +1430,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
             "Le terrassement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé de l’activité d’application 1 associe la matière végétale morte sur le sol au paillage."
+          "explanation": "Le paillage consiste à couvrir le sol de matière végétale morte (paille, feuilles) ; la jachère, elle, est la mise au repos du sol."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p06_q7",
@@ -1443,7 +1443,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
             "Une dose de 300 kg par hectare d’engrais"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le tableau de la situation d’évaluation donne 5900 kg par hectare avec la légumineuse, contre 3800 avec l’engrais azoté et 2100 pour le témoin."
+          "explanation": "On compare les rendements : 5900 kg par hectare avec la légumineuse, contre 3800 avec l’engrais azoté et 2100 pour le témoin."
         }
       ]
     }

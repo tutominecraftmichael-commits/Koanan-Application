@@ -50,7 +50,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "Spécifique"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé la classe parmi les barrières mécaniques."
+            "explanation": "La peau arrête physiquement les microbes : sa couche cornée, constamment renouvelée, est imperméable à la plupart d'entre eux. C'est donc une barrière mécanique."
           }
         },
         {
@@ -71,7 +71,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "La moelle osseuse"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document 2 cite ces trois sécrétions contenant le lysozyme."
+            "explanation": "Le lysozyme est une enzyme qui détruit la paroi de nombreuses bactéries ; il est présent dans les larmes, le mucus nasal et la salive, qui font partie des barrières chimiques."
           }
         },
         {
@@ -92,7 +92,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "De l’acide gastrique"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la définition du résumé."
+            "explanation": "La barrière biologique est formée de bactéries non pathogènes du tube digestif : elles occupent le milieu et y maintiennent des conditions défavorables aux microbes pathogènes."
           }
         },
         {
@@ -113,7 +113,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "La cytolyse par perforine"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les manifestations listées dans le résumé."
+            "explanation": "La réaction inflammatoire se manifeste localement par chaleur, rougeur, douleur, enflure et perte des fonctions des tissus. Les anticorps spécifiques et la perforine relèvent de la défense spécifique."
           }
         },
         {
@@ -134,7 +134,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "Cellulaire à lymphocytes T"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé conclut à une défense innée, immédiate et non propre à un antigène déterminé."
+            "explanation": "Les barrières naturelles agissent immédiatement, dès la naissance, et arrêtent tous les microbes sans tenir compte de leur nature : c'est une défense innée et non spécifique."
           }
         },
         {
@@ -171,7 +171,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "Spécifique"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé la classe parmi les barrières mécaniques."
+          "explanation": "La peau arrête physiquement les microbes : sa couche cornée, constamment renouvelée, est imperméable à la plupart d'entre eux. C'est donc une barrière mécanique."
         },
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p01_q2",
@@ -184,7 +184,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "La moelle osseuse"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document 2 cite ces trois sécrétions contenant le lysozyme."
+          "explanation": "Le lysozyme est une enzyme qui détruit la paroi de nombreuses bactéries ; il est présent dans les larmes, le mucus nasal et la salive, qui font partie des barrières chimiques."
         },
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p01_q3",
@@ -197,7 +197,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "De l’acide gastrique"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la définition du résumé."
+          "explanation": "La barrière biologique est formée de bactéries non pathogènes du tube digestif : elles occupent le milieu et y maintiennent des conditions défavorables aux microbes pathogènes."
         },
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p01_q4",
@@ -210,7 +210,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "La cytolyse par perforine"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les manifestations listées dans le résumé."
+          "explanation": "La réaction inflammatoire se manifeste localement par chaleur, rougeur, douleur, enflure et perte des fonctions des tissus. Les anticorps spécifiques et la perforine relèvent de la défense spécifique."
         },
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p01_q5",
@@ -223,7 +223,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "Cellulaire à lymphocytes T"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé conclut à une défense innée, immédiate et non propre à un antigène déterminé."
+          "explanation": "Les barrières naturelles agissent immédiatement, dès la naissance, et arrêtent tous les microbes sans tenir compte de leur nature : c'est une défense innée et non spécifique."
         },
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p01_q6",
@@ -277,7 +277,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "Sécréter de la perforine"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la définition du résumé."
+            "explanation": "La barrière biologique est formée de bactéries non pathogènes du tube digestif : elles occupent le milieu et y maintiennent des conditions défavorables aux microbes pathogènes."
           }
         },
         {
@@ -298,7 +298,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "Les lymphocytes B"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé dit que c’est d’abord les polynucléaires."
+            "explanation": "Les polynucléaires (microphages) arrivent les premiers à la plaie ; les macrophages, issus des monocytes, viennent ensuite intensifier la lutte."
           }
         },
         {
@@ -319,7 +319,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "Les anticorps circulants"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé nomme les ganglions comme seconde barrière."
+            "explanation": "Si les microbes franchissent la plaie, ils sont transportés par la lymphe jusqu'aux ganglions lymphatiques, qui forment la seconde barrière (d'où l'adénite)."
           }
         },
         {
@@ -361,7 +361,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "Est transformée en toxémie"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est le deuxième cas décrit dans le résumé."
+            "explanation": "Trois cas sont possibles après la phagocytose : les bactéries sont détruites (l'infection régresse), elles restent intactes (l'infection reste stationnaire), ou elles se multiplient et gagnent l'organisme (généralisation)."
           }
         },
         {
@@ -398,7 +398,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "Sécréter de la perforine"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la définition du résumé."
+          "explanation": "La barrière biologique est formée de bactéries non pathogènes du tube digestif : elles occupent le milieu et y maintiennent des conditions défavorables aux microbes pathogènes."
         },
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p02_q2",
@@ -411,7 +411,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "Les lymphocytes B"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé dit que c’est d’abord les polynucléaires."
+          "explanation": "Les polynucléaires (microphages) arrivent les premiers à la plaie ; les macrophages, issus des monocytes, viennent ensuite intensifier la lutte."
         },
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p02_q3",
@@ -424,7 +424,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "Les anticorps circulants"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé nomme les ganglions comme seconde barrière."
+          "explanation": "Si les microbes franchissent la plaie, ils sont transportés par la lymphe jusqu'aux ganglions lymphatiques, qui forment la seconde barrière (d'où l'adénite)."
         },
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p02_q4",
@@ -450,7 +450,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "Est transformée en toxémie"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est le deuxième cas décrit dans le résumé."
+          "explanation": "Trois cas sont possibles après la phagocytose : les bactéries sont détruites (l'infection régresse), elles restent intactes (l'infection reste stationnaire), ou elles se multiplient et gagnent l'organisme (généralisation)."
         },
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p02_q6",
@@ -546,7 +546,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "Chimique"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé emploie défense spécifique ou acquise."
+            "explanation": "La défense spécifique s'acquiert au contact d'un antigène précis : on l'appelle donc aussi défense acquise, par opposition à la défense innée."
           }
         },
         {
@@ -651,7 +651,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "Chimique"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé emploie défense spécifique ou acquise."
+          "explanation": "La défense spécifique s'acquiert au contact d'un antigène précis : on l'appelle donc aussi défense acquise, par opposition à la défense innée."
         },
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p03_q4",
@@ -744,7 +744,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_svt_l05_systeme_defense_organisme_p04_q2",
             "type": "mcq",
-            "prompt": "Combien de classes d’immunoglobulines le résumé distingue-t-il ?",
+            "prompt": "Combien de classes d'immunoglobulines (anticorps) distingue-t-on ?",
             "options": [
               "3 classes",
               "5 classes : IgA, IgE, IgD, IgG et IgM",
@@ -752,7 +752,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "8 classes"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La liste du résumé comporte exactement ces 5 classes."
+            "explanation": "On distingue 5 classes d'immunoglobulines : IgA, IgE, IgD, IgG et IgM."
           }
         },
         {
@@ -773,7 +773,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "Le CMH seul"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé parle de fixation et d’activation par le complexe immun."
+            "explanation": "Le complément est inactif tant qu'il n'est pas fixé : c'est la fixation sur le complexe antigène-anticorps (complexe immun) qui active ses fractions et entraîne la lyse."
           }
         },
         {
@@ -782,7 +782,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "stepTitle": "Les IgG et le complément",
           "stepTheme": "Les IgG et le complément",
           "stepBadge": "Les IgG et le complément",
-          "paragraphText": "Ce sont les IgG qui provoquent l’activation du complément selon le résumé.\nLes anticorps aident aussi la phagocytose et la lyse par les cellules tueuses.",
+          "paragraphText": "Ce sont les IgG qui provoquent l'activation du complément.\nLes anticorps aident aussi la phagocytose et la lyse par les cellules tueuses.",
           "exercise": {
             "id": "terminale_c_svt_l05_systeme_defense_organisme_p04_q4",
             "type": "mcq",
@@ -794,7 +794,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "Les IgD"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est la phrase précise du résumé."
+            "explanation": "Parmi les 5 classes d'anticorps, ce sont les IgG qui, fixées sur l'antigène, provoquent l'activation du complément."
           }
         },
         {
@@ -815,7 +815,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "Sans anticorps"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les deux adjectifs du résumé."
+            "explanation": "Le sérum apporte des anticorps tout faits : la protection est immédiate, mais momentanée car le receveur ne fabrique pas lui-même ces anticorps, qui finissent par disparaître."
           }
         },
         {
@@ -824,7 +824,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "stepTitle": "Les plasmocytes producteurs d’anticorps",
           "stepTheme": "Les plasmocytes producteurs d’anticorps",
           "stepBadge": "Les plasmocytes producteurs d’anticorps",
-          "paragraphText": "Exemple de l’exercice 3 corrigé : chez l’individu infecté par le bacille tétanique, les lymphocytes B se transforment en partie en plasmocytes producteurs d’anticorps antitétaniques, dont le taux augmente.\nChez le non infecté, sans plasmocytes nouveaux, le taux reste nul.",
+          "paragraphText": "Exemple : chez un individu infecté par le bacille tétanique, une partie des lymphocytes B se transforment en plasmocytes producteurs d'anticorps antitétaniques, dont le taux dans le sang augmente.\nChez un individu non infecté, il ne se forme pas de nouveaux plasmocytes : le taux d'anticorps antitétaniques reste nul.",
           "exercise": {
             "id": "terminale_c_svt_l05_systeme_defense_organisme_p04_q6",
             "type": "mcq",
@@ -836,7 +836,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "Les lymphocytes T cytotoxiques seuls"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la déduction du corrigé de l’exercice 3."
+            "explanation": "Le taux d'anticorps antitétaniques n'augmente que là où des lymphocytes B se sont transformés en plasmocytes : ce sont donc les plasmocytes qui sécrètent ces anticorps."
           }
         }
       ],
@@ -857,7 +857,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p04_q2",
           "type": "mcq",
-          "prompt": "Combien de classes d’immunoglobulines le résumé distingue-t-il ?",
+          "prompt": "Combien de classes d'immunoglobulines (anticorps) distingue-t-on ?",
           "options": [
             "3 classes",
             "5 classes : IgA, IgE, IgD, IgG et IgM",
@@ -865,7 +865,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "8 classes"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La liste du résumé comporte exactement ces 5 classes."
+          "explanation": "On distingue 5 classes d'immunoglobulines : IgA, IgE, IgD, IgG et IgM."
         },
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p04_q3",
@@ -878,7 +878,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "Le CMH seul"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé parle de fixation et d’activation par le complexe immun."
+          "explanation": "Le complément est inactif tant qu'il n'est pas fixé : c'est la fixation sur le complexe antigène-anticorps (complexe immun) qui active ses fractions et entraîne la lyse."
         },
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p04_q4",
@@ -891,7 +891,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "Les IgD"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est la phrase précise du résumé."
+          "explanation": "Parmi les 5 classes d'anticorps, ce sont les IgG qui, fixées sur l'antigène, provoquent l'activation du complément."
         },
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p04_q5",
@@ -904,7 +904,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "Sans anticorps"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les deux adjectifs du résumé."
+          "explanation": "Le sérum apporte des anticorps tout faits : la protection est immédiate, mais momentanée car le receveur ne fabrique pas lui-même ces anticorps, qui finissent par disparaître."
         },
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p04_q6",
@@ -917,7 +917,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "Les lymphocytes T cytotoxiques seuls"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la déduction du corrigé de l’exercice 3."
+          "explanation": "Le taux d'anticorps antitétaniques n'augmente que là où des lymphocytes B se sont transformés en plasmocytes : ce sont donc les plasmocytes qui sécrètent ces anticorps."
         }
       ]
     },
@@ -926,12 +926,12 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
       "order": 5,
       "title": "La réponse immunitaire à médiation cellulaire et les lymphocytes",
       "summary": "Contre le bacille de Koch, seuls les lymphocytes vivants transfèrent la protection ; B et T naissent dans la moelle et mûrissent en des lieux différents.",
-      "conceptExplanation": "Dans l’expérience 3, le cobaye B1 qui reçoit le sérum d’un cobaye immunisé contre le bacille de Koch meurt, alors que B2, qui reçoit des lymphocytes vivants du cobaye immunisé, survit au bacille de Koch.\nL’élément protecteur n’est donc pas un constituant du sérum : ce sont les lymphocytes transférés qui sont le support de la protection. Il s’agit de la réponse immunitaire à médiation cellulaire.\nLes cellules de l’immunité, les lymphocytes, prennent naissance dans la moelle osseuse et acquièrent leur maturité dans des lieux différents : la moelle osseuse pour les lymphocytes B et le thymus pour les lymphocytes T.\nLes organes lymphoïdes comme les ganglions lymphatiques et la rate sont les lieux de leur stockage et de leur multiplication.",
+      "conceptExplanation": "Expérience : on dispose d'un cobaye immunisé contre le bacille de Koch (agent de la tuberculose). Le cobaye B1 reçoit le sérum de ce cobaye immunisé, puis le bacille de Koch : il meurt. Le cobaye B2 reçoit des lymphocytes vivants du cobaye immunisé, puis le bacille de Koch : il survit.\nL'élément protecteur n'est donc pas un constituant du sérum : ce sont les lymphocytes transférés qui portent la protection. Il s'agit de la réponse immunitaire à médiation cellulaire.\nLes cellules de l'immunité, les lymphocytes, prennent naissance dans la moelle osseuse et acquièrent leur maturité dans des lieux différents : la moelle osseuse pour les lymphocytes B et le thymus pour les lymphocytes T.\nLes organes lymphoïdes comme les ganglions lymphatiques et la rate sont les lieux de leur stockage et de leur multiplication.",
       "keyRule": "Cellulaire = lymphocytes vivants comme support ; B mûrissent dans la moelle, T dans le thymus.",
       "formulas": [],
       "workedExample": {
-        "title": "Expérience 3 : sérum contre lymphocytes contre le bacille de Koch",
-        "statement": "Compare le sort de B1 et B2 et conclus sur le support de la protection contre le bacille de Koch.",
+        "title": "Sérum contre lymphocytes face au bacille de Koch",
+        "statement": "Un cobaye est immunisé contre le bacille de Koch. Le cobaye B1 reçoit le sérum de ce cobaye immunisé, le cobaye B2 reçoit ses lymphocytes vivants ; puis on injecte le bacille de Koch aux deux. B1 meurt, B2 survit. Compare le sort de B1 et B2 et conclus : quel élément transporte la protection contre le bacille de Koch ?",
         "methodSteps": [
           "B1 reçoit du sérum d’immunisé et meurt : le sérum ne protège pas ici.",
           "B2 reçoit des lymphocytes vivants d’immunisé et survit.",
@@ -946,7 +946,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "stepTitle": "Définition de la réponse cellulaire",
           "stepTheme": "Définition de la réponse cellulaire",
           "stepBadge": "Définition de la réponse cellulaire",
-          "paragraphText": "• Réponse immunitaire à médiation cellulaire : réponse dont le support de protection est constitué par les lymphocytes vivants transférés.\nElle est mise en évidence contre le bacille de Koch dans l’expérience 3.",
+          "paragraphText": "• Réponse immunitaire à médiation cellulaire : réponse dont la protection est portée par les lymphocytes vivants transférés.\nElle est mise en évidence contre le bacille de Koch : le cobaye qui reçoit les lymphocytes d'un cobaye immunisé survit, celui qui reçoit seulement son sérum meurt.",
           "exercise": {
             "id": "terminale_c_svt_l05_systeme_defense_organisme_p05_q1",
             "type": "mcq",
@@ -979,7 +979,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "Le foie"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document 13 oppose moelle pour B et thymus pour T."
+            "explanation": "Les lymphocytes naissent tous dans la moelle osseuse ; les B y mûrissent, alors que les T migrent et mûrissent dans le thymus."
           }
         },
         {
@@ -1000,7 +1000,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "Uniquement le sang"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la phrase qui suit le document 13."
+            "explanation": "Les ganglions lymphatiques et la rate sont des organes lymphoïdes : les lymphocytes y sont stockés et s'y multiplient."
           }
         },
         {
@@ -1030,11 +1030,11 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "stepTitle": "Les lymphocytes T ne produisent pas d’anticorps",
           "stepTheme": "Les lymphocytes T ne produisent pas d’anticorps",
           "stepBadge": "Les lymphocytes T ne produisent pas d’anticorps",
-          "paragraphText": "Piège de l’exercice 1 corrigé : l’affirmation selon laquelle les lymphocytes T peuvent produire des anticorps est fausse.\nLes anticorps sont produits par les plasmocytes issus des lymphocytes B ; les affirmations sur la coopération cellulaire et les anticorps du sérum sont vraies.",
+          "paragraphText": "Piège : l'affirmation selon laquelle les lymphocytes T peuvent produire des anticorps est fausse.\nLes anticorps sont produits par les plasmocytes issus des lymphocytes B ; en revanche, il est vrai que les cellules immunitaires coopèrent et que le sérum contient des anticorps.",
           "exercise": {
             "id": "terminale_c_svt_l05_systeme_defense_organisme_p05_q5",
             "type": "mcq",
-            "prompt": "D’après le corrigé de l’exercice 1, les lymphocytes T produisent des anticorps :",
+            "prompt": "Vrai ou faux : les lymphocytes T produisent des anticorps.",
             "options": [
               "Vrai",
               "Faux",
@@ -1042,7 +1042,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "Uniquement dans le sérum"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé répond faux à cette affirmation."
+            "explanation": "C'est faux : seuls les plasmocytes, issus des lymphocytes B, produisent des anticorps. Les lymphocytes T agissent autrement (aide aux autres cellules, destruction par contact)."
           }
         },
         {
@@ -1092,7 +1092,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "Le foie"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document 13 oppose moelle pour B et thymus pour T."
+          "explanation": "Les lymphocytes naissent tous dans la moelle osseuse ; les B y mûrissent, alors que les T migrent et mûrissent dans le thymus."
         },
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p05_q3",
@@ -1105,7 +1105,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "Uniquement le sang"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la phrase qui suit le document 13."
+          "explanation": "Les ganglions lymphatiques et la rate sont des organes lymphoïdes : les lymphocytes y sont stockés et s'y multiplient."
         },
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p05_q4",
@@ -1123,7 +1123,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p05_q5",
           "type": "mcq",
-          "prompt": "D’après le corrigé de l’exercice 1, les lymphocytes T produisent des anticorps :",
+          "prompt": "Vrai ou faux : les lymphocytes T produisent des anticorps.",
           "options": [
             "Vrai",
             "Faux",
@@ -1131,7 +1131,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "Uniquement dans le sérum"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé répond faux à cette affirmation."
+          "explanation": "C'est faux : seuls les plasmocytes, issus des lymphocytes B, produisent des anticorps. Les lymphocytes T agissent autrement (aide aux autres cellules, destruction par contact)."
         },
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p05_q6",
@@ -1227,7 +1227,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "AMP"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé donne Human Leucocyte Antigen, HLA."
+            "explanation": "CMH signifie Complexe Majeur d'Histocompatibilité ; chez l'humain on l'appelle aussi HLA, pour Human Leucocyte Antigen."
           }
         },
         {
@@ -1257,11 +1257,11 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "stepTitle": "Un CMH différent n’est pas reconnu comme soi",
           "stepTheme": "Un CMH différent n’est pas reconnu comme soi",
           "stepBadge": "Un CMH différent n’est pas reconnu comme soi",
-          "paragraphText": "Piège de l’exercice 1 corrigé : une cellule ayant un CMH différent n’est pas reconnue comme un soi par les lymphocytes T ; l’affirmation contraire est fausse.\nLa différence de CMH déclenche au contraire la réaction de rejet.",
+          "paragraphText": "Piège : une cellule ayant un CMH différent n'est pas reconnue comme un soi par les lymphocytes T ; l'affirmation contraire est fausse.\nLa différence de CMH déclenche au contraire la réaction de rejet.",
           "exercise": {
             "id": "terminale_c_svt_l05_systeme_defense_organisme_p06_q5",
             "type": "mcq",
-            "prompt": "D’après le corrigé, un CMH différent est reconnu comme soi par les lymphocytes T :",
+            "prompt": "Vrai ou faux : une cellule portant un CMH différent est reconnue comme soi par les lymphocytes T.",
             "options": [
               "Vrai",
               "Faux",
@@ -1269,7 +1269,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "Uniquement chez les jumeaux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé répond faux à cette affirmation."
+            "explanation": "C'est faux : seuls les plasmocytes, issus des lymphocytes B, produisent des anticorps. Les lymphocytes T agissent autrement (aide aux autres cellules, destruction par contact)."
           }
         },
         {
@@ -1332,7 +1332,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "AMP"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé donne Human Leucocyte Antigen, HLA."
+          "explanation": "CMH signifie Complexe Majeur d'Histocompatibilité ; chez l'humain on l'appelle aussi HLA, pour Human Leucocyte Antigen."
         },
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p06_q4",
@@ -1350,7 +1350,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p06_q5",
           "type": "mcq",
-          "prompt": "D’après le corrigé, un CMH différent est reconnu comme soi par les lymphocytes T :",
+          "prompt": "Vrai ou faux : une cellule portant un CMH différent est reconnue comme soi par les lymphocytes T.",
           "options": [
             "Vrai",
             "Faux",
@@ -1358,7 +1358,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "Uniquement chez les jumeaux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé répond faux à cette affirmation."
+          "explanation": "C'est faux : seuls les plasmocytes, issus des lymphocytes B, produisent des anticorps. Les lymphocytes T agissent autrement (aide aux autres cellules, destruction par contact)."
         },
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p06_q6",
@@ -1384,8 +1384,8 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
       "keyRule": "Trois phases à retenir dans l’ordre : reconnaissance, activation-différenciation, phase effectrice.",
       "formulas": [],
       "workedExample": {
-        "title": "Les anticorps du nouveau-né (situation d’évaluation)",
-        "statement": "À partir des courbes d’anticorps maternels et de l’enfant, justifie la protection du fœtus et la sensibilité de l’enfant entre le 5e et le 8e mois.",
+        "title": "Les anticorps du nouveau-né",
+        "statement": "Deux courbes suivent le taux d'anticorps dans le sang de l'enfant, avant et après la naissance : les anticorps d'origine maternelle, passés par le placenta, augmentent jusqu'à la naissance, puis diminuent et s'annulent entre 6 et 8 mois ; les anticorps produits par l'enfant apparaissent à la naissance et augmentent lentement, en restant faibles les premiers mois. Justifie la protection du fœtus et la sensibilité de l'enfant aux infections entre le 5e et le 8e mois.",
         "methodSteps": [
           "Les anticorps d’origine maternelle augmentent jusqu’à la naissance puis diminuent et s’annulent entre 6 et 8 mois.",
           "Les anticorps produits par l’enfant augmentent dès la naissance mais restent encore faibles les premiers mois.",
@@ -1475,7 +1475,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "La myokinase"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le document 19 et le texte décrivent ce mécanisme."
+            "explanation": "Les lymphocytes T cytotoxiques libèrent la perforine, qui s'incorpore à la membrane de la cellule cible et y forme des pores : l'eau entre, la cellule gonfle et éclate (cytolyse)."
           }
         },
         {
@@ -1517,7 +1517,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "La peau et les muqueuses"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la conclusion du mécanisme et l’affirmation vraie de l’exercice 1."
+            "explanation": "Quel que soit le type de réponse, macrophages, lymphocytes T et lymphocytes B collaborent : le macrophage présente l'antigène, les T4 activent les autres lymphocytes. C'est la coopération cellulaire."
           }
         },
         {
@@ -1593,7 +1593,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "La myokinase"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le document 19 et le texte décrivent ce mécanisme."
+          "explanation": "Les lymphocytes T cytotoxiques libèrent la perforine, qui s'incorpore à la membrane de la cellule cible et y forme des pores : l'eau entre, la cellule gonfle et éclate (cytolyse)."
         },
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p07_q5",
@@ -1619,7 +1619,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "La peau et les muqueuses"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la conclusion du mécanisme et l’affirmation vraie de l’exercice 1."
+          "explanation": "Quel que soit le type de réponse, macrophages, lymphocytes T et lymphocytes B collaborent : le macrophage présente l'antigène, les T4 activent les autres lymphocytes. C'est la coopération cellulaire."
         },
         {
           "id": "terminale_c_svt_l05_systeme_defense_organisme_p07_q7",

@@ -1115,7 +1115,7 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           "stepTheme": "La solution de $y'' = -9y$ avec $y\\left(\\frac{\\pi}{9}\\right) = 0$ et $y'\\left(\\frac{\\pi}{9}\\right) = 1$",
           "stepBadge": "La solution de $y'' = -9y$ avec $y\\left(\\frac{\\pi}{9}\\right) = 0$ et $y'\\left(\\frac{\\pi}{9}\\right) = 1$",
           "paragraphText": "• Les solutions de $y'' = -9y$ sont $x \\mapsto a\\cos 3x + b\\sin 3x$, de dérivée $x \\mapsto -3a\\sin 3x + 3b\\cos 3x$.\nLa condition $y\\left(\\frac{\\pi}{9}\\right) = 0$ donne $\\frac{a}{2} + \\frac{b\\sqrt{3}}{2} = 0$ ; la condition $y'\\left(\\frac{\\pi}{9}\\right) = 1$ donne $-\\frac{3a\\sqrt{3}}{2} + \\frac{3b}{2} = 1$.\nOn obtient $a = -\\frac{\\sqrt{3}}{6}$ et $b = \\frac{1}{6}$ : la solution est $x \\mapsto -\\frac{\\sqrt{3}}{6}\\cos 3x + \\frac{1}{6}\\sin 3x$.",
-          "konanTip": "Dans le livre H5P 2025, le premier élément de l'Exercice 3 Activité 4 est rendu de façon ambiguë tel qu'affiché (« −3√6cos3x+1/6 sin3x ») : il faut le lire −(√3/6)cos 3x + (1/6)sin 3x.",
+          "konanTip": "Lis bien les coefficients : la solution s'écrit −(√3/6)cos 3x + (1/6)sin 3x. Le coefficient de cos 3x est −√3/6 (et non −3√6) ; vérifie-le en remplaçant x par π/9.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l12_equations_differentielles_p05_q6",
             "type": "mcq",
@@ -1292,7 +1292,7 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           "stepTheme": "La solution de $y' + 2y = e^{-2x}$ avec $f(0) = -2$",
           "stepBadge": "La solution de $y' + 2y = e^{-2x}$ avec $f(0) = -2$",
           "paragraphText": "• Les solutions de $(E) : y' + 2y = e^{-2x}$ sont $f(x) = (k + x + 1)e^{-2x}$, $k \\in \\mathbb{R}$.\nLa condition $f(0) = -2$ donne $(k + 1)e^0 = -2$, soit $k + 1 = -2$ et $k = -3$.\nDonc $f(x) = (x - 2)e^{-2x}$.",
-          "konanTip": "Dans le renforcement Exercice 2, le PDF résout f(0)=1 (k=0) alors que la question demande f(0)=-2 : la valeur correcte est k=-3.",
+          "konanTip": "Ne confonds pas avec la condition f(0) = 1, qui donnerait k = 0 : ici f(0) = −2 impose k + 1 = −2, donc k = −3.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l12_equations_differentielles_p06_q3",
             "type": "mcq",

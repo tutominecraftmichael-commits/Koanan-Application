@@ -147,7 +147,7 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "stepTitle": "Calculer un terme d’indice donné",
           "stepTheme": "Calculer un terme d’indice donné",
           "stepBadge": "Calculer un terme d’indice donné",
-          "paragraphText": "• Exercice de la leçon : soit la suite de terme général $U_n = -5n + n^2$, avec $n \\in \\mathbb{N}$.\nOn calcule chaque terme en remplaçant $n$ par l’indice demandé : par exemple $U_2 = -5 \\times 2 + 2^2$.",
+          "paragraphText": "• Exemple : soit la suite de terme général $U_n = -5n + n^2$, avec $n \\in \\mathbb{N}$.\nOn calcule chaque terme en remplaçant $n$ par l’indice demandé : par exemple $U_2 = -5 \\times 2 + 2^2$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p01_q6",
             "type": "mcq",
@@ -159,7 +159,7 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
               "$0$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "On calcule $-5 \\times 2 + 4 = -10 + 4 = -6$ (corrigé de la leçon)."
+            "explanation": "On remplace $n$ par $2$ : $U_2 = -5 \\times 2 + 2^2 = -10 + 4 = -6$."
           }
         }
       ],
@@ -240,7 +240,7 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
             "$0$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "On calcule $-5 \\times 2 + 4 = -10 + 4 = -6$ (corrigé de la leçon)."
+          "explanation": "On remplace $n$ par $2$ : $U_2 = -5 \\times 2 + 2^2 = -10 + 4 = -6$."
         }
       ]
     },
@@ -760,7 +760,7 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Terme général d’une suite arithmétique (exercice de fixation)",
+        "title": "Terme général d’une suite arithmétique",
         "statement": "Soit $(U_n)$ la suite arithmétique de raison $-4$ et de premier terme $U_0 = 5$. Exprime $U_n$ en fonction de $n$.",
         "methodSteps": [
           "On applique le cas particulier du terme général à partir de $U_0$ : $U_n = U_0 + nr$.",
@@ -859,7 +859,7 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "stepTitle": "Exprimer $U_n$ en fonction de $n$",
           "stepTheme": "Exprimer $U_n$ en fonction de $n$",
           "stepBadge": "Exprimer $U_n$ en fonction de $n$",
-          "paragraphText": "• Exercice de fixation : soit $(U_n)$ la suite arithmétique de raison $-4$ et de premier terme $U_0 = 5$.\nOn applique le cas particulier $U_n = U_0 + nr$, ce qui donne $U_n = 5 - 4n$ pour tout $n \\in \\mathbb{N}$.",
+          "paragraphText": "• Exemple : soit $(U_n)$ la suite arithmétique de raison $-4$ et de premier terme $U_0 = 5$.\nOn applique le cas particulier $U_n = U_0 + nr$, ce qui donne $U_n = 5 - 4n$ pour tout $n \\in \\mathbb{N}$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p04_q5",
             "type": "mcq",
@@ -871,7 +871,7 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
               "$U_n = 9 - 4n$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "On calcule $U_n = U_0 + nr = 5 + (-4)n = 5 - 4n$ (exercice de fixation de la leçon)."
+            "explanation": "On applique $U_n = U_0 + nr$ : $U_n = 5 + (-4)n = 5 - 4n$."
           }
         },
         {
@@ -960,7 +960,7 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
             "$U_n = 9 - 4n$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "On calcule $U_n = U_0 + nr = 5 + (-4)n = 5 - 4n$ (exercice de fixation de la leçon)."
+          "explanation": "On applique $U_n = U_0 + nr$ : $U_n = 5 + (-4)n = 5 - 4n$."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p04_q6",
@@ -1230,7 +1230,7 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Terme général d’une suite géométrique (exercice de fixation)",
+        "title": "Terme général d’une suite géométrique",
         "statement": "Soit $(V_n)$ la suite géométrique de raison $3$ et de premier terme $V_1 = 3$. Exprime $V_n$ en fonction de $n$.",
         "methodSteps": [
           "On applique le cas particulier du terme général à partir de $U_1$ : $V_n = V_1 \\times 3^{n - 1}$.",
@@ -1329,7 +1329,7 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "stepTitle": "Exprimer $V_n$ en fonction de $n$",
           "stepTheme": "Exprimer $V_n$ en fonction de $n$",
           "stepBadge": "Exprimer $V_n$ en fonction de $n$",
-          "paragraphText": "• Exercice de fixation : soit $(V_n)$ la suite géométrique de raison $3$ et de premier terme $V_1 = 3$.\nOn applique le cas particulier à partir de $U_1$ : $V_n = V_1 \\times 3^{n - 1} = 3^n$ pour tout $n \\geq 1$.",
+          "paragraphText": "• Exemple : soit $(V_n)$ la suite géométrique de raison $3$ et de premier terme $V_1 = 3$.\nOn applique le cas particulier à partir de $V_1$ : $V_n = V_1 \\times 3^{n - 1} = 3^n$ pour tout $n \\geq 1$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p06_q5",
             "type": "mcq",
@@ -1341,7 +1341,7 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
               "$V_n = 3^n$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "On calcule $V_n = 3 \\times 3^{n - 1} = 3^n$ (exercice de fixation de la leçon)."
+            "explanation": "On applique $V_n = V_1 \\times q^{n - 1}$ : $V_n = 3 \\times 3^{n - 1} = 3^n$."
           }
         },
         {
@@ -1430,7 +1430,7 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
             "$V_n = 3^n$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "On calcule $V_n = 3 \\times 3^{n - 1} = 3^n$ (exercice de fixation de la leçon)."
+          "explanation": "On applique $V_n = V_1 \\times q^{n - 1}$ : $V_n = 3 \\times 3^{n - 1} = 3^n$."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p06_q6",
@@ -1466,7 +1466,7 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La somme des puissances de $\\frac{1}{3}$ (exercice de fixation)",
+        "title": "La somme des puissances de $\\frac{1}{3}$",
         "statement": "Soit $(V_n)$ la suite géométrique définie par $V_n = \\left(\\frac{1}{3}\\right)^n$. Calcule la somme $T = \\frac{1}{3} + \\frac{1}{3^2} + \\ldots + \\frac{1}{3^7}$.",
         "methodSteps": [
           "On reconnaît $T = V_1 + V_2 + \\ldots + V_7$ : premier terme $\\frac{1}{3}$, raison $\\frac{1}{3}$, $7$ termes.",
@@ -1545,7 +1545,7 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "stepTitle": "Une somme de puissances de $\\frac{1}{3}$",
           "stepTheme": "Une somme de puissances de $\\frac{1}{3}$",
           "stepBadge": "Une somme de puissances de $\\frac{1}{3}$",
-          "paragraphText": "• Exercice de fixation : soit la suite géométrique définie par $V_n = \\left(\\frac{1}{3}\\right)^n$.\nLa somme $T = \\frac{1}{3} + \\frac{1}{3^2} + \\ldots + \\frac{1}{3^7}$ est la somme $V_1 + V_2 + \\ldots + V_7$, de premier terme $\\frac{1}{3}$, de raison $\\frac{1}{3}$ et de $7$ termes.",
+          "paragraphText": "• Exemple : soit la suite géométrique définie par $V_n = \\left(\\frac{1}{3}\\right)^n$.\nLa somme $T = \\frac{1}{3} + \\frac{1}{3^2} + \\ldots + \\frac{1}{3^7}$ est la somme $V_1 + V_2 + \\ldots + V_7$, de premier terme $\\frac{1}{3}$, de raison $\\frac{1}{3}$ et de $7$ termes.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p07_q4",
             "type": "mcq",
@@ -1557,7 +1557,7 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
               "$\\frac{1}{3}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "On applique la formule : $T = \\frac{1}{3} \\times \\frac{1 - \\left(\\frac{1}{3}\\right)^7}{1 - \\frac{1}{3}} = \\frac{1093}{2187}$ (exercice de fixation de la leçon)."
+            "explanation": "On applique la formule (premier terme $\\frac{1}{3}$, raison $\\frac{1}{3}$, $7$ termes) : $T = \\frac{1}{3} \\times \\frac{1 - \\left(\\frac{1}{3}\\right)^7}{1 - \\frac{1}{3}} = \\frac{1}{2} \\times \\frac{2186}{2187} = \\frac{1093}{2187}$."
           }
         },
         {
@@ -1675,7 +1675,7 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
             "$\\frac{1}{3}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "On applique la formule : $T = \\frac{1}{3} \\times \\frac{1 - \\left(\\frac{1}{3}\\right)^7}{1 - \\frac{1}{3}} = \\frac{1093}{2187}$ (exercice de fixation de la leçon)."
+          "explanation": "On applique la formule (premier terme $\\frac{1}{3}$, raison $\\frac{1}{3}$, $7$ termes) : $T = \\frac{1}{3} \\times \\frac{1 - \\left(\\frac{1}{3}\\right)^7}{1 - \\frac{1}{3}} = \\frac{1}{2} \\times \\frac{2186}{2187} = \\frac{1093}{2187}$."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p07_q5",

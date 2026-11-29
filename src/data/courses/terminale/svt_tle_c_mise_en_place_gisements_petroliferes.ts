@@ -249,8 +249,8 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
       "keyRule": "Débris organiques déposés dans un bassin, puis bactéries anaérobies, chaleur et pression transforment la matière en kérogène, logé dans la roche mère.",
       "formulas": [],
       "workedExample": {
-        "title": "Ordonner le début de la formation d'un gisement (exercice 2)",
-        "statement": "L'exercice 2 donne dans le désordre les étapes de la mise en place d'un gisement, dont le dépôt de matières organiques et la maturation. Place ces deux étapes dans l'ordre du processus complet.",
+        "title": "Ordonner le début de la formation d'un gisement",
+        "statement": "Les étapes de la mise en place d'un gisement sont données dans le désordre : accumulation dans un piège, maturation (formation du kérogène), dépôt de matières organiques, formation et migration des hydrocarbures. Place le dépôt de matières organiques et la maturation dans l'ordre du processus complet.",
         "methodSteps": [
           "On commence par le dépôt ou l'accumulation de matières organiques en milieux réducteurs, dans les bassins sédimentaires de subsidence.",
           "Vient ensuite la maturation, c'est-à-dire la formation du kérogène.",
@@ -286,7 +286,7 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "stepTitle": "Le dépôt avec les sédiments",
           "stepTheme": "Le dépôt avec les sédiments",
           "stepBadge": "Le dépôt avec les sédiments",
-          "paragraphText": "Les restes d'êtres vivants d'origines continentales et maritimes se déposent avec les sédiments dans le bassin.\nL'exercice 2 précise qu'il s'agit de milieux réducteurs, dans des bassins sédimentaires de subsidence.",
+          "paragraphText": "Les restes d'êtres vivants d'origines continentales et maritimes se déposent avec les sédiments dans le bassin.\nIl s'agit de milieux réducteurs (pauvres en oxygène), dans des bassins sédimentaires de subsidence, c'est-à-dire qui s'enfoncent peu à peu.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p02_q2",
             "type": "mcq",
@@ -307,7 +307,7 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "stepTitle": "Le kérogène",
           "stepTheme": "Le kérogène",
           "stepBadge": "Le kérogène",
-          "paragraphText": "• Kérogène : la boue noirâtre obtenue par transformation des matières organiques enfouies.\nSa formation constitue l'étape de maturation dans l'exercice de classement de la leçon.",
+          "paragraphText": "• Kérogène : la boue noirâtre obtenue par transformation des matières organiques enfouies.\nSa formation constitue l'étape de maturation, la deuxième étape de la mise en place d'un gisement.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p02_q3",
             "type": "mcq",
@@ -370,7 +370,7 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "stepTitle": "La roche mère",
           "stepTheme": "La roche mère",
           "stepBadge": "La roche mère",
-          "paragraphText": "• Roche mère : la roche dans laquelle le kérogène est logé.\nDans l'exercice 1, la leçon précise que le pétrole se forme dans les argiles, roche mère imperméable et de faible porosité.",
+          "paragraphText": "• Roche mère : la roche dans laquelle le kérogène est logé.\nLe pétrole se forme souvent dans les argiles, roche mère imperméable et de faible porosité.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p02_q6",
             "type": "mcq",
@@ -594,14 +594,14 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Les trois grandes étapes du document",
-          "stepTheme": "Les trois grandes étapes du document",
-          "stepBadge": "Les trois grandes étapes du document",
-          "paragraphText": "Le document observé dans la leçon résume la formation d'un gisement en trois résultats : dépôts des organismes animaux et végétaux, enfouissement et transformation de la matière organique, remontée et piégeage du pétrole et du gaz formés.\nLa formation des hydrocarbures par pyrolyse appartient à la deuxième de ces étapes.",
+          "stepTitle": "Les trois grandes étapes de la formation d'un gisement",
+          "stepTheme": "Les trois grandes étapes de la formation d'un gisement",
+          "stepBadge": "Les trois grandes étapes de la formation d'un gisement",
+          "paragraphText": "On peut résumer la formation d'un gisement en trois grandes étapes : dépôts des organismes animaux et végétaux, enfouissement et transformation de la matière organique, remontée et piégeage du pétrole et du gaz formés.\nLa formation des hydrocarbures par pyrolyse appartient à la deuxième de ces étapes.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p03_q6",
             "type": "mcq",
-            "prompt": "Selon les résultats du document, la deuxième grande étape de la formation d'un gisement est :",
+            "prompt": "La formation d'un gisement se résume en trois grandes étapes. La deuxième de ces étapes est :",
             "options": [
               "Le dépôt des organismes",
               "L'enfouissement et la transformation de la matière organique",
@@ -609,7 +609,7 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
               "L'exploitation par forage"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les résultats du document listent dans l'ordre : dépôts, enfouissement et transformation, remontée et piégeage."
+            "explanation": "L'ordre est : d'abord le dépôt des organismes, puis leur enfouissement et la transformation de la matière organique (kérogène, pyrolyse), enfin la remontée et le piégeage du pétrole et du gaz. Le forage n'est pas une étape de formation : c'est l'exploitation."
           }
         }
       ],
@@ -682,7 +682,7 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p03_q6",
           "type": "mcq",
-          "prompt": "Selon les résultats du document, la deuxième grande étape de la formation d'un gisement est :",
+          "prompt": "La formation d'un gisement se résume en trois grandes étapes. La deuxième de ces étapes est :",
           "options": [
             "Le dépôt des organismes",
             "L'enfouissement et la transformation de la matière organique",
@@ -690,7 +690,7 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
             "L'exploitation par forage"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les résultats du document listent dans l'ordre : dépôts, enfouissement et transformation, remontée et piégeage."
+          "explanation": "L'ordre est : d'abord le dépôt des organismes, puis leur enfouissement et la transformation de la matière organique (kérogène, pyrolyse), enfin la remontée et le piégeage du pétrole et du gaz. Le forage n'est pas une étape de formation : c'est l'exploitation."
         }
       ]
     },
@@ -699,12 +699,12 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
       "order": 4,
       "title": "Les migrations des hydrocarbures",
       "summary": "Distinguer migration primaire et migration secondaire, et expliquer le classement par densité dans le piège.",
-      "conceptExplanation": "Quatrième étape : la migration des hydrocarbures. Sous la pression, les hydrocarbures circulent de la roche mère vers les roches poreuses voisines : c'est la migration primaire. La roche poreuse est aussi appelée roche réservoir, ou roche magasin.\nLes hydrocarbures circulent ensuite au sein des roches poreuses : c'est la migration secondaire.\nLa migration des hydrocarbures vers la surface s'accompagne de celle de l'eau, et elle se fait dans l'ordre de densité décroissante : l'eau, plus dense, se dépose d'abord, ensuite le pétrole (l'huile), et enfin le gaz.\nL'exercice 1 précise que le pétrole formé dans les argiles (roche mère) sort sous l'effet de la pression, c'est-à-dire le poids des sédiments, pour aller vers les roches poreuses comme les grès et les sables.",
+      "conceptExplanation": "Quatrième étape : la migration des hydrocarbures. Sous la pression, les hydrocarbures circulent de la roche mère vers les roches poreuses voisines : c'est la migration primaire. La roche poreuse est aussi appelée roche réservoir, ou roche magasin.\nLes hydrocarbures circulent ensuite au sein des roches poreuses : c'est la migration secondaire.\nLa migration des hydrocarbures vers la surface s'accompagne de celle de l'eau, et elle se fait dans l'ordre de densité décroissante : l'eau, plus dense, se dépose d'abord, ensuite le pétrole (l'huile), et enfin le gaz.\nExemple : le pétrole formé dans les argiles (roche mère) sort sous l'effet de la pression, c'est-à-dire le poids des sédiments, pour aller vers les roches poreuses comme les grès et les sables.",
       "keyRule": "Primaire : de la roche mère vers la roche réservoir ; secondaire : au sein des roches poreuses ; classement final par densité : eau, pétrole, gaz.",
       "formulas": [],
       "workedExample": {
-        "title": "Compléter le texte des migrations (exercice 1)",
-        "statement": "Complète le texte de l'exercice 1 : le pétrole formé dans la roche mère sort sous l'effet de la pression pour aller vers les roches poreuses ; on parle de migration primaire, puis de migration secondaire lorsque le pétrole circule dans la roche poreuse, appelée roche réservoir.",
+        "title": "Compléter le texte des migrations",
+        "statement": "Complète le texte suivant : le pétrole formé dans la roche mère sort sous l'effet de la pression pour aller vers les roches poreuses ; on parle de migration primaire, puis de migration secondaire lorsque le pétrole circule dans la roche poreuse, appelée roche réservoir.",
         "methodSteps": [
           "La pression, due au poids des sédiments, expulse le pétrole de la roche mère vers les roches poreuses (grès, sables) : c'est la migration primaire.",
           "Si la roche poreuse est perméable, le pétrole y circule : c'est la migration secondaire.",
@@ -719,7 +719,7 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "stepTitle": "La migration primaire",
           "stepTheme": "La migration primaire",
           "stepBadge": "La migration primaire",
-          "paragraphText": "• Migration primaire : la circulation des hydrocarbures de la roche mère vers les roches poreuses voisines, sous la pression.\nL'exercice 1 précise que cette pression est celle du poids des sédiments.",
+          "paragraphText": "• Migration primaire : la circulation des hydrocarbures de la roche mère vers les roches poreuses voisines, sous la pression.\nCette pression est celle du poids des sédiments accumulés au-dessus.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p04_q1",
             "type": "mcq",
@@ -794,7 +794,7 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
               "Gaz, eau, pétrole"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "L'exercice 1 conclut : l'eau, plus dense, en dessous ; le pétrole entre l'eau et le gaz ; le gaz, plus léger, au-dessus."
+            "explanation": "Les fluides se classent par densité : l'eau, plus dense, en dessous ; le pétrole entre l'eau et le gaz ; le gaz, plus léger, au-dessus."
           }
         },
         {
@@ -803,11 +803,11 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "stepTitle": "Sans obstacle, le pétrole s'échappe",
           "stepTheme": "Sans obstacle, le pétrole s'échappe",
           "stepBadge": "Sans obstacle, le pétrole s'échappe",
-          "paragraphText": "Piège : croire que tout pétrole formé reste automatiquement en place.\nL'exercice 1 prévient : si aucune entrave n'est faite, le pétrole migre en surface (cas des sables bitumineux) ou dans la mer ; il faut une roche obstacle pour le retenir.",
+          "paragraphText": "Piège : croire que tout pétrole formé reste automatiquement en place.\nSi aucune entrave n'existe, le pétrole migre en surface (cas des sables bitumineux) ou dans la mer ; il faut une roche obstacle pour le retenir.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p04_q5",
             "type": "mcq",
-            "prompt": "Sans roche obstacle, selon l'exercice 1, le pétrole :",
+            "prompt": "Le pétrole migre vers le haut à travers les roches poreuses. S'il ne rencontre aucune roche obstacle imperméable, le pétrole :",
             "options": [
               "Reste dans la roche mère",
               "Migre en surface ou dans la mer",
@@ -815,7 +815,7 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
               "Devient du gaz uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le texte à compléter indique que sans entrave, le pétrole migre en surface (sables bitumineux) ou dans la mer."
+            "explanation": "Rien ne le retient : il continue de monter et migre en surface (on obtient alors des sables bitumineux) ou s'échappe dans la mer."
           }
         },
         {
@@ -824,11 +824,11 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "stepTitle": "De la roche mère argileuse aux grès poreux",
           "stepTheme": "De la roche mère argileuse aux grès poreux",
           "stepBadge": "De la roche mère argileuse aux grès poreux",
-          "paragraphText": "Exemple de l'exercice 1 : le pétrole formé dans les argiles, roche mère imperméable et de faible porosité, sort sous l'effet de la pression.\nIl va vers les roches poreuses comme les grès et les sables, où il circule.",
+          "paragraphText": "Exemple : le pétrole formé dans les argiles, roche mère imperméable et de faible porosité, sort sous l'effet de la pression.\nIl va vers les roches poreuses comme les grès et les sables, où il circule.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p04_q6",
             "type": "mcq",
-            "prompt": "Dans l'exercice 1, la roche mère d'où sort le pétrole est constituée :",
+            "prompt": "Le pétrole se forme puis sort de sa roche mère sous l'effet de la pression, pour aller vers des grès et des sables poreux. Cette roche mère est constituée :",
             "options": [
               "De grès poreux",
               "D'argiles, imperméables et de faible porosité",
@@ -836,7 +836,7 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
               "De calcaires fissurés"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le texte à compléter décrit les argiles comme roche mère, imperméable et de faible porosité."
+            "explanation": "Le pétrole se forme dans les argiles, roche mère imperméable et de faible porosité ; les grès et les sables sont les roches poreuses où il migre ensuite."
           }
         }
       ],
@@ -891,12 +891,12 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
             "Gaz, eau, pétrole"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "L'exercice 1 conclut : l'eau, plus dense, en dessous ; le pétrole entre l'eau et le gaz ; le gaz, plus léger, au-dessus."
+          "explanation": "Les fluides se classent par densité : l'eau, plus dense, en dessous ; le pétrole entre l'eau et le gaz ; le gaz, plus léger, au-dessus."
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p04_q5",
           "type": "mcq",
-          "prompt": "Sans roche obstacle, selon l'exercice 1, le pétrole :",
+          "prompt": "Le pétrole migre vers le haut à travers les roches poreuses. S'il ne rencontre aucune roche obstacle imperméable, le pétrole :",
           "options": [
             "Reste dans la roche mère",
             "Migre en surface ou dans la mer",
@@ -904,12 +904,12 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
             "Devient du gaz uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le texte à compléter indique que sans entrave, le pétrole migre en surface (sables bitumineux) ou dans la mer."
+          "explanation": "Rien ne le retient : il continue de monter et migre en surface (on obtient alors des sables bitumineux) ou s'échappe dans la mer."
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p04_q6",
           "type": "mcq",
-          "prompt": "Dans l'exercice 1, la roche mère d'où sort le pétrole est constituée :",
+          "prompt": "Le pétrole se forme puis sort de sa roche mère sous l'effet de la pression, pour aller vers des grès et des sables poreux. Cette roche mère est constituée :",
           "options": [
             "De grès poreux",
             "D'argiles, imperméables et de faible porosité",
@@ -917,7 +917,7 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
             "De calcaires fissurés"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le texte à compléter décrit les argiles comme roche mère, imperméable et de faible porosité."
+          "explanation": "Le pétrole se forme dans les argiles, roche mère imperméable et de faible porosité ; les grès et les sables sont les roches poreuses où il migre ensuite."
         }
       ]
     },
@@ -926,12 +926,12 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
       "order": 5,
       "title": "Le piégeage et la notion de gisement pétrolifère",
       "summary": "Définir le piégeage, distinguer les types de pièges et donner la définition d'un gisement de pétrole.",
-      "conceptExplanation": "Cinquième étape : l'accumulation des hydrocarbures dans les pièges. Les hydrocarbures qui circulent dans les roches poreuses sont piégés par des roches obstacles, ou roches de couverture imperméables : on parle de piégeage des hydrocarbures.\nIl existe différents types de pièges : le piège stratigraphique, dû à la stratigraphie ; le piège structural, dû aux déformations tectoniques (pli et faille) ; et les pièges mixtes, à la fois stratigraphiques et structuraux.\nUn gisement de pétrole est donc une formation géologique dans laquelle les hydrocarbures (gaz et pétrole) sont piégés et stockés en grande quantité, pour justifier une exploitation.\nLa roche obstacle de l'exercice 1 s'appelle roche-couverture, et le pétrole piégé est associé au gaz et à l'eau de formation.",
+      "conceptExplanation": "Cinquième étape : l'accumulation des hydrocarbures dans les pièges. Les hydrocarbures qui circulent dans les roches poreuses sont piégés par des roches obstacles, ou roches de couverture imperméables : on parle de piégeage des hydrocarbures.\nIl existe différents types de pièges : le piège stratigraphique, dû à la stratigraphie ; le piège structural, dû aux déformations tectoniques (pli et faille) ; et les pièges mixtes, à la fois stratigraphiques et structuraux.\nUn gisement de pétrole est donc une formation géologique dans laquelle les hydrocarbures (gaz et pétrole) sont piégés et stockés en grande quantité, pour justifier une exploitation.\nLa roche obstacle s'appelle roche-couverture, et le pétrole piégé est associé au gaz et à l'eau de formation.",
       "keyRule": "Une roche-couverture imperméable bloque les hydrocarbures : pièges stratigraphiques, structuraux ou mixtes forment les gisements exploitables.",
       "formulas": [],
       "workedExample": {
-        "title": "Nommer le piège d'un document (exercice 3)",
-        "statement": "L'exercice 3 montre l'image d'un gisement pétrolifère et demande de nommer le piège présenté, d'annoter le document et de préciser les produits extraits au niveau des puits. Quelle démarche suivre ?",
+        "title": "Nommer le piège d'un gisement",
+        "statement": "On te présente la coupe d'un gisement pétrolifère : tu dois nommer le piège, annoter la coupe et préciser les produits extraits au niveau des puits. Quelle démarche suivre ?",
         "methodSteps": [
           "On identifie d'abord l'origine du piège : s'il vient des déformations tectoniques (pli, faille), il est structural ; s'il vient de la stratigraphie, il est stratigraphique.",
           "On annote ensuite les éléments du gisement : roche réservoir, roche de couverture, et les positions de l'eau, du pétrole et du gaz.",
@@ -1051,11 +1051,11 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "stepTitle": "L'eau de formation associée au pétrole piégé",
           "stepTheme": "L'eau de formation associée au pétrole piégé",
           "stepBadge": "L'eau de formation associée au pétrole piégé",
-          "paragraphText": "D'après l'exercice 1, le pétrole expulsé de la roche mère est associé au gaz et à l'eau de formation.\nUne fois piégés, ces trois éléments se séparent en fonction de leur densité respective.",
+          "paragraphText": "Le pétrole expulsé de la roche mère est associé au gaz et à l'eau de formation.\nUne fois piégés, ces trois éléments se séparent en fonction de leur densité respective.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p05_q6",
             "type": "mcq",
-            "prompt": "Le pétrole piégé est associé, d'après l'exercice 1, à :",
+            "prompt": "Le pétrole expulsé de la roche mère puis piégé est associé :",
             "options": [
               "Au kérogène et à l'argile",
               "Au gaz et à l'eau de formation",
@@ -1063,7 +1063,7 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
               "Aux bactéries anaérobies"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le texte à compléter mentionne le gaz et l'eau de formation comme associés au pétrole expulsé puis piégé."
+            "explanation": "Le pétrole migre avec le gaz et l'eau de formation ; dans le piège, ces trois fluides se séparent ensuite selon leur densité."
           }
         }
       ],
@@ -1136,7 +1136,7 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p05_q6",
           "type": "mcq",
-          "prompt": "Le pétrole piégé est associé, d'après l'exercice 1, à :",
+          "prompt": "Le pétrole expulsé de la roche mère puis piégé est associé :",
           "options": [
             "Au kérogène et à l'argile",
             "Au gaz et à l'eau de formation",
@@ -1144,7 +1144,7 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
             "Aux bactéries anaérobies"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le texte à compléter mentionne le gaz et l'eau de formation comme associés au pétrole expulsé puis piégé."
+          "explanation": "Le pétrole migre avec le gaz et l'eau de formation ; dans le piège, ces trois fluides se séparent ensuite selon leur densité."
         }
       ]
     }

@@ -107,7 +107,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
               "$Mn$ métallique"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la demi-équation du document : le produit est l'ion $Mn^{2+}$, incolore."
+            "explanation": "La demi-équation $MnO_4^- + 8H^+ + 5e^- \\rightarrow Mn^{2+} + 4H_2O$ montre que le produit est l'ion $Mn^{2+}$, incolore."
           }
         },
         {
@@ -170,7 +170,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
               "Bleue"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'observation du document : l'hydroxyde de fer III est jaune orangé, alors que $Fe^{2+}$ est vert en solution."
+            "explanation": "Avec la soude, les ions $Fe^{3+}$ donnent un précipité d'hydroxyde de fer III jaune orangé, alors que $Fe^{2+}$ donne un hydroxyde vert."
           }
         }
       ],
@@ -212,7 +212,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
             "$Mn$ métallique"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la demi-équation du document : le produit est l'ion $Mn^{2+}$, incolore."
+          "explanation": "La demi-équation $MnO_4^- + 8H^+ + 5e^- \\rightarrow Mn^{2+} + 4H_2O$ montre que le produit est l'ion $Mn^{2+}$, incolore."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p01_q4",
@@ -251,7 +251,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
             "Bleue"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'observation du document : l'hydroxyde de fer III est jaune orangé, alors que $Fe^{2+}$ est vert en solution."
+          "explanation": "Avec la soude, les ions $Fe^{3+}$ donnent un précipité d'hydroxyde de fer III jaune orangé, alors que $Fe^{2+}$ donne un hydroxyde vert."
         }
       ]
     },
@@ -326,7 +326,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
               "Méthanol"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le produit écrit dans la demi-équation du document, avec 4 électrons libérés."
+            "explanation": "La demi-équation est $CH_3CH_2OH + H_2O \\rightarrow CH_3COOH + 4H^+ + 4e^-$ : le produit est l'acide éthanoïque, avec 4 électrons libérés."
           }
         },
         {
@@ -398,11 +398,11 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "stepTitle": "Les potentiels des deux couples",
           "stepTheme": "Les potentiels des deux couples",
           "stepBadge": "Les potentiels des deux couples",
-          "paragraphText": "Le document donne $E^\\circ$ du couple du dichromate égal à $1{,}33$ V et celui du couple de l'éthanol égal à $0{,}04$ V.\nLe potentiel le plus élevé correspond à l'oxydant le plus fort, ici le dichromate.",
+          "paragraphText": "Le couple du dichromate a pour potentiel normal $E^\\circ = 1{,}33$ V et le couple de l'éthanol $E^\\circ = 0{,}04$ V.\nLe potentiel le plus élevé correspond à l'oxydant le plus fort, ici le dichromate.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p02_q6",
             "type": "mcq",
-            "prompt": "Le potentiel normal du couple du dichromate vaut, d'après la leçon :",
+            "prompt": "Le couple du dichromate a pour potentiel normal :",
             "options": [
               "$1{,}33$ V",
               "$0{,}04$ V",
@@ -439,7 +439,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
             "Méthanol"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le produit écrit dans la demi-équation du document, avec 4 électrons libérés."
+          "explanation": "La demi-équation est $CH_3CH_2OH + H_2O \\rightarrow CH_3COOH + 4H^+ + 4e^-$ : le produit est l'acide éthanoïque, avec 4 électrons libérés."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p02_q3",
@@ -483,7 +483,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p02_q6",
           "type": "mcq",
-          "prompt": "Le potentiel normal du couple du dichromate vaut, d'après la leçon :",
+          "prompt": "Le couple du dichromate a pour potentiel normal :",
           "options": [
             "$1{,}33$ V",
             "$0{,}04$ V",
@@ -500,7 +500,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
       "order": 3,
       "title": "Prévoir une réaction grâce aux potentiels normaux",
       "summary": "L'oxydant du couple de plus grand potentiel oxyde le réducteur de l'autre couple.",
-      "conceptExplanation": "Soient deux couples de potentiels normaux $E_1^\\circ$ et $E_2^\\circ$. Si $E_1^\\circ$ est supérieur à $E_2^\\circ$, alors l'oxydant du premier couple oxyde le réducteur du second couple : c'est la règle du gamma.\nCette réaction peut être considérée comme totale lorsque l'écart entre les potentiels est supérieur ou égal à $0{,}3$ V.\nExemple du document : le diiode, de potentiel $0{,}54$ V, oxyde les ions thiosulfate, dont le couple a un potentiel de $0{,}08$ V.",
+      "conceptExplanation": "Soient deux couples de potentiels normaux $E_1^\\circ$ et $E_2^\\circ$. Si $E_1^\\circ$ est supérieur à $E_2^\\circ$, alors l'oxydant du premier couple oxyde le réducteur du second couple : c'est la règle du gamma.\nCette réaction peut être considérée comme totale lorsque l'écart entre les potentiels est supérieur ou égal à $0{,}3$ V.\nExemple : le diiode, de potentiel $0{,}54$ V, oxyde les ions thiosulfate, dont le couple a un potentiel de $0{,}08$ V.",
       "keyRule": "Règle du gamma : l'oxydant le plus fort réagit avec le réducteur le plus fort, et la réaction est totale si l'écart de potentiels atteint $0{,}3$ V.",
       "formulas": [
         {
@@ -571,7 +571,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "stepTitle": "Quand la réaction est-elle totale ?",
           "stepTheme": "Quand la réaction est-elle totale ?",
           "stepBadge": "Quand la réaction est-elle totale ?",
-          "paragraphText": "Le document précise le critère numérique de totalité.\nIl porte sur l'écart entre les deux potentiels normaux, et non sur un seul potentiel.",
+          "paragraphText": "Il existe un critère numérique de totalité.\nIl porte sur l'écart entre les deux potentiels normaux, et non sur un seul potentiel.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p03_q3",
             "type": "mcq",
@@ -583,7 +583,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
               "Supérieur ou égal à $0{,}3$ V"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est le seuil donné dans la leçon : un écart d'au moins $0{,}3$ V."
+            "explanation": "La réaction est pratiquement totale quand $E_1^\\circ - E_2^\\circ \\geq 0{,}3$ V : par exemple $0{,}54 - 0{,}08 = 0{,}46$ V pour le diiode et le thiosulfate."
           }
         },
         {
@@ -688,7 +688,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
             "Supérieur ou égal à $0{,}3$ V"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est le seuil donné dans la leçon : un écart d'au moins $0{,}3$ V."
+          "explanation": "La réaction est pratiquement totale quand $E_1^\\circ - E_2^\\circ \\geq 0{,}3$ V : par exemple $0{,}54 - 0{,}08 = 0{,}46$ V pour le diiode et le thiosulfate."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p03_q4",
@@ -775,7 +775,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
               "Sa température"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition du §3.1 de la leçon."
+            "explanation": "Doser, c'est déterminer la concentration molaire inconnue d'une espèce chimique dans une solution."
           }
         },
         {
@@ -796,7 +796,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
               "L'indicateur coloré pur"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le principe du §3.2 : le réactif dosant est connu et versé progressivement."
+            "explanation": "La burette contient le réactif dosant : sa concentration est connue et on lit le volume versé progressivement sur la graduation."
           }
         },
         {
@@ -896,7 +896,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
             "Sa température"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition du §3.1 de la leçon."
+          "explanation": "Doser, c'est déterminer la concentration molaire inconnue d'une espèce chimique dans une solution."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p04_q2",
@@ -909,7 +909,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
             "L'indicateur coloré pur"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le principe du §3.2 : le réactif dosant est connu et versé progressivement."
+          "explanation": "La burette contient le réactif dosant : sa concentration est connue et on lit le volume versé progressivement sur la graduation."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p04_q3",
@@ -984,7 +984,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Concentration des ions fer II (exercice 5 de la leçon)",
+        "title": "Concentration des ions fer II",
         "statement": "La solution de permanganate est obtenue en dissolvant $0{,}2$ g de $KMnO_4$ dans 100 mL d'eau. L'équivalence est obtenue en versant $16{,}5$ mL de cette solution dans 12 mL de solution de fer II. Détermine les deux concentrations, avec $M(KMnO_4) = 158$ g par mol.",
         "methodSteps": [
           "Concentration du permanganate : $C_0 = \\frac{m}{M \\times V}$, ce qui donne $0{,}0126$ mol par litre.",
@@ -1012,7 +1012,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
               "La disparition de toute couleur pour toujours"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'observation écrite dans le §3.3 de la leçon."
+            "explanation": "Tant que des ions $Fe^{2+}$ restent, le permanganate versé est décoloré ; dès l'équivalence, il n'est plus consommé et sa teinte violette persiste."
           }
         },
         {
@@ -1063,11 +1063,11 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "stepTitle": "La concentration de la solution dosante",
           "stepTheme": "La concentration de la solution dosante",
           "stepBadge": "La concentration de la solution dosante",
-          "paragraphText": "Dans l'exercice 5, la solution dosante est préparée à partir de $0{,}2$ g de permanganate de potassium dans 100 mL.\nSa concentration calculée vaut $0{,}0126$ mol par litre.",
+          "paragraphText": "Exemple : la solution dosante est préparée en dissolvant $0{,}2$ g de permanganate de potassium $KMnO_4$ ($M = 158$ g par mol) dans 100 mL d'eau.\nSa concentration calculée vaut $0{,}0126$ mol par litre.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p05_q4",
             "type": "mcq",
-            "prompt": "La concentration de la solution de permanganate de l'exercice 5 vaut :",
+            "prompt": "On dissout $0{,}2$ g de $KMnO_4$ ($M = 158$ g par mol) dans 100 mL d'eau. La concentration de cette solution de permanganate vaut :",
             "options": [
               "$0{,}0126$ mol par litre",
               "$0{,}126$ mol par litre",
@@ -1084,11 +1084,11 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "stepTitle": "La concentration des ions fer II dosés",
           "stepTheme": "La concentration des ions fer II dosés",
           "stepBadge": "La concentration des ions fer II dosés",
-          "paragraphText": "Avec un volume équivalent de $16{,}5$ mL versé dans 12 mL de solution de fer II, la relation d'équivalence donne le résultat de l'exercice 5.\nIl faut convertir les volumes dans la même unité avant le calcul.",
+          "paragraphText": "Exemple : l'équivalence est obtenue en versant $16{,}5$ mL de permanganate à $0{,}0126$ mol par litre dans 12 mL de solution de fer II. La relation d'équivalence $C_{Fe} \\times V_{Fe} = 5 \\times C \\times V_E$ donne la concentration des ions fer II.\nIl faut convertir les volumes dans la même unité avant le calcul.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p05_q5",
             "type": "mcq",
-            "prompt": "La concentration de la solution de fer II de l'exercice 5 vaut environ :",
+            "prompt": "On dose 12 mL de solution de fer II par du permanganate à $0{,}0126$ mol par litre ; l'équivalence est atteinte pour $16{,}5$ mL versés ($MnO_4^- + 5Fe^{2+} + 8H^+ \\rightarrow Mn^{2+} + 5Fe^{3+} + 4H_2O$). La concentration de la solution de fer II vaut environ :",
             "options": [
               "$0{,}017$ mol par litre",
               "$0{,}087$ mol par litre",
@@ -1096,7 +1096,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
               "$0{,}0087$ mol par litre"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le résultat du corrigé, obtenu avec le facteur 5 et le rapport des volumes $16{,}5$ mL et 12 mL."
+            "explanation": "Un ion $MnO_4^-$ oxyde 5 ions $Fe^{2+}$ : $C_{Fe} = \\frac{5 \\times 0{,}0126 \\times 16{,}5}{12} \\approx 0{,}087$ mol par litre."
           }
         },
         {
@@ -1133,7 +1133,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
             "La disparition de toute couleur pour toujours"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'observation écrite dans le §3.3 de la leçon."
+          "explanation": "Tant que des ions $Fe^{2+}$ restent, le permanganate versé est décoloré ; dès l'équivalence, il n'est plus consommé et sa teinte violette persiste."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p05_q2",
@@ -1164,7 +1164,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p05_q4",
           "type": "mcq",
-          "prompt": "La concentration de la solution de permanganate de l'exercice 5 vaut :",
+          "prompt": "On dissout $0{,}2$ g de $KMnO_4$ ($M = 158$ g par mol) dans 100 mL d'eau. La concentration de cette solution de permanganate vaut :",
           "options": [
             "$0{,}0126$ mol par litre",
             "$0{,}126$ mol par litre",
@@ -1177,7 +1177,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p05_q5",
           "type": "mcq",
-          "prompt": "La concentration de la solution de fer II de l'exercice 5 vaut environ :",
+          "prompt": "On dose 12 mL de solution de fer II par du permanganate à $0{,}0126$ mol par litre ; l'équivalence est atteinte pour $16{,}5$ mL versés ($MnO_4^- + 5Fe^{2+} + 8H^+ \\rightarrow Mn^{2+} + 5Fe^{3+} + 4H_2O$). La concentration de la solution de fer II vaut environ :",
           "options": [
             "$0{,}017$ mol par litre",
             "$0{,}087$ mol par litre",
@@ -1185,7 +1185,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
             "$0{,}0087$ mol par litre"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le résultat du corrigé, obtenu avec le facteur 5 et le rapport des volumes $16{,}5$ mL et 12 mL."
+          "explanation": "Un ion $MnO_4^-$ oxyde 5 ions $Fe^{2+}$ : $C_{Fe} = \\frac{5 \\times 0{,}0126 \\times 16{,}5}{12} \\approx 0{,}087$ mol par litre."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p05_q6",
@@ -1207,7 +1207,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
       "order": 6,
       "title": "Application : du dichromate au diiode, puis au thiosulfate",
       "summary": "Le dichromate libère du diiode, que l'on dose ensuite par le thiosulfate.",
-      "conceptExplanation": "Dans la situation d'évaluation, les ions dichromate oxydent en excès les ions iodure : le mélange prend une couleur brun jaune due au diiode formé.\nOn ajoute ensuite une solution de thiosulfate de sodium, qui réagit avec ce diiode selon le couple déjà étudié ; l'ensemble prend une teinte verte due aux ions $Cr^{3+}$.\nEn combinant les deux bilans molaires, on remonte à la concentration inconnue de la solution de dichromate.",
+      "conceptExplanation": "Exemple : des ions dichromate oxydent des ions iodure en excès : le mélange prend une couleur brun jaune due au diiode formé.\nOn ajoute ensuite une solution de thiosulfate de sodium, qui réagit avec ce diiode selon le couple déjà étudié ; l'ensemble prend une teinte verte due aux ions $Cr^{3+}$.\nEn combinant les deux bilans molaires, on remonte à la concentration inconnue de la solution de dichromate.",
       "keyRule": "Chaîne de calcul : le thiosulfate donne la quantité de diiode, qui donne celle de dichromate par le facteur 3 du bilan.",
       "formulas": [
         {
@@ -1224,7 +1224,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Concentration du dichromate (situation d'évaluation)",
+        "title": "Concentration d'une solution de dichromate",
         "statement": "On mélange 20 mL de solution de dichromate de concentration inconnue avec un excès d'iodure de potassium, puis on dose le diiode formé avec 10 mL de thiosulfate à $0{,}2$ mol par litre. Détermine la concentration du dichromate.",
         "methodSteps": [
           "Quantité de diiode : elle vaut la moitié de celle du thiosulfate, soit $10^{-3}$ mol.",
@@ -1244,7 +1244,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p06_q1",
             "type": "mcq",
-            "prompt": "Les deux couples de la première expérience sont :",
+            "prompt": "On mélange une solution de dichromate de potassium avec un excès d'iodure de potassium en milieu acide. Les deux couples mis en jeu dans cette expérience sont :",
             "options": [
               "Dichromate et chrome III, diiode et iodure",
               "Permanganate et manganèse, fer III et fer II",
@@ -1252,7 +1252,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
               "Dichromate et thiosulfate uniquement"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Ce sont les couples nommés dans le corrigé de la situation d'évaluation."
+            "explanation": "Le dichromate $Cr_2O_7^{2-}$ est réduit en ions $Cr^{3+}$ (couple $Cr_2O_7^{2-}/Cr^{3+}$) et les ions iodure sont oxydés en diiode (couple $I_2/I^-$)."
           }
         },
         {
@@ -1265,7 +1265,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p06_q2",
             "type": "mcq",
-            "prompt": "La couleur brun jaune de la première expérience est due :",
+            "prompt": "On mélange une solution de dichromate avec un excès d'iodure de potassium : le mélange prend une couleur brun jaune. Cette couleur est due :",
             "options": [
               "Aux ions $Cr^{3+}$",
               "Au diiode $I_2$ formé",
@@ -1273,7 +1273,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
               "À la soude"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé justifie ainsi la couleur : le diiode en solution est jaune à brun."
+            "explanation": "Le dichromate oxyde les ions iodure en diiode $I_2$ ; or le diiode en solution est jaune à brun, d'où la couleur du mélange."
           }
         },
         {
@@ -1345,11 +1345,11 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "stepTitle": "La concentration du dichromate",
           "stepTheme": "La concentration du dichromate",
           "stepBadge": "La concentration du dichromate",
-          "paragraphText": "On divise la quantité de dichromate, égale au tiers de celle du diiode, par les 20 mL de solution.\nLe corrigé obtient la concentration cherchée.",
+          "paragraphText": "Exemple : 20 mL de dichromate réagissent avec un excès d'iodure ; le diiode formé est dosé par 10 mL de thiosulfate à $0{,}2$ mol par litre, soit $n(I_2) = \\frac{0{,}2 \\times 0{,}010}{2} = 1{,}0 \\times 10^{-3}$ mol.\nOn divise la quantité de dichromate, égale au tiers de celle du diiode, par les 20 mL de solution.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p06_q6",
             "type": "mcq",
-            "prompt": "La concentration de la solution de dichromate de la situation d'évaluation vaut :",
+            "prompt": "On mélange 20 mL de solution de dichromate avec un excès d'iodure de potassium ; le diiode formé est dosé par 10 mL de thiosulfate à $0{,}2$ mol par litre ($I_2 + 2S_2O_3^{2-} \\rightarrow 2I^- + S_4O_6^{2-}$ et $Cr_2O_7^{2-} + 6I^- + 14H^+ \\rightarrow 2Cr^{3+} + 3I_2 + 7H_2O$). La concentration de la solution de dichromate vaut :",
             "options": [
               "$0{,}17$ mol par litre",
               "$0{,}017$ mol par litre",
@@ -1357,7 +1357,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
               "$0{,}4$ mol par litre"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le résultat final du corrigé : $0{,}017$ mol par litre."
+            "explanation": "$n(I_2) = 1{,}0 \\times 10^{-3}$ mol, donc $n(Cr_2O_7^{2-}) = \\frac{1{,}0 \\times 10^{-3}}{3} \\approx 3{,}3 \\times 10^{-4}$ mol, et $C = \\frac{3{,}3 \\times 10^{-4}}{0{,}020} \\approx 0{,}017$ mol par litre."
           }
         }
       ],
@@ -1365,7 +1365,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p06_q1",
           "type": "mcq",
-          "prompt": "Les deux couples de la première expérience sont :",
+          "prompt": "On mélange une solution de dichromate de potassium avec un excès d'iodure de potassium en milieu acide. Les deux couples mis en jeu dans cette expérience sont :",
           "options": [
             "Dichromate et chrome III, diiode et iodure",
             "Permanganate et manganèse, fer III et fer II",
@@ -1373,12 +1373,12 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
             "Dichromate et thiosulfate uniquement"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Ce sont les couples nommés dans le corrigé de la situation d'évaluation."
+          "explanation": "Le dichromate $Cr_2O_7^{2-}$ est réduit en ions $Cr^{3+}$ (couple $Cr_2O_7^{2-}/Cr^{3+}$) et les ions iodure sont oxydés en diiode (couple $I_2/I^-$)."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p06_q2",
           "type": "mcq",
-          "prompt": "La couleur brun jaune de la première expérience est due :",
+          "prompt": "On mélange une solution de dichromate avec un excès d'iodure de potassium : le mélange prend une couleur brun jaune. Cette couleur est due :",
           "options": [
             "Aux ions $Cr^{3+}$",
             "Au diiode $I_2$ formé",
@@ -1386,7 +1386,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
             "À la soude"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé justifie ainsi la couleur : le diiode en solution est jaune à brun."
+          "explanation": "Le dichromate oxyde les ions iodure en diiode $I_2$ ; or le diiode en solution est jaune à brun, d'où la couleur du mélange."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p06_q3",
@@ -1430,7 +1430,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p06_q6",
           "type": "mcq",
-          "prompt": "La concentration de la solution de dichromate de la situation d'évaluation vaut :",
+          "prompt": "On mélange 20 mL de solution de dichromate avec un excès d'iodure de potassium ; le diiode formé est dosé par 10 mL de thiosulfate à $0{,}2$ mol par litre ($I_2 + 2S_2O_3^{2-} \\rightarrow 2I^- + S_4O_6^{2-}$ et $Cr_2O_7^{2-} + 6I^- + 14H^+ \\rightarrow 2Cr^{3+} + 3I_2 + 7H_2O$). La concentration de la solution de dichromate vaut :",
           "options": [
             "$0{,}17$ mol par litre",
             "$0{,}017$ mol par litre",
@@ -1438,7 +1438,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
             "$0{,}4$ mol par litre"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le résultat final du corrigé : $0{,}017$ mol par litre."
+          "explanation": "$n(I_2) = 1{,}0 \\times 10^{-3}$ mol, donc $n(Cr_2O_7^{2-}) = \\frac{1{,}0 \\times 10^{-3}}{3} \\approx 3{,}3 \\times 10^{-4}$ mol, et $C = \\frac{3{,}3 \\times 10^{-4}}{0{,}020} \\approx 0{,}017$ mol par litre."
         }
       ]
     }

@@ -40,14 +40,14 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Nommer H–COOH et CH₃–COOH (activité d'application)",
+        "title": "Nommer H–COOH et CH₃–COOH",
         "statement": "Nomme les acides H–COOH et CH₃–COOH, et précise le comportement de l'acide méthanoïque dans l'eau.",
         "methodSteps": [
           "H–COOH a un seul carbone : c'est l'acide méthanoïque.",
           "CH₃–COOH (écrit aussi HOOC–CH₃) a deux carbones : c'est l'acide éthanoïque.",
           "Comme tous les acides carboxyliques, l'acide méthanoïque est un acide faible : dans l'eau, il est partiellement dissocié."
         ],
-        "conclusion": "On retrouve la solution de l'activité : acide méthanoïque, acide éthanoïque, dissociation partielle."
+        "conclusion": "H–COOH (1 carbone) est l'acide méthanoïque et CH₃–COOH (2 carbones) l'acide éthanoïque. Acide faible, l'acide méthanoïque est partiellement dissocié dans l'eau : H–COOH + H₂O ⇌ H₃O⁺ + H–COO⁻."
       },
       "structuredSteps": [
         {
@@ -68,7 +68,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "Le groupement amine –NH₂"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé nomme le groupement fonctionnel : c'est le groupement carboxyle, –COOH."
+            "explanation": "Le groupement fonctionnel des acides carboxyliques est le groupement carboxyle, –COOH."
           }
         },
         {
@@ -89,7 +89,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "$\\mathrm{C_nH_{2n+2}O_2}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé donne $\\mathrm{C_nH_{2n}O_2}$ : deux oxygènes pour un seul groupe carboxyle."
+            "explanation": "La formule générale est $\\mathrm{C_nH_{2n}O_2}$ : deux oxygènes pour un seul groupe carboxyle."
           }
         },
         {
@@ -131,7 +131,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "Transformé en ester"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La solution de l'activité d'application le confirme : l'acide méthanoïque, acide faible, est partiellement dissocié dans l'eau."
+            "explanation": "L'acide méthanoïque est un acide faible : sa réaction avec l'eau est réversible, il est donc partiellement dissocié dans l'eau."
           }
         },
         {
@@ -161,7 +161,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "stepTitle": "L'acide du vinaigre",
           "stepTheme": "L'acide du vinaigre",
           "stepBadge": "L'acide du vinaigre",
-          "paragraphText": "La situation d'apprentissage rappelle que le vinaigre contient un acide carboxylique.\nD'après la documentation du résumé, il s'agit de l'acide éthanoïque, l'un des plus importants intermédiaires organiques, fabriqué à raison de 5 millions de tonnes par an dans le monde.",
+          "paragraphText": "Le vinaigre contient un acide carboxylique.\nIl s'agit de l'acide éthanoïque, l'un des plus importants intermédiaires organiques, fabriqué à raison de 5 millions de tonnes par an dans le monde.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p01_q6",
             "type": "mcq",
@@ -173,7 +173,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "L'acide benzoïque"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La documentation du résumé indique que l'acide éthanoïque se retrouve dans le vinaigre."
+            "explanation": "Le vinaigre contient de l'acide éthanoïque (acide acétique), CH₃–COOH."
           }
         }
       ],
@@ -189,7 +189,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "Le groupement amine –NH₂"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé nomme le groupement fonctionnel : c'est le groupement carboxyle, –COOH."
+          "explanation": "Le groupement fonctionnel des acides carboxyliques est le groupement carboxyle, –COOH."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p01_q2",
@@ -202,7 +202,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "$\\mathrm{C_nH_{2n+2}O_2}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé donne $\\mathrm{C_nH_{2n}O_2}$ : deux oxygènes pour un seul groupe carboxyle."
+          "explanation": "La formule générale est $\\mathrm{C_nH_{2n}O_2}$ : deux oxygènes pour un seul groupe carboxyle."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p01_q3",
@@ -228,7 +228,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "Transformé en ester"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La solution de l'activité d'application le confirme : l'acide méthanoïque, acide faible, est partiellement dissocié dans l'eau."
+          "explanation": "L'acide méthanoïque est un acide faible : sa réaction avec l'eau est réversible, il est donc partiellement dissocié dans l'eau."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p01_q5",
@@ -254,7 +254,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "L'acide benzoïque"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La documentation du résumé indique que l'acide éthanoïque se retrouve dans le vinaigre."
+          "explanation": "Le vinaigre contient de l'acide éthanoïque (acide acétique), CH₃–COOH."
         }
       ]
     },
@@ -278,14 +278,14 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le composé B de l'exercice 2",
+        "title": "L'action du chlorure de thionyle sur l'acide éthanoïque",
         "statement": "On fait réagir du chlorure de thionyle sur l'acide éthanoïque. Donne le nom du composé organique B obtenu.",
         "methodSteps": [
           "Le chlorure de thionyle transforme l'acide carboxylique en son chlorure d'acyle : CH₃–COOH devient CH₃–COCl.",
           "La fonction de B est donc « chlorure d'acyle », de groupe fonctionnel –COCl.",
           "Le nom se déduit de l'acide éthanoïque : chlorure d'éthanoyle."
         ],
-        "conclusion": "B est le chlorure d'éthanoyle, conformément à la solution de l'exercice 2."
+        "conclusion": "CH₃–COOH + SOCl₂ → CH₃–COCl + SO₂ + HCl : B est le chlorure d'éthanoyle, CH₃–COCl."
       },
       "structuredSteps": [
         {
@@ -306,7 +306,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "Un groupe –COO–R'"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le tableau des dérivés du résumé donne Z = Cl pour les chlorures d'acyle."
+            "explanation": "Pour les chlorures d'acyle, Z est un atome de chlore : R–CO–Cl."
           }
         },
         {
@@ -327,7 +327,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "Du dioxygène"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'équation du résumé fait apparaître SO₂ et HCl comme coproduits."
+            "explanation": "L'équation R–COOH + SOCl₂ → R–COCl + SO₂ + HCl fait apparaître SO₂ et HCl comme coproduits."
           }
         },
         {
@@ -348,7 +348,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "Un alcool"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé donne deux réactifs : le chlorure de thionyle SOCl₂ et le pentachlorure de phosphore PCl₅."
+            "explanation": "Deux réactifs transforment un acide carboxylique en chlorure d'acyle : le chlorure de thionyle SOCl₂ et le pentachlorure de phosphore PCl₅."
           }
         },
         {
@@ -357,7 +357,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "stepTitle": "Nommer un chlorure d'acyle",
           "stepTheme": "Nommer un chlorure d'acyle",
           "stepBadge": "Nommer un chlorure d'acyle",
-          "paragraphText": "Règle : on remplace « acide » par « chlorure de » et la terminaison « oïque » par « oyle ».\nExemple du résumé : l'acide éthanoïque correspond au chlorure d'éthanoyle, CH₃–COCl.",
+          "paragraphText": "Règle : on remplace « acide » par « chlorure de » et la terminaison « oïque » par « oyle ».\nExemple : l'acide éthanoïque correspond au chlorure d'éthanoyle, CH₃–COCl.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p02_q4",
             "type": "mcq",
@@ -369,7 +369,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "Le chlorure d'éthanoyle"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "« Acide éthanoïque » devient « chlorure d'éthanoyle » en appliquant la règle du résumé."
+            "explanation": "« Acide éthanoïque » devient « chlorure d'éthanoyle » : « acide » → « chlorure de » et « oïque » → « oyle »."
           }
         },
         {
@@ -378,7 +378,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "stepTitle": "Le chlorure de 2-méthylpropanoyle",
           "stepTheme": "Le chlorure de 2-méthylpropanoyle",
           "stepBadge": "Le chlorure de 2-méthylpropanoyle",
-          "paragraphText": "Piège : perdre la ramification en nommant le dérivé.\nLe composé (CH₃)₂CH–COCl dérive de l'acide 2-méthylpropanoïque : il se nomme chlorure de 2-méthylpropanoyle, comme dans les exemples du résumé.",
+          "paragraphText": "Piège : perdre la ramification en nommant le dérivé.\nLe composé (CH₃)₂CH–COCl dérive de l'acide 2-méthylpropanoïque : il se nomme chlorure de 2-méthylpropanoyle.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p02_q5",
             "type": "mcq",
@@ -396,14 +396,14 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Le volume de HCl dégagé (exercice 2)",
-          "stepTheme": "Le volume de HCl dégagé (exercice 2)",
-          "stepBadge": "Le volume de HCl dégagé (exercice 2)",
-          "paragraphText": "Dans l'exercice 2, on fait réagir SOCl₂ sur 3 g d'acide éthanoïque (M = 60 g/mol, soit 0,05 mol).\nLa solution calcule le volume de chlorure d'hydrogène dégagé : 1,2 L (avec un volume molaire de 24 L/mol).",
+          "stepTitle": "Le volume de HCl dégagé",
+          "stepTheme": "Le volume de HCl dégagé",
+          "stepBadge": "Le volume de HCl dégagé",
+          "paragraphText": "Exemple : on fait réagir SOCl₂ sur 3 g d'acide éthanoïque (M = 60 g/mol, soit 0,05 mol).\nOn calcule le volume de chlorure d'hydrogène dégagé : 0,05 mol × 24 L/mol = 1,2 L (avec un volume molaire de 24 L/mol).",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p02_q6",
             "type": "mcq",
-            "prompt": "D'après l'exercice 2, la réaction de 3 g d'acide éthanoïque avec SOCl₂ dégage un volume de HCl de :",
+            "prompt": "On fait réagir du chlorure de thionyle SOCl₂ sur 3 g d'acide éthanoïque (M = 60 g/mol). Avec un volume molaire de 24 L/mol, le volume de HCl dégagé est :",
             "options": [
               "0,6 L",
               "1,2 L",
@@ -411,7 +411,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "12 L"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "0,05 mol d'acide donne 0,05 mol de HCl, soit 0,05 × 24 = 1,2 L : c'est le résultat de la solution de l'exercice 2."
+            "explanation": "3 g ÷ 60 g/mol = 0,05 mol d'acide, qui donne 0,05 mol de HCl, soit 0,05 × 24 = 1,2 L."
           }
         }
       ],
@@ -427,7 +427,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "Un groupe –COO–R'"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le tableau des dérivés du résumé donne Z = Cl pour les chlorures d'acyle."
+          "explanation": "Pour les chlorures d'acyle, Z est un atome de chlore : R–CO–Cl."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p02_q2",
@@ -440,7 +440,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "Du dioxygène"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'équation du résumé fait apparaître SO₂ et HCl comme coproduits."
+          "explanation": "L'équation R–COOH + SOCl₂ → R–COCl + SO₂ + HCl fait apparaître SO₂ et HCl comme coproduits."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p02_q3",
@@ -453,7 +453,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "Un alcool"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé donne deux réactifs : le chlorure de thionyle SOCl₂ et le pentachlorure de phosphore PCl₅."
+          "explanation": "Deux réactifs transforment un acide carboxylique en chlorure d'acyle : le chlorure de thionyle SOCl₂ et le pentachlorure de phosphore PCl₅."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p02_q4",
@@ -466,7 +466,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "Le chlorure d'éthanoyle"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "« Acide éthanoïque » devient « chlorure d'éthanoyle » en appliquant la règle du résumé."
+          "explanation": "« Acide éthanoïque » devient « chlorure d'éthanoyle » : « acide » → « chlorure de » et « oïque » → « oyle »."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p02_q5",
@@ -484,7 +484,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p02_q6",
           "type": "mcq",
-          "prompt": "D'après l'exercice 2, la réaction de 3 g d'acide éthanoïque avec SOCl₂ dégage un volume de HCl de :",
+          "prompt": "On fait réagir du chlorure de thionyle SOCl₂ sur 3 g d'acide éthanoïque (M = 60 g/mol). Avec un volume molaire de 24 L/mol, le volume de HCl dégagé est :",
           "options": [
             "0,6 L",
             "1,2 L",
@@ -492,7 +492,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "12 L"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "0,05 mol d'acide donne 0,05 mol de HCl, soit 0,05 × 24 = 1,2 L : c'est le résultat de la solution de l'exercice 2."
+          "explanation": "3 g ÷ 60 g/mol = 0,05 mol d'acide, qui donne 0,05 mol de HCl, soit 0,05 × 24 = 1,2 L."
         }
       ]
     },
@@ -517,7 +517,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "Les deux parties de l'anhydride viennent du même acide, l'acide éthanoïque (2 carbones de chaque côté).",
           "On remplace le mot « acide » par « anhydride » dans le nom de l'acide."
         ],
-        "conclusion": "C'est l'anhydride éthanoïque, l'exemple même du résumé."
+        "conclusion": "C'est l'anhydride éthanoïque : il résulte de l'élimination d'une molécule d'eau entre deux molécules d'acide éthanoïque."
       },
       "structuredSteps": [
         {
@@ -538,7 +538,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "De la chloration d'un acide"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du résumé : une déshydratation intermoléculaire entre deux acides."
+            "explanation": "Un anhydride d'acide résulte d'une déshydratation intermoléculaire : une molécule d'eau est éliminée entre deux molécules d'acide."
           }
         },
         {
@@ -547,7 +547,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "stepTitle": "Les conditions : chauffage et P₄O₁₀",
           "stepTheme": "Les conditions : chauffage et P₄O₁₀",
           "stepBadge": "Les conditions : chauffage et P₄O₁₀",
-          "paragraphText": "La déshydratation se fait par simple chauffage, en présence d'un déshydratant énergétique.\nLe résumé cite le décaoxyde de tétraphosphore, P₄O₁₀.",
+          "paragraphText": "La déshydratation se fait par simple chauffage, en présence d'un déshydratant énergétique.\nOn utilise le décaoxyde de tétraphosphore, P₄O₁₀.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p03_q2",
             "type": "mcq",
@@ -559,7 +559,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "La lumière du soleil"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé indique un simple chauffage en présence d'un déshydratant énergétique, le décaoxyde de tétraphosphore."
+            "explanation": "Il faut un simple chauffage en présence d'un déshydratant énergétique, le décaoxyde de tétraphosphore P₄O₁₀."
           }
         },
         {
@@ -589,7 +589,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "stepTitle": "Le groupe caractéristique de l'anhydride",
           "stepTheme": "Le groupe caractéristique de l'anhydride",
           "stepBadge": "Le groupe caractéristique de l'anhydride",
-          "paragraphText": "Piège : confondre le groupe de l'anhydride (–CO–O–CO–) avec celui de l'ester (–COO– lié à un seul carbonyle).\nDans le tableau de l'activité 2 du résumé, l'anhydride méthanoïque a pour groupe caractéristique C–O–C avec deux carbonyles.",
+          "paragraphText": "Piège : confondre le groupe de l'anhydride (–CO–O–CO–) avec celui de l'ester (–COO– lié à un seul carbonyle).\nPar exemple, l'anhydride méthanoïque H–CO–O–CO–H a pour groupe caractéristique C–O–C avec deux carbonyles.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p03_q4",
             "type": "mcq",
@@ -622,7 +622,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "Un chlorure d'acyle et de l'eau"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le « cas des anhydrides » de l'estérification indirecte décrite dans le résumé."
+            "explanation": "Avec un alcool, un anhydride donne un ester et un acide carboxylique : c'est une estérification indirecte."
           }
         },
         {
@@ -631,7 +631,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "stepTitle": "Un anhydride mixte",
           "stepTheme": "Un anhydride mixte",
           "stepBadge": "Un anhydride mixte",
-          "paragraphText": "Le résumé donne l'exemple de CH₃–CH₂–CO–O–CO–CH₃, formé à partir de l'acide propanoïque et de l'acide éthanoïque.\nSon nom cite les deux acides : anhydride éthanoïque et propanoïque.",
+          "paragraphText": "Exemple : CH₃–CH₂–CO–O–CO–CH₃ est formé à partir de l'acide propanoïque et de l'acide éthanoïque.\nSon nom cite les deux acides : anhydride éthanoïque et propanoïque.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p03_q6",
             "type": "mcq",
@@ -659,7 +659,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "De la chloration d'un acide"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du résumé : une déshydratation intermoléculaire entre deux acides."
+          "explanation": "Un anhydride d'acide résulte d'une déshydratation intermoléculaire : une molécule d'eau est éliminée entre deux molécules d'acide."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p03_q2",
@@ -672,7 +672,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "La lumière du soleil"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé indique un simple chauffage en présence d'un déshydratant énergétique, le décaoxyde de tétraphosphore."
+          "explanation": "Il faut un simple chauffage en présence d'un déshydratant énergétique, le décaoxyde de tétraphosphore P₄O₁₀."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p03_q3",
@@ -711,7 +711,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "Un chlorure d'acyle et de l'eau"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le « cas des anhydrides » de l'estérification indirecte décrite dans le résumé."
+          "explanation": "Avec un alcool, un anhydride donne un ester et un acide carboxylique : c'est une estérification indirecte."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p03_q6",
@@ -753,14 +753,14 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Du propanoïque au propanamide (exercice 5, résumé du chapitre acides)",
+        "title": "De l'acide propanoïque au propanamide",
         "statement": "On traite l'acide propanoïque par PCl₅, puis le produit obtenu par l'ammoniac. Quel composé final obtient-on ?",
         "methodSteps": [
           "PCl₅ transforme l'acide propanoïque en chlorure de propanoyle, CH₃–CH₂–COCl.",
           "Le chlorure d'acyle réagit avec l'ammoniac en une étape : CH₃–CH₂–COCl + NH₃ → CH₃–CH₂–CONH₂ + HCl.",
           "Le produit est un amide : le propanamide."
         ],
-        "conclusion": "On obtient le propanamide, un amide, comme dans la solution de l'exercice 5."
+        "conclusion": "PCl₅ transforme l'acide propanoïque en chlorure de propanoyle CH₃–CH₂–COCl ; avec l'ammoniac, ce chlorure donne le propanamide CH₃–CH₂–CO–NH₂, un amide."
       },
       "structuredSteps": [
         {
@@ -781,7 +781,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "–COO–R'"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le tableau des dérivés du résumé donne Z = NH₂ pour les amides."
+            "explanation": "Pour les amides non substitués, Z = NH₂ : R–CO–NH₂."
           }
         },
         {
@@ -802,7 +802,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "Un chlorure d'acyle"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé décrit la première étape comme une réaction acide-base conduisant au carboxylate d'ammonium."
+            "explanation": "La première étape est une réaction acide-base : R–COOH + NH₃ → R–COO⁻ + NH₄⁺, qui donne le carboxylate d'ammonium."
           }
         },
         {
@@ -823,7 +823,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "Ajouter un alcool"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La deuxième étape du résumé est la déshydratation du carboxylate d'ammonium par chauffage."
+            "explanation": "La deuxième étape est la déshydratation du carboxylate d'ammonium par chauffage : il perd une molécule d'eau et donne l'amide."
           }
         },
         {
@@ -832,7 +832,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "stepTitle": "La voie directe par le chlorure d'acyle",
           "stepTheme": "La voie directe par le chlorure d'acyle",
           "stepBadge": "La voie directe par le chlorure d'acyle",
-          "paragraphText": "Piège : décrire la formation d'un amide à partir d'un chlorure d'acyle comme une réaction en deux étapes.\nLe résumé précise qu'elle est rapide, totale et se déroule en une seule étape.",
+          "paragraphText": "Piège : décrire la formation d'un amide à partir d'un chlorure d'acyle comme une réaction en deux étapes.\nEn réalité, elle est rapide, totale et se déroule en une seule étape.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p04_q4",
             "type": "mcq",
@@ -844,7 +844,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "Rapide, totale et en une seule étape"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est le contraste fait par le résumé entre la voie « acide » (deux étapes) et la voie « chlorure d'acyle » (une étape, rapide et totale)."
+            "explanation": "La voie « acide » passe par deux étapes (sel d'ammonium puis déshydratation) ; la voie « chlorure d'acyle » se fait en une seule étape, rapide et totale."
           }
         },
         {
@@ -874,7 +874,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "stepTitle": "Amides secondaires et tertiaires",
           "stepTheme": "Amides secondaires et tertiaires",
           "stepBadge": "Amides secondaires et tertiaires",
-          "paragraphText": "Remarque du résumé : avec les amines primaires et secondaires à la place de l'ammoniac, on obtient des amides secondaires et tertiaires.\nL'exercice 1 cite ainsi le N-éthylpropanamide, CH₃–CH₂–CO–NH–C₂H₅.",
+          "paragraphText": "Remarque : avec les amines primaires et secondaires à la place de l'ammoniac, on obtient des amides secondaires et tertiaires.\nExemple : le N-éthylpropanamide, CH₃–CH₂–CO–NH–C₂H₅.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p04_q6",
             "type": "mcq",
@@ -902,7 +902,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "–COO–R'"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le tableau des dérivés du résumé donne Z = NH₂ pour les amides."
+          "explanation": "Pour les amides non substitués, Z = NH₂ : R–CO–NH₂."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p04_q2",
@@ -915,7 +915,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "Un chlorure d'acyle"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé décrit la première étape comme une réaction acide-base conduisant au carboxylate d'ammonium."
+          "explanation": "La première étape est une réaction acide-base : R–COOH + NH₃ → R–COO⁻ + NH₄⁺, qui donne le carboxylate d'ammonium."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p04_q3",
@@ -928,7 +928,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "Ajouter un alcool"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La deuxième étape du résumé est la déshydratation du carboxylate d'ammonium par chauffage."
+          "explanation": "La deuxième étape est la déshydratation du carboxylate d'ammonium par chauffage : il perd une molécule d'eau et donne l'amide."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p04_q4",
@@ -941,7 +941,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "Rapide, totale et en une seule étape"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est le contraste fait par le résumé entre la voie « acide » (deux étapes) et la voie « chlorure d'acyle » (une étape, rapide et totale)."
+          "explanation": "La voie « acide » passe par deux étapes (sel d'ammonium puis déshydratation) ; la voie « chlorure d'acyle » se fait en une seule étape, rapide et totale."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p04_q5",
@@ -991,13 +991,13 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Nommer les esters des exemples du résumé",
+        "title": "Nommer deux esters simples",
         "statement": "Donne les noms des esters H–COO–CH₂–CH₃ et CH₃–COO–CH₃.",
         "methodSteps": [
           "H–COO–CH₂–CH₃ vient de l'acide méthanoïque et du groupe éthyle : méthanoate d'éthyle.",
           "CH₃–COO–CH₃ vient de l'acide éthanoïque et du groupe méthyle : éthanoate de méthyle."
         ],
-        "conclusion": "Ce sont les deux exemples de nomenclature donnés dans le résumé."
+        "conclusion": "H–COO–CH₂–CH₃ est le méthanoate d'éthyle (acide méthanoïque + groupe éthyle) et CH₃–COO–CH₃ l'éthanoate de méthyle (acide éthanoïque + groupe méthyle)."
       },
       "structuredSteps": [
         {
@@ -1018,7 +1018,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "Un ester et l'eau"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du résumé : l'estérification directe oppose un acide carboxylique à un alcool."
+            "explanation": "L'estérification directe est la réaction entre un acide carboxylique et un alcool, qui donne un ester et de l'eau."
           }
         },
         {
@@ -1039,7 +1039,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "Lente, endothermique et totale"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les quatre caractéristiques énoncées dans le résumé."
+            "explanation": "L'estérification directe est lente, athermique, réversible et limitée."
           }
         },
         {
@@ -1081,7 +1081,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "Totale, rapide et exothermique"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé oppose ces trois caractéristiques à celles de l'estérification directe."
+            "explanation": "L'estérification indirecte est totale, rapide et exothermique, alors que l'estérification directe est lente, athermique et limitée."
           }
         },
         {
@@ -1090,7 +1090,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "stepTitle": "Ne pas intervertir les caractéristiques",
           "stepTheme": "Ne pas intervertir les caractéristiques",
           "stepBadge": "Ne pas intervertir les caractéristiques",
-          "paragraphText": "Piège classique de la situation d'évaluation : attribuer à la réaction acide + alcool les propriétés de la réaction chlorure + alcool.\nAcide + alcool : lente et limitée ; chlorure d'acyle + alcool : rapide et totale, avec dégagement de HCl.",
+          "paragraphText": "Piège classique : attribuer à la réaction acide + alcool les propriétés de la réaction chlorure + alcool.\nAcide + alcool : lente et limitée ; chlorure d'acyle + alcool : rapide et totale, avec dégagement de HCl.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p05_q5",
             "type": "mcq",
@@ -1102,7 +1102,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "De l'ammoniac"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'équation du résumé montre HCl comme coproduit de l'estérification indirecte à partir d'un chlorure d'acyle."
+            "explanation": "L'équation R–COCl + R'–OH → R–COO–R' + HCl montre HCl comme coproduit de l'estérification indirecte à partir d'un chlorure d'acyle."
           }
         },
         {
@@ -1111,7 +1111,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "stepTitle": "Nommer un ester",
           "stepTheme": "Nommer un ester",
           "stepBadge": "Nommer un ester",
-          "paragraphText": "Règle : supprimer le mot « acide », remplacer « oïque » par « oate », ajouter « de » et le nom du groupe alkyle lié à l'oxygène.\nExemple : C₂H₅–COO–C₂H₅ est le propanoate d'éthyle (activité 2 du résumé).",
+          "paragraphText": "Règle : supprimer le mot « acide », remplacer « oïque » par « oate », ajouter « de » et le nom du groupe alkyle lié à l'oxygène.\nExemple : C₂H₅–COO–C₂H₅ est le propanoate d'éthyle.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p05_q6",
             "type": "mcq",
@@ -1139,7 +1139,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "Un ester et l'eau"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du résumé : l'estérification directe oppose un acide carboxylique à un alcool."
+          "explanation": "L'estérification directe est la réaction entre un acide carboxylique et un alcool, qui donne un ester et de l'eau."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p05_q2",
@@ -1152,7 +1152,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "Lente, endothermique et totale"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les quatre caractéristiques énoncées dans le résumé."
+          "explanation": "L'estérification directe est lente, athermique, réversible et limitée."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p05_q3",
@@ -1178,7 +1178,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "Totale, rapide et exothermique"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé oppose ces trois caractéristiques à celles de l'estérification directe."
+          "explanation": "L'estérification indirecte est totale, rapide et exothermique, alors que l'estérification directe est lente, athermique et limitée."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p05_q5",
@@ -1191,7 +1191,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "De l'ammoniac"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'équation du résumé montre HCl comme coproduit de l'estérification indirecte à partir d'un chlorure d'acyle."
+          "explanation": "L'équation R–COCl + R'–OH → R–COO–R' + HCl montre HCl comme coproduit de l'estérification indirecte à partir d'un chlorure d'acyle."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p05_q6",
@@ -1211,9 +1211,9 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
     {
       "id": "terminale_c_chimie_l04_acides_carboxyliques_p06",
       "order": 6,
-      "title": "Identifier un ester inconnu (situation d'évaluation)",
+      "title": "Identifier un ester inconnu",
       "summary": "Retrouver la structure d'un ester à partir de son hydrolyse et de son pourcentage d'oxygène.",
-      "conceptExplanation": "La situation d'évaluation étudie un ester saturé E de formule $\\mathrm{C_nH_{2n}O_2}$ contenant 31,37 % d'oxygène : sa masse molaire vaut 102 g/mol, ce qui donne $n = 5$.\nSon hydrolyse donne un acide A (solution conductrice, bleu de bromothymol jaune, 2 carbones : l'acide éthanoïque) et un alcool secondaire B.\nB est obtenu par hydratation du propène selon Markovnikov : c'est le propan-2-ol, dont l'oxydation donne la propanone D.\nL'ester E est donc l'éthanoate d'isopropyle, que l'on peut préparer par estérification directe (A + B) ou indirecte (chlorure d'éthanoyle + B).",
+      "conceptExplanation": "Exemple : un ester saturé E de formule $\\mathrm{C_nH_{2n}O_2}$ contient 31,37 % d'oxygène : sa masse molaire vaut 102 g/mol, ce qui donne $n = 5$.\nSon hydrolyse donne un acide A (sa solution aqueuse est conductrice et fait virer le bleu de bromothymol au jaune ; 2 carbones : l'acide éthanoïque) et un alcool secondaire B.\nB est obtenu par hydratation du propène selon Markovnikov : c'est le propan-2-ol, dont l'oxydation donne la propanone D.\nL'ester E est donc l'éthanoate d'isopropyle, que l'on peut préparer par estérification directe (A + B) ou indirecte (chlorure d'éthanoyle + B).",
       "keyRule": "Hydrolyser l'ester pour le couper en son acide et son alcool, les identifier séparément, puis recoller : c'est la démarche gagnante.",
       "formulas": [
         {
@@ -1230,7 +1230,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "La masse molaire vaut donc $M = 32 / 0{,}3137 \\approx 102\\ \\mathrm{g/mol}$.",
           "Pour un ester saturé $\\mathrm{C_nH_{2n}O_2}$, $M = 14n + 32$ ; on résout $14n + 32 = 102$, soit $n = 5$."
         ],
-        "conclusion": "La formule brute de E est $\\mathrm{C_5H_{10}O_2}$, comme l'établit la résolution du résumé."
+        "conclusion": "Les deux oxygènes (32 g/mol) font 31,37 % de la masse : M = 32 × 100 ÷ 31,37 ≈ 102 g/mol. Puis 14n + 32 = 102 donne n = 5 : la formule brute de E est $\\mathrm{C_5H_{10}O_2}$."
       },
       "structuredSteps": [
         {
@@ -1251,7 +1251,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "$74\\ \\mathrm{g/mol}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La résolution de la situation d'évaluation donne M = 102 g/mol."
+            "explanation": "M = 32 × 100 ÷ 31,37 ≈ 102 g/mol, car les deux atomes d'oxygène (32 g/mol) représentent 31,37 % de la masse."
           }
         },
         {
@@ -1372,7 +1372,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "$74\\ \\mathrm{g/mol}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La résolution de la situation d'évaluation donne M = 102 g/mol."
+          "explanation": "M = 32 × 100 ÷ 31,37 ≈ 102 g/mol, car les deux atomes d'oxygène (32 g/mol) représentent 31,37 % de la masse."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p06_q2",

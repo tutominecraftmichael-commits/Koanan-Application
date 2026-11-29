@@ -124,11 +124,11 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "stepTitle": "Le rire n'est pas invisible",
           "stepTheme": "Le rire n'est pas invisible",
           "stepBadge": "Le rire n'est pas invisible",
-          "paragraphText": "Piège de l'exercice 1 de consolidation : affirmer que le rire est une manifestation imperceptible est faux.\nLe rire, comme les pleurs, se voit et s'entend : ce sont des manifestations perceptibles, au même titre que l'accélération du rythme cardiaque provoquée par la production d'hormones.",
+          "paragraphText": "Piège classique : affirmer que le rire est une manifestation imperceptible est faux.\nLe rire, comme les pleurs, se voit et s'entend : ce sont des manifestations perceptibles, au même titre que l'accélération du rythme cardiaque provoquée par la production d'hormones.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p01_q5",
             "type": "mcq",
-            "prompt": "Dans l'exercice 1 de la leçon, l'affirmation « le rire est une manifestation imperceptible » est :",
+            "prompt": "On affirme : « le rire est une manifestation imperceptible ». Cette affirmation est :",
             "options": [
               "Vraie, car le rire ne se voit pas",
               "Vraie, car le rire est une hormone",
@@ -217,7 +217,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p01_q5",
           "type": "mcq",
-          "prompt": "Dans l'exercice 1 de la leçon, l'affirmation « le rire est une manifestation imperceptible » est :",
+          "prompt": "On affirme : « le rire est une manifestation imperceptible ». Cette affirmation est :",
           "options": [
             "Vraie, car le rire ne se voit pas",
             "Vraie, car le rire est une hormone",
@@ -251,7 +251,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
       "keyRule": "Trois familles de causes : contraintes d'ordre émotionnel, agressions physiques et modifications brutales de l'environnement.",
       "formulas": [],
       "workedExample": {
-        "title": "Classer trois causes (exercice 2 de consolidation)",
+        "title": "Classer trois causes de réactions émotionnelles",
         "statement": "Classe les causes suivantes : déshydratation, accident, joie.",
         "methodSteps": [
           "La déshydratation est un changement brutal subi par l'organisme dans son milieu : c'est une modification brutale de l'environnement.",
@@ -478,7 +478,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
       "keyRule": "Trajet nerveux de l'émotion : aires corticales sensorielles, puis système limbique, puis hypothalamus, puis zones bulbo-médullaires orthosympathiques, puis réponse somatique.",
       "formulas": [],
       "workedExample": {
-        "title": "Expliquer la régulation nerveuse (situation d'évaluation)",
+        "title": "Expliquer la régulation nerveuse",
         "statement": "Explique le mécanisme de la régulation nerveuse des réactions émotionnelles.",
         "methodSteps": [
           "Le système nerveux reçoit, comme récepteur, les informations provenant de l'environnement.",
@@ -508,7 +508,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
               "Le thalamus seul"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "D'après le document de la leçon, le système limbique associe le cortex (cingulum, hippocampe) et des noyaux sous-corticaux (amygdale, septum)."
+            "explanation": "Le système limbique associe une partie de cortex (cingulum, hippocampe) et des noyaux sous-corticaux (amygdale, septum) : c'est le cerveau émotionnel."
           }
         },
         {
@@ -629,7 +629,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
             "Le thalamus seul"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "D'après le document de la leçon, le système limbique associe le cortex (cingulum, hippocampe) et des noyaux sous-corticaux (amygdale, septum)."
+          "explanation": "Le système limbique associe une partie de cortex (cingulum, hippocampe) et des noyaux sous-corticaux (amygdale, septum) : c'est le cerveau émotionnel."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p03_q2",
@@ -934,7 +934,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
       "keyRule": "Chaîne hormonale du stress : hypothalamus (CRH), hypophyse antérieure (ACTH), corticosurrénale (glucocorticoïdes), avec rétrocontrôle sur le complexe hypothalamo-hypophysaire.",
       "formulas": [],
       "workedExample": {
-        "title": "Réaliser la chaîne de régulation hormonale (situation d'évaluation)",
+        "title": "Réaliser la chaîne de régulation hormonale",
         "statement": "Reconstitue, dans l'ordre, la chaîne qui conduit de l'hypothalamus aux glucocorticoïdes.",
         "methodSteps": [
           "Le stimulus stressant augmente les potentiels d'action au niveau de l'hypothalamus et du système limbique.",

@@ -22,8 +22,8 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
       "keyRule": "Le cycle ovarien enchaîne phase folliculaire, ovulation et phase lutéale, rythmées par la vie du follicule puis du corps jaune.",
       "formulas": [],
       "workedExample": {
-        "title": "Lire le cycle ovarien sur le document 1 de la leçon",
-        "statement": "À partir du document 1 présentant les principaux cycles sexuels chez la femme, nomme les phases du cycle ovarien et ce qui caractérise chacune d’elles.",
+        "title": "Lire le cycle ovarien",
+        "statement": "Chez la femme, un cycle sexuel dure environ 28 jours. Dans l’ovaire, un follicule grossit du 1er au 14e jour, se rompt vers le 14e jour en libérant l’ovocyte, puis le follicule rompu se transforme en corps jaune qui régresse vers le 28e jour en l’absence de fécondation. Nomme les phases du cycle ovarien et ce qui caractérise chacune d’elles.",
         "methodSteps": [
           "La phase folliculaire est caractérisée par la croissance de quelques follicules.",
           "L’ovulation correspond à la libération de l’ovocyte II après rupture de la paroi du follicule mûr.",
@@ -122,7 +122,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "stepTitle": "Le cycle ovarien a trois phases, pas deux",
           "stepTheme": "Le cycle ovarien a trois phases, pas deux",
           "stepBadge": "Le cycle ovarien a trois phases, pas deux",
-          "paragraphText": "Piège relevé dans les exercices de la leçon : affirmer que le cycle ovarien se déroule en deux phases est faux.\nIl comprend la phase folliculaire, l’ovulation et la phase lutéinique, soit trois phases.",
+          "paragraphText": "Piège : affirmer que le cycle ovarien se déroule en deux phases est faux.\nIl comprend la phase folliculaire, l’ovulation et la phase lutéinique, soit trois phases.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p01_q5",
             "type": "mcq",
@@ -134,7 +134,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
               "Une seule phase continue"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon décrit trois phases : phase folliculaire, ovulation et phase lutéinique ; le corrigé de l’exercice 1 juge fausse l’affirmation des deux phases."
+            "explanation": "Le cycle ovarien a trois phases : la phase folliculaire (croissance d’un follicule), l’ovulation (rupture du follicule et libération de l’ovocyte) et la phase lutéinique (corps jaune). L’ovulation compte comme une phase à part."
           }
         },
         {
@@ -143,7 +143,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "stepTitle": "Le corps jaune se forme en phase lutéale",
           "stepTheme": "Le corps jaune se forme en phase lutéale",
           "stepBadge": "Le corps jaune se forme en phase lutéale",
-          "paragraphText": "Dans l’exercice 1 de la leçon, l’affirmation « le corps jaune se forme pendant la phase lutéale » est jugée vraie.\nC’est cohérent : après l’ovulation, le follicule rompu se transforme en corps jaune.",
+          "paragraphText": "L’affirmation « le corps jaune se forme pendant la phase lutéale » est vraie.\nC’est cohérent : après l’ovulation, le follicule rompu se transforme en corps jaune.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p01_q6",
             "type": "mcq",
@@ -155,7 +155,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
               "La phase pré-ovulatoire"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé de l’exercice 1 de la leçon confirme que le corps jaune se forme pendant la phase lutéale."
+            "explanation": "Après l’ovulation, le follicule rompu se transforme en corps jaune : c’est ce qui définit la phase lutéale (ou lutéinique)."
           }
         }
       ],
@@ -223,7 +223,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
             "Une seule phase continue"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon décrit trois phases : phase folliculaire, ovulation et phase lutéinique ; le corrigé de l’exercice 1 juge fausse l’affirmation des deux phases."
+          "explanation": "Le cycle ovarien a trois phases : la phase folliculaire (croissance d’un follicule), l’ovulation (rupture du follicule et libération de l’ovocyte) et la phase lutéinique (corps jaune). L’ovulation compte comme une phase à part."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p01_q6",
@@ -236,7 +236,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
             "La phase pré-ovulatoire"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé de l’exercice 1 de la leçon confirme que le corps jaune se forme pendant la phase lutéale."
+          "explanation": "Après l’ovulation, le follicule rompu se transforme en corps jaune : c’est ce qui définit la phase lutéale (ou lutéinique)."
         }
       ]
     },
@@ -249,7 +249,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
       "keyRule": "Œstrogènes pour reconstruire l’endomètre, progestérone pour le préparer à l’embryon, FSH pour les follicules et pic de LH pour l’ovulation.",
       "formulas": [],
       "workedExample": {
-        "title": "Expliquer l’apparition des menstrues (exercice 3 de la leçon)",
+        "title": "Expliquer l’apparition des menstrues",
         "statement": "À l’aide de l’évolution du taux des hormones ovariennes, explique l’apparition des menstrues en fin de cycle, en l’absence de fécondation.",
         "methodSteps": [
           "Après l’ovulation, le corps jaune sécrète la progestérone, dont le taux augmente ; la muqueuse s’épaissit en vue d’une éventuelle nidation.",
@@ -370,7 +370,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "stepTitle": "C’est la LH, et non la FSH, qui déclenche l’ovulation",
           "stepTheme": "C’est la LH, et non la FSH, qui déclenche l’ovulation",
           "stepBadge": "C’est la LH, et non la FSH, qui déclenche l’ovulation",
-          "paragraphText": "Piège relevé dans l’exercice 1 de la leçon : « la LH stimule la maturation des follicules » est faux, et « la FSH stimule la croissance du corps jaune » est faux aussi.\nLa maturation des follicules relève de la FSH, et l’ovulation est déclenchée par le pic de LH.",
+          "paragraphText": "Piège : « la LH stimule la maturation des follicules » est faux, et « la FSH stimule la croissance du corps jaune » est faux aussi.\nLa maturation des follicules relève de la FSH, et l’ovulation est déclenchée par le pic de LH.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p02_q6",
             "type": "mcq",
@@ -382,7 +382,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
               "La chute des œstrogènes"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé de l’exercice 1 confirme que la LH déclenche l’ovulation ; la leçon parle d’une libération massive et brève de LH appelée pic."
+            "explanation": "Peu avant l’ovulation, l’hypophyse libère brusquement une grande quantité de LH (le pic de LH) : le follicule mûr se rompt alors et libère l’ovocyte. La FSH, elle, assure la maturation des follicules."
           }
         },
         {
@@ -484,7 +484,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
             "La chute des œstrogènes"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé de l’exercice 1 confirme que la LH déclenche l’ovulation ; la leçon parle d’une libération massive et brève de LH appelée pic."
+          "explanation": "Peu avant l’ovulation, l’hypophyse libère brusquement une grande quantité de LH (le pic de LH) : le follicule mûr se rompt alors et libère l’ovocyte. La FSH, elle, assure la maturation des follicules."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p02_q7",
@@ -821,7 +821,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
               "La formation du corps jaune"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "D’après le document 2 de la leçon, le taux croissant d’œstradiol entraîne la baisse du taux de FSH : c’est le rétrocontrôle négatif."
+            "explanation": "Pendant la phase folliculaire, le taux d’œstradiol sécrété par les follicules augmente tandis que le taux de FSH baisse : l’œstradiol freine l’hypophyse, c’est le rétrocontrôle négatif."
           }
         },
         {
@@ -863,7 +863,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
               "La lutéinisation des cellules folliculaires, formant le corps jaune"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Selon le document 2, la décharge de LH provoque la lutéinisation des cellules folliculaires, qui forment le corps jaune sécrétant la progestérone."
+            "explanation": "Juste après le pic de LH, les cellules du follicule rompu se transforment (lutéinisation) en corps jaune, qui sécrète alors beaucoup de progestérone."
           }
         },
         {
@@ -890,14 +890,14 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Identifier les hormones de la régulation (exercice 3)",
-          "stepTheme": "Identifier les hormones de la régulation (exercice 3)",
-          "stepBadge": "Identifier les hormones de la régulation (exercice 3)",
-          "paragraphText": "Dans le corrigé de l’exercice 3 de la leçon, les hormones numérotées du schéma de régulation sont identifiées.\nLa substance 1 est la GnRH, la 2 la LH, la 3 la FSH, la 4 l’œstradiol et la 5 la progestérone.",
+          "stepTitle": "Identifier les hormones de la régulation",
+          "stepTheme": "Identifier les hormones de la régulation",
+          "stepBadge": "Identifier les hormones de la régulation",
+          "paragraphText": "Dans le schéma de la régulation du cycle, cinq substances interviennent : l’hypothalamus agit sur l’hypophyse, l’hypophyse sur l’ovaire, et l’ovaire en retour sur le complexe hypothalamo-hypophysaire.\nLa substance 1 (hypothalamus) est la GnRH, la 2 et la 3 (hypophyse) sont la LH et la FSH, la 4 et la 5 (ovaire) sont l’œstradiol et la progestérone.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p04_q6",
             "type": "mcq",
-            "prompt": "Dans le schéma de régulation corrigé dans la leçon, la substance 1, sécrétée par l’hypothalamus, est :",
+            "prompt": "Dans le schéma de la régulation du cycle sexuel, la substance 1 est sécrétée par l’hypothalamus et agit sur l’hypophyse. Il s’agit de :",
             "options": [
               "La LH",
               "La GnRH (gonadolibérine)",
@@ -905,7 +905,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
               "L’œstradiol"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé identifie la substance 1 comme la GnRH, hormone de libération des gonadostimulines hypophysaires."
+            "explanation": "L’hypothalamus sécrète la GnRH (gonadolibérine), qui stimule la libération des gonadostimulines hypophysaires (FSH et LH)."
           }
         }
       ],
@@ -934,7 +934,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
             "La formation du corps jaune"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "D’après le document 2 de la leçon, le taux croissant d’œstradiol entraîne la baisse du taux de FSH : c’est le rétrocontrôle négatif."
+          "explanation": "Pendant la phase folliculaire, le taux d’œstradiol sécrété par les follicules augmente tandis que le taux de FSH baisse : l’œstradiol freine l’hypophyse, c’est le rétrocontrôle négatif."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p04_q3",
@@ -960,7 +960,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
             "La lutéinisation des cellules folliculaires, formant le corps jaune"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Selon le document 2, la décharge de LH provoque la lutéinisation des cellules folliculaires, qui forment le corps jaune sécrétant la progestérone."
+          "explanation": "Juste après le pic de LH, les cellules du follicule rompu se transforment (lutéinisation) en corps jaune, qui sécrète alors beaucoup de progestérone."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p04_q5",
@@ -978,7 +978,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p04_q6",
           "type": "mcq",
-          "prompt": "Dans le schéma de régulation corrigé dans la leçon, la substance 1, sécrétée par l’hypothalamus, est :",
+          "prompt": "Dans le schéma de la régulation du cycle sexuel, la substance 1 est sécrétée par l’hypothalamus et agit sur l’hypophyse. Il s’agit de :",
           "options": [
             "La LH",
             "La GnRH (gonadolibérine)",
@@ -986,7 +986,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
             "L’œstradiol"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé identifie la substance 1 comme la GnRH, hormone de libération des gonadostimulines hypophysaires."
+          "explanation": "L’hypothalamus sécrète la GnRH (gonadolibérine), qui stimule la libération des gonadostimulines hypophysaires (FSH et LH)."
         }
       ]
     },
@@ -999,7 +999,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
       "keyRule": "Chez le mâle : FSH vers les cellules de Sertoli et la spermatogenèse, LH vers les cellules de Leydig et la testostérone, avec rétrocontrôle négatif seulement.",
       "formulas": [],
       "workedExample": {
-        "title": "Rôles respectifs de la FSH et de la LH (situation d’évaluation)",
+        "title": "Rôles respectifs de la FSH et de la LH",
         "statement": "Des rats hypophysectomisés reçoivent de la FSH seule, puis de la FSH et de la LH ensemble. Déduis le rôle de chaque hormone.",
         "methodSteps": [
           "Avec la FSH seule, la masse des testicules augmente, mais la spermatogenèse ne va pas jusqu’au stade spermatozoïde et les caractères sexuels secondaires ne sont pas rétablis.",
@@ -1121,11 +1121,11 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "stepTitle": "La castration et les extraits testiculaires",
           "stepTheme": "La castration et les extraits testiculaires",
           "stepBadge": "La castration et les extraits testiculaires",
-          "paragraphText": "La castration d’un rat adulte entraîne une hypersécrétion d’hormones hypophysaires.\nCette hypersécrétion est corrigée par une injection d’extraits testiculaires.",
+          "paragraphText": "La castration d’un rat adulte entraîne une hypersécrétion d’hormones hypophysaires.\nCette hypersécrétion disparaît après une injection d’extraits testiculaires.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p05_q6",
             "type": "mcq",
-            "prompt": "L’hypersécrétion hypophysaire provoquée par la castration est corrigée par :",
+            "prompt": "Chez un rat castré, l’hypersécrétion des hormones hypophysaires disparaît grâce à :",
             "options": [
               "Une lésion de l’hypothalamus",
               "Une injection d’extraits testiculaires",
@@ -1133,7 +1133,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
               "Une stimulation électrique"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "D’après la troisième série d’expériences, l’injection d’extraits testiculaires au rat castré corrige l’hypersécrétion des hormones hypophysaires."
+            "explanation": "Le testicule sécrète la testostérone, qui freine l’hypophyse (rétrocontrôle négatif). Après castration, ce frein disparaît et l’hypophyse s’emballe ; l’injection d’extraits testiculaires rétablit ce frein."
           }
         },
         {
@@ -1142,7 +1142,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "stepTitle": "La testostérone et les caractères sexuels",
           "stepTheme": "La testostérone et les caractères sexuels",
           "stepBadge": "La testostérone et les caractères sexuels",
-          "paragraphText": "La testostérone est responsable du maintien des caractères sexuels primaires et secondaires.\nDans la situation d’évaluation, l’ablation de l’hypophyse entraîne la régression des caractères sexuels secondaires, et leur rétablissement exige FSH et LH ensemble.",
+          "paragraphText": "La testostérone est responsable du maintien des caractères sexuels primaires et secondaires.\nChez un rat dont on enlève l’hypophyse, les caractères sexuels secondaires régressent, et leur rétablissement exige FSH et LH ensemble.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p05_q7",
             "type": "mcq",
@@ -1227,7 +1227,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p05_q6",
           "type": "mcq",
-          "prompt": "L’hypersécrétion hypophysaire provoquée par la castration est corrigée par :",
+          "prompt": "Chez un rat castré, l’hypersécrétion des hormones hypophysaires disparaît grâce à :",
           "options": [
             "Une lésion de l’hypothalamus",
             "Une injection d’extraits testiculaires",
@@ -1235,7 +1235,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
             "Une stimulation électrique"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "D’après la troisième série d’expériences, l’injection d’extraits testiculaires au rat castré corrige l’hypersécrétion des hormones hypophysaires."
+          "explanation": "Le testicule sécrète la testostérone, qui freine l’hypophyse (rétrocontrôle négatif). Après castration, ce frein disparaît et l’hypophyse s’emballe ; l’injection d’extraits testiculaires rétablit ce frein."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p05_q7",

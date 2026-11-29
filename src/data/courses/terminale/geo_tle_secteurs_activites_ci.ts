@@ -910,7 +910,7 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "stepTitle": "Chiffres de la pêche : attention",
           "stepTheme": "Chiffres de la pêche : attention",
           "stepBadge": "Chiffres de la pêche : attention",
-          "paragraphText": "Le cours donne 101 000 t pêchées en 2019 (59 590 t artisanales et 41 410 t industrielles).\nLa situation d'évaluation du même PDF parle de 52 000 t en 2019 : les deux chiffres ne concordent pas.\nRetiens l'idée sûre : la pêche ne couvre qu'une petite partie de la consommation et le pays importe massivement du poisson.",
+          "paragraphText": "Le cours donne 101 000 t pêchées en 2019 (59 590 t artisanales et 41 410 t industrielles).\nD'autres sources avancent 52 000 t pour la même année : les chiffres varient selon les sources.\nRetiens l'idée sûre : la pêche ne couvre qu'une petite partie de la consommation et le pays importe massivement du poisson.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p04_q5",
             "type": "mcq",
@@ -1990,9 +1990,9 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
         {
           "stepNumber": 7,
           "stepKind": "methode",
-          "stepTitle": "Situation d'évaluation : le déficit en poisson",
-          "stepTheme": "Situation d'évaluation : le déficit en poisson",
-          "stepBadge": "Situation d'évaluation : le déficit en poisson",
+          "stepTitle": "Sujet type BAC : le déficit en poisson",
+          "stepTheme": "Sujet type BAC : le déficit en poisson",
+          "stepBadge": "Sujet type BAC : le déficit en poisson",
           "paragraphText": "Situation : le pays importe beaucoup de poisson malgré ses ressources en eau.\n1. Le problème : le déficit en produits halieutiques.\n2. Explication : pêche surtout artisanale, moyens limités, forte demande.\n3. Solutions : moderniser la pêche, développer l'aquaculture.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p08_q7",

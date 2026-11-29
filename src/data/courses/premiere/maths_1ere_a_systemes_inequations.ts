@@ -30,7 +30,7 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Trois couples à tester (exercice de fixation 1)",
+        "title": "Trois couples à tester",
         "statement": "Réponds par vrai ou faux : le couple $(1 ; -5)$ est solution de $x + y + 6 > 0$ ; le couple $(1 ; 1)$ n'est pas solution de $2x - y + 2 > 0$.",
         "methodSteps": [
           "Pour le premier couple : $1 - 5 + 6 = 2 > 0$, l'affirmation est vraie.",
@@ -87,7 +87,7 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "stepTitle": "Tester un couple sans se tromper de signe",
           "stepTheme": "Tester un couple sans se tromper de signe",
           "stepBadge": "Tester un couple sans se tromper de signe",
-          "paragraphText": "• Exercice de fixation : le couple $(2 ; 1)$ est solution de l'inéquation $2x - y - 2 > 0$.\nLe calcul donne en effet un nombre strictement positif.",
+          "paragraphText": "• Exemple : le couple $(2 ; 1)$ est solution de l'inéquation $2x - y - 2 > 0$.\nLe calcul donne en effet un nombre strictement positif.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p01_q3",
             "type": "mcq",
@@ -256,7 +256,7 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
       "keyRule": "On trace la frontière, on teste un point, on garde le demi-plan du point si le test réussit.",
       "formulas": [],
       "workedExample": {
-        "title": "Représenter les solutions de $2x - y + 2 > 0$ (exercice de fixation 2)",
+        "title": "Représenter les solutions de $2x - y + 2 > 0$",
         "statement": "Représente graphiquement les solutions de l'inéquation $(I) : 2x - y + 2 > 0$ dans le plan muni d'un repère $(O ; I ; J)$.",
         "methodSteps": [
           "On trace la droite d'équation $2x - y + 2 = 0$.",
@@ -332,10 +332,10 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "Le demi-plan de l'exercice de fixation",
-          "stepTheme": "Le demi-plan de l'exercice de fixation",
-          "stepBadge": "Le demi-plan de l'exercice de fixation",
-          "paragraphText": "• Exercice de fixation : pour $(I) : 2x - y + 2 > 0$, la frontière est la droite d'équation $2x - y + 2 = 0$.\nComme l'origine est solution, l'ensemble des solutions est le demi-plan ouvert limité par cette droite et contenant le point $O$.",
+          "stepTitle": "Le demi-plan des solutions",
+          "stepTheme": "Le demi-plan des solutions",
+          "stepBadge": "Le demi-plan des solutions",
+          "paragraphText": "• Exemple : pour $(I) : 2x - y + 2 > 0$, la frontière est la droite d'équation $2x - y + 2 = 0$.\nComme l'origine est solution ($2 \\times 0 - 0 + 2 = 2 > 0$), l'ensemble des solutions est le demi-plan ouvert limité par cette droite et contenant le point $O$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p02_q4",
             "type": "mcq",
@@ -483,7 +483,7 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
       "keyRule": "Solution d'un système égale solution de chaque inéquation : on teste tout, on ne conclut qu'à la fin.",
       "formulas": [],
       "workedExample": {
-        "title": "Le couple $(-1 ; 1)$ et un système (exercice de fixation)",
+        "title": "Le couple $(-1 ; 1)$ et un système",
         "statement": "On donne le système formé des inéquations $x + y - 2 < 0$ et $-x + 2y - 6 < 0$. Justifie que le couple $(-1 ; 1)$ est solution de ce système.",
         "methodSteps": [
           "On teste la première inéquation : $-1 + 1 - 2 = -2 < 0$, elle est vérifiée.",
@@ -541,7 +541,7 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "stepTitle": "Vérifier le couple moins 1 et 1",
           "stepTheme": "Vérifier le couple moins 1 et 1",
           "stepBadge": "Vérifier le couple moins 1 et 1",
-          "paragraphText": "• Exercice de fixation : pour le système formé de $x + y - 2 < 0$ et de $-x + 2y - 6 < 0$, le couple $(-1 ; 1)$ vérifie la première inéquation.\nOn calcule $-1 + 1 - 2 = -2$, qui est bien strictement négatif.",
+          "paragraphText": "• Exemple : pour le système formé de $x + y - 2 < 0$ et de $-x + 2y - 6 < 0$, le couple $(-1 ; 1)$ vérifie la première inéquation.\nOn calcule $-1 + 1 - 2 = -2$, qui est bien strictement négatif.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p03_q3",
             "type": "mcq",
@@ -583,7 +583,7 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "stepTitle": "Une seule inéquation vérifiée ne suffit pas",
           "stepTheme": "Une seule inéquation vérifiée ne suffit pas",
           "stepBadge": "Une seule inéquation vérifiée ne suffit pas",
-          "paragraphText": "• Piège : un couple peut vérifier une seule des deux inéquations sans être solution du système.\nPar exemple, le couple $(5 ; 0)$ vérifie $-x + 2y - 6 < 0$ mais pas $x + y - 2 < 0$ : il n'est donc pas solution du système de l'exercice.",
+          "paragraphText": "• Piège : un couple peut vérifier une seule des deux inéquations sans être solution du système.\nPar exemple, le couple $(5 ; 0)$ vérifie $-x + 2y - 6 < 0$ mais pas $x + y - 2 < 0$ : il n'est donc pas solution du système formé de ces deux inéquations.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p03_q5",
             "type": "mcq",
@@ -706,11 +706,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
       "order": 4,
       "title": "Résolution graphique d'un système",
       "summary": "Résoudre graphiquement un système d'inéquations par l'intersection de deux demi-plans.",
-      "conceptExplanation": "Pour résoudre un système d'inéquations du premier degré dans $\\mathbb{R} \\times \\mathbb{R}$, on trace les droites frontières des deux inéquations, on détermine le demi-plan des solutions de chacune, puis on prend l'intersection des deux demi-plans.\nDans l'exercice de fixation de la leçon, pour le système formé de $x + y - 2 < 0$ et de $-x + 2y - 6 < 0$, le demi-plan de chaque inéquation est situé grâce au point de coordonnées $(-1 ; 1)$, solution du système : l'ensemble des solutions est l'intersection des deux demi-plans, privés de leurs droites car les inégalités sont strictes.",
+      "conceptExplanation": "Pour résoudre un système d'inéquations du premier degré dans $\\mathbb{R} \\times \\mathbb{R}$, on trace les droites frontières des deux inéquations, on détermine le demi-plan des solutions de chacune, puis on prend l'intersection des deux demi-plans.\nExemple : pour le système formé de $x + y - 2 < 0$ et de $-x + 2y - 6 < 0$, le demi-plan de chaque inéquation est situé grâce au point de coordonnées $(-1 ; 1)$, solution du système : l'ensemble des solutions est l'intersection des deux demi-plans, privés de leurs droites car les inégalités sont strictes.",
       "keyRule": "Système égale intersection : tracer les deux droites, situer les deux demi-plans, garder la partie commune.",
       "formulas": [],
       "workedExample": {
-        "title": "Résolution graphique du système de l'exercice de fixation",
+        "title": "Résolution graphique d'un système de deux inéquations",
         "statement": "Détermine graphiquement les solutions du système formé des inéquations $x + y - 2 < 0$ et $-x + 2y - 6 < 0$.",
         "methodSteps": [
           "On trace les droites d'équations $x + y - 2 = 0$ et $-x + 2y - 6 = 0$.",
@@ -726,7 +726,7 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "stepTitle": "Tracer les deux droites frontières",
           "stepTheme": "Tracer les deux droites frontières",
           "stepBadge": "Tracer les deux droites frontières",
-          "paragraphText": "• Méthode de la leçon : pour résoudre graphiquement un système, on trace d'abord les droites frontières des deux inéquations.\nPour le système de l'exercice, ce sont les droites d'équations $x + y - 2 = 0$ et $-x + 2y - 6 = 0$.",
+          "paragraphText": "• Méthode de la leçon : pour résoudre graphiquement un système, on trace d'abord les droites frontières des deux inéquations.\nPour le système formé de $x + y - 2 < 0$ et de $-x + 2y - 6 < 0$, ce sont les droites d'équations $x + y - 2 = 0$ et $-x + 2y - 6 = 0$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p04_q1",
             "type": "mcq",
@@ -747,11 +747,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "stepTitle": "Déterminer chaque demi-plan",
           "stepTheme": "Déterminer chaque demi-plan",
           "stepBadge": "Déterminer chaque demi-plan",
-          "paragraphText": "• On détermine ensuite, pour chaque inéquation, le demi-plan de ses solutions, à l'aide d'un point test.\nDans l'exercice de la leçon, le point de coordonnées $(-1 ; 1)$, solution du système, sert à situer les deux demi-plans.",
+          "paragraphText": "• On détermine ensuite, pour chaque inéquation, le demi-plan de ses solutions, à l'aide d'un point test.\nPour le système formé de $x + y - 2 < 0$ et de $-x + 2y - 6 < 0$, le point de coordonnées $(-1 ; 1)$, solution du système, sert à situer les deux demi-plans.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p04_q2",
             "type": "mcq",
-            "prompt": "À quoi sert le couple $(-1 ; 1)$ dans la résolution graphique de l'exercice de fixation ?",
+            "prompt": "On résout graphiquement le système formé de $x + y - 2 < 0$ et de $-x + 2y - 6 < 0$. Le couple $(-1 ; 1)$ vérifie les deux inéquations. À quoi sert-il dans la résolution graphique ?",
             "options": [
               "À tracer les droites",
               "À situer les demi-plans solutions, car il est solution du système",
@@ -768,11 +768,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "stepTitle": "Prendre l'intersection",
           "stepTheme": "Prendre l'intersection",
           "stepBadge": "Prendre l'intersection",
-          "paragraphText": "• L'ensemble des solutions du système est l'intersection des deux demi-plans, privés de leurs droites frontières quand les inégalités sont strictes.\nDans l'exercice, les deux inégalités sont strictes : les deux droites sont exclues.",
+          "paragraphText": "• L'ensemble des solutions du système est l'intersection des deux demi-plans, privés de leurs droites frontières quand les inégalités sont strictes.\nPour le système formé de $x + y - 2 < 0$ et de $-x + 2y - 6 < 0$, les deux inégalités sont strictes : les deux droites sont exclues.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p04_q3",
             "type": "mcq",
-            "prompt": "Les droites frontières font-elles partie des solutions du système de l'exercice, dont les inégalités sont strictes ?",
+            "prompt": "On résout graphiquement le système formé de $x + y - 2 < 0$ et de $-x + 2y - 6 < 0$, dont les inégalités sont strictes. Les droites frontières font-elles partie des solutions ?",
             "options": [
               "Non, aucune des deux",
               "Oui, toutes les deux",
@@ -789,7 +789,7 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "stepTitle": "Un autre système des exercices",
           "stepTheme": "Un autre système des exercices",
           "stepBadge": "Un autre système des exercices",
-          "paragraphText": "• Exercice de renforcement : on résout graphiquement le système formé de $x + y < -2$ et de $x - y > 3$.\nOn trace les droites d'équations $x + y = -2$ et $x - y = 3$, on détermine chaque demi-plan, puis on prend leur intersection.",
+          "paragraphText": "• Exemple : on résout graphiquement le système formé de $x + y < -2$ et de $x - y > 3$.\nOn trace les droites d'équations $x + y = -2$ et $x - y = 3$, on détermine chaque demi-plan, puis on prend leur intersection.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p04_q4",
             "type": "mcq",
@@ -831,7 +831,7 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "stepTitle": "Vérifier un point de l'intersection",
           "stepTheme": "Vérifier un point de l'intersection",
           "stepBadge": "Vérifier un point de l'intersection",
-          "paragraphText": "• Pour contrôler une résolution graphique, on peut tester un couple situé dans la zone obtenue.\nPar exemple, le couple $(-1 ; 1)$ appartient à l'intersection pour le système de l'exercice de fixation, ce qu'on a vérifié par le calcul.",
+          "paragraphText": "• Pour contrôler une résolution graphique, on peut tester un couple situé dans la zone obtenue.\nPar exemple, le couple $(-1 ; 1)$ appartient à l'intersection pour le système formé de $x + y - 2 < 0$ et de $-x + 2y - 6 < 0$, ce qu'on vérifie par le calcul.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p04_q6",
             "type": "mcq",
@@ -864,7 +864,7 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p04_q2",
           "type": "mcq",
-          "prompt": "À quoi sert le couple $(-1 ; 1)$ dans la résolution graphique de l'exercice de fixation ?",
+          "prompt": "On résout graphiquement le système formé de $x + y - 2 < 0$ et de $-x + 2y - 6 < 0$. Le couple $(-1 ; 1)$ vérifie les deux inéquations. À quoi sert-il dans la résolution graphique ?",
           "options": [
             "À tracer les droites",
             "À situer les demi-plans solutions, car il est solution du système",
@@ -877,7 +877,7 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p04_q3",
           "type": "mcq",
-          "prompt": "Les droites frontières font-elles partie des solutions du système de l'exercice, dont les inégalités sont strictes ?",
+          "prompt": "On résout graphiquement le système formé de $x + y - 2 < 0$ et de $-x + 2y - 6 < 0$, dont les inégalités sont strictes. Les droites frontières font-elles partie des solutions ?",
           "options": [
             "Non, aucune des deux",
             "Oui, toutes les deux",

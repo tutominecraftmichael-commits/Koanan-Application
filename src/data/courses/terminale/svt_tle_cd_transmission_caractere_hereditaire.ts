@@ -933,8 +933,8 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
       "keyRule": "Enfant atteint de parents normaux égale récessif ; enfant atteint toujours d'un parent atteint, à chaque génération, égale dominant.",
       "formulas": [],
       "workedExample": {
-        "title": "Raisonnement sur une maladie à petits nodules (exercice 2)",
-        "statement": "L'exercice 2 présente l'arbre généalogique d'une famille dont certains membres sont atteints d'une maladie caractérisée par la présence de petits nodules colorés sur le visage. Quelle est la première question à traiter, et avec quelle démarche ?",
+        "title": "Raisonnement sur une maladie à petits nodules",
+        "statement": "On dispose de l'arbre généalogique d'une famille dont certains membres sont atteints d'une maladie héréditaire caractérisée par la présence de petits nodules colorés sur le visage. Quelle est la première question à traiter, et avec quelle démarche ?",
         "methodSteps": [
           "On commence par montrer, par un raisonnement logique, la dominance ou la récessivité de l'allèle responsable, en cherchant les configurations décisives du pedigree.",
           "On détermine ensuite la nature du chromosome qui porte l'allèle responsable.",
@@ -1030,14 +1030,14 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         {
           "stepNumber": 5,
           "stepKind": "piege",
-          "stepTitle": "Vrai ou faux sur les pedigrees (exercice 1)",
-          "stepTheme": "Vrai ou faux sur les pedigrees (exercice 1)",
-          "stepBadge": "Vrai ou faux sur les pedigrees (exercice 1)",
-          "paragraphText": "Piège : dans l'exercice 1, chaque affirmation sur les pedigrees A et B doit être jugée séparément : récessif, dominant, autosomal, lié au sexe.\nUn allèle ne peut pas être à la fois dominant et récessif, mais il peut être, par exemple, récessif et autosomal : il faut appliquer les deux critères dans l'ordre.",
+          "stepTitle": "Vrai ou faux sur les pedigrees",
+          "stepTheme": "Vrai ou faux sur les pedigrees",
+          "stepBadge": "Vrai ou faux sur les pedigrees",
+          "paragraphText": "Piège : face à des affirmations sur un pedigree (« l'allèle est récessif », « dominant », « autosomal », « lié au sexe »), chaque affirmation doit être jugée séparément.\nUn allèle ne peut pas être à la fois dominant et récessif, mais il peut être, par exemple, récessif et autosomal : il faut appliquer les deux critères dans l'ordre.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_q5",
             "type": "mcq",
-            "prompt": "Dans l'exercice 1, pour chaque pedigree, il faut déterminer successivement :",
+            "prompt": "Pour analyser un pedigree, il faut déterminer successivement :",
             "options": [
               "Uniquement le génotype des enfants",
               "La dominance ou récessivité, puis le caractère autosomal ou lié au sexe",
@@ -1051,10 +1051,10 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Hétérozygotes ou homozygotes (exercice 1)",
-          "stepTheme": "Hétérozygotes ou homozygotes (exercice 1)",
-          "stepBadge": "Hétérozygotes ou homozygotes (exercice 1)",
-          "paragraphText": "L'exercice 1 demande aussi si les individus 1 et 2 de chaque pedigree sont hétérozygotes, homozygotes récessifs ou homozygotes dominants.\nPour un pedigree de type albinisme, des parents normaux d'un enfant atteint sont nécessairement hétérozygotes.",
+          "stepTitle": "Hétérozygotes ou homozygotes",
+          "stepTheme": "Hétérozygotes ou homozygotes",
+          "stepBadge": "Hétérozygotes ou homozygotes",
+          "paragraphText": "On demande souvent si deux parents d'un pedigree sont hétérozygotes, homozygotes récessifs ou homozygotes dominants.\nPour un pedigree de type albinisme, des parents normaux d'un enfant atteint sont nécessairement hétérozygotes.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_q6",
             "type": "mcq",
@@ -1126,7 +1126,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_q5",
           "type": "mcq",
-          "prompt": "Dans l'exercice 1, pour chaque pedigree, il faut déterminer successivement :",
+          "prompt": "Pour analyser un pedigree, il faut déterminer successivement :",
           "options": [
             "Uniquement le génotype des enfants",
             "La dominance ou récessivité, puis le caractère autosomal ou lié au sexe",
@@ -1278,10 +1278,10 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Déterminer un génotype par échiquier (exercice 2)",
-          "stepTheme": "Déterminer un génotype par échiquier (exercice 2)",
-          "stepBadge": "Déterminer un génotype par échiquier (exercice 2)",
-          "paragraphText": "L'exercice 2 demande de déterminer le génotype exact de la femme 9 à partir d'un échiquier de croisement.\nOn y applique la méthode complète : mode de transmission d'abord, puis génotypes des parents, puis échiquier et lecture du génotype cherché.",
+          "stepTitle": "Déterminer un génotype par échiquier",
+          "stepTheme": "Déterminer un génotype par échiquier",
+          "stepBadge": "Déterminer un génotype par échiquier",
+          "paragraphText": "Exemple : dans un pedigree, on cherche le génotype exact d'une femme (n° 9) dont le phénotype ne suffit pas à trancher, à l'aide d'un échiquier de croisement.\nOn applique la méthode complète : mode de transmission d'abord, puis génotypes des parents, puis échiquier et lecture du génotype cherché.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p06_q6",
             "type": "mcq",
@@ -1293,7 +1293,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
               "Sa charge virale"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'exercice enchaîne les questions dans cet ordre : dominance, chromosome porteur, génotypes, puis échiquier pour le génotype exact."
+            "explanation": "On ne peut construire l'échiquier qu'avec les gamètes des parents : il faut donc savoir si l'allèle est dominant ou récessif et quel chromosome le porte, puis écrire les génotypes des parents, et enfin lire le génotype cherché dans l'échiquier."
           }
         }
       ],
@@ -1374,7 +1374,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
             "Sa charge virale"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'exercice enchaîne les questions dans cet ordre : dominance, chromosome porteur, génotypes, puis échiquier pour le génotype exact."
+          "explanation": "On ne peut construire l'échiquier qu'avec les gamètes des parents : il faut donc savoir si l'allèle est dominant ou récessif et quel chromosome le porte, puis écrire les génotypes des parents, et enfin lire le génotype cherché dans l'échiquier."
         }
       ]
     }

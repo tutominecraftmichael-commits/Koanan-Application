@@ -22,8 +22,8 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
       "keyRule": "Engrais chimiques égale éléments N, P, K directement assimilables et effets immédiats, mais toxicité et pollution en cas d'abus : usage rationnel obligatoire.",
       "formulas": [],
       "workedExample": {
-        "title": "Jugement d'affirmations sur les engrais (exercice 2)",
-        "statement": "L'exercice 2 demande de relever les affirmations justes parmi des propositions sur les techniques d'amélioration de la fertilité, dont celle-ci : l'amendement calcaire augmente le pH du sol. Pour les engrais chimiques, quel usage la leçon recommande-t-elle ?",
+        "title": "Jugement d'affirmations sur les engrais",
+        "statement": "On te propose plusieurs affirmations sur les techniques d'amélioration de la fertilité, dont celle-ci, qui est juste : l'amendement calcaire augmente le pH du sol. Pour les engrais chimiques, quel usage la leçon recommande-t-elle ?",
         "methodSteps": [
           "On relève d'abord les effets immédiats et directs des engrais chimiques sur la nutrition minérale de la plante.",
           "On tient compte ensuite de l'avertissement du texte : toxicité à fortes doses et risques de pollution en cas de mauvaise utilisation.",
@@ -249,8 +249,8 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
       "keyRule": "Organiques : minéralisation préalable et microflore stimulée ; engrais verts : couverture anti-érosion et, pour les légumineuses, azote fixé par Rhizobium.",
       "formulas": [],
       "workedExample": {
-        "title": "Choisir la technique pour le riz (exercice 3)",
-        "statement": "Dans l'exercice 3, des élèves obtiennent de mauvaises récoltes de riz et un tableau compare les rendements : 2100 kg par hectare sans engrais ni légumineuse, 3800 avec 60 kg d'engrais azotés par hectare, 5900 avec une légumineuse comme engrais vert. Quelle technique le tableau désigne-t-il comme la meilleure ?",
+        "title": "Choisir la technique pour le riz",
+        "statement": "Des élèves obtiennent de mauvaises récoltes de riz. Un tableau compare les rendements : 2100 kg par hectare sans engrais ni légumineuse, 3800 kg par hectare avec 60 kg d'engrais azotés par hectare, 5900 kg par hectare avec une légumineuse comme engrais vert. Quelle technique ces rendements désignent-ils comme la meilleure ?",
         "methodSteps": [
           "On compare les trois rendements : le témoin sans apport donne 2100 kg par hectare.",
           "L'engrais azoté fait monter le rendement à 3800 kg par hectare, mais la légumineuse comme engrais vert le porte à 5900 kg par hectare.",
@@ -699,7 +699,7 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
       "order": 4,
       "title": "L'amendement humifère : restaurer le complexe argilo-humique",
       "summary": "Comparer l'état du sol avant et après apport d'humus et expliquer ses effets physiques, chimiques et biologiques.",
-      "conceptExplanation": "Avant l'amendement humifère, le sol est infertile : structure compacte et instable, complexe argilo-humique dispersé, peu d'échanges gazeux, décomposition de la matière organique, humification et minéralisation lentes, infiltration lente et faible absorption des ions par les plantes.\nAprès l'apport d'humus, le sol devient fertile : structure grumeleuse et aérée, complexe argilo-humique en agrégats stables et aérés, échanges gazeux importants, humification et minéralisation actives, bonne infiltration et bonne absorption des ions.\nL'apport d'humus peut se faire par la décomposition du mélange engrais vert et paille, ou d'autres matières organiques. L'humus s'associe à l'argile pour former le complexe argilo-humique, qui soude les éléments sableux en agrégats stables ; sa minéralisation met des éléments minéraux assimilables à la disposition de la plante, et l'humus, colloïde électronégatif, fixe les ions échangeables en excès pour les libérer en cas de déficit.\nL'humus nourrit aussi les micro-organismes et les vers de terre, et contient des activateurs de croissance qui stimulent l'alimentation minérale des plantes. L'exercice 2 retient comme juste l'affirmation selon laquelle l'amendement humifère sert de support et d'aliment aux microorganismes du sol.",
+      "conceptExplanation": "Avant l'amendement humifère, le sol est infertile : structure compacte et instable, complexe argilo-humique dispersé, peu d'échanges gazeux, décomposition de la matière organique, humification et minéralisation lentes, infiltration lente et faible absorption des ions par les plantes.\nAprès l'apport d'humus, le sol devient fertile : structure grumeleuse et aérée, complexe argilo-humique en agrégats stables et aérés, échanges gazeux importants, humification et minéralisation actives, bonne infiltration et bonne absorption des ions.\nL'apport d'humus peut se faire par la décomposition du mélange engrais vert et paille, ou d'autres matières organiques. L'humus s'associe à l'argile pour former le complexe argilo-humique, qui soude les éléments sableux en agrégats stables ; sa minéralisation met des éléments minéraux assimilables à la disposition de la plante, et l'humus, colloïde électronégatif, fixe les ions échangeables en excès pour les libérer en cas de déficit.\nL'humus nourrit aussi les micro-organismes et les vers de terre, et contient des activateurs de croissance qui stimulent l'alimentation minérale des plantes. On retient donc que l'amendement humifère sert de support et d'aliment aux microorganismes du sol.",
       "keyRule": "L'humus reforme le complexe argilo-humique en agrégats stables, nourrit la vie du sol et régule les ions échangeables.",
       "formulas": [],
       "workedExample": {
@@ -824,11 +824,11 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "stepTitle": "L'humus nourrit la vie du sol",
           "stepTheme": "L'humus nourrit la vie du sol",
           "stepBadge": "L'humus nourrit la vie du sol",
-          "paragraphText": "L'humus nourrit les micro-organismes, par apport de sucres et de matières azotées, et les vers de terre.\nPiège tiré de l'exercice 2 : l'affirmation selon laquelle les engrais organiques apportent uniquement de l'humus au sol est à rejeter ; en revanche, celle qui dit que l'amendement humifère sert de support et d'aliment aux microorganismes du sol est juste.",
+          "paragraphText": "L'humus nourrit les micro-organismes, par apport de sucres et de matières azotées, et les vers de terre.\nPiège : l'affirmation selon laquelle les engrais organiques apportent uniquement de l'humus au sol est à rejeter ; en revanche, celle qui dit que l'amendement humifère sert de support et d'aliment aux microorganismes du sol est juste.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p04_q6",
             "type": "mcq",
-            "prompt": "Selon l'exercice 2, l'affirmation juste concernant l'amendement humifère est qu'il :",
+            "prompt": "Parmi ces affirmations sur l'amendement humifère (apport d'humus au sol), laquelle est juste ? L'amendement humifère :",
             "options": [
               "Apporte uniquement des ions calcium",
               "Sert de support et d'aliment aux microorganismes du sol",
@@ -836,7 +836,7 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
               "Évacue l'excès d'eau du sol"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'une des affirmations que l'exercice 2 demande de relever comme justes."
+            "explanation": "L'humus apporte des sucres et des matières azotées qui nourrissent les micro-organismes et les vers de terre : il leur sert de support et d'aliment. Les ions calcium et la chaux vive relèvent de l'amendement calcaire, l'évacuation de l'eau relève du drainage."
           }
         }
       ],
@@ -909,7 +909,7 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p04_q6",
           "type": "mcq",
-          "prompt": "Selon l'exercice 2, l'affirmation juste concernant l'amendement humifère est qu'il :",
+          "prompt": "Parmi ces affirmations sur l'amendement humifère (apport d'humus au sol), laquelle est juste ? L'amendement humifère :",
           "options": [
             "Apporte uniquement des ions calcium",
             "Sert de support et d'aliment aux microorganismes du sol",
@@ -917,7 +917,7 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
             "Évacue l'excès d'eau du sol"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'une des affirmations que l'exercice 2 demande de relever comme justes."
+          "explanation": "L'humus apporte des sucres et des matières azotées qui nourrissent les micro-organismes et les vers de terre : il leur sert de support et d'aliment. Les ions calcium et la chaux vive relèvent de l'amendement calcaire, l'évacuation de l'eau relève du drainage."
         }
       ]
     },
@@ -926,12 +926,12 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
       "order": 5,
       "title": "Drainage, irrigation et labour : réguler l'eau et l'aération",
       "summary": "Définir les trois techniques de régulation de l'humidité et de l'aération du sol.",
-      "conceptExplanation": "Le drainage consiste à évacuer l'excès d'eau d'un sol trop humide ou inondé, en vue d'améliorer sa fertilité et son aération.\nL'irrigation est l'apport d'eau par des canalisations à une parcelle de terre, lorsque les précipitations ne fournissent pas suffisamment d'humidité au sol.\nLe labour consiste à labourer, c'est-à-dire retourner la terre dans le but de l'ameublir ; il permet d'améliorer les propriétés physiques du sol : porosité, perméabilité à l'air et à l'eau.\nLe drainage, l'irrigation et le labour sont des techniques de régulation de l'humidité et de l'aération du sol.\nL'exercice 1 demande d'associer chaque technique à sa description : évacuation de l'excès d'eau pour le drainage, apport d'eau par des canalisations pour l'irrigation.",
+      "conceptExplanation": "Le drainage consiste à évacuer l'excès d'eau d'un sol trop humide ou inondé, en vue d'améliorer sa fertilité et son aération.\nL'irrigation est l'apport d'eau par des canalisations à une parcelle de terre, lorsque les précipitations ne fournissent pas suffisamment d'humidité au sol.\nLe labour consiste à labourer, c'est-à-dire retourner la terre dans le but de l'ameublir ; il permet d'améliorer les propriétés physiques du sol : porosité, perméabilité à l'air et à l'eau.\nLe drainage, l'irrigation et le labour sont des techniques de régulation de l'humidité et de l'aération du sol.\nÀ retenir pour les associations : évacuation de l'excès d'eau = drainage ; apport d'eau par des canalisations = irrigation.",
       "keyRule": "Trop d'eau : drainage ; pas assez d'eau : irrigation ; sol tassé : labour qui ameublit et améliore porosité et perméabilité.",
       "formulas": [],
       "workedExample": {
-        "title": "Associer techniques et descriptions (exercice 1)",
-        "statement": "L'exercice 1 donne quatre descriptions : évacuation de l'excès d'eau d'un sol trop humide ou inondé ; apport d'eau par des canalisations à une parcelle de terre ; mise au repos d'un sol ; alternance de cultures. Associe les deux premières descriptions à leur technique.",
+        "title": "Associer techniques et descriptions",
+        "statement": "Voici quatre descriptions : évacuation de l'excès d'eau d'un sol trop humide ou inondé ; apport d'eau par des canalisations à une parcelle de terre ; mise au repos d'un sol ; alternance de cultures. Associe les deux premières descriptions à leur technique.",
         "methodSteps": [
           "L'évacuation de l'excès d'eau d'un sol trop humide ou inondé correspond au drainage.",
           "L'apport d'eau par des canalisations à une parcelle de terre correspond à l'irrigation.",
@@ -958,7 +958,7 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
               "Mettre le sol au repos"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition de l'analyse, reprise dans les descriptions de l'exercice 1."
+            "explanation": "Le drainage évacue l'eau en trop d'un sol trop humide ou inondé, pour l'aérer et améliorer sa fertilité. Apporter de l'eau, c'est l'irrigation ; retourner la terre, c'est le labour ; mettre le sol au repos, c'est la jachère."
           }
         },
         {
@@ -1079,7 +1079,7 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
             "Mettre le sol au repos"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition de l'analyse, reprise dans les descriptions de l'exercice 1."
+          "explanation": "Le drainage évacue l'eau en trop d'un sol trop humide ou inondé, pour l'aérer et améliorer sa fertilité. Apporter de l'eau, c'est l'irrigation ; retourner la terre, c'est le labour ; mettre le sol au repos, c'est la jachère."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p05_q2",
@@ -1157,8 +1157,8 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
       "keyRule": "Jachère égale repos qui reconstitue le sol ; assolement égale rotation de cultures à besoins différents qui conserve l'équilibre minéral.",
       "formulas": [],
       "workedExample": {
-        "title": "Associer jachère et assolement à leurs descriptions (exercice 1)",
-        "statement": "Complète l'association de l'exercice 1 pour les deux techniques restantes : la mise au repos d'un sol après la récolte en vue de la reconstitution de sa fertilité, et l'alternance de cultures n'ayant pas les mêmes besoins en éléments minéraux sur un même sol.",
+        "title": "Associer jachère et assolement à leurs descriptions",
+        "statement": "Associe à leur technique les deux descriptions suivantes : la mise au repos d'un sol après la récolte en vue de la reconstitution de sa fertilité, et l'alternance de cultures n'ayant pas les mêmes besoins en éléments minéraux sur un même sol.",
         "methodSteps": [
           "La mise au repos d'un sol après la récolte, en vue de la reconstitution de sa fertilité, correspond à la jachère.",
           "L'alternance de cultures n'ayant pas les mêmes besoins en éléments minéraux sur un même sol correspond à l'assolement.",
@@ -1185,7 +1185,7 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
               "Apporter de l'eau par canalisations"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition de l'analyse, reprise dans les descriptions de l'exercice 1."
+            "explanation": "Le drainage évacue l'eau en trop d'un sol trop humide ou inondé, pour l'aérer et améliorer sa fertilité. Apporter de l'eau, c'est l'irrigation ; retourner la terre, c'est le labour ; mettre le sol au repos, c'est la jachère."
           }
         },
         {
@@ -1306,7 +1306,7 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
             "Apporter de l'eau par canalisations"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition de l'analyse, reprise dans les descriptions de l'exercice 1."
+          "explanation": "Le drainage évacue l'eau en trop d'un sol trop humide ou inondé, pour l'aérer et améliorer sa fertilité. Apporter de l'eau, c'est l'irrigation ; retourner la terre, c'est le labour ; mettre le sol au repos, c'est la jachère."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p06_q2",

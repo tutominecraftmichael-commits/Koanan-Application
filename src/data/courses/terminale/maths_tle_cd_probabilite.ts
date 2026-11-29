@@ -835,15 +835,15 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "piege",
-          "stepTitle": "L'exercice du disque : une incohérence du manuel",
-          "stepTheme": "L'exercice du disque : une incohérence du manuel",
-          "stepBadge": "L'exercice du disque : une incohérence du manuel",
-          "paragraphText": "• Exercice du disque : dix morceaux, durées 200 s (×2), 240 s (×3), 260 s (×1), 280 s (×4). L'énoncé dit : « Tous les morceaux ont la même probabilité d'être sélectionnés ».\nDonc chaque morceau a pour probabilité $\\frac{1}{10}$ : $P(\\text{durée } 240 \\text{ s}) = \\frac{3}{10}$ et $P(\\text{durée } > 220 \\text{ s}) = \\frac{8}{10} = \\frac{4}{5}$.\nAttention : le corrigé du manuel calcule $\\frac{280}{2500}$, $\\frac{240}{2500}$… comme si la probabilité était proportionnelle à la durée — ce qui contredit l'énoncé. On suit l'énoncé : sélection uniforme.",
-          "konanTip": "Le corrigé du manuel pondère par la durée (280/2500…), mais l'énoncé dit que tous les morceaux ont la même probabilité : on retient la sélection uniforme (1/10 par morceau).",
+          "stepTitle": "Le disque : une sélection uniforme",
+          "stepTheme": "Le disque : une sélection uniforme",
+          "stepBadge": "Le disque : une sélection uniforme",
+          "paragraphText": "• Exemple : un disque contient dix morceaux, de durées 200 s (×2), 240 s (×3), 260 s (×1) et 280 s (×4). Tous les morceaux ont la même probabilité d'être sélectionnés.\nDonc chaque morceau a pour probabilité $\\frac{1}{10}$ : $P(\\text{durée } 240 \\text{ s}) = \\frac{3}{10}$ et $P(\\text{durée } > 220 \\text{ s}) = \\frac{8}{10} = \\frac{4}{5}$.\nAttention : il ne faut pas calculer $\\frac{280}{2500}$, $\\frac{240}{2500}$… Ce serait supposer la probabilité proportionnelle à la durée, ce qui contredit l'énoncé : la sélection est uniforme.",
+          "konanTip": "Ne pondère pas par la durée (280/2500…) : l'énoncé dit que tous les morceaux ont la même probabilité, donc 1/10 par morceau.",
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p04_q5",
             "type": "mcq",
-            "prompt": "Dix morceaux, sélection uniforme. Trois morceaux durent 240 s. Quelle est la probabilité de sélectionner un morceau de 240 s ?",
+            "prompt": "Un disque contient dix morceaux : deux de 200 s, trois de 240 s, un de 260 s et quatre de 280 s. Tous ont la même probabilité d'être sélectionnés. Quelle est la probabilité de sélectionner un morceau de 240 s ?",
             "options": [
               "$\\frac{3}{10}$",
               "$\\frac{36}{125}$",
@@ -932,7 +932,7 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p04_q5",
           "type": "mcq",
-          "prompt": "Dix morceaux, sélection uniforme. Trois morceaux durent 240 s. Quelle est la probabilité de sélectionner un morceau de 240 s ?",
+          "prompt": "Un disque contient dix morceaux : deux de 200 s, trois de 240 s, un de 260 s et quatre de 280 s. Tous ont la même probabilité d'être sélectionnés. Quelle est la probabilité de sélectionner un morceau de 240 s ?",
           "options": [
             "$\\frac{3}{10}$",
             "$\\frac{36}{125}$",

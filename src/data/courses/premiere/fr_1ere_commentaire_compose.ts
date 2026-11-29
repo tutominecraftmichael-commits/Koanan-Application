@@ -13,7 +13,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
   ],
   "order": 1,
   "title": "Leçon 1 : Le commentaire composé",
-  "summary": "Des élèves de Première découvrent un sujet de commentaire composé et s’organisent pour analyser le libellé, identifier les centres d’intérêt, rechercher et organiser les idées, puis rédiger l’introduction, un centre d’intérêt et la conclusion. Le support est le texte « Lettres de France » de Sembène Ousmane, où Nafi, épouse déçue, écrit à une amie restée au pays.",
+  "summary": "Des élèves de Première découvrent un sujet de commentaire composé et s’organisent pour analyser le libellé, identifier les centres d’intérêt, rechercher et organiser les idées, puis rédiger l’introduction, un centre d’intérêt et la conclusion. Le texte étudié est « Lettres de France » de Sembène Ousmane, où Nafi, épouse déçue, écrit à une amie restée au pays.",
   "contentVersion": 2,
   "source": "https://lyc.ecole-ci.org/course/view.php?id=864",
   "points": [
@@ -44,7 +44,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "stepTitle": "La consigne du libellé",
           "stepTheme": "La consigne du libellé",
           "stepBadge": "La consigne du libellé",
-          "paragraphText": "• Consigne : partie du libellé qui indique ce qui doit être fait.\nIci : « Faites un commentaire composé de ce texte » — l’exercice demandé est un commentaire de texte.",
+          "paragraphText": "• Consigne : partie du libellé qui indique ce qui doit être fait.\nIci : « Faites un commentaire composé de ce texte » — le travail demandé est un commentaire de texte.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p01_q1",
             "type": "mcq",
@@ -71,7 +71,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "type": "mcq",
             "prompt": "Dans le libellé, l’information sert à :",
             "options": [
-              "Indiquer l’exercice à réaliser",
+              "Indiquer le travail à réaliser",
               "Donner le nom de l’auteur du texte",
               "Présenter les centres d’intérêt, pistes du commentaire",
               "Rédiger la conclusion du devoir"
@@ -146,14 +146,14 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Les centres de « Maturité » (évaluation)",
-          "stepTheme": "Les centres de « Maturité » (évaluation)",
-          "stepBadge": "Les centres de « Maturité » (évaluation)",
-          "paragraphText": "Exemple d’application : pour le poème « Maturité » de Denise Jallais, le libellé demande d’étudier d’abord les différents aspects du bonheur de l’enfance, puis les réalités de l’âge adulte.\nLe corrigé identifie donc : centre 1, les différents aspects du bonheur de l’enfance ; centre 2, les réalités de l’âge adulte.",
+          "stepTitle": "Les centres d’intérêt de « Maturité »",
+          "stepTheme": "Les centres d’intérêt de « Maturité »",
+          "stepBadge": "Les centres d’intérêt de « Maturité »",
+          "paragraphText": "Exemple : pour le poème « Maturité » de Denise Jallais, le libellé demande d’étudier d’abord les différents aspects du bonheur de l’enfance, puis les réalités de l’âge adulte.\nOn identifie donc : centre 1, les différents aspects du bonheur de l’enfance ; centre 2, les réalités de l’âge adulte.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p01_q6",
             "type": "mcq",
-            "prompt": "Dans l’évaluation sur « Maturité », le deuxième centre d’intérêt est :",
+            "prompt": "Le libellé sur le poème « Maturité » de Denise Jallais demande d’étudier d’abord les différents aspects du bonheur de l’enfance, puis les réalités de l’âge adulte. Le deuxième centre d’intérêt est :",
             "options": [
               "Les différents aspects du bonheur de l’enfance",
               "Les réalités de l’âge adulte",
@@ -184,7 +184,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "type": "mcq",
           "prompt": "Dans le libellé, l’information sert à :",
           "options": [
-            "Indiquer l’exercice à réaliser",
+            "Indiquer le travail à réaliser",
             "Donner le nom de l’auteur du texte",
             "Présenter les centres d’intérêt, pistes du commentaire",
             "Rédiger la conclusion du devoir"
@@ -234,7 +234,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p01_q6",
           "type": "mcq",
-          "prompt": "Dans l’évaluation sur « Maturité », le deuxième centre d’intérêt est :",
+          "prompt": "Le libellé sur le poème « Maturité » de Denise Jallais demande d’étudier d’abord les différents aspects du bonheur de l’enfance, puis les réalités de l’âge adulte. Le deuxième centre d’intérêt est :",
           "options": [
             "Les différents aspects du bonheur de l’enfance",
             "Les réalités de l’âge adulte",
@@ -378,11 +378,11 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "stepTitle": "Expliquer les centres de « Maturité »",
           "stepTheme": "Expliquer les centres de « Maturité »",
           "stepBadge": "Expliquer les centres de « Maturité »",
-          "paragraphText": "Exemple d’application : dans le corrigé de l’évaluation, le centre 1 de « Maturité » est expliqué ainsi : les différentes périodes de l’enfance rimant avec la joie liée à cette période d’insouciance.\nLe centre 2 : les difficultés existentielles pendant la période de prise de conscience.",
+          "paragraphText": "Exemple : dans le poème « Maturité » de Denise Jallais, le centre 1 s’explique ainsi : les différentes périodes de l’enfance riment avec la joie liée à cette période d’insouciance.\nLe centre 2 : les difficultés existentielles pendant la période de prise de conscience.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p02_q6",
             "type": "mcq",
-            "prompt": "Dans le corrigé de « Maturité », les « réalités de l’âge adulte » désignent :",
+            "prompt": "Dans le poème « Maturité » de Denise Jallais, le second centre d’intérêt porte sur « les réalités de l’âge adulte », par opposition au bonheur insouciant de l’enfance. Ces réalités désignent :",
             "options": [
               "Les jeux et les fêtes de l’enfance",
               "La poésie féminine contemporaine",
@@ -463,7 +463,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p02_q6",
           "type": "mcq",
-          "prompt": "Dans le corrigé de « Maturité », les « réalités de l’âge adulte » désignent :",
+          "prompt": "Dans le poème « Maturité » de Denise Jallais, le second centre d’intérêt porte sur « les réalités de l’âge adulte », par opposition au bonheur insouciant de l’enfance. Ces réalités désignent :",
           "options": [
             "Les jeux et les fêtes de l’enfance",
             "La poésie féminine contemporaine",

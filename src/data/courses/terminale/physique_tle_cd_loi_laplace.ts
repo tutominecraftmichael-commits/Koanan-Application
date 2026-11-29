@@ -20,7 +20,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
       "order": 1,
       "title": "Mise en évidence de la force de Laplace",
       "summary": "La tige de Laplace dévie et les rails de Laplace se mettent en mouvement : un conducteur parcouru par un courant dans un champ magnétique subit une force électromagnétique.",
-      "conceptExplanation": "Dans l'expérience de la tige de Laplace, à la fermeture de l'interrupteur, le conducteur en cuivre placé dans un champ magnétique dévie.\nCette déviation change de sens si l'on modifie le sens du champ magnétique ou le sens du courant (changement de bornes) ; le conducteur reprend sa position si l'on supprime B ou si l'on ouvre l'interrupteur.\nDans l'expérience des rails de Laplace, une barre conductrice posée sur deux rails dans l'entrefer d'un aimant en U se met en mouvement lorsqu'elle est parcourue par un courant constant ; sa vitesse augmente avec l'intensité du courant.\nConclusion du résumé : un conducteur placé dans un champ magnétique et traversé par un courant électrique constant subit une force électromagnétique appelée force de Laplace, dont la valeur dépend de I et de B.",
+      "conceptExplanation": "Dans l'expérience de la tige de Laplace, à la fermeture de l'interrupteur, le conducteur en cuivre placé dans un champ magnétique dévie.\nCette déviation change de sens si l'on modifie le sens du champ magnétique ou le sens du courant (changement de bornes) ; le conducteur reprend sa position si l'on supprime B ou si l'on ouvre l'interrupteur.\nDans l'expérience des rails de Laplace, une barre conductrice posée sur deux rails dans l'entrefer d'un aimant en U se met en mouvement lorsqu'elle est parcourue par un courant constant ; sa vitesse augmente avec l'intensité du courant.\nConclusion : un conducteur placé dans un champ magnétique et traversé par un courant électrique constant subit une force électromagnétique appelée force de Laplace, dont la valeur dépend de I et de B.",
       "keyRule": "Pas de courant ou pas de champ ⇒ pas de force ; inverser I ou B inverse le sens de la force.",
       "formulas": [
         {
@@ -30,14 +30,14 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Les quatre cas de la situation d'évaluation (tige OA)",
+        "title": "Les quatre cas de la tige OA",
         "statement": "Une tige de cuivre OA, mobile autour d'un axe, est placée dans un champ magnétique. Que se passe-t-il si : le circuit est fermé avec champ ? on intervertit les bornes ? le champ est supprimé ? le circuit est ouvert ?",
         "methodSteps": [
           "Circuit fermé et champ présent : la tige est déviée par la force de Laplace.",
           "Bornes interverties : le courant change de sens, la tige est déviée dans l'autre sens.",
           "Champ supprimé ou circuit ouvert : pas de force, la tige reste dans sa position d'équilibre verticale."
         ],
-        "conclusion": "Ce sont les quatre réponses de la première partie de la situation d'évaluation."
+        "conclusion": "Circuit fermé avec champ : la tige dévie. Bornes interverties : elle dévie dans l'autre sens. Champ supprimé ou circuit ouvert : elle reste verticale, car il n'y a plus de force de Laplace."
       },
       "structuredSteps": [
         {
@@ -58,7 +58,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "Le courant s'arrête"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la première observation du §1.1.2 : la déviation révèle l'existence d'une force électromagnétique."
+            "explanation": "La déviation de la tige montre qu'elle subit une force : c'est la force électromagnétique de Laplace."
           }
         },
         {
@@ -79,7 +79,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "Rapproche l'interrupteur"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la deuxième observation du §1.1.2 : le sens de la force dépend de ceux de B et de I."
+            "explanation": "Le sens de la force dépend à la fois du sens de B et du sens de I : inverser l'un des deux inverse la déviation."
           }
         },
         {
@@ -88,7 +88,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "stepTitle": "Sans courant ou sans champ : pas de force",
           "stepTheme": "Sans courant ou sans champ : pas de force",
           "stepBadge": "Sans courant ou sans champ : pas de force",
-          "paragraphText": "Le conducteur reprend sa position si on supprime le champ B, ou si on ouvre l'interrupteur K.\nDans la situation d'évaluation, la tige reste alors dans sa position d'équilibre verticale : la force de Laplace a disparu.",
+          "paragraphText": "Le conducteur reprend sa position si on supprime le champ B, ou si on ouvre l'interrupteur K.\nUne tige mobile autour d'un axe reste alors dans sa position d'équilibre verticale : la force de Laplace a disparu.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p01_q3",
             "type": "mcq",
@@ -100,7 +100,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "Le courant est continu"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Troisième observation du §1.1.2 : il faut simultanément un courant et un champ."
+            "explanation": "Pour qu'il y ait une force de Laplace, il faut à la fois un courant dans le conducteur et un champ magnétique."
           }
         },
         {
@@ -121,7 +121,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "On augmente l'intensité du courant"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Observation du §1.2.2 : la valeur de la force dépend de l'intensité I du courant."
+            "explanation": "Plus l'intensité I du courant est grande, plus la force de Laplace est grande, donc plus la barre va vite."
           }
         },
         {
@@ -130,7 +130,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "stepTitle": "La définition de la force de Laplace",
           "stepTheme": "La définition de la force de Laplace",
           "stepBadge": "La définition de la force de Laplace",
-          "paragraphText": "• Force de Laplace : force électromagnétique subie par un conducteur placé dans un champ magnétique et traversé par un courant électrique constant.\nC'est la conclusion commune des deux expériences du §1.",
+          "paragraphText": "• Force de Laplace : force électromagnétique subie par un conducteur placé dans un champ magnétique et traversé par un courant électrique constant.\nC'est la conclusion commune des expériences de la tige et des rails de Laplace.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p01_q5",
             "type": "mcq",
@@ -142,7 +142,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "Une charge immobile"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la conclusion du §1.2.3 du résumé."
+            "explanation": "Les expériences de la tige et des rails de Laplace montrent qu'il faut à la fois un conducteur parcouru par un courant et un champ magnétique."
           }
         },
         {
@@ -151,11 +151,11 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "stepTitle": "Intervertir les bornes inverse la déviation",
           "stepTheme": "Intervertir les bornes inverse la déviation",
           "stepBadge": "Intervertir les bornes inverse la déviation",
-          "paragraphText": "Dans la situation d'évaluation, on intervertit les bornes du générateur en gardant le même champ.\nLa correction indique que la tige est alors déviée dans l'autre sens : seul le sens du courant a changé, donc celui de la force.",
+          "paragraphText": "Une tige de cuivre OA, mobile autour d'un axe, est déviée dans un champ magnétique. On intervertit les bornes du générateur en gardant le même champ.\nLa tige est alors déviée dans l'autre sens : seul le sens du courant a changé, donc celui de la force.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p01_q6",
             "type": "mcq",
-            "prompt": "On intervertit les bornes du générateur (même champ B) : la tige de la situation d'évaluation est :",
+            "prompt": "Une tige de cuivre OA, mobile autour d'un axe et parcourue par un courant, est déviée dans un champ magnétique B. On intervertit les bornes du générateur (même champ B) : la tige est :",
             "options": [
               "Déviée deux fois plus",
               "Déviée dans l'autre sens",
@@ -163,7 +163,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "Déviée dans le même sens"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Réponse 1.2 de la situation : inverser I inverse le sens de la force de Laplace."
+            "explanation": "Inverser le sens du courant I inverse le sens de la force de Laplace : la tige est déviée dans l'autre sens."
           }
         }
       ],
@@ -179,7 +179,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "Le courant s'arrête"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la première observation du §1.1.2 : la déviation révèle l'existence d'une force électromagnétique."
+          "explanation": "La déviation de la tige montre qu'elle subit une force : c'est la force électromagnétique de Laplace."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p01_q2",
@@ -192,7 +192,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "Rapproche l'interrupteur"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la deuxième observation du §1.1.2 : le sens de la force dépend de ceux de B et de I."
+          "explanation": "Le sens de la force dépend à la fois du sens de B et du sens de I : inverser l'un des deux inverse la déviation."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p01_q3",
@@ -205,7 +205,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "Le courant est continu"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Troisième observation du §1.1.2 : il faut simultanément un courant et un champ."
+          "explanation": "Pour qu'il y ait une force de Laplace, il faut à la fois un courant dans le conducteur et un champ magnétique."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p01_q4",
@@ -218,7 +218,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "On augmente l'intensité du courant"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Observation du §1.2.2 : la valeur de la force dépend de l'intensité I du courant."
+          "explanation": "Plus l'intensité I du courant est grande, plus la force de Laplace est grande, donc plus la barre va vite."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p01_q5",
@@ -231,12 +231,12 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "Une charge immobile"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la conclusion du §1.2.3 du résumé."
+          "explanation": "Les expériences de la tige et des rails de Laplace montrent qu'il faut à la fois un conducteur parcouru par un courant et un champ magnétique."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p01_q6",
           "type": "mcq",
-          "prompt": "On intervertit les bornes du générateur (même champ B) : la tige de la situation d'évaluation est :",
+          "prompt": "Une tige de cuivre OA, mobile autour d'un axe et parcourue par un courant, est déviée dans un champ magnétique B. On intervertit les bornes du générateur (même champ B) : la tige est :",
           "options": [
             "Déviée deux fois plus",
             "Déviée dans l'autre sens",
@@ -244,7 +244,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "Déviée dans le même sens"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Réponse 1.2 de la situation : inverser I inverse le sens de la force de Laplace."
+          "explanation": "Inverser le sens du courant I inverse le sens de la force de Laplace : la tige est déviée dans l'autre sens."
         }
       ]
     },
@@ -263,14 +263,14 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Représenter la force (activité d'application)",
+        "title": "Représenter la force de Laplace",
         "statement": "Des conducteurs parcourus par des courants sont placés dans une zone de champ magnétique délimitée par un rectangle, avec B sortant (⊙) ou rentrant (⊗). Représente la force de Laplace sur chacun.",
         "methodSteps": [
           "On place l'index de la main droite dans le sens du courant I.",
           "On place le majeur dans le sens de B (sortant ou rentrant selon le symbole).",
           "Le pouce donne alors le sens de F, perpendiculaire au plan du schéma ou dans ce plan selon le cas."
         ],
-        "conclusion": "C'est la correction de l'activité d'application, entièrement fondée sur la règle des trois doigts."
+        "conclusion": "Pour chaque conducteur, on applique la règle des trois doigts de la main droite : index = sens du courant, majeur = sens de B (⊙ ou ⊗), pouce = sens de F. La force est dans le plan de la figure, perpendiculaire au conducteur, et appliquée au milieu de la partie placée dans le champ."
       },
       "structuredSteps": [
         {
@@ -291,7 +291,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "$\\vec{F} = \\vec{B}/(I \\ell)$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'énoncé du §2.1 : un produit vectoriel, qui donne une force perpendiculaire à ℓ et à B."
+            "explanation": "La loi de Laplace s'écrit avec un produit vectoriel : la force est perpendiculaire à ℓ⃗ et à B⃗."
           }
         },
         {
@@ -312,7 +312,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "Le générateur"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la première caractéristique du §2.2 du résumé."
+            "explanation": "La force s'applique au milieu de la portion du conducteur qui se trouve dans le champ magnétique."
           }
         },
         {
@@ -333,7 +333,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "Toujours verticale"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la deuxième caractéristique du §2.2, cohérente avec le produit vectoriel."
+            "explanation": "Le produit vectoriel I·ℓ⃗ ∧ B⃗ est perpendiculaire à ℓ⃗ et à B⃗, donc au plan qu'ils forment."
           }
         },
         {
@@ -354,7 +354,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "L'index suit le sens du courant I et le majeur celui du champ B"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la règle énoncée au §2.2 : index = I, majeur = B, pouce = F."
+            "explanation": "Main droite : index = sens de I, majeur = sens de B, pouce = sens de F."
           }
         },
         {
@@ -363,7 +363,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "stepTitle": "Le trièdre (ℓ, B, F) est direct",
           "stepTheme": "Le trièdre (ℓ, B, F) est direct",
           "stepBadge": "Le trièdre (ℓ, B, F) est direct",
-          "paragraphText": "La formulation savante du §2.2 : le sens de F est tel que le trièdre (ℓ⃗, B⃗, F⃗) est direct.\nC'est exactement ce que traduit la règle des trois doigts de la main droite, et non de la main gauche.",
+          "paragraphText": "Autre formulation : le sens de F est tel que le trièdre (ℓ⃗, B⃗, F⃗) est direct.\nC'est exactement ce que traduit la règle des trois doigts de la main droite, et non de la main gauche.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p02_q5",
             "type": "mcq",
@@ -375,7 +375,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "Quelconque"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la formulation du §2.2, équivalente à la règle de la main droite."
+            "explanation": "F⃗ = I·ℓ⃗ ∧ B⃗ : par définition du produit vectoriel, le trièdre (ℓ⃗, B⃗, F⃗) est direct, ce que traduit la règle de la main droite."
           }
         },
         {
@@ -384,7 +384,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "stepTitle": "La longueur utile : la partie plongée dans le champ",
           "stepTheme": "La longueur utile : la partie plongée dans le champ",
           "stepBadge": "La longueur utile : la partie plongée dans le champ",
-          "paragraphText": "Piège : ℓ désigne la longueur du conducteur placée dans le champ, pas forcément sa longueur totale.\nDans la situation d'évaluation, la tige OA est entièrement plongée dans le champ : ℓ = 20 cm est alors toute sa longueur.",
+          "paragraphText": "Piège : ℓ désigne la longueur du conducteur placée dans le champ, pas forcément sa longueur totale.\nExemple : une tige OA de 20 cm entièrement plongée dans le champ a une longueur utile ℓ = 20 cm, toute sa longueur.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p02_q6",
             "type": "mcq",
@@ -412,7 +412,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "$\\vec{F} = \\vec{B}/(I \\ell)$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'énoncé du §2.1 : un produit vectoriel, qui donne une force perpendiculaire à ℓ et à B."
+          "explanation": "La loi de Laplace s'écrit avec un produit vectoriel : la force est perpendiculaire à ℓ⃗ et à B⃗."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p02_q2",
@@ -425,7 +425,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "Le générateur"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la première caractéristique du §2.2 du résumé."
+          "explanation": "La force s'applique au milieu de la portion du conducteur qui se trouve dans le champ magnétique."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p02_q3",
@@ -438,7 +438,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "Toujours verticale"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la deuxième caractéristique du §2.2, cohérente avec le produit vectoriel."
+          "explanation": "Le produit vectoriel I·ℓ⃗ ∧ B⃗ est perpendiculaire à ℓ⃗ et à B⃗, donc au plan qu'ils forment."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p02_q4",
@@ -451,7 +451,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "L'index suit le sens du courant I et le majeur celui du champ B"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la règle énoncée au §2.2 : index = I, majeur = B, pouce = F."
+          "explanation": "Main droite : index = sens de I, majeur = sens de B, pouce = sens de F."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p02_q5",
@@ -464,7 +464,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "Quelconque"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la formulation du §2.2, équivalente à la règle de la main droite."
+          "explanation": "F⃗ = I·ℓ⃗ ∧ B⃗ : par définition du produit vectoriel, le trièdre (ℓ⃗, B⃗, F⃗) est direct, ce que traduit la règle de la main droite."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p02_q6",
@@ -486,7 +486,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
       "order": 3,
       "title": "La valeur de la force : F = I·ℓ·B·sin α",
       "summary": "F dépend de l'angle α entre le conducteur et B : maximale (I·ℓ·B) si le conducteur est perpendiculaire aux lignes de champ, nulle s'il leur est parallèle.",
-      "conceptExplanation": "La valeur de la force de Laplace est F = I·ℓ·B·|sin α|, où α est l'angle entre le vecteur ℓ⃗ (direction du conducteur, sens du courant) et le vecteur B⃗.\nSi le conducteur est perpendiculaire à B, α = 90° et sin α = 1 : la force est maximale et vaut F = I·ℓ·B.\nSi le conducteur est parallèle aux lignes de champ, sin α = 0 : la force est nulle, malgré la présence du courant et du champ.\nDans l'exercice 1 (ℓ = 0,4 m, I = 12 A, B = 0,25 T), on obtient F = 0,6 N pour α = 30° ; dans l'exercice 3 (d = 20 cm, I = 500 mA, B = 0,4 T, conducteur perpendiculaire), F = I·d·B = 0,04 N et le moment par rapport à l'extrémité vaut F·d/2 = 0,004 N·m.",
+      "conceptExplanation": "La valeur de la force de Laplace est F = I·ℓ·B·|sin α|, où α est l'angle entre le vecteur ℓ⃗ (direction du conducteur, sens du courant) et le vecteur B⃗.\nSi le conducteur est perpendiculaire à B, α = 90° et sin α = 1 : la force est maximale et vaut F = I·ℓ·B.\nSi le conducteur est parallèle aux lignes de champ, sin α = 0 : la force est nulle, malgré la présence du courant et du champ.\nExemple 1 : un conducteur de 0,4 m parcouru par 12 A dans un champ de 0,25 T, incliné de 30° sur les lignes de champ, subit F = 0,4 × 12 × 0,25 × sin 30° = 0,6 N. Exemple 2 : un conducteur de longueur d = 20 cm parcouru par 500 mA, perpendiculaire à un champ de 0,4 T, subit F = I·d·B = 0,04 N, et le moment de cette force par rapport à une extrémité vaut F·d/2 = 0,004 N·m.",
       "keyRule": "F = I·ℓ·B·sin α : tout est dans l'angle — 90° ⇒ F max ; 0° ⇒ F = 0.",
       "formulas": [
         {
@@ -501,14 +501,14 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'exercice 1 : deux inclinaisons du conducteur",
+        "title": "Un conducteur incliné dans le champ",
         "statement": "Un conducteur de 0,4 m, parcouru par 12 A, est placé dans un champ uniforme de 0,25 T. Calcule la force pour un angle de 30° entre le conducteur et les lignes de champ.",
         "methodSteps": [
           "On applique F = I·ℓ·B·sin α avec les données de l'énoncé.",
           "Le produit I·ℓ·B vaut 1,2 N, et sin 30° vaut un demi.",
           "On obtient F = 0,6 N."
         ],
-        "conclusion": "C'est le premier résultat de la solution de l'exercice 1 (le second, à 45°, suit la même méthode)."
+        "conclusion": "F = I·ℓ·B·sin 30° = 0,4 × 12 × 0,25 × 0,5 = 0,6 N. Pour un angle de 45°, la même méthode donne F = 1,2 × sin 45° ≈ 0,85 N."
       },
       "structuredSteps": [
         {
@@ -529,7 +529,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "$F = I + \\ell + B$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la valeur donnée au §2.2, α étant l'angle entre ℓ⃗ et B⃗."
+            "explanation": "La norme du produit vectoriel I·ℓ⃗ ∧ B⃗ vaut I·ℓ·B·sin α, α étant l'angle entre ℓ⃗ et B⃗."
           }
         },
         {
@@ -550,7 +550,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "Hors du champ"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "sin α est maximal (= 1) pour α = 90° (§2.2 du résumé)."
+            "explanation": "sin α est maximal (= 1) pour α = 90° : la force vaut alors I·ℓ·B."
           }
         },
         {
@@ -577,14 +577,14 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 1 : F = 0,6 N à 30°",
-          "stepTheme": "L'exercice 1 : F = 0,6 N à 30°",
-          "stepBadge": "L'exercice 1 : F = 0,6 N à 30°",
-          "paragraphText": "Pour ℓ = 0,4 m, I = 12 A et B = 0,25 T, le produit I·ℓ·B vaut 1,2 N.\nAvec l'angle de 30°, la solution obtient F = 0,6 N, exactement la moitié de la valeur maximale.",
+          "stepTitle": "Calcul : F = 0,6 N à 30°",
+          "stepTheme": "Calcul : F = 0,6 N à 30°",
+          "stepBadge": "Calcul : F = 0,6 N à 30°",
+          "paragraphText": "Exemple : un conducteur de longueur ℓ = 0,4 m, parcouru par I = 12 A, est placé dans un champ B = 0,25 T ; le produit I·ℓ·B vaut 1,2 N.\nIncliné de 30° sur les lignes de champ, il subit F = 1,2 × sin 30° = 0,6 N, exactement la moitié de la valeur maximale.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p03_q4",
             "type": "mcq",
-            "prompt": "La force sur le conducteur de l'exercice 1 (0,4 m ; 12 A ; 0,25 T) incliné à 30° vaut :",
+            "prompt": "Un conducteur de longueur 0,4 m, parcouru par un courant de 12 A, est placé dans un champ uniforme de 0,25 T ; il fait un angle de 30° avec les lignes de champ. La force de Laplace vaut :",
             "options": [
               "1,2 N",
               "2,4 N",
@@ -592,20 +592,20 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "0,6 N"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "F = I·ℓ·B·sin 30° : c'est le résultat de la solution de l'exercice 1."
+            "explanation": "F = I·ℓ·B·sin 30° = 0,4 × 12 × 0,25 × 0,5 = 0,6 N."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 3 : force et moment",
-          "stepTheme": "L'exercice 3 : force et moment",
-          "stepBadge": "L'exercice 3 : force et moment",
-          "paragraphText": "Pour d = 20 cm, I = 500 mA et B = 0,4 T avec un conducteur perpendiculaire au champ, la solution donne F = I·d·B = 0,04 N.\nLe moment de cette force par rapport à une extrémité du conducteur vaut F·d/2 = 0,004 N·m, car la force s'applique au milieu.",
+          "stepTitle": "Calculer une force et son moment",
+          "stepTheme": "Calculer une force et son moment",
+          "stepBadge": "Calculer une force et son moment",
+          "paragraphText": "Exemple : un conducteur de longueur d = 20 cm, parcouru par I = 500 mA, est perpendiculaire à un champ B = 0,4 T : F = I·d·B = 0,5 × 0,20 × 0,4 = 0,04 N.\nLe moment de cette force par rapport à une extrémité du conducteur vaut F·d/2 = 0,004 N·m, car la force s'applique au milieu.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p03_q5",
             "type": "mcq",
-            "prompt": "Dans l'exercice 3 (d = 20 cm ; I = 500 mA ; B = 0,4 T), la force de Laplace vaut :",
+            "prompt": "Un conducteur de longueur d = 20 cm, parcouru par un courant I = 500 mA, est placé perpendiculairement à un champ uniforme B = 0,4 T. La force de Laplace vaut :",
             "options": [
               "0,04 N",
               "0,4 N",
@@ -613,7 +613,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "0,004 N"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "F = I·d·B = 0,04 N dans les deux premiers cas de l'exercice 3 ; 0,004 N·m est la valeur du moment."
+            "explanation": "F = I·d·B = 0,5 × 0,20 × 0,4 = 0,04 N. Attention : 0,004 est la valeur du moment F·d/2 (en N·m), pas celle de la force."
           }
         },
         {
@@ -650,7 +650,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "$F = I + \\ell + B$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la valeur donnée au §2.2, α étant l'angle entre ℓ⃗ et B⃗."
+          "explanation": "La norme du produit vectoriel I·ℓ⃗ ∧ B⃗ vaut I·ℓ·B·sin α, α étant l'angle entre ℓ⃗ et B⃗."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p03_q2",
@@ -663,7 +663,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "Hors du champ"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "sin α est maximal (= 1) pour α = 90° (§2.2 du résumé)."
+          "explanation": "sin α est maximal (= 1) pour α = 90° : la force vaut alors I·ℓ·B."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p03_q3",
@@ -681,7 +681,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l08_loi_laplace_p03_q4",
           "type": "mcq",
-          "prompt": "La force sur le conducteur de l'exercice 1 (0,4 m ; 12 A ; 0,25 T) incliné à 30° vaut :",
+          "prompt": "Un conducteur de longueur 0,4 m, parcouru par un courant de 12 A, est placé dans un champ uniforme de 0,25 T ; il fait un angle de 30° avec les lignes de champ. La force de Laplace vaut :",
           "options": [
             "1,2 N",
             "2,4 N",
@@ -689,12 +689,12 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "0,6 N"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "F = I·ℓ·B·sin 30° : c'est le résultat de la solution de l'exercice 1."
+          "explanation": "F = I·ℓ·B·sin 30° = 0,4 × 12 × 0,25 × 0,5 = 0,6 N."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p03_q5",
           "type": "mcq",
-          "prompt": "Dans l'exercice 3 (d = 20 cm ; I = 500 mA ; B = 0,4 T), la force de Laplace vaut :",
+          "prompt": "Un conducteur de longueur d = 20 cm, parcouru par un courant I = 500 mA, est placé perpendiculairement à un champ uniforme B = 0,4 T. La force de Laplace vaut :",
           "options": [
             "0,04 N",
             "0,4 N",
@@ -702,7 +702,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "0,004 N"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "F = I·d·B = 0,04 N dans les deux premiers cas de l'exercice 3 ; 0,004 N·m est la valeur du moment."
+          "explanation": "F = I·d·B = 0,5 × 0,20 × 0,4 = 0,04 N. Attention : 0,004 est la valeur du moment F·d/2 (en N·m), pas celle de la force."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p03_q6",
@@ -724,7 +724,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
       "order": 4,
       "title": "Application 1 : la balance de Cotton",
       "summary": "En équilibrant le moment de la force de Laplace par celui d'un poids connu, la balance de Cotton mesure la valeur d'un champ magnétique.",
-      "conceptExplanation": "La balance de Cotton comprend un bras de fléau supportant un plateau et, sur l'autre bras, un circuit électrique dont une partie plonge dans le champ magnétique à mesurer.\nLes portions en arcs de cercle ont leurs forces dont les droites d'action passent par l'axe de rotation O : leurs moments sont nuls et elles n'ont aucune influence sur l'équilibre (exercice 4).\nÀ l'équilibre, le théorème des moments donne F·d = P·d', soit I·ℓ·B = m·g avec des bras égaux : on en tire B = m·g/(I·ℓ).\nDans l'exercice 2 (ℓ = 3 cm, I = 8 A, B = 0,5 T), la masse d'équilibre vaut m = I·ℓ·B/g = 0,012 kg ; dans l'exercice 4, la droite I = f(m), de coefficient k = 1600 A/kg, donne B = 0,215 T pour ℓ = 2,9 cm.",
+      "conceptExplanation": "La balance de Cotton comprend un bras de fléau supportant un plateau et, sur l'autre bras, un circuit électrique dont une partie plonge dans le champ magnétique à mesurer.\nLes portions en arcs de cercle ont leurs forces dont les droites d'action passent par l'axe de rotation O : leurs moments sont nuls et elles n'ont aucune influence sur l'équilibre.\nÀ l'équilibre, le théorème des moments donne F·d = P·d', soit I·ℓ·B = m·g avec des bras égaux : on en tire B = m·g/(I·ℓ).\nExemple 1 : pour ℓ = 3 cm, I = 8 A, B = 0,5 T et g = 10 N/kg, la masse d'équilibre vaut m = I·ℓ·B/g = 0,012 kg. Exemple 2 : si, en faisant varier la masse, on obtient une droite I = k·m de coefficient k = 1600 A/kg avec ℓ = 2,9 cm, on en tire B = g/(k·ℓ) ≈ 0,215 T.",
       "keyRule": "Balance de Cotton : à l'équilibre, I·ℓ·B = m·g — un champ se « pèse ».",
       "formulas": [
         {
@@ -734,14 +734,14 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'exercice 2 : la masse d'équilibre",
-        "statement": "Une balance de Cotton possède un conducteur actif de 3 cm traversé par 8 A, placé perpendiculairement au champ B = 0,5 T. Quelle masse faut-il placer dans le plateau pour équilibrer la balance ?",
+        "title": "La masse d'équilibre d'une balance de Cotton",
+        "statement": "Une balance de Cotton (bras égaux) possède un conducteur actif de 3 cm traversé par 8 A, placé perpendiculairement au champ B = 0,5 T (g = 10 N/kg). Quelle masse faut-il placer dans le plateau pour équilibrer la balance ?",
         "methodSteps": [
           "À l'équilibre, le moment de la force de Laplace compense celui du poids : I·ℓ·B = m·g.",
           "On isole la masse : m = I·ℓ·B/g.",
           "L'application numérique de la solution donne m = 0,012 kg, soit 12 g."
         ],
-        "conclusion": "C'est le résultat de la solution de l'exercice 2."
+        "conclusion": "À l'équilibre, I·ℓ·B = m·g, donc m = I·ℓ·B/g = 8 × 0,03 × 0,5 / 10 = 0,012 kg, soit 12 g."
       },
       "structuredSteps": [
         {
@@ -750,7 +750,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "stepTitle": "L'intérêt de la balance de Cotton",
           "stepTheme": "L'intérêt de la balance de Cotton",
           "stepBadge": "L'intérêt de la balance de Cotton",
-          "paragraphText": "Le §3.1.3 le dit explicitement : la balance de Cotton permet de déterminer la valeur du champ magnétique B.\nOn transforme ainsi une mesure de champ en une pesée, beaucoup plus précise.",
+          "paragraphText": "La balance de Cotton permet de déterminer la valeur du champ magnétique B.\nOn transforme ainsi une mesure de champ en une pesée, beaucoup plus précise.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p04_q1",
             "type": "mcq",
@@ -762,7 +762,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "La température d'un conducteur"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'intérêt du dispositif indiqué au §3.1.3 du résumé."
+            "explanation": "En équilibrant la force de Laplace par un poids connu, on en déduit B = m·g/(I·ℓ)."
           }
         },
         {
@@ -783,7 +783,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "I = 0"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la condition utilisée au §3.1.2 : ∑M(Δ)(Fext) = 0."
+            "explanation": "Le fléau tourne autour d'un axe fixe : à l'équilibre, la somme des moments des forces extérieures par rapport à cet axe est nulle, ∑M(Δ)(Fext) = 0."
           }
         },
         {
@@ -792,7 +792,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "stepTitle": "Les arcs de cercle ne comptent pas",
           "stepTheme": "Les arcs de cercle ne comptent pas",
           "stepBadge": "Les arcs de cercle ne comptent pas",
-          "paragraphText": "Les portions CA et DE du circuit sont des arcs de cercle de centre O, l'axe de rotation.\nLes forces de Laplace qui s'y exercent ont des droites d'action qui coupent l'axe en O : leurs moments sont nuls, comme le montre l'exercice 4 pour les portions AD et BC.",
+          "paragraphText": "Les portions CA et DE du circuit sont des arcs de cercle de centre O, l'axe de rotation.\nLes forces de Laplace qui s'y exercent ont des droites d'action qui passent par l'axe en O : leurs moments par rapport à l'axe sont nuls.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p04_q3",
             "type": "mcq",
@@ -804,7 +804,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "Elles se compensent deux à deux"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est l'argument du §3.1.2 et de la question 2 de l'exercice 4."
+            "explanation": "Une force dont la droite d'action rencontre l'axe de rotation a un moment nul par rapport à cet axe : elle n'intervient pas dans l'équilibre."
           }
         },
         {
@@ -825,20 +825,20 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "I·ℓ·B = m·g"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la relation du §3.1.2, qui donne B = m·g/(I·ℓ)."
+            "explanation": "L'égalité des moments F·d = P·d' avec d = d' donne I·ℓ·B = m·g, d'où B = m·g/(I·ℓ)."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 2 : m = 0,012 kg",
-          "stepTheme": "L'exercice 2 : m = 0,012 kg",
-          "stepBadge": "L'exercice 2 : m = 0,012 kg",
-          "paragraphText": "Pour un conducteur actif de 3 cm, un courant de 8 A et un champ de 0,5 T, la masse d'équilibre est faible.\nLa solution calcule m = I·ℓ·B/g = 0,012 kg, soit 12 grammes dans le plateau.",
+          "stepTitle": "Calcul : m = 0,012 kg",
+          "stepTheme": "Calcul : m = 0,012 kg",
+          "stepBadge": "Calcul : m = 0,012 kg",
+          "paragraphText": "Exemple : une balance de Cotton a un conducteur actif de 3 cm, traversé par 8 A, perpendiculaire à un champ de 0,5 T (g = 10 N/kg).\nOn calcule m = I·ℓ·B/g = 0,012 kg, soit 12 grammes dans le plateau.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p04_q5",
             "type": "mcq",
-            "prompt": "La masse à placer dans le plateau dans l'exercice 2 (ℓ = 3 cm ; I = 8 A ; B = 0,5 T) vaut :",
+            "prompt": "Une balance de Cotton (bras égaux) possède un conducteur actif de longueur ℓ = 3 cm, traversé par I = 8 A, perpendiculaire à un champ B = 0,5 T (g = 10 N/kg). La masse à placer dans le plateau pour l'équilibrer vaut :",
             "options": [
               "0,012 kg",
               "0,12 kg",
@@ -846,20 +846,20 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "0,0012 kg"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "m = I·ℓ·B/g donne 0,012 kg dans la solution de l'exercice 2."
+            "explanation": "m = I·ℓ·B/g = 8 × 0,03 × 0,5 / 10 = 0,012 kg."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 4 : B par la courbe I = f(m)",
-          "stepTheme": "L'exercice 4 : B par la courbe I = f(m)",
-          "stepBadge": "L'exercice 4 : B par la courbe I = f(m)",
-          "paragraphText": "En faisant varier la masse marquée, on relève I : la courbe I = f(m) est une droite passant par l'origine, de coefficient k = 1600 A/kg.\nPar identification avec I = (g/(ℓ·B))·m, la solution obtient B = 0,215 T pour ℓ = 2,9 cm.",
+          "stepTitle": "Mesurer B avec la courbe I = f(m)",
+          "stepTheme": "Mesurer B avec la courbe I = f(m)",
+          "stepBadge": "Mesurer B avec la courbe I = f(m)",
+          "paragraphText": "Exemple : avec une balance de Cotton (ℓ = 2,9 cm, g = 10 N/kg), on fait varier la masse marquée et on relève I : la courbe I = f(m) est une droite passant par l'origine, de coefficient k = 1600 A/kg.\nPar identification avec I = (g/(ℓ·B))·m, on obtient B = g/(k·ℓ) ≈ 0,215 T.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p04_q6",
             "type": "mcq",
-            "prompt": "La valeur du champ mesurée dans l'exercice 4 (balance de Cotton, ℓ = 2,9 cm) vaut :",
+            "prompt": "Avec une balance de Cotton (bras égaux, ℓ = 2,9 cm, g = 10 N/kg), on relève l'intensité d'équilibre I pour plusieurs masses m : la courbe I = f(m) est une droite passant par l'origine, de coefficient k = 1600 A/kg. La valeur du champ magnétique vaut :",
             "options": [
               "0,5 T",
               "0,215 T",
@@ -867,7 +867,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "0,04 T"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "B = g/(k·ℓ) avec k = 1600 A/kg : c'est le résultat de la question 5 de l'exercice 4."
+            "explanation": "I·ℓ·B = m·g donne I = (g/(ℓ·B))·m, donc k = g/(ℓ·B) et B = g/(k·ℓ) = 10/(1600 × 0,029) ≈ 0,215 T."
           }
         }
       ],
@@ -883,7 +883,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "La température d'un conducteur"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'intérêt du dispositif indiqué au §3.1.3 du résumé."
+          "explanation": "En équilibrant la force de Laplace par un poids connu, on en déduit B = m·g/(I·ℓ)."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p04_q2",
@@ -896,7 +896,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "I = 0"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la condition utilisée au §3.1.2 : ∑M(Δ)(Fext) = 0."
+          "explanation": "Le fléau tourne autour d'un axe fixe : à l'équilibre, la somme des moments des forces extérieures par rapport à cet axe est nulle, ∑M(Δ)(Fext) = 0."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p04_q3",
@@ -909,7 +909,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "Elles se compensent deux à deux"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est l'argument du §3.1.2 et de la question 2 de l'exercice 4."
+          "explanation": "Une force dont la droite d'action rencontre l'axe de rotation a un moment nul par rapport à cet axe : elle n'intervient pas dans l'équilibre."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p04_q4",
@@ -922,12 +922,12 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "I·ℓ·B = m·g"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la relation du §3.1.2, qui donne B = m·g/(I·ℓ)."
+          "explanation": "L'égalité des moments F·d = P·d' avec d = d' donne I·ℓ·B = m·g, d'où B = m·g/(I·ℓ)."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p04_q5",
           "type": "mcq",
-          "prompt": "La masse à placer dans le plateau dans l'exercice 2 (ℓ = 3 cm ; I = 8 A ; B = 0,5 T) vaut :",
+          "prompt": "Une balance de Cotton (bras égaux) possède un conducteur actif de longueur ℓ = 3 cm, traversé par I = 8 A, perpendiculaire à un champ B = 0,5 T (g = 10 N/kg). La masse à placer dans le plateau pour l'équilibrer vaut :",
           "options": [
             "0,012 kg",
             "0,12 kg",
@@ -935,12 +935,12 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "0,0012 kg"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "m = I·ℓ·B/g donne 0,012 kg dans la solution de l'exercice 2."
+          "explanation": "m = I·ℓ·B/g = 8 × 0,03 × 0,5 / 10 = 0,012 kg."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p04_q6",
           "type": "mcq",
-          "prompt": "La valeur du champ mesurée dans l'exercice 4 (balance de Cotton, ℓ = 2,9 cm) vaut :",
+          "prompt": "Avec une balance de Cotton (bras égaux, ℓ = 2,9 cm, g = 10 N/kg), on relève l'intensité d'équilibre I pour plusieurs masses m : la courbe I = f(m) est une droite passant par l'origine, de coefficient k = 1600 A/kg. La valeur du champ magnétique vaut :",
           "options": [
             "0,5 T",
             "0,215 T",
@@ -948,7 +948,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "0,04 T"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "B = g/(k·ℓ) avec k = 1600 A/kg : c'est le résultat de la question 5 de l'exercice 4."
+          "explanation": "I·ℓ·B = m·g donne I = (g/(ℓ·B))·m, donc k = g/(ℓ·B) et B = g/(k·ℓ) = 10/(1600 × 0,029) ≈ 0,215 T."
         }
       ]
     },
@@ -974,7 +974,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "Si la force est suffisante, ce rayon sort de la solution conductrice.",
           "Le rayon suivant y pénètre à son tour et subit la même force : la rotation s'entretient, dans le sens de F."
         ],
-        "conclusion": "C'est le fonctionnement décrit au §3.2.2 du résumé."
+        "conclusion": "Le rayon du disque qui plonge dans la solution conductrice est parcouru par le courant et placé dans le champ de l'aimant : il subit une force de Laplace qui fait tourner le disque. En sortant de la solution, ce rayon n'est plus parcouru par le courant et le rayon suivant prend le relais : la roue tourne en continu."
       },
       "structuredSteps": [
         {
@@ -995,7 +995,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "D'une bobine et d'une membrane"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la description du §3.2.1 ; la dernière proposition décrit le haut-parleur."
+            "explanation": "La roue de Barlow associe un disque de cuivre mobile, une cuve de solution conductrice et un aimant en U ; la bobine et la membrane sont les éléments d'un haut-parleur."
           }
         },
         {
@@ -1016,7 +1016,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "La cuve"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le fonctionnement du §3.2.2 : le rayon joue le rôle du conducteur de longueur ℓ."
+            "explanation": "Le rayon immergé est un conducteur parcouru par un courant dans un champ magnétique : il joue le rôle du conducteur de longueur ℓ de la loi de Laplace."
           }
         },
         {
@@ -1037,7 +1037,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "L'aimant tourne avec la roue"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la fin du §3.2.2 : « les rayons se suivent ainsi les uns après les autres »."
+            "explanation": "Les rayons se suivent les uns après les autres dans la solution : la force de Laplace s'exerce toujours sur un rayon et entretient la rotation."
           }
         },
         {
@@ -1058,7 +1058,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "Des courants électriques en ondes sonores"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la première phrase du §3.3 du résumé."
+            "explanation": "Le haut-parleur convertit un courant électrique variable en vibration de sa membrane, donc en onde sonore."
           }
         },
         {
@@ -1079,7 +1079,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "Le courant est continu et constant"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le fonctionnement décrit au §3.3 : courant variable ⇒ force variable ⇒ vibration ⇒ son."
+            "explanation": "Courant variable ⇒ force de Laplace variable ⇒ vibration de la membrane ⇒ son."
           }
         },
         {
@@ -1100,7 +1100,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "Fondrait immédiatement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La force de Laplace serait constante : pas de vibration, donc pas d'onde sonore (§3.3)."
+            "explanation": "La force de Laplace serait constante : pas de vibration, donc pas d'onde sonore."
           }
         }
       ],
@@ -1116,7 +1116,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "D'une bobine et d'une membrane"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la description du §3.2.1 ; la dernière proposition décrit le haut-parleur."
+          "explanation": "La roue de Barlow associe un disque de cuivre mobile, une cuve de solution conductrice et un aimant en U ; la bobine et la membrane sont les éléments d'un haut-parleur."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p05_q2",
@@ -1129,7 +1129,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "La cuve"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le fonctionnement du §3.2.2 : le rayon joue le rôle du conducteur de longueur ℓ."
+          "explanation": "Le rayon immergé est un conducteur parcouru par un courant dans un champ magnétique : il joue le rôle du conducteur de longueur ℓ de la loi de Laplace."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p05_q3",
@@ -1142,7 +1142,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "L'aimant tourne avec la roue"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la fin du §3.2.2 : « les rayons se suivent ainsi les uns après les autres »."
+          "explanation": "Les rayons se suivent les uns après les autres dans la solution : la force de Laplace s'exerce toujours sur un rayon et entretient la rotation."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p05_q4",
@@ -1155,7 +1155,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "Des courants électriques en ondes sonores"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la première phrase du §3.3 du résumé."
+          "explanation": "Le haut-parleur convertit un courant électrique variable en vibration de sa membrane, donc en onde sonore."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p05_q5",
@@ -1168,7 +1168,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "Le courant est continu et constant"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le fonctionnement décrit au §3.3 : courant variable ⇒ force variable ⇒ vibration ⇒ son."
+          "explanation": "Courant variable ⇒ force de Laplace variable ⇒ vibration de la membrane ⇒ son."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p05_q6",
@@ -1181,7 +1181,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "Fondrait immédiatement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La force de Laplace serait constante : pas de vibration, donc pas d'onde sonore (§3.3)."
+          "explanation": "La force de Laplace serait constante : pas de vibration, donc pas d'onde sonore."
         }
       ]
     },
@@ -1189,30 +1189,30 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
       "id": "terminale_c_physique_l08_loi_laplace_p06",
       "order": 6,
       "title": "Équilibre d'une tige mobile et courants de Foucault",
-      "summary": "L'équilibre des moments donne l'inclinaison d'une tige de Laplace ; la documentation présente les courants de Foucault, leurs pertes et le freinage électromagnétique.",
-      "conceptExplanation": "Dans la situation d'évaluation, la tige OA (ℓ = 20 cm, m = 10 g), entièrement plongée dans un champ B = 5 × 10⁻² T et parcourue par I = 5 A, s'équilibre inclinée d'un angle α par rapport à la verticale.\nLe bilan des forces comprend la réaction du support, le poids et la force de Laplace ; le théorème des moments donne F = P·sin α, soit sin α = I·ℓ·B/(m·g) = 0,5, d'où α = 30°.\nDans l'exercice 5, le même raisonnement conduit à I = m·g·sin(2α)/(2·h·B) = 1,36 A pour une tige inclinée de 10°.\nLa documentation présente les courants de Foucault : courants créés dans une masse conductrice par la variation d'un champ magnétique ou par le déplacement de la masse dans un champ ; ils provoquent des pertes par effet Joule (d'où les tôles feuilletées des transformateurs) mais aussi le freinage électromagnétique sans contact des trains et poids lourds.",
+      "summary": "L'équilibre des moments donne l'inclinaison d'une tige de Laplace ; les courants de Foucault expliquent des pertes d'énergie et le freinage électromagnétique.",
+      "conceptExplanation": "Exemple : une tige OA (ℓ = 20 cm, m = 10 g), mobile autour d'un axe horizontal en O, entièrement plongée dans un champ B = 5 × 10⁻² T et parcourue par I = 5 A, s'équilibre inclinée d'un angle α par rapport à la verticale (g = 10 N/kg).\nLe bilan des forces comprend la réaction de l'axe, le poids et la force de Laplace ; le théorème des moments donne F = P·sin α, soit sin α = I·ℓ·B/(m·g) = 0,5, d'où α = 30°.\nAutre exemple : pour une tige de 20 g inclinée de 10°, dans un champ B = 0,5 T, dont la partie parcourue par le courant descend sur une hauteur h = 5 cm sous l'axe, le même raisonnement conduit à I = m·g·sin(2α)/(2·h·B) ≈ 1,36 A.\nLes courants de Foucault sont des courants créés dans une masse conductrice par la variation d'un champ magnétique ou par le déplacement de la masse dans un champ ; ils provoquent des pertes par effet Joule (d'où les tôles feuilletées des transformateurs) mais aussi le freinage électromagnétique sans contact des trains et poids lourds.",
       "keyRule": "Tige en équilibre : moment de F = moment du poids ; courant de Foucault = courant induit dans une masse conductrice, à l'origine des freins électromagnétiques.",
       "formulas": [
         {
           "name": "Inclinaison de la tige de Laplace",
           "formula": "\\sin\\alpha = \\frac{I \\ell B}{m g}",
-          "note": "Résultat de la situation d'évaluation (moments par rapport à l'axe)."
+          "note": "Obtenu en égalant les moments du poids et de la force de Laplace par rapport à l'axe."
         },
         {
           "name": "Courants de Foucault",
           "formula": "\\text{Courants induits dans une masse conductrice par } \\Delta B \\text{ ou par un déplacement dans } B",
-          "note": "Effets : échauffement par effet Joule et forces de Laplace de freinage (documentation)."
+          "note": "Effets : échauffement par effet Joule et forces de Laplace de freinage."
         }
       ],
       "workedExample": {
-        "title": "L'inclinaison de la tige OA (situation d'évaluation, partie 2)",
-        "statement": "La tige OA de longueur 20 cm et de masse 10 g est entièrement plongée dans un champ de 5 × 10⁻² T et parcourue par un courant de 5 A (g = 10 m/s²). Détermine son inclinaison α par rapport à la verticale.",
+        "title": "L'inclinaison d'une tige OA à l'équilibre",
+        "statement": "La tige OA, mobile autour d'un axe horizontal en O, de longueur 20 cm et de masse 10 g, est entièrement plongée dans un champ de 5 × 10⁻² T et parcourue par un courant de 5 A (g = 10 m/s²). Détermine son inclinaison α par rapport à la verticale.",
         "methodSteps": [
           "Bilan des forces : réaction du support, poids de la tige et force de Laplace.",
           "Équilibre autour de l'axe : les moments donnent F = P·sin α, avec F = I·ℓ·B et P = m·g.",
           "sin α = 0,5, donc α = 30°."
         ],
-        "conclusion": "C'est le résultat de la question 2.3 de la situation d'évaluation."
+        "conclusion": "Les moments par rapport à l'axe donnent I·ℓ·B·(ℓ/2) = m·g·(ℓ/2)·sin α, soit sin α = I·ℓ·B/(m·g) = (5 × 0,20 × 5 × 10⁻²)/(0,010 × 10) = 0,5 : α = 30°."
       },
       "structuredSteps": [
         {
@@ -1221,19 +1221,19 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "stepTitle": "Le bilan des forces sur la tige mobile",
           "stepTheme": "Le bilan des forces sur la tige mobile",
           "stepBadge": "Le bilan des forces sur la tige mobile",
-          "paragraphText": "La correction de la situation dresse le bilan des forces extérieures à la tige OA.\nOn y trouve la réaction du support (à l'axe), le poids de la tige et la force de Laplace.",
+          "paragraphText": "Prenons une tige OA, mobile autour d'un axe horizontal en O, parcourue par un courant et plongée dans un champ magnétique. On dresse le bilan des forces extérieures qui s'exercent sur elle.\nOn y trouve la réaction de l'axe, le poids de la tige et la force de Laplace.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p06_q1",
             "type": "mcq",
-            "prompt": "Le bilan des forces sur la tige OA de la situation d'évaluation comprend :",
+            "prompt": "Une tige de cuivre OA, mobile autour d'un axe horizontal en O, est parcourue par un courant et plongée dans un champ magnétique ; elle s'équilibre inclinée. Le bilan des forces qui s'exercent sur elle comprend :",
             "options": [
               "Le poids seul",
-              "La réaction du support, le poids et la force de Laplace",
+              "La réaction de l'axe, le poids et la force de Laplace",
               "La force de Laplace et les frottements seulement",
               "Le poids et la poussée d'Archimède"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le bilan de la question 2.1 de la situation d'évaluation."
+            "explanation": "La tige subit la réaction de l'axe en O, son poids (en son centre de gravité) et la force de Laplace (au milieu de la partie plongée dans le champ)."
           }
         },
         {
@@ -1254,20 +1254,20 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "Force de Laplace = poids en norme uniquement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la réponse à la question 2.2 de la situation d'évaluation."
+            "explanation": "Pour un solide mobile autour d'un axe fixe à l'équilibre, la somme des forces extérieures et la somme de leurs moments par rapport à l'axe sont nulles."
           }
         },
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "L'inclinaison de la situation : α = 30°",
-          "stepTheme": "L'inclinaison de la situation : α = 30°",
-          "stepBadge": "L'inclinaison de la situation : α = 30°",
-          "paragraphText": "Les moments calculés par la correction conduisent à I·ℓ·B = m·g·sin α.\nAvec les valeurs numériques (5 A ; 0,20 m ; 5 × 10⁻² T ; 10 g ; g = 10), sin α vaut un demi : α = 30°.",
+          "stepTitle": "L'inclinaison de la tige : α = 30°",
+          "stepTheme": "L'inclinaison de la tige : α = 30°",
+          "stepBadge": "L'inclinaison de la tige : α = 30°",
+          "paragraphText": "Les moments par rapport à l'axe conduisent à I·ℓ·B = m·g·sin α.\nExemple : avec I = 5 A, ℓ = 0,20 m, B = 5 × 10⁻² T, m = 10 g et g = 10 N/kg, sin α vaut un demi : α = 30°.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p06_q3",
             "type": "mcq",
-            "prompt": "L'inclinaison de la tige OA par rapport à la verticale (situation d'évaluation) vaut :",
+            "prompt": "Une tige OA de longueur 20 cm et de masse 10 g, mobile autour d'un axe horizontal en O, est entièrement plongée dans un champ B = 5 × 10⁻² T et parcourue par I = 5 A (g = 10 N/kg). Son inclinaison α par rapport à la verticale, à l'équilibre, vaut :",
             "options": [
               "10°",
               "45°",
@@ -1275,20 +1275,20 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "30°"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "sin α = I·ℓ·B/(m·g) = 0,5 donne α = 30° (question 2.3)."
+            "explanation": "sin α = I·ℓ·B/(m·g) = 0,05/0,1 = 0,5 donne α = 30°."
           }
         },
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 5 : retrouver le courant d'équilibre",
-          "stepTheme": "L'exercice 5 : retrouver le courant d'équilibre",
-          "stepBadge": "L'exercice 5 : retrouver le courant d'équilibre",
-          "paragraphText": "Pour une tige de 20 g inclinée de 10°, avec h = 5 cm et B = 0,5 T, l'équilibre des moments donne le courant.\nLa solution obtient I = m·g·sin(2α)/(2·h·B) = 1,36 A.",
+          "stepTitle": "Retrouver le courant d'équilibre",
+          "stepTheme": "Retrouver le courant d'équilibre",
+          "stepBadge": "Retrouver le courant d'équilibre",
+          "paragraphText": "Exemple : une tige de 20 g, mobile autour d'un axe horizontal, est plongée dans un champ B = 0,5 T ; la partie parcourue par le courant descend sur une hauteur h = 5 cm sous l'axe. Elle s'équilibre inclinée de 10°.\nL'équilibre des moments donne I = m·g·sin(2α)/(2·h·B), soit environ 1,36 A.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p06_q4",
             "type": "mcq",
-            "prompt": "Le courant d'équilibre calculé dans l'exercice 5 (tige inclinée de 10°) vaut environ :",
+            "prompt": "Une tige de masse 20 g, mobile autour d'un axe horizontal, est plongée dans un champ B = 0,5 T ; la partie parcourue par le courant descend sur une hauteur h = 5 cm sous l'axe. L'équilibre des moments donne I = m·g·sin(2α)/(2·h·B). Pour une inclinaison α = 10°, le courant vaut environ :",
             "options": [
               "1,36 A",
               "5 A",
@@ -1296,15 +1296,15 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "13,6 A"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la valeur finale de la solution de l'exercice 5."
+            "explanation": "Avec m = 0,02 kg, sin 20° ≈ 0,34, h = 0,05 m et B = 0,5 T, la formule donne environ 1,36 A (et non 13,6 A : attention aux conversions en kg et en m)."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "definition",
-          "stepTitle": "Les courants de Foucault (documentation)",
-          "stepTheme": "Les courants de Foucault (documentation)",
-          "stepBadge": "Les courants de Foucault (documentation)",
+          "stepTitle": "Les courants de Foucault",
+          "stepTheme": "Les courants de Foucault",
+          "stepBadge": "Les courants de Foucault",
           "paragraphText": "• Courants de Foucault : courants électriques créés dans une masse conductrice par la variation d'un champ magnétique extérieur, ou par le déplacement de cette masse dans un champ magnétique.\nIls sont une conséquence de l'induction électromagnétique.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p06_q5",
@@ -1317,7 +1317,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "Une réaction chimique"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition de la documentation qui clôt le résumé."
+            "explanation": "Ce sont des courants induits : ils apparaissent quand le champ magnétique varie dans la masse conductrice ou quand celle-ci se déplace dans un champ."
           }
         },
         {
@@ -1346,15 +1346,15 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l08_loi_laplace_p06_q1",
           "type": "mcq",
-          "prompt": "Le bilan des forces sur la tige OA de la situation d'évaluation comprend :",
+          "prompt": "Une tige de cuivre OA, mobile autour d'un axe horizontal en O, est parcourue par un courant et plongée dans un champ magnétique ; elle s'équilibre inclinée. Le bilan des forces qui s'exercent sur elle comprend :",
           "options": [
             "Le poids seul",
-            "La réaction du support, le poids et la force de Laplace",
+            "La réaction de l'axe, le poids et la force de Laplace",
             "La force de Laplace et les frottements seulement",
             "Le poids et la poussée d'Archimède"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le bilan de la question 2.1 de la situation d'évaluation."
+          "explanation": "La tige subit la réaction de l'axe en O, son poids (en son centre de gravité) et la force de Laplace (au milieu de la partie plongée dans le champ)."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p06_q2",
@@ -1367,12 +1367,12 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "Force de Laplace = poids en norme uniquement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la réponse à la question 2.2 de la situation d'évaluation."
+          "explanation": "Pour un solide mobile autour d'un axe fixe à l'équilibre, la somme des forces extérieures et la somme de leurs moments par rapport à l'axe sont nulles."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p06_q3",
           "type": "mcq",
-          "prompt": "L'inclinaison de la tige OA par rapport à la verticale (situation d'évaluation) vaut :",
+          "prompt": "Une tige OA de longueur 20 cm et de masse 10 g, mobile autour d'un axe horizontal en O, est entièrement plongée dans un champ B = 5 × 10⁻² T et parcourue par I = 5 A (g = 10 N/kg). Son inclinaison α par rapport à la verticale, à l'équilibre, vaut :",
           "options": [
             "10°",
             "45°",
@@ -1380,12 +1380,12 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "30°"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "sin α = I·ℓ·B/(m·g) = 0,5 donne α = 30° (question 2.3)."
+          "explanation": "sin α = I·ℓ·B/(m·g) = 0,05/0,1 = 0,5 donne α = 30°."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p06_q4",
           "type": "mcq",
-          "prompt": "Le courant d'équilibre calculé dans l'exercice 5 (tige inclinée de 10°) vaut environ :",
+          "prompt": "Une tige de masse 20 g, mobile autour d'un axe horizontal, est plongée dans un champ B = 0,5 T ; la partie parcourue par le courant descend sur une hauteur h = 5 cm sous l'axe. L'équilibre des moments donne I = m·g·sin(2α)/(2·h·B). Pour une inclinaison α = 10°, le courant vaut environ :",
           "options": [
             "1,36 A",
             "5 A",
@@ -1393,7 +1393,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "13,6 A"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la valeur finale de la solution de l'exercice 5."
+          "explanation": "Avec m = 0,02 kg, sin 20° ≈ 0,34, h = 0,05 m et B = 0,5 T, la formule donne environ 1,36 A (et non 13,6 A : attention aux conversions en kg et en m)."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p06_q5",
@@ -1406,7 +1406,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "Une réaction chimique"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition de la documentation qui clôt le résumé."
+          "explanation": "Ce sont des courants induits : ils apparaissent quand le champ magnétique varie dans la masse conductrice ou quand celle-ci se déplace dans un champ."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p06_q6",

@@ -342,7 +342,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
               "Des pluricellulaires aux unicellulaires"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est l'ordre donné dans le document d'interprétation de la leçon."
+            "explanation": "La vie s'est complexifiée progressivement : les premières cellules sans noyau (procaryotes) ont précédé les cellules à noyau (eucaryotes), qui se sont ensuite associées pour former des êtres pluricellulaires."
           }
         },
         {
@@ -439,7 +439,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
             "Des pluricellulaires aux unicellulaires"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est l'ordre donné dans le document d'interprétation de la leçon."
+          "explanation": "La vie s'est complexifiée progressivement : les premières cellules sans noyau (procaryotes) ont précédé les cellules à noyau (eucaryotes), qui se sont ensuite associées pour former des êtres pluricellulaires."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p02_q5",
@@ -743,7 +743,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "stepTitle": "Les auteurs et la date de l'hypothèse",
           "stepTheme": "Les auteurs et la date de l'hypothèse",
           "stepBadge": "Les auteurs et la date de l'hypothèse",
-          "paragraphText": "L'hypothèse de la soupe primitive est émise en 1920.\nLe texte l'attribue à Oparin et à Haldane, orthographié Aldane dans la suite du document.",
+          "paragraphText": "L'hypothèse de la soupe primitive est émise en 1920.\nElle est attribuée à Oparin et à Haldane (parfois orthographié Aldane).",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p04_q2",
             "type": "mcq",

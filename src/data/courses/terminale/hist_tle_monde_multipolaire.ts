@@ -355,7 +355,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "stepTitle": "Ne pas confondre Bosnie et Kosovo",
           "stepTheme": "Ne pas confondre Bosnie et Kosovo",
           "stepBadge": "Ne pas confondre Bosnie et Kosovo",
-          "paragraphText": "• L'intervention de 1995 concerne la Bosnie-Herzégovine (ex-Yougoslavie) et aboutit aux accords de Dayton.\n• L'intervention de 1999 concerne le Kosovo et vise la Serbie.\n• Piège d'examen : le cours signale qu'une option de l'exercice étiquette l'opération de 1999 comme une intervention en Bosnie-Herzégovine, alors que c'était le Kosovo.",
+          "paragraphText": "• L'intervention de 1995 concerne la Bosnie-Herzégovine (ex-Yougoslavie) et aboutit aux accords de Dayton.\n• L'intervention de 1999 concerne le Kosovo et vise la Serbie.\n• Piège d'examen : on présente parfois l'opération de 1999 comme une intervention en Bosnie-Herzégovine, alors que c'était le Kosovo.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p02_q5",
             "type": "mcq",
@@ -706,7 +706,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
       "order": 4,
       "title": "L'Union européenne et les BRICS",
       "summary": "Deux pôles majeurs du monde multipolaire : l'Union européenne (Maastricht 1992) et les BRICS (créés en 2006).",
-      "conceptExplanation": "Parmi les nouveaux pôles d'influence depuis 2001, l'Union européenne est née du traité de Maastricht en 1992. Elle compte 27 États (le Royaume-Uni en est sorti en 2020) et constitue le premier espace économique mondial. Elle exerce un soft power, mais sa défense extérieure (PESD, Politique européenne de sécurité et de défense) dépend toujours de l'OTAN.\nLes BRICS regroupent le Brésil, la Russie, la Chine, l'Inde et l'Afrique du Sud : ce sont de nouveaux pays émergents. Le groupe est créé en 2006.\nLe document 1 du cours donne le PIB des BRICS, des États-Unis et de l'Union européenne : en 2000, BRICS 2 736, États-Unis 10 285, Union européenne 9 305 ; en 2010, BRICS 11 800, États-Unis 14 964, Union européenne 16 947 ; en 2017, BRICS 18 640, États-Unis 19 360, Union européenne 17 110 ; prévision 2020, BRICS 23 600, États-Unis 21 850, Union européenne 16 950.\nLes autres pôles depuis 2001 sont la Triade (États-Unis, Union européenne, Japon), les dragons d'Asie (Corée du Sud, Taïwan, Singapour, Hong Kong), les tigres d'Asie (Thaïlande, Malaisie, Indonésie, Vietnam, Philippines) et les puissances du Moyen-Orient (Turquie, Iran, Arabie Saoudite, Israël).",
+      "conceptExplanation": "Parmi les nouveaux pôles d'influence depuis 2001, l'Union européenne est née du traité de Maastricht en 1992. Elle compte 27 États (le Royaume-Uni en est sorti en 2020) et constitue le premier espace économique mondial. Elle exerce un soft power, mais sa défense extérieure (PESD, Politique européenne de sécurité et de défense) dépend toujours de l'OTAN.\nLes BRICS regroupent le Brésil, la Russie, la Chine, l'Inde et l'Afrique du Sud : ce sont de nouveaux pays émergents. Le groupe est créé en 2006.\nUn tableau compare le PIB des BRICS, des États-Unis et de l'Union européenne : en 2000, BRICS 2 736, États-Unis 10 285, Union européenne 9 305 ; en 2010, BRICS 11 800, États-Unis 14 964, Union européenne 16 947 ; en 2017, BRICS 18 640, États-Unis 19 360, Union européenne 17 110 ; prévision 2020, BRICS 23 600, États-Unis 21 850, Union européenne 16 950.\nLes autres pôles depuis 2001 sont la Triade (États-Unis, Union européenne, Japon), les dragons d'Asie (Corée du Sud, Taïwan, Singapour, Hong Kong), les tigres d'Asie (Thaïlande, Malaisie, Indonésie, Vietnam, Philippines) et les puissances du Moyen-Orient (Turquie, Iran, Arabie Saoudite, Israël).",
       "keyRule": "UE (Maastricht 1992, 27 États) et BRICS (Brésil, Russie, Inde, Chine, Afrique du Sud, créés en 2006) : deux pôles majeurs du monde multipolaire.",
       "formulas": [],
       "workedExample": {
@@ -770,11 +770,11 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "stepTitle": "Le PIB des BRICS",
           "stepTheme": "Le PIB des BRICS",
           "stepBadge": "Le PIB des BRICS",
-          "paragraphText": "• Le document 1 du cours donne le PIB des BRICS, des États-Unis et de l'Union européenne à 27.\n• En 2000, les BRICS sont à 2 736, les États-Unis à 10 285 et l'Union européenne à 9 305.\n• En 2017, les BRICS sont à 18 640, les États-Unis à 19 360 et l'Union européenne à 17 110 : les BRICS ont presque rattrapé les États-Unis.",
+          "paragraphText": "• Un tableau compare le PIB des BRICS, des États-Unis et de l'Union européenne à 27.\n• En 2000, les BRICS sont à 2 736, les États-Unis à 10 285 et l'Union européenne à 9 305.\n• En 2017, les BRICS sont à 18 640, les États-Unis à 19 360 et l'Union européenne à 17 110 : les BRICS ont presque rattrapé les États-Unis.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p04_q3",
             "type": "mcq",
-            "prompt": "Selon le document 1, quel est le PIB des BRICS en 2017 ?",
+            "prompt": "En 2017, le PIB des États-Unis est de 19 360 et celui de l'Union européenne de 17 110 ; les BRICS, à 11 800 en 2010, ont presque rattrapé les États-Unis. Quel est le PIB des BRICS en 2017 ?",
             "options": [
               "18 640",
               "19 360",
@@ -782,7 +782,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
               "11 800"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le document 1 donne 18 640 pour les BRICS en 2017, contre 19 360 pour les États-Unis et 17 110 pour l'Union européenne."
+            "explanation": "En 2017, les BRICS sont à 18 640, juste derrière les États-Unis (19 360) et devant l'Union européenne (17 110)."
           }
         },
         {
@@ -879,7 +879,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p04_q3",
           "type": "mcq",
-          "prompt": "Selon le document 1, quel est le PIB des BRICS en 2017 ?",
+          "prompt": "En 2017, le PIB des États-Unis est de 19 360 et celui de l'Union européenne de 17 110 ; les BRICS, à 11 800 en 2010, ont presque rattrapé les États-Unis. Quel est le PIB des BRICS en 2017 ?",
           "options": [
             "18 640",
             "19 360",
@@ -887,7 +887,7 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
             "11 800"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le document 1 donne 18 640 pour les BRICS en 2017, contre 19 360 pour les États-Unis et 17 110 pour l'Union européenne."
+          "explanation": "En 2017, les BRICS sont à 18 640, juste derrière les États-Unis (19 360) et devant l'Union européenne (17 110)."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p04_q4",

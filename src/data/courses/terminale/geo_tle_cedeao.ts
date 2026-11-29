@@ -951,9 +951,9 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
         {
           "stepNumber": 7,
           "stepKind": "methode",
-          "stepTitle": "Situation d'évaluation : le Maroc",
-          "stepTheme": "Situation d'évaluation : le Maroc",
-          "stepBadge": "Situation d'évaluation : le Maroc",
+          "stepTitle": "Étude de cas : le Maroc et la CEDEAO",
+          "stepTheme": "Étude de cas : le Maroc et la CEDEAO",
+          "stepBadge": "Étude de cas : le Maroc et la CEDEAO",
           "paragraphText": "En février 2017, le Maroc demande à adhérer à la CEDEAO, attiré par ses potentialités.\n1. Sujet : l'attractivité de la CEDEAO.\n2. Potentialités : ressources minières, agricoles, humaines.\n3. Avis : l'adhésion pose problème, car le Maroc n'est pas en Afrique de l'Ouest et concurrencerait le Nigeria.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p04_q7",

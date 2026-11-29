@@ -30,7 +30,7 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Lire les coefficients (exercice de fixation)",
+        "title": "Lire les coefficients",
         "statement": "Trouve les réels $a$, $b$ et $c$ pour chacun des polynômes suivants : $-4x^2 + x + 10$ ; $x^2 + 3x$ ; $5x^2 - 4$ ; $-10x^2$.",
         "methodSteps": [
           "Pour $-4x^2 + x + 10$ : $a = -4$, $b = 1$ et $c = 10$.",
@@ -152,7 +152,7 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "stepTitle": "Lire les coefficients avec des signes",
           "stepTheme": "Lire les coefficients avec des signes",
           "stepBadge": "Lire les coefficients avec des signes",
-          "paragraphText": "• Exemple de l'exercice de fixation : pour $-4x^2 + x + 10$, les coefficients sont $a = -4$, $b = 1$ et $c = 10$.\nAttention au signe de $a$ et au coefficient $1$ du terme en $x$, souvent invisible.",
+          "paragraphText": "• Exemple : pour $-4x^2 + x + 10$, les coefficients sont $a = -4$, $b = 1$ et $c = 10$.\nAttention au signe de $a$ et au coefficient $1$ du terme en $x$, souvent invisible.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p01_q6",
             "type": "mcq",
@@ -254,7 +254,7 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
       "order": 2,
       "title": "Le discriminant",
       "summary": "Calculer le discriminant $\\Delta = b^2 - 4ac$ d'un polynôme ou d'une équation du second degré.",
-      "conceptExplanation": "Soit l'équation du second degré $ax^2 + bx + c = 0$ où $a \\neq 0$. Le nombre réel noté $\\Delta$ tel que $\\Delta = b^2 - 4ac$ est appelé le discriminant de cette équation. $\\Delta$ est aussi appelé le discriminant du polynôme du second degré $ax^2 + bx + c$.\nExemple : pour $x^2 + 4x + 3 = 0$, $\\Delta = 4^2 - 4 \\times 1 \\times 3 = 4$.\nExercice de fixation : le discriminant de $2x^2 - 3x + 1$ est $1$ ; celui de $x^2 - 4x + 4$ est $0$ ; celui de $x^2 + x + 1$ est $-3$.",
+      "conceptExplanation": "Soit l'équation du second degré $ax^2 + bx + c = 0$ où $a \\neq 0$. Le nombre réel noté $\\Delta$ tel que $\\Delta = b^2 - 4ac$ est appelé le discriminant de cette équation. $\\Delta$ est aussi appelé le discriminant du polynôme du second degré $ax^2 + bx + c$.\nExemple : pour $x^2 + 4x + 3 = 0$, $\\Delta = 4^2 - 4 \\times 1 \\times 3 = 4$.\nAutres exemples : le discriminant de $2x^2 - 3x + 1$ est $1$ ; celui de $x^2 - 4x + 4$ est $0$ ; celui de $x^2 + x + 1$ est $-3$.",
       "keyRule": "Avant tout calcul de discriminant, identifier soigneusement $a$, $b$ et $c$, avec leurs signes.",
       "formulas": [
         {
@@ -264,7 +264,7 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Trois discriminants (exercice de fixation)",
+        "title": "Trois discriminants",
         "statement": "Calcule le discriminant de chacun des polynômes suivants : $2x^2 - 3x + 1$ ; $x^2 - 4x + 4$ ; $x^2 + x + 1$.",
         "methodSteps": [
           "Pour $2x^2 - 3x + 1$ : $\\Delta = (-3)^2 - 4 \\times 2 \\times 1 = 1$.",
@@ -364,7 +364,7 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "stepTitle": "Un discriminant négatif",
           "stepTheme": "Un discriminant négatif",
           "stepBadge": "Un discriminant négatif",
-          "paragraphText": "• Exemple de l'exercice de fixation : pour le polynôme $x^2 + x + 1$, on a $a = 1$, $b = 1$ et $c = 1$.\nLe discriminant obtenu est négatif.",
+          "paragraphText": "• Exemple : pour le polynôme $x^2 + x + 1$, on a $a = 1$, $b = 1$ et $c = 1$.\nLe discriminant obtenu est négatif.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p02_q5",
             "type": "mcq",
@@ -502,7 +502,7 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Trois équations, trois cas (exercice de fixation)",
+        "title": "Trois équations, trois cas",
         "statement": "Résous dans $\\mathbb{R}$ les équations $2x^2 - 5x + 3 = 0$, $2x^2 - 4x + 2 = 0$ et $x^2 - x + 7 = 0$.",
         "methodSteps": [
           "Pour $2x^2 - 5x + 3 = 0$ : $\\Delta = 1$, positif, deux solutions $1$ et $\\frac{3}{2}$.",
@@ -740,7 +740,7 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Trois polynômes à factoriser (exercice de fixation)",
+        "title": "Trois polynômes à factoriser",
         "statement": "Factorise $P(x) = 3x^2 + 2x + 1$, $R(x) = 2x^2 - 4x + 2$ et $T(x) = -x^2 - 3x + 4$.",
         "methodSteps": [
           "Pour $P$ : $\\Delta = -8$, négatif, donc $P$ n'est pas factorisable.",
@@ -967,7 +967,7 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
       "keyRule": "Retiens la phrase de la leçon : du signe de $a$ à l'extérieur des zéros, du signe contraire à l'intérieur.",
       "formulas": [],
       "workedExample": {
-        "title": "Le signe de $Q(x) = -x^2 + x + 2$ (exercice de fixation)",
+        "title": "Le signe de $Q(x) = -x^2 + x + 2$",
         "statement": "Détermine le signe du polynôme $Q(x) = -x^2 + x + 2$.",
         "methodSteps": [
           "On calcule le discriminant : $\\Delta = 1 + 8 = 9$, positif.",
@@ -1067,7 +1067,7 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "stepTitle": "Le polynôme s'annule en ses zéros",
           "stepTheme": "Le polynôme s'annule en ses zéros",
           "stepBadge": "Le polynôme s'annule en ses zéros",
-          "paragraphText": "• Exemple de l'exercice de fixation : pour $Q(x) = -x^2 + x + 2$, on a $Q(x) = 0$ pour $x = -1$ et pour $x = 2$.\nCe sont les deux points où le tableau de signe place un zéro.",
+          "paragraphText": "• Exemple : pour $Q(x) = -x^2 + x + 2$, on a $Q(x) = 0$ pour $x = -1$ et pour $x = 2$.\nCe sont les deux points où le tableau de signe place un zéro.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p05_q5",
             "type": "mcq",
@@ -1194,7 +1194,7 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
       "keyRule": "Une inéquation du second degré se résout toujours par le signe du polynôme : signe d'abord, intervalle ensuite.",
       "formulas": [],
       "workedExample": {
-        "title": "Deux inéquations résolues (exercice de fixation)",
+        "title": "Deux inéquations résolues",
         "statement": "Résous dans $\\mathbb{R}$ les inéquations $-x^2 + 10x - 25 \\geq 0$ et $-x^2 + x + 2 < 0$.",
         "methodSteps": [
           "Pour la première : $\\Delta = 0$, zéro $x_0 = 5$, polynôme négatif sauf en $5$ : les solutions forment l'ensemble $\\{5\\}$.",
@@ -1315,7 +1315,7 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "stepTitle": "Un exemple de renforcement",
           "stepTheme": "Un exemple de renforcement",
           "stepBadge": "Un exemple de renforcement",
-          "paragraphText": "• Exercice de renforcement de la leçon : pour $P(x) = -x^2 + 3x + 4$, le discriminant vaut $25$ et les zéros sont $-1$ et $4$.\nComme $a = -1$, $P(x)$ est positif entre les zéros et négatif ou nul à l'extérieur au sens large.",
+          "paragraphText": "• Exemple : pour $P(x) = -x^2 + 3x + 4$, le discriminant vaut $25$ et les zéros sont $-1$ et $4$.\nComme $a = -1$, $P(x)$ est positif entre les zéros et négatif à l'extérieur.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p06_q6",
             "type": "mcq",
@@ -1427,7 +1427,7 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Une équation sans solution (exercice de fixation)",
+        "title": "Une équation sans solution",
         "statement": "Résous dans $\\mathbb{R}$ l'équation $\\frac{3x - 9}{3 - x} = 0$.",
         "methodSteps": [
           "Contrainte : $3 - x \\neq 0$, donc $x \\neq 3$.",
@@ -1548,7 +1548,7 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "stepTitle": "Se ramener à une fraction nulle",
           "stepTheme": "Se ramener à une fraction nulle",
           "stepBadge": "Se ramener à une fraction nulle",
-          "paragraphText": "• Exercice de renforcement de la leçon : l'équation $\\frac{-x + 3}{2x - 3} = 2$ se ramène à $\\frac{-5x + 9}{2x - 3} = 0$.\nLa contrainte est $x \\neq \\frac{3}{2}$ et le numérateur s'annule en $x = \\frac{9}{5}$, qui convient.",
+          "paragraphText": "• Exemple : l'équation $\\frac{-x + 3}{2x - 3} = 2$ se ramène à $\\frac{-5x + 9}{2x - 3} = 0$.\nLa contrainte est $x \\neq \\frac{3}{2}$ et le numérateur s'annule en $x = \\frac{9}{5}$, qui convient.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p07_q6",
             "type": "mcq",
@@ -1654,7 +1654,7 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
       "keyRule": "Dans un tableau de signe de fraction, la valeur interdite se marque toujours par une double barre et n'est jamais incluse.",
       "formulas": [],
       "workedExample": {
-        "title": "L'inéquation $\\frac{x - 1}{2x - 1} \\leq 0$ (exercice de fixation)",
+        "title": "L'inéquation $\\frac{x - 1}{2x - 1} \\leq 0$",
         "statement": "Résous dans $\\mathbb{R}$ l'inéquation $\\frac{x - 1}{2x - 1} \\leq 0$.",
         "methodSteps": [
           "Contrainte : $2x - 1 \\neq 0$, donc $x \\neq \\frac{1}{2}$.",
@@ -1775,7 +1775,7 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "stepTitle": "Un renforcement avec un second membre",
           "stepTheme": "Un renforcement avec un second membre",
           "stepBadge": "Un renforcement avec un second membre",
-          "paragraphText": "• Exercice de renforcement de la leçon : l'inéquation $\\frac{-x + 3}{2x - 3} \\geq 2$ se ramène à $\\frac{-5x + 9}{2x - 3} \\geq 0$, de contrainte $x \\neq \\frac{3}{2}$.\nSon tableau de signe donne des solutions entre $\\frac{3}{2}$ et $\\frac{9}{5}$, borne $\\frac{9}{5}$ incluse.",
+          "paragraphText": "• Exemple : l'inéquation $\\frac{-x + 3}{2x - 3} \\geq 2$ se ramène à $\\frac{-5x + 9}{2x - 3} \\geq 0$, de contrainte $x \\neq \\frac{3}{2}$.\nSon tableau de signe donne des solutions entre $\\frac{3}{2}$ et $\\frac{9}{5}$, borne $\\frac{9}{5}$ incluse.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p08_q6",
             "type": "mcq",

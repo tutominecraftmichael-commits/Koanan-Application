@@ -52,7 +52,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "Un chronomètre"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §1.1 du résumé : tout mouvement est relatif à un référentiel."
+            "explanation": "Un mouvement n'existe que par rapport à un objet de référence : c'est le référentiel. Sans lui, dire qu'un objet bouge n'a pas de sens."
           }
         },
         {
@@ -73,7 +73,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "Décrire les forces appliquées"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le rôle donné au §1.2 du résumé ; les dates relèvent du repère de temps."
+            "explanation": "Les coordonnées (x, y, z) lues dans le repère d'espace donnent la position du point ; les dates, elles, sont données par le repère de temps."
           }
         },
         {
@@ -94,7 +94,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "L'instant où le mobile s'arrête"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé précise que l'instant-origine est choisi arbitrairement."
+            "explanation": "L'instant-origine t = 0 s n'est pas imposé : on le choisit librement, souvent au début de l'observation."
           }
         },
         {
@@ -115,7 +115,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "L'ensemble des positions successives occupées par le point"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la définition du §1.4 du résumé."
+            "explanation": "La trajectoire est la courbe formée par toutes les positions successives du point au cours du mouvement."
           }
         },
         {
@@ -124,7 +124,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           "stepTitle": "Le repère orthonormé R(O, i, j, k)",
           "stepTheme": "Le repère orthonormé R(O, i, j, k)",
           "stepBadge": "Le repère orthonormé R(O, i, j, k)",
-          "paragraphText": "Le repère d'espace généralement utilisé est orthonormé : ses axes sont perpendiculaires et ses vecteurs unitaires i, j, k ont même norme.\nL'exemple du résumé est le repère R(O, i, j, k) pour un mouvement dans l'espace.",
+          "paragraphText": "Le repère d'espace généralement utilisé est orthonormé : ses axes sont perpendiculaires et ses vecteurs unitaires i, j, k ont même norme.\nExemple : pour un mouvement dans l'espace, on utilise le repère R(O, i, j, k).",
           "exercise": {
             "id": "terminale_c_physique_l01_cinematique_p01_q5",
             "type": "mcq",
@@ -136,7 +136,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "Un repère lié au mobile dans tous les cas"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé le précise au §1.2 : le repère, généralement utilisé, est orthonormé."
+            "explanation": "On choisit un repère orthonormé (axes perpendiculaires, vecteurs unitaires de même norme) : les calculs de distances et de vitesses y sont simples."
           }
         },
         {
@@ -145,7 +145,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           "stepTitle": "La cinématique ignore les causes du mouvement",
           "stepTheme": "La cinématique ignore les causes du mouvement",
           "stepBadge": "La cinématique ignore les causes du mouvement",
-          "paragraphText": "La documentation rappelle que la cinématique du point est l'étude du mouvement d'un point matériel indépendamment des causes de ce mouvement.\nElle relie position, vitesse et accélération ; les forces relèvent de la dynamique.",
+          "paragraphText": "La cinématique du point est l'étude du mouvement d'un point matériel indépendamment des causes de ce mouvement.\nElle relie position, vitesse et accélération ; les forces relèvent de la dynamique.",
           "exercise": {
             "id": "terminale_c_physique_l01_cinematique_p01_q6",
             "type": "mcq",
@@ -157,7 +157,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "Uniquement pour les solides étendus"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition de la documentation du résumé : position, vitesse et accélération, sans les forces."
+            "explanation": "La cinématique décrit le mouvement (position, vitesse, accélération) sans chercher ses causes : l'étude des forces relève de la dynamique."
           }
         }
       ],
@@ -173,7 +173,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "Un chronomètre"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §1.1 du résumé : tout mouvement est relatif à un référentiel."
+          "explanation": "Un mouvement n'existe que par rapport à un objet de référence : c'est le référentiel. Sans lui, dire qu'un objet bouge n'a pas de sens."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p01_q2",
@@ -186,7 +186,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "Décrire les forces appliquées"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le rôle donné au §1.2 du résumé ; les dates relèvent du repère de temps."
+          "explanation": "Les coordonnées (x, y, z) lues dans le repère d'espace donnent la position du point ; les dates, elles, sont données par le repère de temps."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p01_q3",
@@ -199,7 +199,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "L'instant où le mobile s'arrête"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé précise que l'instant-origine est choisi arbitrairement."
+          "explanation": "L'instant-origine t = 0 s n'est pas imposé : on le choisit librement, souvent au début de l'observation."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p01_q4",
@@ -212,7 +212,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "L'ensemble des positions successives occupées par le point"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la définition du §1.4 du résumé."
+          "explanation": "La trajectoire est la courbe formée par toutes les positions successives du point au cours du mouvement."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p01_q5",
@@ -225,7 +225,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "Un repère lié au mobile dans tous les cas"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé le précise au §1.2 : le repère, généralement utilisé, est orthonormé."
+          "explanation": "On choisit un repère orthonormé (axes perpendiculaires, vecteurs unitaires de même norme) : les calculs de distances et de vitesses y sont simples."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p01_q6",
@@ -238,7 +238,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "Uniquement pour les solides étendus"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition de la documentation du résumé : position, vitesse et accélération, sans les forces."
+          "explanation": "La cinématique décrit le mouvement (position, vitesse, accélération) sans chercher ses causes : l'étude des forces relève de la dynamique."
         }
       ]
     },
@@ -267,14 +267,14 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'activité d'application 1",
+        "title": "Exemple : vitesse d'un mobile dans un plan",
         "statement": "Dans un repère orthonormé (O, i, j), un mobile a pour équations horaires x(t) = t et y(t) = −t²/2 + 2. Détermine les coordonnées de son vecteur-vitesse et la valeur de la vitesse.",
         "methodSteps": [
           "vx = dx/dt = 1 m/s.",
           "vy = dy/dt = −t.",
           "v = √(vx² + vy²) = √(1 + t²)."
         ],
-        "conclusion": "Ce sont les résultats de la résolution de l'activité 1 du résumé."
+        "conclusion": "Le vecteur-vitesse a pour coordonnées vx = 1 m/s et vy = −t ; la valeur de la vitesse est v = √(1 + t²) (en m/s)."
       },
       "structuredSteps": [
         {
@@ -295,7 +295,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "L'accélération du point M"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §2.1 du résumé."
+            "explanation": "Le vecteur-position OM relie l'origine O du repère au point M : il donne la position de M à chaque instant t."
           }
         },
         {
@@ -316,7 +316,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "$\\vec{OM} = y\\vec{j}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Une seule coordonnée suffit sur une droite : OM = x i (§2.2 du résumé)."
+            "explanation": "Sur une droite, une seule coordonnée suffit pour repérer le point : OM = x i."
           }
         },
         {
@@ -337,7 +337,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "La somme des coordonnées"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la définition du §3.1 du résumé : v = dOM/dt."
+            "explanation": "Par définition, v = dOM/dt : le vecteur-vitesse est la dérivée du vecteur-position par rapport au temps."
           }
         },
         {
@@ -346,7 +346,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           "stepTitle": "Calculer les coordonnées de la vitesse",
           "stepTheme": "Calculer les coordonnées de la vitesse",
           "stepBadge": "Calculer les coordonnées de la vitesse",
-          "paragraphText": "Dans l'exercice 2, le mobile a pour coordonnées x = 2t et y = −t² (en mètres).\nOn dérive : vx = 2 m/s et vy = −2t ; à t = 0,5 s, vy = −1 m/s et v = √(2² + 1²) ≈ 2,24 m/s.",
+          "paragraphText": "Exemple : un mobile a pour coordonnées x = 2t et y = −t² (en mètres, t en secondes).\nOn dérive : vx = 2 m/s et vy = −2t ; à t = 0,5 s, vy = −1 m/s et v = √(2² + 1²) ≈ 2,24 m/s.",
           "exercise": {
             "id": "terminale_c_physique_l01_cinematique_p02_q4",
             "type": "mcq",
@@ -358,7 +358,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "2,24 m/s"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "vx = 2 et vy = −2t = −1 à t = 0,5 s : v = √(4 + 1) ≈ 2,24 m/s (solution de l'exercice 2)."
+            "explanation": "vx = 2 m/s et vy = −2t = −1 m/s à t = 0,5 s : v = √(4 + 1) = √5 ≈ 2,24 m/s."
           }
         },
         {
@@ -367,7 +367,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           "stepTitle": "L'équation cartésienne de la trajectoire",
           "stepTheme": "L'équation cartésienne de la trajectoire",
           "stepBadge": "L'équation cartésienne de la trajectoire",
-          "paragraphText": "Remarque du résumé : l'équation cartésienne de la trajectoire est la relation qui lie les coordonnées cartésiennes x, y et z.\nOn l'obtient en éliminant le temps t entre les équations horaires.",
+          "paragraphText": "Remarque : l'équation cartésienne de la trajectoire est la relation qui lie les coordonnées cartésiennes x, y et z.\nOn l'obtient en éliminant le temps t entre les équations horaires.",
           "exercise": {
             "id": "terminale_c_physique_l01_cinematique_p02_q5",
             "type": "mcq",
@@ -379,7 +379,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "La masse et la vitesse"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la remarque du §2.2 : les équations horaires donnent la position en fonction de t, l'équation cartésienne élimine t."
+            "explanation": "Les équations horaires donnent x, y, z en fonction de t ; en éliminant t, on obtient la relation entre x, y et z : l'équation cartésienne de la trajectoire."
           }
         },
         {
@@ -416,7 +416,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "L'accélération du point M"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §2.1 du résumé."
+          "explanation": "Le vecteur-position OM relie l'origine O du repère au point M : il donne la position de M à chaque instant t."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p02_q2",
@@ -429,7 +429,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "$\\vec{OM} = y\\vec{j}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Une seule coordonnée suffit sur une droite : OM = x i (§2.2 du résumé)."
+          "explanation": "Sur une droite, une seule coordonnée suffit pour repérer le point : OM = x i."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p02_q3",
@@ -442,7 +442,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "La somme des coordonnées"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la définition du §3.1 du résumé : v = dOM/dt."
+          "explanation": "Par définition, v = dOM/dt : le vecteur-vitesse est la dérivée du vecteur-position par rapport au temps."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p02_q4",
@@ -455,7 +455,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "2,24 m/s"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "vx = 2 et vy = −2t = −1 à t = 0,5 s : v = √(4 + 1) ≈ 2,24 m/s (solution de l'exercice 2)."
+          "explanation": "vx = 2 m/s et vy = −2t = −1 m/s à t = 0,5 s : v = √(4 + 1) = √5 ≈ 2,24 m/s."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p02_q5",
@@ -468,7 +468,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "La masse et la vitesse"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la remarque du §2.2 : les équations horaires donnent la position en fonction de t, l'équation cartésienne élimine t."
+          "explanation": "Les équations horaires donnent x, y, z en fonction de t ; en éliminant t, on obtient la relation entre x, y et z : l'équation cartésienne de la trajectoire."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p02_q6",
@@ -510,14 +510,14 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'exercice 3 : accélération et nature du mouvement",
+        "title": "Exemple : accélération et nature du mouvement",
         "statement": "Un point M a pour coordonnées x = 2t et y = −t². Détermine les coordonnées de son accélération, sa valeur à t = 1 s, et si le mouvement est accéléré ou retardé.",
         "methodSteps": [
           "vx = 2 et vy = −2t, donc ax = 0 et ay = −2 m/s².",
           "La valeur de l'accélération est constante : a = 2 m/s².",
           "Le produit scalaire a·v = (−2t) × (−2) = 4t > 0 pour t > 0 : le mouvement est accéléré."
         ],
-        "conclusion": "Ce sont les résultats de la solution de l'exercice 3 du résumé."
+        "conclusion": "L'accélération a pour coordonnées ax = 0 et ay = −2 m/s² ; sa valeur est a = 2 m/s² à t = 1 s (et à tout instant) ; comme a·v = 4t > 0, le mouvement est accéléré."
       },
       "structuredSteps": [
         {
@@ -538,7 +538,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "La dérivée seconde de la vitesse"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "a = dv/dt = d²OM/dt² : définition du §4.1 du résumé."
+            "explanation": "Par définition, a = dv/dt : c'est la dérivée du vecteur-vitesse, donc aussi la dérivée seconde du vecteur-position (d²OM/dt²)."
           }
         },
         {
@@ -559,7 +559,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "Le radian par seconde"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé le précise : la valeur de l'accélération s'exprime en m·s⁻²."
+            "explanation": "L'accélération est une variation de vitesse (m/s) par seconde : elle s'exprime en m/s², c'est-à-dire en m·s⁻²."
           }
         },
         {
@@ -580,7 +580,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "Normal à τ et orienté vers la concavité de la trajectoire"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la définition du résumé : n pointe vers le centre de courbure, du côté de la concavité."
+            "explanation": "Par définition, n est perpendiculaire à τ et pointe vers l'intérieur de la courbe, du côté de la concavité (vers le centre de courbure)."
           }
         },
         {
@@ -610,7 +610,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           "stepTitle": "L'accélération normale an = v²/ρ",
           "stepTheme": "L'accélération normale an = v²/ρ",
           "stepBadge": "L'accélération normale an = v²/ρ",
-          "paragraphText": "L'accélération normale est la composante de a selon n : an = v²/ρ, où ρ est le rayon de courbure de la trajectoire.\nRemarque du résumé : si la trajectoire est circulaire, ρ = R, le rayon du cercle.",
+          "paragraphText": "L'accélération normale est la composante de a selon n : an = v²/ρ, où ρ est le rayon de courbure de la trajectoire.\nRemarque : si la trajectoire est circulaire, ρ = R, le rayon du cercle.",
           "exercise": {
             "id": "terminale_c_physique_l01_cinematique_p03_q5",
             "type": "mcq",
@@ -622,7 +622,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "an = 0"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "On remplace le rayon de courbure ρ par R dans an = v²/ρ (remarque du résumé)."
+            "explanation": "Sur un cercle, le rayon de courbure ρ est égal au rayon R : an = v²/ρ devient an = v²/R."
           }
         },
         {
@@ -659,7 +659,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "La dérivée seconde de la vitesse"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "a = dv/dt = d²OM/dt² : définition du §4.1 du résumé."
+          "explanation": "Par définition, a = dv/dt : c'est la dérivée du vecteur-vitesse, donc aussi la dérivée seconde du vecteur-position (d²OM/dt²)."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p03_q2",
@@ -672,7 +672,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "Le radian par seconde"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé le précise : la valeur de l'accélération s'exprime en m·s⁻²."
+          "explanation": "L'accélération est une variation de vitesse (m/s) par seconde : elle s'exprime en m/s², c'est-à-dire en m·s⁻²."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p03_q3",
@@ -685,7 +685,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "Normal à τ et orienté vers la concavité de la trajectoire"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la définition du résumé : n pointe vers le centre de courbure, du côté de la concavité."
+          "explanation": "Par définition, n est perpendiculaire à τ et pointe vers l'intérieur de la courbe, du côté de la concavité (vers le centre de courbure)."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p03_q4",
@@ -711,7 +711,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "an = 0"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "On remplace le rayon de courbure ρ par R dans an = v²/ρ (remarque du résumé)."
+          "explanation": "Sur un cercle, le rayon de courbure ρ est égal au rayon R : an = v²/ρ devient an = v²/R."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p03_q6",
@@ -753,14 +753,14 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Identifier les mouvements (activités 3 et 4)",
+        "title": "Exemple : identifier MRU et MRUV",
         "statement": "Parmi les équations horaires suivantes (en mètres), lesquelles correspondent à un MRU et lesquelles à un MRUV : x = −2t ; x = 2t² − t + 1 ; x = t − 1 ; x = −t²/2 − 3 ?",
         "methodSteps": [
           "MRU (x affine en t) : x = −2t (v₀ = −2 m/s, x₀ = 0) et x = t − 1 (v₀ = 1 m/s, x₀ = −1 m).",
           "MRUV (x quadratique en t) : x = 2t² − t + 1 (ax = 4 m/s², v0x = −1 m/s, x₀ = 1 m).",
           "x = −t²/2 − 3 : ax = −1 m/s², v0x = 0, x₀ = −3 m (MRUV)."
         ],
-        "conclusion": "Ce sont les identifications et les valeurs des activités d'application 3 et 4 du résumé."
+        "conclusion": "MRU : x = −2t et x = t − 1. MRUV : x = 2t² − t + 1 (ax = 4 m/s²) et x = −t²/2 − 3 (ax = −1 m/s²)."
       },
       "structuredSteps": [
         {
@@ -781,7 +781,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "Une trajectoire circulaire"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §5.1.1 du résumé : v constant implique a = 0."
+            "explanation": "Si le vecteur-vitesse est constant, sa dérivée est nulle : a = 0 m/s² et la trajectoire est une droite."
           }
         },
         {
@@ -802,7 +802,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "v₀ = 1 m/s et x₀ = 0"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "En identifiant à x = v₀t + x₀ : v₀ = 1 m/s et x₀ = −1 m (activité 3 du résumé)."
+            "explanation": "En identifiant x = t − 1 à x = v₀t + x₀ : le coefficient de t donne v₀ = 1 m/s et le terme constant donne x₀ = −1 m."
           }
         },
         {
@@ -823,7 +823,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "Une position affine en t"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la définition du §5.2.1 du résumé."
+            "explanation": "Dans un MRUV, la trajectoire est une droite et le vecteur-accélération reste constant ; c'est la vitesse qui varie."
           }
         },
         {
@@ -865,7 +865,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "v = ax·x"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la relation du §5.2.2, obtenue en combinant les équations (1) et (2) du résumé."
+            "explanation": "On élimine t entre vx = ax·t + v0x et x = ½ax·t² + v0x·t + x₀ : on obtient v₁² − v₀² = 2·ax·(x₁ − x₀), soit Δv² = 2·ax·Δx."
           }
         },
         {
@@ -874,7 +874,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           "stepTitle": "Accéléré ou retardé : le signe de ax·vx",
           "stepTheme": "Accéléré ou retardé : le signe de ax·vx",
           "stepBadge": "Accéléré ou retardé : le signe de ax·vx",
-          "paragraphText": "Remarque du résumé : si a·v = ax·vx > 0, le mouvement est accéléré ; si ax·vx < 0, il est retardé.\nCe n'est donc pas le seul signe de l'accélération qui décide, mais le produit avec la vitesse.",
+          "paragraphText": "Règle : si a·v = ax·vx > 0, le mouvement est accéléré ; si ax·vx < 0, il est retardé.\nCe n'est donc pas le seul signe de l'accélération qui décide, mais le produit avec la vitesse.",
           "exercise": {
             "id": "terminale_c_physique_l01_cinematique_p04_q6",
             "type": "mcq",
@@ -886,7 +886,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "Au repos"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le produit ax·vx est positif : la valeur de la vitesse augmente, le mouvement est accéléré (remarque du résumé)."
+            "explanation": "ax·vx = (−2) × (−3) = 6 > 0 : accélération et vitesse ont le même sens, la valeur de la vitesse augmente, le mouvement est accéléré."
           }
         }
       ],
@@ -902,7 +902,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "Une trajectoire circulaire"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §5.1.1 du résumé : v constant implique a = 0."
+          "explanation": "Si le vecteur-vitesse est constant, sa dérivée est nulle : a = 0 m/s² et la trajectoire est une droite."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p04_q2",
@@ -915,7 +915,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "v₀ = 1 m/s et x₀ = 0"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "En identifiant à x = v₀t + x₀ : v₀ = 1 m/s et x₀ = −1 m (activité 3 du résumé)."
+          "explanation": "En identifiant x = t − 1 à x = v₀t + x₀ : le coefficient de t donne v₀ = 1 m/s et le terme constant donne x₀ = −1 m."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p04_q3",
@@ -928,7 +928,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "Une position affine en t"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la définition du §5.2.1 du résumé."
+          "explanation": "Dans un MRUV, la trajectoire est une droite et le vecteur-accélération reste constant ; c'est la vitesse qui varie."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p04_q4",
@@ -954,7 +954,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "v = ax·x"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la relation du §5.2.2, obtenue en combinant les équations (1) et (2) du résumé."
+          "explanation": "On élimine t entre vx = ax·t + v0x et x = ½ax·t² + v0x·t + x₀ : on obtient v₁² − v₀² = 2·ax·(x₁ − x₀), soit Δv² = 2·ax·Δx."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p04_q6",
@@ -967,7 +967,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "Au repos"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le produit ax·vx est positif : la valeur de la vitesse augmente, le mouvement est accéléré (remarque du résumé)."
+          "explanation": "ax·vx = (−2) × (−3) = 6 > 0 : accélération et vitesse ont le même sens, la valeur de la vitesse augmente, le mouvement est accéléré."
         }
       ]
     },
@@ -996,14 +996,14 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'activité d'application 2 : R = 20 cm et ω = 250 rad/s",
+        "title": "Exemple : MCU avec R = 20 cm et ω = 250 rad/s",
         "statement": "Un mobile en mouvement circulaire uniforme décrit un cercle de rayon R = 20 cm à la vitesse angulaire ω = 250 rad/s. Détermine sa vitesse linéaire et son accélération.",
         "methodSteps": [
           "v = Rω = 50 m/s (avec R = 0,2 m et ω = 250 rad/s).",
           "a = v²/R, appliquée avec v = 50 m/s et R = 0,2 m.",
           "On obtient a = 12 500 m/s²."
         ],
-        "conclusion": "Ce sont les valeurs calculées dans la résolution de l'activité 2 du résumé."
+        "conclusion": "La vitesse linéaire vaut v = 50 m/s et l'accélération (centripète) vaut a = 12 500 m/s²."
       },
       "structuredSteps": [
         {
@@ -1012,7 +1012,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           "stepTitle": "Définition du mouvement circulaire et uniforme",
           "stepTheme": "Définition du mouvement circulaire et uniforme",
           "stepBadge": "Définition du mouvement circulaire et uniforme",
-          "paragraphText": "• Mouvement circulaire et uniforme : trajectoire circulaire et valeur du vecteur-vitesse constante.\nC'est la définition reprise à la question 1.1 de l'exercice 5 du résumé.",
+          "paragraphText": "• Mouvement circulaire et uniforme : trajectoire circulaire et valeur du vecteur-vitesse constante.\nLe vecteur-vitesse change de direction à chaque instant, mais sa valeur ne change pas.",
           "exercise": {
             "id": "terminale_c_physique_l01_cinematique_p05_q1",
             "type": "mcq",
@@ -1024,7 +1024,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "La vitesse angulaire varie"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Attention : le vecteur-vitesse change de direction, seule sa valeur est constante (§5.3.1)."
+            "explanation": "Attention : le vecteur-vitesse change de direction, seule sa valeur est constante ; la trajectoire est un cercle."
           }
         },
         {
@@ -1045,7 +1045,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "s = R + θ"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la relation établie au §5.3.2 : l'arc parcouru vaut le rayon multiplié par l'angle."
+            "explanation": "L'arc parcouru sur le cercle vaut le rayon multiplié par l'angle (en radians) : s = Rθ."
           }
         },
         {
@@ -1054,7 +1054,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           "stepTitle": "L'accélération est centripète",
           "stepTheme": "L'accélération est centripète",
           "stepBadge": "L'accélération est centripète",
-          "paragraphText": "Dans le MCU, l'accélération est purement normale : a = an n = Rω² n.\nLe résumé précise qu'elle est normale et centripète, c'est-à-dire dirigée vers le centre du cercle.",
+          "paragraphText": "Dans le MCU, l'accélération est purement normale : a = an n = Rω² n.\nElle est normale et centripète, c'est-à-dire dirigée vers le centre du cercle.",
           "exercise": {
             "id": "terminale_c_physique_l01_cinematique_p05_q3",
             "type": "mcq",
@@ -1066,20 +1066,20 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "Constant en direction"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "aτ = 0 car v est constante en valeur ; il reste a = Rω² n, dirigée vers le centre (§5.3.3)."
+            "explanation": "aτ = 0 car v est constante en valeur ; il reste a = Rω² n, dirigée vers le centre du cercle."
           }
         },
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "Le looping de l'avion (exercice 4)",
-          "stepTheme": "Le looping de l'avion (exercice 4)",
-          "stepBadge": "Le looping de l'avion (exercice 4)",
-          "paragraphText": "L'avion de voltige décrit un cercle à vitesse constante v = 1800 km/h, soit 500 m/s, avec une accélération a = 10 g = 100 m/s².\nLa solution calcule le rayon R = v²/an = 2500 m, puis ω = v/R = 0,2 rad/s.",
+          "stepTitle": "Le looping de l'avion",
+          "stepTheme": "Le looping de l'avion",
+          "stepBadge": "Le looping de l'avion",
+          "paragraphText": "Exemple : un avion de voltige décrit un cercle à vitesse constante v = 1800 km/h, soit 500 m/s, avec une accélération a = 10 g = 100 m/s².\nLe rayon vaut R = v²/an = 500²/100 = 2500 m, puis ω = v/R = 0,2 rad/s.",
           "exercise": {
             "id": "terminale_c_physique_l01_cinematique_p05_q4",
             "type": "mcq",
-            "prompt": "Le rayon de la trajectoire circulaire de l'avion de l'exercice 4 vaut :",
+            "prompt": "Un avion de voltige décrit un cercle à la vitesse constante v = 500 m/s (1800 km/h), avec une accélération a = 100 m/s². Le rayon de sa trajectoire vaut :",
             "options": [
               "250 m",
               "25 m",
@@ -1087,20 +1087,20 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "2500 m"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "R = v²/an avec v = 500 m/s et an = 100 m/s² : R = 2500 m (solution de l'exercice 4)."
+            "explanation": "Le mouvement est uniforme, donc a = an = v²/R, d'où R = v²/an = 500²/100 = 250 000/100 = 2500 m."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Lire ω et θ₀ dans θ(t) (exercice 5)",
-          "stepTheme": "Lire ω et θ₀ dans θ(t) (exercice 5)",
-          "stepBadge": "Lire ω et θ₀ dans θ(t) (exercice 5)",
-          "paragraphText": "Dans l'exercice 5, l'abscisse angulaire est θ = 2t + π/2 (avec a = 2,56 m/s²).\nPar identification avec θ = ωt + θ₀ : ω = 2 rad/s et θ₀ = π/2 rad ; le rayon vaut R = a/ω² = 0,64 m et v = Rω = 1,28 m/s.",
+          "stepTitle": "Lire ω et θ₀ dans θ(t)",
+          "stepTheme": "Lire ω et θ₀ dans θ(t)",
+          "stepBadge": "Lire ω et θ₀ dans θ(t)",
+          "paragraphText": "Exemple : un mobile en mouvement circulaire uniforme a pour abscisse angulaire θ = 2t + π/2 (θ en rad, t en s) et une accélération a = 2,56 m/s².\nPar identification avec θ = ωt + θ₀ : ω = 2 rad/s et θ₀ = π/2 rad ; le rayon vaut R = a/ω² = 0,64 m et v = Rω = 1,28 m/s.",
           "exercise": {
             "id": "terminale_c_physique_l01_cinematique_p05_q5",
             "type": "mcq",
-            "prompt": "Pour le mobile de l'exercice 5 (θ = 2t + π/2), la vitesse angulaire et le rayon valent :",
+            "prompt": "Un mobile en mouvement circulaire uniforme a pour abscisse angulaire θ = 2t + π/2 (θ en rad, t en s) et une accélération a = 2,56 m/s². Sa vitesse angulaire et le rayon de sa trajectoire valent :",
             "options": [
               "ω = 2 rad/s et R = 0,64 m",
               "ω = 0,5 rad/s et R = 2,56 m",
@@ -1108,20 +1108,20 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "ω = π/2 rad/s et R = 0,64 m"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "ω est le coefficient de t, et R = a/ω² = 2,56/4 = 0,64 m (solution de l'exercice 5)."
+            "explanation": "ω est le coefficient de t : ω = 2 rad/s. Dans le MCU, a = Rω², donc R = a/ω² = 2,56/4 = 0,64 m."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "methode",
-          "stepTitle": "La date d'un tour complet (exercice 5)",
-          "stepTheme": "La date d'un tour complet (exercice 5)",
-          "stepBadge": "La date d'un tour complet (exercice 5)",
-          "paragraphText": "Un tour complet correspond à θ = 2π rad.\nAvec θ = 2t + π/2, la solution résout l'équation et trouve la première date de tour complet : t = 2,36 s.",
+          "stepTitle": "La date d'un tour complet",
+          "stepTheme": "La date d'un tour complet",
+          "stepBadge": "La date d'un tour complet",
+          "paragraphText": "Un tour complet correspond à θ = 2π rad.\nExemple : avec θ = 2t + π/2, on résout 2t + π/2 = 2π, soit 2t = 3π/2 : le premier tour complet est achevé à t = 3π/4 ≈ 2,36 s.",
           "exercise": {
             "id": "terminale_c_physique_l01_cinematique_p05_q6",
             "type": "mcq",
-            "prompt": "Le mobile de l'exercice 5 décrit son premier cercle complet à la date :",
+            "prompt": "Un mobile en mouvement circulaire a pour abscisse angulaire θ = 2t + π/2 (θ en rad, t en s). Il achève son premier tour complet (θ = 2π) à la date :",
             "options": [
               "t = 3,14 s",
               "t = 2,36 s",
@@ -1129,7 +1129,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "t = 6,28 s"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "On résout 2t + π/2 = 2π : t = 2,36 s d'après la solution de l'exercice 5."
+            "explanation": "On résout 2t + π/2 = 2π : 2t = 2π − π/2 = 3π/2, donc t = 3π/4 ≈ 2,36 s."
           }
         }
       ],
@@ -1145,7 +1145,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "La vitesse angulaire varie"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Attention : le vecteur-vitesse change de direction, seule sa valeur est constante (§5.3.1)."
+          "explanation": "Attention : le vecteur-vitesse change de direction, seule sa valeur est constante ; la trajectoire est un cercle."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p05_q2",
@@ -1158,7 +1158,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "s = R + θ"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la relation établie au §5.3.2 : l'arc parcouru vaut le rayon multiplié par l'angle."
+          "explanation": "L'arc parcouru sur le cercle vaut le rayon multiplié par l'angle (en radians) : s = Rθ."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p05_q3",
@@ -1171,12 +1171,12 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "Constant en direction"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "aτ = 0 car v est constante en valeur ; il reste a = Rω² n, dirigée vers le centre (§5.3.3)."
+          "explanation": "aτ = 0 car v est constante en valeur ; il reste a = Rω² n, dirigée vers le centre du cercle."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p05_q4",
           "type": "mcq",
-          "prompt": "Le rayon de la trajectoire circulaire de l'avion de l'exercice 4 vaut :",
+          "prompt": "Un avion de voltige décrit un cercle à la vitesse constante v = 500 m/s (1800 km/h), avec une accélération a = 100 m/s². Le rayon de sa trajectoire vaut :",
           "options": [
             "250 m",
             "25 m",
@@ -1184,12 +1184,12 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "2500 m"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "R = v²/an avec v = 500 m/s et an = 100 m/s² : R = 2500 m (solution de l'exercice 4)."
+          "explanation": "Le mouvement est uniforme, donc a = an = v²/R, d'où R = v²/an = 500²/100 = 250 000/100 = 2500 m."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p05_q5",
           "type": "mcq",
-          "prompt": "Pour le mobile de l'exercice 5 (θ = 2t + π/2), la vitesse angulaire et le rayon valent :",
+          "prompt": "Un mobile en mouvement circulaire uniforme a pour abscisse angulaire θ = 2t + π/2 (θ en rad, t en s) et une accélération a = 2,56 m/s². Sa vitesse angulaire et le rayon de sa trajectoire valent :",
           "options": [
             "ω = 2 rad/s et R = 0,64 m",
             "ω = 0,5 rad/s et R = 2,56 m",
@@ -1197,12 +1197,12 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "ω = π/2 rad/s et R = 0,64 m"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "ω est le coefficient de t, et R = a/ω² = 2,56/4 = 0,64 m (solution de l'exercice 5)."
+          "explanation": "ω est le coefficient de t : ω = 2 rad/s. Dans le MCU, a = Rω², donc R = a/ω² = 2,56/4 = 0,64 m."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p05_q6",
           "type": "mcq",
-          "prompt": "Le mobile de l'exercice 5 décrit son premier cercle complet à la date :",
+          "prompt": "Un mobile en mouvement circulaire a pour abscisse angulaire θ = 2t + π/2 (θ en rad, t en s). Il achève son premier tour complet (θ = 2π) à la date :",
           "options": [
             "t = 3,14 s",
             "t = 2,36 s",
@@ -1210,14 +1210,14 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "t = 6,28 s"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "On résout 2t + π/2 = 2π : t = 2,36 s d'après la solution de l'exercice 5."
+          "explanation": "On résout 2t + π/2 = 2π : 2t = 2π − π/2 = 3π/2, donc t = 3π/4 ≈ 2,36 s."
         }
       ]
     },
     {
       "id": "terminale_c_physique_l01_cinematique_p06",
       "order": 6,
-      "title": "Application : la poursuite sur l'autoroute (situation d'évaluation)",
+      "title": "Application : la poursuite sur l'autoroute",
       "summary": "Une automobile en MRUV rattrape un minibus en MRU : équations horaires, date et lieu du dépassement.",
       "conceptExplanation": "Une automobile A, à l'arrêt au niveau d'une borne O, démarre avec une accélération constante aA = 6 m/s² au moment où un minibus B la dépasse à la vitesse constante vB = 25 m/s.\nL'automobile décrit un mouvement rectiligne et uniformément varié (accéléré) : vA(t) = 6t et xA(t) = 3t².\nLe minibus décrit un mouvement rectiligne et uniforme : xB(t) = 25t.\nL'automobile rattrape le minibus quand xA = xB, à la date tR = 8,33 s, après 208,25 m parcourus ; sa vitesse vaut alors environ 50 m/s, soit 180 km/h, supérieure à la limite de 120 km/h : l'automobiliste est en faute.",
       "keyRule": "Rattrapage : égaliser les deux équations horaires xA(t) = xB(t) et ne garder que la solution physiquement acceptable.",
@@ -1236,7 +1236,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           "(b) Vecteur-accélération constant : mouvement rectiligne uniformément varié.",
           "(c) Accélération centripète : mouvement circulaire uniforme."
         ],
-        "conclusion": "Ce sont les correspondances de la résolution de l'activité d'application 5 du résumé."
+        "conclusion": "(a) → mouvement rectiligne uniforme ; (b) → mouvement rectiligne uniformément varié ; (c) → mouvement circulaire uniforme."
       },
       "structuredSteps": [
         {
@@ -1245,11 +1245,11 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           "stepTitle": "La nature des deux mouvements",
           "stepTheme": "La nature des deux mouvements",
           "stepBadge": "La nature des deux mouvements",
-          "paragraphText": "La résolution justifie : A a une trajectoire droite et une accélération constante, c'est un MRUV (accéléré car il part de l'arrêt).\nB a une trajectoire droite et une vitesse constante : c'est un MRU.",
+          "paragraphText": "A a une trajectoire droite et une accélération constante (6 m/s²) : c'est un MRUV, accéléré car il part de l'arrêt.\nB a une trajectoire droite et une vitesse constante : c'est un MRU.",
           "exercise": {
             "id": "terminale_c_physique_l01_cinematique_p06_q1",
             "type": "mcq",
-            "prompt": "Dans la situation d'évaluation, l'automobile A et le minibus B décrivent respectivement :",
+            "prompt": "Une automobile A part de l'arrêt avec une accélération constante de 6 m/s² sur une route droite, au moment où un minibus B la dépasse à la vitesse constante de 25 m/s. A et B décrivent respectivement :",
             "options": [
               "Un MRUV et un MRU",
               "Un MRU et un MRUV",
@@ -1362,7 +1362,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "Le minibus roulait trop lentement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la conclusion de la résolution : dépassement de la vitesse maximale autorisée sur autoroute."
+            "explanation": "Au dépassement, vA = 6 × 8,33 ≈ 50 m/s, soit 50 × 3,6 = 180 km/h : c'est plus que la limite de 120 km/h sur autoroute."
           }
         }
       ],
@@ -1370,7 +1370,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l01_cinematique_p06_q1",
           "type": "mcq",
-          "prompt": "Dans la situation d'évaluation, l'automobile A et le minibus B décrivent respectivement :",
+          "prompt": "Une automobile A part de l'arrêt avec une accélération constante de 6 m/s² sur une route droite, au moment où un minibus B la dépasse à la vitesse constante de 25 m/s. A et B décrivent respectivement :",
           "options": [
             "Un MRUV et un MRU",
             "Un MRU et un MRUV",
@@ -1443,7 +1443,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "Le minibus roulait trop lentement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la conclusion de la résolution : dépassement de la vitesse maximale autorisée sur autoroute."
+          "explanation": "Au dépassement, vA = 6 × 8,33 ≈ 50 m/s, soit 50 × 3,6 = 180 km/h : c'est plus que la limite de 120 km/h sur autoroute."
         }
       ]
     }

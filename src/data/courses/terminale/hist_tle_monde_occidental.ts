@@ -1508,7 +1508,7 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
             "options": [
               "Que la France n'est pas une démocratie",
               "Que la liberté de manifester est interdite en Occident",
-              "Que l'exercice de la liberté peut dériver, même dans une vieille démocratie",
+              "Que la liberté peut dériver en violences, même dans une vieille démocratie",
               "Que l'Afrique n'a pas de démocratie"
             ],
             "correctAnswerIndex": 2,
@@ -1584,7 +1584,7 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "options": [
             "Que la France n'est pas une démocratie",
             "Que la liberté de manifester est interdite en Occident",
-            "Que l'exercice de la liberté peut dériver, même dans une vieille démocratie",
+            "Que la liberté peut dériver en violences, même dans une vieille démocratie",
             "Que l'Afrique n'a pas de démocratie"
           ],
           "correctAnswerIndex": 2,

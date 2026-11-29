@@ -88,7 +88,7 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "L'axe des ordonnées comme axe de symétrie",
           "stepTheme": "L'axe des ordonnées comme axe de symétrie",
           "stepBadge": "L'axe des ordonnées comme axe de symétrie",
-          "paragraphText": "• Propriété : une fonction est paire si et seulement si l'axe des ordonnées $(OJ)$ est un axe de symétrie de sa courbe représentative.\nDans l'exercice de fixation de la leçon, c'est la figure $3$ qui représente une fonction paire.",
+          "paragraphText": "• Propriété : une fonction est paire si et seulement si l'axe des ordonnées $(OJ)$ est un axe de symétrie de sa courbe représentative.\nPar exemple, la parabole de $x \\mapsto x^2$, symétrique par rapport à $(OJ)$, représente une fonction paire.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p01_q3",
             "type": "mcq",
@@ -109,7 +109,7 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "La méthode d'étude de la parité",
           "stepTheme": "La méthode d'étude de la parité",
           "stepBadge": "La méthode d'étude de la parité",
-          "paragraphText": "• Méthode de la leçon : déterminer d'abord l'ensemble de définition $D_f$, vérifier que $-x \\in D_f$ pour tout $x \\in D_f$, puis calculer $f(-x)$ et le comparer à $f(x)$ et à $-f(x)$.\nC'est cet ordre qui structure tous les exemples du résumé.",
+          "paragraphText": "• Méthode de la leçon : déterminer d'abord l'ensemble de définition $D_f$, vérifier que $-x \\in D_f$ pour tout $x \\in D_f$, puis calculer $f(-x)$ et le comparer à $f(x)$ et à $-f(x)$.\nC'est cet ordre qui structure toutes les études de parité.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p01_q4",
             "type": "mcq",
@@ -151,7 +151,7 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Compléter un tableau pour une fonction paire",
           "stepTheme": "Compléter un tableau pour une fonction paire",
           "stepBadge": "Compléter un tableau pour une fonction paire",
-          "paragraphText": "• Exercice de fixation : on donne un tableau où $f(-3) = 7$, $f(-1) = 2$, $f(0) = -3$ et $f(2) = -4{,}5$.\nSi $f$ est paire, les images des opposés sont égales : $f(3) = f(-3)$, $f(1) = f(-1)$ et $f(-2) = f(2)$.",
+          "paragraphText": "• Exemple : une fonction $f$ vérifie $f(-3) = 7$, $f(-1) = 2$, $f(0) = -3$ et $f(2) = -4{,}5$.\nSi $f$ est paire, les images des opposés sont égales : $f(3) = f(-3)$, $f(1) = f(-1)$ et $f(-2) = f(2)$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p01_q6",
             "type": "mcq",
@@ -321,7 +321,7 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "L'origine comme centre de symétrie",
           "stepTheme": "L'origine comme centre de symétrie",
           "stepBadge": "L'origine comme centre de symétrie",
-          "paragraphText": "• Propriété : une fonction est impaire si et seulement si l'origine $O$ du repère est un centre de symétrie de sa courbe représentative.\nDans l'exercice de fixation de la leçon, les figures $2$ et $4$ représentent des fonctions impaires.",
+          "paragraphText": "• Propriété : une fonction est impaire si et seulement si l'origine $O$ du repère est un centre de symétrie de sa courbe représentative.\nPar exemple, la courbe de $x \\mapsto x^3$, symétrique par rapport à $O$, représente une fonction impaire.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p02_q3",
             "type": "mcq",
@@ -363,7 +363,7 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Une fonction ni paire ni impaire",
           "stepTheme": "Une fonction ni paire ni impaire",
           "stepBadge": "Une fonction ni paire ni impaire",
-          "paragraphText": "• Exercice de fixation : pour $f(x) = 3x^2 - 2x$, on calcule $f(1) = 1$ et $f(-1) = 5$.\nComme $f(-1) \\neq f(1)$ et $f(-1) \\neq -f(1)$, la fonction n'est ni paire ni impaire.",
+          "paragraphText": "• Exemple : pour $f(x) = 3x^2 - 2x$, on calcule $f(1) = 1$ et $f(-1) = 5$.\nComme $f(-1) \\neq f(1)$ et $f(-1) \\neq -f(1)$, la fonction n'est ni paire ni impaire.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p02_q5",
             "type": "mcq",
@@ -384,7 +384,7 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Compléter un tableau pour une fonction impaire",
           "stepTheme": "Compléter un tableau pour une fonction impaire",
           "stepBadge": "Compléter un tableau pour une fonction impaire",
-          "paragraphText": "• Exercice de fixation : avec le même tableau que pour la parité, si $f$ est impaire, les images des opposés sont opposées.\nPar exemple, $f(-3) = 7$ donne $f(3) = -7$, et $f(-1) = 2$ donne $f(1) = -2$.",
+          "paragraphText": "• Exemple : une fonction $f$ vérifie $f(-3) = 7$ et $f(-1) = 2$. Si $f$ est impaire, les images des opposés sont opposées.\nAinsi, $f(-3) = 7$ donne $f(3) = -7$, et $f(-1) = 2$ donne $f(1) = -2$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p02_q6",
             "type": "mcq",
@@ -496,7 +496,7 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La droite d'équation $x = 2$ (exercice de fixation)",
+        "title": "La droite d'équation $x = 2$",
         "statement": "Soit la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = (x - 2)^2 + 1$. Justifie que la droite d'équation $x = 2$ est un axe de symétrie de sa courbe.",
         "methodSteps": [
           "L'ensemble de définition est $D_f = \\mathbb{R}$ : pour tout $h$, $2 - h \\in D_f$.",
@@ -533,7 +533,7 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "L'axe d'équation x égale 2",
           "stepTheme": "L'axe d'équation x égale 2",
           "stepBadge": "L'axe d'équation x égale 2",
-          "paragraphText": "• Exercice de fixation : pour $f(x) = (x - 2)^2 + 1$, la droite d'équation $x = 2$ est un axe de symétrie de la courbe.\nOn le vérifie en calculant $f(2 + h)$ et $f(2 - h)$, qui donnent tous deux $h^2 + 1$.",
+          "paragraphText": "• Exemple : pour $f(x) = (x - 2)^2 + 1$, la droite d'équation $x = 2$ est un axe de symétrie de la courbe.\nOn le vérifie en calculant $f(2 + h)$ et $f(2 - h)$, qui donnent tous deux $h^2 + 1$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p03_q2",
             "type": "mcq",
@@ -554,7 +554,7 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "La démarche de justification",
           "stepTheme": "La démarche de justification",
           "stepBadge": "La démarche de justification",
-          "paragraphText": "• Méthode de l'exercice : préciser l'ensemble de définition, vérifier que $a - h \\in D_f$, puis calculer séparément $f(a + h)$ et $f(a - h)$ avant de les comparer.\nLa conclusion ne vient qu'après l'égalité des deux calculs.",
+          "paragraphText": "• Méthode : préciser l'ensemble de définition, vérifier que $a - h \\in D_f$, puis calculer séparément $f(a + h)$ et $f(a - h)$ avant de les comparer.\nLa conclusion ne vient qu'après l'égalité des deux calculs.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p03_q3",
             "type": "mcq",
@@ -575,7 +575,7 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Le lien avec la parité",
           "stepTheme": "Le lien avec la parité",
           "stepBadge": "Le lien avec la parité",
-          "paragraphText": "• Une fonction paire correspond au cas particulier où l'axe de symétrie est l'axe des ordonnées, d'équation $x = 0$.\nDans l'exercice de renforcement de la leçon, la figure (c) a pour axe la droite d'équation $x = 2$ : la fonction correspondante est ni paire ni impaire, car l'axe n'est pas $(OJ)$.",
+          "paragraphText": "• Une fonction paire correspond au cas particulier où l'axe de symétrie est l'axe des ordonnées, d'équation $x = 0$.\nSi une courbe a pour axe de symétrie la droite d'équation $x = 2$, la fonction correspondante est ni paire ni impaire, car l'axe n'est pas $(OJ)$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p03_q4",
             "type": "mcq",
@@ -596,7 +596,7 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Un axe différent de l'axe des ordonnées",
           "stepTheme": "Un axe différent de l'axe des ordonnées",
           "stepBadge": "Un axe différent de l'axe des ordonnées",
-          "paragraphText": "• Piège de l'exercice de renforcement : la figure (d) admet l'axe des ordonnées comme axe de symétrie, mais son ensemble de définition n'est pas symétrique au sens de la parité usuelle traitée ; la correction conclut « ni paire ni impaire » pour un axe différent de $(OJ)$ dans la figure (c).\nIl faut donc toujours identifier précisément l'axe avant de parler de parité.",
+          "paragraphText": "• Piège : une courbe peut avoir un axe de symétrie sans que la fonction soit paire. Seul l'axe des ordonnées $(OJ)$ donne une fonction paire ; avec un axe comme $x = 2$, la fonction est ni paire ni impaire.\nIl faut donc toujours identifier précisément l'axe avant de parler de parité.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p03_q5",
             "type": "mcq",
@@ -729,8 +729,8 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Un centre différent de l'origine (exercice de renforcement)",
-        "statement": "Sur une figure de l'exercice, la courbe a pour ensemble de définition $[-1 ; 3]$ et pour centre de symétrie le point $A(1 ; 1)$. Précise l'élément de symétrie et la parité de la fonction.",
+        "title": "Un centre différent de l'origine",
+        "statement": "Une courbe a pour ensemble de définition $[-1 ; 3]$ et pour centre de symétrie le point $A(1 ; 1)$. Précise l'élément de symétrie et la parité de la fonction.",
         "methodSteps": [
           "L'ensemble de définition lu sur la figure est $[-1 ; 3]$.",
           "L'élément de symétrie est un centre : le point $A(1 ; 1)$.",
@@ -766,7 +766,7 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Le lien avec l'imparité",
           "stepTheme": "Le lien avec l'imparité",
           "stepBadge": "Le lien avec l'imparité",
-          "paragraphText": "• Une fonction impaire correspond au cas particulier où le centre de symétrie est l'origine $O(0 ; 0)$ du repère.\nDans l'exercice de renforcement de la leçon, les figures (b) et (e) ont pour centre l'origine : les fonctions correspondantes sont impaires.",
+          "paragraphText": "• Une fonction impaire correspond au cas particulier où le centre de symétrie est l'origine $O(0 ; 0)$ du repère.\nSi une courbe a pour centre de symétrie l'origine, la fonction correspondante est impaire.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p04_q2",
             "type": "mcq",
@@ -787,7 +787,7 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Un centre différent de l'origine",
           "stepTheme": "Un centre différent de l'origine",
           "stepBadge": "Un centre différent de l'origine",
-          "paragraphText": "• Piège de l'exercice de renforcement : la figure (a) a pour centre de symétrie le point $A(1 ; 1)$, différent de l'origine.\nLa fonction correspondante est donc ni paire ni impaire, malgré l'existence d'un centre de symétrie.",
+          "paragraphText": "• Piège : une courbe définie sur $[-1 ; 3]$ a pour centre de symétrie le point $A(1 ; 1)$, différent de l'origine.\nLa fonction correspondante est donc ni paire ni impaire, malgré l'existence d'un centre de symétrie.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p04_q3",
             "type": "mcq",
@@ -829,11 +829,11 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Retrouver la parité sur des figures",
           "stepTheme": "Retrouver la parité sur des figures",
           "stepBadge": "Retrouver la parité sur des figures",
-          "paragraphText": "• Exercice de renforcement : la figure (f) a pour ensemble de définition $[-5 ; 5]$ et pour axe de symétrie l'axe des ordonnées.\nLa fonction correspondante est donc paire, tandis que les figures (b) et (e), de centre l'origine, sont impaires.",
+          "paragraphText": "• Exemple : une courbe a pour ensemble de définition $[-5 ; 5]$ et pour axe de symétrie l'axe des ordonnées.\nLa fonction correspondante est donc paire ; une courbe de centre de symétrie l'origine représenterait une fonction impaire.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p04_q5",
             "type": "mcq",
-            "prompt": "La figure (f) de l'exercice a pour axe de symétrie l'axe des ordonnées et pour domaine $[-5 ; 5]$. La fonction est :",
+            "prompt": "Une courbe a pour axe de symétrie l'axe des ordonnées et pour ensemble de définition $[-5 ; 5]$. La fonction représentée est :",
             "options": [
               "Impaire",
               "Paire",
@@ -850,7 +850,7 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Les trois conclusions possibles",
           "stepTheme": "Les trois conclusions possibles",
           "stepBadge": "Les trois conclusions possibles",
-          "paragraphText": "• Synthèse de la leçon : après l'étude, une fonction est paire, impaire, ou ni paire ni impaire.\nUn axe ou un centre de symétrie différent de $(OJ)$ ou de $O$ conduit à la troisième conclusion, comme dans les figures (a) et (c) de l'exercice de renforcement.",
+          "paragraphText": "• Synthèse de la leçon : après l'étude, une fonction est paire, impaire, ou ni paire ni impaire.\nUn axe ou un centre de symétrie différent de $(OJ)$ ou de $O$, par exemple l'axe $x = 2$ ou le centre $A(1 ; 1)$, conduit à la troisième conclusion.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p04_q6",
             "type": "mcq",
@@ -922,7 +922,7 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p04_q5",
           "type": "mcq",
-          "prompt": "La figure (f) de l'exercice a pour axe de symétrie l'axe des ordonnées et pour domaine $[-5 ; 5]$. La fonction est :",
+          "prompt": "Une courbe a pour axe de symétrie l'axe des ordonnées et pour ensemble de définition $[-5 ; 5]$. La fonction représentée est :",
           "options": [
             "Impaire",
             "Paire",

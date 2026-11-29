@@ -268,7 +268,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Vrai ou faux sur les dérivées (exercice de fixation)",
+        "title": "Vrai ou faux sur les dérivées",
         "statement": "Réponds par Vrai ou Faux : la dérivée de $x \\mapsto x^3$ est $x \\mapsto 3x$ ; la dérivée de $x \\mapsto -120x$ est $x \\mapsto -120$.",
         "methodSteps": [
           "La dérivée de $x^3$ est $3x^2$ d'après le tableau : la première affirmation est fausse.",
@@ -325,7 +325,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "stepTitle": "Les dérivées de x carré et x cube",
           "stepTheme": "Les dérivées de x carré et x cube",
           "stepBadge": "Les dérivées de x carré et x cube",
-          "paragraphText": "• Tableau de la leçon : la dérivée de $x \\mapsto x^2$ est $x \\mapsto 2x$ et celle de $x \\mapsto x^3$ est $x \\mapsto 3x^2$, sur $\\mathbb{R}$.\nL'exercice de fixation le rappelle : affirmer que la dérivée de $x^3$ est $3x$ est faux.",
+          "paragraphText": "• Tableau de la leçon : la dérivée de $x \\mapsto x^2$ est $x \\mapsto 2x$ et celle de $x \\mapsto x^3$ est $x \\mapsto 3x^2$, sur $\\mathbb{R}$.\nAttention au piège : affirmer que la dérivée de $x^3$ est $3x$ est faux.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p02_q3",
             "type": "mcq",
@@ -367,7 +367,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "stepTitle": "La dérivée d'une constante fois x",
           "stepTheme": "La dérivée d'une constante fois x",
           "stepBadge": "La dérivée d'une constante fois x",
-          "paragraphText": "• Exercice de fixation : la dérivée sur $\\mathbb{R}$ de la fonction $x \\mapsto -120x$ est la fonction $x \\mapsto -120$.\nC'est le cas particulier $a = -120$ et $b = 0$ de la fonction affine de référence.",
+          "paragraphText": "• Exemple : la dérivée sur $\\mathbb{R}$ de la fonction $x \\mapsto -120x$ est la fonction $x \\mapsto -120$.\nC'est le cas particulier $a = -120$ et $b = 0$ de la fonction affine de référence.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p02_q5",
             "type": "mcq",
@@ -388,7 +388,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "stepTitle": "Confondre la fonction et sa dérivée",
           "stepTheme": "Confondre la fonction et sa dérivée",
           "stepBadge": "Confondre la fonction et sa dérivée",
-          "paragraphText": "• Piège de l'exercice de fixation : la fonction $x \\mapsto -\\frac{1}{x^2}$ est la dérivée de $x \\mapsto \\frac{1}{x}$, et non l'inverse.\nAffirmer que $x \\mapsto \\frac{1}{x}$ est la dérivée de $x \\mapsto -\\frac{1}{x^2}$, comme le propose l'énoncé, est faux.",
+          "paragraphText": "• Piège fréquent : la fonction $x \\mapsto -\\frac{1}{x^2}$ est la dérivée de $x \\mapsto \\frac{1}{x}$, et non l'inverse.\nAffirmer que $x \\mapsto \\frac{1}{x}$ est la dérivée de $x \\mapsto -\\frac{1}{x^2}$ est donc faux.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p02_q6",
             "type": "mcq",
@@ -505,7 +505,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Trois dérivées à calculer (exercice de fixation)",
+        "title": "Trois dérivées à calculer",
         "statement": "Calcule la dérivée de $Q(x) = x + x^3$ sur $\\mathbb{R}$, de $J(x) = \\sqrt{2} \\, x$ sur $\\mathbb{R}$ et de $V(x) = \\frac{2}{x}$ sur $]1 ; +\\infty[$.",
         "methodSteps": [
           "Pour $Q$ : somme de deux fonctions de référence, $Q'(x) = 1 + 3x^2$.",
@@ -596,7 +596,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
               "$x \\mapsto \\sqrt{2}$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est une fonction affine de coefficient $a = \\sqrt{2}$ : sa dérivée est la constante $\\sqrt{2}$, comme dans l'exercice de fixation."
+            "explanation": "C'est une fonction affine de coefficient $a = \\sqrt{2}$ : sa dérivée est la constante $\\sqrt{2}$, car $(k u)' = k u'$ avec $u(x) = x$ et $u'(x) = 1$."
           }
         },
         {
@@ -605,7 +605,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "stepTitle": "Dériver une somme de puissances",
           "stepTheme": "Dériver une somme de puissances",
           "stepBadge": "Dériver une somme de puissances",
-          "paragraphText": "• Exercice de fixation : pour $Q(x) = x + x^3$ sur $\\mathbb{R}$, on dérive terme à terme.\nLa dérivée de $x$ est $1$ et celle de $x^3$ est $3x^2$.",
+          "paragraphText": "• Exemple : pour $Q(x) = x + x^3$ sur $\\mathbb{R}$, on dérive terme à terme.\nLa dérivée de $x$ est $1$ et celle de $x^3$ est $3x^2$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p03_q5",
             "type": "mcq",
@@ -626,7 +626,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "stepTitle": "Dériver un inverse simple",
           "stepTheme": "Dériver un inverse simple",
           "stepBadge": "Dériver un inverse simple",
-          "paragraphText": "• Exercice de fixation : pour $V(x) = \\frac{2}{x}$ sur $]1 ; +\\infty[$, on utilise la dérivée de l'inverse ou du quotient.\nLe résultat donné par la leçon est $V'(x) = -\\frac{2}{x^2}$.",
+          "paragraphText": "• Exemple : pour $V(x) = \\frac{2}{x}$ sur $]1 ; +\\infty[$, on utilise la dérivée de l'inverse : $V(x) = 2 \\times \\frac{1}{x}$.\nOn obtient $V'(x) = 2 \\times \\left(-\\frac{1}{x^2}\\right) = -\\frac{2}{x^2}$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p03_q6",
             "type": "mcq",
@@ -693,7 +693,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
             "$x \\mapsto \\sqrt{2}$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est une fonction affine de coefficient $a = \\sqrt{2}$ : sa dérivée est la constante $\\sqrt{2}$, comme dans l'exercice de fixation."
+          "explanation": "C'est une fonction affine de coefficient $a = \\sqrt{2}$ : sa dérivée est la constante $\\sqrt{2}$, car $(k u)' = k u'$ avec $u(x) = x$ et $u'(x) = 1$."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p03_q5",
@@ -738,7 +738,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La tangente de $f(x) = -x^3 + 1$ en $1$ (exercice de fixation)",
+        "title": "La tangente de $f(x) = -x^3 + 1$ en $1$",
         "statement": "On considère la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = -x^3 + 1$. Justifie que $f'(1) = -3$, puis détermine une équation de la tangente à sa courbe au point d'abscisse $1$.",
         "methodSteps": [
           "On dérive : $f'(x) = -3x^2$, donc $f'(1) = -3$.",
@@ -796,7 +796,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "stepTitle": "Calculer d'abord le nombre dérivé",
           "stepTheme": "Calculer d'abord le nombre dérivé",
           "stepBadge": "Calculer d'abord le nombre dérivé",
-          "paragraphText": "• Exercice de fixation : pour $f(x) = -x^3 + 1$, on calcule d'abord la fonction dérivée.\nOn obtient $f'(x) = -3x^2$, d'où le nombre dérivé en $1$.",
+          "paragraphText": "• Exemple : pour $f(x) = -x^3 + 1$, on calcule d'abord la fonction dérivée.\nOn obtient $f'(x) = -3x^2$, d'où le nombre dérivé en $1$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p04_q3",
             "type": "mcq",
@@ -817,7 +817,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "stepTitle": "Écrire l'équation complète",
           "stepTheme": "Écrire l'équation complète",
           "stepBadge": "Écrire l'équation complète",
-          "paragraphText": "• Suite de l'exercice : avec $f'(1) = -3$ et $f(1) = 0$, la formule de la tangente donne l'équation cherchée.\nOn remplace $a$ par $1$ dans $y = f'(a)(x - a) + f(a)$.",
+          "paragraphText": "• Suite de l'exemple $f(x) = -x^3 + 1$ : avec $f'(1) = -3$ et $f(1) = 0$, la formule de la tangente donne l'équation cherchée.\nOn remplace $a$ par $1$ dans $y = f'(a)(x - a) + f(a)$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p04_q4",
             "type": "mcq",
@@ -859,7 +859,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "stepTitle": "Une tangente en zéro pour un polynôme",
           "stepTheme": "Une tangente en zéro pour un polynôme",
           "stepBadge": "Une tangente en zéro pour un polynôme",
-          "paragraphText": "• Exercice de renforcement : pour $h(x) = x^3 - 3x + 5$, on a $h'(x) = 3x^2 - 3$, donc $h'(0) = -3$ et $h(0) = 5$.\nLa tangente au point d'abscisse $0$ s'écrit alors avec la formule de la leçon.",
+          "paragraphText": "• Exemple : pour $h(x) = x^3 - 3x + 5$, on a $h'(x) = 3x^2 - 3$, donc $h'(0) = -3$ et $h(0) = 5$.\nLa tangente au point d'abscisse $0$ s'écrit alors avec la formule de la leçon.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p04_q6",
             "type": "mcq",
@@ -1023,7 +1023,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "stepTitle": "Lire un sens de variation donné",
           "stepTheme": "Lire un sens de variation donné",
           "stepBadge": "Lire un sens de variation donné",
-          "paragraphText": "• Exercice de fixation : une fonction $g$ dérivable sur $[-1 ; 3]$ vérifie $g'(x) \\leq 0$ sur $[-1 ; 1]$ et $g'(x) \\geq 0$ sur $[1 ; 3]$.\nOn en déduit le sens de variation de $g$ sur chaque partie de l'intervalle.",
+          "paragraphText": "• Exemple : une fonction $g$ dérivable sur $[-1 ; 3]$ vérifie $g'(x) \\leq 0$ sur $[-1 ; 1]$ et $g'(x) \\geq 0$ sur $[1 ; 3]$.\nOn en déduit le sens de variation de $g$ sur chaque partie de l'intervalle.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p05_q3",
             "type": "mcq",
@@ -1188,12 +1188,12 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
       "order": 6,
       "title": "Extremum relatif d'une fonction",
       "summary": "Reconnaître et justifier un extremum relatif à l'aide de l'annulation et du changement de signe de la dérivée.",
-      "conceptExplanation": "Soit $f$ une fonction dérivable sur un intervalle $]a ; b[$ et $x_0$ un élément de $]a ; b[$. Si $f'$ s'annule en $x_0$ et change de signe, alors $f$ admet un extremum relatif en $x_0$.\nSi la dérivée passe du positif au négatif, l'extremum est un maximum relatif ; si elle passe du négatif au positif, c'est un minimum relatif. Un maximum relatif ou un minimum relatif est appelé simplement un extremum relatif.\nAttention : si la dérivée s'annule sans changer de signe, il n'y a pas d'extremum relatif, comme le montre un exercice de renforcement de la leçon.",
+      "conceptExplanation": "Soit $f$ une fonction dérivable sur un intervalle $]a ; b[$ et $x_0$ un élément de $]a ; b[$. Si $f'$ s'annule en $x_0$ et change de signe, alors $f$ admet un extremum relatif en $x_0$.\nSi la dérivée passe du positif au négatif, l'extremum est un maximum relatif ; si elle passe du négatif au positif, c'est un minimum relatif. Un maximum relatif ou un minimum relatif est appelé simplement un extremum relatif.\nAttention : si la dérivée s'annule sans changer de signe, il n'y a pas d'extremum relatif.",
       "keyRule": "Extremum relatif égale dérivée qui s'annule ET qui change de signe : les deux conditions ensemble.",
       "formulas": [],
       "workedExample": {
-        "title": "Un minimum lu sur un tableau (exercice de fixation)",
-        "statement": "On donne le tableau de variation d'une fonction $f$ sur $]-4 ; 3[$, où la dérivée change de signe en $1$ et la fonction y vaut $-5$. Précise la nature de l'extremum, sa valeur et le point où il existe.",
+        "title": "Un minimum lu sur un tableau",
+        "statement": "Une fonction $f$ est définie sur $]-4 ; 3[$. Son tableau de variation montre que $f'$ est négative sur $]-4 ; 1]$ puis positive sur $[1 ; 3[$ : $f$ est décroissante puis croissante, et $f(1) = -5$. Précise la nature de l'extremum, sa valeur et le point où il existe.",
         "methodSteps": [
           "On repère dans le tableau le point où la dérivée s'annule en changeant de signe : $x = 1$.",
           "La fonction décroît puis croît autour de ce point.",
@@ -1250,11 +1250,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "stepTitle": "Lire un extremum sur un tableau",
           "stepTheme": "Lire un extremum sur un tableau",
           "stepBadge": "Lire un extremum sur un tableau",
-          "paragraphText": "• Exercice de fixation : d'après son tableau de variation, une fonction $f$ admet sur $]-4 ; 3[$ un extremum relatif.\nLa lecture du tableau précise sa nature, sa valeur et le point où il est atteint.",
+          "paragraphText": "• Exemple : une fonction $f$ est définie sur $]-4 ; 3[$. Sa dérivée est négative sur $]-4 ; 1]$, s'annule en $1$, puis est positive sur $[1 ; 3[$, et $f(1) = -5$.\nLe tableau de variation précise alors la nature de l'extremum, sa valeur et le point où il est atteint.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_q3",
             "type": "mcq",
-            "prompt": "D'après l'exercice de fixation, quel extremum la fonction admet-elle sur $]-4 ; 3[$ ?",
+            "prompt": "Une fonction $f$ est décroissante sur $]-4 ; 1]$ puis croissante sur $[1 ; 3[$ (sa dérivée s'annule en $1$ en changeant de signe), avec $f(1) = -5$. Quel extremum admet-elle sur $]-4 ; 3[$ ?",
             "options": [
               "Un maximum relatif égal à $-5$ en $1$",
               "Un minimum relatif égal à $1$ en $-5$",
@@ -1262,7 +1262,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
               "Aucun extremum"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé de la leçon lit un minimum relatif égal à $-5$, atteint en $1$."
+            "explanation": "La dérivée passe du négatif au positif en $1$ : $f$ descend puis remonte, donc elle admet un minimum relatif égal à $f(1) = -5$, atteint en $1$."
           }
         },
         {
@@ -1271,7 +1271,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "stepTitle": "S'annuler ne suffit pas",
           "stepTheme": "S'annuler ne suffit pas",
           "stepBadge": "S'annuler ne suffit pas",
-          "paragraphText": "• Piège de l'exercice de renforcement : dans un tableau de variation, la dérivée $g'$ s'annule en $1$ sans changer de signe.\nLa valeur $5$ lue en ce point n'est donc pas un extremum relatif de $g$.",
+          "paragraphText": "• Piège : dans le tableau de variation d'une fonction $g$, la dérivée $g'$ s'annule en $1$ sans changer de signe, et $g(1) = 5$.\nLa valeur $5$ n'est donc pas un extremum relatif de $g$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_q4",
             "type": "mcq",
@@ -1292,11 +1292,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "stepTitle": "Justifier un extremum par le tableau",
           "stepTheme": "Justifier un extremum par le tableau",
           "stepBadge": "Justifier un extremum par le tableau",
-          "paragraphText": "• Exercice d'application : dans le tableau de variation d'une fonction $g$, la dérivée $g'$ s'annule en $0$ en changeant de signe, de négatif à positif.\nOn peut donc justifier que $g$ admet un extremum relatif en $0$.",
+          "paragraphText": "• Exemple : dans le tableau de variation d'une fonction $g$, la dérivée $g'$ s'annule en $0$ en changeant de signe, de négatif à positif, et $g(0) = -1$.\nOn peut donc justifier que $g$ admet un extremum relatif en $0$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_q5",
             "type": "mcq",
-            "prompt": "Dans le tableau de l'exercice d'application, pourquoi $g$ admet-elle un extremum relatif en $0$ ?",
+            "prompt": "La dérivée $g'$ d'une fonction $g$ est négative avant $0$, s'annule en $0$ puis est positive après $0$, et $g(0) = -1$. Pourquoi $g$ admet-elle un extremum relatif en $0$ ?",
             "options": [
               "Parce que $g(0) = -1$",
               "Parce que $g'$ s'annule en $0$ sans changer de signe",
@@ -1313,11 +1313,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "stepTitle": "Un extremum en moins 1",
           "stepTheme": "Un extremum en moins 1",
           "stepBadge": "Un extremum en moins 1",
-          "paragraphText": "• Exercice de renforcement : dans le tableau d'une fonction $g$ sur $[-3 ; 4]$, la dérivée s'annule en $-1$ en passant du négatif au positif.\nLa fonction $g$ admet donc un extremum relatif en $-1$, alors qu'en $1$ la dérivée s'annule sans changer de signe.",
+          "paragraphText": "• Exemple : une fonction $g$ est définie sur $[-3 ; 4]$. Sa dérivée s'annule en $-1$ en passant du négatif au positif, et s'annule aussi en $1$ sans changer de signe.\nLa fonction $g$ admet donc un extremum relatif en $-1$, mais pas en $1$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_q6",
             "type": "mcq",
-            "prompt": "Dans cet exercice, en quel point la fonction $g$ admet-elle un extremum relatif ?",
+            "prompt": "Sur $[-3 ; 4]$, la dérivée d'une fonction $g$ s'annule en $-1$ en passant du négatif au positif, et s'annule en $1$ sans changer de signe. En quel point $g$ admet-elle un extremum relatif ?",
             "options": [
               "En $1$",
               "En $-1$",
@@ -1359,7 +1359,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_q3",
           "type": "mcq",
-          "prompt": "D'après l'exercice de fixation, quel extremum la fonction admet-elle sur $]-4 ; 3[$ ?",
+          "prompt": "Une fonction $f$ est décroissante sur $]-4 ; 1]$ puis croissante sur $[1 ; 3[$ (sa dérivée s'annule en $1$ en changeant de signe), avec $f(1) = -5$. Quel extremum admet-elle sur $]-4 ; 3[$ ?",
           "options": [
             "Un maximum relatif égal à $-5$ en $1$",
             "Un minimum relatif égal à $1$ en $-5$",
@@ -1367,7 +1367,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
             "Aucun extremum"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé de la leçon lit un minimum relatif égal à $-5$, atteint en $1$."
+          "explanation": "La dérivée passe du négatif au positif en $1$ : $f$ descend puis remonte, donc elle admet un minimum relatif égal à $f(1) = -5$, atteint en $1$."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_q4",
@@ -1385,7 +1385,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_q5",
           "type": "mcq",
-          "prompt": "Dans le tableau de l'exercice d'application, pourquoi $g$ admet-elle un extremum relatif en $0$ ?",
+          "prompt": "La dérivée $g'$ d'une fonction $g$ est négative avant $0$, s'annule en $0$ puis est positive après $0$, et $g(0) = -1$. Pourquoi $g$ admet-elle un extremum relatif en $0$ ?",
           "options": [
             "Parce que $g(0) = -1$",
             "Parce que $g'$ s'annule en $0$ sans changer de signe",
@@ -1398,7 +1398,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_q6",
           "type": "mcq",
-          "prompt": "Dans cet exercice, en quel point la fonction $g$ admet-elle un extremum relatif ?",
+          "prompt": "Sur $[-3 ; 4]$, la dérivée d'une fonction $g$ s'annule en $-1$ en passant du négatif au positif, et s'annule en $1$ sans changer de signe. En quel point $g$ admet-elle un extremum relatif ?",
           "options": [
             "En $1$",
             "En $-1$",

@@ -1066,7 +1066,7 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
             "options": [
               "Une seule phrase : « Je suis d'accord »",
               "Une nouvelle citation sans explication",
-              "Le résumé du premier mouvement",
+              "Un simple rappel du premier mouvement",
               "Un bilan des deux positions, puis une prise de position argumentée"
             ],
             "correctAnswerIndex": 3,
@@ -1147,7 +1147,7 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           "options": [
             "Une seule phrase : « Je suis d'accord »",
             "Une nouvelle citation sans explication",
-            "Le résumé du premier mouvement",
+            "Un simple rappel du premier mouvement",
             "Un bilan des deux positions, puis une prise de position argumentée"
           ],
           "correctAnswerIndex": 3,

@@ -30,14 +30,14 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'activité d'application 1 : un angle de 45°",
+        "title": "Un angle d'incidence de 45° sur un miroir",
         "statement": "Un rayon lumineux arrive sur un miroir disposé dans le plan vertical avec un angle d'incidence de $45°$. Donne la valeur de l'angle du rayon réfléchi et décris la construction du rayon réfléchi.",
         "methodSteps": [
           "On trace d'abord la normale à la surface du miroir au point d'incidence : les angles se mesurent par rapport à elle.",
           "D'après la deuxième loi de la réflexion, l'angle de réflexion vaut l'angle d'incidence : $45°$.",
           "Le rayon réfléchi se trace donc de l'autre côté de la normale, dans le même plan que le rayon incident, en formant le même angle de $45°$ avec la normale."
         ],
-        "conclusion": "C'est le corrigé de l'activité d'application 1 : le rayon réfléchi fait un angle de $45°$ avec la normale."
+        "conclusion": "Le rayon réfléchi fait un angle de $45°$ avec la normale, de l'autre côté de celle-ci, dans le plan d'incidence : d'après la deuxième loi de la réflexion, $r = i = 45°$."
       },
       "structuredSteps": [
         {
@@ -46,7 +46,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "La réflexion : changer de direction sans changer de milieu",
           "stepTheme": "La réflexion : changer de direction sans changer de milieu",
           "stepBadge": "La réflexion : changer de direction sans changer de milieu",
-          "paragraphText": "• Réflexion de la lumière : changement de la direction et du sens de propagation de la lumière lorsqu'elle rencontre une surface réfléchissante, en restant dans le milieu de propagation initial.\nLe document donne comme exemple de surface réfléchissante la surface d'un miroir.",
+          "paragraphText": "• Réflexion de la lumière : changement de la direction et du sens de propagation de la lumière lorsqu'elle rencontre une surface réfléchissante, en restant dans le milieu de propagation initial.\nExemple de surface réfléchissante : la surface d'un miroir.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p01_q1",
             "type": "mcq",
@@ -58,7 +58,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "Change de couleur"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §1.1 : le retour dans le milieu initial distingue la réflexion de la réfraction."
+            "explanation": "Dans la réflexion, la lumière reste dans son milieu initial ; c'est ce retour qui la distingue de la réfraction, où la lumière traverse la surface."
           }
         },
         {
@@ -71,7 +71,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p01_q2",
             "type": "mcq",
-            "prompt": "Dans le tableau de l'étude expérimentale, quand l'angle d'incidence vaut $30°$, l'angle de réflexion mesuré vaut :",
+            "prompt": "Lors de l'étude du miroir plan, on mesure l'angle de réflexion pour des incidences de $0°$, $10°$, $20°$, $30°$, $40°$ et $50°$. Quand l'angle d'incidence vaut $30°$, l'angle de réflexion mesuré vaut :",
             "options": [
               "$0°$",
               "$30°$",
@@ -79,7 +79,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "$15°$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est une ligne du tableau des résultats du §1.2.2 : mes i = mes r pour toutes les mesures."
+            "explanation": "Toutes les mesures donnent un angle de réflexion égal à l'angle d'incidence ($10°$ donne $10°$, $50°$ donne $50°$…) : mes i = mes r, donc $30°$ donne $30°$."
           }
         },
         {
@@ -88,7 +88,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "Première loi : le plan d'incidence",
           "stepTheme": "Première loi : le plan d'incidence",
           "stepBadge": "Première loi : le plan d'incidence",
-          "paragraphText": "Première loi de Descartes pour la réflexion (loi du plan) : le rayon incident et le rayon réfléchi appartiennent à un même plan, appelé plan d'incidence.\nCe plan contient aussi la normale à la surface au point d'incidence ; la proposition 4 de l'exercice 1, qui nie cette appartenance, est donc fausse.",
+          "paragraphText": "Première loi de Descartes pour la réflexion (loi du plan) : le rayon incident et le rayon réfléchi appartiennent à un même plan, appelé plan d'incidence.\nCe plan contient aussi la normale à la surface au point d'incidence ; affirmer que le rayon réfléchi n'appartient pas au plan d'incidence est donc faux.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p01_q3",
             "type": "mcq",
@@ -100,7 +100,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "Ont des angles différents"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la loi du plan du §1.2.3 ; l'exercice 1 la confirme (proposition 4 fausse)."
+            "explanation": "C'est la loi du plan : le rayon incident, le rayon réfléchi et la normale au point d'incidence sont dans un même plan, le plan d'incidence."
           }
         },
         {
@@ -109,7 +109,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "Deuxième loi : l'angle de réflexion égale l'angle d'incidence",
           "stepTheme": "Deuxième loi : l'angle de réflexion égale l'angle d'incidence",
           "stepBadge": "Deuxième loi : l'angle de réflexion égale l'angle d'incidence",
-          "paragraphText": "Deuxième loi de Descartes pour la réflexion (loi des angles) : l'angle d'incidence et l'angle de réflexion ont la même mesure.\nLa proposition 1 de l'exercice 1 (« l'angle d'incidence est supérieur à l'angle de réflexion ») est donc fausse.",
+          "paragraphText": "Deuxième loi de Descartes pour la réflexion (loi des angles) : l'angle d'incidence et l'angle de réflexion ont la même mesure.\nAffirmer que « l'angle d'incidence est supérieur à l'angle de réflexion » est donc faux.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p01_q4",
             "type": "mcq",
@@ -121,7 +121,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "L'angle d'incidence et l'angle de réflexion ont la même mesure"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la loi des angles du §1.2.3, vérifiée par tout le tableau expérimental."
+            "explanation": "C'est la loi des angles : $i = r$, ce que vérifient toutes les mesures faites sur le miroir plan ($30°$ donne $30°$, $50°$ donne $50°$…)."
           }
         },
         {
@@ -130,7 +130,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "Incidence de 45° sur le miroir : réflexion à 45°",
           "stepTheme": "Incidence de 45° sur le miroir : réflexion à 45°",
           "stepBadge": "Incidence de 45° sur le miroir : réflexion à 45°",
-          "paragraphText": "Dans l'activité d'application 1, le rayon arrive sur le miroir avec un angle de $45°$ par rapport à la normale.\nLe rayon réfléchi repart donc avec un angle de $45°$ de l'autre côté de la normale, dans le même plan vertical : la construction se fait entièrement en mots et en angles, sans autre donnée.",
+          "paragraphText": "Exemple : un rayon arrive sur un miroir plan vertical avec un angle de $45°$ par rapport à la normale.\nLe rayon réfléchi repart donc avec un angle de $45°$ de l'autre côté de la normale, dans le même plan : la construction se fait entièrement en mots et en angles, sans autre donnée.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p01_q5",
             "type": "mcq",
@@ -142,7 +142,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "$22{,}5°$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le corrigé de l'activité 1 : l'angle du rayon réfléchi égale l'angle d'incidence."
+            "explanation": "D'après la deuxième loi de la réflexion, l'angle de réflexion égale l'angle d'incidence : $r = i = 45°$."
           }
         },
         {
@@ -151,7 +151,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "Les angles se mesurent depuis la normale, pas depuis la surface",
           "stepTheme": "Les angles se mesurent depuis la normale, pas depuis la surface",
           "stepBadge": "Les angles se mesurent depuis la normale, pas depuis la surface",
-          "paragraphText": "Piège : l'angle d'incidence est l'angle entre le rayon incident et la normale à la surface, pas entre le rayon et la surface.\nDans l'exercice 4, le schéma donne un angle de $30°$ entre le rayon et la surface de l'eau : l'angle d'incidence vaut donc $90° - 30° = 60°$.",
+          "paragraphText": "Piège : l'angle d'incidence est l'angle entre le rayon incident et la normale à la surface, pas entre le rayon et la surface.\nExemple : un rayon fait un angle de $30°$ avec la surface de l'eau ; l'angle d'incidence vaut donc $90° - 30° = 60°$.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p01_q6",
             "type": "mcq",
@@ -163,7 +163,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "$45°$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les angles d'incidence et de réflexion se comptent depuis la normale : c'est le calcul de la question 3 du corrigé de l'exercice 4."
+            "explanation": "Les angles d'incidence et de réflexion se comptent depuis la normale, perpendiculaire à la surface : $i = 90° - 30° = 60°$."
           }
         }
       ],
@@ -179,12 +179,12 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "Change de couleur"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §1.1 : le retour dans le milieu initial distingue la réflexion de la réfraction."
+          "explanation": "Dans la réflexion, la lumière reste dans son milieu initial ; c'est ce retour qui la distingue de la réfraction, où la lumière traverse la surface."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p01_q2",
           "type": "mcq",
-          "prompt": "Dans le tableau de l'étude expérimentale, quand l'angle d'incidence vaut $30°$, l'angle de réflexion mesuré vaut :",
+          "prompt": "Lors de l'étude du miroir plan, on mesure l'angle de réflexion pour des incidences de $0°$, $10°$, $20°$, $30°$, $40°$ et $50°$. Quand l'angle d'incidence vaut $30°$, l'angle de réflexion mesuré vaut :",
           "options": [
             "$0°$",
             "$30°$",
@@ -192,7 +192,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "$15°$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est une ligne du tableau des résultats du §1.2.2 : mes i = mes r pour toutes les mesures."
+          "explanation": "Toutes les mesures donnent un angle de réflexion égal à l'angle d'incidence ($10°$ donne $10°$, $50°$ donne $50°$…) : mes i = mes r, donc $30°$ donne $30°$."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p01_q3",
@@ -205,7 +205,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "Ont des angles différents"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la loi du plan du §1.2.3 ; l'exercice 1 la confirme (proposition 4 fausse)."
+          "explanation": "C'est la loi du plan : le rayon incident, le rayon réfléchi et la normale au point d'incidence sont dans un même plan, le plan d'incidence."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p01_q4",
@@ -218,7 +218,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "L'angle d'incidence et l'angle de réflexion ont la même mesure"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la loi des angles du §1.2.3, vérifiée par tout le tableau expérimental."
+          "explanation": "C'est la loi des angles : $i = r$, ce que vérifient toutes les mesures faites sur le miroir plan ($30°$ donne $30°$, $50°$ donne $50°$…)."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p01_q5",
@@ -231,7 +231,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "$22{,}5°$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le corrigé de l'activité 1 : l'angle du rayon réfléchi égale l'angle d'incidence."
+          "explanation": "D'après la deuxième loi de la réflexion, l'angle de réflexion égale l'angle d'incidence : $r = i = 45°$."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p01_q6",
@@ -244,7 +244,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "$45°$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les angles d'incidence et de réflexion se comptent depuis la normale : c'est le calcul de la question 3 du corrigé de l'exercice 4."
+          "explanation": "Les angles d'incidence et de réflexion se comptent depuis la normale, perpendiculaire à la surface : $i = 90° - 30° = 60°$."
         }
       ]
     },
@@ -259,18 +259,18 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
         {
           "name": "Résultat de l'étude expérimentale (air-verre)",
           "formula": "\\frac{\\sin i_1}{\\sin i_2} = \\frac{n_2}{n_1} \\approx 1{,}5",
-          "note": "Pour n1 = 1 (air) et n2 = 1,5 (verre) ; mesures du tableau du document."
+          "note": "Pour n1 = 1 (air) et n2 = 1,5 (verre) ; mesures : 30° donne 19,5°, 40° donne 25,5°, 50° donne 31°."
         }
       ],
       "workedExample": {
         "title": "Lire le tableau air-verre",
-        "statement": "À partir du tableau de l'étude expérimentale (air d'indice $1$, verre d'indice $1{,}5$), donne l'angle de réfraction pour une incidence de $40°$ et vérifie la constance du rapport des sinus.",
+        "statement": "Dans une expérience de réfraction air-verre (air d'indice $1$, verre d'indice $1{,}5$), on mesure : $i_1 = 30°$ donne $i_2 = 19{,}5°$ ; $i_1 = 40°$ donne $i_2 = 25{,}5°$ ; $i_1 = 50°$ donne $i_2 = 31°$. Donne l'angle de réfraction pour une incidence de $40°$ et vérifie la constance du rapport des sinus.",
         "methodSteps": [
           "Pour $i_1 = 40°$, le tableau donne $i_2 = 25{,}5°$, avec $\\sin i_1 = 0{,}64$ et $\\sin i_2 = 0{,}43$.",
           "Le rapport vaut $\\frac{0{,}64}{0{,}43} \\approx 1{,}5$.",
           "Ce rapport est le même, aux erreurs de mesure près, pour les autres lignes du tableau : il est constant."
         ],
-        "conclusion": "Ce sont les résultats du §2.2.2 : le rapport constant vaut le rapport des indices $\\frac{n_2}{n_1}$."
+        "conclusion": "Pour $i_1 = 40°$, on lit $i_2 = 25{,}5°$. Le rapport $\\frac{\\sin i_1}{\\sin i_2}$ vaut environ $1{,}5$ pour chaque mesure : il est constant et égal au rapport des indices $\\frac{n_2}{n_1}$."
       },
       "structuredSteps": [
         {
@@ -279,7 +279,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "La réfraction : changer de direction en traversant une surface",
           "stepTheme": "La réfraction : changer de direction en traversant une surface",
           "stepBadge": "La réfraction : changer de direction en traversant une surface",
-          "paragraphText": "• Réfraction de la lumière : changement de la direction de propagation de la lumière lorsqu'elle traverse la surface de séparation de deux milieux homogènes et transparents distincts.\nLe document cite la surface libre d'un liquide (air-liquide) et la surface d'un verre (air-verre) ; c'est aussi la définition de la proposition 3, vraie, de l'exercice 1.",
+          "paragraphText": "• Réfraction de la lumière : changement de la direction de propagation de la lumière lorsqu'elle traverse la surface de séparation de deux milieux homogènes et transparents distincts.\nExemples : la surface libre d'un liquide (air-liquide) et la surface d'un verre (air-verre).",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p02_q1",
             "type": "mcq",
@@ -291,7 +291,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "Quand la source s'éteint"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §2.1 : la traversée de la surface de séparation est le critère."
+            "explanation": "Le critère est la traversée de la surface de séparation : la lumière passe d'un milieu transparent à un autre en changeant de direction."
           }
         },
         {
@@ -300,11 +300,11 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "Le rayon réfracté : le rayon dans le deuxième milieu",
           "stepTheme": "Le rayon réfracté : le rayon dans le deuxième milieu",
           "stepBadge": "Le rayon réfracté : le rayon dans le deuxième milieu",
-          "paragraphText": "Dans le schéma de l'expérience, (SI) est le rayon incident dans l'air et (IT) le rayon dans le verre après le point d'incidence $I$.\nLe document souligne en remarque que le rayon (IT) est appelé rayon réfracté ; l'exercice 2 demande d'ailleurs d'identifier normale, rayon incident, rayon réfracté et les deux angles sur la figure.",
+          "paragraphText": "Dans l'expérience, un rayon (SI) se propage dans l'air et atteint le verre au point d'incidence $I$ ; il continue ensuite dans le verre selon (IT).\nLe rayon (IT) est appelé rayon réfracté ; sur un schéma, on repère toujours la normale, le rayon incident, le rayon réfracté et les deux angles $i_1$ et $i_2$.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p02_q2",
             "type": "mcq",
-            "prompt": "Dans l'étude expérimentale, le rayon réfracté est :",
+            "prompt": "Un rayon (SI) se propage dans l'air et frappe un bloc de verre au point $I$ ; il continue dans le verre selon (IT). Le rayon réfracté est :",
             "options": [
               "Le rayon (SI) dans l'air",
               "Le rayon réfléchi par le verre",
@@ -312,7 +312,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "La normale à la surface"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la remarque du §2.2.1 : (IT) est le rayon réfracté, (SI) le rayon incident."
+            "explanation": "Le rayon réfracté est celui qui se propage dans le second milieu : ici (IT), dans le verre ; (SI) est le rayon incident."
           }
         },
         {
@@ -321,7 +321,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "Le rayon réfracté reste dans le plan d'incidence",
           "stepTheme": "Le rayon réfracté reste dans le plan d'incidence",
           "stepBadge": "Le rayon réfracté reste dans le plan d'incidence",
-          "paragraphText": "L'exploitation des résultats constate d'abord que le rayon incident (SI) et le rayon réfracté sont contenus dans le même plan.\nLa proposition 2 de l'exercice 1 (« le rayon réfracté est contenu dans le plan d'incidence ») est donc vraie.",
+          "paragraphText": "L'exploitation des mesures montre d'abord que le rayon incident (SI) et le rayon réfracté sont contenus dans le même plan.\nL'affirmation « le rayon réfracté est contenu dans le plan d'incidence » est donc vraie.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p02_q3",
             "type": "mcq",
@@ -333,7 +333,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "Hors de tout plan"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le premier constat du §2.2.3, avant même le rapport des sinus."
+            "explanation": "L'expérience montre d'abord que le rayon incident et le rayon réfracté sont dans le même plan, le plan d'incidence ; on étudie ensuite le rapport des sinus."
           }
         },
         {
@@ -342,11 +342,11 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "De l'air vers le verre, le rayon se rapproche de la normale",
           "stepTheme": "De l'air vers le verre, le rayon se rapproche de la normale",
           "stepBadge": "De l'air vers le verre, le rayon se rapproche de la normale",
-          "paragraphText": "Le tableau montre que l'angle de réfraction est plus petit que l'angle d'incidence : $30°$ donne $19{,}5°$, $50°$ donne $31°$.\nEn passant de l'air ($n_1 = 1$) au verre ($n_2 = 1{,}5$), le rayon réfracté se rapproche donc de la normale.",
+          "paragraphText": "Les mesures montrent que l'angle de réfraction est plus petit que l'angle d'incidence : $30°$ donne $19{,}5°$, $50°$ donne $31°$.\nEn passant de l'air ($n_1 = 1$) au verre ($n_2 = 1{,}5$), le rayon réfracté se rapproche donc de la normale.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p02_q4",
             "type": "mcq",
-            "prompt": "Pour une incidence de $50°$ de l'air vers le verre, le tableau donne un angle de réfraction de :",
+            "prompt": "Dans une expérience air-verre (verre d'indice $1{,}5$), on mesure : $30°$ donne $19{,}5°$ ; $40°$ donne $25{,}5°$ ; $50°$ donne $31°$. Pour une incidence de $50°$, l'angle de réfraction vaut :",
             "options": [
               "$50°$",
               "$75°$",
@@ -354,7 +354,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "$31°$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la dernière ligne du tableau du §2.2.2 : $i_2 = 31°$, inférieur à $i_1$ car le verre est plus réfringent que l'air."
+            "explanation": "La mesure donne $i_2 = 31°$, inférieur à $i_1 = 50°$ : le verre est plus réfringent que l'air, le rayon se rapproche de la normale."
           }
         },
         {
@@ -363,11 +363,11 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "Le rapport des sinus est constant",
           "stepTheme": "Le rapport des sinus est constant",
           "stepBadge": "Le rapport des sinus est constant",
-          "paragraphText": "Méthode d'exploitation : on calcule $\\frac{\\sin i_1}{\\sin i_2}$ pour chaque mesure.\nLe tableau donne $1{,}51$ pour $30°$, $1{,}50$ pour $40°$ et $1{,}48$ pour $50°$ : le rapport est constant, égal au rapport des indices $\\frac{n_2}{n_1} = 1{,}5$.",
+          "paragraphText": "Méthode d'exploitation : on calcule $\\frac{\\sin i_1}{\\sin i_2}$ pour chaque mesure.\nOn obtient $1{,}51$ pour $30°$, $1{,}50$ pour $40°$ et $1{,}48$ pour $50°$ : le rapport est constant, égal au rapport des indices $\\frac{n_2}{n_1} = 1{,}5$.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p02_q5",
             "type": "mcq",
-            "prompt": "Le rapport $\\frac{\\sin i_1}{\\sin i_2}$ calculé dans l'expérience air-verre vaut environ :",
+            "prompt": "Dans une expérience air-verre ($n_1 = 1$, $n_2 = 1{,}5$), on mesure $i_2 = 19{,}5°$ pour $i_1 = 30°$, $i_2 = 25{,}5°$ pour $i_1 = 40°$ et $i_2 = 31°$ pour $i_1 = 50°$. Le rapport $\\frac{\\sin i_1}{\\sin i_2}$ vaut environ :",
             "options": [
               "$1{,}5$, comme le rapport des indices $\\frac{n_2}{n_1}$",
               "$1{,}0$ pour toutes les mesures",
@@ -375,7 +375,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "Il varie du simple au triple"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Ce sont les valeurs de la dernière ligne du tableau du §2.2.2, aux erreurs de mesure près."
+            "explanation": "Les calculs donnent $1{,}51$ ; $1{,}50$ ; $1{,}48$ : le rapport est constant, voisin de $1{,}5 = \\frac{n_2}{n_1}$, aux erreurs de mesure près."
           }
         },
         {
@@ -412,12 +412,12 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "Quand la source s'éteint"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §2.1 : la traversée de la surface de séparation est le critère."
+          "explanation": "Le critère est la traversée de la surface de séparation : la lumière passe d'un milieu transparent à un autre en changeant de direction."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p02_q2",
           "type": "mcq",
-          "prompt": "Dans l'étude expérimentale, le rayon réfracté est :",
+          "prompt": "Un rayon (SI) se propage dans l'air et frappe un bloc de verre au point $I$ ; il continue dans le verre selon (IT). Le rayon réfracté est :",
           "options": [
             "Le rayon (SI) dans l'air",
             "Le rayon réfléchi par le verre",
@@ -425,7 +425,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "La normale à la surface"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la remarque du §2.2.1 : (IT) est le rayon réfracté, (SI) le rayon incident."
+          "explanation": "Le rayon réfracté est celui qui se propage dans le second milieu : ici (IT), dans le verre ; (SI) est le rayon incident."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p02_q3",
@@ -438,12 +438,12 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "Hors de tout plan"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le premier constat du §2.2.3, avant même le rapport des sinus."
+          "explanation": "L'expérience montre d'abord que le rayon incident et le rayon réfracté sont dans le même plan, le plan d'incidence ; on étudie ensuite le rapport des sinus."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p02_q4",
           "type": "mcq",
-          "prompt": "Pour une incidence de $50°$ de l'air vers le verre, le tableau donne un angle de réfraction de :",
+          "prompt": "Dans une expérience air-verre (verre d'indice $1{,}5$), on mesure : $30°$ donne $19{,}5°$ ; $40°$ donne $25{,}5°$ ; $50°$ donne $31°$. Pour une incidence de $50°$, l'angle de réfraction vaut :",
           "options": [
             "$50°$",
             "$75°$",
@@ -451,12 +451,12 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "$31°$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la dernière ligne du tableau du §2.2.2 : $i_2 = 31°$, inférieur à $i_1$ car le verre est plus réfringent que l'air."
+          "explanation": "La mesure donne $i_2 = 31°$, inférieur à $i_1 = 50°$ : le verre est plus réfringent que l'air, le rayon se rapproche de la normale."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p02_q5",
           "type": "mcq",
-          "prompt": "Le rapport $\\frac{\\sin i_1}{\\sin i_2}$ calculé dans l'expérience air-verre vaut environ :",
+          "prompt": "Dans une expérience air-verre ($n_1 = 1$, $n_2 = 1{,}5$), on mesure $i_2 = 19{,}5°$ pour $i_1 = 30°$, $i_2 = 25{,}5°$ pour $i_1 = 40°$ et $i_2 = 31°$ pour $i_1 = 50°$. Le rapport $\\frac{\\sin i_1}{\\sin i_2}$ vaut environ :",
           "options": [
             "$1{,}5$, comme le rapport des indices $\\frac{n_2}{n_1}$",
             "$1{,}0$ pour toutes les mesures",
@@ -464,7 +464,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "Il varie du simple au triple"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Ce sont les valeurs de la dernière ligne du tableau du §2.2.2, aux erreurs de mesure près."
+          "explanation": "Les calculs donnent $1{,}51$ ; $1{,}50$ ; $1{,}48$ : le rapport est constant, voisin de $1{,}5 = \\frac{n_2}{n_1}$, aux erreurs de mesure près."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p02_q6",
@@ -486,7 +486,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
       "order": 3,
       "title": "Les lois de Snell-Descartes pour la réfraction",
       "summary": "Première loi : le rayon réfracté est dans le plan d'incidence ; deuxième loi : n1 sin i1 = n2 sin i2.",
-      "conceptExplanation": "Les lois de la réfraction, appelées lois de Descartes-Snell, découlent de l'étude expérimentale.\nPremière loi : le rayon réfracté et le rayon incident appartiennent à un même plan, appelé plan d'incidence.\nDeuxième loi : l'angle de réfraction $i_2$ et l'angle d'incidence $i_1$ sont liés par la relation $n_1 \\sin i_1 = n_2 \\sin i_2$, où $n_1$ et $n_2$ sont les indices des deux milieux.\nLorsque $n_1 < n_2$, le milieu 2 est plus réfringent que le milieu 1 et l'on a $i_1 > i_2$ : le rayon se rapproche de la normale, comme dans le passage de l'air à l'eau ou au verre.\nL'exercice 4 demande d'énoncer la deuxième loi de réflexion séparément : pour la réflexion, les angles d'incidence et de réflexion sont égaux (le corrigé du document y répète par erreur la loi de réfraction).",
+      "conceptExplanation": "Les lois de la réfraction, appelées lois de Descartes-Snell, découlent de l'étude expérimentale.\nPremière loi : le rayon réfracté et le rayon incident appartiennent à un même plan, appelé plan d'incidence.\nDeuxième loi : l'angle de réfraction $i_2$ et l'angle d'incidence $i_1$ sont liés par la relation $n_1 \\sin i_1 = n_2 \\sin i_2$, où $n_1$ et $n_2$ sont les indices des deux milieux.\nLorsque $n_1 < n_2$, le milieu 2 est plus réfringent que le milieu 1 et l'on a $i_1 > i_2$ : le rayon se rapproche de la normale, comme dans le passage de l'air à l'eau ou au verre.\nAttention : la deuxième loi de la réflexion est différente : l'angle de réflexion est égal à l'angle d'incidence. Il ne faut pas la confondre avec la relation de la réfraction.",
       "keyRule": "La loi à appliquer dans tous les calculs : $n_1 \\sin i_1 = n_2 \\sin i_2$, après avoir identifié le milieu le plus réfringent.",
       "formulas": [
         {
@@ -496,14 +496,14 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'exercice 4 : de l'incidence à la réfraction air-eau",
+        "title": "De l'incidence à la réfraction air-eau",
         "statement": "Un rayon arrive sur la surface de l'eau ($n_2 = 1{,}33$) en faisant un angle de $30°$ avec la surface ; l'indice de l'air est $n_1 = 1{,}00$. Détermine l'angle d'incidence, l'angle de réflexion et l'angle de réfraction.",
         "methodSteps": [
           "L'angle d'incidence se mesure depuis la normale : $i_1 = 90° - 30° = 60°$.",
           "Par la deuxième loi de la réflexion, l'angle de réflexion vaut $r = i_1 = 60°$.",
           "Par la loi de Snell-Descartes, $\\sin i_2 = \\frac{n_1 \\sin i_1}{n_2} = \\frac{\\sin 60°}{1{,}33}$, d'où $i_2 \\approx 40{,}6°$."
         ],
-        "conclusion": "Ce sont les résultats du corrigé de l'exercice 4 (qui arrondit l'angle réfracté à $40°$)."
+        "conclusion": "L'angle d'incidence vaut $90° - 30° = 60°$ ; l'angle de réflexion vaut aussi $60°$ ; pour la réfraction, $\\sin i_2 = \\frac{\\sin 60°}{1{,}33} \\approx 0{,}651$, soit $i_2 \\approx 40{,}6°$ (environ $40°$)."
       },
       "structuredSteps": [
         {
@@ -524,7 +524,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "L'indice du premier milieu est toujours le plus grand"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la première loi du §2.2.4, commune dans son principe à celle de la réflexion."
+            "explanation": "La première loi de la réfraction a la même forme que celle de la réflexion : le rayon incident, le rayon réfracté et la normale sont dans le plan d'incidence."
           }
         },
         {
@@ -545,7 +545,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "$\\sin i_1 = \\sin i_2$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la relation du §2.2.4 ; la forme avec les angles sans sinus serait celle d'une proportionnalité qui n'existe pas."
+            "explanation": "La relation lie les sinus des angles, pas les angles eux-mêmes : $n_1 \\sin i_1 = n_2 \\sin i_2$. Les angles ne sont pas proportionnels."
           }
         },
         {
@@ -554,7 +554,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "Le milieu le plus réfringent a le plus grand indice",
           "stepTheme": "Le milieu le plus réfringent a le plus grand indice",
           "stepBadge": "Le milieu le plus réfringent a le plus grand indice",
-          "paragraphText": "Lorsque le rayon passe d'un milieu 1 d'indice $n_1$ à un milieu 2 d'indice $n_2$ avec $n_1 < n_2$, le document dit que le milieu 2 est plus réfringent que le milieu 1.\nDans ce cas, $i_1 > i_2$ : par exemple, l'eau ($1{,}33$) est plus réfringente que l'air ($1$).",
+          "paragraphText": "Lorsque le rayon passe d'un milieu 1 d'indice $n_1$ à un milieu 2 d'indice $n_2$ avec $n_1 < n_2$, on dit que le milieu 2 est plus réfringent que le milieu 1.\nDans ce cas, $i_1 > i_2$ : par exemple, l'eau ($1{,}33$) est plus réfringente que l'air ($1$).",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p03_q3",
             "type": "mcq",
@@ -566,7 +566,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "Il est nécessairement liquide"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la définition utilisée au §2.3 : plus réfringent signifie indice plus grand, et le rayon se rapproche alors de la normale."
+            "explanation": "Plus réfringent signifie indice plus grand ; quand la lumière entre dans un milieu plus réfringent, le rayon se rapproche de la normale."
           }
         },
         {
@@ -587,7 +587,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "$40{,}6°$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "On applique $\\sin i_2 = \\frac{\\sin 60°}{1{,}33}$ : c'est le calcul des corrigés des exercices 4 et de la situation ; $32{,}1°$ correspond à une incidence de $45°$."
+            "explanation": "On applique $\\sin i_2 = \\frac{\\sin 60°}{1{,}33} \\approx 0{,}651$, d'où $i_2 \\approx 40{,}6°$ ; $32{,}1°$ correspondrait à une incidence de $45°$."
           }
         },
         {
@@ -596,7 +596,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "Ne pas confondre la loi de réflexion et la loi de réfraction",
           "stepTheme": "Ne pas confondre la loi de réflexion et la loi de réfraction",
           "stepBadge": "Ne pas confondre la loi de réflexion et la loi de réfraction",
-          "paragraphText": "Piège, présent dans le corrigé de l'exercice 4 : à la question sur la deuxième loi de réflexion, le document répète par erreur la relation de réfraction.\nLa deuxième loi de réflexion dit que l'angle de réflexion égale l'angle d'incidence ; la relation $n_1 \\sin i_1 = n_2 \\sin i_2$ est celle de la réfraction.",
+          "paragraphText": "Piège fréquent : quand on demande la deuxième loi de la réflexion, on écrit parfois par erreur la relation de la réfraction.\nLa deuxième loi de réflexion dit que l'angle de réflexion égale l'angle d'incidence ; la relation $n_1 \\sin i_1 = n_2 \\sin i_2$ est celle de la réfraction.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p03_q5",
             "type": "mcq",
@@ -608,7 +608,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "Le rayon réfléchi change de milieu"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la loi des angles du §1.2.3 ; le corrigé de l'exercice 4 la confond avec la loi de réfraction, signalé dans le rapport de conversion."
+            "explanation": "Pour la réflexion, la loi des angles est $r = i$ ; la relation $n_1 \\sin i_1 = n_2 \\sin i_2$ concerne la réfraction, quand la lumière change de milieu."
           }
         },
         {
@@ -617,7 +617,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "Air vers verre sous 30° : i2 ≈ 19,5°",
           "stepTheme": "Air vers verre sous 30° : i2 ≈ 19,5°",
           "stepBadge": "Air vers verre sous 30° : i2 ≈ 19,5°",
-          "paragraphText": "L'exercice 5 commence par un prisme en verre d'indice $n = 1{,}52$ frappé sous $30°$ ; pour le verre de l'expérience ($n_2 = 1{,}5$), le tableau donne $19{,}5°$.\nLa loi donne le même ordre de grandeur : $\\sin i_2 = \\frac{\\sin 30°}{1{,}5}$, soit $i_2 \\approx 19{,}5°$ ; le rayon se rapproche nettement de la normale.",
+          "paragraphText": "Exemple : un rayon passe de l'air dans un verre d'indice $n_2 = 1{,}5$ sous une incidence de $30°$ ; l'expérience donne un angle de réfraction de $19{,}5°$.\nLa loi donne le même résultat : $\\sin i_2 = \\frac{\\sin 30°}{1{,}5}$, soit $i_2 \\approx 19{,}5°$ ; le rayon se rapproche nettement de la normale.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p03_q6",
             "type": "mcq",
@@ -629,7 +629,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "$48{,}8°$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la première ligne utile du tableau expérimental, cohérente avec la loi de Snell-Descartes."
+            "explanation": "$\\sin i_2 = \\frac{\\sin 30°}{1{,}5} \\approx 0{,}333$, donc $i_2 \\approx 19{,}5°$, ce que confirme la mesure expérimentale."
           }
         }
       ],
@@ -645,7 +645,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "L'indice du premier milieu est toujours le plus grand"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la première loi du §2.2.4, commune dans son principe à celle de la réflexion."
+          "explanation": "La première loi de la réfraction a la même forme que celle de la réflexion : le rayon incident, le rayon réfracté et la normale sont dans le plan d'incidence."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p03_q2",
@@ -658,7 +658,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "$\\sin i_1 = \\sin i_2$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la relation du §2.2.4 ; la forme avec les angles sans sinus serait celle d'une proportionnalité qui n'existe pas."
+          "explanation": "La relation lie les sinus des angles, pas les angles eux-mêmes : $n_1 \\sin i_1 = n_2 \\sin i_2$. Les angles ne sont pas proportionnels."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p03_q3",
@@ -671,7 +671,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "Il est nécessairement liquide"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la définition utilisée au §2.3 : plus réfringent signifie indice plus grand, et le rayon se rapproche alors de la normale."
+          "explanation": "Plus réfringent signifie indice plus grand ; quand la lumière entre dans un milieu plus réfringent, le rayon se rapproche de la normale."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p03_q4",
@@ -684,7 +684,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "$40{,}6°$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "On applique $\\sin i_2 = \\frac{\\sin 60°}{1{,}33}$ : c'est le calcul des corrigés des exercices 4 et de la situation ; $32{,}1°$ correspond à une incidence de $45°$."
+          "explanation": "On applique $\\sin i_2 = \\frac{\\sin 60°}{1{,}33} \\approx 0{,}651$, d'où $i_2 \\approx 40{,}6°$ ; $32{,}1°$ correspondrait à une incidence de $45°$."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p03_q5",
@@ -697,7 +697,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "Le rayon réfléchi change de milieu"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la loi des angles du §1.2.3 ; le corrigé de l'exercice 4 la confond avec la loi de réfraction, signalé dans le rapport de conversion."
+          "explanation": "Pour la réflexion, la loi des angles est $r = i$ ; la relation $n_1 \\sin i_1 = n_2 \\sin i_2$ concerne la réfraction, quand la lumière change de milieu."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p03_q6",
@@ -710,7 +710,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "$48{,}8°$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la première ligne utile du tableau expérimental, cohérente avec la loi de Snell-Descartes."
+          "explanation": "$\\sin i_2 = \\frac{\\sin 30°}{1{,}5} \\approx 0{,}333$, donc $i_2 \\approx 19{,}5°$, ce que confirme la mesure expérimentale."
         }
       ]
     },
@@ -729,14 +729,14 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'activité d'application 2, corrigée : air vers eau sous 45°",
+        "title": "Air vers eau sous 45° : angle réfracté et angle limite",
         "statement": "Un rayon arrive à la surface de l'eau ($n_2 = 1{,}33$) avec un angle d'incidence de $45°$ ; l'indice de l'air est $n_1 = 1$. Détermine l'angle de réfraction, puis l'angle limite de réfraction.",
         "methodSteps": [
           "Le milieu le plus réfringent est l'eau, car $n_2 > n_1$ : le rayon réfracté se rapproche de la normale.",
           "Loi de Snell-Descartes : $\\sin i_2 = \\frac{\\sin 45°}{1{,}33} \\approx 0{,}532$, d'où $i_2 \\approx 32{,}1°$.",
           "Angle limite : $\\sin L = \\frac{n_1}{n_2} = \\frac{1}{1{,}33} \\approx 0{,}752$, d'où $L \\approx 48{,}8°$."
         ],
-        "conclusion": "Le corrigé du document calcule par erreur avec $\\sin 60°$ et annonce $40°$ ; pour l'incidence de $45°$ de l'énoncé, la valeur exacte est $32{,}1°$, et l'angle limite vaut $48{,}8°$."
+        "conclusion": "Sous $45°$ : $\\sin i_2 = \\frac{\\sin 45°}{1{,}33} \\approx 0{,}532$, donc $i_2 \\approx 32{,}1°$. L'angle limite vérifie $\\sin L = \\frac{1}{1{,}33} \\approx 0{,}752$, donc $L \\approx 48{,}8°$."
       },
       "structuredSteps": [
         {
@@ -757,7 +757,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "Il ne dépend d'aucune incidence"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la construction du §2.3 : pour $i_1 = 90°$, $\\sin i_1 = 1$ et $i_2$ atteint sa valeur maximale $L$."
+            "explanation": "Pour $i_1 = 90°$ (rayon rasant), $\\sin i_1 = 1$ est maximal, donc $i_2$ atteint sa valeur maximale $L$."
           }
         },
         {
@@ -766,7 +766,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "La relation sin L = n1/n2",
           "stepTheme": "La relation sin L = n1/n2",
           "stepBadge": "La relation sin L = n1/n2",
-          "paragraphText": "En remplaçant $i_1$ par $90°$ et $i_2$ par $L$ dans la loi de Snell-Descartes, on obtient $n_2 \\sin L = n_1$.\nD'où la relation du document : $\\sin L = \\frac{n_1}{n_2}$, valable dans le cas $n_1 < n_2$.",
+          "paragraphText": "En remplaçant $i_1$ par $90°$ et $i_2$ par $L$ dans la loi de Snell-Descartes, on obtient $n_2 \\sin L = n_1$.\nD'où la relation : $\\sin L = \\frac{n_1}{n_2}$, valable dans le cas $n_1 < n_2$.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p04_q2",
             "type": "mcq",
@@ -778,7 +778,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "$L = 90°$ dans tous les cas"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la relation du §2.3 ; le rapport inverse servira pour la réflexion totale, quand $n_1 > n_2$."
+            "explanation": "On remplace $i_1 = 90°$ et $i_2 = L$ dans $n_1 \\sin i_1 = n_2 \\sin i_2$ : $n_1 = n_2 \\sin L$. Le rapport inverse $\\frac{n_2}{n_1}$ servira pour la réflexion totale, quand $n_1 > n_2$."
           }
         },
         {
@@ -787,7 +787,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "Air vers eau : L ≈ 48,8°",
           "stepTheme": "Air vers eau : L ≈ 48,8°",
           "stepBadge": "Air vers eau : L ≈ 48,8°",
-          "paragraphText": "Pour l'air ($n_1 = 1$) et l'eau ($n_2 = 1{,}33$) : $\\sin L = \\frac{1}{1{,}33} \\approx 0{,}752$.\nL'arcsinus donne $L \\approx 48{,}8°$ ; le corrigé de l'exercice 4 annonce par erreur $76{,}19°$ pour ce même calcul, alors que $\\arcsin(0{,}752)$ vaut bien environ $48{,}8°$.",
+          "paragraphText": "Pour l'air ($n_1 = 1$) et l'eau ($n_2 = 1{,}33$) : $\\sin L = \\frac{1}{1{,}33} \\approx 0{,}752$.\nL'arcsinus donne $L \\approx 48{,}8°$ ; vérifie que ta calculatrice est en degrés : $\\arcsin(0{,}752)$ vaut bien environ $48{,}8°$.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p04_q3",
             "type": "mcq",
@@ -799,7 +799,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "$90°$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "On calcule $\\arcsin\\left( \\frac{1}{1{,}33} \\right) \\approx 48{,}8°$ ; la valeur $76{,}19°$ du corrigé de l'exercice 4 est incompatible avec son propre $\\sin L = 0{,}752$."
+            "explanation": "On calcule $\\sin L = \\frac{1}{1{,}33} \\approx 0{,}752$, puis $L = \\arcsin(0{,}752) \\approx 48{,}8°$ ; la valeur $76{,}2°$ ne correspond pas à ce sinus."
           }
         },
         {
@@ -808,7 +808,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "Sous 45° dans l'eau : i2 ≈ 32,1°",
           "stepTheme": "Sous 45° dans l'eau : i2 ≈ 32,1°",
           "stepBadge": "Sous 45° dans l'eau : i2 ≈ 32,1°",
-          "paragraphText": "Pour l'activité 2, l'incidence est de $45°$ : $\\sin i_2 = \\frac{\\sin 45°}{1{,}33} \\approx 0{,}532$.\nL'angle réfracté exact est donc d'environ $32{,}1°$, inférieur à l'angle limite $48{,}8°$, comme il se doit.",
+          "paragraphText": "Exemple : un rayon passe de l'air dans l'eau ($n_2 = 1{,}33$) sous une incidence de $45°$ : $\\sin i_2 = \\frac{\\sin 45°}{1{,}33} \\approx 0{,}532$.\nL'angle réfracté est donc d'environ $32{,}1°$, inférieur à l'angle limite $48{,}8°$, comme il se doit.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p04_q4",
             "type": "mcq",
@@ -820,7 +820,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "$32{,}1°$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est le calcul exact pour l'énoncé de l'activité 2 ; les $40°$ du corrigé correspondent à une incidence de $60°$, pas de $45°$."
+            "explanation": "$\\sin i_2 = \\frac{\\sin 45°}{1{,}33} \\approx 0{,}532$, donc $i_2 \\approx 32{,}1°$ ; la valeur $40°$ correspondrait à une incidence de $60°$, pas de $45°$."
           }
         },
         {
@@ -841,7 +841,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "Oui, si l'eau est profonde"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le sens physique de l'angle limite du §2.3 : $i_2$ atteint $L$ pour $i_1 = 90°$ et ne peut pas aller au-delà."
+            "explanation": "L'angle réfracté atteint sa valeur maximale $L \\approx 48{,}8°$ pour $i_1 = 90°$ (rayon rasant) et ne peut pas aller au-delà : $60°$ est donc impossible."
           }
         },
         {
@@ -878,7 +878,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "Il ne dépend d'aucune incidence"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la construction du §2.3 : pour $i_1 = 90°$, $\\sin i_1 = 1$ et $i_2$ atteint sa valeur maximale $L$."
+          "explanation": "Pour $i_1 = 90°$ (rayon rasant), $\\sin i_1 = 1$ est maximal, donc $i_2$ atteint sa valeur maximale $L$."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p04_q2",
@@ -891,7 +891,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "$L = 90°$ dans tous les cas"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la relation du §2.3 ; le rapport inverse servira pour la réflexion totale, quand $n_1 > n_2$."
+          "explanation": "On remplace $i_1 = 90°$ et $i_2 = L$ dans $n_1 \\sin i_1 = n_2 \\sin i_2$ : $n_1 = n_2 \\sin L$. Le rapport inverse $\\frac{n_2}{n_1}$ servira pour la réflexion totale, quand $n_1 > n_2$."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p04_q3",
@@ -904,7 +904,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "$90°$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "On calcule $\\arcsin\\left( \\frac{1}{1{,}33} \\right) \\approx 48{,}8°$ ; la valeur $76{,}19°$ du corrigé de l'exercice 4 est incompatible avec son propre $\\sin L = 0{,}752$."
+          "explanation": "On calcule $\\sin L = \\frac{1}{1{,}33} \\approx 0{,}752$, puis $L = \\arcsin(0{,}752) \\approx 48{,}8°$ ; la valeur $76{,}2°$ ne correspond pas à ce sinus."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p04_q4",
@@ -917,7 +917,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "$32{,}1°$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est le calcul exact pour l'énoncé de l'activité 2 ; les $40°$ du corrigé correspondent à une incidence de $60°$, pas de $45°$."
+          "explanation": "$\\sin i_2 = \\frac{\\sin 45°}{1{,}33} \\approx 0{,}532$, donc $i_2 \\approx 32{,}1°$ ; la valeur $40°$ correspondrait à une incidence de $60°$, pas de $45°$."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p04_q5",
@@ -930,7 +930,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "Oui, si l'eau est profonde"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le sens physique de l'angle limite du §2.3 : $i_2$ atteint $L$ pour $i_1 = 90°$ et ne peut pas aller au-delà."
+          "explanation": "L'angle réfracté atteint sa valeur maximale $L \\approx 48{,}8°$ pour $i_1 = 90°$ (rayon rasant) et ne peut pas aller au-delà : $60°$ est donc impossible."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p04_q6",
@@ -952,7 +952,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
       "order": 5,
       "title": "La réflexion totale (passage vers un milieu moins réfringent)",
       "summary": "Du milieu le plus réfringent vers le moins réfringent, au-delà de l'incidence limite L, il n'y a plus de rayon réfracté : le rayon est intégralement réfléchi.",
-      "conceptExplanation": "Lorsque le rayon incident passe d'un milieu 1 d'indice $n_1$ à un milieu 2 d'indice $n_2$ tel que $n_1 > n_2$, le milieu 1 est plus réfringent que le milieu 2 et $i_1 < i_2$ : le rayon réfracté s'écarte de la normale.\nPour $i_2 = 90°$ ($\\sin i_2 = 1$), l'angle d'incidence atteint sa valeur maximale $L$, telle que $\\sin L = \\frac{n_2}{n_1}$.\nSi $i_1 > L$, le rayon incident est intégralement réfléchi par la surface de séparation : c'est la réflexion totale ; il n'existe plus de rayon réfracté.\nLe document résume les trois cas en figures : $i_1 < L$ (réflexion et réfraction coexistent), $i_1 = L$ (rayon réfracté rasant, à $90°$ de la normale) et $i_1 > L$ (réflexion totale). La documentation cite la fibre optique parmi les applications industrielles, en télécommunications, en médecine (endoscopie) et en éclairage.",
+      "conceptExplanation": "Lorsque le rayon incident passe d'un milieu 1 d'indice $n_1$ à un milieu 2 d'indice $n_2$ tel que $n_1 > n_2$, le milieu 1 est plus réfringent que le milieu 2 et $i_1 < i_2$ : le rayon réfracté s'écarte de la normale.\nPour $i_2 = 90°$ ($\\sin i_2 = 1$), l'angle d'incidence atteint sa valeur maximale $L$, telle que $\\sin L = \\frac{n_2}{n_1}$.\nSi $i_1 > L$, le rayon incident est intégralement réfléchi par la surface de séparation : c'est la réflexion totale ; il n'existe plus de rayon réfracté.\nOn distingue trois cas : $i_1 < L$ (réflexion et réfraction coexistent), $i_1 = L$ (rayon réfracté rasant, à $90°$ de la normale) et $i_1 > L$ (réflexion totale). La fibre optique est une application de la réflexion totale : on l'utilise en télécommunications, en médecine (endoscopie) et en éclairage.",
       "keyRule": "Réflexion totale : passage vers un milieu moins réfringent avec $i_1 > L$ et $\\sin L = \\frac{n_2}{n_1}$ ; plus aucun rayon réfracté.",
       "formulas": [
         {
@@ -969,7 +969,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "Incidence limite : $\\sin L = \\frac{n_2}{n_1} = \\frac{1}{1{,}33} \\approx 0{,}752$, donc $L \\approx 48{,}8°$.",
           "L'incidence $60°$ est supérieure à $L$ : il n'y a pas de rayon réfracté, le rayon est intégralement réfléchi dans l'eau."
         ],
-        "conclusion": "C'est le cas de la figure 3 du document : $i_1 > L$ donne une réflexion totale à la surface de séparation."
+        "conclusion": "Depuis l'eau, $\\sin L = \\frac{1}{1{,}33} \\approx 0{,}752$, soit $L \\approx 48{,}8°$. Comme $i_1 = 60° > L$, il n'y a pas de rayon réfracté : le rayon est totalement réfléchi à la surface de séparation."
       },
       "structuredSteps": [
         {
@@ -999,7 +999,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "La condition sur les indices : n1 > n2",
           "stepTheme": "La condition sur les indices : n1 > n2",
           "stepBadge": "La condition sur les indices : n1 > n2",
-          "paragraphText": "La réflexion totale n'est possible que si le rayon va du milieu le plus réfringent vers le milieu le moins réfringent.\nLe document l'écrit $n_1 > n_2$ : alors $i_1 < i_2$, le rayon réfracté s'écarte de la normale et peut atteindre $90°$.",
+          "paragraphText": "La réflexion totale n'est possible que si le rayon va du milieu le plus réfringent vers le milieu le moins réfringent.\nCela s'écrit $n_1 > n_2$ : alors $i_1 < i_2$, le rayon réfracté s'écarte de la normale et peut atteindre $90°$.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p05_q2",
             "type": "mcq",
@@ -1041,7 +1041,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "Les trois cas : avant, à et après la limite",
           "stepTheme": "Les trois cas : avant, à et après la limite",
           "stepBadge": "Les trois cas : avant, à et après la limite",
-          "paragraphText": "Piège : à l'incidence limite exacte, il existe encore un rayon réfracté, rasant ; la réflexion totale ne commence qu'au-delà. Le résumé des cas du document distingue trois figures.\n• $i_1 < L$ : rayon réfléchi et rayon réfracté coexistent.\n• $i_1 = L$ : le rayon réfracté rase la surface, à $90°$ de la normale.\n• $i_1 > L$ : réflexion totale, sans rayon réfracté.",
+          "paragraphText": "Piège : à l'incidence limite exacte, il existe encore un rayon réfracté, rasant ; la réflexion totale ne commence qu'au-delà. On distingue trois cas.\n• $i_1 < L$ : rayon réfléchi et rayon réfracté coexistent.\n• $i_1 = L$ : le rayon réfracté rase la surface, à $90°$ de la normale.\n• $i_1 > L$ : réflexion totale, sans rayon réfracté.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p05_q4",
             "type": "mcq",
@@ -1053,7 +1053,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "Est confondu avec le rayon incident"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la figure 2 du résumé des cas : à la limite, le rayon réfracté fait $90°$ avec la normale."
+            "explanation": "À la limite, $i_2 = 90°$ : le rayon réfracté rase la surface de séparation ; la réflexion totale ne commence que pour $i_1 > L$."
           }
         },
         {
@@ -1062,7 +1062,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "Sous 60° depuis l'eau : réflexion totale",
           "stepTheme": "Sous 60° depuis l'eau : réflexion totale",
           "stepBadge": "Sous 60° depuis l'eau : réflexion totale",
-          "paragraphText": "Depuis l'eau vers l'air, l'incidence limite vaut $48{,}8°$.\nUne incidence de $60°$, supérieure à cette limite, ne donne donc aucun rayon réfracté dans l'air : le rayon repart dans l'eau par réflexion totale, comme le rayon de la figure 3 du document.",
+          "paragraphText": "Depuis l'eau vers l'air, l'incidence limite vaut $48{,}8°$.\nUne incidence de $60°$, supérieure à cette limite, ne donne donc aucun rayon réfracté dans l'air : la surface agit comme un miroir et le rayon repart dans l'eau par réflexion totale.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p05_q5",
             "type": "mcq",
@@ -1074,7 +1074,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "Une réflexion totale : aucun rayon réfracté"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est le cas $i_1 > L$ de la figure 3 : la surface se comporte comme un miroir parfait pour ce rayon."
+            "explanation": "Comme $i_1 = 60° > L = 48{,}8°$, c'est la réflexion totale : la surface se comporte comme un miroir parfait pour ce rayon."
           }
         },
         {
@@ -1083,11 +1083,11 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "La fibre optique : une application de la réflexion totale",
           "stepTheme": "La fibre optique : une application de la réflexion totale",
           "stepBadge": "La fibre optique : une application de la réflexion totale",
-          "paragraphText": "La documentation du document est consacrée aux applications industrielles de la fibre optique.\nElle la cite en télécommunications (liaisons urbaines, inter-urbaines et sous-marines), en médecine (endoscopie, chirurgie au laser) et en éclairage ; le guidage de la lumière dans la fibre repose sur la réflexion totale.",
+          "paragraphText": "La fibre optique a de nombreuses applications industrielles.\nOn l'utilise en télécommunications (liaisons urbaines, inter-urbaines et sous-marines), en médecine (endoscopie, chirurgie au laser) et en éclairage ; le guidage de la lumière dans la fibre repose sur la réflexion totale.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p05_q6",
             "type": "mcq",
-            "prompt": "D'après la documentation, la fibre optique est utilisée notamment :",
+            "prompt": "La fibre optique, qui guide la lumière par réflexion totale, est utilisée notamment :",
             "options": [
               "En télécommunications et en médecine (endoscopie)",
               "Uniquement pour fabriquer des miroirs",
@@ -1095,7 +1095,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "Uniquement en astronomie ancienne"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Ce sont les domaines listés dans la partie IV (documentation) du document : télécommunications, audiovisuel, médecine, éclairage et signalisation."
+            "explanation": "La fibre optique sert en télécommunications, en audiovisuel, en médecine (endoscopie, chirurgie au laser), en éclairage et en signalisation."
           }
         }
       ],
@@ -1150,7 +1150,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "Est confondu avec le rayon incident"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la figure 2 du résumé des cas : à la limite, le rayon réfracté fait $90°$ avec la normale."
+          "explanation": "À la limite, $i_2 = 90°$ : le rayon réfracté rase la surface de séparation ; la réflexion totale ne commence que pour $i_1 > L$."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p05_q5",
@@ -1163,12 +1163,12 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "Une réflexion totale : aucun rayon réfracté"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est le cas $i_1 > L$ de la figure 3 : la surface se comporte comme un miroir parfait pour ce rayon."
+          "explanation": "Comme $i_1 = 60° > L = 48{,}8°$, c'est la réflexion totale : la surface se comporte comme un miroir parfait pour ce rayon."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p05_q6",
           "type": "mcq",
-          "prompt": "D'après la documentation, la fibre optique est utilisée notamment :",
+          "prompt": "La fibre optique, qui guide la lumière par réflexion totale, est utilisée notamment :",
           "options": [
             "En télécommunications et en médecine (endoscopie)",
             "Uniquement pour fabriquer des miroirs",
@@ -1176,7 +1176,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "Uniquement en astronomie ancienne"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Ce sont les domaines listés dans la partie IV (documentation) du document : télécommunications, audiovisuel, médecine, éclairage et signalisation."
+          "explanation": "La fibre optique sert en télécommunications, en audiovisuel, en médecine (endoscopie, chirurgie au laser), en éclairage et en signalisation."
         }
       ]
     },
@@ -1184,8 +1184,8 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
       "id": "premiere_c_physique_l13_reflexion_refraction_p06",
       "order": 6,
       "title": "Applications : cuve d'eau avec miroir et prisme en verre",
-      "summary": "La situation d'évaluation combine réfraction, réflexion sur un miroir plan et nouvelle réfraction à la sortie ; l'exercice 5 applique la loi au prisme.",
-      "conceptExplanation": "Dans la situation d'évaluation, un rayon laser arrive à la surface libre de l'eau d'une cuve sous une incidence $i_1 = 60°$ ; un miroir plan est placé au fond de la cuve. L'indice de l'air vaut $n_1 = 1$ (l'énoncé du document écrit $1{,}33$ par erreur pour l'air) et celui de l'eau $n_2 = 1{,}33$.\nÀ l'entrée, la loi de Snell-Descartes donne $\\sin i_2 = \\frac{\\sin 60°}{1{,}33}$, soit $i_2 \\approx 40{,}6°$ : le rayon se rapproche de la normale en entrant dans l'eau.\nSur le miroir plan du fond, la loi de la réflexion donne un angle réfléchi égal à l'angle d'incidence sur le miroir, soit environ $40{,}6°$ par rapport à la normale ; le trajet du rayon dans la cuve est donc symétrique, décrit en mots : descente déviée vers la normale, réflexion au fond, remontée symétrique.\nÀ la sortie de l'eau, le rayon repasse dans l'air avec la même géométrie qu'à l'entrée : par retour inverse, il ressort sous un angle de $60°$ par rapport à la normale (le corrigé annonce $58{,}74°$ en utilisant l'arrondi $40°$ au lieu de $40{,}6°$). L'exercice 5 suit le même schéma dans un prisme de verre d'indice $1{,}52$ : incidence de $30°$, réfraction à environ $19{,}2°$, puis retour dans l'air à $30°$.",
+      "summary": "Un problème complet combine réfraction, réflexion sur un miroir plan et nouvelle réfraction à la sortie ; le même raisonnement s'applique à un prisme en verre.",
+      "conceptExplanation": "Exemple : un rayon laser arrive à la surface libre de l'eau d'une cuve sous une incidence $i_1 = 60°$ ; un miroir plan est placé au fond de la cuve. L'indice de l'air vaut $n_1 = 1$ et celui de l'eau $n_2 = 1{,}33$.\nÀ l'entrée, la loi de Snell-Descartes donne $\\sin i_2 = \\frac{\\sin 60°}{1{,}33}$, soit $i_2 \\approx 40{,}6°$ : le rayon se rapproche de la normale en entrant dans l'eau.\nSur le miroir plan du fond, la loi de la réflexion donne un angle réfléchi égal à l'angle d'incidence sur le miroir, soit environ $40{,}6°$ par rapport à la normale ; le trajet du rayon dans la cuve est donc symétrique, décrit en mots : descente déviée vers la normale, réflexion au fond, remontée symétrique.\nÀ la sortie de l'eau, le rayon repasse dans l'air avec la même géométrie qu'à l'entrée : par retour inverse, il ressort sous un angle de $60°$ par rapport à la normale (arrondir $i_2$ à $40°$ en cours de calcul donnerait à tort environ $58{,}7°$). Autre exemple : un rayon laser frappe un prisme en verre d'indice $1{,}52$ sous une incidence de $30°$ : il est réfracté à environ $19{,}2°$, puis, s'il repasse dans l'air avec ce même angle, il ressort à $30°$.",
       "keyRule": "Enchaîner les lois dans l'ordre du trajet : réfraction à l'entrée, réflexion sur le miroir, réfraction à la sortie, et vérifier par le retour inverse.",
       "formulas": [
         {
@@ -1203,7 +1203,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "Sur le miroir plan : l'angle réfléchi égale l'angle d'arrivée sur le miroir, soit environ $40{,}6°$ par rapport à la normale ; le trajet est symétrique.",
           "Sortie : le rayon repasse de l'eau à l'air avec la géométrie inverse de l'entrée, donc sous $60°$ par rapport à la normale."
         ],
-        "conclusion": "Ce sont les résultats de la situation d'évaluation, avec la valeur exacte de sortie ($60°$) au lieu des $58{,}74°$ obtenus par le corrigé avec l'arrondi $i_2 = 40°$."
+        "conclusion": "Entrée : $i_2 \\approx 40{,}6°$ ; réflexion sur le miroir : $40{,}6°$ ; sortie : $60°$, comme à l'entrée. Arrondir $i_2$ à $40°$ en cours de calcul donnerait à tort $58{,}7°$ : on garde les valeurs précises jusqu'au bout."
       },
       "structuredSteps": [
         {
@@ -1216,7 +1216,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p06_q1",
             "type": "mcq",
-            "prompt": "Dans la situation de la cuve, le milieu le plus réfringent est :",
+            "prompt": "Un rayon laser passe de l'air ($n_1 = 1$) dans l'eau d'une cuve ($n_2 = 1{,}33$). Le milieu le plus réfringent est :",
             "options": [
               "L'eau, car son indice $1{,}33$ est supérieur à celui de l'air",
               "L'air, car le rayon y va plus vite",
@@ -1224,7 +1224,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "Aucun : les indices écrits dans l'énoncé sont égaux et utilisables tels quels"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le corrigé commence ainsi, avec $n_1 = 1$ pour l'air ; l'énoncé écrit $1{,}33$ pour l'air par erreur, ce qui donnerait deux indices égaux et aucune déviation."
+            "explanation": "On compare les indices : $1{,}33 > 1$, donc l'eau est plus réfringente que l'air ; si les deux indices étaient égaux, le rayon ne serait pas dévié."
           }
         },
         {
@@ -1237,7 +1237,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p06_q2",
             "type": "mcq",
-            "prompt": "L'angle réfracté à l'entrée de la cuve (incidence $60°$) vaut environ :",
+            "prompt": "Un rayon laser passe de l'air ($n_1 = 1$) dans l'eau d'une cuve ($n_2 = 1{,}33$) sous une incidence de $60°$. L'angle réfracté vaut environ :",
             "options": [
               "$60°$",
               "$40{,}6°$",
@@ -1245,7 +1245,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "$32{,}1°$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le calcul de la question 3.1 de la situation : $i_2 \\approx 40{,}6°$, arrondi à $40°$ dans le corrigé."
+            "explanation": "$\\sin i_2 = \\frac{\\sin 60°}{1{,}33} \\approx 0{,}651$, donc $i_2 \\approx 40{,}6°$ (environ $40°$ si l'on arrondit)."
           }
         },
         {
@@ -1279,7 +1279,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p06_q4",
             "type": "mcq",
-            "prompt": "L'angle avec lequel le rayon ressort de l'eau vaut :",
+            "prompt": "Un rayon laser entre dans l'eau d'une cuve ($n = 1{,}33$) sous $60°$ et y est réfracté à $40{,}6°$ ; il se réfléchit sur un miroir plan au fond, puis remonte vers la surface. L'angle avec lequel il ressort de l'eau vaut :",
             "options": [
               "$40{,}6°$",
               "$48{,}8°$",
@@ -1287,20 +1287,20 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "$60°$, comme à l'entrée, par retour inverse"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le trajet est symétrique : la sortie annule la déviation de l'entrée. Les $58{,}74°$ du corrigé viennent de l'arrondi $i_2 = 40°$ utilisé à la place de $40{,}6°$."
+            "explanation": "Le trajet est symétrique : le rayon remonte à $40{,}6°$ de la normale, et $\\sin i = 1{,}33 \\times \\sin 40{,}6° \\approx 0{,}866$ donne $i = 60°$. Arrondir $i_2$ à $40°$ donnerait à tort $58{,}7°$."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Le prisme de l'exercice 5 : 30° puis 19,2°",
-          "stepTheme": "Le prisme de l'exercice 5 : 30° puis 19,2°",
-          "stepBadge": "Le prisme de l'exercice 5 : 30° puis 19,2°",
-          "paragraphText": "Dans l'exercice 5, un rayon laser frappe un prisme en verre d'indice $n = 1{,}52$ sous une incidence de $30°$.\nLa loi de Snell-Descartes donne $\\sin \\theta_2 = \\frac{\\sin 30°}{1{,}52}$, soit $\\theta_2 \\approx 19{,}2°$ dans le verre : le rayon se rapproche de la normale.",
+          "stepTitle": "Le prisme en verre : 30° puis 19,2°",
+          "stepTheme": "Le prisme en verre : 30° puis 19,2°",
+          "stepBadge": "Le prisme en verre : 30° puis 19,2°",
+          "paragraphText": "Exemple : un rayon laser frappe un prisme en verre d'indice $n = 1{,}52$ sous une incidence de $30°$.\nLa loi de Snell-Descartes donne $\\sin \\theta_2 = \\frac{\\sin 30°}{1{,}52}$, soit $\\theta_2 \\approx 19{,}2°$ dans le verre : le rayon se rapproche de la normale.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p06_q5",
             "type": "mcq",
-            "prompt": "L'angle de réfraction dans le prisme de l'exercice 5 (incidence $30°$, indice $1{,}52$) vaut environ :",
+            "prompt": "Un rayon laser passe de l'air dans un prisme en verre d'indice $1{,}52$ sous une incidence de $30°$. L'angle de réfraction dans le verre vaut environ :",
             "options": [
               "$19{,}2°$",
               "$30°$",
@@ -1308,7 +1308,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "$48{,}8°$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le calcul de la question 3 du corrigé de l'exercice 5 : $\\theta_2 \\approx 19{,}2°$."
+            "explanation": "$\\sin \\theta_2 = \\frac{\\sin 30°}{1{,}52} = \\frac{0{,}5}{1{,}52} \\approx 0{,}329$, donc $\\theta_2 \\approx 19{,}2°$."
           }
         },
         {
@@ -1317,11 +1317,11 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "Le retour dans l'air redonne l'angle de départ",
           "stepTheme": "Le retour dans l'air redonne l'angle de départ",
           "stepBadge": "Le retour dans l'air redonne l'angle de départ",
-          "paragraphText": "Piège de l'exercice 5 : à la sortie du prisme, le rayon repasse du verre à l'air ; le corrigé du document annonce un angle de $40{,}8°$, incompatible avec ses propres données.\nPar retour inverse, avec le même angle dans le verre ($19{,}2°$) et les mêmes indices, le rayon ressort sous l'angle de départ : $30°$.",
+          "paragraphText": "Piège : à la sortie, le rayon repasse du verre à l'air ; une réponse comme $40{,}8°$ est incompatible avec les données.\nPar retour inverse, avec le même angle dans le verre ($19{,}2°$) et les mêmes indices, le rayon ressort sous l'angle de départ : $30°$.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p06_q6",
             "type": "mcq",
-            "prompt": "À son retour dans l'air, le rayon de l'exercice 5 ressort sous un angle de :",
+            "prompt": "Un rayon entre dans un prisme en verre d'indice $1{,}52$ sous $30°$ et s'y propage à $19{,}2°$ de la normale ; il repasse ensuite dans l'air en arrivant sur la surface avec ce même angle de $19{,}2°$. Il ressort sous un angle de :",
             "options": [
               "$19{,}2°$",
               "$30°$, l'angle d'incidence initial, par retour inverse",
@@ -1329,7 +1329,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "$60°$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "On vérifie : $\\sin \\theta_3 = 1{,}52 \\times \\sin 19{,}2° \\approx 0{,}5$, donc $\\theta_3 = 30°$ ; la valeur $40{,}8°$ du corrigé ne correspond pas à ce calcul."
+            "explanation": "On vérifie : $\\sin \\theta_3 = 1{,}52 \\times \\sin 19{,}2° \\approx 0{,}5$, donc $\\theta_3 = 30°$ ; la valeur $40{,}8°$ ne correspond pas à ce calcul."
           }
         }
       ],
@@ -1337,7 +1337,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p06_q1",
           "type": "mcq",
-          "prompt": "Dans la situation de la cuve, le milieu le plus réfringent est :",
+          "prompt": "Un rayon laser passe de l'air ($n_1 = 1$) dans l'eau d'une cuve ($n_2 = 1{,}33$). Le milieu le plus réfringent est :",
           "options": [
             "L'eau, car son indice $1{,}33$ est supérieur à celui de l'air",
             "L'air, car le rayon y va plus vite",
@@ -1345,12 +1345,12 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "Aucun : les indices écrits dans l'énoncé sont égaux et utilisables tels quels"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le corrigé commence ainsi, avec $n_1 = 1$ pour l'air ; l'énoncé écrit $1{,}33$ pour l'air par erreur, ce qui donnerait deux indices égaux et aucune déviation."
+          "explanation": "On compare les indices : $1{,}33 > 1$, donc l'eau est plus réfringente que l'air ; si les deux indices étaient égaux, le rayon ne serait pas dévié."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p06_q2",
           "type": "mcq",
-          "prompt": "L'angle réfracté à l'entrée de la cuve (incidence $60°$) vaut environ :",
+          "prompt": "Un rayon laser passe de l'air ($n_1 = 1$) dans l'eau d'une cuve ($n_2 = 1{,}33$) sous une incidence de $60°$. L'angle réfracté vaut environ :",
           "options": [
             "$60°$",
             "$40{,}6°$",
@@ -1358,7 +1358,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "$32{,}1°$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le calcul de la question 3.1 de la situation : $i_2 \\approx 40{,}6°$, arrondi à $40°$ dans le corrigé."
+          "explanation": "$\\sin i_2 = \\frac{\\sin 60°}{1{,}33} \\approx 0{,}651$, donc $i_2 \\approx 40{,}6°$ (environ $40°$ si l'on arrondit)."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p06_q3",
@@ -1376,7 +1376,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p06_q4",
           "type": "mcq",
-          "prompt": "L'angle avec lequel le rayon ressort de l'eau vaut :",
+          "prompt": "Un rayon laser entre dans l'eau d'une cuve ($n = 1{,}33$) sous $60°$ et y est réfracté à $40{,}6°$ ; il se réfléchit sur un miroir plan au fond, puis remonte vers la surface. L'angle avec lequel il ressort de l'eau vaut :",
           "options": [
             "$40{,}6°$",
             "$48{,}8°$",
@@ -1384,12 +1384,12 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "$60°$, comme à l'entrée, par retour inverse"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le trajet est symétrique : la sortie annule la déviation de l'entrée. Les $58{,}74°$ du corrigé viennent de l'arrondi $i_2 = 40°$ utilisé à la place de $40{,}6°$."
+          "explanation": "Le trajet est symétrique : le rayon remonte à $40{,}6°$ de la normale, et $\\sin i = 1{,}33 \\times \\sin 40{,}6° \\approx 0{,}866$ donne $i = 60°$. Arrondir $i_2$ à $40°$ donnerait à tort $58{,}7°$."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p06_q5",
           "type": "mcq",
-          "prompt": "L'angle de réfraction dans le prisme de l'exercice 5 (incidence $30°$, indice $1{,}52$) vaut environ :",
+          "prompt": "Un rayon laser passe de l'air dans un prisme en verre d'indice $1{,}52$ sous une incidence de $30°$. L'angle de réfraction dans le verre vaut environ :",
           "options": [
             "$19{,}2°$",
             "$30°$",
@@ -1397,12 +1397,12 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "$48{,}8°$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le calcul de la question 3 du corrigé de l'exercice 5 : $\\theta_2 \\approx 19{,}2°$."
+          "explanation": "$\\sin \\theta_2 = \\frac{\\sin 30°}{1{,}52} = \\frac{0{,}5}{1{,}52} \\approx 0{,}329$, donc $\\theta_2 \\approx 19{,}2°$."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p06_q6",
           "type": "mcq",
-          "prompt": "À son retour dans l'air, le rayon de l'exercice 5 ressort sous un angle de :",
+          "prompt": "Un rayon entre dans un prisme en verre d'indice $1{,}52$ sous $30°$ et s'y propage à $19{,}2°$ de la normale ; il repasse ensuite dans l'air en arrivant sur la surface avec ce même angle de $19{,}2°$. Il ressort sous un angle de :",
           "options": [
             "$19{,}2°$",
             "$30°$, l'angle d'incidence initial, par retour inverse",
@@ -1410,7 +1410,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "$60°$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "On vérifie : $\\sin \\theta_3 = 1{,}52 \\times \\sin 19{,}2° \\approx 0{,}5$, donc $\\theta_3 = 30°$ ; la valeur $40{,}8°$ du corrigé ne correspond pas à ce calcul."
+          "explanation": "On vérifie : $\\sin \\theta_3 = 1{,}52 \\times \\sin 19{,}2° \\approx 0{,}5$, donc $\\theta_3 = 30°$ ; la valeur $40{,}8°$ ne correspond pas à ce calcul."
         }
       ]
     }

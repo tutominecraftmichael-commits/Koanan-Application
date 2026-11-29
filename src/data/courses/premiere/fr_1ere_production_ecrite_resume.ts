@@ -12,7 +12,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
     "premiere_d"
   ],
   "order": 3,
-  "title": "Leçon 3 : La production écrite et le résumé du texte argumentatif",
+  "title": "Leçon 3 : Production écrite et résumé de texte argumentatif",
   "summary": "Au cours de leurs lectures, les élèves de première du Lycée Moderne Alassane Ouattara d’Anyama découvrent « Foot africain : danger ! » d’Alphonse Boolamou de Ligouri et décident d’en retenir l’essentiel. Pour ce faire, ils répondent aux questions posées sur le texte, le résument au quart de son volume et rédigent un texte argumentatif à partir d’un sujet portant sur le problème traité dans le texte.",
   "contentVersion": 2,
   "source": "https://lyc.ecole-ci.org/course/view.php?id=1854",
@@ -22,7 +22,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
       "order": 1,
       "title": "Répondre aux consignes-questions",
       "summary": "Dégager le thème du texte « Foot africain : danger ! » et expliquer en contexte une phrase du texte.",
-      "conceptExplanation": "La première séance apprend à répondre aux consignes-questions posées sur le texte support « Foot africain : danger ! » d’Alphonse Boolamou de Ligouri, paru dans Stades d’Afrique n° 31 du mercredi 05 avril 2006.\nLe sujet comporte trois parties : les questions, le résumé et la production écrite. Les questions sont au nombre de deux : dégager le thème du texte, et expliquer en contexte la phrase « le football professionnel a fini par sacrifier l’idéal de Coubertin sur l’autel du dieu argent ».\nLe thème abordé dans ce texte est : les entraves du football en Afrique. L’explication en contexte retient que le monde du sport est dominé par le désir de gagner de l’argent au détriment de la passion réelle pour le football, et que l’esprit mercantiliste a pris le pas sur la passion et la simple participation au sport.",
+      "conceptExplanation": "La première séance apprend à répondre aux consignes-questions posées sur le texte « Foot africain : danger ! » d’Alphonse Boolamou de Ligouri, paru dans Stades d’Afrique n° 31 du mercredi 05 avril 2006.\nLe sujet comporte trois parties : les questions, le résumé et la production écrite. Les questions sont au nombre de deux : dégager le thème du texte, et expliquer en contexte la phrase « le football professionnel a fini par sacrifier l’idéal de Coubertin sur l’autel du dieu argent ».\nLe thème abordé dans ce texte est : les entraves du football en Afrique. L’explication en contexte retient que le monde du sport est dominé par le désir de gagner de l’argent au détriment de la passion réelle pour le football, et que l’esprit mercantiliste a pris le pas sur la passion et la simple participation au sport.",
       "keyRule": "Réponds exactement à chaque consigne : le thème se dégage en une formule, et une phrase s’explique en contexte, dans le sens qu’elle prend dans le texte.",
       "formulas": [],
       "workedExample": {
@@ -75,7 +75,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "La remplacer par une opinion personnelle"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "L’explication en contexte donne le sens de la phrase dans le texte, comme le fait le corrigé pour la phrase sur Coubertin."
+            "explanation": "L’explication en contexte donne le sens de la phrase dans le texte : la phrase sur Coubertin veut dire que l’argent a remplacé la passion du sport."
           }
         },
         {
@@ -84,11 +84,11 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "stepTitle": "L’idéal de Coubertin sacrifié",
           "stepTheme": "L’idéal de Coubertin sacrifié",
           "stepBadge": "L’idéal de Coubertin sacrifié",
-          "paragraphText": "Exemple du corrigé : la phrase signifie que le monde du sport est dominé par le désir de gagner de l’argent au détriment de la passion réelle pour le football.\nElle signifie aussi que l’esprit mercantiliste a pris le pas sur la passion et la simple participation au sport.",
+          "paragraphText": "Exemple : dans « Foot africain : danger ! », la phrase « le football professionnel a fini par sacrifier l’idéal de Coubertin sur l’autel du dieu argent » signifie que le monde du sport est dominé par le désir de gagner de l’argent au détriment de la passion réelle pour le football.\nElle signifie aussi que l’esprit mercantiliste a pris le pas sur la passion et la simple participation au sport.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p01_q3",
             "type": "mcq",
-            "prompt": "Selon le corrigé, sacrifier l’idéal de Coubertin sur l’autel du dieu argent signifie que :",
+            "prompt": "Dans le texte « Foot africain : danger ! », la phrase « le football professionnel a fini par sacrifier l’idéal de Coubertin sur l’autel du dieu argent » signifie que :",
             "options": [
               "Le football est devenu plus passionnant",
               "Les stades sont devenus plus grands",
@@ -96,7 +96,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "L’esprit mercantiliste a pris le pas sur la passion et la simple participation au sport"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est l’une des deux formulations du corrigé : l’argent domine, au détriment de la passion réelle pour le football."
+            "explanation": "Coubertin, fondateur des Jeux olympiques modernes, défendait la simple participation ; « sacrifier sur l’autel du dieu argent » veut dire que l’argent domine désormais, au détriment de la passion réelle pour le football."
           }
         },
         {
@@ -105,19 +105,19 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "stepTitle": "Les trois parties du sujet",
           "stepTheme": "Les trois parties du sujet",
           "stepBadge": "Les trois parties du sujet",
-          "paragraphText": "Méthode : avant de traiter, repère les trois parties du sujet de la leçon.\n• Les questions sur le texte\n• Le résumé du texte au quart de son volume\n• La production écrite à partir d’une assertion de l’auteur",
+          "paragraphText": "Méthode : avant de traiter, repère les trois parties du sujet.\n• Les questions sur le texte\n• Résumer le texte au quart de son volume\n• La production écrite à partir d’une assertion de l’auteur",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p01_q4",
             "type": "mcq",
             "prompt": "Le sujet de la leçon 3 comporte, après les questions :",
             "options": [
               "Un commentaire composé et une dissertation",
-              "Le résumé du texte et la production écrite",
+              "Un résumé du texte et la production écrite",
               "Une dictée et une récitation",
               "Un exposé oral uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La situation d’apprentissage le dit : répondre aux questions, résumer le texte au quart de son volume et rédiger un texte argumentatif."
+            "explanation": "Le sujet demande trois tâches : répondre aux questions, résumer le texte au quart de son volume et rédiger un texte argumentatif."
           }
         },
         {
@@ -144,14 +144,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Les questions du texte 2 (évaluation)",
-          "stepTheme": "Les questions du texte 2 (évaluation)",
-          "stepBadge": "Les questions du texte 2 (évaluation)",
-          "paragraphText": "Exemple d’application : le texte 2 de Michel Tournier pose trois questions, dégager la structure du texte, expliquer en contexte « nombre d’écrivains écrivent comme ils respirent » et donner la visée argumentative.\nLe corrigé explique que certains écrivains produisent leurs œuvres juste pour le plaisir d’écrire, et que la visée est que le livre n’a d’existence que lorsqu’il est mis à la disposition du lecteur.",
+          "stepTitle": "Les questions sur un texte de Michel Tournier",
+          "stepTheme": "Les questions sur un texte de Michel Tournier",
+          "stepBadge": "Les questions sur un texte de Michel Tournier",
+          "paragraphText": "Exemple : un texte de Michel Tournier sur la publication du livre pose trois questions : dégager la structure du texte, expliquer en contexte « nombre d’écrivains écrivent comme ils respirent » et donner la visée argumentative.\nL’explication : certains écrivains produisent leurs œuvres juste pour le plaisir d’écrire ; la visée : le livre n’a d’existence que lorsqu’il est mis à la disposition du lecteur.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p01_q6",
             "type": "mcq",
-            "prompt": "Dans l’évaluation, « nombre d’écrivains écrivent comme ils respirent » signifie que :",
+            "prompt": "Dans un texte de Michel Tournier sur la publication du livre, la phrase « nombre d’écrivains écrivent comme ils respirent » signifie que :",
             "options": [
               "Certains écrivains produisent leurs œuvres juste pour le plaisir d’écrire",
               "Les écrivains écrivent très vite",
@@ -159,7 +159,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "Les écrivains écrivent uniquement pour les lecteurs"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est l’explication en contexte du corrigé de l’évaluation : écrire comme ils respirent, c’est écrire pour le seul plaisir d’écrire."
+            "explanation": "Respirer est naturel et se fait sans but : écrire comme ils respirent, c’est écrire pour le seul plaisir d’écrire."
           }
         }
       ],
@@ -188,12 +188,12 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "La remplacer par une opinion personnelle"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "L’explication en contexte donne le sens de la phrase dans le texte, comme le fait le corrigé pour la phrase sur Coubertin."
+          "explanation": "L’explication en contexte donne le sens de la phrase dans le texte : la phrase sur Coubertin veut dire que l’argent a remplacé la passion du sport."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p01_q3",
           "type": "mcq",
-          "prompt": "Selon le corrigé, sacrifier l’idéal de Coubertin sur l’autel du dieu argent signifie que :",
+          "prompt": "Dans le texte « Foot africain : danger ! », la phrase « le football professionnel a fini par sacrifier l’idéal de Coubertin sur l’autel du dieu argent » signifie que :",
           "options": [
             "Le football est devenu plus passionnant",
             "Les stades sont devenus plus grands",
@@ -201,7 +201,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "L’esprit mercantiliste a pris le pas sur la passion et la simple participation au sport"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est l’une des deux formulations du corrigé : l’argent domine, au détriment de la passion réelle pour le football."
+          "explanation": "Coubertin, fondateur des Jeux olympiques modernes, défendait la simple participation ; « sacrifier sur l’autel du dieu argent » veut dire que l’argent domine désormais, au détriment de la passion réelle pour le football."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p01_q4",
@@ -209,12 +209,12 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "prompt": "Le sujet de la leçon 3 comporte, après les questions :",
           "options": [
             "Un commentaire composé et une dissertation",
-            "Le résumé du texte et la production écrite",
+            "Un résumé du texte et la production écrite",
             "Une dictée et une récitation",
             "Un exposé oral uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La situation d’apprentissage le dit : répondre aux questions, résumer le texte au quart de son volume et rédiger un texte argumentatif."
+          "explanation": "Le sujet demande trois tâches : répondre aux questions, résumer le texte au quart de son volume et rédiger un texte argumentatif."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p01_q5",
@@ -232,7 +232,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p01_q6",
           "type": "mcq",
-          "prompt": "Dans l’évaluation, « nombre d’écrivains écrivent comme ils respirent » signifie que :",
+          "prompt": "Dans un texte de Michel Tournier sur la publication du livre, la phrase « nombre d’écrivains écrivent comme ils respirent » signifie que :",
           "options": [
             "Certains écrivains produisent leurs œuvres juste pour le plaisir d’écrire",
             "Les écrivains écrivent très vite",
@@ -240,7 +240,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "Les écrivains écrivent uniquement pour les lecteurs"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est l’explication en contexte du corrigé de l’évaluation : écrire comme ils respirent, c’est écrire pour le seul plaisir d’écrire."
+          "explanation": "Respirer est naturel et se fait sans but : écrire comme ils respirent, c’est écrire pour le seul plaisir d’écrire."
         }
       ]
     },
@@ -393,14 +393,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "stepNumber": 7,
           "stepKind": "exemple",
-          "stepTitle": "La situation du texte 2 (évaluation)",
-          "stepTheme": "La situation du texte 2 (évaluation)",
-          "stepBadge": "La situation du texte 2 (évaluation)",
-          "paragraphText": "Exemple d’application : pour le texte 2 de Michel Tournier, le thème est la publication du livre et la thèse est que l’existence du livre passe par sa publication et sa lecture.\nSa structure compte deux séquences : écrire pour écrire, puis l’existence du livre par sa publication et sa lecture.",
+          "stepTitle": "La situation d’un texte de Michel Tournier",
+          "stepTheme": "La situation d’un texte de Michel Tournier",
+          "stepBadge": "La situation d’un texte de Michel Tournier",
+          "paragraphText": "Exemple : pour un texte de Michel Tournier sur les livres, le thème est la publication du livre et la thèse est que l’existence du livre passe par sa publication et sa lecture.\nSa structure compte deux séquences : écrire pour écrire, puis l’existence du livre par sa publication et sa lecture.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_q7",
             "type": "mcq",
-            "prompt": "Dans l’évaluation, la thèse du texte de Michel Tournier est que :",
+            "prompt": "Michel Tournier écrit que « nombre d’écrivains écrivent comme ils respirent », puis montre qu’un livre gardé dans un tiroir n’existe pas vraiment tant qu’il n’est ni publié ni lu. La thèse de ce texte est que :",
             "options": [
               "L’existence du livre passe par sa publication et sa lecture",
               "Les écrivains écrivent comme ils respirent",
@@ -408,7 +408,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "La publication du livre est inutile"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la thèse du corrigé de l’évaluation : un livre n’existe pleinement que publié et lu."
+            "explanation": "La thèse est l’idée que l’auteur défend : un livre n’existe pleinement que publié et lu. « Écrire comme on respire » n’est que le constat de départ."
           }
         }
       ],
@@ -494,7 +494,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_q7",
           "type": "mcq",
-          "prompt": "Dans l’évaluation, la thèse du texte de Michel Tournier est que :",
+          "prompt": "Michel Tournier écrit que « nombre d’écrivains écrivent comme ils respirent », puis montre qu’un livre gardé dans un tiroir n’existe pas vraiment tant qu’il n’est ni publié ni lu. La thèse de ce texte est que :",
           "options": [
             "L’existence du livre passe par sa publication et sa lecture",
             "Les écrivains écrivent comme ils respirent",
@@ -502,7 +502,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "La publication du livre est inutile"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la thèse du corrigé de l’évaluation : un livre n’existe pleinement que publié et lu."
+          "explanation": "La thèse est l’idée que l’auteur défend : un livre n’existe pleinement que publié et lu. « Écrire comme on respire » n’est que le constat de départ."
         }
       ]
     },
@@ -606,7 +606,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "Les conserver dans l’ordre du texte"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "L’enchaînement logique suit la progression du texte : c’est cet ordre que le résumé devra respecter."
+            "explanation": "L’enchaînement logique suit la progression du texte : ton résumé devra respecter cet ordre."
           }
         },
         {
@@ -703,7 +703,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "Les conserver dans l’ordre du texte"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "L’enchaînement logique suit la progression du texte : c’est cet ordre que le résumé devra respecter."
+          "explanation": "L’enchaînement logique suit la progression du texte : ton résumé devra respecter cet ordre."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p03_q5",
@@ -766,7 +766,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "Les recopier mot pour mot",
               "Les reprendre dans une formulation nouvelle, en gardant leur sens",
               "Les remplacer par ses propres opinions",
-              "Les supprimer du résumé"
+              "Les supprimer purement et simplement"
             ],
             "correctAnswerIndex": 1,
             "explanation": "Les reformulations de la séance 4 disent les mêmes idées autrement : par exemple, des footballeurs noirs sont humiliés dans les stades d’Europe."
@@ -880,14 +880,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "stepNumber": 7,
           "stepKind": "exemple",
-          "stepTitle": "La reformulation du texte 2 (évaluation)",
-          "stepTheme": "La reformulation du texte 2 (évaluation)",
-          "stepBadge": "La reformulation du texte 2 (évaluation)",
-          "paragraphText": "Exemple d’application : pour le texte 2, « nombre d’écrivains écrivent comme ils respirent » est reformulé par « certains auteurs écrivent parce que cela leur est vital ».\nEt la fin du texte devient : la destination de tout livre est d’être porté à la connaissance du public, et c’est le lecteur qui donne vie au livre et le valorise.",
+          "stepTitle": "Reformuler un texte de Michel Tournier",
+          "stepTheme": "Reformuler un texte de Michel Tournier",
+          "stepBadge": "Reformuler un texte de Michel Tournier",
+          "paragraphText": "Exemple : dans un texte de Michel Tournier sur la publication du livre, « nombre d’écrivains écrivent comme ils respirent » est reformulé par « certains auteurs écrivent parce que cela leur est vital ».\nEt la fin du texte devient : la destination de tout livre est d’être porté à la connaissance du public, et c’est le lecteur qui donne vie au livre et le valorise.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p04_q7",
             "type": "mcq",
-            "prompt": "La reformulation de « nombre d’écrivains écrivent comme ils respirent » est :",
+            "prompt": "Chez Michel Tournier, la phrase « nombre d’écrivains écrivent comme ils respirent » se reformule par :",
             "options": [
               "Certains auteurs écrivent parce que cela leur est vital",
               "Certains auteurs écrivent pour être publiés",
@@ -895,7 +895,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "Certains auteurs cherchent la reconnaissance"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Écrire comme on respire, c’est écrire parce que cela est vital : c’est la première reformulation du corrigé de l’évaluation."
+            "explanation": "Écrire comme on respire, c’est écrire parce que cela est vital : la reformulation garde le sens de l’image avec des mots nouveaux."
           }
         }
       ],
@@ -908,7 +908,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "Les recopier mot pour mot",
             "Les reprendre dans une formulation nouvelle, en gardant leur sens",
             "Les remplacer par ses propres opinions",
-            "Les supprimer du résumé"
+            "Les supprimer purement et simplement"
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les reformulations de la séance 4 disent les mêmes idées autrement : par exemple, des footballeurs noirs sont humiliés dans les stades d’Europe."
@@ -981,7 +981,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p04_q7",
           "type": "mcq",
-          "prompt": "La reformulation de « nombre d’écrivains écrivent comme ils respirent » est :",
+          "prompt": "Chez Michel Tournier, la phrase « nombre d’écrivains écrivent comme ils respirent » se reformule par :",
           "options": [
             "Certains auteurs écrivent parce que cela leur est vital",
             "Certains auteurs écrivent pour être publiés",
@@ -989,28 +989,28 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "Certains auteurs cherchent la reconnaissance"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Écrire comme on respire, c’est écrire parce que cela est vital : c’est la première reformulation du corrigé de l’évaluation."
+          "explanation": "Écrire comme on respire, c’est écrire parce que cela est vital : la reformulation garde le sens de l’image avec des mots nouveaux."
         }
       ]
     },
     {
       "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05",
       "order": 5,
-      "title": "Rédiger le résumé",
-      "summary": "Calculer le volume du résumé au quart, puis rédiger le texte en enchaînant les idées reformulées.",
-      "conceptExplanation": "La séance 5 rédige le résumé du texte « Foot africain : danger ! ».\nAvant de rédiger, on calcule le nombre de mots que le résumé doit comporter : le texte fait 730 mots, la réduction au quart revient à faire 730 divisé par 4, soit 182,5, environ 183 mots. La marge de tolérance est de plus ou moins 10 pour cent, soit 18,3 mots en moins ou en plus : le résumé doit être compris entre 165 et 201 mots.\nLa rédaction enchaîne ensuite les idées reformulées à la séance 4, reliées par des connecteurs : les footballeurs noirs humiliés en Europe du simple fait de la couleur de leur peau ; l’ampleur de ce racisme qui va à l’encontre de l’esprit de fraternité et d’altruisme prôné dans le football ; les instances impassibles devant une situation visant principalement les vedettes africaines ; malgré la faiblesse des infrastructures et le manque de moyens financiers, l’Afrique produit de grands talents ; cependant, le règne de l’hypocrisie et de l’esprit mercantiliste a pris le dessus dans le football européen ; le scandale de la coïncidence entre les dédommagements réclamés par les grands clubs et le racisme ; l’incapacité des pays africains à honorer ces revendications financières ; une situation préjudiciable aux équipes africaines dépourvues de joueurs expérimentés, qui favoriserait la régression du football mondial. Le résumé rédigé dans la leçon compte 172 mots.",
+      "title": "Rédiger un résumé",
+      "summary": "Calculer le volume attendu au quart, puis rédiger le texte en enchaînant les idées reformulées.",
+      "conceptExplanation": "La séance 5 apprend à résumer le texte « Foot africain : danger ! ».\nAvant de rédiger, on calcule le nombre de mots attendu : le texte fait 730 mots, la réduction au quart revient à faire 730 divisé par 4, soit 182,5, environ 183 mots. La marge de tolérance est de plus ou moins 10 pour cent, soit 18,3 mots en moins ou en plus : ton texte doit compter entre 165 et 201 mots.\nLa rédaction enchaîne ensuite les idées reformulées à la séance 4, reliées par des connecteurs : les footballeurs noirs humiliés en Europe du simple fait de la couleur de leur peau ; l’ampleur de ce racisme qui va à l’encontre de l’esprit de fraternité et d’altruisme prôné dans le football ; les instances impassibles devant une situation visant principalement les vedettes africaines ; malgré la faiblesse des infrastructures et le manque de moyens financiers, l’Afrique produit de grands talents ; cependant, le règne de l’hypocrisie et de l’esprit mercantiliste a pris le dessus dans le football européen ; le scandale de la coïncidence entre les dédommagements réclamés par les grands clubs et le racisme ; l’incapacité des pays africains à honorer ces revendications financières ; une situation préjudiciable aux équipes africaines dépourvues de joueurs expérimentés, qui favoriserait la régression du football mondial. Un résumé ainsi rédigé compte 172 mots : il respecte l’intervalle.",
       "keyRule": "Avant de rédiger, calcule le quart du volume et la marge de tolérance ; puis enchaîne les idées reformulées, dans l’ordre du texte, avec des connecteurs.",
       "formulas": [],
       "workedExample": {
-        "title": "Calculer le volume du résumé de « Foot africain : danger ! »",
-        "statement": "Le texte support fait 730 mots et doit être résumé au quart de son volume, avec une marge de tolérance de plus ou moins 10 pour cent. Calcule le volume attendu du résumé.",
+        "title": "Calculer le volume attendu pour « Foot africain : danger ! »",
+        "statement": "Le texte « Foot africain : danger ! » fait 730 mots et doit être résumé au quart de son volume, avec une marge de tolérance de plus ou moins 10 pour cent. Calcule le volume attendu.",
         "methodSteps": [
           "Le quart du volume : 730 divisé par 4 donne 182,5, soit environ 183 mots.",
           "La marge de tolérance : 10 pour cent de 183 donnent 18,3 mots, soit environ 18 mots en moins ou en plus.",
           "L’intervalle à respecter : de 183 moins 18 à 183 plus 18, soit entre 165 et 201 mots.",
           "Le résumé rédigé dans la leçon compte 172 mots : il est dans l’intervalle."
         ],
-        "conclusion": "Le volume est calculé avant la rédaction : le résumé doit tenir entre 165 et 201 mots."
+        "conclusion": "Le volume est calculé avant la rédaction : ton résumé doit tenir entre 165 et 201 mots."
       },
       "structuredSteps": [
         {
@@ -1044,7 +1044,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q2",
             "type": "mcq",
-            "prompt": "Avec la marge de tolérance, le résumé du texte support doit être compris entre :",
+            "prompt": "Le texte « Foot africain : danger ! » fait 730 mots. Résumé au quart (environ 183 mots) avec une marge de plus ou moins 10 pour cent, ton texte doit compter entre :",
             "options": [
               "183 et 193 mots",
               "100 et 150 mots",
@@ -1061,11 +1061,11 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "stepTitle": "Enchaîner les idées reformulées",
           "stepTheme": "Enchaîner les idées reformulées",
           "stepBadge": "Enchaîner les idées reformulées",
-          "paragraphText": "Méthode : la rédaction du résumé enchaîne les idées reformulées à la séance 4, dans l’ordre du texte.\nDes connecteurs relient les idées : « par ailleurs », « malgré », « cependant », « de plus », « malheureusement », « pourtant ».",
+          "paragraphText": "Méthode : pour rédiger, on enchaîne les idées reformulées à la séance 4, dans l’ordre du texte.\nDes connecteurs relient les idées : « par ailleurs », « malgré », « cependant », « de plus », « malheureusement », « pourtant ».",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q3",
             "type": "mcq",
-            "prompt": "Dans le résumé rédigé, les idées reformulées sont reliées par :",
+            "prompt": "Dans un résumé bien rédigé, les idées reformulées sont reliées par :",
             "options": [
               "Des exemples nouveaux inventés",
               "Des connecteurs comme « malgré », « cependant » et « pourtant »",
@@ -1073,20 +1073,20 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "Des opinions personnelles du candidat"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé de la leçon relie les reformulations par des connecteurs, sans ajouter d’exemples ni d’opinions."
+            "explanation": "Un résumé relie les reformulations par des connecteurs, sans ajouter d’exemples ni d’opinions."
           }
         },
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "Le début du résumé rédigé",
-          "stepTheme": "Le début du résumé rédigé",
-          "stepBadge": "Le début du résumé rédigé",
-          "paragraphText": "Exemple de la leçon : le résumé s’ouvre sur « Des footballeurs noirs sont humiliés dans les stades d’Europe du simple fait de la couleur de leur peau ».\nIl se poursuit par l’ampleur de ce racisme, qui va à l’encontre de l’esprit de fraternité et d’altruisme prôné dans le football, et par les instances qui restent impassibles devant cette situation visant principalement les vedettes africaines.",
+          "stepTitle": "Le début d’un résumé rédigé",
+          "stepTheme": "Le début d’un résumé rédigé",
+          "stepBadge": "Le début d’un résumé rédigé",
+          "paragraphText": "Exemple : un résumé de « Foot africain : danger ! » s’ouvre sur « Des footballeurs noirs sont humiliés dans les stades d’Europe du simple fait de la couleur de leur peau ».\nIl se poursuit par l’ampleur de ce racisme, qui va à l’encontre de l’esprit de fraternité et d’altruisme prôné dans le football, et par les instances qui restent impassibles devant cette situation visant principalement les vedettes africaines.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q4",
             "type": "mcq",
-            "prompt": "Le résumé rédigé dans la leçon compte :",
+            "prompt": "Le texte « Foot africain : danger ! » fait 730 mots : résumé au quart avec une marge de plus ou moins 10 pour cent, il doit compter entre 165 et 201 mots. Laquelle de ces longueurs est acceptable tout en étant inférieure au quart exact (183 mots) ?",
             "options": [
               "183 mots exactement",
               "250 mots",
@@ -1094,20 +1094,20 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "116 mots"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé du texte 1 est signé « 172 mots » dans la leçon : il respecte l’intervalle de 165 à 201 mots."
+            "explanation": "172 mots se situent entre 165 et 201 mots, sous les 183 mots du quart exact ; 116 et 250 mots sont hors de l’intervalle."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "propriete",
-          "stepTitle": "La fin du résumé rédigé",
-          "stepTheme": "La fin du résumé rédigé",
-          "stepBadge": "La fin du résumé rédigé",
-          "paragraphText": "La fin du résumé reprend les dernières idées reformulées, dans l’ordre.\nL’incapacité des pays africains à honorer les revendications financières des clubs européens employeurs rendrait la situation préjudiciable aux équipes africaines dépourvues de joueurs expérimentés et favoriserait la régression du football mondial.",
+          "stepTitle": "La fin d’un résumé rédigé",
+          "stepTheme": "La fin d’un résumé rédigé",
+          "stepBadge": "La fin d’un résumé rédigé",
+          "paragraphText": "La fin d’un résumé reprend les dernières idées reformulées, dans l’ordre.\nL’incapacité des pays africains à honorer les revendications financières des clubs européens employeurs rendrait la situation préjudiciable aux équipes africaines dépourvues de joueurs expérimentés et favoriserait la régression du football mondial.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q5",
             "type": "mcq",
-            "prompt": "Le résumé rédigé se termine sur l’idée que la situation :",
+            "prompt": "Le texte « Foot africain : danger ! » finit sur les clubs européens qui réclament des dédommagements que les pays africains ne peuvent pas payer. Un résumé fidèle se termine donc sur l’idée que la situation :",
             "options": [
               "Renforcerait les équipes africaines expérimentées",
               "Favoriserait la régression du football mondial",
@@ -1115,7 +1115,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "Libérerait tous les joueurs africains"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la dernière idée du résumé de la leçon, reprise de la dernière reformulation des paragraphes 5 à 8."
+            "explanation": "C’est la dernière idée du texte (paragraphes 5 à 8) : privées de joueurs expérimentés, les équipes africaines régressent, et le football mondial avec elles. Un résumé garde l’ordre du texte."
           }
         },
         {
@@ -1124,7 +1124,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "stepTitle": "Rédiger sans calculer le volume",
           "stepTheme": "Rédiger sans calculer le volume",
           "stepBadge": "Rédiger sans calculer le volume",
-          "paragraphText": "Piège : rédiger le résumé sans avoir calculé le quart du volume ni la marge de tolérance.\nUn résumé trop long ou trop court ne respecte pas la consigne, même si les idées sont justes : le calcul précède toujours la rédaction.",
+          "paragraphText": "Piège : rédiger son résumé sans avoir calculé le quart du volume ni la marge de tolérance.\nUn résumé trop long ou trop court ne respecte pas la consigne, même si les idées sont justes : le calcul précède toujours la rédaction.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q6",
             "type": "mcq",
@@ -1157,7 +1157,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q2",
           "type": "mcq",
-          "prompt": "Avec la marge de tolérance, le résumé du texte support doit être compris entre :",
+          "prompt": "Le texte « Foot africain : danger ! » fait 730 mots. Résumé au quart (environ 183 mots) avec une marge de plus ou moins 10 pour cent, ton texte doit compter entre :",
           "options": [
             "183 et 193 mots",
             "100 et 150 mots",
@@ -1170,7 +1170,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q3",
           "type": "mcq",
-          "prompt": "Dans le résumé rédigé, les idées reformulées sont reliées par :",
+          "prompt": "Dans un résumé bien rédigé, les idées reformulées sont reliées par :",
           "options": [
             "Des exemples nouveaux inventés",
             "Des connecteurs comme « malgré », « cependant » et « pourtant »",
@@ -1178,12 +1178,12 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "Des opinions personnelles du candidat"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé de la leçon relie les reformulations par des connecteurs, sans ajouter d’exemples ni d’opinions."
+          "explanation": "Un résumé relie les reformulations par des connecteurs, sans ajouter d’exemples ni d’opinions."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q4",
           "type": "mcq",
-          "prompt": "Le résumé rédigé dans la leçon compte :",
+          "prompt": "Le texte « Foot africain : danger ! » fait 730 mots : résumé au quart avec une marge de plus ou moins 10 pour cent, il doit compter entre 165 et 201 mots. Laquelle de ces longueurs est acceptable tout en étant inférieure au quart exact (183 mots) ?",
           "options": [
             "183 mots exactement",
             "250 mots",
@@ -1191,12 +1191,12 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "116 mots"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé du texte 1 est signé « 172 mots » dans la leçon : il respecte l’intervalle de 165 à 201 mots."
+          "explanation": "172 mots se situent entre 165 et 201 mots, sous les 183 mots du quart exact ; 116 et 250 mots sont hors de l’intervalle."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q5",
           "type": "mcq",
-          "prompt": "Le résumé rédigé se termine sur l’idée que la situation :",
+          "prompt": "Le texte « Foot africain : danger ! » finit sur les clubs européens qui réclament des dédommagements que les pays africains ne peuvent pas payer. Un résumé fidèle se termine donc sur l’idée que la situation :",
           "options": [
             "Renforcerait les équipes africaines expérimentées",
             "Favoriserait la régression du football mondial",
@@ -1204,7 +1204,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "Libérerait tous les joueurs africains"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la dernière idée du résumé de la leçon, reprise de la dernière reformulation des paragraphes 5 à 8."
+          "explanation": "C’est la dernière idée du texte (paragraphes 5 à 8) : privées de joueurs expérimentés, les équipes africaines régressent, et le football mondial avec elles. Un résumé garde l’ordre du texte."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q6",
@@ -1253,7 +1253,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "type": "mcq",
             "prompt": "Le sujet de production écrite de la leçon comporte :",
             "options": [
-              "Une question et son corrigé",
+              "Une question et sa réponse",
               "L’opinion de l’auteur dans une phrase affirmative, et la consigne",
               "Un texte et son résumé",
               "Une introduction et une conclusion"
@@ -1395,7 +1395,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "type": "mcq",
           "prompt": "Le sujet de production écrite de la leçon comporte :",
           "options": [
-            "Une question et son corrigé",
+            "Une question et sa réponse",
             "L’opinion de l’auteur dans une phrase affirmative, et la consigne",
             "Un texte et son résumé",
             "Une introduction et une conclusion"
@@ -1631,14 +1631,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "stepNumber": 7,
           "stepKind": "exemple",
-          "stepTitle": "Le paragraphe de l’évaluation sur les livres",
-          "stepTheme": "Le paragraphe de l’évaluation sur les livres",
-          "stepBadge": "Le paragraphe de l’évaluation sur les livres",
-          "paragraphText": "Exemple d’application : le paragraphe rédigé pour le sujet sur Michel Tournier expose que certains livres sont destinés essentiellement à un public érudit, notamment aux savants et aux chercheurs.\nIl explique que cette production se caractérise par un niveau de langue soutenu et un contenu réservé à des spécialistes, et il illustre par les thèses et les revues scientifiques comme En-Quête et Science et vie.",
+          "stepTitle": "Un paragraphe argumentatif sur les livres",
+          "stepTheme": "Un paragraphe argumentatif sur les livres",
+          "stepBadge": "Un paragraphe argumentatif sur les livres",
+          "paragraphText": "Exemple : un paragraphe rédigé sur un sujet tiré de Michel Tournier (le livre et ses lecteurs) expose que certains livres sont destinés essentiellement à un public érudit, notamment aux savants et aux chercheurs.\nIl explique que cette production se caractérise par un niveau de langue soutenu et un contenu réservé à des spécialistes, et il illustre par les thèses et les revues scientifiques comme En-Quête et Science et vie.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p07_q7",
             "type": "mcq",
-            "prompt": "Dans le paragraphe de l’évaluation, les thèses et les revues En-Quête et Science et vie servent :",
+            "prompt": "Un paragraphe argumente que certains livres sont destinés à un public érudit (savants, chercheurs), explique qu’ils ont un niveau de langue soutenu, puis cite les thèses et les revues En-Quête et Science et vie. Ces thèses et revues servent :",
             "options": [
               "D’argument principal",
               "D’explication de l’argument",
@@ -1646,7 +1646,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "D’exemple d’illustration de l’argument"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Elles illustrent l’argument du public érudit : ce sont les exemples d’illustration du paragraphe corrigé."
+            "explanation": "Elles illustrent l’argument du public érudit par des cas concrets : ce sont les exemples d’illustration du paragraphe."
           }
         }
       ],
@@ -1732,7 +1732,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p07_q7",
           "type": "mcq",
-          "prompt": "Dans le paragraphe de l’évaluation, les thèses et les revues En-Quête et Science et vie servent :",
+          "prompt": "Un paragraphe argumente que certains livres sont destinés à un public érudit (savants, chercheurs), explique qu’ils ont un niveau de langue soutenu, puis cite les thèses et les revues En-Quête et Science et vie. Ces thèses et revues servent :",
           "options": [
             "D’argument principal",
             "D’explication de l’argument",
@@ -1740,7 +1740,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "D’exemple d’illustration de l’argument"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Elles illustrent l’argument du public érudit : ce sont les exemples d’illustration du paragraphe corrigé."
+          "explanation": "Elles illustrent l’argument du public érudit par des cas concrets : ce sont les exemples d’illustration du paragraphe."
         }
       ]
     },
@@ -1776,7 +1776,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "prompt": "La production écrite comporte trois articulations, qui sont :",
             "options": [
               "Le thème, la thèse et la visée",
-              "Les questions, le résumé et la production",
+              "Les questions, un résumé et une production",
               "L’introduction, le développement et la conclusion",
               "L’argument, l’explication et l’exemple"
             ],
@@ -1883,7 +1883,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "Le bilan de l’argumentation et une ouverture",
               "Une nouvelle phrase d’accrochage",
               "Un quatrième paragraphe argumentatif",
-              "Le résumé du texte support"
+              "Un résumé du texte de départ"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Ce sont les deux temps du récapitulatif de la conclusion : bilan de la démarche argumentative, puis ouverture si possible."
@@ -1939,7 +1939,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "prompt": "La production écrite comporte trois articulations, qui sont :",
           "options": [
             "Le thème, la thèse et la visée",
-            "Les questions, le résumé et la production",
+            "Les questions, un résumé et une production",
             "L’introduction, le développement et la conclusion",
             "L’argument, l’explication et l’exemple"
           ],
@@ -2006,7 +2006,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "Le bilan de l’argumentation et une ouverture",
             "Une nouvelle phrase d’accrochage",
             "Un quatrième paragraphe argumentatif",
-            "Le résumé du texte support"
+            "Un résumé du texte de départ"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Ce sont les deux temps du récapitulatif de la conclusion : bilan de la démarche argumentative, puis ouverture si possible."

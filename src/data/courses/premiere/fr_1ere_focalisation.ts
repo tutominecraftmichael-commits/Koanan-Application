@@ -483,13 +483,13 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
       "keyRule": "Interne : le narrateur se met dans la peau d’un personnage, il en sait autant que lui — verbes de perception, sensations et pensées, point de vue subjectif.",
       "formulas": [],
       "workedExample": {
-        "title": "Le corrigé de l’exercice « La récitation » (N. Sarraute, Enfance)",
-        "statement": "Le corrigé de l’exercice 1 analyse l’extrait « La récitation » de N. Sarraute : relève les indices d’émotion, le rapport narrateur-personnage et le type de focalisation.",
+        "title": "Analyser « La récitation » (N. Sarraute, Enfance)",
+        "statement": "Dans l’extrait « La récitation » d’Enfance de N. Sarraute, on relève des points de suspension, l’interrogation « si elle pouvait aller plus bas jusqu’à la lettre T ? », les verbes « regarde » et « sentir », les mots « aime » et « excitation ». À partir de ces indices, relève les marques d’émotion, précise le rapport narrateur-personnage et le type de focalisation.",
         "methodSteps": [
           "Indices des émotions : les points de suspension ; l’interrogation rhétorique (« si elle pouvait aller plus bas jusqu’à la lettre T ? ») ; les verbes de perception (regarde, sentir) ; le vocabulaire de l’émotion (« aime », « excitation »).",
           "Le personnage et le narrateur semblent se confondre : la scène est vécue de l’intérieur, avec sa peur légère et son excitation.",
           "Le narrateur en sait donc autant que le personnage, dont il dévoile les sensations et les pensées.",
-          "Conclusion du corrigé : il s’agit de la focalisation interne."
+          "Conclusion : il s’agit de la focalisation interne."
         ],
         "conclusion": "Verbes de perception et vocabulaire de l’émotion, narrateur confondu avec le personnage : focalisation interne."
       },
@@ -969,7 +969,7 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
               "Résumer la suite du roman"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les exercices 3 et 4 exigent de justifier « en citant le passage qui le prouve » : la citation est la preuve."
+            "explanation": "Identifier une focalisation, c’est la prouver : on cite le passage qui la montre (verbe de perception, pensée rapportée, sensation), et cette citation sert de preuve."
           }
         },
         {
@@ -1090,7 +1090,7 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
             "Résumer la suite du roman"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les exercices 3 et 4 exigent de justifier « en citant le passage qui le prouve » : la citation est la preuve."
+          "explanation": "Identifier une focalisation, c’est la prouver : on cite le passage qui la montre (verbe de perception, pensée rapportée, sensation), et cette citation sert de preuve."
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p05_q2",

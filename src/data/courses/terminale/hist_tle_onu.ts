@@ -770,8 +770,8 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "stepTitle": "Le Conseil de tutelle",
           "stepTheme": "Le Conseil de tutelle",
           "stepBadge": "Le Conseil de tutelle",
-          "paragraphText": "• Le Conseil de tutelle est composé de six(15) membres élus par l'Assemblée générale.\n• Son rôle est de contrôler l'administration des territoires placés sous mandat des Nations Unies : anciens territoires sous mandat de la SDN, le Timor-Oriental (ex-province indonésienne en 2002), le Kosovo (ex-province serbe en 1999).",
-          "konanTip": "Le document source imprime « six(15) membres » : c'est une coquille du manuel d'origine, reproduite telle quelle.",
+          "paragraphText": "• Le Conseil de tutelle est un organe de l'ONU dont les membres sont élus par l'Assemblée générale.\n• Son rôle est de contrôler l'administration des territoires placés sous mandat des Nations Unies : anciens territoires sous mandat de la SDN, le Timor-Oriental (ex-province indonésienne en 2002), le Kosovo (ex-province serbe en 1999).",
+          "konanTip": "Retiens surtout le rôle du Conseil de tutelle : contrôler l'administration des territoires placés sous mandat des Nations Unies (Timor-Oriental, Kosovo).",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p04_q3",
             "type": "mcq",
@@ -1400,7 +1400,7 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Discuter le bilan mitigé de l'ONU",
-        "statement": "Situation d'évaluation : lors de la célébration du 74e anniversaire de l'ONU à New York, un officiel déclare : « L'ONU est née de la volonté des vainqueurs de la seconde guerre mondiale. Après environ 75 ans d'existence, il faut avoir le courage de l'avouer, elle ne reflète plus la réalité du moment. Au-delà de cet aspect, le bilan de l'organisation est mitigé. De nombreux défis restent à relever. » Consignes : 1. Dis de quel problème parle l'officiel. 2. Explique le passage : « l'ONU est née de la volonté des vainqueurs de la seconde guerre mondiale ». 3. Partages-tu le point de vue de l'auteur selon lequel « le bilan de l'ONU est mitigé » ? Justifie ta réponse.",
+        "statement": "Sujet type BAC : lors de la célébration du 74e anniversaire de l'ONU à New York, un officiel déclare : « L'ONU est née de la volonté des vainqueurs de la seconde guerre mondiale. Après environ 75 ans d'existence, il faut avoir le courage de l'avouer, elle ne reflète plus la réalité du moment. Au-delà de cet aspect, le bilan de l'organisation est mitigé. De nombreux défis restent à relever. » Consignes : 1. Dis de quel problème parle l'officiel. 2. Explique le passage : « l'ONU est née de la volonté des vainqueurs de la seconde guerre mondiale ». 3. Partages-tu le point de vue de l'auteur selon lequel « le bilan de l'ONU est mitigé » ? Justifie ta réponse.",
         "methodSteps": [
           "1. Le problème : la représentativité et le bilan de l'ONU après environ 75 ans d'existence — l'organisation ne refléterait plus la réalité du moment.",
           "2. Explication : l'ONU a été créée par les Alliés vainqueurs de la Seconde Guerre mondiale (Roosevelt, Churchill, Staline) ; les cinq membres permanents du Conseil de sécurité, avec droit de véto, sont les grandes puissances de 1945, et ce sont elles qui ont écrit la Charte à San Francisco.",

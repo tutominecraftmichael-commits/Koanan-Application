@@ -50,7 +50,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
               "Une réaction uniquement nucléaire"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la définition de la leçon, reprise dans la correction de la situation d’évaluation."
+            "explanation": "La corrosion désigne l’ensemble des actions physico-chimiques du milieu (air humide, eau, acides…) qui détériorent un matériau, comme la rouille qui ronge une machette laissée dehors."
           }
         },
         {
@@ -171,7 +171,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
             "Une réaction uniquement nucléaire"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la définition de la leçon, reprise dans la correction de la situation d’évaluation."
+          "explanation": "La corrosion désigne l’ensemble des actions physico-chimiques du milieu (air humide, eau, acides…) qui détériorent un matériau, comme la rouille qui ronge une machette laissée dehors."
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p01_q2",
@@ -381,11 +381,11 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "stepTitle": "Une micro-pile suffit à démarrer l’attaque",
           "stepTheme": "Une micro-pile suffit à démarrer l’attaque",
           "stepBadge": "Une micro-pile suffit à démarrer l’attaque",
-          "paragraphText": "• Micro-pile : l’exercice 1 de la leçon la définit comme la pile électrochimique responsable de la corrosion.\n• Piège : pas besoin d’une grosse pile visible ; une petite impureté à la surface du fer suffit à créer la micro-pile et à commencer l’attaque.",
+          "paragraphText": "• Micro-pile : c’est la pile électrochimique, de très petite taille, responsable de la corrosion.\n• Piège : pas besoin d’une grosse pile visible ; une petite impureté à la surface du fer suffit à créer la micro-pile et à commencer l’attaque.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p02_q6",
             "type": "mcq",
-            "prompt": "D’après l’exercice 1 de la leçon, une micro-pile est :",
+            "prompt": "En chimie de la corrosion, une micro-pile est :",
             "options": [
               "Une très petite peinture de protection",
               "La pile électrochimique responsable de la corrosion",
@@ -466,7 +466,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p02_q6",
           "type": "mcq",
-          "prompt": "D’après l’exercice 1 de la leçon, une micro-pile est :",
+          "prompt": "En chimie de la corrosion, une micro-pile est :",
           "options": [
             "Une très petite peinture de protection",
             "La pile électrochimique responsable de la corrosion",
@@ -487,7 +487,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
       "keyRule": "Trois logiques : changer l’acier, traiter sa surface dans un bain, ou l’isoler sous un revêtement.",
       "formulas": [],
       "workedExample": {
-        "title": "Classer des protections (situation d’évaluation)",
+        "title": "Classer des protections contre la corrosion",
         "statement": "Un camarade cite trois protections : recouvrement de la surface à protéger, immersion de la pièce dans un métal fondu, recouvrement électrolytique. Laquelle de ces méthodes correspond au recouvrement isolant par peinture ou vernis ?",
         "methodSteps": [
           "Le recouvrement de la surface à protéger utilise des peintures, des vernis, des laques, des matières plastiques ou de l’émail.",
@@ -566,7 +566,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "stepTitle": "Le recouvrement isolant de la surface",
           "stepTheme": "Le recouvrement isolant de la surface",
           "stepBadge": "Le recouvrement isolant de la surface",
-          "paragraphText": "• Recouvrement de la surface : on utilise des peintures, des vernis, des laques, des matières plastiques, de l’émail pour isoler la surface métallique de l’atmosphère oxydante.\nL’exercice 2 de la leçon le résume : revêtir la surface métallique d’une couche imperméable de vernis ou de peinture à huile évite la corrosion.",
+          "paragraphText": "• Recouvrement de la surface : on utilise des peintures, des vernis, des laques, des matières plastiques, de l’émail pour isoler la surface métallique de l’atmosphère oxydante.\nAutrement dit : revêtir la surface métallique d’une couche imperméable de vernis ou de peinture à huile évite la corrosion.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p03_q4",
             "type": "mcq",
@@ -960,7 +960,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Expliquer la plaque de zinc d’une coque de bateau (exercice 4 de la leçon)",
+        "title": "Expliquer la plaque de zinc d’une coque de bateau",
         "statement": "Sur un chantier naval, on fixe une plaque de zinc sur la coque en acier d’un bateau. La masse de la plaque diminue de $20$ kg au cours d’un voyage. Explique cette diminution et le nom d’anode sacrificielle.",
         "methodSteps": [
           "La plaque de zinc et la coque forment une pile : la coque est la cathode protégée et la plaque est l’anode.",
@@ -1009,7 +1009,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
               "Le zinc se transforme en fer"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est l’explication de l’exercice 4 de la leçon : le zinc est oxydé, sa masse diminue pendant qu’il protège la coque."
+            "explanation": "Le zinc, plus réducteur que le fer, est oxydé ($Zn \\rightarrow Zn^{2+} + 2e^-$) : les ions $Zn^{2+}$ passent dans l’eau de mer, donc la masse de la plaque diminue pendant qu’elle protège la coque."
           }
         },
         {
@@ -1060,7 +1060,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "stepTitle": "Le nom d’anode sacrificielle",
           "stepTheme": "Le nom d’anode sacrificielle",
           "stepBadge": "Le nom d’anode sacrificielle",
-          "paragraphText": "• Anode sacrificielle : l’exercice 4 de la leçon justifie ce nom.\nL’anode de zinc a été sacrifiée, c’est-à-dire oxydée, pour protéger la coque : elle disparaît à la place de la pièce protégée.",
+          "paragraphText": "• Anode sacrificielle : ce nom vient de son rôle.\nL’anode de zinc a été sacrifiée, c’est-à-dire oxydée, pour protéger la coque : elle disparaît à la place de la pièce protégée.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p05_q5",
             "type": "mcq",
@@ -1122,7 +1122,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
             "Le zinc se transforme en fer"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est l’explication de l’exercice 4 de la leçon : le zinc est oxydé, sa masse diminue pendant qu’il protège la coque."
+          "explanation": "Le zinc, plus réducteur que le fer, est oxydé ($Zn \\rightarrow Zn^{2+} + 2e^-$) : les ions $Zn^{2+}$ passent dans l’eau de mer, donc la masse de la plaque diminue pendant qu’elle protège la coque."
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p05_q3",
