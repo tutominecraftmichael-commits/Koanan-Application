@@ -35,14 +35,14 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Formule brute de l'alcane à 5 carbones du tableau du document",
-        "statement": "À l'aide de la formule générale et du tableau du document, donne le nom et la formule brute de l'alcane linéaire à 5 atomes de carbone.",
+        "title": "Formule brute de l'alcane linéaire à 5 carbones",
+        "statement": "À l'aide de la formule générale des alcanes $\\mathrm{C_nH_{2n+2}}$, donne le nom et la formule brute de l'alcane linéaire à 5 atomes de carbone.",
         "methodSteps": [
           "On prend $n = 5$ dans la formule générale $\\mathrm{C_nH_{2n+2}}$.",
           "Le nombre d'hydrogènes est $2 \\times 5 + 2 = 12$.",
           "Le préfixe pour 5 carbones est « pent », suivi de « ane »."
         ],
-        "conclusion": "C'est le pentane, de formule brute $\\mathrm{C_5H_{12}}$, comme dans le tableau du document."
+        "conclusion": "Avec $n = 5$, on obtient $2n + 2 = 12$ : c'est le pentane, de formule brute $\\mathrm{C_5H_{12}}$."
       },
       "structuredSteps": [
         {
@@ -63,7 +63,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
               "L'attraction entre deux noyaux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "D'après le document, la liaison covalente résulte de la mise en commun de deux électrons célibataires, formant un doublet de liaison."
+            "explanation": "La liaison covalente résulte de la mise en commun de deux électrons célibataires, un par atome, formant un doublet de liaison."
           }
         },
         {
@@ -84,7 +84,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
               "Le nombre de protons de son noyau"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition du document : la valence compte les liaisons de covalence qu'un atome peut former."
+            "explanation": "Par définition, la valence compte les liaisons de covalence qu'un atome peut former."
           }
         },
         {
@@ -126,7 +126,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
               "Un plan carré avec les hydrogènes"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document précise que le carbone est au centre du tétraèdre et les 4 hydrogènes aux sommets."
+            "explanation": "Le carbone est au centre du tétraèdre régulier et les 4 hydrogènes en occupent les sommets."
           }
         },
         {
@@ -135,7 +135,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "stepTitle": "Angle et longueur de liaison dans le méthane",
           "stepTheme": "Angle et longueur de liaison dans le méthane",
           "stepBadge": "Angle et longueur de liaison dans le méthane",
-          "paragraphText": "Piège : ne pas confondre les valeurs du méthane avec celles d'autres géométries.\nLe document donne une longueur de liaison C–H de 109 pm et un angle de liaison HCH de 109°28'.",
+          "paragraphText": "Piège : ne pas confondre les valeurs du méthane avec celles d'autres géométries.\nDans le méthane, la longueur de liaison C–H vaut 109 pm et l'angle de liaison HCH vaut 109°28'.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p01_q5",
             "type": "mcq",
@@ -184,7 +184,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "L'attraction entre deux noyaux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "D'après le document, la liaison covalente résulte de la mise en commun de deux électrons célibataires, formant un doublet de liaison."
+          "explanation": "La liaison covalente résulte de la mise en commun de deux électrons célibataires, un par atome, formant un doublet de liaison."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p01_q2",
@@ -197,7 +197,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "Le nombre de protons de son noyau"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition du document : la valence compte les liaisons de covalence qu'un atome peut former."
+          "explanation": "Par définition, la valence compte les liaisons de covalence qu'un atome peut former."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p01_q3",
@@ -223,7 +223,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "Un plan carré avec les hydrogènes"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document précise que le carbone est au centre du tétraèdre et les 4 hydrogènes aux sommets."
+          "explanation": "Le carbone est au centre du tétraèdre régulier et les 4 hydrogènes en occupent les sommets."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p01_q5",
@@ -338,7 +338,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
               "Ils ne peuvent pas tourner"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le document indique que l'axe de rotation est celui de la liaison carbone-carbone."
+            "explanation": "L'axe de rotation des groupes méthyle est celui de la liaison simple carbone-carbone."
           }
         },
         {
@@ -380,7 +380,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
               "Quatre atomes d'hydrogène"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "D'après le document, le carbone ramifié est lié à trois ou quatre autres atomes de carbone."
+            "explanation": "Le carbone ramifié est lié à trois ou quatre autres atomes de carbone."
           }
         },
         {
@@ -443,7 +443,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "Ils ne peuvent pas tourner"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le document indique que l'axe de rotation est celui de la liaison carbone-carbone."
+          "explanation": "L'axe de rotation des groupes méthyle est celui de la liaison simple carbone-carbone."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p02_q4",
@@ -469,7 +469,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "Quatre atomes d'hydrogène"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "D'après le document, le carbone ramifié est lié à trois ou quatre autres atomes de carbone."
+          "explanation": "Le carbone ramifié est lié à trois ou quatre autres atomes de carbone."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p02_q6",
@@ -729,12 +729,12 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
       "order": 4,
       "title": "Nommer les alcanes ramifiés",
       "summary": "Chaîne principale la plus longue, numérotation aux plus petits indices et ramifications par ordre alphabétique.",
-      "conceptExplanation": "Pour nommer un alcane ramifié, on suit trois étapes.\nD'abord, on recherche la chaîne la plus longue, appelée chaîne principale : son nombre d'atomes de carbone détermine le nom de l'alcane.\nEnsuite, on numérote la chaîne principale de sorte que les indices de position des groupes alkyles soient les plus petits possibles.\nEnfin, le nom est constitué des noms des ramifications, précédés de leur indice de position suivi d'un tiret, puis du nom de la chaîne principale. Les ramifications sont indiquées par ordre alphabétique et on supprime le « e » final de leur nom.\nDans le cas de plusieurs substituants identiques, on utilise les préfixes di, tri, tétra. Exemples du document : 2-méthylbutane, 4-éthyl-2-méthylhexane et 2,2,3-triméthylbutane.",
+      "conceptExplanation": "Pour nommer un alcane ramifié, on suit trois étapes.\nD'abord, on recherche la chaîne la plus longue, appelée chaîne principale : son nombre d'atomes de carbone détermine le nom de l'alcane.\nEnsuite, on numérote la chaîne principale de sorte que les indices de position des groupes alkyles soient les plus petits possibles.\nEnfin, le nom est constitué des noms des ramifications, précédés de leur indice de position suivi d'un tiret, puis du nom de la chaîne principale. Les ramifications sont indiquées par ordre alphabétique et on supprime le « e » final de leur nom.\nDans le cas de plusieurs substituants identiques, on utilise les préfixes di, tri, tétra. Exemples : 2-méthylbutane, 4-éthyl-2-méthylhexane et 2,2,3-triméthylbutane.",
       "keyRule": "La chaîne la plus longue d'abord, la numérotation aux plus petits indices ensuite, les ramifications par ordre alphabétique enfin.",
       "formulas": [],
       "workedExample": {
-        "title": "Nommer l'alcane ramifié de l'exemple du document",
-        "statement": "Un alcane possède une chaîne principale de 4 carbones et un groupe méthyle sur le carbone n°2. Donne son nom, comme dans les exemples du document.",
+        "title": "Nommer un alcane ramifié simple",
+        "statement": "Un alcane possède une chaîne principale de 4 carbones et un groupe méthyle sur le carbone n°2. Donne son nom.",
         "methodSteps": [
           "La chaîne la plus longue compte 4 carbones : c'est un butane.",
           "La ramification est un méthyle, situé sur le carbone n°2.",
@@ -803,7 +803,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
               "Sans indice de position"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le document impose l'ordre alphabétique, avec l'indice de position devant chaque ramification."
+            "explanation": "Les ramifications sont citées par ordre alphabétique, avec l'indice de position devant chacune."
           }
         },
         {
@@ -830,14 +830,14 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "piege",
-          "stepTitle": "Le bon exemple du document",
-          "stepTheme": "Le bon exemple du document",
-          "stepBadge": "Le bon exemple du document",
-          "paragraphText": "Piège : confondre la chaîne principale avec une ramification fausse le nom entier.\nDans l'exemple du document, la plus longue chaîne compte 6 carbones avec un éthyle en 4 et un méthyle en 2.",
+          "stepTitle": "Nommer un hexane ramifié",
+          "stepTheme": "Nommer un hexane ramifié",
+          "stepBadge": "Nommer un hexane ramifié",
+          "paragraphText": "Piège : confondre la chaîne principale avec une ramification fausse le nom entier.\nExemple : la plus longue chaîne compte 6 carbones, avec un éthyle en 4 et un méthyle en 2.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p04_q5",
             "type": "mcq",
-            "prompt": "Le nom donné dans le document à l'alcane de chaîne principale à 6 carbones portant un éthyle en position 4 et un méthyle en position 2 est :",
+            "prompt": "Le nom de l'alcane de chaîne principale à 6 carbones portant un éthyle en position 4 et un méthyle en position 2 est :",
             "options": [
               "Le 4-éthyl-2-méthylhexane",
               "Le 2-éthyl-4-méthylhexane",
@@ -851,14 +851,14 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Nommer un alcane de l'activité d'application",
-          "stepTheme": "Nommer un alcane de l'activité d'application",
-          "stepBadge": "Nommer un alcane de l'activité d'application",
-          "paragraphText": "L'activité d'application du document demande de nommer plusieurs alcanes, dont une chaîne linéaire de 4 carbones.\nSa solution est simplement le nom consacré pour 4 carbones.",
+          "stepTitle": "Nommer un alcane linéaire",
+          "stepTheme": "Nommer un alcane linéaire",
+          "stepBadge": "Nommer un alcane linéaire",
+          "paragraphText": "Une chaîne linéaire de 4 carbones, sans ramification, porte simplement le nom consacré pour 4 carbones.\nPas besoin d'indice de position ni de nom de ramification.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p04_q6",
             "type": "mcq",
-            "prompt": "D'après la solution de l'activité d'application, la chaîne linéaire CH₃–CH₂–CH₂–CH₃ se nomme :",
+            "prompt": "La chaîne linéaire CH₃–CH₂–CH₂–CH₃ se nomme :",
             "options": [
               "Le propane",
               "Le butane",
@@ -908,7 +908,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "Sans indice de position"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le document impose l'ordre alphabétique, avec l'indice de position devant chaque ramification."
+          "explanation": "Les ramifications sont citées par ordre alphabétique, avec l'indice de position devant chacune."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p04_q4",
@@ -926,7 +926,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l01_alcanes_p04_q5",
           "type": "mcq",
-          "prompt": "Le nom donné dans le document à l'alcane de chaîne principale à 6 carbones portant un éthyle en position 4 et un méthyle en position 2 est :",
+          "prompt": "Le nom de l'alcane de chaîne principale à 6 carbones portant un éthyle en position 4 et un méthyle en position 2 est :",
           "options": [
             "Le 4-éthyl-2-méthylhexane",
             "Le 2-éthyl-4-méthylhexane",
@@ -939,7 +939,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l01_alcanes_p04_q6",
           "type": "mcq",
-          "prompt": "D'après la solution de l'activité d'application, la chaîne linéaire CH₃–CH₂–CH₂–CH₃ se nomme :",
+          "prompt": "La chaîne linéaire CH₃–CH₂–CH₂–CH₃ se nomme :",
           "options": [
             "Le propane",
             "Le butane",
@@ -967,7 +967,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
       ],
       "workedExample": {
         "title": "Les trois isomères de formule $\\mathrm{C_5H_{12}}$",
-        "statement": "Donne les noms des isomères de chaîne de formule brute $\\mathrm{C_5H_{12}}$, comme dans l'activité d'application du document.",
+        "statement": "Donne les noms des isomères de chaîne de formule brute $\\mathrm{C_5H_{12}}$.",
         "methodSteps": [
           "Chaîne linéaire de 5 carbones : c'est le n-pentane.",
           "Chaîne de 4 carbones avec un méthyle sur le carbone n°2 : c'est le 2-méthylbutane.",
@@ -982,7 +982,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "stepTitle": "Définition d'un cyclane",
           "stepTheme": "Définition d'un cyclane",
           "stepBadge": "Définition d'un cyclane",
-          "paragraphText": "• Cyclane (ou cycloalcane) : hydrocarbure dont les liaisons carbone-carbone sont des liaisons simples et dont la chaîne carbonée se referme sur elle-même.\nLe cyclopropane et le cyclopentane sont cités dans le document.",
+          "paragraphText": "• Cyclane (ou cycloalcane) : hydrocarbure dont les liaisons carbone-carbone sont des liaisons simples et dont la chaîne carbonée se referme sur elle-même.\nLe cyclopropane (3 carbones) et le cyclopentane (5 carbones) en sont des exemples.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p05_q1",
             "type": "mcq",
@@ -1045,7 +1045,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "stepTitle": "Les isomères de chaîne",
           "stepTheme": "Les isomères de chaîne",
           "stepBadge": "Les isomères de chaîne",
-          "paragraphText": "• Isomères de chaîne : composés qui possèdent la même formule brute mais des formules semi-développées différentes.\nLe n-butane et le 2-méthylpropane, tous deux $\\mathrm{C_4H_{10}}$, en sont un exemple du document.",
+          "paragraphText": "• Isomères de chaîne : composés qui possèdent la même formule brute mais des formules semi-développées différentes.\nLe n-butane et le 2-méthylpropane, tous deux $\\mathrm{C_4H_{10}}$, en sont un exemple.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p05_q4",
             "type": "mcq",
@@ -1057,7 +1057,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
               "La présence d'une double liaison"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la définition du document : même formule brute, formules semi-développées différentes."
+            "explanation": "Par définition, des isomères de chaîne ont la même formule brute et des formules semi-développées différentes."
           }
         },
         {
@@ -1084,10 +1084,10 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Un cyclane ramifié du document",
-          "stepTheme": "Un cyclane ramifié du document",
-          "stepBadge": "Un cyclane ramifié du document",
-          "paragraphText": "Pour les cyclanes à chaîne ramifiée, on applique les mêmes règles que pour les alcanes ramifiés.\nLe document nomme par exemple un cyclopentane portant un éthyle en 1 et un méthyle en 3.",
+          "stepTitle": "Un cyclane ramifié",
+          "stepTheme": "Un cyclane ramifié",
+          "stepBadge": "Un cyclane ramifié",
+          "paragraphText": "Pour les cyclanes à chaîne ramifiée, on applique les mêmes règles que pour les alcanes ramifiés.\nExemple : un cyclopentane portant un éthyle en 1 et un méthyle en 3.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p05_q6",
             "type": "mcq",
@@ -1099,7 +1099,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
               "L'éthylméthylpentane"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est l'exemple du document : 1-éthyl-3-méthylcyclopentane, ramifications citées par ordre alphabétique sur le cycle."
+            "explanation": "On cite les ramifications par ordre alphabétique sur le cycle : 1-éthyl-3-méthylcyclopentane."
           }
         }
       ],
@@ -1154,7 +1154,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "La présence d'une double liaison"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la définition du document : même formule brute, formules semi-développées différentes."
+          "explanation": "Par définition, des isomères de chaîne ont la même formule brute et des formules semi-développées différentes."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p05_q5",
@@ -1180,7 +1180,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "L'éthylméthylpentane"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est l'exemple du document : 1-éthyl-3-méthylcyclopentane, ramifications citées par ordre alphabétique sur le cycle."
+          "explanation": "On cite les ramifications par ordre alphabétique sur le cycle : 1-éthyl-3-méthylcyclopentane."
         }
       ]
     },
@@ -1189,7 +1189,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
       "order": 6,
       "title": "La combustion des alcanes",
       "summary": "Combustion complète en dioxyde de carbone et eau, et combustion incomplète quand le dioxygène manque.",
-      "conceptExplanation": "La combustion complète des alcanes a pour équation-bilan générale : $\\mathrm{C_nH_{2n+2} + \\frac{3n+1}{2}\\,O_2 \\longrightarrow n\\,CO_2 + (n+1)\\,H_2O}$. Elle produit du dioxyde de carbone et de l'eau.\nExemple du document, pour le butane : $\\mathrm{C_4H_{10} + \\frac{13}{2}\\,O_2 \\longrightarrow 4\\,CO_2 + 5\\,H_2O}$.\nLorsque le dioxygène est en défaut, la combustion est incomplète. Les produits de la réaction sont alors : l'eau, le dioxyde de carbone, le carbone et le monoxyde de carbone CO, gaz dangereux.",
+      "conceptExplanation": "La combustion complète des alcanes a pour équation-bilan générale : $\\mathrm{C_nH_{2n+2} + \\frac{3n+1}{2}\\,O_2 \\longrightarrow n\\,CO_2 + (n+1)\\,H_2O}$. Elle produit du dioxyde de carbone et de l'eau.\nExemple, pour le butane : $\\mathrm{C_4H_{10} + \\frac{13}{2}\\,O_2 \\longrightarrow 4\\,CO_2 + 5\\,H_2O}$.\nLorsque le dioxygène est en défaut, la combustion est incomplète. Les produits de la réaction sont alors : l'eau, le dioxyde de carbone, le carbone et le monoxyde de carbone CO, gaz dangereux.",
       "keyRule": "Complète si le dioxygène suffit : seuls $\\mathrm{CO_2}$ et $\\mathrm{H_2O}$ se forment ; incomplète s'il manque : carbone et monoxyde de carbone apparaissent en plus.",
       "formulas": [
         {
@@ -1200,18 +1200,18 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
         {
           "name": "Combustion complète du butane",
           "formula": "\\mathrm{C_4H_{10} + \\frac{13}{2}\\,O_2 \\longrightarrow 4\\,CO_2 + 5\\,H_2O}",
-          "note": "Exemple du document, avec n = 4."
+          "note": "Cas du butane, avec n = 4."
         }
       ],
       "workedExample": {
         "title": "Équation de la combustion complète de l'éthane",
-        "statement": "Écris l'équation-bilan de la combustion complète de l'éthane, comme dans l'activité d'application du document.",
+        "statement": "Écris l'équation-bilan de la combustion complète de l'éthane $\\mathrm{C_2H_6}$.",
         "methodSteps": [
           "L'éthane correspond à $n = 2$ dans l'équation générale.",
           "Le coefficient du dioxygène est $\\frac{3 \\times 2 + 1}{2}$, soit $\\frac{7}{2}$.",
           "On forme $n = 2$ molécules de $\\mathrm{CO_2}$ et $n+1 = 3$ molécules d'eau."
         ],
-        "conclusion": "L'équation est $\\mathrm{C_2H_6 + \\frac{7}{2}\\,O_2 \\longrightarrow 2\\,CO_2 + 3\\,H_2O}$, conformément à la solution du document."
+        "conclusion": "Avec $n = 2$, l'équation est $\\mathrm{C_2H_6 + \\frac{7}{2}\\,O_2 \\longrightarrow 2\\,CO_2 + 3\\,H_2O}$."
       },
       "structuredSteps": [
         {
@@ -1253,7 +1253,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
               "$2n+2$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "L'équation du document produit $(n+1)\\,\\mathrm{H_2O}$ : chaque hydrogène supplémentaire par rapport à $\\mathrm{C_nH_{2n}}$ compte."
+            "explanation": "L'équation générale produit $(n+1)\\,\\mathrm{H_2O}$ : les $2n + 2$ atomes d'hydrogène forment $n + 1$ molécules d'eau."
           }
         },
         {
@@ -1274,7 +1274,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
               "$\\mathrm{C_4H_{10} + \\frac{13}{2}\\,O_2 \\longrightarrow 4\\,CO_2 + 5\\,H_2O}$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est l'exemple du document : le bilan des oxygènes donne 13 atomes à gauche comme à droite, soit $\\frac{13}{2}\\,\\mathrm{O_2}$."
+            "explanation": "Le bilan des oxygènes donne 13 atomes à droite (8 dans 4 CO₂ et 5 dans 5 H₂O), soit $\\frac{13}{2}\\,\\mathrm{O_2}$ à gauche."
           }
         },
         {
@@ -1295,7 +1295,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
               "La réaction a lieu à la lumière"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document est explicite : c'est le défaut de dioxygène qui rend la combustion incomplète."
+            "explanation": "C'est le défaut de dioxygène qui rend la combustion incomplète."
           }
         },
         {
@@ -1322,14 +1322,14 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Identifier un alcane par sa combustion (exercice 4)",
-          "stepTheme": "Identifier un alcane par sa combustion (exercice 4)",
-          "stepBadge": "Identifier un alcane par sa combustion (exercice 4)",
-          "paragraphText": "Dans l'exercice 4 du document, la combustion complète de 3,6 g d'un alcane donne 11 g de dioxyde de carbone et 5,4 g d'eau.\nLe bilan molaire conduit à $n = 5$ : l'alcane est de formule $\\mathrm{C_5H_{12}}$.",
+          "stepTitle": "Identifier un alcane par sa combustion",
+          "stepTheme": "Identifier un alcane par sa combustion",
+          "stepBadge": "Identifier un alcane par sa combustion",
+          "paragraphText": "Exemple : la combustion complète de 3,6 g d'un alcane donne 11 g de dioxyde de carbone et 5,4 g d'eau.\nLe bilan molaire conduit à $n = 5$ : l'alcane est de formule $\\mathrm{C_5H_{12}}$.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p06_q6",
             "type": "mcq",
-            "prompt": "Dans l'exercice 4 du document, l'alcane identifié par sa combustion a pour formule brute :",
+            "prompt": "La combustion complète de 3,6 g d'un alcane donne 11 g de dioxyde de carbone et 5,4 g d'eau. Cet alcane a pour formule brute :",
             "options": [
               "$\\mathrm{C_4H_{10}}$",
               "$\\mathrm{C_5H_{12}}$",
@@ -1366,7 +1366,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "$2n+2$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "L'équation du document produit $(n+1)\\,\\mathrm{H_2O}$ : chaque hydrogène supplémentaire par rapport à $\\mathrm{C_nH_{2n}}$ compte."
+          "explanation": "L'équation générale produit $(n+1)\\,\\mathrm{H_2O}$ : les $2n + 2$ atomes d'hydrogène forment $n + 1$ molécules d'eau."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p06_q3",
@@ -1379,7 +1379,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "$\\mathrm{C_4H_{10} + \\frac{13}{2}\\,O_2 \\longrightarrow 4\\,CO_2 + 5\\,H_2O}$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est l'exemple du document : le bilan des oxygènes donne 13 atomes à gauche comme à droite, soit $\\frac{13}{2}\\,\\mathrm{O_2}$."
+          "explanation": "Le bilan des oxygènes donne 13 atomes à droite (8 dans 4 CO₂ et 5 dans 5 H₂O), soit $\\frac{13}{2}\\,\\mathrm{O_2}$ à gauche."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p06_q4",
@@ -1392,7 +1392,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "La réaction a lieu à la lumière"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document est explicite : c'est le défaut de dioxygène qui rend la combustion incomplète."
+          "explanation": "C'est le défaut de dioxygène qui rend la combustion incomplète."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p06_q5",
@@ -1410,7 +1410,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l01_alcanes_p06_q6",
           "type": "mcq",
-          "prompt": "Dans l'exercice 4 du document, l'alcane identifié par sa combustion a pour formule brute :",
+          "prompt": "La combustion complète de 3,6 g d'un alcane donne 11 g de dioxyde de carbone et 5,4 g d'eau. Cet alcane a pour formule brute :",
           "options": [
             "$\\mathrm{C_4H_{10}}$",
             "$\\mathrm{C_5H_{12}}$",
@@ -1427,7 +1427,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
       "order": 7,
       "title": "La chloration du méthane et les dérivés chlorés",
       "summary": "Substitution photochimique successive des hydrogènes du méthane et usages des quatre dérivés chlorés.",
-      "conceptExplanation": "La chloration du méthane se fait en présence de lumière : c'est une réaction photochimique.\nAu cours de cette réaction, chaque atome de chlore se substitue, c'est-à-dire remplace, à un atome d'hydrogène. Il se forme successivement quatre produits : le monochlorométhane $\\mathrm{CH_3Cl}$, le dichlorométhane $\\mathrm{CH_2Cl_2}$, le trichlorométhane $\\mathrm{CHCl_3}$ et le tétrachlorométhane $\\mathrm{CCl_4}$, avec formation de chlorure d'hydrogène HCl à chaque étape.\nCes dérivés chlorés ont des usages importants : le monochlorométhane est un agent de réfrigération, le dichlorométhane un solvant, le trichlorométhane (chloroforme) un solvant et un intermédiaire de synthèse, autrefois anesthésique, et le tétrachlorométhane un excellent solvant du brome et de certains corps gras.\nLe document signale que certains dérivés halogénés contenant du chlore ou du fluor, comme les fréons, sont des gaz à effet de serre.",
+      "conceptExplanation": "La chloration du méthane se fait en présence de lumière : c'est une réaction photochimique.\nAu cours de cette réaction, chaque atome de chlore se substitue, c'est-à-dire remplace, à un atome d'hydrogène. Il se forme successivement quatre produits : le monochlorométhane $\\mathrm{CH_3Cl}$, le dichlorométhane $\\mathrm{CH_2Cl_2}$, le trichlorométhane $\\mathrm{CHCl_3}$ et le tétrachlorométhane $\\mathrm{CCl_4}$, avec formation de chlorure d'hydrogène HCl à chaque étape.\nCes dérivés chlorés ont des usages importants : le monochlorométhane est un agent de réfrigération, le dichlorométhane un solvant, le trichlorométhane (chloroforme) un solvant et un intermédiaire de synthèse, autrefois anesthésique, et le tétrachlorométhane un excellent solvant du brome et de certains corps gras.\nÀ noter : certains dérivés halogénés contenant du chlore ou du fluor, comme les fréons, sont des gaz à effet de serre.",
       "keyRule": "Chloration = substitution sous l'effet de la lumière : les 4 hydrogènes du méthane sont remplacés un à un, jusqu'à $\\mathrm{CCl_4}$.",
       "formulas": [
         {
@@ -1470,7 +1470,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
               "Fait apparaître un groupe hydroxyle"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le mécanisme décrit par le document : le chlore prend la place d'un hydrogène, qui part dans HCl."
+            "explanation": "Le chlore prend la place d'un hydrogène, qui part dans HCl : c'est une substitution."
           }
         },
         {
@@ -1491,7 +1491,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
               "Une température de plusieurs centaines de degrés seule"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le document précise que la chloration du méthane se fait en présence de lumière : c'est une réaction photochimique."
+            "explanation": "La chloration du méthane se fait en présence de lumière : c'est une réaction photochimique."
           }
         },
         {
@@ -1521,7 +1521,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "stepTitle": "Les usages des dérivés chlorés",
           "stepTheme": "Les usages des dérivés chlorés",
           "stepBadge": "Les usages des dérivés chlorés",
-          "paragraphText": "Le document attribue un usage à chaque dérivé : réfrigération pour le monochlorométhane, solvant pour le dichlorométhane.\nLe chloroforme sert aujourd'hui de solvant et d'intermédiaire de synthèse.",
+          "paragraphText": "Chaque dérivé chloré a son usage : réfrigération pour le monochlorométhane, solvant pour le dichlorométhane.\nLe chloroforme sert aujourd'hui de solvant et d'intermédiaire de synthèse.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p07_q4",
             "type": "mcq",
@@ -1533,7 +1533,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
               "Carburant"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le document indique que le monochlorométhane, gaz très liquéfiable, sert d'agent de réfrigération grâce à la fraîcheur produite par son évaporation."
+            "explanation": "Le monochlorométhane, gaz très liquéfiable, sert d'agent de réfrigération grâce à la fraîcheur produite par son évaporation."
           }
         },
         {
@@ -1542,7 +1542,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "stepTitle": "Le chloroforme n'est plus un anesthésique courant",
           "stepTheme": "Le chloroforme n'est plus un anesthésique courant",
           "stepBadge": "Le chloroforme n'est plus un anesthésique courant",
-          "paragraphText": "Piège : le trichlorométhane, ou chloroforme, était autrefois utilisé comme anesthésique général en médecine.\nLe document précise qu'il sert aujourd'hui de solvant et d'intermédiaire de synthèse d'autres composés organiques.",
+          "paragraphText": "Piège : le trichlorométhane, ou chloroforme, était autrefois utilisé comme anesthésique général en médecine.\nIl sert aujourd'hui de solvant et d'intermédiaire de synthèse d'autres composés organiques.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p07_q5",
             "type": "mcq",
@@ -1554,7 +1554,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
               "Solvant et intermédiaire de synthèse"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Son usage d'anesthésique appartient au passé ; le document lui donne les rôles actuels de solvant et d'intermédiaire de synthèse."
+            "explanation": "Son usage d'anesthésique appartient au passé ; ses rôles actuels sont ceux de solvant et d'intermédiaire de synthèse."
           }
         },
         {
@@ -1563,11 +1563,11 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "stepTitle": "Le tétrachlorométhane, solvant",
           "stepTheme": "Le tétrachlorométhane, solvant",
           "stepBadge": "Le tétrachlorométhane, solvant",
-          "paragraphText": "Le tétrachlorométhane est le produit de la substitution des quatre hydrogènes du méthane.\nLe document le présente comme un excellent solvant, utilisé en chimie organique pour la dissolution du brome et de certains corps gras.",
+          "paragraphText": "Le tétrachlorométhane est le produit de la substitution des quatre hydrogènes du méthane.\nC'est un excellent solvant, utilisé en chimie organique pour la dissolution du brome et de certains corps gras.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p07_q6",
             "type": "mcq",
-            "prompt": "Le tétrachlorométhane est surtout connu dans le document comme :",
+            "prompt": "Le tétrachlorométhane est surtout connu comme :",
             "options": [
               "Un excellent solvant du brome et de certains corps gras",
               "Un agent de réfrigération",
@@ -1575,7 +1575,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
               "Un gaz à effet de serre uniquement"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'usage donné par le document pour $\\mathrm{CCl_4}$ ; ce sont les fréons qui sont cités comme gaz à effet de serre."
+            "explanation": "C'est l'usage principal de $\\mathrm{CCl_4}$ ; ce sont les fréons qui sont cités comme gaz à effet de serre."
           }
         }
       ],
@@ -1591,7 +1591,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "Fait apparaître un groupe hydroxyle"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le mécanisme décrit par le document : le chlore prend la place d'un hydrogène, qui part dans HCl."
+          "explanation": "Le chlore prend la place d'un hydrogène, qui part dans HCl : c'est une substitution."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p07_q2",
@@ -1604,7 +1604,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "Une température de plusieurs centaines de degrés seule"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le document précise que la chloration du méthane se fait en présence de lumière : c'est une réaction photochimique."
+          "explanation": "La chloration du méthane se fait en présence de lumière : c'est une réaction photochimique."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p07_q3",
@@ -1630,7 +1630,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "Carburant"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le document indique que le monochlorométhane, gaz très liquéfiable, sert d'agent de réfrigération grâce à la fraîcheur produite par son évaporation."
+          "explanation": "Le monochlorométhane, gaz très liquéfiable, sert d'agent de réfrigération grâce à la fraîcheur produite par son évaporation."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p07_q5",
@@ -1643,12 +1643,12 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "Solvant et intermédiaire de synthèse"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Son usage d'anesthésique appartient au passé ; le document lui donne les rôles actuels de solvant et d'intermédiaire de synthèse."
+          "explanation": "Son usage d'anesthésique appartient au passé ; ses rôles actuels sont ceux de solvant et d'intermédiaire de synthèse."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p07_q6",
           "type": "mcq",
-          "prompt": "Le tétrachlorométhane est surtout connu dans le document comme :",
+          "prompt": "Le tétrachlorométhane est surtout connu comme :",
           "options": [
             "Un excellent solvant du brome et de certains corps gras",
             "Un agent de réfrigération",
@@ -1656,7 +1656,7 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "Un gaz à effet de serre uniquement"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'usage donné par le document pour $\\mathrm{CCl_4}$ ; ce sont les fréons qui sont cités comme gaz à effet de serre."
+          "explanation": "C'est l'usage principal de $\\mathrm{CCl_4}$ ; ce sont les fréons qui sont cités comme gaz à effet de serre."
         }
       ]
     }
