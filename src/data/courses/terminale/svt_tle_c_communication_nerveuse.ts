@@ -22,7 +22,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
       "keyRule": "Le neurone est l’unité fonctionnelle du tissu nerveux : c’est le long de cette structure que se propage l’influx nerveux.",
       "formulas": [],
       "workedExample": {
-        "title": "L’élève piqué par une épine (situation d’apprentissage)",
+        "title": "L’élève piqué par une épine",
         "statement": "Un élève en jardinage est piqué par une épine et laisse tomber brusquement la daba. Explique la structure impliquée dans cette réaction.",
         "methodSteps": [
           "La piqûre déclenche un influx nerveux qui doit se propager dans l’organisme.",
@@ -50,7 +50,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Une gaine de myéline sans corps cellulaire"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé décrit le neurone comme une cellule allongée en trois grandes parties : corps cellulaire, axone et arborisation terminale."
+            "explanation": "Le neurone est une cellule allongée en trois grandes parties : corps cellulaire, axone et arborisation terminale."
           }
         },
         {
@@ -71,7 +71,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Une vésicule synaptique"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "D’après le résumé, l’épinèvre est externe et le périnèvre, interne, entoure chaque faisceau de fibres."
+            "explanation": "L’épinèvre est la membrane externe du nerf ; le périnèvre, interne, entoure chaque faisceau de fibres."
           }
         },
         {
@@ -92,7 +92,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Uniquement dans les vaisseaux sanguins"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La conclusion générale du résumé précise que l’influx va toujours du corps cellulaire vers les terminaisons nerveuses."
+            "explanation": "Dans l’organisme, l’influx va toujours du corps cellulaire vers les terminaisons nerveuses."
           }
         },
         {
@@ -134,7 +134,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Le neurone"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé conclut que le neurone représente l’unité fonctionnelle du tissu nerveux."
+            "explanation": "Le neurone est la cellule nerveuse, unité fonctionnelle du tissu nerveux ; le nerf n’est qu’un ensemble de fibres."
           }
         },
         {
@@ -143,7 +143,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
           "stepTitle": "La fibre nerveuse, portion du neurone",
           "stepTheme": "La fibre nerveuse, portion du neurone",
           "stepBadge": "La fibre nerveuse, portion du neurone",
-          "paragraphText": "Exemple de l’exercice 1 : la fibre nerveuse est une portion du neurone et le neurone est constitué de l’arborisation terminale, de l’axone et du corps cellulaire.\nToutes les fibres nerveuses ne sont pas myélinisées.",
+          "paragraphText": "Exemple : la fibre nerveuse est une portion du neurone, et le neurone est constitué de l’arborisation terminale, de l’axone et du corps cellulaire.\nToutes les fibres nerveuses ne sont pas myélinisées.",
           "exercise": {
             "id": "terminale_c_svt_l01_communication_nerveuse_p01_q6",
             "type": "mcq",
@@ -155,7 +155,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Un vaisseau sanguin du nerf"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’exercice 1 du résumé retient que la fibre nerveuse est une portion du neurone."
+            "explanation": "La fibre nerveuse est une portion du neurone : son axone et ses enveloppes."
           }
         }
       ],
@@ -171,7 +171,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Une gaine de myéline sans corps cellulaire"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé décrit le neurone comme une cellule allongée en trois grandes parties : corps cellulaire, axone et arborisation terminale."
+          "explanation": "Le neurone est une cellule allongée en trois grandes parties : corps cellulaire, axone et arborisation terminale."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p01_q2",
@@ -184,7 +184,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Une vésicule synaptique"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "D’après le résumé, l’épinèvre est externe et le périnèvre, interne, entoure chaque faisceau de fibres."
+          "explanation": "L’épinèvre est la membrane externe du nerf ; le périnèvre, interne, entoure chaque faisceau de fibres."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p01_q3",
@@ -197,7 +197,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Uniquement dans les vaisseaux sanguins"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La conclusion générale du résumé précise que l’influx va toujours du corps cellulaire vers les terminaisons nerveuses."
+          "explanation": "Dans l’organisme, l’influx va toujours du corps cellulaire vers les terminaisons nerveuses."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p01_q4",
@@ -223,7 +223,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Le neurone"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé conclut que le neurone représente l’unité fonctionnelle du tissu nerveux."
+          "explanation": "Le neurone est la cellule nerveuse, unité fonctionnelle du tissu nerveux ; le nerf n’est qu’un ensemble de fibres."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p01_q6",
@@ -236,7 +236,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Un vaisseau sanguin du nerf"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’exercice 1 du résumé retient que la fibre nerveuse est une portion du neurone."
+          "explanation": "La fibre nerveuse est une portion du neurone : son axone et ses enveloppes."
         }
       ]
     },
@@ -277,7 +277,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "-7 mV"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’expérience 2 du résumé donne une déviation stabilisée à -70 mV."
+            "explanation": "Avec une électrode à la surface et une électrode enfoncée dans l’axone au repos, on enregistre une déviation stabilisée à -70 mV."
           }
         },
         {
@@ -298,7 +298,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Les canaux sodiques sont ouverts"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé interprète 0 mV comme l’égalité de potentiel sur toute la surface."
+            "explanation": "Deux électrodes à la surface d’un axone non excité donnent 0 mV : toute la surface est au même potentiel."
           }
         },
         {
@@ -319,7 +319,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Ions K+"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "D’après le résumé, l’intérieur est plus concentré en K+ et l’extérieur en Na+."
+            "explanation": "L’intérieur de l’axone est plus concentré en K+, l’extérieur en Na+."
           }
         },
         {
@@ -340,7 +340,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Une sortie par exocytose"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé décrit une forte sortie passive de K+, la membrane étant plus perméable à K+ qu’à Na+."
+            "explanation": "La membrane au repos est plus perméable à K+ qu’à Na+ : K+ sort passivement selon son gradient."
           }
         },
         {
@@ -361,7 +361,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Entrer les ions Ca2+"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé indique que la pompe refoule 3 Na+ pour 2 K+ entrants."
+            "explanation": "La pompe refoule 3 Na+ vers l’extérieur pour 2 K+ qui entrent, grâce à l’ATP."
           }
         },
         {
@@ -398,7 +398,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "-7 mV"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’expérience 2 du résumé donne une déviation stabilisée à -70 mV."
+          "explanation": "Avec une électrode à la surface et une électrode enfoncée dans l’axone au repos, on enregistre une déviation stabilisée à -70 mV."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p02_q2",
@@ -411,7 +411,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Les canaux sodiques sont ouverts"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé interprète 0 mV comme l’égalité de potentiel sur toute la surface."
+          "explanation": "Deux électrodes à la surface d’un axone non excité donnent 0 mV : toute la surface est au même potentiel."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p02_q3",
@@ -424,7 +424,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Ions K+"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "D’après le résumé, l’intérieur est plus concentré en K+ et l’extérieur en Na+."
+          "explanation": "L’intérieur de l’axone est plus concentré en K+, l’extérieur en Na+."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p02_q4",
@@ -437,7 +437,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Une sortie par exocytose"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé décrit une forte sortie passive de K+, la membrane étant plus perméable à K+ qu’à Na+."
+          "explanation": "La membrane au repos est plus perméable à K+ qu’à Na+ : K+ sort passivement selon son gradient."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p02_q5",
@@ -450,7 +450,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Entrer les ions Ca2+"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé indique que la pompe refoule 3 Na+ pour 2 K+ entrants."
+          "explanation": "La pompe refoule 3 Na+ vers l’extérieur pour 2 K+ qui entrent, grâce à l’ATP."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p02_q6",
@@ -476,7 +476,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
       "keyRule": "Dépolarisation = entrée massive de Na+ ; repolarisation = sortie de K+ ; le potentiel d’action est une inversion momentanée de polarité.",
       "formulas": [],
       "workedExample": {
-        "title": "Décrire le potentiel d’action obtenu (situation d’évaluation)",
+        "title": "Décrire le potentiel d’action obtenu",
         "statement": "À partir des expériences sur une chaîne de neurones, décris le potentiel d’action obtenu après une stimulation efficace.",
         "methodSteps": [
           "On repère d’abord l’artefact de stimulation A, qui marque le moment précis de la stimulation.",
@@ -492,7 +492,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
           "stepTitle": "Définition du potentiel d’action monophasique",
           "stepTheme": "Définition du potentiel d’action monophasique",
           "stepBadge": "Définition du potentiel d’action monophasique",
-          "paragraphText": "• Potentiel d’action monophasique : courbe à un sommet obtenue quand une électrode réceptrice est enfoncée dans l’axone excité.\nElle présente les phases A, AB, BC, CD, DE et EF décrites dans le résumé.",
+          "paragraphText": "• Potentiel d’action monophasique : courbe à un sommet obtenue quand une électrode réceptrice est enfoncée dans l’axone excité.\nElle présente les phases A (stimulation), AB (latence), BC (dépolarisation), CD (repolarisation), DE (hyperpolarisation) et EF (restauration).",
           "exercise": {
             "id": "terminale_c_svt_l01_communication_nerveuse_p03_q1",
             "type": "mcq",
@@ -504,7 +504,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Les deux électrodes sont dans le muscle"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’expérience 3 maintient R2 enfoncée dans l’axone pendant la stimulation."
+            "explanation": "Une électrode réceptrice enfoncée dans l’axone et l’autre à sa surface donnent, après stimulation, un potentiel d’action monophasique."
           }
         },
         {
@@ -525,7 +525,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "L’action de la pompe seule"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé attribue la dépolarisation à l’entrée massive de Na+, canaux K+ fermés."
+            "explanation": "La dépolarisation est due à l’entrée massive de Na+ par les canaux sodiques ouverts, les canaux K+ étant fermés."
           }
         },
         {
@@ -567,7 +567,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Les ions Cl- entrent massivement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé explique l’hyperpolarisation par la sortie exagérée de K+."
+            "explanation": "Les canaux K+ restent longtemps ouverts : la sortie de K+ est exagérée, d’où l’hyperpolarisation."
           }
         },
         {
@@ -576,7 +576,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
           "stepTitle": "Le potentiel d’action n’est pas toujours monophasique",
           "stepTheme": "Le potentiel d’action n’est pas toujours monophasique",
           "stepBadge": "Le potentiel d’action n’est pas toujours monophasique",
-          "paragraphText": "Piège repris dans l’exercice 1 : affirmer que le potentiel d’action est toujours monophasique est faux.\nSelon la position des électrodes, il peut être monophasique ou diphasique.",
+          "paragraphText": "Piège : affirmer que le potentiel d’action est toujours monophasique est faux.\nSelon la position des électrodes, il peut être monophasique ou diphasique.",
           "exercise": {
             "id": "terminale_c_svt_l01_communication_nerveuse_p03_q5",
             "type": "mcq",
@@ -588,7 +588,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Sans lien avec les électrodes"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’expérience 4 obtient un potentiel d’action diphasique avec deux électrodes à la surface."
+            "explanation": "Avec deux électrodes à la surface de l’axone excité, on obtient un potentiel d’action diphasique."
           }
         },
         {
@@ -609,7 +609,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "L’acétylcholinestérase"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé attribue la phase de restauration à la pompe ionique Na+/K+."
+            "explanation": "La restauration du potentiel de repos est assurée par la pompe ionique Na+/K+."
           }
         }
       ],
@@ -625,7 +625,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Les deux électrodes sont dans le muscle"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’expérience 3 maintient R2 enfoncée dans l’axone pendant la stimulation."
+          "explanation": "Une électrode réceptrice enfoncée dans l’axone et l’autre à sa surface donnent, après stimulation, un potentiel d’action monophasique."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p03_q2",
@@ -638,7 +638,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "L’action de la pompe seule"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé attribue la dépolarisation à l’entrée massive de Na+, canaux K+ fermés."
+          "explanation": "La dépolarisation est due à l’entrée massive de Na+ par les canaux sodiques ouverts, les canaux K+ étant fermés."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p03_q3",
@@ -664,7 +664,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Les ions Cl- entrent massivement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé explique l’hyperpolarisation par la sortie exagérée de K+."
+          "explanation": "Les canaux K+ restent longtemps ouverts : la sortie de K+ est exagérée, d’où l’hyperpolarisation."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p03_q5",
@@ -677,7 +677,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Sans lien avec les électrodes"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’expérience 4 obtient un potentiel d’action diphasique avec deux électrodes à la surface."
+          "explanation": "Avec deux électrodes à la surface de l’axone excité, on obtient un potentiel d’action diphasique."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p03_q6",
@@ -690,7 +690,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "L’acétylcholinestérase"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé attribue la phase de restauration à la pompe ionique Na+/K+."
+          "explanation": "La restauration du potentiel de repos est assurée par la pompe ionique Na+/K+."
         }
       ]
     },
@@ -731,7 +731,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Uniquement une hyperpolarisation"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la définition donnée par l’analyse de la figure 4 du résumé."
+            "explanation": "Deux électrodes à la surface de l’axone excité enregistrent deux sommets inversés : c’est le potentiel d’action diphasique."
           }
         },
         {
@@ -752,7 +752,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Molécules d’ATP seules"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé conclut à une propagation par courants locaux issus de l’inversion de polarité."
+            "explanation": "L’inversion de polarité crée des courants locaux qui dépolarisent la zone voisine : l’influx se propage ainsi."
           }
         },
         {
@@ -773,7 +773,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Aucun enregistrement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est le résultat de l’expérience 4 du document II."
+            "explanation": "Deux électrodes à la surface de l’axone excité donnent un potentiel d’action diphasique."
           }
         },
         {
@@ -794,7 +794,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Uniquement dans le nerf"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’exercice 1 retient la transmission dans un seul sens au niveau d’un neurone."
+            "explanation": "Sur un neurone, l’influx est transmis dans un seul sens, du corps cellulaire vers les terminaisons."
           }
         },
         {
@@ -815,7 +815,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Potentiel postsynaptique"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé nomme potentiel de référence le 0 mV obtenu sans excitation, électrodes à la surface."
+            "explanation": "0 mV sans excitation, électrodes à la surface : c’est le potentiel de référence."
           }
         },
         {
@@ -824,11 +824,11 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
           "stepTitle": "De la piqûre à la réaction",
           "stepTheme": "De la piqûre à la réaction",
           "stepBadge": "De la piqûre à la réaction",
-          "paragraphText": "Exemple de la situation d’apprentissage : la piqûre d’épine stimule des récepteurs, un influx naît et se propage le long des neurones.\nCette propagation rapide explique que l’élève laisse tomber brusquement la daba.",
+          "paragraphText": "Exemple : un élève qui jardine est piqué par une épine ; la piqûre stimule des récepteurs, un influx naît et se propage le long des neurones.\nCette propagation rapide explique que l’élève laisse tomber brusquement la daba.",
           "exercise": {
             "id": "terminale_c_svt_l01_communication_nerveuse_p04_q6",
             "type": "mcq",
-            "prompt": "La réaction brusque après la piqûre s’explique par :",
+            "prompt": "Un élève piqué par une épine en jardinant laisse tomber brusquement la daba. Cette réaction brusque s’explique par :",
             "options": [
               "La propagation de l’influx nerveux le long des neurones",
               "La seule dilatation des vaisseaux",
@@ -836,7 +836,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "La contraction lente du biceps seul"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La situation d’apprentissage vise la nature du message nerveux et sa transmission dans l’organisme."
+            "explanation": "La piqûre fait naître un influx nerveux qui se propage rapidement le long des neurones jusqu’aux muscles."
           }
         }
       ],
@@ -852,7 +852,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Uniquement une hyperpolarisation"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la définition donnée par l’analyse de la figure 4 du résumé."
+          "explanation": "Deux électrodes à la surface de l’axone excité enregistrent deux sommets inversés : c’est le potentiel d’action diphasique."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p04_q2",
@@ -865,7 +865,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Molécules d’ATP seules"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé conclut à une propagation par courants locaux issus de l’inversion de polarité."
+          "explanation": "L’inversion de polarité crée des courants locaux qui dépolarisent la zone voisine : l’influx se propage ainsi."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p04_q3",
@@ -878,7 +878,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Aucun enregistrement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est le résultat de l’expérience 4 du document II."
+          "explanation": "Deux électrodes à la surface de l’axone excité donnent un potentiel d’action diphasique."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p04_q4",
@@ -891,7 +891,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Uniquement dans le nerf"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’exercice 1 retient la transmission dans un seul sens au niveau d’un neurone."
+          "explanation": "Sur un neurone, l’influx est transmis dans un seul sens, du corps cellulaire vers les terminaisons."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p04_q5",
@@ -904,12 +904,12 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Potentiel postsynaptique"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé nomme potentiel de référence le 0 mV obtenu sans excitation, électrodes à la surface."
+          "explanation": "0 mV sans excitation, électrodes à la surface : c’est le potentiel de référence."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p04_q6",
           "type": "mcq",
-          "prompt": "La réaction brusque après la piqûre s’explique par :",
+          "prompt": "Un élève piqué par une épine en jardinant laisse tomber brusquement la daba. Cette réaction brusque s’explique par :",
           "options": [
             "La propagation de l’influx nerveux le long des neurones",
             "La seule dilatation des vaisseaux",
@@ -917,7 +917,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "La contraction lente du biceps seul"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La situation d’apprentissage vise la nature du message nerveux et sa transmission dans l’organisme."
+          "explanation": "La piqûre fait naître un influx nerveux qui se propage rapidement le long des neurones jusqu’aux muscles."
         }
       ]
     },
@@ -930,8 +930,8 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
       "keyRule": "Une synapse associe un élément présynaptique, une fente synaptique et un élément postsynaptique.",
       "formulas": [],
       "workedExample": {
-        "title": "Identifier les contacts du document III",
-        "statement": "Le document III montre trois contacts entre neurones et une plaque motrice. Nomme ces zones de contact.",
+        "title": "Identifier des zones de contact",
+        "statement": "Une électronographie montre trois contacts entre neurones (axone-axone, axone-dendrite, axone-corps cellulaire) et un contact entre un neurone et une cellule musculaire. Nomme ces zones de contact.",
         "methodSteps": [
           "Le contact entre deux axones est axo-axonique.",
           "Le contact entre un axone et une dendrite est axo-dendritique, et celui avec le soma est axo-somatique.",
@@ -958,7 +958,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Un nerf et un vaisseau sanguin"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé décrit exactement ces trois éléments séparés par la fente synaptique."
+            "explanation": "Une synapse comprend un élément présynaptique, une fente synaptique et un élément postsynaptique."
           }
         },
         {
@@ -967,7 +967,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
           "stepTitle": "Les trois contacts entre neurones",
           "stepTheme": "Les trois contacts entre neurones",
           "stepBadge": "Les trois contacts entre neurones",
-          "paragraphText": "• Contact axo-axonique : entre deux axones. • Contact axo-dendritique : entre un axone et une dendrite. • Contact axo-somatique : entre un axone et le corps cellulaire.\nCes trois types sont montrés par la figure 1 du document III.",
+          "paragraphText": "• Contact axo-axonique : entre deux axones. • Contact axo-dendritique : entre un axone et une dendrite. • Contact axo-somatique : entre un axone et le corps cellulaire.\nCe sont trois types de synapses entre neurones.",
           "exercise": {
             "id": "terminale_c_svt_l01_communication_nerveuse_p05_q2",
             "type": "mcq",
@@ -979,7 +979,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Neuro-musculaire"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé nomme axo-dendritique le contact axone-dendrite."
+            "explanation": "Axone et dendrite : le contact est axo-dendritique."
           }
         },
         {
@@ -1000,7 +1000,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Un axone et un soma"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La figure 2 du document III présente cette jonction neuro-musculaire."
+            "explanation": "La plaque motrice, ou jonction neuro-musculaire, relie un neurone à une cellule musculaire."
           }
         },
         {
@@ -1021,7 +1021,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "La cellule musculaire uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résultat du document IV précise leur présence présynaptique et leur absence postsynaptique."
+            "explanation": "Les vésicules synaptiques sont présentes dans le bouton présynaptique et absentes du côté postsynaptique."
           }
         },
         {
@@ -1042,7 +1042,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Uniquement électrique sans fente"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé affirme que la synapse neuro-neuronique a le même fonctionnement que la synapse neuro-musculaire."
+            "explanation": "La synapse neuro-neuronique fonctionne comme la synapse neuro-musculaire, mais entre deux neurones."
           }
         },
         {
@@ -1051,7 +1051,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
           "stepTitle": "Reconnaître une synapse en activité",
           "stepTheme": "Reconnaître une synapse en activité",
           "stepBadge": "Reconnaître une synapse en activité",
-          "paragraphText": "Exemple du document IV : la présence de nombreuses vésicules synaptiques et de vésicules d’exocytose dans le bouton présynaptique traduit que la synapse est en activité.\nC’est un indice d’observation à citer dans une analyse.",
+          "paragraphText": "Exemple : la présence de nombreuses vésicules synaptiques et de vésicules d’exocytose dans le bouton présynaptique traduit que la synapse est en activité.\nC’est un indice d’observation à citer dans une analyse.",
           "exercise": {
             "id": "terminale_c_svt_l01_communication_nerveuse_p05_q6",
             "type": "mcq",
@@ -1063,7 +1063,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "La fusion des deux neurones"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est l’analyse du document IV dans le résumé."
+            "explanation": "De nombreuses vésicules synaptiques et d’exocytose dans le bouton présynaptique signalent une synapse en activité."
           }
         }
       ],
@@ -1079,7 +1079,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Un nerf et un vaisseau sanguin"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé décrit exactement ces trois éléments séparés par la fente synaptique."
+          "explanation": "Une synapse comprend un élément présynaptique, une fente synaptique et un élément postsynaptique."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p05_q2",
@@ -1092,7 +1092,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Neuro-musculaire"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé nomme axo-dendritique le contact axone-dendrite."
+          "explanation": "Axone et dendrite : le contact est axo-dendritique."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p05_q3",
@@ -1105,7 +1105,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Un axone et un soma"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La figure 2 du document III présente cette jonction neuro-musculaire."
+          "explanation": "La plaque motrice, ou jonction neuro-musculaire, relie un neurone à une cellule musculaire."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p05_q4",
@@ -1118,7 +1118,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "La cellule musculaire uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résultat du document IV précise leur présence présynaptique et leur absence postsynaptique."
+          "explanation": "Les vésicules synaptiques sont présentes dans le bouton présynaptique et absentes du côté postsynaptique."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p05_q5",
@@ -1131,7 +1131,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Uniquement électrique sans fente"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé affirme que la synapse neuro-neuronique a le même fonctionnement que la synapse neuro-musculaire."
+          "explanation": "La synapse neuro-neuronique fonctionne comme la synapse neuro-musculaire, mais entre deux neurones."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p05_q6",
@@ -1144,7 +1144,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "La fusion des deux neurones"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est l’analyse du document IV dans le résumé."
+          "explanation": "De nombreuses vésicules synaptiques et d’exocytose dans le bouton présynaptique signalent une synapse en activité."
         }
       ]
     },
@@ -1157,7 +1157,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
       "keyRule": "À la synapse, le message devient chimique : Ca2+, exocytose, fixation sur récepteurs spécifiques, puis hydrolyse du médiateur.",
       "formulas": [],
       "workedExample": {
-        "title": "Ordre chronologique d’une synapse excitatrice (exercice 2)",
+        "title": "Ordre chronologique d’une synapse excitatrice",
         "statement": "Range dans l’ordre : exocytose du neuromédiateur, fixation sur les récepteurs postsynaptiques, dépolarisation postsynaptique, naissance du potentiel d’action postsynaptique et arrivée du potentiel d’action présynaptique.",
         "methodSteps": [
           "L’arrivée du potentiel d’action à l’extrémité présynaptique vient en premier, suivie de l’entrée de Ca2+.",
@@ -1177,7 +1177,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_svt_l01_communication_nerveuse_p06_q1",
             "type": "mcq",
-            "prompt": "Un exemple de neuromédiateur cité dans le résumé est :",
+            "prompt": "Un exemple de neuromédiateur est :",
             "options": [
               "La myéline",
               "L’acétylcholine",
@@ -1185,7 +1185,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "La perforine"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé cite l’acétylcholine ou ACH comme médiateur chimique."
+            "explanation": "L’acétylcholine, ou ACH, est le médiateur chimique de la plaque motrice."
           }
         },
         {
@@ -1194,7 +1194,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
           "stepTitle": "Les huit étapes de la transmission synaptique",
           "stepTheme": "Les huit étapes de la transmission synaptique",
           "stepBadge": "Les huit étapes de la transmission synaptique",
-          "paragraphText": "Les étapes sont : arrivée de l’influx au bouton présynaptique, entrée de Ca2+, libération des neurotransmetteurs par exocytose, fixation sur les récepteurs, ouverture des canaux à Na+ et entrée de Na+, dépolarisation postsynaptique, hydrolyse du neuromédiateur, recapture par le bouton synaptique.\nCet ordre chronologique est celui du schéma d’interprétation de la plaque motrice.",
+          "paragraphText": "Les étapes sont : arrivée de l’influx au bouton présynaptique, entrée de Ca2+, libération des neurotransmetteurs par exocytose, fixation sur les récepteurs, ouverture des canaux à Na+ et entrée de Na+, dépolarisation postsynaptique, hydrolyse du neuromédiateur, recapture par le bouton synaptique.\nCet ordre chronologique s’applique notamment à la plaque motrice.",
           "exercise": {
             "id": "terminale_c_svt_l01_communication_nerveuse_p06_q2",
             "type": "mcq",
@@ -1206,7 +1206,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "La dépolarisation du muscle"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document énumère l’arrivée de l’influx en étape 1."
+            "explanation": "Tout commence par l’arrivée de l’influx au bouton présynaptique."
           }
         },
         {
@@ -1248,7 +1248,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Une contraction musculaire"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé associe PPSI à l’hyperpolarisation et à l’absence de potentiel d’action."
+            "explanation": "Un PPSI est une hyperpolarisation de la membrane postsynaptique, sans potentiel d’action."
           }
         },
         {
@@ -1257,7 +1257,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
           "stepTitle": "Les ions qui entrent au bon endroit",
           "stepTheme": "Les ions qui entrent au bon endroit",
           "stepBadge": "Les ions qui entrent au bon endroit",
-          "paragraphText": "Piège de l’exercice 2 : ce sont les ions Ca2+ qui entrent dans le bouton présynaptique et les ions Na+ qui entrent dans l’élément postsynaptique.\nConfondre ces deux entrées fausse tout l’ordre chronologique.",
+          "paragraphText": "Piège : ce sont les ions Ca2+ qui entrent dans le bouton présynaptique et les ions Na+ qui entrent dans l’élément postsynaptique.\nConfondre ces deux entrées fausse tout l’ordre chronologique.",
           "exercise": {
             "id": "terminale_c_svt_l01_communication_nerveuse_p06_q5",
             "type": "mcq",
@@ -1290,7 +1290,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "Substance P et enképhaline"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est le mécanisme d’arrêt décrit dans le résumé."
+            "explanation": "L’acétylcholinestérase hydrolyse l’acétylcholine en acétate et en choline : la transmission s’arrête."
           }
         }
       ],
@@ -1298,7 +1298,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p06_q1",
           "type": "mcq",
-          "prompt": "Un exemple de neuromédiateur cité dans le résumé est :",
+          "prompt": "Un exemple de neuromédiateur est :",
           "options": [
             "La myéline",
             "L’acétylcholine",
@@ -1306,7 +1306,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "La perforine"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé cite l’acétylcholine ou ACH comme médiateur chimique."
+          "explanation": "L’acétylcholine, ou ACH, est le médiateur chimique de la plaque motrice."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p06_q2",
@@ -1319,7 +1319,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "La dépolarisation du muscle"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document énumère l’arrivée de l’influx en étape 1."
+          "explanation": "Tout commence par l’arrivée de l’influx au bouton présynaptique."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p06_q3",
@@ -1345,7 +1345,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Une contraction musculaire"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé associe PPSI à l’hyperpolarisation et à l’absence de potentiel d’action."
+          "explanation": "Un PPSI est une hyperpolarisation de la membrane postsynaptique, sans potentiel d’action."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p06_q5",
@@ -1371,7 +1371,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "Substance P et enképhaline"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est le mécanisme d’arrêt décrit dans le résumé."
+          "explanation": "L’acétylcholinestérase hydrolyse l’acétylcholine en acétate et en choline : la transmission s’arrête."
         }
       ]
     }

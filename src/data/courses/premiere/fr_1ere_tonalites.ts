@@ -13,28 +13,28 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
   ],
   "order": 5,
   "title": "Leçon 5 : Les tonalités littéraires",
-  "summary": "Les élèves de Première A/C/D veulent renforcer leurs acquis en lecture et en production de textes divers : à partir du texte support « Un condamné à mort » de Victor Hugo (Le dernier jour d’un condamné), ils s’exercent à identifier, à analyser et à utiliser judicieusement les tonalités littéraires.",
+  "summary": "À partir du texte « Un condamné à mort » de Victor Hugo (Le dernier jour d’un condamné), on apprend à identifier, à analyser et à utiliser judicieusement les tonalités littéraires, pour mieux lire et mieux écrire.",
   "contentVersion": 2,
   "source": "https://lyc.ecole-ci.org/course/view.php?id=1874",
   "points": [
     {
       "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p01",
       "order": 1,
-      "title": "Identifier une tonalité à partir du texte support",
-      "summary": "Présenter la démarche de la leçon et le texte support de Victor Hugo où se lisent les tonalités étudiées.",
-      "conceptExplanation": "La situation d’apprentissage de la leçon : les élèves de Première A/C/D veulent renforcer leurs acquis en lecture et en production de textes divers afin de mieux s’exprimer à l’oral et à l’écrit. À partir du support, ils s’exercent à identifier, à analyser et à utiliser judicieusement les tonalités littéraires.\nLe texte support des deux séances est « Un condamné à mort », extrait du Dernier jour d’un condamné de Victor Hugo (1829) : un condamné à mort rédige son journal quelque temps avant son exécution. Il vient de faire son testament, il est condamné aux frais, et il laisse une mère, une femme et un enfant — une petite fille de trois ans, Marie.\nLa séance 1 étudie les tonalités tragique et pathétique dans ce texte ; la séance 2 étudie les tonalités lyrique et épique, avec aussi « Demain dès l’aube » de Victor Hugo (Les Contemplations) et un extrait de Soundjata ou l’épopée mandingue de Djibril Tamsir Niane. Identifier une tonalité, c’est repérer ses indices textuels et ses procédés caractéristiques, puis nommer l’émotion ou l’effet visé chez le lecteur : effroi et pitié pour le tragique, compassion et pitié pour le pathétique, expression des sentiments du locuteur pour le lyrique, admiration pour l’épique.",
+      "title": "Identifier une tonalité dans un texte",
+      "summary": "Présenter la démarche et le texte de Victor Hugo où se lisent les tonalités étudiées.",
+      "conceptExplanation": "Objectif : renforcer ses acquis en lecture et en production de textes divers afin de mieux s’exprimer à l’oral et à l’écrit, en s’exerçant à identifier, à analyser et à utiliser judicieusement les tonalités littéraires.\nLe texte de référence est « Un condamné à mort », extrait du Dernier jour d’un condamné de Victor Hugo (1829) : un condamné à mort rédige son journal quelque temps avant son exécution. Il vient de faire son testament, il est condamné aux frais, et il laisse une mère, une femme et un enfant — une petite fille de trois ans, Marie.\nCe texte sert d’abord à étudier les tonalités tragique et pathétique ; on étudie ensuite les tonalités lyrique et épique, avec aussi « Demain dès l’aube » de Victor Hugo (Les Contemplations) et un extrait de Soundjata ou l’épopée mandingue de Djibril Tamsir Niane. Identifier une tonalité, c’est repérer ses indices textuels et ses procédés caractéristiques, puis nommer l’émotion ou l’effet visé chez le lecteur : effroi et pitié pour le tragique, compassion et pitié pour le pathétique, expression des sentiments du locuteur pour le lyrique, admiration pour l’épique.",
       "keyRule": "Identifier une tonalité : repérer les indices et les procédés caractéristiques dans le texte, puis nommer l’effet visé chez le lecteur.",
       "formulas": [],
       "workedExample": {
-        "title": "Présenter le texte support « Un condamné à mort »",
-        "statement": "Présente le texte support de la leçon et la tâche demandée aux élèves à partir de ce support.",
+        "title": "Présenter le texte « Un condamné à mort »",
+        "statement": "Le texte « Un condamné à mort » est extrait du Dernier jour d’un condamné de Victor Hugo (1829) : un condamné rédige son journal avant son exécution, il a fait son testament et laisse une mère, une femme et une fille de trois ans, Marie. Présente ce texte et ce que l’on va y chercher.",
         "methodSteps": [
           "Le texte est « Un condamné à mort », extrait du Dernier jour d’un condamné de Victor Hugo, publié en 1829.",
           "Le locuteur est un condamné à mort qui rédige son journal quelque temps avant son exécution.",
           "Il laisse derrière lui trois femmes : sa mère, sa femme et sa petite fille Marie, âgée de trois ans.",
           "La tâche des élèves : identifier, analyser et utiliser judicieusement les tonalités littéraires présentes dans le texte."
         ],
-        "conclusion": "Le journal du condamné de Hugo est le support commun où se repèrent d’abord le tragique et le pathétique, avant le lyrique et l’épique."
+        "conclusion": "Le journal du condamné de Hugo permet de repérer d’abord le tragique et le pathétique, avant le lyrique et l’épique."
       },
       "structuredSteps": [
         {
@@ -43,11 +43,11 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "stepTitle": "La démarche de la leçon",
           "stepTheme": "La démarche de la leçon",
           "stepBadge": "La démarche de la leçon",
-          "paragraphText": "• Démarche de la leçon : à partir du texte support, s’exercer à identifier, à analyser et à utiliser judicieusement les tonalités littéraires.\nL’objectif est de renforcer les acquis en lecture et en production de textes, pour mieux s’exprimer à l’oral et à l’écrit.",
+          "paragraphText": "• Démarche : à partir d’un texte, s’exercer à identifier, à analyser et à utiliser judicieusement les tonalités littéraires.\nL’objectif est de renforcer les acquis en lecture et en production de textes, pour mieux s’exprimer à l’oral et à l’écrit.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p01_q1",
             "type": "mcq",
-            "prompt": "La leçon demande aux élèves, à partir du support, de s’exercer à :",
+            "prompt": "Étudier les tonalités littéraires dans un texte, c’est s’exercer à :",
             "options": [
               "Mémoriser le texte par cœur uniquement",
               "Identifier, analyser et utiliser judicieusement les tonalités littéraires",
@@ -55,20 +55,20 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
               "Compter les phrases du texte"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la formulation de la situation d’apprentissage : identifier, analyser et utiliser judicieusement les tonalités."
+            "explanation": "On apprend à identifier, analyser et utiliser judicieusement les tonalités."
           }
         },
         {
           "stepNumber": 2,
           "stepKind": "definition",
-          "stepTitle": "Le texte support et son locuteur",
-          "stepTheme": "Le texte support et son locuteur",
-          "stepBadge": "Le texte support et son locuteur",
-          "paragraphText": "• Texte support : « Un condamné à mort », Victor Hugo, Le dernier jour d’un condamné, 1829.\nUn condamné à mort rédige son journal quelque temps avant son exécution.",
+          "stepTitle": "Le texte de Hugo et son locuteur",
+          "stepTheme": "Le texte de Hugo et son locuteur",
+          "stepBadge": "Le texte de Hugo et son locuteur",
+          "paragraphText": "• Texte étudié : « Un condamné à mort », Victor Hugo, Le dernier jour d’un condamné, 1829.\nUn condamné à mort rédige son journal quelque temps avant son exécution.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p01_q2",
             "type": "mcq",
-            "prompt": "Le locuteur du texte support est :",
+            "prompt": "Dans « Un condamné à mort », extrait du Dernier jour d’un condamné de Victor Hugo, le locuteur est :",
             "options": [
               "Un juge qui prononce une sentence",
               "Un condamné à mort qui rédige son journal avant son exécution",
@@ -76,20 +76,20 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
               "Un témoin extérieur à l’histoire"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le chapeau du texte précise : un condamné à mort rédige son journal quelque temps avant son exécution."
+            "explanation": "Le texte présente un condamné à mort qui rédige son journal quelque temps avant son exécution."
           }
         },
         {
           "stepNumber": 3,
           "stepKind": "propriete",
-          "stepTitle": "Les tonalités des deux séances",
-          "stepTheme": "Les tonalités des deux séances",
-          "stepBadge": "Les tonalités des deux séances",
-          "paragraphText": "Propriété : la leçon étudie quatre tonalités en deux séances.\n• Séance 1 : les tonalités tragique et pathétique\n• Séance 2 : les tonalités lyrique et épique",
+          "stepTitle": "Les quatre tonalités étudiées",
+          "stepTheme": "Les quatre tonalités étudiées",
+          "stepBadge": "Les quatre tonalités étudiées",
+          "paragraphText": "Propriété : on étudie quatre tonalités, deux par deux.\n• D’abord les tonalités tragique et pathétique\n• Ensuite les tonalités lyrique et épique",
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p01_q3",
             "type": "mcq",
-            "prompt": "Les tonalités étudiées en séance 1 sont :",
+            "prompt": "Le journal d’un condamné à mort qui laisse sa famille permet surtout d’étudier les tonalités :",
             "options": [
               "Lyrique et épique",
               "Comique et satirique",
@@ -97,7 +97,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
               "Épique et tragique"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le titre de la séance 1 est : les tonalités tragique et pathétique."
+            "explanation": "Destin sans issue et souffrance qui attendrit : ce texte illustre le tragique et le pathétique."
           }
         },
         {
@@ -114,11 +114,11 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
             "options": [
               "Connaître la biographie complète de l’auteur",
               "Repérer les indices textuels et les procédés caractéristiques de la tonalité",
-              "Changer le texte support",
+              "Changer de texte",
               "Lire uniquement le titre"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Chaque séance procède ainsi : elle liste les indices textuels et les procédés caractéristiques avant de donner la fonction de la tonalité."
+            "explanation": "On liste toujours les indices textuels et les procédés caractéristiques avant de donner la fonction de la tonalité."
           }
         },
         {
@@ -139,7 +139,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
               "Un superlatif"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La séance 1 classe cette phrase parmi les procédés de répétition et d’énumération caractéristiques."
+            "explanation": "Cette phrase répète « je laisse » en énumérant la mère, la femme et l’enfant : répétition et énumération."
           }
         },
         {
@@ -148,19 +148,19 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "stepTitle": "Nommer une tonalité sans indice",
           "stepTheme": "Nommer une tonalité sans indice",
           "stepBadge": "Nommer une tonalité sans indice",
-          "paragraphText": "Piège : annoncer une tonalité d’après la seule impression de lecture, sans citer d’indice ni de procédé du texte.\nL’évaluation de la leçon demande de dégager les tonalités dominantes et de repérer les procédés caractéristiques de chaque tonalité : les deux temps sont obligatoires.",
+          "paragraphText": "Piège : annoncer une tonalité d’après la seule impression de lecture, sans citer d’indice ni de procédé du texte.\nIl faut à la fois dégager les tonalités dominantes et repérer les procédés caractéristiques de chaque tonalité : les deux temps sont obligatoires.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p01_q6",
             "type": "mcq",
-            "prompt": "L’évaluation de la séance 2 demande de :",
+            "prompt": "Pour analyser les tonalités d’un texte, il faut :",
             "options": [
               "Résumer l’intrigue seulement",
               "Dégager la tonalité dominante et repérer les procédés caractéristiques de chaque tonalité",
-              "Réciter le texte support",
+              "Réciter le texte",
               "Inventer une fin au texte"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les deux consignes de l’évaluation sont : dégager la tonalité dominante, puis repérer les procédés caractéristiques."
+            "explanation": "Les deux temps sont obligatoires : dégager la tonalité dominante, puis repérer les procédés caractéristiques."
           }
         }
       ],
@@ -168,7 +168,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p01_q1",
           "type": "mcq",
-          "prompt": "La leçon demande aux élèves, à partir du support, de s’exercer à :",
+          "prompt": "Étudier les tonalités littéraires dans un texte, c’est s’exercer à :",
           "options": [
             "Mémoriser le texte par cœur uniquement",
             "Identifier, analyser et utiliser judicieusement les tonalités littéraires",
@@ -176,12 +176,12 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
             "Compter les phrases du texte"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la formulation de la situation d’apprentissage : identifier, analyser et utiliser judicieusement les tonalités."
+          "explanation": "On apprend à identifier, analyser et utiliser judicieusement les tonalités."
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p01_q2",
           "type": "mcq",
-          "prompt": "Le locuteur du texte support est :",
+          "prompt": "Dans « Un condamné à mort », extrait du Dernier jour d’un condamné de Victor Hugo, le locuteur est :",
           "options": [
             "Un juge qui prononce une sentence",
             "Un condamné à mort qui rédige son journal avant son exécution",
@@ -189,12 +189,12 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
             "Un témoin extérieur à l’histoire"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le chapeau du texte précise : un condamné à mort rédige son journal quelque temps avant son exécution."
+          "explanation": "Le texte présente un condamné à mort qui rédige son journal quelque temps avant son exécution."
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p01_q3",
           "type": "mcq",
-          "prompt": "Les tonalités étudiées en séance 1 sont :",
+          "prompt": "Le journal d’un condamné à mort qui laisse sa famille permet surtout d’étudier les tonalités :",
           "options": [
             "Lyrique et épique",
             "Comique et satirique",
@@ -202,7 +202,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
             "Épique et tragique"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le titre de la séance 1 est : les tonalités tragique et pathétique."
+          "explanation": "Destin sans issue et souffrance qui attendrit : ce texte illustre le tragique et le pathétique."
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p01_q4",
@@ -211,11 +211,11 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "options": [
             "Connaître la biographie complète de l’auteur",
             "Repérer les indices textuels et les procédés caractéristiques de la tonalité",
-            "Changer le texte support",
+            "Changer de texte",
             "Lire uniquement le titre"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Chaque séance procède ainsi : elle liste les indices textuels et les procédés caractéristiques avant de donner la fonction de la tonalité."
+          "explanation": "On liste toujours les indices textuels et les procédés caractéristiques avant de donner la fonction de la tonalité."
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p01_q5",
@@ -228,20 +228,20 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
             "Un superlatif"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La séance 1 classe cette phrase parmi les procédés de répétition et d’énumération caractéristiques."
+          "explanation": "Cette phrase répète « je laisse » en énumérant la mère, la femme et l’enfant : répétition et énumération."
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p01_q6",
           "type": "mcq",
-          "prompt": "L’évaluation de la séance 2 demande de :",
+          "prompt": "Pour analyser les tonalités d’un texte, il faut :",
           "options": [
             "Résumer l’intrigue seulement",
             "Dégager la tonalité dominante et repérer les procédés caractéristiques de chaque tonalité",
-            "Réciter le texte support",
+            "Réciter le texte",
             "Inventer une fin au texte"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les deux consignes de l’évaluation sont : dégager la tonalité dominante, puis repérer les procédés caractéristiques."
+          "explanation": "Les deux temps sont obligatoires : dégager la tonalité dominante, puis repérer les procédés caractéristiques."
         }
       ]
     },
@@ -250,12 +250,12 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
       "order": 2,
       "title": "La tonalité tragique",
       "summary": "Définir la tonalité tragique — destin fatal sans issue — et repérer ses indices dans le texte de Hugo.",
-      "conceptExplanation": "La tonalité tragique suscite une émotion née de la conviction intime qu’il n’y a plus d’issue. Elle exprime le pessimisme, la marche inéluctable d’un destin fatal qui voue l’homme à la mort. Elle naît de la souffrance des héros souvent solitaires, confrontés aux drames de la destinée humaine. Des forces implacables soumettent le sujet à la souffrance ou à la mort.\nIndices et procédés caractéristiques relevés dans le texte support : le langage souvent soutenu (« Je suis condamné aux frais, et tout ce que j’ai y suffira à peine ») ; les champs lexicaux de la mort et de la souffrance (« mon testament », « ma mort », « dernier moment », « elle mourra ») ; des passions destructrices (haine, amour, jalousie…) ; des sentiments héroïques (« Ce n’est pas que ma pauvre vieille mère m’inquiète ») ; les forces implacables d’ordre passionnel, politique, juridique, social ou moral (« J’admets que je sois justement puni », « Je suis condamné ») ; et des procédés rhétoriques : comparaison (« elle est comme morte »), répétition et énumération (« Je laisse une mère, je laisse une femme, je laisse un enfant »), exclamations, oppositions, interjections.\nFonction : la tonalité tragique vise à provoquer chez le lecteur l’effroi et la pitié.",
+      "conceptExplanation": "La tonalité tragique suscite une émotion née de la conviction intime qu’il n’y a plus d’issue. Elle exprime le pessimisme, la marche inéluctable d’un destin fatal qui voue l’homme à la mort. Elle naît de la souffrance des héros souvent solitaires, confrontés aux drames de la destinée humaine. Des forces implacables soumettent le sujet à la souffrance ou à la mort.\nIndices et procédés caractéristiques relevés dans « Un condamné à mort » de Victor Hugo : le langage souvent soutenu (« Je suis condamné aux frais, et tout ce que j’ai y suffira à peine ») ; les champs lexicaux de la mort et de la souffrance (« mon testament », « ma mort », « dernier moment », « elle mourra ») ; des passions destructrices (haine, amour, jalousie…) ; des sentiments héroïques (« Ce n’est pas que ma pauvre vieille mère m’inquiète ») ; les forces implacables d’ordre passionnel, politique, juridique, social ou moral (« J’admets que je sois justement puni », « Je suis condamné ») ; et des procédés rhétoriques : comparaison (« elle est comme morte »), répétition et énumération (« Je laisse une mère, je laisse une femme, je laisse un enfant »), exclamations, oppositions, interjections.\nFonction : la tonalité tragique vise à provoquer chez le lecteur l’effroi et la pitié.",
       "keyRule": "Tragique : aucune issue, un destin fatal inéluctable voue le héros à la souffrance ou à la mort — effet visé : effroi et pitié.",
       "formulas": [],
       "workedExample": {
         "title": "Le destin fatal du condamné de Hugo",
-        "statement": "Montre que le texte support présente une situation tragique, en relevant les forces qui écrasent le condamné.",
+        "statement": "Dans « Un condamné à mort » de Victor Hugo, le locuteur écrit « Je suis condamné », « J’admets que je sois justement puni », et parle de « mon testament » et de « ma mort ». Montre que ce texte présente une situation tragique, en relevant les forces qui écrasent le condamné.",
         "methodSteps": [
           "Le condamné a fait son testament et attend la guillotine : la mort est certaine et proche.",
           "La force qui le soumet est juridique : « Je suis condamné », « J’admets que je sois justement puni ».",
@@ -263,7 +263,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "Il n’y a plus d’issue : la marche du destin fatal est inéluctable, pour lui comme pour les trois femmes qu’il laisse.",
           "L’ensemble provoque chez le lecteur l’effroi et la pitié : c’est la fonction du tragique."
         ],
-        "conclusion": "Condamnation sans recours, mort certaine et forces implacables : le texte support réalise la tonalité tragique."
+        "conclusion": "Condamnation sans recours, mort certaine et forces implacables : le texte réalise la tonalité tragique."
       },
       "structuredSteps": [
         {
@@ -318,7 +318,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p02_q3",
             "type": "mcq",
-            "prompt": "Laquelle de ces expressions relève du champ lexical de la mort dans le texte support ?",
+            "prompt": "Dans « Un condamné à mort » de Victor Hugo, laquelle de ces expressions relève du champ lexical de la mort ?",
             "options": [
               "« Une petite fille douce, rose, frêle »",
               "« Elle rit, elle joue, elle chante »",
@@ -339,7 +339,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p02_q4",
             "type": "mcq",
-            "prompt": "Dans le texte support, la force implacable qui condamne le locuteur est principalement d’ordre :",
+            "prompt": "Dans « Un condamné à mort », le locuteur écrit « Je suis condamné » et « J’admets que je sois justement puni ». La force implacable qui l’écrase est principalement d’ordre :",
             "options": [
               "Juridique",
               "Météorologique",
@@ -389,7 +389,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
               "L’indifférence"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est la fonction écrite dans la séance 1 : provoquer l’effroi et la pitié."
+            "explanation": "La fonction du tragique est de provoquer l’effroi et la pitié."
           }
         }
       ],
@@ -423,7 +423,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p02_q3",
           "type": "mcq",
-          "prompt": "Laquelle de ces expressions relève du champ lexical de la mort dans le texte support ?",
+          "prompt": "Dans « Un condamné à mort » de Victor Hugo, laquelle de ces expressions relève du champ lexical de la mort ?",
           "options": [
             "« Une petite fille douce, rose, frêle »",
             "« Elle rit, elle joue, elle chante »",
@@ -436,7 +436,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p02_q4",
           "type": "mcq",
-          "prompt": "Dans le texte support, la force implacable qui condamne le locuteur est principalement d’ordre :",
+          "prompt": "Dans « Un condamné à mort », le locuteur écrit « Je suis condamné » et « J’admets que je sois justement puni ». La force implacable qui l’écrase est principalement d’ordre :",
           "options": [
             "Juridique",
             "Météorologique",
@@ -470,7 +470,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
             "L’indifférence"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est la fonction écrite dans la séance 1 : provoquer l’effroi et la pitié."
+          "explanation": "La fonction du tragique est de provoquer l’effroi et la pitié."
         }
       ]
     },
@@ -606,11 +606,11 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "stepTitle": "Ne pas confondre pathétique et tragique",
           "stepTheme": "Ne pas confondre pathétique et tragique",
           "stepBadge": "Ne pas confondre pathétique et tragique",
-          "paragraphText": "Piège : confondre les deux tonalités de la séance 1, qui partagent le même texte.\nLe tragique insiste sur le destin fatal sans issue et vise l’effroi et la pitié ; le pathétique insiste sur la souffrance qui attendrit et vise la compassion et la pitié.",
+          "paragraphText": "Piège : confondre le tragique et le pathétique, qui peuvent se lire dans le même texte.\nLe tragique insiste sur le destin fatal sans issue et vise l’effroi et la pitié ; le pathétique insiste sur la souffrance qui attendrit et vise la compassion et la pitié.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p03_q6",
             "type": "mcq",
-            "prompt": "Quelle fonction distingue le pathétique, selon la séance ?",
+            "prompt": "Quelle fonction distingue le pathétique du tragique ?",
             "options": [
               "Provoquer l’effroi devant un monstre",
               "Provoquer la compassion et la pitié devant la souffrance",
@@ -691,7 +691,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p03_q6",
           "type": "mcq",
-          "prompt": "Quelle fonction distingue le pathétique, selon la séance ?",
+          "prompt": "Quelle fonction distingue le pathétique du tragique ?",
           "options": [
             "Provoquer l’effroi devant un monstre",
             "Provoquer la compassion et la pitié devant la souffrance",
@@ -708,12 +708,12 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
       "order": 4,
       "title": "La tonalité lyrique",
       "summary": "Définir le lyrisme comme expression des sentiments du locuteur et repérer ses manifestations : lexique de l’affectivité, énonciation, ponctuation, figures et musicalité.",
-      "conceptExplanation": "Le lyrisme traduit les sentiments et les émotions du locuteur (trouble, passion, mélancolie, regret, tristesse, douleur, joie) à travers les thèmes de l’amour, de la vie, de la nature, de la solitude, de la fuite du temps, de la mort.\nIl se manifeste par : le lexique de l’affectivité ; l’énonciation ; la ponctuation forte ; les figures de style ; la musicalité.\nLa séance renvoie, pour le lyrisme, aux textes 1 et 2 : « Un condamné à mort » de Victor Hugo et « Demain dès l’aube », poème des Contemplations où le locuteur partira à l’aube, marchera les yeux fixés sur ses pensées, seul, triste, et mettra sur la tombe un bouquet de houx vert et de bruyère en fleur. L’évaluation de la séance donne aussi un poème d’Alphonse de Lamartine (Méditations poétiques, 1820) où le locuteur dit « je » et exprime son désir d’oubli : « J’ai trop vu, trop senti, trop aimé dans ma vie ».",
+      "conceptExplanation": "Le lyrisme traduit les sentiments et les émotions du locuteur (trouble, passion, mélancolie, regret, tristesse, douleur, joie) à travers les thèmes de l’amour, de la vie, de la nature, de la solitude, de la fuite du temps, de la mort.\nIl se manifeste par : le lexique de l’affectivité ; l’énonciation ; la ponctuation forte ; les figures de style ; la musicalité.\nExemples de textes lyriques : « Un condamné à mort » de Victor Hugo et « Demain dès l’aube », poème des Contemplations où le locuteur partira à l’aube, marchera les yeux fixés sur ses pensées, seul, triste, et mettra sur la tombe un bouquet de houx vert et de bruyère en fleur. De même, dans un poème d’Alphonse de Lamartine (Méditations poétiques, 1820), le locuteur dit « je » et exprime son désir d’oubli : « J’ai trop vu, trop senti, trop aimé dans ma vie ».",
       "keyRule": "Lyrique : le locuteur exprime ses sentiments et ses émotions — cherche le « je », le lexique affectif, la ponctuation forte et la musicalité.",
       "formulas": [],
       "workedExample": {
         "title": "Le lyrisme de « Demain dès l’aube »",
-        "statement": "Montre le lyrisme du poème de Victor Hugo donné en texte 2 de la séance : « Demain dès l’aube, à l’heure où blanchit la campagne, je partirai… »",
+        "statement": "Montre le lyrisme du poème de Victor Hugo « Demain dès l’aube » (Les Contemplations) : « Demain dès l’aube, à l’heure où blanchit la campagne, je partirai… » ; le locuteur marche seul, triste, et dépose sur une tombe un bouquet de houx vert et de bruyère en fleur.",
         "methodSteps": [
           "L’énonciation est à la première personne : « je partirai », « je marcherai », « je mettrai » — le locuteur est au centre du poème.",
           "Les sentiments exprimés sont la tristesse et la douleur du deuil : « Seul, inconnu, le dos courbé, les mains croisées, triste, et le jour pour moi sera comme la nuit ».",
@@ -721,7 +721,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "La musicalité du vers et les répétitions (« j’irai par la forêt, j’irai par la montagne ») portent l’émotion.",
           "Le poème traduit donc les sentiments du locuteur : c’est la tonalité lyrique."
         ],
-        "conclusion": "Première personne, tristesse du deuil et musicalité : « Demain dès l’aube » illustre le lyrisme défini par la séance."
+        "conclusion": "Première personne, tristesse du deuil et musicalité : « Demain dès l’aube » illustre le lyrisme."
       },
       "structuredSteps": [
         {
@@ -742,7 +742,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
               "Les étapes d’une bataille"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la définition de la séance 2 : le lyrisme traduit les sentiments et les émotions du locuteur."
+            "explanation": "Le lyrisme traduit les sentiments et les émotions du locuteur."
           }
         },
         {
@@ -863,7 +863,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
             "Les étapes d’une bataille"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la définition de la séance 2 : le lyrisme traduit les sentiments et les émotions du locuteur."
+          "explanation": "Le lyrisme traduit les sentiments et les émotions du locuteur."
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p04_q2",
@@ -937,12 +937,12 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
       "order": 5,
       "title": "La tonalité épique",
       "summary": "Définir la tonalité épique — héros hors du commun et merveilleux — et repérer ses figures d’amplification dans l’extrait de Soundjata.",
-      "conceptExplanation": "La tonalité épique vient du genre de l’épopée, dans lequel un héros hors du commun est confronté à des situations extraordinaires, voire surnaturelles. Ce héros suscite chez le lecteur un sentiment d’admiration.\nLes procédés caractéristiques sont : l’utilisation des figures d’amplification comme l’hyperbole, la comparaison, l’accumulation, des répétitions, des énumérations ; le recours au merveilleux ; la fréquence du pluriel, des termes collectifs, du superlatif, des passages descriptifs.\nLa séance renvoie au texte 3 : Djibril Tamsir Niane, Soundjata ou l’épopée mandingue. Djata fond sur Sosso Balla et ses forgerons plus vite que l’éclair ; il est au milieu des Sosso « tel un lion dans une bergerie » ; quand il se tourne à droite, les forgerons tombent par dizaines ; quand il se tourne à gauche, son sabre fait tomber les têtes « comme lorsqu’on secoue un arbre aux fruits mûrs ».",
+      "conceptExplanation": "La tonalité épique vient du genre de l’épopée, dans lequel un héros hors du commun est confronté à des situations extraordinaires, voire surnaturelles. Ce héros suscite chez le lecteur un sentiment d’admiration.\nLes procédés caractéristiques sont : l’utilisation des figures d’amplification comme l’hyperbole, la comparaison, l’accumulation, des répétitions, des énumérations ; le recours au merveilleux ; la fréquence du pluriel, des termes collectifs, du superlatif, des passages descriptifs.\nExemple : dans Soundjata ou l’épopée mandingue de Djibril Tamsir Niane, Djata fond sur Sosso Balla et ses forgerons plus vite que l’éclair ; il est au milieu des Sosso « tel un lion dans une bergerie » ; quand il se tourne à droite, les forgerons tombent par dizaines ; quand il se tourne à gauche, son sabre fait tomber les têtes « comme lorsqu’on secoue un arbre aux fruits mûrs ».",
       "keyRule": "Épique : héros hors du commun, situations extraordinaires, amplification et merveilleux — effet visé : l’admiration.",
       "formulas": [],
       "workedExample": {
         "title": "Djata, héros épique chez Djibril Tamsir Niane",
-        "statement": "Montre la tonalité épique de l’extrait de Soundjata ou l’épopée mandingue (texte 3 de la séance).",
+        "statement": "Dans Soundjata ou l’épopée mandingue de Djibril Tamsir Niane, Djata fond sur ses ennemis « plus vite que l’éclair », il est « tel un lion dans une bergerie », les forgerons tombent « par dizaines » et les têtes tombent « comme lorsqu’on secoue un arbre aux fruits mûrs ». Montre la tonalité épique de cet extrait.",
         "methodSteps": [
           "Le héros, Djata, fils de Sogolon, attaque les Sosso de façon soudaine alors que tous croyaient la bataille pour le lendemain.",
           "L’hyperbole et la comparaison amplifient sa vitesse : « L’éclair traverse le ciel moins rapidement, la foudre terrorise moins, la crue surprend moins que Djata ne fondit sur Sosso Balla ».",
@@ -971,7 +971,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
               "Un personnage comique ordinaire"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la définition de la séance 2, qui précise aussi l’effet visé : l’admiration."
+            "explanation": "L’épopée met en scène un héros hors du commun ; l’effet visé est l’admiration."
           }
         },
         {
@@ -1001,11 +1001,11 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "stepTitle": "Merveilleux, pluriel et superlatif",
           "stepTheme": "Merveilleux, pluriel et superlatif",
           "stepBadge": "Merveilleux, pluriel et superlatif",
-          "paragraphText": "Propriété : l’épique se reconnaît aussi au recours au merveilleux, à la fréquence du pluriel, des termes collectifs, du superlatif et des passages descriptifs.\nDans le texte 3 : les forgerons qui tombent « par dizaines » relèvent de cette ampleur collective.",
+          "paragraphText": "Propriété : l’épique se reconnaît aussi au recours au merveilleux, à la fréquence du pluriel, des termes collectifs, du superlatif et des passages descriptifs.\nDans Soundjata : les forgerons qui tombent « par dizaines » relèvent de cette ampleur collective.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p05_q3",
             "type": "mcq",
-            "prompt": "Quel trait est caractéristique de la tonalité épique, selon la séance ?",
+            "prompt": "Quel trait est caractéristique de la tonalité épique ?",
             "options": [
               "La fréquence du pluriel et des termes collectifs",
               "Le lexique de la chaufferette",
@@ -1092,7 +1092,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
             "Un personnage comique ordinaire"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la définition de la séance 2, qui précise aussi l’effet visé : l’admiration."
+          "explanation": "L’épopée met en scène un héros hors du commun ; l’effet visé est l’admiration."
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p05_q2",
@@ -1110,7 +1110,7 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p05_q3",
           "type": "mcq",
-          "prompt": "Quel trait est caractéristique de la tonalité épique, selon la séance ?",
+          "prompt": "Quel trait est caractéristique de la tonalité épique ?",
           "options": [
             "La fréquence du pluriel et des termes collectifs",
             "Le lexique de la chaufferette",

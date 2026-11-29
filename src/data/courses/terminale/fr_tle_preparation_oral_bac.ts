@@ -22,7 +22,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
       "order": 1,
       "title": "Présentation de l'épreuve et dispositions avant l'épreuve",
       "summary": "Comprendre ce qu'est l'épreuve orale et remplir les conditions demandées avant le jour de l'examen.",
-      "conceptExplanation": "D'après le document du professeur Kadio Bosson, l'épreuve orale de français au Baccalauréat est une évaluation en rapport avec l'étude de l'œuvre intégrale et le groupement de textes. C'est un exposé oral qui vise, d'une part, à évaluer l'aptitude du candidat à communiquer à l'oral et, d'autre part, à vérifier son niveau de maîtrise de la lecture méthodique.\nAvant l'épreuve, le candidat doit remplir un certain nombre de conditions : retirer sa convocation et vérifier que les informations qui y figurent sont correctes (par exemple les langues mentionnées, conformes au choix opéré) ; retirer la liste des textes étudiés en classe, signée par le professeur de Français et contresignée par le chef d'établissement (les candidats libres retirent cette liste à la DRENETFP ou DREN où ils ont été inscrits) ; se rendre dans son centre pour prendre connaissance de la programmation établie par le secrétariat.\nLe jour de l'épreuve, l'uniforme scolaire (tenue officielle de l'école) est exigé pour les candidats officiels ; les candidats libres portent une tenue décente. Une fois dans la salle, le candidat présente sa convocation, sa pièce d'identité et la liste des textes étudiés, puis émarge. Il adopte une attitude courtoise et respectueuse.",
+      "conceptExplanation": "L'épreuve orale de français au Baccalauréat est une évaluation en rapport avec l'étude de l'œuvre intégrale et le groupement de textes. C'est un exposé oral qui vise, d'une part, à évaluer l'aptitude du candidat à communiquer à l'oral et, d'autre part, à vérifier son niveau de maîtrise de la lecture méthodique.\nAvant l'épreuve, le candidat doit remplir un certain nombre de conditions : retirer sa convocation et vérifier que les informations qui y figurent sont correctes (par exemple les langues mentionnées, conformes au choix opéré) ; retirer la liste des textes étudiés en classe, signée par le professeur de Français et contresignée par le chef d'établissement (les candidats libres retirent cette liste à la direction régionale de l'éducation où ils ont été inscrits) ; se rendre dans son centre pour prendre connaissance de la programmation établie par le secrétariat.\nLe jour de l'épreuve, l'uniforme scolaire (tenue officielle de l'école) est exigé pour les candidats officiels ; les candidats libres portent une tenue décente. Une fois dans la salle, le candidat présente sa convocation, sa pièce d'identité et la liste des textes étudiés, puis émarge. Il adopte une attitude courtoise et respectueuse.",
       "keyRule": "Avant l'épreuve : convocation vérifiée, liste des textes signée et contresignée, tenue correcte, pièces présentées dans la salle.",
       "formulas": [],
       "workedExample": {
@@ -56,7 +56,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
               "La capacité à réciter un texte par cœur"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document de présentation donne deux visées : l'aptitude à communiquer à l'oral et la maîtrise de la lecture méthodique."
+            "explanation": "L'épreuve a deux visées : l'aptitude à communiquer à l'oral et la maîtrise de la lecture méthodique."
           }
         },
         {
@@ -107,7 +107,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "stepTitle": "Vérifier sa convocation",
           "stepTheme": "Vérifier sa convocation",
           "stepBadge": "Vérifier sa convocation",
-          "paragraphText": "Méthode : retirer sa convocation et s'assurer que toutes les informations qui y figurent sont correctes.\nLe document cite en exemple les langues mentionnées sur la convocation : vérifier si elles sont conformes au choix opéré. Il faut aussi se rendre dans son centre pour prendre connaissance de la programmation établie par le secrétariat.",
+          "paragraphText": "Méthode : retirer sa convocation et s'assurer que toutes les informations qui y figurent sont correctes.\nPar exemple, vérifier que les langues mentionnées sur la convocation sont conformes au choix opéré. Il faut aussi se rendre dans son centre pour prendre connaissance de la programmation établie par le secrétariat.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p01_q4",
             "type": "mcq",
@@ -177,7 +177,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "La capacité à réciter un texte par cœur"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document de présentation donne deux visées : l'aptitude à communiquer à l'oral et la maîtrise de la lecture méthodique."
+          "explanation": "L'épreuve a deux visées : l'aptitude à communiquer à l'oral et la maîtrise de la lecture méthodique."
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p01_q2",
@@ -251,7 +251,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
       "order": 2,
       "title": "Les quinze minutes de préparation et l'exposé",
       "summary": "Utiliser le temps de préparation pour construire, en notes synthétiques, un exposé de quinze minutes bien articulé.",
-      "conceptExplanation": "Pendant l'épreuve, le candidat est appelé à intervenir sur un extrait d'un des passages étudiés en classe. Il a droit à quinze minutes de préparation après le choix du texte, parmi ceux étudiés en classe.\nCe temps de préparation doit lui permettre de dégager les grandes lignes de son exposé oral en suivant la démarche de la lecture méthodique, et de noter, de façon synthétique et bien lisible, les informations qui lui permettront aisément de dérouler sa présentation. Il doit éviter de vouloir reprendre mot à mot l'étude du texte telle que faite en classe.\nL'exposé dure ensuite quinze minutes : il doit montrer que le candidat maîtrise les différentes étapes de la lecture méthodique. Ces étapes doivent être articulées logiquement pendant la présentation, c'est-à-dire qu'il faut établir des transitions entre les différentes parties et éviter une présentation décousue et mécanique. Le document donne des exemples de transitions : annoncer que l'on situe d'abord le passage, puis que l'on procède à sa lecture expressive, puis que l'on retient une hypothèse générale que l'on scinde en deux axes de lecture.",
+      "conceptExplanation": "Pendant l'épreuve, le candidat est appelé à intervenir sur un extrait d'un des passages étudiés en classe. Il a droit à quinze minutes de préparation après le choix du texte, parmi ceux étudiés en classe.\nCe temps de préparation doit lui permettre de dégager les grandes lignes de son exposé oral en suivant la démarche de la lecture méthodique, et de noter, de façon synthétique et bien lisible, les informations qui lui permettront aisément de dérouler sa présentation. Il doit éviter de vouloir reprendre mot à mot l'étude du texte telle que faite en classe.\nL'exposé dure ensuite quinze minutes : il doit montrer que le candidat maîtrise les différentes étapes de la lecture méthodique. Ces étapes doivent être articulées logiquement pendant la présentation, c'est-à-dire qu'il faut établir des transitions entre les différentes parties et éviter une présentation décousue et mécanique. Exemples de transitions : annoncer que l'on situe d'abord le passage, puis que l'on procède à sa lecture expressive, puis que l'on retient une hypothèse générale que l'on scinde en deux axes de lecture.",
       "keyRule": "Quinze minutes pour préparer des notes synthétiques, quinze minutes pour exposer avec des transitions : jamais de récitation mot à mot.",
       "formulas": [],
       "workedExample": {
@@ -356,7 +356,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "stepTitle": "La présentation décousue",
           "stepTheme": "La présentation décousue",
           "stepBadge": "La présentation décousue",
-          "paragraphText": "Piège : enchaîner les étapes de façon décousue et mécanique, en annonçant sèchement situation, lecture, hypothèse générale, etc.\nLe document demande d'établir des transitions entre les différentes parties pour articuler logiquement la présentation.",
+          "paragraphText": "Piège : enchaîner les étapes de façon décousue et mécanique, en annonçant sèchement situation, lecture, hypothèse générale, etc.\nIl faut établir des transitions entre les différentes parties pour articuler logiquement la présentation.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p02_q5",
             "type": "mcq",
@@ -368,7 +368,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
               "De formuler une hypothèse générale"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le document complémentaire insiste : établir des transitions et éviter une présentation décousue et mécanique."
+            "explanation": "Il faut établir des transitions et éviter une présentation décousue et mécanique."
           }
         },
         {
@@ -377,11 +377,11 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "stepTitle": "Une transition réussie",
           "stepTheme": "Une transition réussie",
           "stepBadge": "Une transition réussie",
-          "paragraphText": "Exemple de transition donné dans le document : après avoir situé le texte, annoncer que l'on procédera à sa lecture expressive.\nAutre exemple : annoncer que l'on retient, après lecture, une hypothèse générale que l'on scindera en deux axes de lecture.",
+          "paragraphText": "Exemple de transition : après avoir situé le texte, annoncer que l'on procédera à sa lecture expressive.\nAutre exemple : annoncer que l'on retient, après lecture, une hypothèse générale que l'on scindera en deux axes de lecture.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p02_q6",
             "type": "mcq",
-            "prompt": "Laquelle de ces phrases est une transition du type recommandé par la leçon ?",
+            "prompt": "Laquelle de ces phrases est une vraie transition entre deux étapes de l'exposé ?",
             "options": [
               "Situation, lecture, hypothèse générale.",
               "Maintenant que le texte est situé, nous allons procéder à sa lecture expressive.",
@@ -389,7 +389,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
               "Le texte est terminé, je commence l'entretien."
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'exemple de transition donné dans le document : elle relie logiquement la situation à la lecture expressive."
+            "explanation": "Cette phrase relie logiquement la situation du texte à la lecture expressive."
           }
         }
       ],
@@ -457,12 +457,12 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "De formuler une hypothèse générale"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le document complémentaire insiste : établir des transitions et éviter une présentation décousue et mécanique."
+          "explanation": "Il faut établir des transitions et éviter une présentation décousue et mécanique."
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p02_q6",
           "type": "mcq",
-          "prompt": "Laquelle de ces phrases est une transition du type recommandé par la leçon ?",
+          "prompt": "Laquelle de ces phrases est une vraie transition entre deux étapes de l'exposé ?",
           "options": [
             "Situation, lecture, hypothèse générale.",
             "Maintenant que le texte est situé, nous allons procéder à sa lecture expressive.",
@@ -470,7 +470,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "Le texte est terminé, je commence l'entretien."
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'exemple de transition donné dans le document : elle relie logiquement la situation à la lecture expressive."
+          "explanation": "Cette phrase relie logiquement la situation du texte à la lecture expressive."
         }
       ]
     },
@@ -479,12 +479,12 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
       "order": 3,
       "title": "Situer le texte et lire de façon expressive",
       "summary": "Présenter le passage à partir du paratexte et le lire avec une bonne diction, en épousant son rythme, son sens et sa tonalité.",
-      "conceptExplanation": "La première étape de la lecture méthodique est la présentation, ou situation du texte. Le candidat présente le passage à partir du paratexte, évoque les faits importants ou l'événement majeur qui précèdent et qui facilitent la compréhension du passage, et rappelle l'axe d'étude. Il évoque aussi la partie et/ou le chapitre, le tableau ou l'acte et la scène dont le passage est extrait.\nLe document complémentaire illustre le rappel de l'axe d'étude par un exemple : l'expression de la révolte dans la poésie française du XIXe siècle dans Les Fleurs du Mal de Charles Baudelaire.\nVient ensuite la lecture expressive du texte : c'est une bonne lecture, caractérisée par une bonne diction et par sa capacité à épouser le texte, par le respect du rythme des énoncés, le respect du sens du texte et de sa tonalité. Le document complémentaire résume cette exigence : lecture expressive et bonne articulation.",
+      "conceptExplanation": "La première étape de la lecture méthodique est la présentation, ou situation du texte. Le candidat présente le passage à partir du paratexte, évoque les faits importants ou l'événement majeur qui précèdent et qui facilitent la compréhension du passage, et rappelle l'axe d'étude. Il évoque aussi la partie et/ou le chapitre, le tableau ou l'acte et la scène dont le passage est extrait.\nExemple de rappel de l'axe d'étude : l'expression de la révolte dans la poésie française du XIXe siècle dans Les Fleurs du Mal de Charles Baudelaire.\nVient ensuite la lecture expressive du texte : c'est une bonne lecture, caractérisée par une bonne diction et par sa capacité à épouser le texte, par le respect du rythme des énoncés, le respect du sens du texte et de sa tonalité. En résumé : lecture expressive et bonne articulation.",
       "keyRule": "Situer, c'est donner le paratexte, les faits qui précèdent et l'axe d'étude ; lire, c'est épouser le rythme, le sens et la tonalité du texte.",
       "formulas": [],
       "workedExample": {
-        "title": "Situer « L'Ennemi », le texte support de la leçon",
-        "statement": "Le texte support de la leçon est « L'Ennemi » de Charles Baudelaire. Quels éléments du paratexte le candidat peut-il donner pour le situer ?",
+        "title": "Situer « L'Ennemi » de Baudelaire",
+        "statement": "On étudie le poème « L'Ennemi » de Charles Baudelaire (Les Fleurs du mal, poème X, 1857). Quels éléments du paratexte le candidat peut-il donner pour le situer ?",
         "methodSteps": [
           "Il nomme l'auteur : Charles Baudelaire.",
           "Il nomme le recueil : Les Fleurs du mal, et précise qu'il s'agit du poème X, publié en 1857.",
@@ -509,7 +509,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
               "La dernière étape de l'exposé",
               "La première étape de la lecture méthodique",
               "Une partie de l'entretien",
-              "Le résumé final de l'étude"
+              "Le bilan final de l'étude"
             ],
             "correctAnswerIndex": 1,
             "explanation": "La situation ouvre la lecture méthodique, avant la lecture expressive et l'hypothèse générale."
@@ -521,11 +521,11 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "stepTitle": "Le paratexte",
           "stepTheme": "Le paratexte",
           "stepBadge": "Le paratexte",
-          "paragraphText": "• Paratexte : ensemble des informations qui accompagnent le texte, comme le nom de l'auteur, le titre du recueil et la date.\nPour le texte support de la leçon, le paratexte donne : Charles Baudelaire, Les Fleurs du mal, poème X, 1857.",
+          "paragraphText": "• Paratexte : ensemble des informations qui accompagnent le texte, comme le nom de l'auteur, le titre du recueil et la date.\nPour le poème « L'Ennemi », le paratexte donne : Charles Baudelaire, Les Fleurs du mal, poème X, 1857.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p03_q2",
             "type": "mcq",
-            "prompt": "Le paratexte du texte support de la leçon indique :",
+            "prompt": "Le paratexte du poème « L'Ennemi » indique :",
             "options": [
               "Seydou Badian, Sous l'orage, 1963",
               "Jean Giono, Les Vraies richesses, 1937",
@@ -533,7 +533,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
               "Un auteur anonyme, sans date"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la signature portée sous le poème « L'Ennemi », texte support de la leçon : Charles Baudelaire, Les Fleurs du mal, poème X, 1857."
+            "explanation": "« L'Ennemi » est signé : Charles Baudelaire, Les Fleurs du mal, poème X, 1857."
           }
         },
         {
@@ -605,11 +605,11 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "stepTitle": "Un axe d'étude rappelé",
           "stepTheme": "Un axe d'étude rappelé",
           "stepBadge": "Un axe d'étude rappelé",
-          "paragraphText": "Exemple donné dans le document complémentaire pour le rappel de l'axe d'étude : l'expression de la révolte dans la poésie française du XIXe siècle.\nCet axe est illustré dans Les Fleurs du Mal de Charles Baudelaire.",
+          "paragraphText": "Exemple de rappel de l'axe d'étude : l'expression de la révolte dans la poésie française du XIXe siècle.\nCet axe est illustré dans Les Fleurs du Mal de Charles Baudelaire.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p03_q6",
             "type": "mcq",
-            "prompt": "L'exemple d'axe d'étude donné dans le document complémentaire porte sur :",
+            "prompt": "Pour un poème des Fleurs du Mal de Baudelaire, un axe d'étude possible à rappeler est :",
             "options": [
               "La description de la nature dans le roman",
               "L'expression de la révolte dans la poésie française du XIXe siècle",
@@ -617,7 +617,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
               "Le récit de voyage contemporain"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'exemple exact du document : l'expression de la révolte dans la poésie française du XIXe siècle, dans Les Fleurs du Mal."
+            "explanation": "Les Fleurs du Mal illustrent l'expression de la révolte dans la poésie française du XIXe siècle."
           }
         }
       ],
@@ -630,7 +630,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "La dernière étape de l'exposé",
             "La première étape de la lecture méthodique",
             "Une partie de l'entretien",
-            "Le résumé final de l'étude"
+            "Le bilan final de l'étude"
           ],
           "correctAnswerIndex": 1,
           "explanation": "La situation ouvre la lecture méthodique, avant la lecture expressive et l'hypothèse générale."
@@ -638,7 +638,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p03_q2",
           "type": "mcq",
-          "prompt": "Le paratexte du texte support de la leçon indique :",
+          "prompt": "Le paratexte du poème « L'Ennemi » indique :",
           "options": [
             "Seydou Badian, Sous l'orage, 1963",
             "Jean Giono, Les Vraies richesses, 1937",
@@ -646,7 +646,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "Un auteur anonyme, sans date"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la signature portée sous le poème « L'Ennemi », texte support de la leçon : Charles Baudelaire, Les Fleurs du mal, poème X, 1857."
+          "explanation": "« L'Ennemi » est signé : Charles Baudelaire, Les Fleurs du mal, poème X, 1857."
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p03_q3",
@@ -690,7 +690,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p03_q6",
           "type": "mcq",
-          "prompt": "L'exemple d'axe d'étude donné dans le document complémentaire porte sur :",
+          "prompt": "Pour un poème des Fleurs du Mal de Baudelaire, un axe d'étude possible à rappeler est :",
           "options": [
             "La description de la nature dans le roman",
             "L'expression de la révolte dans la poésie française du XIXe siècle",
@@ -698,7 +698,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "Le récit de voyage contemporain"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'exemple exact du document : l'expression de la révolte dans la poésie française du XIXe siècle, dans Les Fleurs du Mal."
+          "explanation": "Les Fleurs du Mal illustrent l'expression de la révolte dans la poésie française du XIXe siècle."
         }
       ]
     },
@@ -707,12 +707,12 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
       "order": 4,
       "title": "Formuler l'hypothèse générale et les axes de lecture",
       "summary": "Construire l'hypothèse générale à partir de la typologie, de la tonalité et de la thématique, puis la scinder en deux axes de lecture.",
-      "conceptExplanation": "L'hypothèse générale doit être formulée à partir de trois éléments : la typologie du texte (récit, poème, portrait, dialogue, etc.), la tonalité, c'est-à-dire l'impression générale qui se dégage du texte (comique, lyrique, épique, réaliste, etc.), et la thématique, c'est-à-dire le sujet abordé.\nLe document complémentaire illustre chaque élément : pour la typologie, un sonnet ; pour la tonalité, lyrique ; pour la thématique, la dédramatisation de la mort.\nL'hypothèse générale est ensuite scindée en deux axes de lecture, qui serviront à la vérifier. Dans l'exemple du document : axe de lecture n°1, un sonnet lyrique ; axe de lecture n°2, l'expression de la dédramatisation de la mort.",
+      "conceptExplanation": "L'hypothèse générale doit être formulée à partir de trois éléments : la typologie du texte (récit, poème, portrait, dialogue, etc.), la tonalité, c'est-à-dire l'impression générale qui se dégage du texte (comique, lyrique, épique, réaliste, etc.), et la thématique, c'est-à-dire le sujet abordé.\nExemple pour un poème : pour la typologie, un sonnet ; pour la tonalité, lyrique ; pour la thématique, la dédramatisation de la mort.\nL'hypothèse générale est ensuite scindée en deux axes de lecture, qui serviront à la vérifier. Dans cet exemple : axe de lecture n°1, un sonnet lyrique ; axe de lecture n°2, l'expression de la dédramatisation de la mort.",
       "keyRule": "Hypothèse générale = typologie + tonalité + thématique, puis deux axes de lecture qui la déploient.",
       "formulas": [],
       "workedExample": {
-        "title": "L'hypothèse générale de l'exemple du document",
-        "statement": "Le document complémentaire formule une hypothèse générale sur un poème. Retrouve ses trois composantes et ses deux axes.",
+        "title": "L'hypothèse générale d'un sonnet lyrique",
+        "statement": "Un poème est un sonnet, de tonalité lyrique, qui traite de la dédramatisation de la mort. Formule son hypothèse générale en retrouvant ses trois composantes, puis ses deux axes de lecture.",
         "methodSteps": [
           "Typologie : le texte est un sonnet, poème à forme fixe.",
           "Tonalité : l'impression générale qui se dégage du texte est lyrique.",
@@ -771,11 +771,11 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "stepTitle": "La thématique",
           "stepTheme": "La thématique",
           "stepBadge": "La thématique",
-          "paragraphText": "• Thématique : sujet abordé par le texte.\nDans l'exemple du document complémentaire, la thématique est la dédramatisation de la mort.",
+          "paragraphText": "• Thématique : sujet abordé par le texte.\nPar exemple, pour un sonnet lyrique sur la mort apaisée, la thématique est la dédramatisation de la mort.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p04_q3",
             "type": "mcq",
-            "prompt": "Dans l'exemple du document, la thématique retenue est :",
+            "prompt": "Un sonnet lyrique présente la mort comme apaisée et sans tragique. Sa thématique est :",
             "options": [
               "La dédramatisation de la mort",
               "La célébration de la nature",
@@ -796,7 +796,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p04_q4",
             "type": "mcq",
-            "prompt": "Dans l'exemple du document, l'axe de lecture n°2 est :",
+            "prompt": "L'hypothèse générale « un sonnet lyrique qui dédramatise la mort » est scindée en deux axes. L'axe de lecture n°2 est :",
             "options": [
               "Un sonnet lyrique",
               "La structure en quatrains et tercets",
@@ -834,11 +834,11 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "stepTitle": "La tonalité de l'exemple",
           "stepTheme": "La tonalité de l'exemple",
           "stepBadge": "La tonalité de l'exemple",
-          "paragraphText": "Dans l'exemple du document complémentaire, l'hypothèse générale retient la tonalité lyrique.\nLe poème y est donc présenté comme un sonnet lyrique, avant la vérification par les axes.",
+          "paragraphText": "Par exemple, l'hypothèse générale peut retenir la tonalité lyrique.\nLe poème est alors présenté comme un sonnet lyrique, avant la vérification par les axes.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p04_q6",
             "type": "mcq",
-            "prompt": "Dans l'exemple du document, la tonalité retenue est :",
+            "prompt": "Un sonnet où le poète exprime ses sentiments personnels avec émotion a pour tonalité :",
             "options": [
               "Comique",
               "Épique",
@@ -880,7 +880,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p04_q3",
           "type": "mcq",
-          "prompt": "Dans l'exemple du document, la thématique retenue est :",
+          "prompt": "Un sonnet lyrique présente la mort comme apaisée et sans tragique. Sa thématique est :",
           "options": [
             "La dédramatisation de la mort",
             "La célébration de la nature",
@@ -893,7 +893,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p04_q4",
           "type": "mcq",
-          "prompt": "Dans l'exemple du document, l'axe de lecture n°2 est :",
+          "prompt": "L'hypothèse générale « un sonnet lyrique qui dédramatise la mort » est scindée en deux axes. L'axe de lecture n°2 est :",
           "options": [
             "Un sonnet lyrique",
             "La structure en quatrains et tercets",
@@ -919,7 +919,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p04_q6",
           "type": "mcq",
-          "prompt": "Dans l'exemple du document, la tonalité retenue est :",
+          "prompt": "Un sonnet où le poète exprime ses sentiments personnels avec émotion a pour tonalité :",
           "options": [
             "Comique",
             "Épique",
@@ -936,12 +936,12 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
       "order": 5,
       "title": "Vérifier l'hypothèse, puis faire le bilan",
       "summary": "Vérifier chaque axe par le tableau entrées, indices, analyses, interprétations, puis conclure par un bilan confronté à l'axe d'étude.",
-      "conceptExplanation": "La vérification de l'hypothèse générale consiste à formuler et à justifier les axes de lecture, en exploitant des entrées : pour chaque entrée, le candidat repère des indices textuels, les analyse et les interprète en relation avec l'axe de lecture.\nLe document complémentaire présente cette vérification sous forme de tableau à quatre colonnes : entrées, indices, analyses, interprétations. Pour l'entrée « la structure du texte », les indices sont la répartition des vers (V1 à V4, V5 à V8, V9 à V11, V12 à V14) : l'analyse relève deux quatrains et deux tercets, et l'interprétation conclut que cette structure prouve que le poème est un poème à forme fixe, appelé spécifiquement sonnet. Pour l'entrée « l'énonciation », les indices sont les pronoms et adjectifs de la première personne (je, me, moi, mes, ma, mon) : ils marquent le moi du poète, qui exprime ses sentiments particuliers. On passe ensuite à l'étude du second axe sur le même modèle.\nL'exposé se termine par le bilan : le résultat de l'étude, ce que cette étude a permis de mettre en évidence, confronté avec l'axe d'étude pour cerner la particularité du texte par rapport aux autres textes étudiés selon le même axe. La grille précise que le bilan comporte un jugement critique sur le texte et une ouverture thématique ou littéraire.",
+      "conceptExplanation": "La vérification de l'hypothèse générale consiste à formuler et à justifier les axes de lecture, en exploitant des entrées : pour chaque entrée, le candidat repère des indices textuels, les analyse et les interprète en relation avec l'axe de lecture.\nCette vérification se présente sous forme de tableau à quatre colonnes : entrées, indices, analyses, interprétations. Pour l'entrée « la structure du texte », les indices sont la répartition des vers (V1 à V4, V5 à V8, V9 à V11, V12 à V14) : l'analyse relève deux quatrains et deux tercets, et l'interprétation conclut que cette structure prouve que le poème est un poème à forme fixe, appelé spécifiquement sonnet. Pour l'entrée « l'énonciation », les indices sont les pronoms et adjectifs de la première personne (je, me, moi, mes, ma, mon) : ils marquent le moi du poète, qui exprime ses sentiments particuliers. On passe ensuite à l'étude du second axe sur le même modèle.\nL'exposé se termine par le bilan : le résultat de l'étude, ce que cette étude a permis de mettre en évidence, confronté avec l'axe d'étude pour cerner la particularité du texte par rapport aux autres textes étudiés selon le même axe. Le bilan comporte un jugement critique sur le texte et une ouverture thématique ou littéraire.",
       "keyRule": "Vérifier, c'est passer pour chaque entrée des indices à l'analyse, puis à l'interprétation ; le bilan confronte le résultat à l'axe d'étude.",
       "formulas": [],
       "workedExample": {
         "title": "Vérifier l'axe n°1 par la structure du texte",
-        "statement": "Dans l'exemple du document, comment l'entrée « la structure du texte » vérifie-t-elle l'axe « un sonnet lyrique » ?",
+        "statement": "Un poème de 14 vers est réparti en V1 à V4, V5 à V8, V9 à V11 et V12 à V14. Comment l'entrée « la structure du texte » vérifie-t-elle l'axe « un sonnet lyrique » ?",
         "methodSteps": [
           "Entrée : la structure du texte.",
           "Indices : les vers V1 à V4, V5 à V8, puis V9 à V11 et V12 à V14.",
@@ -982,7 +982,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p05_q2",
             "type": "mcq",
-            "prompt": "Le tableau de vérification du document comporte les colonnes :",
+            "prompt": "Le tableau de vérification d'une lecture méthodique comporte les colonnes :",
             "options": [
               "Auteur, titre, date, résumé",
               "Entrées, indices, analyses, interprétations",
@@ -990,7 +990,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
               "Introduction, développement, conclusion"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les quatre colonnes du tableau donné dans le document complémentaire."
+            "explanation": "Ce sont les quatre colonnes du tableau de vérification : entrées, indices, analyses, interprétations."
           }
         },
         {
@@ -1032,7 +1032,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
               "L'absence de l'auteur"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'interprétation donnée dans le tableau de vérification du document complémentaire."
+            "explanation": "Les pronoms et possessifs de la première personne marquent le moi du poète, qui exprime ses sentiments."
           }
         },
         {
@@ -1062,7 +1062,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "stepTitle": "Le bilan de l'étude",
           "stepTheme": "Le bilan de l'étude",
           "stepBadge": "Le bilan de l'étude",
-          "paragraphText": "Le bilan consiste à faire le résumé de ce que l'étude du texte a permis de mettre en évidence.\nIl confronte ensuite ce résultat avec l'axe d'étude, pour cerner la particularité du texte par rapport aux autres textes étudiés selon le même axe.",
+          "paragraphText": "Le bilan consiste à rappeler ce que l'étude du texte a permis de mettre en évidence.\nIl confronte ensuite ce résultat avec l'axe d'étude, pour cerner la particularité du texte par rapport aux autres textes étudiés selon le même axe.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p05_q6",
             "type": "mcq",
@@ -1095,7 +1095,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p05_q2",
           "type": "mcq",
-          "prompt": "Le tableau de vérification du document comporte les colonnes :",
+          "prompt": "Le tableau de vérification d'une lecture méthodique comporte les colonnes :",
           "options": [
             "Auteur, titre, date, résumé",
             "Entrées, indices, analyses, interprétations",
@@ -1103,7 +1103,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "Introduction, développement, conclusion"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les quatre colonnes du tableau donné dans le document complémentaire."
+          "explanation": "Ce sont les quatre colonnes du tableau de vérification : entrées, indices, analyses, interprétations."
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p05_q3",
@@ -1129,7 +1129,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "L'absence de l'auteur"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'interprétation donnée dans le tableau de vérification du document complémentaire."
+          "explanation": "Les pronoms et possessifs de la première personne marquent le moi du poète, qui exprime ses sentiments."
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p05_q5",
@@ -1164,7 +1164,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
       "order": 6,
       "title": "L'entretien et la grille d'évaluation",
       "summary": "Savoir ce que l'entretien peut porter et comment l'épreuve est notée : lecture méthodique sur 12, entretien sur 8.",
-      "conceptExplanation": "Après l'exposé, le professeur interrogateur (ou examinateur) pose des questions au candidat. Dans le document de série A, l'entretien porte sur la culture littéraire : le texte est un prétexte pour poser des questions sur tout ce que le candidat a étudié en français au secondaire. Le document complémentaire précise que les questions portent aussi bien sur la connaissance de l'œuvre intégrale ou du groupement de textes que sur la démarche de la lecture méthodique et les procédés d'écriture mis en œuvre. Tout cela doit se dérouler dans une atmosphère de courtoisie, de respect de l'examinateur et avec une articulation bien distincte.\nLa grille d'évaluation partage la note en deux : la lecture méthodique est notée sur 12 et l'entretien sur 8. Pour la lecture méthodique : présentation et situation du texte sur 2, lecture expressive sur 2, formulation de l'hypothèse générale sur 2, vérification de l'hypothèse générale sur 4 (détermination des axes, choix des entrées, exploitation et interprétation cohérente), bilan sur 2 (jugement critique sur le texte et ouverture thématique ou littéraire). Pour l'entretien : correction de la langue et aisance de l'expression sur 2, connaissance de l'œuvre ou du groupement de textes sur 2, capacité d'analyse et de réflexion sur 2, tenue vestimentaire sur 2.",
+      "conceptExplanation": "Après l'exposé, le professeur interrogateur (ou examinateur) pose des questions au candidat. En série A, l'entretien porte sur la culture littéraire : le texte est un prétexte pour poser des questions sur tout ce que le candidat a étudié en français au secondaire. Les questions portent aussi bien sur la connaissance de l'œuvre intégrale ou du groupement de textes que sur la démarche de la lecture méthodique et les procédés d'écriture mis en œuvre. Tout cela doit se dérouler dans une atmosphère de courtoisie, de respect de l'examinateur et avec une articulation bien distincte.\nLa grille d'évaluation partage la note en deux : la lecture méthodique est notée sur 12 et l'entretien sur 8. Pour la lecture méthodique : présentation et situation du texte sur 2, lecture expressive sur 2, formulation de l'hypothèse générale sur 2, vérification de l'hypothèse générale sur 4 (détermination des axes, choix des entrées, exploitation et interprétation cohérente), bilan sur 2 (jugement critique sur le texte et ouverture thématique ou littéraire). Pour l'entretien : correction de la langue et aisance de l'expression sur 2, connaissance de l'œuvre ou du groupement de textes sur 2, capacité d'analyse et de réflexion sur 2, tenue vestimentaire sur 2.",
       "keyRule": "Lecture méthodique sur 12, entretien sur 8 : la vérification de l'hypothèse pèse le plus lourd, avec 4 points.",
       "formulas": [],
       "workedExample": {
@@ -1196,7 +1196,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
               "La vie personnelle du candidat"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document de série A précise que le texte est un prétexte pour interroger le candidat sur tout son programme de français du secondaire."
+            "explanation": "Le texte présenté est un prétexte pour interroger le candidat sur tout son programme de français du secondaire."
           }
         },
         {
@@ -1289,11 +1289,11 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "stepTitle": "Des questions d'entretien possibles",
           "stepTheme": "Des questions d'entretien possibles",
           "stepBadge": "Des questions d'entretien possibles",
-          "paragraphText": "Exemple de portée de l'entretien selon le document complémentaire : la connaissance de l'œuvre intégrale ou du groupement de textes.\nLes questions portent aussi sur la démarche de la lecture méthodique et sur les procédés d'écriture mis en œuvre, dans une articulation bien distincte et le respect de l'examinateur.",
+          "paragraphText": "Exemple : l'entretien peut porter sur la connaissance de l'œuvre intégrale ou du groupement de textes.\nLes questions portent aussi sur la démarche de la lecture méthodique et sur les procédés d'écriture mis en œuvre, dans une articulation bien distincte et le respect de l'examinateur.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p06_q6",
             "type": "mcq",
-            "prompt": "Parmi ces sujets, lequel relève de l'entretien selon le document complémentaire ?",
+            "prompt": "Parmi ces sujets, lequel peut faire l'objet d'une question pendant l'entretien de l'oral de français ?",
             "options": [
               "Les procédés d'écriture mis en œuvre dans le texte",
               "Le règlement intérieur de l'établissement",
@@ -1301,7 +1301,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
               "La programmation du centre d'examen"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le document cite la connaissance de l'œuvre ou du groupement de textes, la démarche de la lecture méthodique et les procédés d'écriture."
+            "explanation": "L'entretien porte sur l'œuvre ou le groupement de textes, la démarche de la lecture méthodique et les procédés d'écriture."
           }
         }
       ],
@@ -1317,7 +1317,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "La vie personnelle du candidat"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document de série A précise que le texte est un prétexte pour interroger le candidat sur tout son programme de français du secondaire."
+          "explanation": "Le texte présenté est un prétexte pour interroger le candidat sur tout son programme de français du secondaire."
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p06_q2",
@@ -1374,7 +1374,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p06_q6",
           "type": "mcq",
-          "prompt": "Parmi ces sujets, lequel relève de l'entretien selon le document complémentaire ?",
+          "prompt": "Parmi ces sujets, lequel peut faire l'objet d'une question pendant l'entretien de l'oral de français ?",
           "options": [
             "Les procédés d'écriture mis en œuvre dans le texte",
             "Le règlement intérieur de l'établissement",
@@ -1382,7 +1382,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "La programmation du centre d'examen"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le document cite la connaissance de l'œuvre ou du groupement de textes, la démarche de la lecture méthodique et les procédés d'écriture."
+          "explanation": "L'entretien porte sur l'œuvre ou le groupement de textes, la démarche de la lecture méthodique et les procédés d'écriture."
         }
       ]
     }

@@ -9,7 +9,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
   "alsoForGrades": [],
   "order": 10,
   "title": "Leçon 10 : Angles orientés et trigonométrie",
-  "summary": "La leçon définit les angles orientés et leurs mesures (mesure principale, somme, différence, relation de Chasles, double) et leurs liens avec le cercle, puis les lignes trigonométriques, les angles associés, les formules d’addition et de duplication, les fonctions circulaires et la résolution d’équations et d’inéquations trigonométriques.",
+  "summary": "La leçon définit les angles orientés et leurs mesures (mesure principale, somme, différence, relation de Chasles, double) et leurs liens avec le cercle, puis les lignes trigonométriques, les angles associés, les formules d’addition et de duplication, les fonctions circulaires, et montre comment résoudre des équations et des inéquations trigonométriques.",
   "contentVersion": 2,
   "source": "ecole-ci.org — « Angles orientés et trigonométrie » (document PDF officiel, Mathématiques 1ère D, lot P07)",
   "points": [
@@ -32,7 +32,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Mesure principale de $-\\frac{119\\pi}{4}$ (exercice de fixation)",
+        "title": "Mesure principale de $-\\frac{119\\pi}{4}$",
         "statement": "Détermine la mesure principale $\\alpha$ de l’angle orienté dont une mesure est $-\\frac{119\\pi}{4}$.",
         "methodSteps": [
           "$\\alpha$ vérifie $-\\pi < \\alpha \\leq \\pi$ et il existe $k \\in \\mathbb{Z}$ tel que $\\alpha = -\\frac{119\\pi}{4} + 2k\\pi$.",
@@ -123,7 +123,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$-\\frac{2\\pi}{3}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $k = -25$, on obtient $\\frac{149\\pi}{3} - 50\\pi = -\\frac{\\pi}{3}$, qui appartient à $]-\\pi ; \\pi]$ : c’est la mesure principale (exercice de fixation de la leçon)."
+            "explanation": "Avec $k = -25$, on obtient $\\frac{149\\pi}{3} - 50\\pi = -\\frac{\\pi}{3}$, qui appartient à $]-\\pi ; \\pi]$ : c’est la mesure principale."
           }
         },
         {
@@ -220,7 +220,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$-\\frac{2\\pi}{3}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $k = -25$, on obtient $\\frac{149\\pi}{3} - 50\\pi = -\\frac{\\pi}{3}$, qui appartient à $]-\\pi ; \\pi]$ : c’est la mesure principale (exercice de fixation de la leçon)."
+          "explanation": "Avec $k = -25$, on obtient $\\frac{149\\pi}{3} - 50\\pi = -\\frac{\\pi}{3}$, qui appartient à $]-\\pi ; \\pi]$ : c’est la mesure principale."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p01_q5",
@@ -338,7 +338,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$(\\overrightarrow{AB}, \\overrightarrow{AC}) = (\\overrightarrow{DC}, \\overrightarrow{AB}) + (\\overrightarrow{DC}, \\overrightarrow{AC})$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La relation de Chasles fait passer par le vecteur intermédiaire $\\overrightarrow{DC}$ : c’est l’égalité b) de l’exercice de fixation de la leçon."
+            "explanation": "La relation de Chasles fait passer par le vecteur intermédiaire $\\overrightarrow{DC}$ : le second angle commence par le vecteur qui termine le premier."
           }
         },
         {
@@ -359,7 +359,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$-\\frac{\\pi}{4}$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "En inversant l’ordre des vecteurs, on change le signe : une mesure de $(\\vec{w}, \\vec{u})$ est $-\\frac{\\pi}{4}$ (exercice de fixation de la leçon)."
+            "explanation": "En inversant l’ordre des vecteurs, on change le signe : une mesure de $(\\vec{w}, \\vec{u})$ est $-\\frac{\\pi}{4}$."
           }
         },
         {
@@ -380,7 +380,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$\\pi - \\frac{\\pi}{7}$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le coefficient $2$ est strictement positif : l’angle ne change pas, une mesure reste $-\\frac{\\pi}{7}$ (exercice de fixation de la leçon)."
+            "explanation": "Le coefficient $2$ est strictement positif : l’angle ne change pas, une mesure reste $-\\frac{\\pi}{7}$."
           }
         },
         {
@@ -401,7 +401,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$\\frac{\\pi}{7}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le coefficient $-3$ est négatif : on ajoute $\\pi$, soit $-\\frac{\\pi}{7} + \\pi = \\frac{6\\pi}{7}$ (exercice de fixation de la leçon)."
+            "explanation": "Le coefficient $-3$ est négatif : on ajoute $\\pi$, soit $-\\frac{\\pi}{7} + \\pi = \\frac{6\\pi}{7}$."
           }
         },
         {
@@ -414,7 +414,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p02_q7",
             "type": "mcq",
-            "prompt": "Avec les données de l’exemple, une mesure de $(\\vec{v}, \\vec{w})$ est :",
+            "prompt": "$-\\frac{\\pi}{7}$ et $\\frac{\\pi}{4}$ sont des mesures respectives de $(\\vec{u}, \\vec{v})$ et de $(\\vec{u}, \\vec{w})$. Une mesure de $(\\vec{v}, \\vec{w})$ est :",
             "options": [
               "$\\frac{3\\pi}{28}$",
               "$\\frac{11\\pi}{28}$",
@@ -422,7 +422,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$\\frac{\\pi}{28}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "On ajoute les deux mesures : $\\frac{\\pi}{7} + \\frac{\\pi}{4} = \\frac{11\\pi}{28}$ (exercice de fixation de la leçon)."
+            "explanation": "On ajoute les deux mesures : $\\frac{\\pi}{7} + \\frac{\\pi}{4} = \\frac{11\\pi}{28}$."
           }
         }
       ],
@@ -464,7 +464,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$(\\overrightarrow{AB}, \\overrightarrow{AC}) = (\\overrightarrow{DC}, \\overrightarrow{AB}) + (\\overrightarrow{DC}, \\overrightarrow{AC})$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La relation de Chasles fait passer par le vecteur intermédiaire $\\overrightarrow{DC}$ : c’est l’égalité b) de l’exercice de fixation de la leçon."
+          "explanation": "La relation de Chasles fait passer par le vecteur intermédiaire $\\overrightarrow{DC}$ : le second angle commence par le vecteur qui termine le premier."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p02_q4",
@@ -477,7 +477,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$-\\frac{\\pi}{4}$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "En inversant l’ordre des vecteurs, on change le signe : une mesure de $(\\vec{w}, \\vec{u})$ est $-\\frac{\\pi}{4}$ (exercice de fixation de la leçon)."
+          "explanation": "En inversant l’ordre des vecteurs, on change le signe : une mesure de $(\\vec{w}, \\vec{u})$ est $-\\frac{\\pi}{4}$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p02_q5",
@@ -490,7 +490,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$\\pi - \\frac{\\pi}{7}$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le coefficient $2$ est strictement positif : l’angle ne change pas, une mesure reste $-\\frac{\\pi}{7}$ (exercice de fixation de la leçon)."
+          "explanation": "Le coefficient $2$ est strictement positif : l’angle ne change pas, une mesure reste $-\\frac{\\pi}{7}$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p02_q6",
@@ -503,12 +503,12 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$\\frac{\\pi}{7}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le coefficient $-3$ est négatif : on ajoute $\\pi$, soit $-\\frac{\\pi}{7} + \\pi = \\frac{6\\pi}{7}$ (exercice de fixation de la leçon)."
+          "explanation": "Le coefficient $-3$ est négatif : on ajoute $\\pi$, soit $-\\frac{\\pi}{7} + \\pi = \\frac{6\\pi}{7}$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p02_q7",
           "type": "mcq",
-          "prompt": "Avec les données de l’exemple, une mesure de $(\\vec{v}, \\vec{w})$ est :",
+          "prompt": "$-\\frac{\\pi}{7}$ et $\\frac{\\pi}{4}$ sont des mesures respectives de $(\\vec{u}, \\vec{v})$ et de $(\\vec{u}, \\vec{w})$. Une mesure de $(\\vec{v}, \\vec{w})$ est :",
           "options": [
             "$\\frac{3\\pi}{28}$",
             "$\\frac{11\\pi}{28}$",
@@ -516,7 +516,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$\\frac{\\pi}{28}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "On ajoute les deux mesures : $\\frac{\\pi}{7} + \\frac{\\pi}{4} = \\frac{11\\pi}{28}$ (exercice de fixation de la leçon)."
+          "explanation": "On ajoute les deux mesures : $\\frac{\\pi}{7} + \\frac{\\pi}{4} = \\frac{11\\pi}{28}$."
         }
       ]
     },
@@ -538,7 +538,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Angle inscrit et angle au centre (exercice de fixation)",
+        "title": "Angle inscrit et angle au centre",
         "statement": "On donne une mesure de $(\\overrightarrow{OA}, \\overrightarrow{OB})$ égale à $\\frac{2\\pi}{3}$, où $M$ est un point du cercle de centre $O$ passant par $A$ et $B$. Calcule la mesure principale de $(\\overrightarrow{MA}, \\overrightarrow{MB})$.",
         "methodSteps": [
           "On utilise la forme $(\\overrightarrow{MA}, \\overrightarrow{MB}) = \\frac{1}{2}(\\overrightarrow{OA}, \\overrightarrow{OB}) + \\hat{\\pi}$.",
@@ -587,7 +587,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "Le triangle $ABC$ est équilatéral"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’angle $(\\overrightarrow{AB}, \\overrightarrow{AC})$ vaut $\\hat{0}$ ou $\\hat{\\pi}$ : les vecteurs sont colinéaires et les points sont alignés (exercice corrigé de la leçon)."
+            "explanation": "L’angle $(\\overrightarrow{AB}, \\overrightarrow{AC})$ vaut $\\hat{0}$ ou $\\hat{\\pi}$ : les vecteurs sont colinéaires et les points sont alignés."
           }
         },
         {
@@ -629,7 +629,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$\\pi$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L’angle au centre vaut le double de l’angle inscrit : $2 \\times \\frac{\\pi}{4} = \\frac{\\pi}{2}$ (exercice de fixation de la leçon)."
+            "explanation": "L’angle au centre vaut le double de l’angle inscrit : $2 \\times \\frac{\\pi}{4} = \\frac{\\pi}{2}$."
           }
         },
         {
@@ -721,7 +721,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "Le triangle $ABC$ est équilatéral"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’angle $(\\overrightarrow{AB}, \\overrightarrow{AC})$ vaut $\\hat{0}$ ou $\\hat{\\pi}$ : les vecteurs sont colinéaires et les points sont alignés (exercice corrigé de la leçon)."
+          "explanation": "L’angle $(\\overrightarrow{AB}, \\overrightarrow{AC})$ vaut $\\hat{0}$ ou $\\hat{\\pi}$ : les vecteurs sont colinéaires et les points sont alignés."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p03_q3",
@@ -747,7 +747,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$\\pi$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L’angle au centre vaut le double de l’angle inscrit : $2 \\times \\frac{\\pi}{4} = \\frac{\\pi}{2}$ (exercice de fixation de la leçon)."
+          "explanation": "L’angle au centre vaut le double de l’angle inscrit : $2 \\times \\frac{\\pi}{4} = \\frac{\\pi}{2}$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p03_q5",
@@ -809,7 +809,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La tangente de $\\frac{\\pi}{6}$ (exercice de fixation)",
+        "title": "La tangente de $\\frac{\\pi}{6}$",
         "statement": "Calcule la tangente de l’angle orienté de mesure $\\frac{\\pi}{6}$, sachant que $\\sin\\frac{\\pi}{6} = \\frac{1}{2}$ et $\\cos\\frac{\\pi}{6} = \\frac{\\sqrt{3}}{2}$.",
         "methodSteps": [
           "On applique la définition : $\\tan\\frac{\\pi}{6} = \\frac{\\sin\\frac{\\pi}{6}}{\\cos\\frac{\\pi}{6}}$.",
@@ -929,7 +929,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Calculer une tangente à partir du sinus et du cosinus",
           "stepTheme": "Calculer une tangente à partir du sinus et du cosinus",
           "stepBadge": "Calculer une tangente à partir du sinus et du cosinus",
-          "paragraphText": "• Exemple de la leçon : $\\tan\\pi = \\frac{\\sin\\pi}{\\cos\\pi} = \\frac{0}{-1} = 0$.\nAutre exercice de fixation : connaissant $\\sin\\frac{\\pi}{6} = \\frac{1}{2}$ et $\\cos\\frac{\\pi}{6} = \\frac{\\sqrt{3}}{2}$, on obtient la tangente de $\\frac{\\pi}{6}$ par le même quotient.",
+          "paragraphText": "• Exemple : $\\tan\\pi = \\frac{\\sin\\pi}{\\cos\\pi} = \\frac{0}{-1} = 0$.\nDe même, connaissant $\\sin\\frac{\\pi}{6} = \\frac{1}{2}$ et $\\cos\\frac{\\pi}{6} = \\frac{\\sqrt{3}}{2}$, on obtient la tangente de $\\frac{\\pi}{6}$ par le même quotient.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p04_q6",
             "type": "mcq",
@@ -941,7 +941,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$\\frac{1}{\\sqrt{3}}$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "On divise : $\\frac{1}{2}$ divisé par $\\frac{\\sqrt{3}}{2}$ donne $\\frac{1}{\\sqrt{3}}$, soit $\\frac{\\sqrt{3}}{3}$ (exercice de fixation de la leçon)."
+            "explanation": "On divise : $\\frac{1}{2}$ divisé par $\\frac{\\sqrt{3}}{2}$ donne $\\frac{1}{\\sqrt{3}}$, soit $\\frac{\\sqrt{3}}{3}$."
           }
         }
       ],
@@ -1022,7 +1022,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$\\frac{1}{\\sqrt{3}}$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "On divise : $\\frac{1}{2}$ divisé par $\\frac{\\sqrt{3}}{2}$ donne $\\frac{1}{\\sqrt{3}}$, soit $\\frac{\\sqrt{3}}{3}$ (exercice de fixation de la leçon)."
+          "explanation": "On divise : $\\frac{1}{2}$ divisé par $\\frac{\\sqrt{3}}{2}$ donne $\\frac{1}{\\sqrt{3}}$, soit $\\frac{\\sqrt{3}}{3}$."
         }
       ]
     },
@@ -1044,7 +1044,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Cosinus et sinus de $\\frac{7\\pi}{12}$ (exercice de fixation)",
+        "title": "Cosinus et sinus de $\\frac{7\\pi}{12}$",
         "statement": "En remarquant que $\\frac{7\\pi}{12} = \\frac{\\pi}{4} + \\frac{\\pi}{3}$, détermine $\\cos\\frac{7\\pi}{12}$ et $\\sin\\frac{7\\pi}{12}$.",
         "methodSteps": [
           "On applique la formule d’addition du cosinus avec les valeurs remarquables de $\\frac{\\pi}{4}$ et de $\\frac{\\pi}{3}$.",
@@ -1072,7 +1072,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$\\frac{1}{2}$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le cosinus de l’opposé est inchangé : $\\cos\\left(-\\frac{\\pi}{3}\\right) = \\cos\\frac{\\pi}{3} = \\frac{1}{2}$ (exercice de fixation de la leçon)."
+            "explanation": "Le cosinus de l’opposé est inchangé : $\\cos\\left(-\\frac{\\pi}{3}\\right) = \\cos\\frac{\\pi}{3} = \\frac{1}{2}$."
           }
         },
         {
@@ -1135,7 +1135,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$-\\frac{\\sqrt{3}}{2}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "On écrit $\\frac{3\\pi}{4} = \\frac{\\pi}{2} + \\frac{\\pi}{4}$ : $\\cos\\frac{3\\pi}{4} = -\\sin\\frac{\\pi}{4} = -\\frac{\\sqrt{2}}{2}$ (exercice de fixation de la leçon)."
+            "explanation": "On écrit $\\frac{3\\pi}{4} = \\frac{\\pi}{2} + \\frac{\\pi}{4}$ : $\\cos\\frac{3\\pi}{4} = -\\sin\\frac{\\pi}{4} = -\\frac{\\sqrt{2}}{2}$."
           }
         },
         {
@@ -1177,7 +1177,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$2\\cos^2 a$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est la première forme de la formule de duplication : $\\cos 2a = \\cos^2 a - \\sin^2 a$ (questionnaire corrigé de la leçon)."
+            "explanation": "C’est la première forme de la formule de duplication : $\\cos 2a = \\cos^2 a - \\sin^2 a$."
           }
         },
         {
@@ -1198,7 +1198,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$2\\cos^2 a$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "De $\\sin^2 a = \\frac{1 - \\cos 2a}{2}$, on tire $2\\sin^2 a = 1 - \\cos 2a$ (questionnaire corrigé de la leçon)."
+            "explanation": "De $\\sin^2 a = \\frac{1 - \\cos 2a}{2}$, on tire $2\\sin^2 a = 1 - \\cos 2a$."
           }
         }
       ],
@@ -1214,7 +1214,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$\\frac{1}{2}$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le cosinus de l’opposé est inchangé : $\\cos\\left(-\\frac{\\pi}{3}\\right) = \\cos\\frac{\\pi}{3} = \\frac{1}{2}$ (exercice de fixation de la leçon)."
+          "explanation": "Le cosinus de l’opposé est inchangé : $\\cos\\left(-\\frac{\\pi}{3}\\right) = \\cos\\frac{\\pi}{3} = \\frac{1}{2}$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p05_q2",
@@ -1253,7 +1253,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$-\\frac{\\sqrt{3}}{2}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "On écrit $\\frac{3\\pi}{4} = \\frac{\\pi}{2} + \\frac{\\pi}{4}$ : $\\cos\\frac{3\\pi}{4} = -\\sin\\frac{\\pi}{4} = -\\frac{\\sqrt{2}}{2}$ (exercice de fixation de la leçon)."
+          "explanation": "On écrit $\\frac{3\\pi}{4} = \\frac{\\pi}{2} + \\frac{\\pi}{4}$ : $\\cos\\frac{3\\pi}{4} = -\\sin\\frac{\\pi}{4} = -\\frac{\\sqrt{2}}{2}$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p05_q5",
@@ -1279,7 +1279,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$2\\cos^2 a$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est la première forme de la formule de duplication : $\\cos 2a = \\cos^2 a - \\sin^2 a$ (questionnaire corrigé de la leçon)."
+          "explanation": "C’est la première forme de la formule de duplication : $\\cos 2a = \\cos^2 a - \\sin^2 a$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p05_q7",
@@ -1292,7 +1292,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$2\\cos^2 a$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "De $\\sin^2 a = \\frac{1 - \\cos 2a}{2}$, on tire $2\\sin^2 a = 1 - \\cos 2a$ (questionnaire corrigé de la leçon)."
+          "explanation": "De $\\sin^2 a = \\frac{1 - \\cos 2a}{2}$, on tire $2\\sin^2 a = 1 - \\cos 2a$."
         }
       ]
     },
@@ -1431,11 +1431,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Représenter une fonction composée",
           "stepTheme": "Représenter une fonction composée",
           "stepBadge": "Représenter une fonction composée",
-          "paragraphText": "• Exercice de fixation de la leçon : dans un repère orthonormé, représenter graphiquement la fonction $f$ définie par $f(x) = \\cos(2x + 5)$.\nOn s’appuie sur la courbe de la fonction cosinus, construite intervalle par intervalle puis complétée par translations.",
+          "paragraphText": "• Exemple : dans un repère orthonormé, on veut représenter graphiquement la fonction $f$ définie par $f(x) = \\cos(2x + 5)$.\nOn s’appuie sur la courbe de la fonction cosinus, construite intervalle par intervalle puis complétée par translations.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p06_q6",
             "type": "mcq",
-            "prompt": "La fonction de l’exercice, $f(x) = \\cos(2x + 5)$, est construite à partir de la courbe de :",
+            "prompt": "Pour représenter graphiquement $f(x) = \\cos(2x + 5)$, on part de la courbe de :",
             "options": [
               "La fonction sinus",
               "La fonction tangente",
@@ -1516,7 +1516,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p06_q6",
           "type": "mcq",
-          "prompt": "La fonction de l’exercice, $f(x) = \\cos(2x + 5)$, est construite à partir de la courbe de :",
+          "prompt": "Pour représenter graphiquement $f(x) = \\cos(2x + 5)$, on part de la courbe de :",
           "options": [
             "La fonction sinus",
             "La fonction tangente",
@@ -1550,7 +1550,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Résoudre $\\sqrt{3}\\cos x + \\sin x = \\sqrt{2}$ (exercice de fixation)",
+        "title": "Résoudre $\\sqrt{3}\\cos x + \\sin x = \\sqrt{2}$",
         "statement": "Résous dans $\\mathbb{R}$ l’équation $\\sqrt{3}\\cos x + \\sin x = \\sqrt{2}$.",
         "methodSteps": [
           "On factorise le membre de gauche par $2$ : $2\\left(\\frac{\\sqrt{3}}{2}\\cos x + \\frac{1}{2}\\sin x\\right) = \\sqrt{2}$.",
@@ -1587,7 +1587,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Résoudre $\\cos x = \\frac{1}{2}$",
           "stepTheme": "Résoudre $\\cos x = \\frac{1}{2}$",
           "stepBadge": "Résoudre $\\cos x = \\frac{1}{2}$",
-          "paragraphText": "• Exercice de fixation : on connaît $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$.\nL’équation $\\cos x = \\frac{1}{2}$ devient donc $\\cos x = \\cos\\frac{\\pi}{3}$, et on applique l’équivalence du cosinus.",
+          "paragraphText": "• Exemple : on connaît $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$.\nL’équation $\\cos x = \\frac{1}{2}$ devient donc $\\cos x = \\cos\\frac{\\pi}{3}$, et on applique l’équivalence du cosinus.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p07_q2",
             "type": "mcq",
@@ -1599,7 +1599,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$x = \\frac{2\\pi}{3} + 2k\\pi$ ou $x = -\\frac{2\\pi}{3} + 2k\\pi$, $k \\in \\mathbb{Z}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Comme $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$, les solutions sont $\\frac{\\pi}{3} + 2k\\pi$ et $-\\frac{\\pi}{3} + 2k\\pi$ (solution de la leçon)."
+            "explanation": "Comme $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$, les solutions sont $\\frac{\\pi}{3} + 2k\\pi$ et $-\\frac{\\pi}{3} + 2k\\pi$."
           }
         },
         {
@@ -1608,7 +1608,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Résoudre une équation en sinus",
           "stepTheme": "Résoudre une équation en sinus",
           "stepBadge": "Résoudre une équation en sinus",
-          "paragraphText": "• Exercice de fixation : on connaît $\\sin\\left(-\\frac{2\\pi}{3}\\right) = -\\frac{\\sqrt{3}}{2}$.\nL’équation $\\sin x = -\\frac{\\sqrt{3}}{2}$ devient $\\sin x = \\sin\\left(-\\frac{2\\pi}{3}\\right)$, et la deuxième famille est $\\pi - \\left(-\\frac{2\\pi}{3}\\right) = \\frac{5\\pi}{3}$.",
+          "paragraphText": "• Exemple : on connaît $\\sin\\left(-\\frac{2\\pi}{3}\\right) = -\\frac{\\sqrt{3}}{2}$.\nL’équation $\\sin x = -\\frac{\\sqrt{3}}{2}$ devient $\\sin x = \\sin\\left(-\\frac{2\\pi}{3}\\right)$, et la deuxième famille est $\\pi - \\left(-\\frac{2\\pi}{3}\\right) = \\frac{5\\pi}{3}$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p07_q3",
             "type": "mcq",
@@ -1620,7 +1620,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$x = \\frac{\\pi}{3} + 2k\\pi$ ou $x = \\frac{2\\pi}{3} + 2k\\pi$, $k \\in \\mathbb{Z}$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Les deux familles sont $-\\frac{2\\pi}{3} + 2k\\pi$ et $\\pi - \\left(-\\frac{2\\pi}{3}\\right) + 2k\\pi = \\frac{5\\pi}{3} + 2k\\pi$ (solution de la leçon)."
+            "explanation": "Les deux familles sont $-\\frac{2\\pi}{3} + 2k\\pi$ et $\\pi - \\left(-\\frac{2\\pi}{3}\\right) + 2k\\pi = \\frac{5\\pi}{3} + 2k\\pi$."
           }
         },
         {
@@ -1629,7 +1629,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Résoudre une équation en tangente",
           "stepTheme": "Résoudre une équation en tangente",
           "stepBadge": "Résoudre une équation en tangente",
-          "paragraphText": "• Exercice de fixation : on connaît $\\tan\\frac{\\pi}{4} = 1$.\nL’équation $\\tan x = 1$ devient $\\tan x = \\tan\\frac{\\pi}{4}$, d’où une seule famille de solutions, avec un pas de $\\pi$ et non de $2\\pi$.",
+          "paragraphText": "• Exemple : on connaît $\\tan\\frac{\\pi}{4} = 1$.\nL’équation $\\tan x = 1$ devient $\\tan x = \\tan\\frac{\\pi}{4}$, d’où une seule famille de solutions, avec un pas de $\\pi$ et non de $2\\pi$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p07_q4",
             "type": "mcq",
@@ -1641,7 +1641,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$x = \\frac{\\pi}{4} + k\\pi$, $k \\in \\mathbb{Z}$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Pour la tangente, $\\tan x = \\tan a$ équivaut à $x = a + k\\pi$ : ici $x = \\frac{\\pi}{4} + k\\pi$ (solution de la leçon)."
+            "explanation": "Pour la tangente, $\\tan x = \\tan a$ équivaut à $x = a + k\\pi$ : ici $x = \\frac{\\pi}{4} + k\\pi$."
           }
         },
         {
@@ -1683,7 +1683,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$\\sqrt{2}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le facteur est $\\sqrt{a^2 + b^2}$ avec $a = \\sqrt{3}$ et $b = 1$ : $\\sqrt{3 + 1} = 2$ (exercice de fixation de la leçon)."
+            "explanation": "Le facteur est $\\sqrt{a^2 + b^2}$ avec $a = \\sqrt{3}$ et $b = 1$ : $\\sqrt{3 + 1} = 2$."
           }
         },
         {
@@ -1692,7 +1692,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Résolution complète d’une équation mixte",
           "stepTheme": "Résolution complète d’une équation mixte",
           "stepBadge": "Résolution complète d’une équation mixte",
-          "paragraphText": "• Exercice de fixation : pour résoudre $\\sqrt{3}\\cos x + \\sin x = \\sqrt{2}$, on divise par $2$ et on reconnaît $\\cos\\frac{\\pi}{6} = \\frac{\\sqrt{3}}{2}$ et $\\sin\\frac{\\pi}{6} = \\frac{1}{2}$.\nL’équation devient $\\cos\\left(x - \\frac{\\pi}{6}\\right) = \\frac{\\sqrt{2}}{2} = \\cos\\frac{\\pi}{4}$, d’où les deux familles de solutions.",
+          "paragraphText": "• Exemple : pour résoudre $\\sqrt{3}\\cos x + \\sin x = \\sqrt{2}$, on divise par $2$ et on reconnaît $\\cos\\frac{\\pi}{6} = \\frac{\\sqrt{3}}{2}$ et $\\sin\\frac{\\pi}{6} = \\frac{1}{2}$.\nL’équation devient $\\cos\\left(x - \\frac{\\pi}{6}\\right) = \\frac{\\sqrt{2}}{2} = \\cos\\frac{\\pi}{4}$, d’où les deux familles de solutions.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p07_q7",
             "type": "mcq",
@@ -1704,7 +1704,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$x = \\frac{\\pi}{6} + 2k\\pi$ ou $x = -\\frac{\\pi}{6} + 2k\\pi$, $k \\in \\mathbb{Z}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "On résout $x - \\frac{\\pi}{6} = \\frac{\\pi}{4} + 2k\\pi$ ou $x - \\frac{\\pi}{6} = -\\frac{\\pi}{4} + 2k\\pi$, ce qui donne $\\frac{5\\pi}{12}$ et $-\\frac{\\pi}{12}$ (solution de la leçon)."
+            "explanation": "On résout $x - \\frac{\\pi}{6} = \\frac{\\pi}{4} + 2k\\pi$ ou $x - \\frac{\\pi}{6} = -\\frac{\\pi}{4} + 2k\\pi$, ce qui donne $\\frac{5\\pi}{12}$ et $-\\frac{\\pi}{12}$."
           }
         }
       ],
@@ -1733,7 +1733,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$x = \\frac{2\\pi}{3} + 2k\\pi$ ou $x = -\\frac{2\\pi}{3} + 2k\\pi$, $k \\in \\mathbb{Z}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Comme $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$, les solutions sont $\\frac{\\pi}{3} + 2k\\pi$ et $-\\frac{\\pi}{3} + 2k\\pi$ (solution de la leçon)."
+          "explanation": "Comme $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$, les solutions sont $\\frac{\\pi}{3} + 2k\\pi$ et $-\\frac{\\pi}{3} + 2k\\pi$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p07_q3",
@@ -1746,7 +1746,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$x = \\frac{\\pi}{3} + 2k\\pi$ ou $x = \\frac{2\\pi}{3} + 2k\\pi$, $k \\in \\mathbb{Z}$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Les deux familles sont $-\\frac{2\\pi}{3} + 2k\\pi$ et $\\pi - \\left(-\\frac{2\\pi}{3}\\right) + 2k\\pi = \\frac{5\\pi}{3} + 2k\\pi$ (solution de la leçon)."
+          "explanation": "Les deux familles sont $-\\frac{2\\pi}{3} + 2k\\pi$ et $\\pi - \\left(-\\frac{2\\pi}{3}\\right) + 2k\\pi = \\frac{5\\pi}{3} + 2k\\pi$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p07_q4",
@@ -1759,7 +1759,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$x = \\frac{\\pi}{4} + k\\pi$, $k \\in \\mathbb{Z}$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Pour la tangente, $\\tan x = \\tan a$ équivaut à $x = a + k\\pi$ : ici $x = \\frac{\\pi}{4} + k\\pi$ (solution de la leçon)."
+          "explanation": "Pour la tangente, $\\tan x = \\tan a$ équivaut à $x = a + k\\pi$ : ici $x = \\frac{\\pi}{4} + k\\pi$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p07_q5",
@@ -1785,7 +1785,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$\\sqrt{2}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le facteur est $\\sqrt{a^2 + b^2}$ avec $a = \\sqrt{3}$ et $b = 1$ : $\\sqrt{3 + 1} = 2$ (exercice de fixation de la leçon)."
+          "explanation": "Le facteur est $\\sqrt{a^2 + b^2}$ avec $a = \\sqrt{3}$ et $b = 1$ : $\\sqrt{3 + 1} = 2$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p07_q7",
@@ -1798,7 +1798,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$x = \\frac{\\pi}{6} + 2k\\pi$ ou $x = -\\frac{\\pi}{6} + 2k\\pi$, $k \\in \\mathbb{Z}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "On résout $x - \\frac{\\pi}{6} = \\frac{\\pi}{4} + 2k\\pi$ ou $x - \\frac{\\pi}{6} = -\\frac{\\pi}{4} + 2k\\pi$, ce qui donne $\\frac{5\\pi}{12}$ et $-\\frac{\\pi}{12}$ (solution de la leçon)."
+          "explanation": "On résout $x - \\frac{\\pi}{6} = \\frac{\\pi}{4} + 2k\\pi$ ou $x - \\frac{\\pi}{6} = -\\frac{\\pi}{4} + 2k\\pi$, ce qui donne $\\frac{5\\pi}{12}$ et $-\\frac{\\pi}{12}$."
         }
       ]
     },
@@ -1811,7 +1811,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
       "keyRule": "Sur le cercle : ordonnée pour le sinus, abscisse pour le cosinus, contraintes d’abord pour la tangente, et bornes incluses seulement si l’inégalité est large.",
       "formulas": [],
       "workedExample": {
-        "title": "Résoudre $\\cos x \\leq -\\frac{\\sqrt{3}}{2}$ dans $[0 ; 2\\pi]$ (exercice de fixation)",
+        "title": "Résoudre $\\cos x \\leq -\\frac{\\sqrt{3}}{2}$ dans $[0 ; 2\\pi]$",
         "statement": "Résous dans $[0 ; 2\\pi]$ l’inéquation $\\cos x \\leq -\\frac{\\sqrt{3}}{2}$.",
         "methodSteps": [
           "On repère les points du cercle trigonométrique d’abscisse $-\\frac{\\sqrt{3}}{2}$ : dans $[0 ; 2\\pi]$, ce sont les images de $\\frac{5\\pi}{6}$ et de $\\frac{7\\pi}{6}$.",
@@ -1868,7 +1868,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Résoudre une inéquation en sinus",
           "stepTheme": "Résoudre une inéquation en sinus",
           "stepBadge": "Résoudre une inéquation en sinus",
-          "paragraphText": "• Exercice de fixation : dans $]-\\pi ; \\pi]$, les points d’ordonnée strictement supérieure à $-\\frac{1}{2}$ forment le grand arc délimité par les images de $-\\frac{5\\pi}{6}$ et de $-\\frac{\\pi}{6}$, ces points étant exclus.\nL’ensemble solution se lit alors directement sur l’intervalle.",
+          "paragraphText": "• Exemple : dans $]-\\pi ; \\pi]$, les points d’ordonnée strictement supérieure à $-\\frac{1}{2}$ forment le grand arc délimité par les images de $-\\frac{5\\pi}{6}$ et de $-\\frac{\\pi}{6}$, ces points étant exclus.\nL’ensemble solution se lit alors directement sur l’intervalle.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p08_q3",
             "type": "mcq",
@@ -1880,7 +1880,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$]-\\frac{\\pi}{6} ; \\frac{5\\pi}{6}[$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le sinus est strictement supérieur à $-\\frac{1}{2}$ en dehors de l’arc compris entre $-\\frac{5\\pi}{6}$ et $-\\frac{\\pi}{6}$ : c’est la solution de la leçon."
+            "explanation": "Le sinus est strictement supérieur à $-\\frac{1}{2}$ en dehors de l’arc compris entre $-\\frac{5\\pi}{6}$ et $-\\frac{\\pi}{6}$, bornes exclues."
           }
         },
         {
@@ -1889,7 +1889,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Une inégalité large inclut les bornes",
           "stepTheme": "Une inégalité large inclut les bornes",
           "stepBadge": "Une inégalité large inclut les bornes",
-          "paragraphText": "• Exercice de fixation : pour $\\cos x \\leq -\\frac{\\sqrt{3}}{2}$ dans $[0 ; 2\\pi]$, on repère les points du cercle d’abscisse $-\\frac{\\sqrt{3}}{2}$, images de $\\frac{5\\pi}{6}$ et de $\\frac{7\\pi}{6}$.\nLes points d’abscisse inférieure ou égale forment le petit arc entre ces deux points, extrémités comprises puisque l’inégalité est large.",
+          "paragraphText": "• Exemple : pour $\\cos x \\leq -\\frac{\\sqrt{3}}{2}$ dans $[0 ; 2\\pi]$, on repère les points du cercle d’abscisse $-\\frac{\\sqrt{3}}{2}$, images de $\\frac{5\\pi}{6}$ et de $\\frac{7\\pi}{6}$.\nLes points d’abscisse inférieure ou égale forment le petit arc entre ces deux points, extrémités comprises puisque l’inégalité est large.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p08_q4",
             "type": "mcq",
@@ -1901,7 +1901,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$[\\frac{7\\pi}{6} ; 2\\pi]$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’inégalité est large, donc les bornes $\\frac{5\\pi}{6}$ et $\\frac{7\\pi}{6}$ sont incluses (solution de la leçon)."
+            "explanation": "L’inégalité est large, donc les bornes $\\frac{5\\pi}{6}$ et $\\frac{7\\pi}{6}$ sont incluses."
           }
         },
         {
@@ -1943,7 +1943,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "Aucune valeur n’est interdite"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La tangente n’est pas définie en $-\\frac{\\pi}{2}$ ni en $\\frac{\\pi}{2}$ : ce sont les contraintes posées dans la résolution de la leçon."
+            "explanation": "La tangente n’est pas définie en $-\\frac{\\pi}{2}$ ni en $\\frac{\\pi}{2}$ : ce sont les valeurs interdites."
           }
         },
         {
@@ -1952,7 +1952,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "L’ensemble solution pour la tangente",
           "stepTheme": "L’ensemble solution pour la tangente",
           "stepBadge": "L’ensemble solution pour la tangente",
-          "paragraphText": "• Exercice de fixation : les points du cercle tels que la droite $(OM)$ coupe la tangente au cercle en $I$ en un point d’abscisse strictement inférieure à $1$ forment deux petits arcs, extrémités exclues.\nOn en déduit l’ensemble solution dans $]-\\pi ; \\pi]$.",
+          "paragraphText": "• Méthode : on garde les points $M$ du cercle tels que la droite $(OM)$ coupe la tangente au cercle en $I$ en un point d’ordonnée strictement inférieure à $1$ ; extrémités et valeurs interdites sont exclues.\nOn en déduit l’ensemble solution dans $]-\\pi ; \\pi]$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p08_q7",
             "type": "mcq",
@@ -1964,7 +1964,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$]-\\pi ; -\\frac{3\\pi}{4}[ \\cup ]-\\frac{\\pi}{2} ; \\frac{\\pi}{4}[ \\cup ]\\frac{\\pi}{2} ; \\pi]$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "En tenant compte des valeurs interdites $-\\frac{\\pi}{2}$ et $\\frac{\\pi}{2}$ et des bornes $-\\frac{3\\pi}{4}$ et $\\frac{\\pi}{4}$ exclues, on obtient les trois intervalles de la solution de la leçon."
+            "explanation": "En tenant compte des valeurs interdites $-\\frac{\\pi}{2}$ et $\\frac{\\pi}{2}$ et des bornes $-\\frac{3\\pi}{4}$ et $\\frac{\\pi}{4}$ exclues, on obtient trois intervalles."
           }
         }
       ],
@@ -2006,7 +2006,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$]-\\frac{\\pi}{6} ; \\frac{5\\pi}{6}[$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le sinus est strictement supérieur à $-\\frac{1}{2}$ en dehors de l’arc compris entre $-\\frac{5\\pi}{6}$ et $-\\frac{\\pi}{6}$ : c’est la solution de la leçon."
+          "explanation": "Le sinus est strictement supérieur à $-\\frac{1}{2}$ en dehors de l’arc compris entre $-\\frac{5\\pi}{6}$ et $-\\frac{\\pi}{6}$, bornes exclues."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p08_q4",
@@ -2019,7 +2019,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$[\\frac{7\\pi}{6} ; 2\\pi]$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’inégalité est large, donc les bornes $\\frac{5\\pi}{6}$ et $\\frac{7\\pi}{6}$ sont incluses (solution de la leçon)."
+          "explanation": "L’inégalité est large, donc les bornes $\\frac{5\\pi}{6}$ et $\\frac{7\\pi}{6}$ sont incluses."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p08_q5",
@@ -2045,7 +2045,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "Aucune valeur n’est interdite"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La tangente n’est pas définie en $-\\frac{\\pi}{2}$ ni en $\\frac{\\pi}{2}$ : ce sont les contraintes posées dans la résolution de la leçon."
+          "explanation": "La tangente n’est pas définie en $-\\frac{\\pi}{2}$ ni en $\\frac{\\pi}{2}$ : ce sont les valeurs interdites."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p08_q7",
@@ -2058,7 +2058,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$]-\\pi ; -\\frac{3\\pi}{4}[ \\cup ]-\\frac{\\pi}{2} ; \\frac{\\pi}{4}[ \\cup ]\\frac{\\pi}{2} ; \\pi]$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "En tenant compte des valeurs interdites $-\\frac{\\pi}{2}$ et $\\frac{\\pi}{2}$ et des bornes $-\\frac{3\\pi}{4}$ et $\\frac{\\pi}{4}$ exclues, on obtient les trois intervalles de la solution de la leçon."
+          "explanation": "En tenant compte des valeurs interdites $-\\frac{\\pi}{2}$ et $\\frac{\\pi}{2}$ et des bornes $-\\frac{3\\pi}{4}$ et $\\frac{\\pi}{4}$ exclues, on obtient trois intervalles."
         }
       ]
     }
