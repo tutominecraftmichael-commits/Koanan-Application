@@ -26,8 +26,8 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
       "keyRule": "Analogie : l'image rapproche deux réalités (métaphore sans outil de comparaison, allégorie avec majuscule) ; substitution : un terme en remplace un autre lié logiquement (métonymie, synecdoque).",
       "formulas": [],
       "workedExample": {
-        "title": "Analyser une métaphore du résumé",
-        "statement": "Analyse la figure dans l'exemple du résumé : « Cette faucille d'or dans le champ des étoiles ».",
+        "title": "Analyser une métaphore",
+        "statement": "Analyse la figure dans ce vers de Victor Hugo : « Cette faucille d'or dans le champ des étoiles ».",
         "methodSteps": [
           "On repère une image : la lune est présentée comme une faucille d'or et le ciel comme un champ.",
           "Aucun outil de comparaison (comme, tel, semblable à) n'apparaît dans l'expression.",
@@ -55,7 +55,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "Remplacer la grammaire dans un discours"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du résumé : la figure rend ce que l'on veut dire plus expressif, plus impressionnant, plus convaincant, plus séduisant."
+            "explanation": "Une figure de style rend ce que l'on veut dire plus expressif, plus impressionnant, plus convaincant, plus séduisant."
           }
         },
         {
@@ -64,7 +64,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "La métaphore",
           "stepTheme": "La métaphore",
           "stepBadge": "La métaphore",
-          "paragraphText": "• Métaphore : comparaison sans outil de comparaison, dont les termes sont pris au sens figuré.\nExemple du résumé : « Cette faucille d'or dans le champ des étoiles », où la faucille désigne la lune et le champ le ciel.",
+          "paragraphText": "• Métaphore : comparaison sans outil de comparaison, dont les termes sont pris au sens figuré.\nExemple : « Cette faucille d'or dans le champ des étoiles », où la faucille désigne la lune et le champ le ciel.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p01_q2",
             "type": "mcq",
@@ -76,7 +76,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "Le remplacement d'un mot par un mot lié logiquement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé définit la métaphore comme une comparaison sans outil de comparaison, les termes étant pris au sens figuré."
+            "explanation": "La métaphore est une comparaison sans outil de comparaison (pas de « comme »), les termes étant pris au sens figuré."
           }
         },
         {
@@ -97,7 +97,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "L'exagération d'une idée"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé précise que l'allégorie, personnification d'une idée abstraite, se reconnaît très souvent à la majuscule, avec des caractères humains comme vilain et gentil."
+            "explanation": "L'allégorie personnifie une idée abstraite : elle se reconnaît souvent à la majuscule et aux caractères humains qu'on lui prête (vilain, gentil)."
           }
         },
         {
@@ -106,7 +106,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "La métonymie",
           "stepTheme": "La métonymie",
           "stepBadge": "La métonymie",
-          "paragraphText": "• Métonymie : figure de substitution qui remplace un mot par un autre mot selon un lien logique, par une relation analogique.\nExemple du résumé : « La table douze s'impatiente », où il faut entendre la personne assise à la table numéro 12, et non la table elle-même.",
+          "paragraphText": "• Métonymie : figure de substitution qui remplace un mot par un autre mot selon un lien logique.\nExemple : « La table douze s'impatiente », où il faut entendre la personne assise à la table numéro 12, et non la table elle-même.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p01_q4",
             "type": "mcq",
@@ -118,7 +118,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "La personne assise à la table numéro 12"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé explique l'exemple : c'est la personne assise à la table numéro 12 qui s'impatiente, le mot table la remplace par un lien logique."
+            "explanation": "C'est la personne assise à la table numéro 12 qui s'impatiente : le mot « table » la remplace par un lien logique."
           }
         },
         {
@@ -127,7 +127,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "La synecdoque",
           "stepTheme": "La synecdoque",
           "stepBadge": "La synecdoque",
-          "paragraphText": "• Synecdoque : figure qui consiste à désigner la partie pour le tout et le tout pour la partie, la matière pour l'objet et le particulier pour le général.\nExemple du résumé : « La France a gagné par 2 à 0 contre l'Italie », où le pays désigne son équipe.",
+          "paragraphText": "• Synecdoque : figure qui consiste à désigner la partie pour le tout et le tout pour la partie, la matière pour l'objet et le particulier pour le général.\nExemple : « La France a gagné par 2 à 0 contre l'Italie », où le pays désigne son équipe.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p01_q5",
             "type": "mcq",
@@ -139,7 +139,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "Un mot répété en début de vers"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition du résumé : partie pour le tout, tout pour la partie, matière pour l'objet, particulier pour le général."
+            "explanation": "La synecdoque désigne la partie pour le tout, le tout pour la partie, la matière pour l'objet, le particulier pour le général."
           }
         },
         {
@@ -148,7 +148,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "Métaphore ou allégorie",
           "stepTheme": "Métaphore ou allégorie",
           "stepBadge": "Métaphore ou allégorie",
-          "paragraphText": "Piège : confondre métaphore et allégorie dans « Et tes mains, feuilles de l'automne », phrase de la situation d'évaluation de la séance 1.\nLes mains sont assimilées à des feuilles sans outil de comparaison : c'est une métaphore, et non une allégorie, car aucune idée abstraite n'est personnifiée avec une majuscule.",
+          "paragraphText": "Piège : confondre métaphore et allégorie dans « Et tes mains, feuilles de l'automne ».\nLes mains sont assimilées à des feuilles sans outil de comparaison : c'est une métaphore, et non une allégorie, car aucune idée abstraite n'est personnifiée avec une majuscule.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p01_q6",
             "type": "mcq",
@@ -169,7 +169,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "Une décision de l'Elysée",
           "stepTheme": "Une décision de l'Elysée",
           "stepBadge": "Une décision de l'Elysée",
-          "paragraphText": "Exemple tiré de la situation d'évaluation de la séance 1 : « C'est une décision de l'Elysée ».\nLe lieu, l'Elysée, remplace les personnes qui y décident : un terme en substitue un autre selon un lien logique, c'est une métonymie.",
+          "paragraphText": "Exemple : « C'est une décision de l'Elysée ».\nLe lieu, l'Elysée, remplace les personnes qui y décident : un terme en substitue un autre selon un lien logique, c'est une métonymie.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p01_q7",
             "type": "mcq",
@@ -197,7 +197,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "Remplacer la grammaire dans un discours"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du résumé : la figure rend ce que l'on veut dire plus expressif, plus impressionnant, plus convaincant, plus séduisant."
+          "explanation": "Une figure de style rend ce que l'on veut dire plus expressif, plus impressionnant, plus convaincant, plus séduisant."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p01_q2",
@@ -210,7 +210,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "Le remplacement d'un mot par un mot lié logiquement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé définit la métaphore comme une comparaison sans outil de comparaison, les termes étant pris au sens figuré."
+          "explanation": "La métaphore est une comparaison sans outil de comparaison (pas de « comme »), les termes étant pris au sens figuré."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p01_q3",
@@ -223,7 +223,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "L'exagération d'une idée"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé précise que l'allégorie, personnification d'une idée abstraite, se reconnaît très souvent à la majuscule, avec des caractères humains comme vilain et gentil."
+          "explanation": "L'allégorie personnifie une idée abstraite : elle se reconnaît souvent à la majuscule et aux caractères humains qu'on lui prête (vilain, gentil)."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p01_q4",
@@ -236,7 +236,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "La personne assise à la table numéro 12"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé explique l'exemple : c'est la personne assise à la table numéro 12 qui s'impatiente, le mot table la remplace par un lien logique."
+          "explanation": "C'est la personne assise à la table numéro 12 qui s'impatiente : le mot « table » la remplace par un lien logique."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p01_q5",
@@ -249,7 +249,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "Un mot répété en début de vers"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition du résumé : partie pour le tout, tout pour la partie, matière pour l'objet, particulier pour le général."
+          "explanation": "La synecdoque désigne la partie pour le tout, le tout pour la partie, la matière pour l'objet, le particulier pour le général."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p01_q6",
@@ -289,7 +289,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Repérer une hyperbole chez Bernard Dadié",
-        "statement": "Dans l'extrait de « Je vous remercie mon Dieu » de Bernard Dadié, donné en évaluation, repère une hyperbole : « Trente-six épées ont transpercé mon coeur ».",
+        "statement": "Dans l'extrait de « Je vous remercie mon Dieu » de Bernard Dadié, repère une hyperbole : « Trente-six épées ont transpercé mon coeur ».",
         "methodSteps": [
           "On lit le vers : trente-six épées auraient transpercé un seul coeur.",
           "Le nombre et l'image dépassent la réalité possible : l'idée de la douleur est exagérée.",
@@ -305,7 +305,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "Les figures d'amplification",
           "stepTheme": "Les figures d'amplification",
           "stepBadge": "Les figures d'amplification",
-          "paragraphText": "• Figures d'amplification : figures qui consistent à amplifier, renforcer, exagérer ou insister sur une idée.\nLe résumé y range l'hyperbole et la gradation.",
+          "paragraphText": "• Figures d'amplification : figures qui consistent à amplifier, renforcer, exagérer ou insister sur une idée.\nL'hyperbole et la gradation en font partie.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p02_q1",
             "type": "mcq",
@@ -317,7 +317,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "Réorganiser la syntaxe d'une phrase"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition du résumé pour l'hyperbole et la gradation, figures d'amplification."
+            "explanation": "Les figures d'amplification, comme l'hyperbole et la gradation, amplifient, renforcent, exagèrent ou insistent sur une idée."
           }
         },
         {
@@ -326,7 +326,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "L'hyperbole",
           "stepTheme": "L'hyperbole",
           "stepBadge": "L'hyperbole",
-          "paragraphText": "• Hyperbole : figure qui consiste à exagérer une pensée, une idée.\nExemples du résumé : « Je suis mort de honte », « Je t'ai appelé mille fois », « Elle a versé un torrent de larmes ».",
+          "paragraphText": "• Hyperbole : figure qui consiste à exagérer une pensée, une idée.\nExemples : « Je suis mort de honte », « Je t'ai appelé mille fois », « Elle a versé un torrent de larmes ».",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p02_q2",
             "type": "mcq",
@@ -338,7 +338,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "Répéter un mot en début de phrase"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé définit l'hyperbole comme l'exagération d'une pensée ou d'une idée, pour mettre en valeur, impressionner et émouvoir."
+            "explanation": "L'hyperbole exagère une pensée ou une idée, pour mettre en valeur, impressionner et émouvoir."
           }
         },
         {
@@ -347,11 +347,11 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "Les procédés de l'hyperbole",
           "stepTheme": "Les procédés de l'hyperbole",
           "stepBadge": "Les procédés de l'hyperbole",
-          "paragraphText": "L'hyperbole utilise les superlatifs absolus et relatifs, le lexique de l'intensité et de la quantité, certains préfixes et suffixes comme maxi et issime, et la métaphore.\nExemple du résumé : « Cette femme est sublimissime », avec le suffixe issime.",
+          "paragraphText": "L'hyperbole utilise les superlatifs absolus et relatifs, le lexique de l'intensité et de la quantité, certains préfixes et suffixes comme maxi et issime, et la métaphore.\nExemple : « Cette femme est sublimissime », avec le suffixe issime.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p02_q3",
             "type": "mcq",
-            "prompt": "Parmi les procédés de l'hyperbole cités par le résumé, on trouve :",
+            "prompt": "Parmi les procédés de l'hyperbole, on trouve :",
             "options": [
               "La négation du contraire",
               "Les termes minorants comme un peu",
@@ -359,7 +359,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "Les superlatifs et le suffixe issime"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le tableau du résumé cite les superlatifs, le lexique de l'intensité et de la quantité, les préfixes et suffixes comme maxi et issime, et la métaphore."
+            "explanation": "L'hyperbole s'appuie sur les superlatifs, le lexique de l'intensité et de la quantité, des préfixes et suffixes comme maxi- et -issime, et la métaphore."
           }
         },
         {
@@ -368,7 +368,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "La gradation",
           "stepTheme": "La gradation",
           "stepBadge": "La gradation",
-          "paragraphText": "• Gradation : suite de mots ou groupes de mots de même nature selon une progression ou une régression.\nExemples du résumé : « Je suis perdu, je suis assassiné, on m'a coupé la gorge » (gradation ascendante) et la suite grimpé, glissé, tombé (gradation descendante).",
+          "paragraphText": "• Gradation : suite de mots ou groupes de mots de même nature selon une progression ou une régression.\nExemples : « Je suis perdu, je suis assassiné, on m'a coupé la gorge » (gradation ascendante) et la suite grimpé, glissé, tombé (gradation descendante).",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p02_q4",
             "type": "mcq",
@@ -401,7 +401,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "Une progression vers un point culminant"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé définit l'euphémisme comme l'adoucissement d'une réalité grossière ou brutale, pour respecter la bienséance et ne pas choquer."
+            "explanation": "L'euphémisme adoucit une réalité grossière ou brutale, pour respecter la bienséance et ne pas choquer."
           }
         },
         {
@@ -410,7 +410,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "Litote ou euphémisme",
           "stepTheme": "Litote ou euphémisme",
           "stepBadge": "Litote ou euphémisme",
-          "paragraphText": "Piège : « Ce n'est pas mal » n'est pas un euphémisme.\nLe résumé le donne comme exemple de litote : on atténue l'idée en niant son contraire, pour la rendre plus expressive. L'euphémisme, lui, adoucit une réalité brutale, comme « Il nous a quitté hier » pour annoncer un décès.",
+          "paragraphText": "Piège : « Ce n'est pas mal » n'est pas un euphémisme.\nC'est une litote : on atténue l'idée en niant son contraire, pour la rendre plus expressive. L'euphémisme, lui, adoucit une réalité brutale, comme « Il nous a quitté hier » pour annoncer un décès.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p02_q6",
             "type": "mcq",
@@ -422,7 +422,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "Une gradation"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le tableau du résumé range « Ce n'est pas mal » parmi les litotes : négation du contraire de ce que l'on veut dire."
+            "explanation": "« Ce n'est pas mal » nie le contraire de ce que l'on veut dire (« c'est très bien ») : c'est une litote."
           }
         },
         {
@@ -431,7 +431,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "Un torrent de larmes",
           "stepTheme": "Un torrent de larmes",
           "stepBadge": "Un torrent de larmes",
-          "paragraphText": "Exemple du résumé pour l'hyperbole : « Elle a versé un torrent de larmes ».\nLa quantité de larmes est exagérée par l'image du torrent, ce qui impressionne et émeut le lecteur.",
+          "paragraphText": "Exemple d'hyperbole : « Elle a versé un torrent de larmes ».\nLa quantité de larmes est exagérée par l'image du torrent, ce qui impressionne et émeut le lecteur.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p02_q7",
             "type": "mcq",
@@ -443,7 +443,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "Une hyperbole"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé cite cette phrase parmi les exemples d'hyperbole : l'exagération passe ici par une métaphore de quantité."
+            "explanation": "La quantité de larmes est exagérée par l'image du torrent : c'est une hyperbole, qui passe ici par une métaphore de quantité."
           }
         }
       ],
@@ -459,7 +459,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "Réorganiser la syntaxe d'une phrase"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition du résumé pour l'hyperbole et la gradation, figures d'amplification."
+          "explanation": "Les figures d'amplification, comme l'hyperbole et la gradation, amplifient, renforcent, exagèrent ou insistent sur une idée."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p02_q2",
@@ -472,12 +472,12 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "Répéter un mot en début de phrase"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé définit l'hyperbole comme l'exagération d'une pensée ou d'une idée, pour mettre en valeur, impressionner et émouvoir."
+          "explanation": "L'hyperbole exagère une pensée ou une idée, pour mettre en valeur, impressionner et émouvoir."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p02_q3",
           "type": "mcq",
-          "prompt": "Parmi les procédés de l'hyperbole cités par le résumé, on trouve :",
+          "prompt": "Parmi les procédés de l'hyperbole, on trouve :",
           "options": [
             "La négation du contraire",
             "Les termes minorants comme un peu",
@@ -485,7 +485,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "Les superlatifs et le suffixe issime"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le tableau du résumé cite les superlatifs, le lexique de l'intensité et de la quantité, les préfixes et suffixes comme maxi et issime, et la métaphore."
+          "explanation": "L'hyperbole s'appuie sur les superlatifs, le lexique de l'intensité et de la quantité, des préfixes et suffixes comme maxi- et -issime, et la métaphore."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p02_q4",
@@ -511,7 +511,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "Une progression vers un point culminant"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé définit l'euphémisme comme l'adoucissement d'une réalité grossière ou brutale, pour respecter la bienséance et ne pas choquer."
+          "explanation": "L'euphémisme adoucit une réalité grossière ou brutale, pour respecter la bienséance et ne pas choquer."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p02_q6",
@@ -524,7 +524,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "Une gradation"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le tableau du résumé range « Ce n'est pas mal » parmi les litotes : négation du contraire de ce que l'on veut dire."
+          "explanation": "« Ce n'est pas mal » nie le contraire de ce que l'on veut dire (« c'est très bien ») : c'est une litote."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p02_q7",
@@ -537,7 +537,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "Une hyperbole"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé cite cette phrase parmi les exemples d'hyperbole : l'exagération passe ici par une métaphore de quantité."
+          "explanation": "La quantité de larmes est exagérée par l'image du torrent : c'est une hyperbole, qui passe ici par une métaphore de quantité."
         }
       ]
     },
@@ -546,12 +546,12 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
       "order": 3,
       "title": "Les figures d'opposition et de construction",
       "summary": "Reconnaître oxymore et antithèse, qui opposent, puis anaphore et chiasme, qui construisent la phrase.",
-      "conceptExplanation": "Les figures d'opposition établissent un rapport d'opposition entre deux ou plusieurs éléments distincts. L'oxymore consiste à associer deux termes contradictoires dans une même expression, comme « Cette obscure clarté qui tombe des étoiles » de Corneille. L'antithèse consiste à rapprocher deux idées ou deux expressions fortement opposées dans une ou plusieurs phrases.\nLes figures de construction portent sur la réorganisation de la syntaxe. L'anaphore est la répétition d'un mot ou d'une expression en début de vers ou de phrases successifs : c'est une forme d'insistance pour attirer l'attention du lecteur sur l'objet visé. Le chiasme, selon le résumé, est la reprise d'un même mot ou groupe de mots en fin d'une phrase ou d'un vers suivant ; c'est aussi une forme d'insistance.",
-      "keyRule": "Opposition : deux éléments contradictoires rapprochés (oxymore dans une même expression, antithèse entre idées) ; construction : la syntaxe est réorganisée (anaphore en début, chiasme en reprise).",
+      "conceptExplanation": "Les figures d'opposition établissent un rapport d'opposition entre deux ou plusieurs éléments distincts. L'oxymore consiste à associer deux termes contradictoires dans une même expression, comme « Cette obscure clarté qui tombe des étoiles » de Corneille. L'antithèse consiste à rapprocher deux idées ou deux expressions fortement opposées dans une ou plusieurs phrases.\nLes figures de construction portent sur la réorganisation de la syntaxe. L'anaphore est la répétition d'un mot ou d'une expression en début de vers ou de phrases successifs : c'est une forme d'insistance pour attirer l'attention du lecteur sur l'objet visé. Le chiasme dispose deux groupes de mots qui se répondent dans un ordre inversé (structure A B B A), comme « Plus l'offenseur est cher et plus grande est l'offense » ; c'est aussi une forme d'insistance.",
+      "keyRule": "Opposition : deux éléments contradictoires rapprochés (oxymore dans une même expression, antithèse entre idées) ; construction : la syntaxe est réorganisée (anaphore en début de phrases, chiasme en croisement A B B A).",
       "formulas": [],
       "workedExample": {
         "title": "Identifier un oxymore chez Corneille",
-        "statement": "Analyse la figure dans le support de la séance 3 : « Cette obscure clarté tombait des étoiles », de Pierre Corneille.",
+        "statement": "Analyse la figure dans ce vers de Pierre Corneille : « Cette obscure clarté qui tombe des étoiles ».",
         "methodSteps": [
           "On repère deux termes dans la même expression : obscure et clarté.",
           "Ces deux termes sont contradictoires : l'obscurité s'oppose à la clarté.",
@@ -567,7 +567,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "Les figures d'opposition",
           "stepTheme": "Les figures d'opposition",
           "stepBadge": "Les figures d'opposition",
-          "paragraphText": "• Figures d'opposition : figures qui établissent un rapport d'opposition entre deux ou plusieurs éléments distincts.\nLe résumé y range l'oxymore et l'antithèse.",
+          "paragraphText": "• Figures d'opposition : figures qui établissent un rapport d'opposition entre deux ou plusieurs éléments distincts.\nL'oxymore et l'antithèse en font partie.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p03_q1",
             "type": "mcq",
@@ -579,7 +579,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "Une atténuation de l'idée"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition d'ouverture de la séance 3 pour l'oxymore et l'antithèse."
+            "explanation": "Les figures d'opposition, comme l'oxymore et l'antithèse, établissent un rapport d'opposition entre des éléments distincts."
           }
         },
         {
@@ -588,7 +588,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "L'oxymore",
           "stepTheme": "L'oxymore",
           "stepBadge": "L'oxymore",
-          "paragraphText": "• Oxymore : association de deux termes contradictoires dans une même expression.\nExemple du résumé : « Cette obscure clarté qui tombe des étoiles » (Corneille), et dans l'évaluation « Le soleil noir de la mélancolie ».",
+          "paragraphText": "• Oxymore : association de deux termes contradictoires dans une même expression.\nExemples : « Cette obscure clarté qui tombe des étoiles » (Corneille) et « Le soleil noir de la mélancolie » (Nerval).",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p03_q2",
             "type": "mcq",
@@ -600,7 +600,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "Exagérer une idée"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Définition du résumé : deux termes contradictoires, comme obscure et clarté, dans une même expression."
+            "explanation": "L'oxymore associe deux termes contradictoires, comme obscure et clarté, dans une même expression."
           }
         },
         {
@@ -609,7 +609,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "L'antithèse",
           "stepTheme": "L'antithèse",
           "stepBadge": "L'antithèse",
-          "paragraphText": "• Antithèse : procédé qui consiste à rapprocher deux idées ou deux expressions fortement opposées dans une ou plusieurs phrases.\nExemple corrigé de l'évaluation : « Un homme qui me hait près d'un homme qui m'aime », où haïr et aimer s'opposent.",
+          "paragraphText": "• Antithèse : procédé qui consiste à rapprocher deux idées ou deux expressions fortement opposées dans une ou plusieurs phrases.\nExemple : « Un homme qui me hait près d'un homme qui m'aime », où haïr et aimer s'opposent.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p03_q3",
             "type": "mcq",
@@ -621,7 +621,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "Des mots de même nature en progression"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé définit l'antithèse comme le rapprochement de deux idées ou expressions fortement opposées, dans une ou plusieurs phrases."
+            "explanation": "L'antithèse rapproche deux idées ou expressions fortement opposées, dans une ou plusieurs phrases."
           }
         },
         {
@@ -630,7 +630,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "L'anaphore",
           "stepTheme": "L'anaphore",
           "stepBadge": "L'anaphore",
-          "paragraphText": "• Anaphore : répétition d'un mot ou d'une expression en début de vers ou de phrases successifs.\nExemple du résumé : « Afrique mon Afrique, Afrique des fiers guerriers, Afrique que chante ma grand-mère », insistance sur le continent africain.",
+          "paragraphText": "• Anaphore : répétition d'un mot ou d'une expression en début de vers ou de phrases successifs.\nExemple : « Afrique mon Afrique, Afrique des fiers guerriers, Afrique que chante ma grand-mère » (David Diop), insistance sur le continent africain.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p03_q4",
             "type": "mcq",
@@ -642,28 +642,28 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "En début de vers ou de phrases successifs"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Définition du résumé : répétition en début de vers ou de phrases successifs, forme d'insistance sur l'objet visé."
+            "explanation": "L'anaphore répète un mot en début de vers ou de phrases successifs : c'est une forme d'insistance sur l'objet visé."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "definition",
-          "stepTitle": "Le chiasme selon le résumé",
-          "stepTheme": "Le chiasme selon le résumé",
-          "stepBadge": "Le chiasme selon le résumé",
-          "paragraphText": "• Chiasme : selon le résumé, reprise d'un même mot ou groupe de mots en fin d'une phrase ou d'un vers suivant ; c'est une forme d'insistance.\nExemple du résumé : « Le sang de ta sueur, la sueur de ton travail, le travail de l'esclavage, l'esclavage de tes enfants ».",
+          "stepTitle": "Le chiasme : un croisement A B B A",
+          "stepTheme": "Le chiasme : un croisement A B B A",
+          "stepBadge": "Le chiasme : un croisement A B B A",
+          "paragraphText": "• Chiasme : deux groupes de mots qui se répondent dans un ordre inversé (structure A B B A) ; c'est une forme d'insistance.\nExemple : « Plus l'offenseur est cher et plus grande est l'offense ». À ne pas confondre avec la reprise en chaîne du dernier mot d'un groupe au début du suivant (« Le sang de ta sueur, la sueur de ton travail, le travail de l'esclavage… »), appelée concaténation.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p03_q5",
             "type": "mcq",
-            "prompt": "Selon le résumé, le chiasme est :",
+            "prompt": "Le chiasme est :",
             "options": [
-              "La reprise d'un même mot ou groupe de mots en fin d'une phrase ou d'un vers suivant",
+              "Un croisement de deux groupes de mots qui se répondent en ordre inversé (A B B A)",
               "La négation du contraire de ce que l'on veut dire",
               "La personnification d'une idée abstraite",
               "L'adoucissement d'une réalité brutale"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition donnée par le résumé de la séance 3, illustrée par la chaîne sang, sueur, travail, esclavage, enfants."
+            "explanation": "Le chiasme croise les termes : cher / grande, offenseur / offense, selon le schéma A B B A."
           }
         },
         {
@@ -672,7 +672,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "Oxymore ou antithèse",
           "stepTheme": "Oxymore ou antithèse",
           "stepBadge": "Oxymore ou antithèse",
-          "paragraphText": "Piège : « Cocody est tout petit. C'est là sa vraie grandeur », support de la séance 3, n'est pas un oxymore.\nPetit et grandeur s'opposent d'une phrase à l'autre, et non dans une même expression : c'est une antithèse.",
+          "paragraphText": "Piège : « Cocody est tout petit. C'est là sa vraie grandeur » n'est pas un oxymore.\nPetit et grandeur s'opposent d'une phrase à l'autre, et non dans une même expression : c'est une antithèse.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p03_q6",
             "type": "mcq",
@@ -693,11 +693,11 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "Paris outragé, Paris brisé",
           "stepTheme": "Paris outragé, Paris brisé",
           "stepBadge": "Paris outragé, Paris brisé",
-          "paragraphText": "Exemple corrigé de l'évaluation de la séance 3 : « Paris outragé ! Paris brisé ! Paris martyrisé ! Mais Paris libéré ! ».\nLe mot Paris est répété en début de phrases successives pour insister.",
+          "paragraphText": "Exemple : « Paris outragé ! Paris brisé ! Paris martyrisé ! Mais Paris libéré ! » (de Gaulle, 1944).\nLe mot Paris est répété en début de phrases successives pour insister.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p03_q7",
             "type": "mcq",
-            "prompt": "Dans cet exemple, la figure de construction est :",
+            "prompt": "Dans « Paris outragé ! Paris brisé ! Paris martyrisé ! Mais Paris libéré ! », la figure de construction est :",
             "options": [
               "Le chiasme",
               "La litote",
@@ -705,7 +705,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "La métonymie"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le traitement de la situation d'évaluation identifie une anaphore : répétition de Paris en début de phrases successives."
+            "explanation": "Paris est répété en début de phrases successives : c'est une anaphore."
           }
         }
       ],
@@ -721,7 +721,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "Une atténuation de l'idée"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition d'ouverture de la séance 3 pour l'oxymore et l'antithèse."
+          "explanation": "Les figures d'opposition, comme l'oxymore et l'antithèse, établissent un rapport d'opposition entre des éléments distincts."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p03_q2",
@@ -734,7 +734,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "Exagérer une idée"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Définition du résumé : deux termes contradictoires, comme obscure et clarté, dans une même expression."
+          "explanation": "L'oxymore associe deux termes contradictoires, comme obscure et clarté, dans une même expression."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p03_q3",
@@ -747,7 +747,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "Des mots de même nature en progression"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé définit l'antithèse comme le rapprochement de deux idées ou expressions fortement opposées, dans une ou plusieurs phrases."
+          "explanation": "L'antithèse rapproche deux idées ou expressions fortement opposées, dans une ou plusieurs phrases."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p03_q4",
@@ -760,20 +760,20 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "En début de vers ou de phrases successifs"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Définition du résumé : répétition en début de vers ou de phrases successifs, forme d'insistance sur l'objet visé."
+          "explanation": "L'anaphore répète un mot en début de vers ou de phrases successifs : c'est une forme d'insistance sur l'objet visé."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p03_q5",
           "type": "mcq",
-          "prompt": "Selon le résumé, le chiasme est :",
+          "prompt": "Le chiasme est :",
           "options": [
-            "La reprise d'un même mot ou groupe de mots en fin d'une phrase ou d'un vers suivant",
+            "Un croisement de deux groupes de mots qui se répondent en ordre inversé (A B B A)",
             "La négation du contraire de ce que l'on veut dire",
             "La personnification d'une idée abstraite",
             "L'adoucissement d'une réalité brutale"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition donnée par le résumé de la séance 3, illustrée par la chaîne sang, sueur, travail, esclavage, enfants."
+          "explanation": "Le chiasme croise les termes : cher / grande, offenseur / offense, selon le schéma A B B A."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p03_q6",
@@ -791,7 +791,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p03_q7",
           "type": "mcq",
-          "prompt": "Dans cet exemple, la figure de construction est :",
+          "prompt": "Dans « Paris outragé ! Paris brisé ! Paris martyrisé ! Mais Paris libéré ! », la figure de construction est :",
           "options": [
             "Le chiasme",
             "La litote",
@@ -799,7 +799,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "La métonymie"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le traitement de la situation d'évaluation identifie une anaphore : répétition de Paris en début de phrases successives."
+          "explanation": "Paris est répété en début de phrases successives : c'est une anaphore."
         }
       ]
     },
@@ -807,12 +807,12 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
       "id": "terminale_a1_francais_pl_l05_figures_style_p04",
       "order": 4,
       "title": "Identifier les figures de style en contexte",
-      "summary": "Appliquer les corrigés de l'évaluation de la séance 3 pour identifier chaque figure dans une phrase.",
-      "conceptExplanation": "Le traitement de la situation d'évaluation de la séance 3 applique toutes les familles étudiées à douze phrases. Les figures d'image : « Elle a des cheveux de soie » est une métaphore ; « Le temps est un grand consolateur » est une allégorie ; « Rabat organise les festivités » et « Paris s'éveille » sont des métonymies. Les figures d'amplification et d'atténuation : « Une avalanche de cadeaux » est une hyperbole ; « Le feu a brûlé des arbustes, des champs, puis la colline entière » est une gradation ascendante ; « Il n'est plus » est un euphémisme ; « Ce n'est pas mauvais » est une litote.\nLes figures d'opposition et de construction : « Le soleil noir de la mélancolie » est un oxymore ; « Un homme qui me hait près d'un homme qui m'aime » est une antithèse ; la répétition de Paris en début de phrases est une anaphore ; « Plus l'offenseur est cher et plus grande est l'offense » est un chiasme. Identifier une figure suppose donc de repérer d'abord son procédé : image, exagération, atténuation, opposition ou construction.",
+      "summary": "Identifier chaque figure dans une phrase, en repérant d'abord son procédé.",
+      "conceptExplanation": "Voici douze phrases classées selon les familles étudiées. Les figures d'image : « Elle a des cheveux de soie » est une métaphore ; « Le temps est un grand consolateur » est une allégorie ; « Rabat organise les festivités » et « Paris s'éveille » sont des métonymies. Les figures d'amplification et d'atténuation : « Une avalanche de cadeaux » est une hyperbole ; « Le feu a brûlé des arbustes, des champs, puis la colline entière » est une gradation ascendante ; « Il n'est plus » est un euphémisme ; « Ce n'est pas mauvais » est une litote.\nLes figures d'opposition et de construction : « Le soleil noir de la mélancolie » est un oxymore ; « Un homme qui me hait près d'un homme qui m'aime » est une antithèse ; la répétition de Paris en début de phrases est une anaphore ; « Plus l'offenseur est cher et plus grande est l'offense » est un chiasme. Identifier une figure suppose donc de repérer d'abord son procédé : image, exagération, atténuation, opposition ou construction.",
       "keyRule": "Pour identifier une figure, cherche d'abord le procédé : image sans outil, substitution, exagération, atténuation, opposition ou répétition organisée.",
       "formulas": [],
       "workedExample": {
-        "title": "Classer deux phrases de l'évaluation corrigée",
+        "title": "Classer deux phrases",
         "statement": "Identifie les figures dans : « Une avalanche de cadeaux » et « Il n'est plus ».",
         "methodSteps": [
           "Première phrase : la quantité de cadeaux est exagérée par l'image de l'avalanche, qui amplifie l'idée.",
@@ -820,7 +820,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "Deuxième phrase : la mort est dite de façon adoucie, sans le mot brutal.",
           "C'est donc un euphémisme, figure d'atténuation."
         ],
-        "conclusion": "Avalanche de cadeaux : hyperbole ; il n'est plus : euphémisme, selon le corrigé de la séance 3."
+        "conclusion": "« Une avalanche de cadeaux » : hyperbole (la quantité est exagérée). « Il n'est plus » : euphémisme (la mort est dite avec douceur)."
       },
       "structuredSteps": [
         {
@@ -829,7 +829,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "Des cheveux de soie",
           "stepTheme": "Des cheveux de soie",
           "stepBadge": "Des cheveux de soie",
-          "paragraphText": "Dans le corrigé de l'évaluation, « Elle a des cheveux de soie » est identifiée comme une métaphore.\nLes cheveux sont assimilés à la soie, sans outil de comparaison et au sens figuré.",
+          "paragraphText": "« Elle a des cheveux de soie » est une métaphore.\nLes cheveux sont assimilés à la soie, sans outil de comparaison et au sens figuré.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p04_q1",
             "type": "mcq",
@@ -841,7 +841,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "Une litote"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le traitement de la situation d'évaluation répond : métaphore, comparaison sans outil de comparaison."
+            "explanation": "Les cheveux sont assimilés à la soie sans outil de comparaison : c'est une métaphore."
           }
         },
         {
@@ -850,7 +850,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "Le temps consolateur",
           "stepTheme": "Le temps consolateur",
           "stepBadge": "Le temps consolateur",
-          "paragraphText": "Dans le corrigé de l'évaluation, « Le temps est un grand consolateur » est identifié comme une allégorie.\nLe temps, idée abstraite, reçoit un comportement humain : consoler.",
+          "paragraphText": "« Le temps est un grand consolateur » est une allégorie.\nLe temps, idée abstraite, reçoit un comportement humain : consoler.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p04_q2",
             "type": "mcq",
@@ -862,7 +862,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "Un euphémisme"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé répond : allégorie, personnification d'une idée abstraite, le temps qui console comme un humain."
+            "explanation": "Le temps, idée abstraite, est personnifié : il console comme un humain. C'est une allégorie."
           }
         },
         {
@@ -871,7 +871,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "Rabat organise les festivités",
           "stepTheme": "Rabat organise les festivités",
           "stepBadge": "Rabat organise les festivités",
-          "paragraphText": "Dans le corrigé de l'évaluation, « Rabat organise les festivités à l'occasion de la fête du trône » est une métonymie.\nLa capitale, Rabat, remplace les autorités qui y siègent et qui organisent réellement les festivités.",
+          "paragraphText": "« Rabat organise les festivités à l'occasion de la fête du trône » est une métonymie.\nLa capitale, Rabat, remplace les autorités qui y siègent et qui organisent réellement les festivités.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p04_q3",
             "type": "mcq",
@@ -883,7 +883,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "Une anaphore"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le corrigé répond : métonymie, le lieu remplace les personnes qui y agissent, par un lien logique."
+            "explanation": "Le lieu (Rabat) remplace les personnes qui y agissent, par un lien logique : c'est une métonymie."
           }
         },
         {
@@ -913,11 +913,11 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "Ce n'est pas mauvais",
           "stepTheme": "Ce n'est pas mauvais",
           "stepBadge": "Ce n'est pas mauvais",
-          "paragraphText": "Piège : « Ce n'est pas mauvais », phrase P8 de l'évaluation, ressemble à une simple négation.\nLe corrigé l'identifie comme une litote : on atténue l'idée en niant son contraire, pour suggérer qu'en réalité c'est bien, voire très bien.",
+          "paragraphText": "Piège : « Ce n'est pas mauvais » ressemble à une simple négation.\nC'est en fait une litote : on atténue l'idée en niant son contraire, pour suggérer qu'en réalité c'est bien, voire très bien.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p04_q5",
             "type": "mcq",
-            "prompt": "Dans « Ce n'est pas mauvais », la figure identifiée par le corrigé est :",
+            "prompt": "Dans « Ce n'est pas mauvais », employé pour dire que c'est bon, la figure est :",
             "options": [
               "Un euphémisme",
               "Une litote",
@@ -925,7 +925,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "Une synecdoque"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le traitement de la situation d'évaluation répond : litote, atténuation par la négation du contraire."
+            "explanation": "On nie le contraire de ce que l'on pense pour atténuer l'éloge : c'est une litote."
           }
         },
         {
@@ -934,11 +934,11 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "Le feu et la colline entière",
           "stepTheme": "Le feu et la colline entière",
           "stepBadge": "Le feu et la colline entière",
-          "paragraphText": "Dans le corrigé de l'évaluation, « Le feu a brûlé des arbustes, des champs, puis la colline entière » est une gradation ascendante.\nLes éléments brûlés grandissent progressivement : arbustes, champs, puis la colline entière, point culminant.",
+          "paragraphText": "« Le feu a brûlé des arbustes, des champs, puis la colline entière » est une gradation ascendante.\nLes éléments brûlés grandissent progressivement : arbustes, champs, puis la colline entière, point culminant.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p04_q6",
             "type": "mcq",
-            "prompt": "Dans cette phrase, la figure est :",
+            "prompt": "Dans « Le feu a brûlé des arbustes, des champs, puis la colline entière », la figure est :",
             "options": [
               "Une gradation ascendante",
               "Une gradation descendante",
@@ -946,7 +946,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "Un chiasme"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le corrigé répond : gradation ascendante, suite de même nature en progression vers un point culminant."
+            "explanation": "Arbustes, champs, colline entière : une suite de même nature en progression vers un point culminant, c'est une gradation ascendante."
           }
         },
         {
@@ -955,7 +955,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "stepTitle": "Plus l'offenseur est cher",
           "stepTheme": "Plus l'offenseur est cher",
           "stepBadge": "Plus l'offenseur est cher",
-          "paragraphText": "Dans le corrigé de l'évaluation, « Plus l'offenseur est cher et plus grande est l'offense » est un chiasme.\nLes termes offenseur et offense se répondent d'une proposition à l'autre, en forme d'insistance selon le résumé.",
+          "paragraphText": "« Plus l'offenseur est cher et plus grande est l'offense » (Corneille) est un chiasme.\nLes termes se croisent d'une proposition à l'autre (cher / grande, offenseur / offense), en forme d'insistance.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p04_q7",
             "type": "mcq",
@@ -967,7 +967,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
               "Un chiasme"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le traitement de la situation d'évaluation répond : chiasme."
+            "explanation": "Les termes se répondent en ordre inversé (A B B A) : c'est un chiasme."
           }
         }
       ],
@@ -983,7 +983,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "Une litote"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le traitement de la situation d'évaluation répond : métaphore, comparaison sans outil de comparaison."
+          "explanation": "Les cheveux sont assimilés à la soie sans outil de comparaison : c'est une métaphore."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p04_q2",
@@ -996,7 +996,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "Un euphémisme"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé répond : allégorie, personnification d'une idée abstraite, le temps qui console comme un humain."
+          "explanation": "Le temps, idée abstraite, est personnifié : il console comme un humain. C'est une allégorie."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p04_q3",
@@ -1009,7 +1009,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "Une anaphore"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le corrigé répond : métonymie, le lieu remplace les personnes qui y agissent, par un lien logique."
+          "explanation": "Le lieu (Rabat) remplace les personnes qui y agissent, par un lien logique : c'est une métonymie."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p04_q4",
@@ -1027,7 +1027,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p04_q5",
           "type": "mcq",
-          "prompt": "Dans « Ce n'est pas mauvais », la figure identifiée par le corrigé est :",
+          "prompt": "Dans « Ce n'est pas mauvais », employé pour dire que c'est bon, la figure est :",
           "options": [
             "Un euphémisme",
             "Une litote",
@@ -1035,12 +1035,12 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "Une synecdoque"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le traitement de la situation d'évaluation répond : litote, atténuation par la négation du contraire."
+          "explanation": "On nie le contraire de ce que l'on pense pour atténuer l'éloge : c'est une litote."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p04_q6",
           "type": "mcq",
-          "prompt": "Dans cette phrase, la figure est :",
+          "prompt": "Dans « Le feu a brûlé des arbustes, des champs, puis la colline entière », la figure est :",
           "options": [
             "Une gradation ascendante",
             "Une gradation descendante",
@@ -1048,7 +1048,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "Un chiasme"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le corrigé répond : gradation ascendante, suite de même nature en progression vers un point culminant."
+          "explanation": "Arbustes, champs, colline entière : une suite de même nature en progression vers un point culminant, c'est une gradation ascendante."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p04_q7",
@@ -1061,7 +1061,7 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "Un chiasme"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le traitement de la situation d'évaluation répond : chiasme."
+          "explanation": "Les termes se répondent en ordre inversé (A B B A) : c'est un chiasme."
         }
       ]
     }

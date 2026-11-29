@@ -30,14 +30,14 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Vrai ou faux ? (exercice 1, items 1 et 2)",
+        "title": "Vrai ou faux sur l'A.O. idéal",
         "statement": "« La tension de sortie d'un A.O. idéal est toujours inférieure à sa tension de saturation » et « en régime saturé, la tension différentielle est nulle » : vrai ou faux ?",
         "methodSteps": [
           "La première affirmation décrit le régime linéaire : elle est vraie.",
           "La tension différentielle nulle caractérise le régime linéaire, pas le régime saturé.",
           "La seconde affirmation est donc fausse."
         ],
-        "conclusion": "Ce sont les réponses 1 (Vrai) et 2 (Faux) de l'exercice 1."
+        "conclusion": "La première affirmation est vraie : en régime linéaire, la sortie reste inférieure à Vsat. La seconde est fausse : c'est en régime linéaire que Ud est nulle ; en régime saturé, Ud ≠ 0."
       },
       "structuredSteps": [
         {
@@ -58,7 +58,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "Uniquement une entrée et une sortie"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la description du §I.1 des rappels du résumé."
+            "explanation": "Un AOP possède une entrée inverseuse E−, une entrée non inverseuse E+, une sortie S et deux bornes d'alimentation ±Vcc."
           }
         },
         {
@@ -121,7 +121,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "Pratiquement nulle : Ud ≈ 0"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la deuxième propriété du §I.2 ; l'affirmation contraire pour le régime saturé est classée Faux à l'exercice 1."
+            "explanation": "En régime linéaire, Ud ≈ 0 ; affirmer que Ud est nulle en régime saturé est faux."
           }
         },
         {
@@ -130,7 +130,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           "stepTitle": "La sortie reste sous la saturation",
           "stepTheme": "La sortie reste sous la saturation",
           "stepBadge": "La sortie reste sous la saturation",
-          "paragraphText": "En régime linéaire, la tension de sortie est toujours inférieure à la tension de saturation de l'AOP.\nL'exercice 1 classe cette affirmation Vrai : si le calcul donnait davantage, l'AOP saturerait et le montage ne réaliserait plus l'opération voulue.",
+          "paragraphText": "En régime linéaire, la tension de sortie est toujours inférieure à la tension de saturation de l'AOP.\nSi le calcul donnait davantage, l'AOP saturerait et le montage ne réaliserait plus l'opération voulue.",
           "exercise": {
             "id": "terminale_c_physique_l11_montages_p01_q5",
             "type": "mcq",
@@ -142,7 +142,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "Limitée à la tension d'entrée"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Réponse 1 (Vrai) de l'exercice 1 : US < Vsat est la troisième propriété du §I.2."
+            "explanation": "En régime linéaire, |uS| < Vsat : sinon l'AOP serait saturé."
           }
         },
         {
@@ -151,7 +151,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           "stepTitle": "Le condensateur ne laisse pas passer les électrons",
           "stepTheme": "Le condensateur ne laisse pas passer les électrons",
           "stepBadge": "Le condensateur ne laisse pas passer les électrons",
-          "paragraphText": "L'exercice 1 classe Faux l'affirmation « entre les armatures d'un condensateur, les électrons traversent le diélectrique ».\nLe « courant » à travers un condensateur correspond à la charge et à la décharge de ses armatures, pas à une traversée du diélectrique isolant.",
+          "paragraphText": "Affirmation fausse : « entre les armatures d'un condensateur, les électrons traversent le diélectrique ».\nLe « courant » à travers un condensateur correspond à la charge et à la décharge de ses armatures, pas à une traversée du diélectrique isolant.",
           "exercise": {
             "id": "terminale_c_physique_l11_montages_p01_q6",
             "type": "mcq",
@@ -163,7 +163,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "Vrai seulement si la tension est élevée"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Réponse 3 (Faux) de l'exercice 1 : i = dq/dt décrit l'évolution de la charge des armatures."
+            "explanation": "Le diélectrique est isolant : i = dq/dt décrit l'évolution de la charge des armatures, aucun électron ne le traverse."
           }
         }
       ],
@@ -179,7 +179,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "Uniquement une entrée et une sortie"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la description du §I.1 des rappels du résumé."
+          "explanation": "Un AOP possède une entrée inverseuse E−, une entrée non inverseuse E+, une sortie S et deux bornes d'alimentation ±Vcc."
         },
         {
           "id": "terminale_c_physique_l11_montages_p01_q2",
@@ -218,7 +218,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "Pratiquement nulle : Ud ≈ 0"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la deuxième propriété du §I.2 ; l'affirmation contraire pour le régime saturé est classée Faux à l'exercice 1."
+          "explanation": "En régime linéaire, Ud ≈ 0 ; affirmer que Ud est nulle en régime saturé est faux."
         },
         {
           "id": "terminale_c_physique_l11_montages_p01_q5",
@@ -231,7 +231,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "Limitée à la tension d'entrée"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Réponse 1 (Vrai) de l'exercice 1 : US < Vsat est la troisième propriété du §I.2."
+          "explanation": "En régime linéaire, |uS| < Vsat : sinon l'AOP serait saturé."
         },
         {
           "id": "terminale_c_physique_l11_montages_p01_q6",
@@ -244,7 +244,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "Vrai seulement si la tension est élevée"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Réponse 3 (Faux) de l'exercice 1 : i = dq/dt décrit l'évolution de la charge des armatures."
+          "explanation": "Le diélectrique est isolant : i = dq/dt décrit l'évolution de la charge des armatures, aucun électron ne le traverse."
         }
       ]
     },
@@ -275,7 +275,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           "L'AOP idéal ne consomme aucun courant d'entrée : le courant i traverse intégralement le résistor R.",
           "Maille de sortie : R·i + uS = 0, donc uS = −R·i = −RC·due/dt."
         ],
-        "conclusion": "C'est la démonstration du §II.2 du résumé, reprise à l'exercice 5."
+        "conclusion": "Avec Ud = 0 et i− = 0 : la maille d'entrée donne ue = uC, donc i = C·due/dt ; la maille de sortie donne uS = −R·i. D'où uS = −RC·due/dt."
       },
       "structuredSteps": [
         {
@@ -347,7 +347,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           "stepTitle": "La relation finale : uS = −RC·due/dt",
           "stepTheme": "La relation finale : uS = −RC·due/dt",
           "stepBadge": "La relation finale : uS = −RC·due/dt",
-          "paragraphText": "La maille de sortie donne uS = −R·i, car le courant i traverse R sans entrer dans l'AOP.\nEn reportant i, on obtient uS = −RC·(due/dt) : la sortie est proportionnelle à l'opposé de la dérivée de l'entrée, ce que l'exercice 1 classe Vrai.",
+          "paragraphText": "La maille de sortie donne uS = −R·i, car le courant i traverse R sans entrer dans l'AOP.\nEn reportant i = C·due/dt, on obtient uS = −RC·(due/dt) : la sortie est proportionnelle à l'opposé de la dérivée de l'entrée.",
           "exercise": {
             "id": "terminale_c_physique_l11_montages_p02_q4",
             "type": "mcq",
@@ -380,7 +380,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "Nulle"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "uS = −RC × (pente positive) : c'est le signe moins du montage inverseur, visible dans l'exercice 5."
+            "explanation": "uS = −RC × (pente positive) : la sortie est négative et constante, à cause du signe moins du montage inverseur."
           }
         },
         {
@@ -469,7 +469,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "Nulle"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "uS = −RC × (pente positive) : c'est le signe moins du montage inverseur, visible dans l'exercice 5."
+          "explanation": "uS = −RC × (pente positive) : la sortie est négative et constante, à cause du signe moins du montage inverseur."
         },
         {
           "id": "terminale_c_physique_l11_montages_p02_q6",
@@ -491,7 +491,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
       "order": 3,
       "title": "Le dérivateur en pratique : du triangle aux créneaux",
       "summary": "La dérivée d'un signal triangulaire est un signal en créneaux : c'est la transformation signature du dérivateur.",
-      "conceptExplanation": "Le cas pratique du résumé est net : si la tension d'entrée ue est un signal triangulaire, la tension de sortie uS est un signal carré (en créneaux).\nEn effet, un triangle est fait de rampes de pentes constantes et alternées ; sa dérivée est donc constante par morceaux, positive puis négative.\nDans l'exercice 5 (R = 2 kΩ, C = 0,5 µF, donc RC = 10⁻³ s), une entrée triangulaire de ±2 V sur des intervalles de 2 ms donne des pentes de ∓2 × 10³ V/s et une sortie en créneaux de +2 V puis −2 V.\nL'exercice 1 permet de ne pas confondre : l'affirmation « un dérivateur convertit une tension rectangulaire en tension triangulaire » est fausse — c'est le travail de l'intégrateur.",
+      "conceptExplanation": "Cas pratique : si la tension d'entrée ue est un signal triangulaire, la tension de sortie uS est un signal carré (en créneaux).\nEn effet, un triangle est fait de rampes de pentes constantes et alternées ; sa dérivée est donc constante par morceaux, positive puis négative.\nExemple : avec R = 2 kΩ et C = 0,5 µF (RC = 10⁻³ s), une entrée triangulaire de ±2 V sur des intervalles de 2 ms donne des pentes de ∓2 × 10³ V/s et une sortie en créneaux de +2 V puis −2 V.\nNe pas confondre : l'affirmation « un dérivateur convertit une tension rectangulaire en tension triangulaire » est fausse — c'est le travail de l'intégrateur.",
       "keyRule": "Dérivateur : triangle → créneaux ; la valeur du créneau vaut −RC × pente de la rampe.",
       "formulas": [
         {
@@ -501,14 +501,14 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'exercice 5 : les créneaux de ±2 V",
+        "title": "Un dérivateur : les créneaux de ±2 V",
         "statement": "Un montage dérivateur (R = 2 kΩ, C = 0,5 µF) reçoit une tension triangulaire passant de +2 V à −2 V entre 0 et 2 ms, puis de −2 V à +2 V entre 2 et 4 ms. Détermine la tension de sortie sur chaque intervalle et sa nature.",
         "methodSteps": [
           "Le produit RC vaut 10⁻³ s.",
           "Premier intervalle : pente −2 × 10³ V/s, donc uS = +2 V ; second intervalle : pente +2 × 10³ V/s, donc uS = −2 V.",
           "La tension de sortie est donc une tension en créneaux (rectangulaire)."
         ],
-        "conclusion": "Ce sont les résultats et la conclusion (question 5) de l'exercice 5."
+        "conclusion": "RC = 2 × 10³ × 0,5 × 10⁻⁶ = 10⁻³ s. De 0 à 2 ms, la pente vaut −4/0,002 = −2 × 10³ V/s, donc uS = −RC × pente = +2 V ; de 2 à 4 ms, la pente vaut +2 × 10³ V/s, donc uS = −2 V. La sortie est un signal en créneaux."
       },
       "structuredSteps": [
         {
@@ -517,7 +517,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           "stepTitle": "Triangle en entrée, créneaux en sortie",
           "stepTheme": "Triangle en entrée, créneaux en sortie",
           "stepBadge": "Triangle en entrée, créneaux en sortie",
-          "paragraphText": "Le §II.3 du résumé donne la visualisation à l'oscilloscope : entrée triangulaire, sortie carrée.\nChaque rampe du triangle correspond à un palier du créneau, de signe opposé à celui de la pente.",
+          "paragraphText": "À l'oscilloscope, pour un dérivateur : entrée triangulaire, sortie carrée.\nChaque rampe du triangle correspond à un palier du créneau, de signe opposé à celui de la pente.",
           "exercise": {
             "id": "terminale_c_physique_l11_montages_p03_q1",
             "type": "mcq",
@@ -538,7 +538,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           "stepTitle": "Ne pas attribuer à l'intégrateur le travail du dérivateur",
           "stepTheme": "Ne pas attribuer à l'intégrateur le travail du dérivateur",
           "stepBadge": "Ne pas attribuer à l'intégrateur le travail du dérivateur",
-          "paragraphText": "L'affirmation 6 de l'exercice 1, « un montage dérivateur convertit une tension rectangulaire en tension triangulaire », est classée Faux.\nRectangulaire → triangulaire est la signature de l'intégrateur ; le dérivateur fait l'opération inverse sur les formes d'onde.",
+          "paragraphText": "L'affirmation « un montage dérivateur convertit une tension rectangulaire en tension triangulaire » est fausse.\nRectangulaire → triangulaire est la signature de l'intégrateur ; le dérivateur fait l'opération inverse sur les formes d'onde.",
           "exercise": {
             "id": "terminale_c_physique_l11_montages_p03_q2",
             "type": "mcq",
@@ -550,20 +550,20 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "Aucun des trois"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Réponse 6 (Faux) de l'exercice 1 : cette conversion appartient à l'intégrateur (§III.3)."
+            "explanation": "Intégrer des paliers donne des rampes : la conversion rectangulaire → triangulaire est celle de l'intégrateur."
           }
         },
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 5 : la valeur des créneaux",
-          "stepTheme": "L'exercice 5 : la valeur des créneaux",
-          "stepBadge": "L'exercice 5 : la valeur des créneaux",
-          "paragraphText": "Avec RC = 10⁻³ s et des pentes de ±2 × 10³ V/s, la sortie vaut exactement l'opposé de la pente multipliée par RC.\nLa solution donne uS = +2 V sur le premier intervalle, puis uS = −2 V sur le second.",
+          "stepTitle": "La valeur des créneaux d'un dérivateur",
+          "stepTheme": "La valeur des créneaux d'un dérivateur",
+          "stepBadge": "La valeur des créneaux d'un dérivateur",
+          "paragraphText": "Exemple : avec RC = 10⁻³ s et des pentes de ±2 × 10³ V/s, la sortie vaut exactement l'opposé de la pente multipliée par RC.\nOn obtient uS = +2 V quand l'entrée décroît, puis uS = −2 V quand elle croît.",
           "exercise": {
             "id": "terminale_c_physique_l11_montages_p03_q3",
             "type": "mcq",
-            "prompt": "Dans l'exercice 5, quand l'entrée décroît de +2 V à −2 V en 2 ms, la sortie du dérivateur vaut :",
+            "prompt": "Un dérivateur (RC = 10⁻³ s) reçoit une tension qui décroît linéairement de +2 V à −2 V en 2 ms. Pendant ce temps, sa tension de sortie vaut :",
             "options": [
               "−2 V",
               "0 V",
@@ -571,7 +571,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "+4 V"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Pente négative ⇒ sortie positive : uS = −RC × (−2 × 10³) = +2 V (solution de l'exercice 5)."
+            "explanation": "Pente négative ⇒ sortie positive : uS = −RC × (−2 × 10³) = +2 V."
           }
         },
         {
@@ -601,11 +601,11 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           "stepTitle": "Identifier le montage par les formes d'onde",
           "stepTheme": "Identifier le montage par les formes d'onde",
           "stepBadge": "Identifier le montage par les formes d'onde",
-          "paragraphText": "À l'oscilloscope, la paire de formes d'onde identifie le montage : triangle → créneaux signe un dérivateur.\nDans la situation d'évaluation, c'est d'ailleurs le composant d'entrée qui tranche : C en entrée pour le montage 1, identifié comme dérivateur.",
+          "paragraphText": "À l'oscilloscope, la paire de formes d'onde identifie le montage : triangle → créneaux signe un dérivateur.\nLe composant d'entrée permet aussi de trancher : un condensateur en entrée caractérise le dérivateur.",
           "exercise": {
             "id": "terminale_c_physique_l11_montages_p03_q5",
             "type": "mcq",
-            "prompt": "Dans la situation d'évaluation, le montage 1, dont le condensateur est en entrée, est nommé :",
+            "prompt": "Un montage à AOP comporte un condensateur dans la branche d'entrée et un résistor en contre-réaction. Ce montage est :",
             "options": [
               "Montage intégrateur",
               "Montage dérivateur",
@@ -613,7 +613,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "Comparateur"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la réponse à la question 1 de la situation d'évaluation."
+            "explanation": "Condensateur en entrée, résistor en contre-réaction : c'est un montage dérivateur."
           }
         },
         {
@@ -663,12 +663,12 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "Aucun des trois"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Réponse 6 (Faux) de l'exercice 1 : cette conversion appartient à l'intégrateur (§III.3)."
+          "explanation": "Intégrer des paliers donne des rampes : la conversion rectangulaire → triangulaire est celle de l'intégrateur."
         },
         {
           "id": "terminale_c_physique_l11_montages_p03_q3",
           "type": "mcq",
-          "prompt": "Dans l'exercice 5, quand l'entrée décroît de +2 V à −2 V en 2 ms, la sortie du dérivateur vaut :",
+          "prompt": "Un dérivateur (RC = 10⁻³ s) reçoit une tension qui décroît linéairement de +2 V à −2 V en 2 ms. Pendant ce temps, sa tension de sortie vaut :",
           "options": [
             "−2 V",
             "0 V",
@@ -676,7 +676,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "+4 V"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Pente négative ⇒ sortie positive : uS = −RC × (−2 × 10³) = +2 V (solution de l'exercice 5)."
+          "explanation": "Pente négative ⇒ sortie positive : uS = −RC × (−2 × 10³) = +2 V."
         },
         {
           "id": "terminale_c_physique_l11_montages_p03_q4",
@@ -694,7 +694,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l11_montages_p03_q5",
           "type": "mcq",
-          "prompt": "Dans la situation d'évaluation, le montage 1, dont le condensateur est en entrée, est nommé :",
+          "prompt": "Un montage à AOP comporte un condensateur dans la branche d'entrée et un résistor en contre-réaction. Ce montage est :",
           "options": [
             "Montage intégrateur",
             "Montage dérivateur",
@@ -702,7 +702,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "Comparateur"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la réponse à la question 1 de la situation d'évaluation."
+          "explanation": "Condensateur en entrée, résistor en contre-réaction : c'est un montage dérivateur."
         },
         {
           "id": "terminale_c_physique_l11_montages_p03_q6",
@@ -724,7 +724,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
       "order": 4,
       "title": "Le montage intégrateur : schéma et relation",
       "summary": "Résistor en entrée, condensateur en contre-réaction : uS = −(1/RC)∫ue dt — la sortie est une primitive de l'entrée.",
-      "conceptExplanation": "Dans le montage intégrateur, les composants sont échangés par rapport au dérivateur : le résistor R est dans la branche d'entrée et le condensateur C en contre-réaction.\nLa maille d'entrée, avec Ud = 0, donne ue = R·i, donc i = ue/R.\nCe courant charge le condensateur de la contre-réaction : la maille de sortie donne uS = −q/C, et en dérivant, duS/dt = −ue/(RC).\nLa tension de sortie est donc proportionnelle à une primitive (l'opposé de l'intégrale) de la tension d'entrée : uS = −(1/RC)·∫ue dt, comme le formule la phrase reconstituée de l'exercice 2.",
+      "conceptExplanation": "Dans le montage intégrateur, les composants sont échangés par rapport au dérivateur : le résistor R est dans la branche d'entrée et le condensateur C en contre-réaction.\nLa maille d'entrée, avec Ud = 0, donne ue = R·i, donc i = ue/R.\nCe courant charge le condensateur de la contre-réaction : la maille de sortie donne uS = −q/C, et en dérivant, duS/dt = −ue/(RC).\nLa tension de sortie est donc proportionnelle à une primitive (l'opposé de l'intégrale) de la tension d'entrée : uS = −(1/RC)·∫ue dt.",
       "keyRule": "Intégrateur : R devant, C en réaction ; uS = −(1/RC)∫uₑ dt — la sortie est la primitive de l'entrée, au signe près.",
       "formulas": [
         {
@@ -739,14 +739,14 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La phrase de l'exercice 2, remise en ordre",
+        "title": "Une phrase sur le montage intégrateur",
         "statement": "Recopie les groupes de mots dans l'ordre pour obtenir la phrase correcte sur le montage intégrateur.",
         "methodSteps": [
           "On assemble : « Dans un circuit intégrateur, la tension de sortie est proportionnelle… »",
           "La relation établie par les mailles précise : « …à l'opposé de l'intégrale… »",
           "La phrase se termine par : « …de la tension d'entrée. »"
         ],
-        "conclusion": "C'est la phrase complète de la solution de l'exercice 2."
+        "conclusion": "« Dans un montage intégrateur, la tension de sortie est proportionnelle à une primitive de la tension d'entrée. »"
       },
       "structuredSteps": [
         {
@@ -767,7 +767,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "Sur la sortie, en série"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le schéma du §III.1 ; dans la situation d'évaluation, c'est le montage 2."
+            "explanation": "L'intégrateur a le résistor dans la branche d'entrée et le condensateur en contre-réaction."
           }
         },
         {
@@ -788,7 +788,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "i = R·ue"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la première étape de la démonstration du §III.2, reprise à l'exercice 4."
+            "explanation": "Avec Ud = 0, la maille d'entrée donne −ue + R·i = 0, donc i = ue/R."
           }
         },
         {
@@ -818,7 +818,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           "stepTitle": "La relation finale : une primitive de l'entrée",
           "stepTheme": "La relation finale : une primitive de l'entrée",
           "stepBadge": "La relation finale : une primitive de l'entrée",
-          "paragraphText": "En combinant i = ue/R et i = dq/dt, on obtient duS/dt = −ue/(RC).\nLe résumé conclut des deux façons : la dérivée de la sortie est proportionnelle à l'entrée, et la sortie est proportionnelle à une primitive de l'entrée.",
+          "paragraphText": "En combinant i = ue/R et i = dq/dt, on obtient duS/dt = −ue/(RC).\nOn peut conclure de deux façons : la dérivée de la sortie est proportionnelle à l'entrée, et la sortie est proportionnelle à une primitive de l'entrée.",
           "exercise": {
             "id": "terminale_c_physique_l11_montages_p04_q4",
             "type": "mcq",
@@ -830,7 +830,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "L'inverse de la tension d'entrée"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la conclusion du §III.2 et la phrase de l'exercice 2."
+            "explanation": "duS/dt = −ue/(RC) : la sortie est proportionnelle à l'opposé d'une primitive de l'entrée."
           }
         },
         {
@@ -860,7 +860,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           "stepTitle": "Sortie proportionnelle à la primitive, pas à la dérivée",
           "stepTheme": "Sortie proportionnelle à la primitive, pas à la dérivée",
           "stepBadge": "Sortie proportionnelle à la primitive, pas à la dérivée",
-          "paragraphText": "L'exercice 3 fixe le vocabulaire : pour un dérivateur, la sortie est proportionnelle à la dérivée de l'entrée.\nPour un intégrateur, elle est proportionnelle à la primitive de l'entrée : les deux mots ne doivent pas être échangés.",
+          "paragraphText": "Vocabulaire : pour un dérivateur, la sortie est proportionnelle à la dérivée de l'entrée.\nPour un intégrateur, elle est proportionnelle à la primitive de l'entrée : les deux mots ne doivent pas être échangés.",
           "exercise": {
             "id": "terminale_c_physique_l11_montages_p04_q6",
             "type": "mcq",
@@ -872,7 +872,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "Fréquence"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le mot attendu à la phrase 3 de l'exercice 3 (la phrase 2, pour le dérivateur, attend « dérivée »)."
+            "explanation": "Intégrateur → « primitive » ; pour le dérivateur, le mot attendu serait « dérivée »."
           }
         }
       ],
@@ -888,7 +888,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "Sur la sortie, en série"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le schéma du §III.1 ; dans la situation d'évaluation, c'est le montage 2."
+          "explanation": "L'intégrateur a le résistor dans la branche d'entrée et le condensateur en contre-réaction."
         },
         {
           "id": "terminale_c_physique_l11_montages_p04_q2",
@@ -901,7 +901,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "i = R·ue"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la première étape de la démonstration du §III.2, reprise à l'exercice 4."
+          "explanation": "Avec Ud = 0, la maille d'entrée donne −ue + R·i = 0, donc i = ue/R."
         },
         {
           "id": "terminale_c_physique_l11_montages_p04_q3",
@@ -927,7 +927,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "L'inverse de la tension d'entrée"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la conclusion du §III.2 et la phrase de l'exercice 2."
+          "explanation": "duS/dt = −ue/(RC) : la sortie est proportionnelle à l'opposé d'une primitive de l'entrée."
         },
         {
           "id": "terminale_c_physique_l11_montages_p04_q5",
@@ -953,7 +953,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "Fréquence"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le mot attendu à la phrase 3 de l'exercice 3 (la phrase 2, pour le dérivateur, attend « dérivée »)."
+          "explanation": "Intégrateur → « primitive » ; pour le dérivateur, le mot attendu serait « dérivée »."
         }
       ]
     },
@@ -961,8 +961,8 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
       "id": "terminale_c_physique_l11_montages_p05",
       "order": 5,
       "title": "L'intégrateur en pratique : des créneaux au triangle",
-      "summary": "L'intégrale d'un signal rectangulaire est un signal triangulaire ; l'exercice 4 en tire même la valeur d'une capacité inconnue.",
-      "conceptExplanation": "Le cas pratique du résumé : la réponse d'un intégrateur à une tension d'entrée rectangulaire est une tension de sortie triangulaire.\nChaque palier de l'entrée produit une rampe de sortie, de pente −ue/(RC), alternativement croissante et décroissante.\nDans l'exercice 4, on reconnaît le montage intégrateur à cette transformation (créneaux → triangle) ; avec R = 5 kΩ, une entrée de −0,1 V et une pente de sortie de 400 V/s, la capacité inconnue vaut C = 5 × 10⁻⁸ F.\nDans la situation d'évaluation (R = 20 kΩ, C = 50 nF, RC = 10⁻³ s), le signal a une période T = 2 ms, soit une fréquence N = 500 Hz, et l'intégrateur produit des rampes de pente ±2000 V/s pour une entrée en créneaux de ±2 V.",
+      "summary": "L'intégrale d'un signal rectangulaire est un signal triangulaire ; la pente des rampes permet même de mesurer une capacité inconnue.",
+      "conceptExplanation": "Cas pratique : la réponse d'un intégrateur à une tension d'entrée rectangulaire est une tension de sortie triangulaire.\nChaque palier de l'entrée produit une rampe de sortie, de pente −ue/(RC), alternativement croissante et décroissante.\nExemple 1 : on reconnaît le montage intégrateur à cette transformation (créneaux → triangle) ; avec R = 5 kΩ, une entrée de −0,1 V et une pente de sortie de 400 V/s, la capacité inconnue vaut C = 5 × 10⁻⁸ F.\nExemple 2 : avec R = 20 kΩ et C = 50 nF (RC = 10⁻³ s), un signal de période T = 2 ms, soit une fréquence N = 500 Hz, en créneaux de ±2 V, donne des rampes de pente ±2000 V/s.",
       "keyRule": "Intégrateur : créneaux → triangle ; pente de la rampe = −uₑ/(RC), d'où un moyen de mesurer C.",
       "formulas": [
         {
@@ -972,14 +972,14 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'exercice 4 : déterminer une capacité inconnue",
+        "title": "Déterminer une capacité inconnue",
         "statement": "Un montage inconnu transforme des créneaux en triangles (R = 5 kΩ). Sur un intervalle, ue = −0,1 V et la pente de uS vaut 400 V/s. Détermine la capacité C du condensateur.",
         "methodSteps": [
           "La transformation créneaux → triangle identifie un montage intégrateur.",
           "La relation s'inverse en ue = −RC·(duS/dt) : on en tire C = 0,1/(400 × R).",
           "La solution obtient C = 5 × 10⁻⁸ F."
         ],
-        "conclusion": "Ce sont l'identification (question 1) et le résultat (question 4) de l'exercice 4."
+        "conclusion": "Créneaux → triangles : c'est un intégrateur. Pente = −ue/(RC), donc C = −ue/(R × pente) = 0,1/(5 × 10³ × 400) = 5 × 10⁻⁸ F."
       },
       "structuredSteps": [
         {
@@ -988,7 +988,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           "stepTitle": "Créneaux en entrée, triangle en sortie",
           "stepTheme": "Créneaux en entrée, triangle en sortie",
           "stepBadge": "Créneaux en entrée, triangle en sortie",
-          "paragraphText": "Le §III.3 du résumé donne la visualisation : entrée rectangulaire, sortie triangulaire.\nC'est la transformation utilisée pour identifier le montage dans l'exercice 4.",
+          "paragraphText": "À l'oscilloscope, pour un intégrateur : entrée rectangulaire, sortie triangulaire.\nCette transformation suffit à identifier le montage.",
           "exercise": {
             "id": "terminale_c_physique_l11_montages_p05_q1",
             "type": "mcq",
@@ -1006,10 +1006,10 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
         {
           "stepNumber": 2,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 4 : reconnaître l'intégrateur aux oscillogrammes",
-          "stepTheme": "L'exercice 4 : reconnaître l'intégrateur aux oscillogrammes",
-          "stepBadge": "L'exercice 4 : reconnaître l'intégrateur aux oscillogrammes",
-          "paragraphText": "L'énoncé de l'exercice 4 montre des créneaux en entrée et des triangles en sortie sur l'oscillographe bicourbe.\nLa solution nomme immédiatement le montage : c'est un intégrateur, avant même tout calcul.",
+          "stepTitle": "Reconnaître l'intégrateur aux oscillogrammes",
+          "stepTheme": "Reconnaître l'intégrateur aux oscillogrammes",
+          "stepBadge": "Reconnaître l'intégrateur aux oscillogrammes",
+          "paragraphText": "Exemple : un oscillographe bicourbe montre des créneaux en entrée et des triangles en sortie.\nOn peut nommer immédiatement le montage : c'est un intégrateur, avant même tout calcul.",
           "exercise": {
             "id": "terminale_c_physique_l11_montages_p05_q2",
             "type": "mcq",
@@ -1021,20 +1021,20 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "Amplificateur simple"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la réponse à la question 1 de l'exercice 4."
+            "explanation": "Créneaux → triangles : la sortie est une primitive de l'entrée, c'est un intégrateur."
           }
         },
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "La capacité de l'exercice 4 : 5 × 10⁻⁸ F",
-          "stepTheme": "La capacité de l'exercice 4 : 5 × 10⁻⁸ F",
-          "stepBadge": "La capacité de l'exercice 4 : 5 × 10⁻⁸ F",
-          "paragraphText": "En inversant la relation de l'intégrateur avec la pente mesurée de uS (400 V/s) et ue = −0,1 V, on isole C.\nLa solution obtient C = 5 × 10⁻⁸ F pour R = 5 kΩ.",
+          "stepTitle": "Une capacité de 5 × 10⁻⁸ F",
+          "stepTheme": "Une capacité de 5 × 10⁻⁸ F",
+          "stepBadge": "Une capacité de 5 × 10⁻⁸ F",
+          "paragraphText": "En inversant la relation de l'intégrateur avec la pente mesurée de uS (400 V/s) et ue = −0,1 V, on isole C.\nOn obtient C = 0,1/(400 × 5000) = 5 × 10⁻⁸ F pour R = 5 kΩ.",
           "exercise": {
             "id": "terminale_c_physique_l11_montages_p05_q3",
             "type": "mcq",
-            "prompt": "La capacité déterminée dans l'exercice 4 (R = 5 kΩ) vaut :",
+            "prompt": "Un intégrateur (R = 5 kΩ) reçoit une entrée ue = −0,1 V ; la pente de sa tension de sortie vaut 400 V/s. La capacité du condensateur vaut :",
             "options": [
               "5 × 10⁻⁸ F",
               "5 × 10⁻⁶ F",
@@ -1042,7 +1042,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "5 × 10⁻³ F"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C = 0,1/(400 × 5000) : c'est le résultat de la question 4 de l'exercice 4."
+            "explanation": "Pente = −ue/(RC) donne C = 0,1/(400 × 5000) = 5 × 10⁻⁸ F."
           }
         },
         {
@@ -1051,11 +1051,11 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           "stepTitle": "La situation : T = 2 ms et N = 500 Hz",
           "stepTheme": "La situation : T = 2 ms et N = 500 Hz",
           "stepBadge": "La situation : T = 2 ms et N = 500 Hz",
-          "paragraphText": "Les signaux de la situation d'évaluation se répètent toutes les 2 ms : la période vaut T = 2 ms.\nLa fréquence du signal est donc N = 1/T = 500 Hz.",
+          "paragraphText": "Exemple : des signaux qui se répètent toutes les 2 ms ont une période T = 2 ms.\nLeur fréquence vaut donc N = 1/T = 500 Hz.",
           "exercise": {
             "id": "terminale_c_physique_l11_montages_p05_q4",
             "type": "mcq",
-            "prompt": "La période et la fréquence du signal de la situation d'évaluation valent :",
+            "prompt": "Un signal se répète identique à lui-même toutes les 2 ms. Sa période et sa fréquence valent :",
             "options": [
               "T = 2 s et N = 0,5 Hz",
               "T = 2 ms et N = 500 Hz",
@@ -1063,7 +1063,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "T = 2 ms et N = 50 Hz"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les réponses aux questions 2.1 et 2.2 de la situation d'évaluation."
+            "explanation": "T = 2 ms = 2 × 10⁻³ s et N = 1/T = 500 Hz."
           }
         },
         {
@@ -1072,7 +1072,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           "stepTitle": "Les rampes de la situation : 2000 V/s",
           "stepTheme": "Les rampes de la situation : 2000 V/s",
           "stepBadge": "Les rampes de la situation : 2000 V/s",
-          "paragraphText": "Pour le montage intégrateur de la situation (RC = 10⁻³ s), une entrée en créneaux de ±2 V produit des rampes de pente ±2000 V/s.\nLa solution écrit uS = 2000·t sur le premier intervalle (entrée à −2 V), puis uS = −2000·t sur le suivant.",
+          "paragraphText": "Exemple : pour un montage intégrateur avec RC = 10⁻³ s, une entrée en créneaux de ±2 V produit des rampes de pente ±2000 V/s.\nOn écrit uS = 2000·t sur le premier intervalle (entrée à −2 V), puis uS = −2000·t sur le suivant.",
           "exercise": {
             "id": "terminale_c_physique_l11_montages_p05_q5",
             "type": "mcq",
@@ -1084,7 +1084,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "+2 V/s"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Pente = −ue/(RC) = +2000 V/s : la solution écrit uS = 2000t sur cet intervalle."
+            "explanation": "Pente = −ue/(RC) = −(−2)/10⁻³ = +2000 V/s : uS = 2000t sur cet intervalle."
           }
         },
         {
@@ -1134,12 +1134,12 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "Amplificateur simple"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la réponse à la question 1 de l'exercice 4."
+          "explanation": "Créneaux → triangles : la sortie est une primitive de l'entrée, c'est un intégrateur."
         },
         {
           "id": "terminale_c_physique_l11_montages_p05_q3",
           "type": "mcq",
-          "prompt": "La capacité déterminée dans l'exercice 4 (R = 5 kΩ) vaut :",
+          "prompt": "Un intégrateur (R = 5 kΩ) reçoit une entrée ue = −0,1 V ; la pente de sa tension de sortie vaut 400 V/s. La capacité du condensateur vaut :",
           "options": [
             "5 × 10⁻⁸ F",
             "5 × 10⁻⁶ F",
@@ -1147,12 +1147,12 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "5 × 10⁻³ F"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C = 0,1/(400 × 5000) : c'est le résultat de la question 4 de l'exercice 4."
+          "explanation": "Pente = −ue/(RC) donne C = 0,1/(400 × 5000) = 5 × 10⁻⁸ F."
         },
         {
           "id": "terminale_c_physique_l11_montages_p05_q4",
           "type": "mcq",
-          "prompt": "La période et la fréquence du signal de la situation d'évaluation valent :",
+          "prompt": "Un signal se répète identique à lui-même toutes les 2 ms. Sa période et sa fréquence valent :",
           "options": [
             "T = 2 s et N = 0,5 Hz",
             "T = 2 ms et N = 500 Hz",
@@ -1160,7 +1160,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "T = 2 ms et N = 50 Hz"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les réponses aux questions 2.1 et 2.2 de la situation d'évaluation."
+          "explanation": "T = 2 ms = 2 × 10⁻³ s et N = 1/T = 500 Hz."
         },
         {
           "id": "terminale_c_physique_l11_montages_p05_q5",
@@ -1173,7 +1173,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "+2 V/s"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Pente = −ue/(RC) = +2000 V/s : la solution écrit uS = 2000t sur cet intervalle."
+          "explanation": "Pente = −ue/(RC) = −(−2)/10⁻³ = +2000 V/s : uS = 2000t sur cet intervalle."
         },
         {
           "id": "terminale_c_physique_l11_montages_p05_q6",
@@ -1195,7 +1195,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
       "order": 6,
       "title": "Comparer les deux montages et choisir",
       "summary": "Même AOP, composants échangés : le dérivateur répond aux variations rapides, l'intégrateur lisse et accumule ; les deux réalisent des opérations mathématiques sur les signaux.",
-      "conceptExplanation": "Les deux montages partagent la même structure : un AOP idéal en régime linéaire, un résistor et un condensateur, l'entrée sur E− et E+ à la masse.\nTout tient à la place des composants : C en entrée et R en réaction donnent le dérivateur ; R en entrée et C en réaction donnent l'intégrateur.\nLeurs transformations de formes d'onde sont inverses : triangle → créneaux pour le dérivateur, créneaux → triangle pour l'intégrateur, et l'affirmation 7 de l'exercice 1 (l'intégrateur convertirait un triangle en créneaux) est fausse.\nLe résumé conclut sur l'intérêt des montages : le dérivateur transforme une tension en sa dérivée, l'intégrateur en sa primitive — des opérations réalisées par les circuits intégrés au cœur des TIC.",
+      "conceptExplanation": "Les deux montages partagent la même structure : un AOP idéal en régime linéaire, un résistor et un condensateur, l'entrée sur E− et E+ à la masse.\nTout tient à la place des composants : C en entrée et R en réaction donnent le dérivateur ; R en entrée et C en réaction donnent l'intégrateur.\nLeurs transformations de formes d'onde sont inverses : triangle → créneaux pour le dérivateur, créneaux → triangle pour l'intégrateur ; dire que l'intégrateur convertit un triangle en créneaux est faux.\nIntérêt des montages : le dérivateur transforme une tension en sa dérivée, l'intégrateur en sa primitive — des opérations réalisées par les circuits intégrés au cœur des TIC.",
       "keyRule": "C devant = dérivateur ; C en réaction = intégrateur. Formes : triangle→carré (dérivation), carré→triangle (intégration).",
       "formulas": [
         {
@@ -1205,14 +1205,14 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Vrai ou faux ? (exercice 1, items 5, 6 et 7)",
+        "title": "Vrai ou faux sur les deux montages",
         "statement": "« Dans un circuit dérivateur, la sortie est proportionnelle à l'opposé de la dérivée de l'entrée » ; « un dérivateur convertit un rectangulaire en triangulaire » ; « un intégrateur convertit un triangulaire en créneaux » : vrai ou faux ?",
         "methodSteps": [
           "La première affirmation est la relation même du dérivateur : vraie.",
           "Rectangulaire → triangulaire est la conversion de l'intégrateur, pas du dérivateur : fausse.",
           "Triangulaire → créneaux est la conversion du dérivateur, pas de l'intégrateur : fausse."
         ],
-        "conclusion": "Ce sont les réponses 5 (Vrai), 6 (Faux) et 7 (Faux) de l'exercice 1."
+        "conclusion": "1) Vrai : uS = −RC·due/dt. 2) Faux : le dérivateur transforme un triangle en créneaux, c'est l'intégrateur qui transforme un rectangle en triangle. 3) Faux : l'intégrateur transforme des créneaux en triangle."
       },
       "structuredSteps": [
         {
@@ -1233,7 +1233,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "Suiveur"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le critère visuel utilisé dans la situation d'évaluation et l'exercice 4."
+            "explanation": "Résistor en entrée et condensateur en contre-réaction : c'est un intégrateur."
           }
         },
         {
@@ -1254,7 +1254,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "Deux intégrateurs"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les cas pratiques des §II.3 et III.3 ; l'affirmation inverse de l'exercice 1 (item 7) est fausse."
+            "explanation": "Dérivée d'un triangle = créneaux (dérivateur) ; primitive de créneaux = triangle (intégrateur)."
           }
         },
         {
@@ -1284,11 +1284,11 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           "stepTitle": "L'intérêt des deux montages (§IV)",
           "stepTheme": "L'intérêt des deux montages (§IV)",
           "stepBadge": "L'intérêt des deux montages (§IV)",
-          "paragraphText": "Le résumé conclut : un montage dérivateur permet de transformer une tension d'entrée en sa dérivée.\nUn montage intégrateur permet de transformer une tension d'entrée en sa primitive : ce sont des calculateurs analogiques élémentaires.",
+          "paragraphText": "Intérêt des montages : un montage dérivateur permet de transformer une tension d'entrée en sa dérivée.\nUn montage intégrateur permet de transformer une tension d'entrée en sa primitive : ce sont des calculateurs analogiques élémentaires.",
           "exercise": {
             "id": "terminale_c_physique_l11_montages_p06_q4",
             "type": "mcq",
-            "prompt": "D'après le §IV du résumé, un montage intégrateur permet de transformer une tension d'entrée en :",
+            "prompt": "Un montage intégrateur permet de transformer une tension d'entrée en :",
             "options": [
               "Sa dérivée",
               "Son carré",
@@ -1317,7 +1317,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "En comparateur"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'hypothèse de toutes les lois des mailles du résumé (§I.2)."
+            "explanation": "Toutes les relations reposent sur Ud = 0 et i− = i+ = 0 : l'AOP doit être idéal et en régime linéaire."
           }
         },
         {
@@ -1354,7 +1354,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "Suiveur"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le critère visuel utilisé dans la situation d'évaluation et l'exercice 4."
+          "explanation": "Résistor en entrée et condensateur en contre-réaction : c'est un intégrateur."
         },
         {
           "id": "terminale_c_physique_l11_montages_p06_q2",
@@ -1367,7 +1367,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "Deux intégrateurs"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les cas pratiques des §II.3 et III.3 ; l'affirmation inverse de l'exercice 1 (item 7) est fausse."
+          "explanation": "Dérivée d'un triangle = créneaux (dérivateur) ; primitive de créneaux = triangle (intégrateur)."
         },
         {
           "id": "terminale_c_physique_l11_montages_p06_q3",
@@ -1385,7 +1385,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l11_montages_p06_q4",
           "type": "mcq",
-          "prompt": "D'après le §IV du résumé, un montage intégrateur permet de transformer une tension d'entrée en :",
+          "prompt": "Un montage intégrateur permet de transformer une tension d'entrée en :",
           "options": [
             "Sa dérivée",
             "Son carré",
@@ -1406,7 +1406,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "En comparateur"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'hypothèse de toutes les lois des mailles du résumé (§I.2)."
+          "explanation": "Toutes les relations reposent sur Ud = 0 et i− = i+ = 0 : l'AOP doit être idéal et en régime linéaire."
         },
         {
           "id": "terminale_c_physique_l11_montages_p06_q6",
