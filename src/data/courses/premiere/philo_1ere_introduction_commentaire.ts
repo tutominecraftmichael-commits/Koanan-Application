@@ -22,12 +22,12 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
       "order": 1,
       "title": "Définir l’introduction du commentaire",
       "summary": "Comprendre que l’introduction est la partie du devoir où l’on présente le texte.",
-      "conceptExplanation": "L’introduction du commentaire de texte philosophique est la partie du devoir où l’on présente le texte.\nElle s’élabore à partir de certains éléments de la problématique du texte.\nDans la situation d’apprentissage, à la suite du cours sur la méthode de lecture de texte, les élèves de la classe de Première A1 du lycée municipal 1 de Bonoua sont amenés à rédiger l’introduction du commentaire de texte philosophique et s’informent sur ses éléments constitutifs, la manière de les agencer et de la construire.\nL’activité d’application de la leçon précise, parmi des propositions, que l’introduction est la première partie du devoir qui annonce le thème du texte, pose le problème et expose la thèse de l’auteur.",
+      "conceptExplanation": "L’introduction du commentaire de texte philosophique est la partie du devoir où l’on présente le texte.\nElle s’élabore à partir de certains éléments de la problématique du texte.\nAprès avoir appris la méthode de lecture de texte, on apprend à rédiger l’introduction du commentaire : ses éléments constitutifs, la manière de les agencer et de la construire.\nDéfinition à retenir : l’introduction est la première partie du devoir qui annonce le thème du texte, pose le problème et expose la thèse de l’auteur.",
       "keyRule": "L’introduction présente le texte : elle ne le commente pas encore et ne prend pas position.",
       "formulas": [],
       "workedExample": {
         "title": "Choisir la bonne définition de l’introduction",
-        "statement": "Parmi trois propositions de l’activité d’application, laquelle définit correctement l’introduction du commentaire de texte philosophique ?",
+        "statement": "Parmi ces trois propositions — la partie du devoir qui prend position sur l’intérêt du texte ; la première partie du devoir qui annonce le thème du texte, pose le problème et expose la thèse de l’auteur ; la partie qui fait le bilan de la discussion — laquelle définit correctement l’introduction du commentaire de texte philosophique ?",
         "methodSteps": [
           "Écarter la proposition qui en fait la dernière étape de la méthode consistant à prendre une position personnelle : c’est le rôle de la conclusion.",
           "Écarter la proposition qui en fait l’étape qui pose le problème et en donne la solution.",
@@ -84,11 +84,11 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           "stepTitle": "Première partie du devoir",
           "stepTheme": "Première partie du devoir",
           "stepBadge": "Première partie du devoir",
-          "paragraphText": "Dans l’activité d’application, la bonne proposition définit l’introduction comme la première partie du devoir.\nElle annonce le thème du texte, pose le problème et expose la thèse de l’auteur.",
+          "paragraphText": "L’introduction est la première partie du devoir.\nElle annonce le thème du texte, pose le problème et expose la thèse de l’auteur.",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p01_q3",
             "type": "mcq",
-            "prompt": "Selon l’activité d’application, l’introduction est la première partie du devoir qui :",
+            "prompt": "Par définition, l’introduction du commentaire est la première partie du devoir qui :",
             "options": [
               "Prend une position personnelle",
               "Donne la solution du problème",
@@ -96,7 +96,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
               "Annonce le thème, pose le problème et expose la thèse de l’auteur"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Thème, problème et thèse : c’est la formulation retenue dans l’activité."
+            "explanation": "Thème, problème et thèse : ce sont les trois tâches de l’introduction."
           }
         },
         {
@@ -123,14 +123,14 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "La situation de Bonoua",
-          "stepTheme": "La situation de Bonoua",
-          "stepBadge": "La situation de Bonoua",
-          "paragraphText": "Exemple : les élèves de Première A1 du lycée municipal 1 de Bonoua, après le cours sur la méthode de lecture de texte.\nIls s’informent sur les éléments constitutifs de l’introduction, la manière de les agencer et de construire celle-ci.",
+          "stepTitle": "Ce que l’on cherche pour l’introduction",
+          "stepTheme": "Ce que l’on cherche pour l’introduction",
+          "stepBadge": "Ce que l’on cherche pour l’introduction",
+          "paragraphText": "Exemple : des élèves de Première viennent d’étudier la méthode de lecture de texte.\nIls s’informent maintenant sur les éléments constitutifs de l’introduction, la manière de les agencer et de construire celle-ci.",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p01_q5",
             "type": "mcq",
-            "prompt": "Dans la situation d’apprentissage, les élèves s’informent sur :",
+            "prompt": "Des élèves qui viennent d’étudier la méthode de lecture de texte doivent rédiger l’introduction de leur commentaire. Ils s’informent sur :",
             "options": [
               "La conclusion du commentaire uniquement",
               "Les éléments constitutifs de l’introduction, leur agencement et sa construction",
@@ -172,7 +172,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p01_q3",
           "type": "mcq",
-          "prompt": "Selon l’activité d’application, l’introduction est la première partie du devoir qui :",
+          "prompt": "Par définition, l’introduction du commentaire est la première partie du devoir qui :",
           "options": [
             "Prend une position personnelle",
             "Donne la solution du problème",
@@ -180,7 +180,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
             "Annonce le thème, pose le problème et expose la thèse de l’auteur"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Thème, problème et thèse : c’est la formulation retenue dans l’activité."
+          "explanation": "Thème, problème et thèse : ce sont les trois tâches de l’introduction."
         },
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p01_q4",
@@ -198,7 +198,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p01_q5",
           "type": "mcq",
-          "prompt": "Dans la situation d’apprentissage, les élèves s’informent sur :",
+          "prompt": "Des élèves qui viennent d’étudier la méthode de lecture de texte doivent rédiger l’introduction de leur commentaire. Ils s’informent sur :",
           "options": [
             "La conclusion du commentaire uniquement",
             "Les éléments constitutifs de l’introduction, leur agencement et sa construction",
@@ -215,7 +215,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
       "order": 2,
       "title": "Les éléments constitutifs de l’introduction",
       "summary": "Connaître les éléments nécessaires : thème, problème, thèse et, éventuellement, structure logique.",
-      "conceptExplanation": "Les éléments constitutifs de l’introduction sont : le thème, le problème, la thèse et éventuellement la structure logique.\nDans l’activité d’application, il faut choisir, parmi les éléments de la problématique proposés — le problème, l’enjeu, l’intention, la thèse, l’antithèse, la structure du texte et le thème — ceux qui sont nécessaires à la rédaction de l’introduction. Les éléments nécessaires sont le problème, la thèse, la structure du texte et le thème.\nL’enjeu, l’intention et l’antithèse, bien qu’ils appartiennent à la problématique, ne font pas partie des éléments constitutifs de l’introduction énumérés par la leçon.",
+      "conceptExplanation": "Les éléments constitutifs de l’introduction sont : le thème, le problème, la thèse et éventuellement la structure logique.\nParmi les éléments de la problématique — le problème, l’enjeu, l’intention, la thèse, l’antithèse, la structure du texte et le thème — ceux qui sont nécessaires à la rédaction de l’introduction sont le problème, la thèse, la structure du texte et le thème.\nL’enjeu, l’intention et l’antithèse, bien qu’ils appartiennent à la problématique, ne font pas partie des éléments constitutifs de l’introduction.",
       "keyRule": "Quatre éléments seulement : thème, problème, thèse, et structure logique à titre éventuel.",
       "formulas": [],
       "workedExample": {
@@ -279,11 +279,11 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           "stepTitle": "Choisir parmi la problématique",
           "stepTheme": "Choisir parmi la problématique",
           "stepBadge": "Choisir parmi la problématique",
-          "paragraphText": "Méthode de l’activité d’application : partir de la liste complète des items proposés, puis ne retenir que ceux qui sont nécessaires à l’introduction.\nSont proposés : problème, enjeu, intention, thèse, antithèse, structure du texte et thème.",
+          "paragraphText": "Méthode : partir de la liste complète des éléments de la problématique, puis ne retenir que ceux qui sont nécessaires à l’introduction.\nLa liste comprend : problème, enjeu, intention, thèse, antithèse, structure du texte et thème.",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p02_q3",
             "type": "mcq",
-            "prompt": "Parmi les items proposés, lesquels faut-il retenir pour l’introduction ?",
+            "prompt": "Parmi ces éléments de la problématique — problème, enjeu, intention, thèse, antithèse, structure du texte, thème — lesquels faut-il retenir pour l’introduction ?",
             "options": [
               "Enjeu, intention et antithèse",
               "Thème et enjeu seulement",
@@ -321,11 +321,11 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           "stepTitle": "Les éléments chez Epictète",
           "stepTheme": "Les éléments chez Epictète",
           "stepBadge": "Les éléments chez Epictète",
-          "paragraphText": "Exemple du corrigé de la situation d’évaluation sur Epictète.\n• Thème : la tenue du philosophe et de son disciple\n• Problème : le philosophe et son disciple doivent-ils négliger leur tenue ?\n• Thèse : ils doivent prendre soin de leur corps et de leur âme\n• Structure : deux mouvements",
+          "paragraphText": "Exemple : un texte d’Epictète extrait de Maximes et Pensées.\n• Thème : la tenue du philosophe et de son disciple\n• Problème : le philosophe et son disciple doivent-ils négliger leur tenue ?\n• Thèse : ils doivent prendre soin de leur corps et de leur âme\n• Structure : deux mouvements",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p02_q5",
             "type": "mcq",
-            "prompt": "Dans le corrigé sur Epictète, le thème annoncé est :",
+            "prompt": "Un texte d’Epictète (Maximes et Pensées) se demande si le philosophe et son disciple doivent négliger leur tenue. Le thème à annoncer dans l’introduction est :",
             "options": [
               "La tenue du philosophe et de son disciple",
               "La valeur de la philosophie",
@@ -333,7 +333,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
               "La philosophie comme débat"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le corrigé ouvre par le texte d’Epictète qui parle de la tenue du philosophe et de son disciple."
+            "explanation": "Le texte d’Epictète parle de la tenue du philosophe et de son disciple : c’est son thème."
           }
         }
       ],
@@ -367,7 +367,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p02_q3",
           "type": "mcq",
-          "prompt": "Parmi les items proposés, lesquels faut-il retenir pour l’introduction ?",
+          "prompt": "Parmi ces éléments de la problématique — problème, enjeu, intention, thèse, antithèse, structure du texte, thème — lesquels faut-il retenir pour l’introduction ?",
           "options": [
             "Enjeu, intention et antithèse",
             "Thème et enjeu seulement",
@@ -393,7 +393,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p02_q5",
           "type": "mcq",
-          "prompt": "Dans le corrigé sur Epictète, le thème annoncé est :",
+          "prompt": "Un texte d’Epictète (Maximes et Pensées) se demande si le philosophe et son disciple doivent négliger leur tenue. Le thème à annoncer dans l’introduction est :",
           "options": [
             "La tenue du philosophe et de son disciple",
             "La valeur de la philosophie",
@@ -401,7 +401,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
             "La philosophie comme débat"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le corrigé ouvre par le texte d’Epictète qui parle de la tenue du philosophe et de son disciple."
+          "explanation": "Le texte d’Epictète parle de la tenue du philosophe et de son disciple : c’est son thème."
         }
       ]
     },
@@ -511,14 +511,14 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "L’ouverture du corrigé sur Epictète",
-          "stepTheme": "L’ouverture du corrigé sur Epictète",
-          "stepBadge": "L’ouverture du corrigé sur Epictète",
-          "paragraphText": "Exemple : le corrigé de la situation d’évaluation commence directement par la présentation du texte.\n« Ce texte d’Epictète extrait de son œuvre Maximes et Pensées parle de la tenue du philosophe et de son disciple. » Le thème est ainsi annoncé dès la première phrase.",
+          "stepTitle": "La première phrase d’une introduction sur Epictète",
+          "stepTheme": "La première phrase d’une introduction sur Epictète",
+          "stepBadge": "La première phrase d’une introduction sur Epictète",
+          "paragraphText": "Exemple : une introduction réussie commence directement par la présentation du texte.\n« Ce texte d’Epictète extrait de son œuvre Maximes et Pensées parle de la tenue du philosophe et de son disciple. » Le thème est ainsi annoncé dès la première phrase.",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p03_q5",
             "type": "mcq",
-            "prompt": "Le corrigé sur Epictète commence par :",
+            "prompt": "« Ce texte d’Epictète extrait de son œuvre Maximes et Pensées parle de la tenue du philosophe et de son disciple. » Cette première phrase d’introduction sert à :",
             "options": [
               "Annoncer le thème : la tenue du philosophe et de son disciple",
               "Donner l’opinion personnelle du candidat",
@@ -526,7 +526,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
               "Présenter l’antithèse de l’auteur"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La première phrase du corrigé annonce le thème du texte."
+            "explanation": "La première phrase présente le texte et annonce son thème."
           }
         }
       ],
@@ -586,7 +586,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p03_q5",
           "type": "mcq",
-          "prompt": "Le corrigé sur Epictète commence par :",
+          "prompt": "« Ce texte d’Epictète extrait de son œuvre Maximes et Pensées parle de la tenue du philosophe et de son disciple. » Cette première phrase d’introduction sert à :",
           "options": [
             "Annoncer le thème : la tenue du philosophe et de son disciple",
             "Donner l’opinion personnelle du candidat",
@@ -594,7 +594,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
             "Présenter l’antithèse de l’auteur"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La première phrase du corrigé annonce le thème du texte."
+          "explanation": "La première phrase présente le texte et annonce son thème."
         }
       ]
     },
@@ -602,20 +602,20 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
       "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04",
       "order": 4,
       "title": "Application : l’introduction du texte d’Epictète",
-      "summary": "Lire le corrigé complet de l’introduction du texte d’Epictète sur la tenue du philosophe.",
-      "conceptExplanation": "Dans la situation d’évaluation, le corrigé rédige l’introduction du texte d’Epictète, extrait de Maximes et Pensées.\nLe texte parle de la tenue du philosophe et de son disciple. À la question de savoir si le philosophe et son disciple doivent négliger leur tenue, l’auteur répond que ceux-ci doivent prendre soin de leur corps et de leur âme.\nLe texte s’articule autour de deux mouvements : dans le premier, il est question de la nécessité de la décence chez le philosophe et son disciple ; dans le second, l’auteur montre la primauté de la beauté intérieure sur la beauté du corps.",
-      "keyRule": "Dans le corrigé, chaque élément constitutif trouve sa phrase : thème, problème en question, thèse, structure en deux mouvements.",
+      "summary": "Lire une introduction complète sur un texte d’Epictète consacré à la tenue du philosophe.",
+      "conceptExplanation": "Exemple d’introduction rédigée pour un texte d’Epictète, extrait de Maximes et Pensées.\nLe texte parle de la tenue du philosophe et de son disciple. À la question de savoir si le philosophe et son disciple doivent négliger leur tenue, l’auteur répond que ceux-ci doivent prendre soin de leur corps et de leur âme.\nLe texte s’articule autour de deux mouvements : dans le premier, il est question de la nécessité de la décence chez le philosophe et son disciple ; dans le second, l’auteur montre la primauté de la beauté intérieure sur la beauté du corps.",
+      "keyRule": "Chaque élément constitutif trouve sa phrase : thème, problème en question, thèse, structure en deux mouvements.",
       "formulas": [],
       "workedExample": {
-        "title": "Relire le corrigé complet de la situation d’évaluation",
-        "statement": "Reconstitue l’introduction corrigée du texte d’Epictète en ordonnant ses éléments.",
+        "title": "Reconstituer une introduction complète",
+        "statement": "Pour un texte d’Epictète (Maximes et Pensées), on connaît : le thème (la tenue du philosophe et de son disciple), le problème (doivent-ils négliger leur tenue ?), la thèse (ils doivent prendre soin de leur corps et de leur âme) et la structure (deux mouvements : nécessité de la décence, puis primauté de la beauté intérieure). Rédige l’introduction en ordonnant ces éléments.",
         "methodSteps": [
           "Présentation et thème : ce texte d’Epictète, extrait de Maximes et Pensées, parle de la tenue du philosophe et de son disciple.",
           "Problème : le philosophe et son disciple doivent-ils négliger leur tenue ?",
           "Thèse : l’auteur répond que ceux-ci doivent prendre soin de leur corps et de leur âme.",
           "Structure : premier mouvement, la nécessité de la décence chez le philosophe et son disciple ; second mouvement, la primauté de la beauté intérieure sur la beauté du corps."
         ],
-        "conclusion": "Le corrigé enchaîne les quatre éléments constitutifs en deux paragraphes cohérents."
+        "conclusion": "L’introduction enchaîne les quatre éléments constitutifs en deux paragraphes cohérents."
       },
       "structuredSteps": [
         {
@@ -624,11 +624,11 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           "stepTitle": "Présenter l’auteur et l’œuvre",
           "stepTheme": "Présenter l’auteur et l’œuvre",
           "stepBadge": "Présenter l’auteur et l’œuvre",
-          "paragraphText": "Le corrigé commence par présenter le texte : il est d’Epictète et extrait de son œuvre Maximes et Pensées.\nCette présentation introduit immédiatement l’annonce du thème.",
+          "paragraphText": "L’introduction commence par présenter le texte : il est d’Epictète et extrait de son œuvre Maximes et Pensées.\nCette présentation introduit immédiatement l’annonce du thème.",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_q1",
             "type": "mcq",
-            "prompt": "Le texte du corrigé est extrait de l’œuvre d’Epictète intitulée :",
+            "prompt": "Le texte d’Epictète sur la tenue du philosophe et de son disciple est extrait de l’œuvre intitulée :",
             "options": [
               "Pensées",
               "Maximes et Pensées",
@@ -636,7 +636,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
               "Éléments de philosophie"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé cite Maximes et Pensées, édité par A. Silvaire en 1962."
+            "explanation": "Le texte est extrait de Maximes et Pensées, édité par A. Silvaire en 1962."
           }
         },
         {
@@ -645,11 +645,11 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           "stepTitle": "Le problème sous forme de question",
           "stepTheme": "Le problème sous forme de question",
           "stepBadge": "Le problème sous forme de question",
-          "paragraphText": "Dans le corrigé, le problème est posé sous la forme d’une question.\n« Le philosophe et son disciple doivent-ils négliger leur tenue ? »",
+          "paragraphText": "Dans l’introduction, le problème est posé sous la forme d’une question.\nPour le texte d’Epictète : « Le philosophe et son disciple doivent-ils négliger leur tenue ? »",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_q2",
             "type": "mcq",
-            "prompt": "Le problème posé dans le corrigé est :",
+            "prompt": "Pour un texte d’Epictète qui parle de la tenue du philosophe et de son disciple, le problème posé dans l’introduction est :",
             "options": [
               "La philosophie est-elle un système ?",
               "Comment définir la beauté intérieure ?",
@@ -663,14 +663,14 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "La thèse exposée dans le corrigé",
-          "stepTheme": "La thèse exposée dans le corrigé",
-          "stepBadge": "La thèse exposée dans le corrigé",
-          "paragraphText": "Le corrigé expose ensuite la réponse de l’auteur au problème.\nL’auteur répond que le philosophe et son disciple doivent prendre soin de leur corps et de leur âme.",
+          "stepTitle": "La thèse exposée",
+          "stepTheme": "La thèse exposée",
+          "stepBadge": "La thèse exposée",
+          "paragraphText": "L’introduction expose ensuite la réponse de l’auteur au problème.\nEpictète répond que le philosophe et son disciple doivent prendre soin de leur corps et de leur âme.",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_q3",
             "type": "mcq",
-            "prompt": "Selon le corrigé, l’auteur répond que le philosophe et son disciple doivent :",
+            "prompt": "À la question « le philosophe et son disciple doivent-ils négliger leur tenue ? », Epictète répond qu’ils doivent :",
             "options": [
               "Négliger leur tenue",
               "Se consacrer uniquement à la beauté du corps",
@@ -678,7 +678,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
               "Prendre soin de leur corps et de leur âme"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est la thèse exposée dans l’introduction corrigée."
+            "explanation": "C’est la thèse d’Epictète : prendre soin à la fois du corps et de l’âme."
           }
         },
         {
@@ -687,11 +687,11 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           "stepTitle": "Une structure en deux mouvements",
           "stepTheme": "Une structure en deux mouvements",
           "stepBadge": "Une structure en deux mouvements",
-          "paragraphText": "Le corrigé annonce la structure logique du texte : deux mouvements.\nPremier mouvement : la nécessité de la décence chez le philosophe et son disciple. Second mouvement : la primauté de la beauté intérieure sur la beauté du corps.",
+          "paragraphText": "L’introduction annonce enfin la structure logique du texte : deux mouvements.\nPremier mouvement : la nécessité de la décence chez le philosophe et son disciple. Second mouvement : la primauté de la beauté intérieure sur la beauté du corps.",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_q4",
             "type": "mcq",
-            "prompt": "Le premier mouvement du texte, selon le corrigé, porte sur :",
+            "prompt": "Le texte d’Epictète sur la tenue du philosophe s’articule en deux mouvements. Le premier porte sur :",
             "options": [
               "La nécessité de la décence chez le philosophe et son disciple",
               "La primauté de la beauté intérieure",
@@ -729,11 +729,11 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           "stepTitle": "Vérifier les éléments présents",
           "stepTheme": "Vérifier les éléments présents",
           "stepBadge": "Vérifier les éléments présents",
-          "paragraphText": "Méthode de vérification : relire son introduction et contrôler la présence des éléments constitutifs.\nThème annoncé, problème posé, thèse exposée, structure éventuellement annoncée : le corrigé les contient tous.",
+          "paragraphText": "Méthode de vérification : relire son introduction et contrôler la présence des éléments constitutifs.\nThème annoncé, problème posé, thèse exposée, structure éventuellement annoncée : une introduction complète les contient tous.",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_q6",
             "type": "mcq",
-            "prompt": "Une introduction complète, selon le corrigé, contient notamment :",
+            "prompt": "Une introduction complète de commentaire de texte philosophique contient notamment :",
             "options": [
               "Le bilan et l’ouverture du débat",
               "L’intention et l’enjeu développés",
@@ -741,7 +741,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
               "Une confrontation avec d’autres auteurs"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Ce sont les éléments constitutifs vérifiables dans le corrigé."
+            "explanation": "Ce sont les éléments constitutifs de l’introduction."
           }
         }
       ],
@@ -749,7 +749,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_q1",
           "type": "mcq",
-          "prompt": "Le texte du corrigé est extrait de l’œuvre d’Epictète intitulée :",
+          "prompt": "Le texte d’Epictète sur la tenue du philosophe et de son disciple est extrait de l’œuvre intitulée :",
           "options": [
             "Pensées",
             "Maximes et Pensées",
@@ -757,12 +757,12 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
             "Éléments de philosophie"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé cite Maximes et Pensées, édité par A. Silvaire en 1962."
+          "explanation": "Le texte est extrait de Maximes et Pensées, édité par A. Silvaire en 1962."
         },
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_q2",
           "type": "mcq",
-          "prompt": "Le problème posé dans le corrigé est :",
+          "prompt": "Pour un texte d’Epictète qui parle de la tenue du philosophe et de son disciple, le problème posé dans l’introduction est :",
           "options": [
             "La philosophie est-elle un système ?",
             "Comment définir la beauté intérieure ?",
@@ -775,7 +775,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_q3",
           "type": "mcq",
-          "prompt": "Selon le corrigé, l’auteur répond que le philosophe et son disciple doivent :",
+          "prompt": "À la question « le philosophe et son disciple doivent-ils négliger leur tenue ? », Epictète répond qu’ils doivent :",
           "options": [
             "Négliger leur tenue",
             "Se consacrer uniquement à la beauté du corps",
@@ -783,12 +783,12 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
             "Prendre soin de leur corps et de leur âme"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est la thèse exposée dans l’introduction corrigée."
+          "explanation": "C’est la thèse d’Epictète : prendre soin à la fois du corps et de l’âme."
         },
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_q4",
           "type": "mcq",
-          "prompt": "Le premier mouvement du texte, selon le corrigé, porte sur :",
+          "prompt": "Le texte d’Epictète sur la tenue du philosophe s’articule en deux mouvements. Le premier porte sur :",
           "options": [
             "La nécessité de la décence chez le philosophe et son disciple",
             "La primauté de la beauté intérieure",
@@ -814,7 +814,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_q6",
           "type": "mcq",
-          "prompt": "Une introduction complète, selon le corrigé, contient notamment :",
+          "prompt": "Une introduction complète de commentaire de texte philosophique contient notamment :",
           "options": [
             "Le bilan et l’ouverture du débat",
             "L’intention et l’enjeu développés",
@@ -822,7 +822,7 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
             "Une confrontation avec d’autres auteurs"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Ce sont les éléments constitutifs vérifiables dans le corrigé."
+          "explanation": "Ce sont les éléments constitutifs de l’introduction."
         }
       ]
     }

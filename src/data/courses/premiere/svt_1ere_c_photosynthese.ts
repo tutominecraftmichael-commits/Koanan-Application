@@ -113,7 +113,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
               "Héliophile, plante de lumière"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé qualifie la tomate de plante de lumière ou héliophile."
+            "explanation": "La tomate a besoin d’un fort éclairement : c’est une plante de lumière, ou héliophile."
           }
         },
         {
@@ -134,7 +134,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
               "Reste constante comme la tomate"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé explique cette légère baisse par la détérioration des structures chez les sciaphiles."
+            "explanation": "Chez les plantes sciaphiles comme la fougère, un éclairement trop fort détériore les structures photosynthétiques : l’intensité baisse légèrement."
           }
         },
         {
@@ -143,7 +143,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "stepTitle": "Vrai ou faux sur les facteurs",
           "stepTheme": "Vrai ou faux sur les facteurs",
           "stepBadge": "Vrai ou faux sur les facteurs",
-          "paragraphText": "Exemple d’affirmations corrigées : la photosynthèse ne se déroule pas à l’obscurité, et la nature de la lumière influence l’intensité photosynthétique.\nL’intensité est très faible, voire nulle, à basse température.",
+          "paragraphText": "Exemple d’affirmations à juger : la photosynthèse ne se déroule pas à l’obscurité, et la nature de la lumière influence l’intensité photosynthétique.\nL’intensité est très faible, voire nulle, à basse température.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p01_q6",
             "type": "mcq",
@@ -155,7 +155,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
               "Vraie seulement chez la fougère"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le corrigé de l’activité sur les facteurs donne faux à cette affirmation."
+            "explanation": "Sans lumière, la chlorophylle n’est pas excitée : l’affirmation est fausse."
           }
         }
       ],
@@ -210,7 +210,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "Héliophile, plante de lumière"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé qualifie la tomate de plante de lumière ou héliophile."
+          "explanation": "La tomate a besoin d’un fort éclairement : c’est une plante de lumière, ou héliophile."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p01_q5",
@@ -223,7 +223,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "Reste constante comme la tomate"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé explique cette légère baisse par la détérioration des structures chez les sciaphiles."
+          "explanation": "Chez les plantes sciaphiles comme la fougère, un éclairement trop fort détériore les structures photosynthétiques : l’intensité baisse légèrement."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p01_q6",
@@ -236,7 +236,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "Vraie seulement chez la fougère"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le corrigé de l’activité sur les facteurs donne faux à cette affirmation."
+          "explanation": "Sans lumière, la chlorophylle n’est pas excitée : l’affirmation est fausse."
         }
       ]
     },
@@ -256,7 +256,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "Elle illustre l’influence du dioxyde de carbone sur la production de matière organique.",
           "Elle se conclut par l’équation bilan de la réaction qui s’est produite, la photosynthèse."
         ],
-        "conclusion": "C’est la situation d’évaluation 1 du résumé."
+        "conclusion": "L’expérience montre l’influence de la teneur en dioxyde de carbone sur la production de matière organique : la biomasse augmente avec la concentration jusqu’à un palier."
       },
       "structuredSteps": [
         {
@@ -265,7 +265,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "stepTitle": "Un facteur limitant",
           "stepTheme": "Un facteur limitant",
           "stepBadge": "Un facteur limitant",
-          "paragraphText": "• Facteur limitant : facteur dont la faible valeur limite l’activité photosynthétique alors que les autres sont présents.\nLe résumé applique cette idée à la teneur en dioxyde de carbone de l’air.",
+          "paragraphText": "• Facteur limitant : facteur dont la faible valeur limite l’activité photosynthétique alors que les autres sont présents.\nC’est le cas de la teneur en dioxyde de carbone de l’air.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p02_q1",
             "type": "mcq",
@@ -277,7 +277,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
               "Un facteur limitant pour l’activité photosynthétique"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le texte sur la courbe du dioxyde de carbone conclut en ce sens, et le corrigé juge fausse l’affirmation d’absence d’effet."
+            "explanation": "Quand le dioxyde de carbone manque, il limite la photosynthèse même si la lumière et la température conviennent."
           }
         },
         {
@@ -340,7 +340,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
               "Transformées en amidon"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé attribue l’annulation vers 45 degrés à la dénaturation des enzymes par la chaleur."
+            "explanation": "Vers 45 degrés, les enzymes sont dénaturées par la chaleur : l’intensité s’annule."
           }
         },
         {
@@ -349,7 +349,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "stepTitle": "Le dioxyde de carbone a bien un effet",
           "stepTheme": "Le dioxyde de carbone a bien un effet",
           "stepBadge": "Le dioxyde de carbone a bien un effet",
-          "paragraphText": "Piège corrigé dans l’activité : affirmer que la teneur du milieu en dioxyde de carbone n’a aucun effet sur l’intensité photosynthétique est faux.\nLa courbe montre au contraire une croissance puis une saturation.",
+          "paragraphText": "Piège : affirmer que la teneur du milieu en dioxyde de carbone n’a aucun effet sur l’intensité photosynthétique est faux.\nLa courbe montre au contraire une croissance puis une saturation.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p02_q5",
             "type": "mcq",
@@ -361,7 +361,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
               "Vraie"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé des affirmations sur les facteurs donne faux."
+            "explanation": "L’intensité croît avec la teneur en dioxyde de carbone puis se stabilise : l’affirmation est fausse."
           }
         },
         {
@@ -370,11 +370,11 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "stepTitle": "Les trois facteurs de la conclusion",
           "stepTheme": "Les trois facteurs de la conclusion",
           "stepBadge": "Les trois facteurs de la conclusion",
-          "paragraphText": "Exemple de conclusion à retenir : la plante verte produit la matière organique sous l’influence de la lumière, de la teneur en dioxyde de carbone et de la température.\nCe sont les trois facteurs étudiés dans la partie I.",
+          "paragraphText": "Exemple de conclusion à retenir : la plante verte produit la matière organique sous l’influence de la lumière, de la teneur en dioxyde de carbone et de la température.\nCe sont les trois facteurs de la photosynthèse.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p02_q6",
             "type": "mcq",
-            "prompt": "Les facteurs étudiés dans la partie I sont :",
+            "prompt": "La plante verte produit la matière organique sous l’influence des facteurs :",
             "options": [
               "La lumière et la nuit",
               "Uniquement la lumière",
@@ -382,7 +382,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
               "La lumière, la teneur en dioxyde de carbone et la température"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est la conclusion exacte de la partie I du résumé."
+            "explanation": "Lumière, teneur en dioxyde de carbone et température : les trois facteurs de la photosynthèse."
           }
         }
       ],
@@ -398,7 +398,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "Un facteur limitant pour l’activité photosynthétique"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le texte sur la courbe du dioxyde de carbone conclut en ce sens, et le corrigé juge fausse l’affirmation d’absence d’effet."
+          "explanation": "Quand le dioxyde de carbone manque, il limite la photosynthèse même si la lumière et la température conviennent."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p02_q2",
@@ -437,7 +437,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "Transformées en amidon"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé attribue l’annulation vers 45 degrés à la dénaturation des enzymes par la chaleur."
+          "explanation": "Vers 45 degrés, les enzymes sont dénaturées par la chaleur : l’intensité s’annule."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p02_q5",
@@ -450,12 +450,12 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "Vraie"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé des affirmations sur les facteurs donne faux."
+          "explanation": "L’intensité croît avec la teneur en dioxyde de carbone puis se stabilise : l’affirmation est fausse."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p02_q6",
           "type": "mcq",
-          "prompt": "Les facteurs étudiés dans la partie I sont :",
+          "prompt": "La plante verte produit la matière organique sous l’influence des facteurs :",
           "options": [
             "La lumière et la nuit",
             "Uniquement la lumière",
@@ -463,7 +463,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "La lumière, la teneur en dioxyde de carbone et la température"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est la conclusion exacte de la partie I du résumé."
+          "explanation": "Lumière, teneur en dioxyde de carbone et température : les trois facteurs de la photosynthèse."
         }
       ]
     },
@@ -483,7 +483,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "La feuille verte a donc produit de l’amidon après avoir capté la lumière.",
           "Le phénomène de production de matière organique est la photosynthèse."
         ],
-        "conclusion": "C’est le corrigé de la situation d’évaluation du résumé."
+        "conclusion": "La coloration bleu violacé révèle l’amidon : la feuille éclairée a produit de la matière organique par photosynthèse."
       },
       "structuredSteps": [
         {
@@ -525,7 +525,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
               "De dioxyde de carbone"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le corrigé des situations relie la coloration bleu violacé à la production d’amidon."
+            "explanation": "L’eau iodée colore l’amidon en bleu violacé : la partie verte a produit de l’amidon."
           }
         },
         {
@@ -534,7 +534,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "stepTitle": "Les pigments de la chlorophylle brute",
           "stepTheme": "Les pigments de la chlorophylle brute",
           "stepBadge": "Les pigments de la chlorophylle brute",
-          "paragraphText": "La chromatographie sépare les pigments de la chlorophylle brute : chlorophylles a et b vertes, xanthophylles jaunes et carotène jaune orangé.\nLa mélanine et l’anthocyane ne font pas partie de cette liste corrigée.",
+          "paragraphText": "La chromatographie sépare les pigments de la chlorophylle brute : chlorophylles a et b vertes, xanthophylles jaunes et carotène jaune orangé.\nLa mélanine et l’anthocyane ne font pas partie des pigments de la chlorophylle brute.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p03_q3",
             "type": "mcq",
@@ -546,7 +546,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
               "Les chlorophylles a et b, les xanthophylles et le carotène"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le corrigé de l’activité relève les chiffres correspondant à ces quatre pigments."
+            "explanation": "Quatre pigments : chlorophylles a et b, xanthophylles et carotène."
           }
         },
         {
@@ -555,7 +555,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "stepTitle": "Les thylakoïdes ne sont pas des pigments",
           "stepTheme": "Les thylakoïdes ne sont pas des pigments",
           "stepBadge": "Les thylakoïdes ne sont pas des pigments",
-          "paragraphText": "Piège corrigé : affirmer que les thylakoïdes sont des pigments chlorophylliens est faux.\nLes thylakoïdes sont les membranes du chloroplaste où se trouve la chlorophylle, et on ne distingue pas cinq pigments dans la liste du cours.",
+          "paragraphText": "Piège : affirmer que les thylakoïdes sont des pigments chlorophylliens est faux.\nLes thylakoïdes sont les membranes du chloroplaste où se trouve la chlorophylle, et la chlorophylle brute compte quatre pigments, pas cinq.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p03_q4",
             "type": "mcq",
@@ -567,7 +567,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
               "Vraie chez la fougère"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé de l’activité 2 sur la chlorophylle donne faux."
+            "explanation": "Les thylakoïdes sont des membranes du chloroplaste, pas des pigments : l’affirmation est fausse."
           }
         },
         {
@@ -638,7 +638,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "De dioxyde de carbone"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le corrigé des situations relie la coloration bleu violacé à la production d’amidon."
+          "explanation": "L’eau iodée colore l’amidon en bleu violacé : la partie verte a produit de l’amidon."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p03_q3",
@@ -651,7 +651,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "Les chlorophylles a et b, les xanthophylles et le carotène"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le corrigé de l’activité relève les chiffres correspondant à ces quatre pigments."
+          "explanation": "Quatre pigments : chlorophylles a et b, xanthophylles et carotène."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p03_q4",
@@ -664,7 +664,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "Vraie chez la fougère"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé de l’activité 2 sur la chlorophylle donne faux."
+          "explanation": "Les thylakoïdes sont des membranes du chloroplaste, pas des pigments : l’affirmation est fausse."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p03_q5",
@@ -705,7 +705,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
         {
           "name": "Photolyse de l’eau",
           "formula": "H_2O \\rightarrow 2H^+ + \\frac{1}{2}O_2 + 2e^-",
-          "note": "Équation donnée dans le résumé pour l’étape 1 de la phase lumineuse."
+          "note": "Étape 1 de la phase lumineuse : la décomposition de l’eau."
         }
       ],
       "workedExample": {
@@ -716,7 +716,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "La chlorophylle excitée devient oxydée après perte d’électrons.",
           "La photolyse de l’eau libère de l’oxygène et fournit les électrons."
         ],
-        "conclusion": "Le corrigé du texte lacunaire donne les six mots dans l’ordre du mécanisme."
+        "conclusion": "Les mots manquants suivent l’ordre du mécanisme : thylakoïdes, chlorophylle excitée puis oxydée, photolyse de l’eau, chlorophylle réduite."
       },
       "structuredSteps": [
         {
@@ -737,7 +737,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
               "La racine"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le texte lacunaire corrigé et l’étape 1 situent la phase dans les membranes des thylakoïdes."
+            "explanation": "La phase lumineuse se déroule dans les membranes des thylakoïdes."
           }
         },
         {
@@ -758,7 +758,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
               "Libération d’oxygène"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé et le texte lacunaire retiennent la libération d’oxygène."
+            "explanation": "La photolyse de l’eau libère de l’oxygène."
           }
         },
         {
@@ -779,7 +779,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
               "La formation du glucose"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé nomme cette étape production d’ATP."
+            "explanation": "L’étape 2 est la production d’ATP à partir de l’ADP, au niveau de la sphère pédonculée."
           }
         },
         {
@@ -821,7 +821,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
               "La réduction du transporteur final"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé nomme l’étape 3 réduction du transporteur final."
+            "explanation": "L’étape 3 est la réduction du transporteur final par les électrons et les protons."
           }
         },
         {
@@ -858,7 +858,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "La racine"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le texte lacunaire corrigé et l’étape 1 situent la phase dans les membranes des thylakoïdes."
+          "explanation": "La phase lumineuse se déroule dans les membranes des thylakoïdes."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p04_q2",
@@ -871,7 +871,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "Libération d’oxygène"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé et le texte lacunaire retiennent la libération d’oxygène."
+          "explanation": "La photolyse de l’eau libère de l’oxygène."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p04_q3",
@@ -884,7 +884,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "La formation du glucose"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé nomme cette étape production d’ATP."
+          "explanation": "L’étape 2 est la production d’ATP à partir de l’ADP, au niveau de la sphère pédonculée."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p04_q4",
@@ -910,7 +910,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "La réduction du transporteur final"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé nomme l’étape 3 réduction du transporteur final."
+          "explanation": "L’étape 3 est la réduction du transporteur final par les électrons et les protons."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p04_q6",
@@ -938,7 +938,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
         {
           "name": "Équation globale de la photosynthèse",
           "formula": "6CO_2 + 6H_2O \\rightarrow C_6H_{12}O_6 + 6O_2",
-          "note": "Équation globale donnée dans le résumé, avec l’énergie lumineuse et la chlorophylle."
+          "note": "Réaction réalisée grâce à l’énergie lumineuse et à la chlorophylle."
         }
       ],
       "workedExample": {
@@ -949,7 +949,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "L’oxygène dégagé sert à la respiration des êtres vivants.",
           "L’absorption du dioxyde de carbone par les plantes vertes purifie l’air."
         ],
-        "conclusion": "Ce sont les trois importances du corrigé de la situation d’évaluation."
+        "conclusion": "La photosynthèse nourrit les êtres vivants (matière organique), fournit l’oxygène de leur respiration et purifie l’air en absorbant le dioxyde de carbone."
       },
       "structuredSteps": [
         {
@@ -970,7 +970,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
               "Uniquement la nuit"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé situe l’arrivée du dioxyde de carbone et ses réactions au niveau du stroma."
+            "explanation": "Le dioxyde de carbone arrive et réagit au niveau du stroma."
           }
         },
         {
@@ -991,7 +991,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
               "L’acide phosphoglycérique"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est la première réaction de la phase sombre décrite dans le résumé."
+            "explanation": "C’est la première réaction de la phase sombre : la fixation du dioxyde de carbone sur le ribulose diphosphate."
           }
         },
         {
@@ -1012,7 +1012,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
               "Du dioxygène"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé nomme l’acide phosphoglycérique comme triose formé."
+            "explanation": "Le triose formé est l’acide phosphoglycérique, en deux molécules."
           }
         },
         {
@@ -1042,7 +1042,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "stepTitle": "La phase sombre n’exige pas l’obscurité totale",
           "stepTheme": "La phase sombre n’exige pas l’obscurité totale",
           "stepBadge": "La phase sombre n’exige pas l’obscurité totale",
-          "paragraphText": "Piège de vocabulaire : sombre signifie indépendante de la lumière, pas obligatoirement nocturne.\nLe résumé dit qu’elle ne nécessite pas de lumière mais la présence de dioxyde de carbone.",
+          "paragraphText": "Piège de vocabulaire : sombre signifie indépendante de la lumière, pas obligatoirement nocturne.\nLa phase sombre ne nécessite pas de lumière mais la présence de dioxyde de carbone.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p05_q5",
             "type": "mcq",
@@ -1054,7 +1054,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
               "L’obscurité totale"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé formule exactement cette condition."
+            "explanation": "La phase sombre ne nécessite pas de lumière, mais du dioxyde de carbone."
           }
         },
         {
@@ -1063,7 +1063,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "stepTitle": "L’équation globale",
           "stepTheme": "L’équation globale",
           "stepBadge": "L’équation globale",
-          "paragraphText": "Exemple d’équation à retenir : six dioxydes de carbone et six eaux donnent un glucose et six dioxygènes, sous énergie lumineuse et chlorophylle.\nC’est l’équation globale de la photosynthèse du résumé.",
+          "paragraphText": "Exemple d’équation à retenir : six dioxydes de carbone et six eaux donnent un glucose et six dioxygènes, sous énergie lumineuse et chlorophylle.\nC’est l’équation globale de la photosynthèse.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p05_q6",
             "type": "mcq",
@@ -1075,7 +1075,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
               "Le ribulose diphosphate"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L’équation globale du résumé produit le glucose comme matière organique."
+            "explanation": "L’équation globale produit un glucose, C₆H₁₂O₆, comme matière organique."
           }
         }
       ],
@@ -1091,7 +1091,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "Uniquement la nuit"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé situe l’arrivée du dioxyde de carbone et ses réactions au niveau du stroma."
+          "explanation": "Le dioxyde de carbone arrive et réagit au niveau du stroma."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p05_q2",
@@ -1104,7 +1104,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "L’acide phosphoglycérique"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est la première réaction de la phase sombre décrite dans le résumé."
+          "explanation": "C’est la première réaction de la phase sombre : la fixation du dioxyde de carbone sur le ribulose diphosphate."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p05_q3",
@@ -1117,7 +1117,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "Du dioxygène"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé nomme l’acide phosphoglycérique comme triose formé."
+          "explanation": "Le triose formé est l’acide phosphoglycérique, en deux molécules."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p05_q4",
@@ -1143,7 +1143,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "L’obscurité totale"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé formule exactement cette condition."
+          "explanation": "La phase sombre ne nécessite pas de lumière, mais du dioxyde de carbone."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p05_q6",
@@ -1156,7 +1156,7 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "Le ribulose diphosphate"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L’équation globale du résumé produit le glucose comme matière organique."
+          "explanation": "L’équation globale produit un glucose, C₆H₁₂O₆, comme matière organique."
         }
       ]
     }
