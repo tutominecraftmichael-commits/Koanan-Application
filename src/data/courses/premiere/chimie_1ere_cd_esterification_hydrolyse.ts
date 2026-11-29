@@ -20,7 +20,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
       "order": 1,
       "title": "La réaction d'estérification",
       "summary": "Définir l'estérification et écrire son équation-bilan, dans le cas général et pour l'éthanoate d'éthyle.",
-      "conceptExplanation": "La réaction d'estérification est la réaction entre un acide carboxylique et un alcool ; elle conduit à la formation d'un ester et d'eau.\nDans le cas général : $\\mathrm{R-COOH + R'-OH \\rightleftharpoons R-COO-R' + H_2O}$.\nExemple du document : l'acide éthanoïque réagit avec l'éthanol pour donner l'éthanoate d'éthyle et de l'eau. Les esters sont les composés, d'origine animale ou végétale, utilisés dans certains parfums et produits cosmétiques.",
+      "conceptExplanation": "La réaction d'estérification est la réaction entre un acide carboxylique et un alcool ; elle conduit à la formation d'un ester et d'eau.\nDans le cas général : $\\mathrm{R-COOH + R'-OH \\rightleftharpoons R-COO-R' + H_2O}$.\nExemple : l'acide éthanoïque réagit avec l'éthanol pour donner l'éthanoate d'éthyle et de l'eau. Les esters, d'origine animale ou végétale, sont utilisés dans certains parfums et produits cosmétiques.",
       "keyRule": "Estérification : acide carboxylique plus alcool donne ester plus eau.",
       "formulas": [
         {
@@ -35,14 +35,14 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Préparer l'éthanoate d'éthyle (exercice 1)",
+        "title": "Préparer l'éthanoate d'éthyle",
         "statement": "On souhaite préparer un ester, l'éthanoate d'éthyle. Nomme les réactifs nécessaires et écris l'équation-bilan de la réaction.",
         "methodSteps": [
           "Le nom de l'ester indique l'acide de départ : éthanoate renvoie à l'acide éthanoïque.",
           "La partie « d'éthyle » renvoie à l'alcool de départ : l'éthanol.",
           "On écrit alors : $\\mathrm{CH_3COOH + C_2H_5OH \\rightleftharpoons CH_3COOC_2H_5 + H_2O}$."
         ],
-        "conclusion": "Les réactifs sont l'acide éthanoïque et l'éthanol, comme dans la solution de l'exercice 1."
+        "conclusion": "« Éthanoate » vient de l'acide éthanoïque et « d'éthyle » de l'éthanol : les réactifs sont l'acide éthanoïque et l'éthanol, et CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O."
       },
       "structuredSteps": [
         {
@@ -114,7 +114,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "stepTitle": "L'exemple de l'éthanoate d'éthyle",
           "stepTheme": "L'exemple de l'éthanoate d'éthyle",
           "stepBadge": "L'exemple de l'éthanoate d'éthyle",
-          "paragraphText": "Exemple du document : l'acide éthanoïque réagit avec l'éthanol.\nOn obtient l'éthanoate d'éthyle $\\mathrm{CH_3COOC_2H_5}$ et de l'eau.",
+          "paragraphText": "Exemple : l'acide éthanoïque réagit avec l'éthanol.\nOn obtient l'éthanoate d'éthyle $\\mathrm{CH_3COOC_2H_5}$ et de l'eau.",
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p01_q4",
             "type": "mcq",
@@ -126,7 +126,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
               "L'éthanoate d'éthyle"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est l'exemple du document et l'activité d'application 1 : l'acide éthanoïque et l'éthanol donnent l'éthanoate d'éthyle et de l'eau."
+            "explanation": "L'acide éthanoïque donne la partie « éthanoate » et l'éthanol la partie « éthyle » : on obtient l'éthanoate d'éthyle et de l'eau."
           }
         },
         {
@@ -223,7 +223,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
             "L'éthanoate d'éthyle"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est l'exemple du document et l'activité d'application 1 : l'acide éthanoïque et l'éthanol donnent l'éthanoate d'éthyle et de l'eau."
+          "explanation": "L'acide éthanoïque donne la partie « éthanoate » et l'éthanol la partie « éthyle » : on obtient l'éthanoate d'éthyle et de l'eau."
         },
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p01_q5",
@@ -258,7 +258,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
       "order": 2,
       "title": "Caractéristiques de l'estérification",
       "summary": "Montrer, à partir du suivi de la quantité d'ester formé, que l'estérification est lente, limitée et athermique.",
-      "conceptExplanation": "On mélange de façon équimolaire l'acide éthanoïque (1 mol) et l'éthanol (1 mol), en présence d'acide sulfurique concentré, et on chauffe à 100 degrés. Par dosage acido-basique, on suit la quantité d'ester formé au cours du temps.\nLa quantité d'ester augmente lentement, puis reste constante à $0{,}67$ mol à partir d'environ 30 heures, alors qu'il reste $0{,}33$ mol d'acide et d'alcool.\nConclusion du document : la réaction d'estérification est une réaction lente, limitée et athermique, car elle ne consomme ni ne produit de la chaleur.",
+      "conceptExplanation": "On mélange de façon équimolaire l'acide éthanoïque (1 mol) et l'éthanol (1 mol), en présence d'acide sulfurique concentré, et on chauffe à 100 degrés. Par dosage acido-basique, on suit la quantité d'ester formé au cours du temps.\nLa quantité d'ester augmente lentement, puis reste constante à $0{,}67$ mol à partir d'environ 30 heures, alors qu'il reste $0{,}33$ mol d'acide et d'alcool.\nConclusion : la réaction d'estérification est une réaction lente, limitée et athermique, car elle ne consomme ni ne produit de la chaleur.",
       "keyRule": "Estérification : lente, limitée (arrêt à 0,67 mol d'ester pour un mélange équimolaire d'1 mol) et athermique.",
       "formulas": [
         {
@@ -269,13 +269,13 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
       ],
       "workedExample": {
         "title": "Lire le tableau de suivi de l'estérification",
-        "statement": "Dans le tableau du document, donne les quantités d'acide restant, d'alcool restant, d'ester formé et d'eau formée au bout de 10 heures, puis au bout de 70 heures.",
+        "statement": "On chauffe un mélange de 1 mol d'acide éthanoïque et 1 mol d'éthanol ; la quantité d'ester formé augmente pendant environ 30 heures, puis reste égale à 0,67 mol. Donne les quantités d'acide restant, d'alcool restant, d'ester formé et d'eau formée au bout de 70 heures.",
         "methodSteps": [
           "À 10 heures, la ligne du tableau donne : acide restant $0{,}5$ mol, alcool restant $0{,}5$ mol, ester formé $0{,}5$ mol et eau formée $0{,}5$ mol.",
           "À 70 heures, on lit : acide restant $0{,}33$ mol, alcool restant $0{,}33$ mol, ester formé $0{,}67$ mol et eau formée $0{,}67$ mol.",
           "Entre 30 heures et 80 heures, ces quantités ne changent plus : la réaction s'est arrêtée avant d'être totale."
         ],
-        "conclusion": "La réaction est lente, car elle dure des dizaines d'heures, et limitée, car elle s'arrête à $0{,}67$ mol d'ester formé."
+        "conclusion": "Au bout de 70 h : 0,67 mol d'ester et 0,67 mol d'eau formés, 0,33 mol d'acide et 0,33 mol d'alcool restants. La réaction est lente, car elle dure des dizaines d'heures, et limitée, car elle s'arrête à 0,67 mol d'ester."
       },
       "structuredSteps": [
         {
@@ -284,7 +284,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "stepTitle": "Une réaction athermique",
           "stepTheme": "Une réaction athermique",
           "stepBadge": "Une réaction athermique",
-          "paragraphText": "• Réaction athermique : réaction qui ne consomme ni ne produit de la chaleur.\nC'est la remarque du document au sujet de l'estérification.",
+          "paragraphText": "• Réaction athermique : réaction qui ne consomme ni ne produit de la chaleur.\nC'est le cas de l'estérification.",
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p02_q1",
             "type": "mcq",
@@ -296,7 +296,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
               "Se fait uniquement à froid"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la remarque du document : cette réaction ne consomme ni ne produit de la chaleur, elle est dite athermique (réponse de l'exercice 2)."
+            "explanation": "L'estérification ne consomme ni ne produit de chaleur : elle est dite athermique."
           }
         },
         {
@@ -309,7 +309,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p02_q2",
             "type": "mcq",
-            "prompt": "D'après l'exercice 2 du document, la réaction d'estérification est :",
+            "prompt": "Un mélange d'acide et d'alcool, chauffé, n'atteint sa limite qu'après environ 30 heures et s'arrête à 0,67 mol d'ester pour 1 mol de chaque réactif. La réaction d'estérification est donc :",
             "options": [
               "Rapide et totale",
               "Lente et limitée",
@@ -317,7 +317,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
               "Lente et totale"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La solution de l'exercice 2 retient deux qualificatifs : l'estérification est lente et limitée."
+            "explanation": "Elle met des dizaines d'heures à atteindre sa limite (lente) et s'arrête avant d'avoir consommé tous les réactifs (limitée)."
           }
         },
         {
@@ -347,11 +347,11 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "stepTitle": "Suivre la réaction par dosage",
           "stepTheme": "Suivre la réaction par dosage",
           "stepBadge": "Suivre la réaction par dosage",
-          "paragraphText": "Méthode du document : à différentes dates, on détermine les quantités de matière par dosage acido-basique.\nOn trace ensuite la courbe de la quantité d'ester formé en fonction du temps et on y lit le palier correspondant à l'état final.",
+          "paragraphText": "Méthode : à différentes dates, on détermine les quantités de matière par dosage acido-basique (de l'acide restant).\nOn trace ensuite la courbe de la quantité d'ester formé en fonction du temps et on y lit le palier correspondant à l'état final.",
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p02_q4",
             "type": "mcq",
-            "prompt": "Dans l'expérience du document, les quantités de matière au cours du temps sont déterminées par :",
+            "prompt": "Pour suivre une estérification au cours du temps, les quantités de matière sont déterminées par :",
             "options": [
               "Une pesée de l'ester",
               "Un dosage acido-basique",
@@ -359,7 +359,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
               "Un alcootest"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document précise que, par dosage acido-basique, on détermine à différentes dates les quantités de matière d'ester formé."
+            "explanation": "On dose l'acide restant par une base (dosage acido-basique), et on en déduit la quantité d'ester formé à chaque date."
           }
         },
         {
@@ -401,7 +401,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
               "0 degré"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le document indique que le mélange est chauffé à 100 degrés, en présence d'acide sulfurique concentré."
+            "explanation": "Le mélange est chauffé à 100 degrés, en présence d'acide sulfurique concentré, et la réaction reste lente."
           }
         }
       ],
@@ -417,12 +417,12 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
             "Se fait uniquement à froid"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la remarque du document : cette réaction ne consomme ni ne produit de la chaleur, elle est dite athermique (réponse de l'exercice 2)."
+          "explanation": "L'estérification ne consomme ni ne produit de chaleur : elle est dite athermique."
         },
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p02_q2",
           "type": "mcq",
-          "prompt": "D'après l'exercice 2 du document, la réaction d'estérification est :",
+          "prompt": "Un mélange d'acide et d'alcool, chauffé, n'atteint sa limite qu'après environ 30 heures et s'arrête à 0,67 mol d'ester pour 1 mol de chaque réactif. La réaction d'estérification est donc :",
           "options": [
             "Rapide et totale",
             "Lente et limitée",
@@ -430,7 +430,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
             "Lente et totale"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La solution de l'exercice 2 retient deux qualificatifs : l'estérification est lente et limitée."
+          "explanation": "Elle met des dizaines d'heures à atteindre sa limite (lente) et s'arrête avant d'avoir consommé tous les réactifs (limitée)."
         },
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p02_q3",
@@ -448,7 +448,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p02_q4",
           "type": "mcq",
-          "prompt": "Dans l'expérience du document, les quantités de matière au cours du temps sont déterminées par :",
+          "prompt": "Pour suivre une estérification au cours du temps, les quantités de matière sont déterminées par :",
           "options": [
             "Une pesée de l'ester",
             "Un dosage acido-basique",
@@ -456,7 +456,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
             "Un alcootest"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document précise que, par dosage acido-basique, on détermine à différentes dates les quantités de matière d'ester formé."
+          "explanation": "On dose l'acide restant par une base (dosage acido-basique), et on en déduit la quantité d'ester formé à chaque date."
         },
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p02_q5",
@@ -482,7 +482,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
             "0 degré"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le document indique que le mélange est chauffé à 100 degrés, en présence d'acide sulfurique concentré."
+          "explanation": "Le mélange est chauffé à 100 degrés, en présence d'acide sulfurique concentré, et la réaction reste lente."
         }
       ]
     },
@@ -491,7 +491,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
       "order": 3,
       "title": "La réaction d'hydrolyse d'un ester",
       "summary": "Définir l'hydrolyse d'un ester, écrire son équation et donner ses caractéristiques.",
-      "conceptExplanation": "La réaction d'hydrolyse d'un ester est la réaction de l'eau sur un ester ; on obtient un alcool et un acide carboxylique.\nDans le cas général : $\\mathrm{R-COO-R' + H_2O \\rightleftharpoons R-COOH + R'-OH}$. C'est la réaction inverse de l'estérification.\nPour un mélange équimolaire d'éthanoate d'éthyle et d'eau, le suivi montre que la quantité d'ester restante se stabilise à $0{,}67$ mol, avec $0{,}33$ mol d'acide et d'alcool formés. Conclusion du document : l'hydrolyse d'un ester est une réaction lente, réversible, limitée et athermique.",
+      "conceptExplanation": "La réaction d'hydrolyse d'un ester est la réaction de l'eau sur un ester ; on obtient un alcool et un acide carboxylique.\nDans le cas général : $\\mathrm{R-COO-R' + H_2O \\rightleftharpoons R-COOH + R'-OH}$. C'est la réaction inverse de l'estérification.\nPour un mélange équimolaire d'éthanoate d'éthyle et d'eau, le suivi montre que la quantité d'ester restante se stabilise à $0{,}67$ mol, avec $0{,}33$ mol d'acide et d'alcool formés. Conclusion : l'hydrolyse d'un ester est une réaction lente, réversible, limitée et athermique.",
       "keyRule": "Hydrolyse : ester plus eau donne acide carboxylique plus alcool ; réaction lente, réversible, limitée et athermique.",
       "formulas": [
         {
@@ -506,14 +506,14 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Hydrolyse du propanoate d'isopropyle (activité d'application 1)",
+        "title": "Hydrolyse du propanoate d'isopropyle",
         "statement": "Écris l'équation-bilan de la réaction entre le propanoate d'isopropyle et l'eau, et précise le nom de cette réaction.",
         "methodSteps": [
           "On reconnaît un ester qui réagit avec l'eau : c'est une hydrolyse d'ester.",
           "L'hydrolyse redonne l'acide dont vient le nom « propanoate » : l'acide propanoïque.",
           "Elle redonne aussi l'alcool correspondant à « isopropyle » : le propan-2-ol."
         ],
-        "conclusion": "La réaction est l'hydrolyse de l'ester, qui redonne l'acide propanoïque et le propan-2-ol, comme dans la solution de l'activité d'application 1."
+        "conclusion": "CH₃CH₂COOCH(CH₃)₂ + H₂O ⇌ CH₃CH₂COOH + (CH₃)₂CHOH. C'est l'hydrolyse de l'ester : elle redonne l'acide propanoïque et le propan-2-ol."
       },
       "structuredSteps": [
         {
@@ -555,7 +555,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
               "L'acide éthanoïque et le méthanol"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'exemple du document : l'éthanoate d'éthyle plus l'eau redonnent l'acide éthanoïque et l'éthanol."
+            "explanation": "L'hydrolyse redonne les deux composés de départ : l'éthanoate d'éthyle et l'eau donnent l'acide éthanoïque et l'éthanol."
           }
         },
         {
@@ -564,11 +564,11 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "stepTitle": "Les caractéristiques de l'hydrolyse",
           "stepTheme": "Les caractéristiques de l'hydrolyse",
           "stepBadge": "Les caractéristiques de l'hydrolyse",
-          "paragraphText": "Conclusion du document : la réaction d'hydrolyse d'un ester est lente, réversible, limitée et athermique.\nElle partage donc les caractéristiques de l'estérification, avec en plus le caractère réversible mis en avant.",
+          "paragraphText": "Conclusion : la réaction d'hydrolyse d'un ester est lente, réversible, limitée et athermique.\nElle partage donc les caractéristiques de l'estérification, avec en plus le caractère réversible mis en avant.",
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p03_q3",
             "type": "mcq",
-            "prompt": "D'après la conclusion du document, l'hydrolyse d'un ester est une réaction :",
+            "prompt": "L'hydrolyse d'un ester est une réaction :",
             "options": [
               "Rapide, totale et exothermique",
               "Lente, réversible, limitée et athermique",
@@ -576,7 +576,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
               "Lente, totale et endothermique"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document conclut mot pour mot que l'hydrolyse d'un ester est une réaction lente, réversible, limitée et athermique."
+            "explanation": "Comme l'estérification, l'hydrolyse est lente, limitée et athermique ; elle est réversible, car elle est l'inverse de l'estérification."
           }
         },
         {
@@ -606,11 +606,11 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "stepTitle": "Le même état final dans les deux sens",
           "stepTheme": "Le même état final dans les deux sens",
           "stepBadge": "Le même état final dans les deux sens",
-          "paragraphText": "Piège : croire que l'hydrolyse va plus loin que l'estérification.\nLe document souligne qu'en juxtaposant les deux courbes, on constate qu'elles ont la même limite : c'est dans ces conditions que l'on aboutit à un équilibre chimique.",
+          "paragraphText": "Piège : croire que l'hydrolyse va plus loin que l'estérification.\nEn juxtaposant les deux courbes, on constate qu'elles ont la même limite : on aboutit dans les deux cas au même état final, un équilibre chimique.",
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p03_q5",
             "type": "mcq",
-            "prompt": "En juxtaposant les courbes d'estérification et d'hydrolyse, le document constate que :",
+            "prompt": "On juxtapose la courbe d'estérification (1 mol d'acide + 1 mol d'alcool) et la courbe d'hydrolyse (1 mol d'ester + 1 mol d'eau). On constate que :",
             "options": [
               "L'hydrolyse est totale, pas l'estérification",
               "Elles ont la même limite",
@@ -627,7 +627,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "stepTitle": "Retrouver l'acide et l'alcool d'un ester",
           "stepTheme": "Retrouver l'acide et l'alcool d'un ester",
           "stepBadge": "Retrouver l'acide et l'alcool d'un ester",
-          "paragraphText": "Exemple de l'exercice 3 : l'ester de formule brute $\\mathrm{C_4H_8O_2}$ appelé éthanoate d'éthyle provient de l'acide éthanoïque et de l'éthanol.\nSon hydrolyse redonne donc ces deux composés.",
+          "paragraphText": "Exemple : l'ester de formule brute $\\mathrm{C_4H_8O_2}$ appelé éthanoate d'éthyle provient de l'acide éthanoïque et de l'éthanol.\nSon hydrolyse redonne donc ces deux composés.",
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p03_q6",
             "type": "mcq",
@@ -639,7 +639,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
               "De l'acide éthanoïque et du méthanol"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Parmi les cas de l'exercice 3, l'éthanoate d'éthyle correspond au couple acide éthanoïque et éthanol."
+            "explanation": "Le nom « éthanoate d'éthyle » désigne l'ester de l'acide éthanoïque (2 C) et de l'éthanol (2 C), soit 4 C au total."
           }
         }
       ],
@@ -668,12 +668,12 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
             "L'acide éthanoïque et le méthanol"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'exemple du document : l'éthanoate d'éthyle plus l'eau redonnent l'acide éthanoïque et l'éthanol."
+          "explanation": "L'hydrolyse redonne les deux composés de départ : l'éthanoate d'éthyle et l'eau donnent l'acide éthanoïque et l'éthanol."
         },
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p03_q3",
           "type": "mcq",
-          "prompt": "D'après la conclusion du document, l'hydrolyse d'un ester est une réaction :",
+          "prompt": "L'hydrolyse d'un ester est une réaction :",
           "options": [
             "Rapide, totale et exothermique",
             "Lente, réversible, limitée et athermique",
@@ -681,7 +681,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
             "Lente, totale et endothermique"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document conclut mot pour mot que l'hydrolyse d'un ester est une réaction lente, réversible, limitée et athermique."
+          "explanation": "Comme l'estérification, l'hydrolyse est lente, limitée et athermique ; elle est réversible, car elle est l'inverse de l'estérification."
         },
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p03_q4",
@@ -699,7 +699,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p03_q5",
           "type": "mcq",
-          "prompt": "En juxtaposant les courbes d'estérification et d'hydrolyse, le document constate que :",
+          "prompt": "On juxtapose la courbe d'estérification (1 mol d'acide + 1 mol d'alcool) et la courbe d'hydrolyse (1 mol d'ester + 1 mol d'eau). On constate que :",
           "options": [
             "L'hydrolyse est totale, pas l'estérification",
             "Elles ont la même limite",
@@ -720,7 +720,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
             "De l'acide éthanoïque et du méthanol"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Parmi les cas de l'exercice 3, l'éthanoate d'éthyle correspond au couple acide éthanoïque et éthanol."
+          "explanation": "Le nom « éthanoate d'éthyle » désigne l'ester de l'acide éthanoïque (2 C) et de l'éthanol (2 C), soit 4 C au total."
         }
       ]
     },
@@ -767,7 +767,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
               "Produisent de la chaleur"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le document explique que les deux réactions se déroulent simultanément : les produits de l'une sont les réactifs de l'autre."
+            "explanation": "Les deux réactions se déroulent en même temps : les produits de l'une sont les réactifs de l'autre."
           }
         },
         {
@@ -788,7 +788,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
               "La réaction devient rapide"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition du document : à l'équilibre chimique, les quantités de matière restent constantes dans le milieu réactionnel."
+            "explanation": "À l'équilibre chimique, les quantités de matière des réactifs et des produits restent constantes."
           }
         },
         {
@@ -797,7 +797,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "stepTitle": "La double flèche dans l'équation",
           "stepTheme": "La double flèche dans l'équation",
           "stepBadge": "La double flèche dans l'équation",
-          "paragraphText": "L'équilibre chimique se traduit par la double flèche en sens inverse dans l'équation-bilan.\nLe document place au-dessus de la flèche le mot « Estérification » et au-dessous le mot « Hydrolyse ».",
+          "paragraphText": "L'équilibre chimique se traduit par la double flèche en sens inverse dans l'équation-bilan.\nOn peut écrire au-dessus de la flèche le mot « Estérification » et au-dessous le mot « Hydrolyse ».",
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p04_q3",
             "type": "mcq",
@@ -809,7 +809,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
               "Que la réaction dégage de la chaleur"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document précise que l'équilibre chimique se traduit par la double flèche en sens inverse : estérification dans un sens, hydrolyse dans l'autre."
+            "explanation": "La double flèche ⇌ indique deux réactions opposées simultanées : estérification dans un sens, hydrolyse dans l'autre."
           }
         },
         {
@@ -818,7 +818,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "stepTitle": "Reconnaître le sens d'une réaction",
           "stepTheme": "Reconnaître le sens d'une réaction",
           "stepBadge": "Reconnaître le sens d'une réaction",
-          "paragraphText": "Méthode de l'activité d'application 1 : regarder les réactifs de départ.\nAcide plus alcool, c'est une estérification ; ester plus eau, c'est une hydrolyse.",
+          "paragraphText": "Méthode : regarder les réactifs de départ.\nAcide plus alcool, c'est une estérification ; ester plus eau, c'est une hydrolyse.",
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p04_q4",
             "type": "mcq",
@@ -830,7 +830,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
               "Une fermentation"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la solution de l'activité d'application 1 : l'acide éthanoïque et l'éthanol donnent un ester et de l'eau, c'est une estérification."
+            "explanation": "Lue de gauche à droite, l'acide éthanoïque et l'éthanol donnent un ester et de l'eau : c'est une estérification."
           }
         },
         {
@@ -839,7 +839,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "stepTitle": "L'équilibre n'est pas l'arrêt des réactions",
           "stepTheme": "L'équilibre n'est pas l'arrêt des réactions",
           "stepBadge": "L'équilibre n'est pas l'arrêt des réactions",
-          "paragraphText": "Piège : croire qu'à l'équilibre, plus rien ne réagit.\nLe document dit que les deux réactions se déroulent simultanément ; ce sont les quantités de matière qui n'évoluent plus, pas les réactions qui s'arrêtent.",
+          "paragraphText": "Piège : croire qu'à l'équilibre, plus rien ne réagit.\nLes deux réactions se déroulent simultanément ; ce sont les quantités de matière qui n'évoluent plus, pas les réactions qui s'arrêtent.",
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p04_q5",
             "type": "mcq",
@@ -888,7 +888,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
             "Produisent de la chaleur"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le document explique que les deux réactions se déroulent simultanément : les produits de l'une sont les réactifs de l'autre."
+          "explanation": "Les deux réactions se déroulent en même temps : les produits de l'une sont les réactifs de l'autre."
         },
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p04_q2",
@@ -901,7 +901,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
             "La réaction devient rapide"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition du document : à l'équilibre chimique, les quantités de matière restent constantes dans le milieu réactionnel."
+          "explanation": "À l'équilibre chimique, les quantités de matière des réactifs et des produits restent constantes."
         },
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p04_q3",
@@ -914,7 +914,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
             "Que la réaction dégage de la chaleur"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document précise que l'équilibre chimique se traduit par la double flèche en sens inverse : estérification dans un sens, hydrolyse dans l'autre."
+          "explanation": "La double flèche ⇌ indique deux réactions opposées simultanées : estérification dans un sens, hydrolyse dans l'autre."
         },
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p04_q4",
@@ -927,7 +927,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
             "Une fermentation"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la solution de l'activité d'application 1 : l'acide éthanoïque et l'éthanol donnent un ester et de l'eau, c'est une estérification."
+          "explanation": "Lue de gauche à droite, l'acide éthanoïque et l'éthanol donnent un ester et de l'eau : c'est une estérification."
         },
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p04_q5",
@@ -962,7 +962,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
       "order": 5,
       "title": "Rendement de l'estérification et de l'hydrolyse",
       "summary": "Calculer le rendement d'une estérification ou d'une hydrolyse à partir des quantités de matière.",
-      "conceptExplanation": "Pour un mélange équimolaire d'acide et d'alcool, le rendement de l'estérification est le quotient de la quantité de matière d'ester formé par la quantité de matière d'acide initial.\nPour un mélange équimolaire d'ester et d'eau, le rendement de l'hydrolyse est le quotient du nombre de moles d'acide formé par le nombre de moles d'ester initial.\nDans les exemples du document, le rendement de l'estérification vaut 67 pour cent et celui de l'hydrolyse 33 pour cent, pour des mélanges équimolaires.",
+      "conceptExplanation": "Pour un mélange équimolaire d'acide et d'alcool, le rendement de l'estérification est le quotient de la quantité de matière d'ester formé par la quantité de matière d'acide initial.\nPour un mélange équimolaire d'ester et d'eau, le rendement de l'hydrolyse est le quotient du nombre de moles d'acide formé par le nombre de moles d'ester initial.\nPour des mélanges équimolaires, le rendement de l'estérification vaut 67 pour cent et celui de l'hydrolyse 33 pour cent.",
       "keyRule": "Rendement : quantité de produit formé divisée par la quantité de réactif initial de référence (acide pour l'estérification, ester pour l'hydrolyse).",
       "formulas": [
         {
@@ -977,14 +977,14 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Rendement de la réaction acide éthanoïque et propan-1-ol (activité 2)",
+        "title": "Rendement de la réaction acide éthanoïque et propan-1-ol",
         "statement": "On fait réagir l'acide éthanoïque et le propan-1-ol. Un mélange équimolaire d'1 mol de chaque réactif donne $0{,}67$ mol d'ester à l'équilibre chimique. Calcule le rendement de la réaction.",
         "methodSteps": [
           "On identifie la quantité d'ester formé : $n_E = 0{,}67$ mol.",
           "On identifie la quantité d'acide initial : $n_0(A) = 1$ mol.",
           "On applique le quotient : le rendement vaut $0{,}67$, soit 67 pour cent."
         ],
-        "conclusion": "Le rendement est de 67 pour cent, comme dans la solution de l'activité d'application 2."
+        "conclusion": "ρ = n(ester)/n₀(acide) = 0,67/1 = 0,67, soit un rendement de 67 pour cent."
       },
       "structuredSteps": [
         {
@@ -993,7 +993,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "stepTitle": "Définition du rendement",
           "stepTheme": "Définition du rendement",
           "stepBadge": "Définition du rendement",
-          "paragraphText": "• Rendement d'une réaction limitée : quotient de la quantité de produit effectivement formé par la quantité de réactif initial de référence.\nIl s'exprime souvent en pour cent, comme les 67 pour cent de l'activité d'application 2.",
+          "paragraphText": "• Rendement d'une réaction limitée : quotient de la quantité de produit effectivement formé par la quantité de réactif initial de référence.\nIl s'exprime souvent en pour cent, par exemple 67 pour cent pour une estérification équimolaire.",
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p05_q1",
             "type": "mcq",
@@ -1005,7 +1005,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
               "De la quantité d'alcool restant par la quantité d'acide restant"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document définit le rendement de l'estérification comme la quantité de matière d'ester formé divisée par la quantité de matière d'acide initial."
+            "explanation": "Le rendement de l'estérification est la quantité d'ester formé divisée par la quantité d'acide initial."
           }
         },
         {
@@ -1014,7 +1014,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "stepTitle": "Calculer un rendement d'estérification",
           "stepTheme": "Calculer un rendement d'estérification",
           "stepBadge": "Calculer un rendement d'estérification",
-          "paragraphText": "Méthode : relever la quantité d'ester formé à l'équilibre, relever la quantité d'acide initial, puis faire le quotient.\nPour l'activité d'application 2, on obtient $0{,}67$, soit 67 pour cent.",
+          "paragraphText": "Méthode : relever la quantité d'ester formé à l'équilibre, relever la quantité d'acide initial, puis faire le quotient.\nPour 0,67 mol d'ester formé à partir de 1 mol d'acide, on obtient $0{,}67$, soit 67 pour cent.",
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p05_q2",
             "type": "mcq",
@@ -1035,11 +1035,11 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "stepTitle": "Le rendement de l'hydrolyse équimolaire",
           "stepTheme": "Le rendement de l'hydrolyse équimolaire",
           "stepBadge": "Le rendement de l'hydrolyse équimolaire",
-          "paragraphText": "Pour l'hydrolyse, le rendement se calcule avec l'acide formé et l'ester initial.\nDans le tableau du document, 1 mol d'ester donne $0{,}33$ mol d'acide : le rendement de l'hydrolyse équimolaire est donc de 33 pour cent.",
+          "paragraphText": "Pour l'hydrolyse, le rendement se calcule avec l'acide formé et l'ester initial.\nPour un mélange équimolaire, 1 mol d'ester donne $0{,}33$ mol d'acide : le rendement de l'hydrolyse équimolaire est donc de 33 pour cent.",
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p05_q3",
             "type": "mcq",
-            "prompt": "Pour un mélange équimolaire d'ester et d'eau, le rendement de l'hydrolyse du document vaut :",
+            "prompt": "On mélange 1 mol d'ester et 1 mol d'eau ; à l'équilibre, il s'est formé 0,33 mol d'acide. Le rendement de l'hydrolyse vaut :",
             "options": [
               "67 pour cent",
               "33 pour cent",
@@ -1053,14 +1053,14 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "Rendement à partir d'une masse d'ester (exercice 5)",
-          "stepTheme": "Rendement à partir d'une masse d'ester (exercice 5)",
-          "stepBadge": "Rendement à partir d'une masse d'ester (exercice 5)",
-          "paragraphText": "Dans l'exercice 5, on prépare le 2-méthylpropanoate d'éthyle à partir de $0{,}15$ mol d'acide et $0{,}15$ mol d'alcool.\nLa masse d'ester formée est de $11{,}6$ g ; avec une masse molaire de $116$ g par mole, cela fait $0{,}10$ mol d'ester.",
+          "stepTitle": "Rendement à partir d'une masse d'ester",
+          "stepTheme": "Rendement à partir d'une masse d'ester",
+          "stepBadge": "Rendement à partir d'une masse d'ester",
+          "paragraphText": "Exemple : on prépare le 2-méthylpropanoate d'éthyle à partir de $0{,}15$ mol d'acide et $0{,}15$ mol d'alcool.\nLa masse d'ester formée est de $11{,}6$ g ; avec une masse molaire de $116$ g par mole, cela fait $0{,}10$ mol d'ester.",
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p05_q4",
             "type": "mcq",
-            "prompt": "D'après l'exercice 5, le rendement de cette estérification, pour $0{,}10$ mol d'ester formé et $0{,}15$ mol d'acide initial, est :",
+            "prompt": "On prépare un ester à partir de 0,15 mol d'acide et 0,15 mol d'alcool ; il se forme 0,10 mol d'ester. Le rendement de cette estérification est :",
             "options": [
               "33 pour cent",
               "50 pour cent",
@@ -1068,7 +1068,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
               "67 pour cent"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le quotient de $0{,}10$ mol par $0{,}15$ mol vaut environ $0{,}67$, soit 67 pour cent, comme dans la solution de l'exercice 5."
+            "explanation": "Le quotient de $0{,}10$ mol par $0{,}15$ mol vaut environ $0{,}67$, soit 67 pour cent."
           }
         },
         {
@@ -1089,7 +1089,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
               "La quantité d'alcool initial"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le document définit le rendement de l'hydrolyse comme le nombre de moles d'acide formé divisé par le nombre de moles d'ester initial."
+            "explanation": "Le rendement de l'hydrolyse est le nombre de moles d'acide formé divisé par le nombre de moles d'ester initial."
           }
         },
         {
@@ -1098,7 +1098,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "stepTitle": "Passer d'une masse à une quantité de matière",
           "stepTheme": "Passer d'une masse à une quantité de matière",
           "stepBadge": "Passer d'une masse à une quantité de matière",
-          "paragraphText": "Méthode de l'exercice 5 : si l'on connaît la masse d'ester formé, on divise par sa masse molaire pour obtenir la quantité de matière.\nIci, $11{,}6$ g divisés par $116$ g par mole donnent $0{,}10$ mol.",
+          "paragraphText": "Méthode : si l'on connaît la masse d'ester formé, on divise par sa masse molaire pour obtenir la quantité de matière.\nPar exemple, $11{,}6$ g divisés par $116$ g par mole donnent $0{,}10$ mol.",
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p05_q6",
             "type": "mcq",
@@ -1110,7 +1110,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
               "$130$ g par mole"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "On calcule $6 \\times 12 + 12 \\times 1 + 2 \\times 16$, soit $116$ g par mole, comme dans la solution de l'exercice 5."
+            "explanation": "On calcule $6 \\times 12 + 12 \\times 1 + 2 \\times 16$, soit $116$ g par mole."
           }
         }
       ],
@@ -1126,7 +1126,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
             "De la quantité d'alcool restant par la quantité d'acide restant"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document définit le rendement de l'estérification comme la quantité de matière d'ester formé divisée par la quantité de matière d'acide initial."
+          "explanation": "Le rendement de l'estérification est la quantité d'ester formé divisée par la quantité d'acide initial."
         },
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p05_q2",
@@ -1144,7 +1144,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p05_q3",
           "type": "mcq",
-          "prompt": "Pour un mélange équimolaire d'ester et d'eau, le rendement de l'hydrolyse du document vaut :",
+          "prompt": "On mélange 1 mol d'ester et 1 mol d'eau ; à l'équilibre, il s'est formé 0,33 mol d'acide. Le rendement de l'hydrolyse vaut :",
           "options": [
             "67 pour cent",
             "33 pour cent",
@@ -1157,7 +1157,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p05_q4",
           "type": "mcq",
-          "prompt": "D'après l'exercice 5, le rendement de cette estérification, pour $0{,}10$ mol d'ester formé et $0{,}15$ mol d'acide initial, est :",
+          "prompt": "On prépare un ester à partir de 0,15 mol d'acide et 0,15 mol d'alcool ; il se forme 0,10 mol d'ester. Le rendement de cette estérification est :",
           "options": [
             "33 pour cent",
             "50 pour cent",
@@ -1165,7 +1165,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
             "67 pour cent"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le quotient de $0{,}10$ mol par $0{,}15$ mol vaut environ $0{,}67$, soit 67 pour cent, comme dans la solution de l'exercice 5."
+          "explanation": "Le quotient de $0{,}10$ mol par $0{,}15$ mol vaut environ $0{,}67$, soit 67 pour cent."
         },
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p05_q5",
@@ -1178,7 +1178,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
             "La quantité d'alcool initial"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le document définit le rendement de l'hydrolyse comme le nombre de moles d'acide formé divisé par le nombre de moles d'ester initial."
+          "explanation": "Le rendement de l'hydrolyse est le nombre de moles d'acide formé divisé par le nombre de moles d'ester initial."
         },
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p05_q6",
@@ -1191,7 +1191,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
             "$130$ g par mole"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "On calcule $6 \\times 12 + 12 \\times 1 + 2 \\times 16$, soit $116$ g par mole, comme dans la solution de l'exercice 5."
+          "explanation": "On calcule $6 \\times 12 + 12 \\times 1 + 2 \\times 16$, soit $116$ g par mole."
         }
       ]
     },
@@ -1200,24 +1200,24 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
       "order": 6,
       "title": "Améliorer le rendement et préparer un ester",
       "summary": "Améliorer le rendement par un réactif en excès ou en empêchant la réaction inverse, et appliquer au calcul des masses formées.",
-      "conceptExplanation": "Remarque du document : le rendement peut être amélioré par ajout d'un réactif en excès ou par empêchement de la réaction inverse.\nPour l'estérification, on peut par exemple enlever l'eau ou distiller l'ester au fur et à mesure qu'il se forme. Pour l'hydrolyse, l'exercice 4 montre qu'un excès d'eau fait passer le rendement de 33 pour cent à 70 pour cent.\nL'acide sulfurique, lui, est un catalyseur : d'après la situation d'évaluation, il augmente la vitesse de la réaction, sans être le moyen d'améliorer le rendement cité par le document.",
+      "conceptExplanation": "Le rendement peut être amélioré par ajout d'un réactif en excès ou par empêchement de la réaction inverse.\nPour l'estérification, on peut par exemple enlever l'eau ou distiller l'ester au fur et à mesure qu'il se forme. Pour l'hydrolyse, un excès d'eau (5 mol d'eau pour 1 mol d'ester) fait passer le rendement de 33 pour cent à 70 pour cent.\nL'acide sulfurique, lui, est un catalyseur : il augmente la vitesse de la réaction, mais ne modifie pas le rendement.",
       "keyRule": "Pour améliorer le rendement : mettre un réactif en excès ou empêcher la réaction inverse (enlever l'eau, distiller l'ester).",
       "formulas": [
         {
           "name": "Masse d'ester formé",
           "formula": "m_E = \\rho \\times n_0(A) \\times M_E",
-          "note": "Application de la situation d'évaluation."
+          "note": "Masse d'ester formé à partir du rendement et de la quantité d'acide initiale."
         }
       ],
       "workedExample": {
-        "title": "L'ester à odeur de banane (situation d'évaluation)",
+        "title": "L'ester à odeur de banane",
         "statement": "On prépare l'éthanoate de 3-méthylbutyle, à odeur de banane mûre, dans une ampoule contenant $0{,}15$ mol d'acide carboxylique et $0{,}45$ mol d'alcool, avec un rendement de 67 pour cent. La masse molaire de l'ester vaut $130$ g par mole. Détermine les masses d'ester et d'eau formées.",
         "methodSteps": [
           "La quantité d'ester formé vaut le rendement multiplié par la quantité d'acide initial : $0{,}67 \\times 0{,}15$ mol, soit environ $0{,}10$ mol.",
           "Masse d'ester : $0{,}67 \\times 0{,}15 \\times 130$, soit $13{,}1$ g.",
           "La quantité d'eau formée est la même que celle de l'ester, donc masse d'eau : $0{,}67 \\times 0{,}15 \\times 18$, soit $1{,}81$ g."
         ],
-        "conclusion": "On forme $13{,}1$ g d'ester et $1{,}81$ g d'eau, comme dans la solution de la situation d'évaluation."
+        "conclusion": "n(ester) = ρ × n₀(acide) = 0,67 × 0,15 ≈ 0,10 mol, donc m(ester) = 0,10 × 130 ≈ 13,1 g. Il se forme autant d'eau que d'ester : m(eau) = 0,10 × 18 ≈ 1,81 g."
       },
       "structuredSteps": [
         {
@@ -1226,11 +1226,11 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "stepTitle": "Un réactif en excès",
           "stepTheme": "Un réactif en excès",
           "stepBadge": "Un réactif en excès",
-          "paragraphText": "• Réactif en excès : réactif introduit en quantité supérieure à celle de l'autre réactif, pour déplacer l'équilibre.\nLe document cite l'ajout d'un réactif en excès comme premier moyen d'améliorer le rendement.",
+          "paragraphText": "• Réactif en excès : réactif introduit en quantité supérieure à celle de l'autre réactif, pour déplacer l'équilibre.\nL'ajout d'un réactif en excès est le premier moyen d'améliorer le rendement.",
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p06_q1",
             "type": "mcq",
-            "prompt": "D'après le document, un premier moyen d'améliorer le rendement est :",
+            "prompt": "Un premier moyen d'améliorer le rendement d'une estérification est :",
             "options": [
               "D'ajouter un réactif en excès",
               "De refroidir le mélange",
@@ -1238,7 +1238,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
               "D'ajouter de l'eau au mélange d'estérification"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La remarque du document cite l'ajout d'un réactif en excès et l'empêchement de la réaction inverse comme moyens d'améliorer le rendement."
+            "explanation": "Mettre un réactif en excès déplace l'équilibre vers la formation de l'ester ; empêcher la réaction inverse est l'autre moyen."
           }
         },
         {
@@ -1251,7 +1251,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p06_q2",
             "type": "mcq",
-            "prompt": "Pour améliorer le rendement d'une estérification, le document propose par exemple de :",
+            "prompt": "Pour améliorer le rendement d'une estérification, on peut par exemple :",
             "options": [
               "Ajouter de l'eau en continu",
               "Enlever l'eau ou distiller l'ester au fur et à mesure de sa formation",
@@ -1259,20 +1259,20 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
               "Diluer l'acide avec de l'eau"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les deux exemples du document : enlèvement de l'eau ou distillation de l'ester au fur et à mesure qu'il se forme."
+            "explanation": "En enlevant l'eau ou en distillant l'ester au fur et à mesure, on empêche l'hydrolyse de reconsommer l'ester."
           }
         },
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "L'excès d'eau dans l'hydrolyse (exercice 4)",
-          "stepTheme": "L'excès d'eau dans l'hydrolyse (exercice 4)",
-          "stepBadge": "L'excès d'eau dans l'hydrolyse (exercice 4)",
-          "paragraphText": "Dans l'exercice 4, on mélange 5 mol d'eau et 1 mol de butanoate d'éthyle ; à l'équilibre, il y a $0{,}7$ mol d'acide présent.\nLe rendement de l'hydrolyse atteint alors 70 pour cent, contre 33 pour cent pour un mélange équimolaire.",
+          "stepTitle": "L'excès d'eau dans l'hydrolyse",
+          "stepTheme": "L'excès d'eau dans l'hydrolyse",
+          "stepBadge": "L'excès d'eau dans l'hydrolyse",
+          "paragraphText": "Exemple : on mélange 5 mol d'eau et 1 mol de butanoate d'éthyle ; à l'équilibre, il y a $0{,}7$ mol d'acide présent.\nLe rendement de l'hydrolyse atteint alors 70 pour cent, contre 33 pour cent pour un mélange équimolaire.",
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p06_q3",
             "type": "mcq",
-            "prompt": "D'après l'exercice 4, avec 5 mol d'eau pour 1 mol d'ester, le rendement de l'hydrolyse vaut :",
+            "prompt": "On mélange 5 mol d'eau et 1 mol de butanoate d'éthyle ; à l'équilibre, il s'est formé 0,7 mol d'acide. Le rendement de l'hydrolyse vaut :",
             "options": [
               "33 pour cent",
               "50 pour cent",
@@ -1286,10 +1286,10 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "propriete",
-          "stepTitle": "Le butanoate d'éthyle de l'exercice 4",
-          "stepTheme": "Le butanoate d'éthyle de l'exercice 4",
-          "stepBadge": "Le butanoate d'éthyle de l'exercice 4",
-          "paragraphText": "La première question de l'exercice 4 demande la formule brute du butanoate d'éthyle.\nLa solution donne $\\mathrm{C_6H_{12}O_2}$ : 4 carbones pour la partie butanoate et 2 carbones pour la partie éthyle.",
+          "stepTitle": "La formule du butanoate d'éthyle",
+          "stepTheme": "La formule du butanoate d'éthyle",
+          "stepBadge": "La formule du butanoate d'éthyle",
+          "paragraphText": "Comment écrire la formule brute du butanoate d'éthyle ?\nOn trouve $\\mathrm{C_6H_{12}O_2}$ : 4 carbones pour la partie butanoate et 2 carbones pour la partie éthyle.",
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p06_q4",
             "type": "mcq",
@@ -1301,7 +1301,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
               "$\\mathrm{C_5H_{10}O_2}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la réponse de l'exercice 4 : le butanoate d'éthyle a pour formule brute $\\mathrm{C_6H_{12}O_2}$."
+            "explanation": "CH₃CH₂CH₂COOC₂H₅ : 4 + 2 = 6 carbones, 12 hydrogènes et 2 oxygènes, soit C₆H₁₂O₂."
           }
         },
         {
@@ -1310,7 +1310,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "stepTitle": "Le catalyseur n'améliore pas le rendement",
           "stepTheme": "Le catalyseur n'améliore pas le rendement",
           "stepBadge": "Le catalyseur n'améliore pas le rendement",
-          "paragraphText": "Piège : présenter l'acide sulfurique comme le moyen d'améliorer le rendement.\nD'après la situation d'évaluation, l'acide sulfurique est un catalyseur qui augmente la vitesse de la réaction ; les moyens d'améliorer le rendement cités sont l'excès de réactif et l'empêchement de la réaction inverse.",
+          "paragraphText": "Piège : présenter l'acide sulfurique comme le moyen d'améliorer le rendement.\nL'acide sulfurique est un catalyseur qui augmente la vitesse de la réaction ; les moyens d'améliorer le rendement sont l'excès de réactif et l'empêchement de la réaction inverse.",
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p06_q5",
             "type": "mcq",
@@ -1322,7 +1322,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
               "D'être un catalyseur qui augmente la vitesse de la réaction"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la réponse donnée dans la situation d'évaluation et dans l'exercice 5 : l'acide sulfurique est un catalyseur, il augmente la vitesse de la réaction."
+            "explanation": "L'acide sulfurique est un catalyseur : il accélère la réaction sans changer sa limite."
           }
         },
         {
@@ -1331,11 +1331,11 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "stepTitle": "Masse d'ester à odeur de banane",
           "stepTheme": "Masse d'ester à odeur de banane",
           "stepBadge": "Masse d'ester à odeur de banane",
-          "paragraphText": "Dans la situation d'évaluation, l'ester préparé est l'éthanoate de 3-méthylbutyle, utilisé pour aromatiser certains sirops.\nSa masse molaire vaut $130$ g par mole et la masse formée à la limite de l'estérification est de $13{,}1$ g.",
+          "paragraphText": "Exemple : l'éthanoate de 3-méthylbutyle, à odeur de banane, est utilisé pour aromatiser certains sirops.\nSa masse molaire vaut $130$ g par mole ; préparé à partir de 0,15 mol d'acide avec un rendement de 67 pour cent, la masse formée est de $13{,}1$ g.",
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p06_q6",
             "type": "mcq",
-            "prompt": "D'après la situation d'évaluation, la masse d'eau formée en même temps que les $13{,}1$ g d'ester est :",
+            "prompt": "On prépare 13,1 g d'un ester (M = 130 g/mol), soit environ 0,10 mol, par estérification. La masse d'eau formée en même temps vaut (M(H₂O) = 18 g/mol) :",
             "options": [
               "$1{,}81$ g",
               "$13{,}1$ g",
@@ -1351,7 +1351,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p06_q1",
           "type": "mcq",
-          "prompt": "D'après le document, un premier moyen d'améliorer le rendement est :",
+          "prompt": "Un premier moyen d'améliorer le rendement d'une estérification est :",
           "options": [
             "D'ajouter un réactif en excès",
             "De refroidir le mélange",
@@ -1359,12 +1359,12 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
             "D'ajouter de l'eau au mélange d'estérification"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La remarque du document cite l'ajout d'un réactif en excès et l'empêchement de la réaction inverse comme moyens d'améliorer le rendement."
+          "explanation": "Mettre un réactif en excès déplace l'équilibre vers la formation de l'ester ; empêcher la réaction inverse est l'autre moyen."
         },
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p06_q2",
           "type": "mcq",
-          "prompt": "Pour améliorer le rendement d'une estérification, le document propose par exemple de :",
+          "prompt": "Pour améliorer le rendement d'une estérification, on peut par exemple :",
           "options": [
             "Ajouter de l'eau en continu",
             "Enlever l'eau ou distiller l'ester au fur et à mesure de sa formation",
@@ -1372,12 +1372,12 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
             "Diluer l'acide avec de l'eau"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les deux exemples du document : enlèvement de l'eau ou distillation de l'ester au fur et à mesure qu'il se forme."
+          "explanation": "En enlevant l'eau ou en distillant l'ester au fur et à mesure, on empêche l'hydrolyse de reconsommer l'ester."
         },
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p06_q3",
           "type": "mcq",
-          "prompt": "D'après l'exercice 4, avec 5 mol d'eau pour 1 mol d'ester, le rendement de l'hydrolyse vaut :",
+          "prompt": "On mélange 5 mol d'eau et 1 mol de butanoate d'éthyle ; à l'équilibre, il s'est formé 0,7 mol d'acide. Le rendement de l'hydrolyse vaut :",
           "options": [
             "33 pour cent",
             "50 pour cent",
@@ -1398,7 +1398,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
             "$\\mathrm{C_5H_{10}O_2}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la réponse de l'exercice 4 : le butanoate d'éthyle a pour formule brute $\\mathrm{C_6H_{12}O_2}$."
+          "explanation": "CH₃CH₂CH₂COOC₂H₅ : 4 + 2 = 6 carbones, 12 hydrogènes et 2 oxygènes, soit C₆H₁₂O₂."
         },
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p06_q5",
@@ -1411,12 +1411,12 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
             "D'être un catalyseur qui augmente la vitesse de la réaction"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la réponse donnée dans la situation d'évaluation et dans l'exercice 5 : l'acide sulfurique est un catalyseur, il augmente la vitesse de la réaction."
+          "explanation": "L'acide sulfurique est un catalyseur : il accélère la réaction sans changer sa limite."
         },
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p06_q6",
           "type": "mcq",
-          "prompt": "D'après la situation d'évaluation, la masse d'eau formée en même temps que les $13{,}1$ g d'ester est :",
+          "prompt": "On prépare 13,1 g d'un ester (M = 130 g/mol), soit environ 0,10 mol, par estérification. La masse d'eau formée en même temps vaut (M(H₂O) = 18 g/mol) :",
           "options": [
             "$1{,}81$ g",
             "$13{,}1$ g",

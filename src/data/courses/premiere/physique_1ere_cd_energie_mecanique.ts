@@ -20,7 +20,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
       "order": 1,
       "title": "Étude énergétique de la chute libre",
       "summary": "L’expérience de chute libre montre que, pendant la chute, l’énergie cinétique augmente, l’énergie potentielle diminue, et leur somme reste constante.",
-      "conceptExplanation": "Le dispositif expérimental du document comprend un appareil à chute libre, une horloge électronique, un électroaimant, une alimentation continue de 6 V et une bille en acier de masse m = 2 g.\nOn enregistre, à intervalles de temps égaux de 20 ms, les positions successives de la bille en chute libre sans vitesse initiale, et on détermine pour chaque position les énergies cinétique et potentielle de pesanteur, la dernière position étant prise comme position de référence (g = 9,8 N/kg).\nLe tableau d’exploitation montre que l’énergie cinétique croît de 0 à $2{,}46 \\times 10^{-3}$ J pendant que l’énergie potentielle décroît de $3{,}11 \\times 10^{-3}$ J à 0.\nConclusion du document : au cours d’une chute libre, la somme des énergies cinétique et potentielle de pesanteur d’un solide demeure constante.",
+      "conceptExplanation": "Le dispositif expérimental comprend un appareil à chute libre, une horloge électronique, un électroaimant, une alimentation continue de 6 V et une bille en acier de masse m = 2 g.\nOn enregistre, à intervalles de temps égaux de 20 ms, les positions successives de la bille en chute libre sans vitesse initiale, et on détermine pour chaque position les énergies cinétique et potentielle de pesanteur, la dernière position étant prise comme position de référence (g = 9,8 N/kg).\nLes mesures montrent que l'énergie cinétique croît depuis 0 pendant que l'énergie potentielle décroît depuis $3{,}11 \\times 10^{-3}$ J, leur somme restant voisine de $3{,}11 \\times 10^{-3}$ J.\nConclusion : au cours d'une chute libre, la somme des énergies cinétique et potentielle de pesanteur d'un solide demeure constante.",
       "keyRule": "En chute libre : $E_c + E_p$ reste constante, l’énergie potentielle se transforme en énergie cinétique.",
       "formulas": [
         {
@@ -31,7 +31,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
       ],
       "workedExample": {
         "title": "Les deux extrémités du tableau de chute libre",
-        "statement": "Dans l’expérience du document (bille de 2 g, g = 9,8 N/kg), relève l’énergie cinétique et l’énergie potentielle à la position initiale $A_0$ puis à l’avant-dernière position $A_8$, et vérifie leur somme.",
+        "statement": "Une bille de 2 g est lâchée sans vitesse (g = 9,8 N/kg). À la position initiale A₀, Ec = 0 et Ep = 3,11 × 10⁻³ J ; plus bas, en A₈, on mesure Ec = 2,46 × 10⁻³ J et Ep = 0,65 × 10⁻³ J. Calcule la somme Ec + Ep en A₀ puis en A₈.",
         "methodSteps": [
           "En $A_0$ : la bille est lâchée sans vitesse, donc $E_c = 0$ et $E_p = 3{,}11 \\times 10^{-3}$ J ; la somme vaut $3{,}11 \\times 10^{-3}$ J.",
           "En $A_8$ : $E_c = 2{,}46 \\times 10^{-3}$ J et $E_p = 0{,}65 \\times 10^{-3}$ J.",
@@ -50,7 +50,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p01_q1",
             "type": "mcq",
-            "prompt": "Dans l’expérience du document, la bille en chute libre a une masse de :",
+            "prompt": "Dans une expérience de chute libre, on lâche une bille en acier de masse 0,002 kg. Exprimée en grammes, sa masse vaut :",
             "options": [
               "2 g",
               "20 g",
@@ -58,7 +58,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "2 kg"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le document précise une bille en acier de masse m = 2 g, soit 0,002 kg."
+            "explanation": "0,002 kg = 2 g."
           }
         },
         {
@@ -100,7 +100,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "Le sol de la salle"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le document indique que la position $A_9$ est prise comme position de référence : $E_p$ y vaut 0."
+            "explanation": "La position de référence est celle où l'on pose Ep = 0 : ici la dernière position A₉."
           }
         },
         {
@@ -151,7 +151,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "stepTitle": "Piège : ce n’est pas chaque énergie qui se conserve",
           "stepTheme": "Piège : ce n’est pas chaque énergie qui se conserve",
           "stepBadge": "Piège : ce n’est pas chaque énergie qui se conserve",
-          "paragraphText": "La conclusion du document porte sur la somme, pas sur chaque énergie séparément.\nPendant la chute, l’énergie cinétique et l’énergie potentielle varient toutes les deux, en sens opposés : seule leur somme demeure constante.",
+          "paragraphText": "La conservation porte sur la somme, pas sur chaque énergie séparément.\nPendant la chute, l'énergie cinétique et l'énergie potentielle varient toutes les deux, en sens opposés : seule leur somme demeure constante.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p01_q6",
             "type": "mcq",
@@ -163,7 +163,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "La vitesse"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la conclusion du §1.3 du document : $E_c + E_p$ égale une constante."
+            "explanation": "En chute libre, Ec augmente et Ep diminue d'autant : c'est la somme Ec + Ep qui reste constante."
           }
         }
       ],
@@ -171,7 +171,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p01_q1",
           "type": "mcq",
-          "prompt": "Dans l’expérience du document, la bille en chute libre a une masse de :",
+          "prompt": "Dans une expérience de chute libre, on lâche une bille en acier de masse 0,002 kg. Exprimée en grammes, sa masse vaut :",
           "options": [
             "2 g",
             "20 g",
@@ -179,7 +179,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "2 kg"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le document précise une bille en acier de masse m = 2 g, soit 0,002 kg."
+          "explanation": "0,002 kg = 2 g."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p01_q2",
@@ -205,7 +205,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "Le sol de la salle"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le document indique que la position $A_9$ est prise comme position de référence : $E_p$ y vaut 0."
+          "explanation": "La position de référence est celle où l'on pose Ep = 0 : ici la dernière position A₉."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p01_q4",
@@ -244,7 +244,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "La vitesse"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la conclusion du §1.3 du document : $E_c + E_p$ égale une constante."
+          "explanation": "En chute libre, Ec augmente et Ep diminue d'autant : c'est la somme Ec + Ep qui reste constante."
         }
       ]
     },
@@ -253,7 +253,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
       "order": 2,
       "title": "Définition de l’énergie mécanique",
       "summary": "L’énergie mécanique d’un système est la somme de son énergie cinétique et de son énergie potentielle : $E_m = E_c + E_p$, en joules.",
-      "conceptExplanation": "L’énergie mécanique d’un système est égale à la somme de son énergie cinétique et de son énergie potentielle : $E_m = E_c + E_p$ ; elle s’exprime en joules (J).\nLa situation d’apprentissage la présente comme le « capital énergétique » du solide.\nDeux remarques du document donnent ses formes utiles : pour un solide de masse m, situé à une altitude z dans le champ de pesanteur et en translation avec une vitesse v, on a $E_m = \\frac{1}{2} m v^2 + m g z$.\nPour un solide en translation horizontale accroché à un ressort d’allongement x, on a $E_m = \\frac{1}{2} m v^2 + \\frac{1}{2} k x^2$.",
+      "conceptExplanation": "L'énergie mécanique d'un système est égale à la somme de son énergie cinétique et de son énergie potentielle : $E_m = E_c + E_p$ ; elle s'exprime en joules (J).\nOn peut la voir comme le « capital énergétique » du solide.\nDeux formes utiles : pour un solide de masse m, situé à une altitude z dans le champ de pesanteur et en translation avec une vitesse v, on a $E_m = \\frac{1}{2} m v^2 + m g z$.\nPour un solide en translation horizontale accroché à un ressort d'allongement x, on a $E_m = \\frac{1}{2} m v^2 + \\frac{1}{2} k x^2$.",
       "keyRule": "$E_m = E_c + E_p$ : pour calculer l’énergie mécanique, évaluer chaque énergie à la même position et au même instant.",
       "formulas": [
         {
@@ -273,14 +273,14 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le solide sur le plan incliné (activité d’application)",
+        "title": "Un solide sur un plan incliné",
         "statement": "Un solide de masse m = 200 g, considéré comme ponctuel, descend un plan incliné. À l’altitude $h_1 = 4$ m, il atteint la vitesse $v_1 = 1{,}25$ m/s ; le sol est la position de référence et g = 10 N/kg. Calcule son énergie cinétique, son énergie potentielle de pesanteur et son énergie mécanique à cette hauteur.",
         "methodSteps": [
           "Énergie cinétique : $E_c = \\frac{1}{2} \\times 0{,}2 \\times (1{,}25)^2 \\approx 0{,}16$ J.",
           "Énergie potentielle : $E_p = m g h_1 = 0{,}2 \\times 10 \\times 4 = 8$ J.",
           "Énergie mécanique : $E_m = E_c + E_p = 0{,}16 + 8 = 8{,}16$ J."
         ],
-        "conclusion": "L’énergie mécanique du solide à la hauteur $h_1$ vaut 8,16 J : c’est la solution de l’activité du document."
+        "conclusion": "Ec = ½ × 0,2 × 1,25² ≈ 0,16 J ; Ep = m g h₁ = 0,2 × 10 × 4 = 8 J ; Em = Ec + Ep ≈ 8,16 J."
       },
       "structuredSteps": [
         {
@@ -301,7 +301,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "À son énergie cinétique seule"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la définition du §2 du document : $E_m = E_c + E_p$."
+            "explanation": "Par définition, l'énergie mécanique est la somme Em = Ec + Ep."
           }
         },
         {
@@ -310,7 +310,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "stepTitle": "L’unité de l’énergie mécanique",
           "stepTheme": "L’unité de l’énergie mécanique",
           "stepBadge": "L’unité de l’énergie mécanique",
-          "paragraphText": "Comme les deux énergies qu’elle additionne, l’énergie mécanique s’exprime en joules.\nLe document le précise juste après la définition : $E_m$ s’exprime en joule (J).",
+          "paragraphText": "Comme les deux énergies qu'elle additionne, l'énergie mécanique s'exprime en joules (J).",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p02_q2",
             "type": "mcq",
@@ -322,7 +322,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "Mètres par seconde (m/s)"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le document indique que $E_m$ s’exprime en joule (J), comme $E_c$ et $E_p$."
+            "explanation": "Em = Ec + Ep : c'est une somme d'énergies, elle s'exprime en joules, comme Ec et Ep."
           }
         },
         {
@@ -331,7 +331,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "stepTitle": "La forme dans le champ de pesanteur",
           "stepTheme": "La forme dans le champ de pesanteur",
           "stepBadge": "La forme dans le champ de pesanteur",
-          "paragraphText": "Première remarque du document : pour un solide de masse m à l’altitude z, en translation avec la vitesse v, l’énergie mécanique combine les deux expressions connues.\nOn a $E_m = \\frac{1}{2} m v^2 + m g z$.",
+          "paragraphText": "Dans le champ de pesanteur : pour un solide de masse m à l'altitude z, en translation avec la vitesse v, l'énergie mécanique combine les deux expressions connues.\nOn a $E_m = \\frac{1}{2} m v^2 + m g z$.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p02_q3",
             "type": "mcq",
@@ -343,7 +343,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "$E_m = \\frac{1}{2} m v^2 + m g z$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est la première remarque du §2 : somme de l’énergie cinétique de translation et de l’énergie potentielle de pesanteur."
+            "explanation": "C'est la somme de l'énergie cinétique de translation ½mv² et de l'énergie potentielle de pesanteur mgz."
           }
         },
         {
@@ -352,7 +352,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "stepTitle": "La forme avec un ressort",
           "stepTheme": "La forme avec un ressort",
           "stepBadge": "La forme avec un ressort",
-          "paragraphText": "Seconde remarque du document : pour un solide en translation horizontale accroché à un ressort d’allongement x, l’énergie potentielle est élastique.\nOn a alors $E_m = \\frac{1}{2} m v^2 + \\frac{1}{2} k x^2$.",
+          "paragraphText": "Avec un ressort : pour un solide en translation horizontale accroché à un ressort d'allongement x, l'énergie potentielle est élastique.\nOn a alors $E_m = \\frac{1}{2} m v^2 + \\frac{1}{2} k x^2$.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p02_q4",
             "type": "mcq",
@@ -364,7 +364,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "$E_m = \\frac{1}{2} k x$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la seconde remarque du §2 : l’énergie potentielle est ici l’énergie potentielle élastique du ressort."
+            "explanation": "Ici, l'énergie potentielle est l'énergie potentielle élastique du ressort, ½kx²."
           }
         },
         {
@@ -373,11 +373,11 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "stepTitle": "8,16 J sur le plan incliné",
           "stepTheme": "8,16 J sur le plan incliné",
           "stepBadge": "8,16 J sur le plan incliné",
-          "paragraphText": "Dans l’activité d’application, le solide de 200 g à 4 m d’altitude et à 1,25 m/s a une énergie cinétique de $0{,}16$ J et une énergie potentielle de 8 J.\nSon énergie mécanique vaut donc 8,16 J, dominée par l’énergie potentielle.",
+          "paragraphText": "Exemple : un solide de 200 g, à 4 m d'altitude et à 1,25 m/s, a une énergie cinétique de $0{,}16$ J et une énergie potentielle de 8 J (g = 10 N/kg, sol pris comme référence).\nSon énergie mécanique vaut donc 8,16 J, dominée par l'énergie potentielle.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p02_q5",
             "type": "mcq",
-            "prompt": "L’énergie mécanique du solide de l’activité d’application (à 4 m, à 1,25 m/s) vaut :",
+            "prompt": "Un solide de masse 200 g se trouve à 4 m au-dessus du sol avec une vitesse de 1,25 m/s (g = 10 N/kg, référence au sol). Son énergie mécanique vaut :",
             "options": [
               "8 J",
               "$8{,}16$ J",
@@ -385,7 +385,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "$7{,}84$ J"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "$E_m = 0{,}16 + 8 = 8{,}16$ J : c’est la troisième réponse de la solution de l’activité."
+            "explanation": "Ec = ½ × 0,2 × 1,25² ≈ 0,16 J et Ep = 0,2 × 10 × 4 = 8 J : Em = 0,16 + 8 = 8,16 J."
           }
         },
         {
@@ -422,7 +422,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "À son énergie cinétique seule"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la définition du §2 du document : $E_m = E_c + E_p$."
+          "explanation": "Par définition, l'énergie mécanique est la somme Em = Ec + Ep."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p02_q2",
@@ -435,7 +435,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "Mètres par seconde (m/s)"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le document indique que $E_m$ s’exprime en joule (J), comme $E_c$ et $E_p$."
+          "explanation": "Em = Ec + Ep : c'est une somme d'énergies, elle s'exprime en joules, comme Ec et Ep."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p02_q3",
@@ -448,7 +448,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "$E_m = \\frac{1}{2} m v^2 + m g z$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est la première remarque du §2 : somme de l’énergie cinétique de translation et de l’énergie potentielle de pesanteur."
+          "explanation": "C'est la somme de l'énergie cinétique de translation ½mv² et de l'énergie potentielle de pesanteur mgz."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p02_q4",
@@ -461,12 +461,12 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "$E_m = \\frac{1}{2} k x$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la seconde remarque du §2 : l’énergie potentielle est ici l’énergie potentielle élastique du ressort."
+          "explanation": "Ici, l'énergie potentielle est l'énergie potentielle élastique du ressort, ½kx²."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p02_q5",
           "type": "mcq",
-          "prompt": "L’énergie mécanique du solide de l’activité d’application (à 4 m, à 1,25 m/s) vaut :",
+          "prompt": "Un solide de masse 200 g se trouve à 4 m au-dessus du sol avec une vitesse de 1,25 m/s (g = 10 N/kg, référence au sol). Son énergie mécanique vaut :",
           "options": [
             "8 J",
             "$8{,}16$ J",
@@ -474,7 +474,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "$7{,}84$ J"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "$E_m = 0{,}16 + 8 = 8{,}16$ J : c’est la troisième réponse de la solution de l’activité."
+          "explanation": "Ec = ½ × 0,2 × 1,25² ≈ 0,16 J et Ep = 0,2 × 10 × 4 = 8 J : Em = 0,16 + 8 = 8,16 J."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p02_q6",
@@ -496,7 +496,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
       "order": 3,
       "title": "Conservation de l’énergie mécanique",
       "summary": "En chute libre ou sur un plan incliné sans frottements, l’énergie mécanique reste constante : le système est dit conservatif.",
-      "conceptExplanation": "Pour un solide en chute libre entre les positions A et B, le théorème de l’énergie cinétique donne $\\Delta E_c = W_{AB}(\\vec{P})$, ce qui se réécrit $E_{cB} + E_{pB} = E_{cA} + E_{pA}$, soit $E_{mB} = E_{mA}$ : au cours de la chute libre, l’énergie mécanique du solide reste constante, elle se conserve.\nLe même résultat s’obtient pour un solide qui glisse sans frottements le long d’une piste inclinée : le bilan des forces comprend le poids et la réaction, dont le travail est nul car elle est perpendiculaire au déplacement, et on aboutit encore à $\\Delta E_m = 0$.\nCondition générale du document : en l’absence de forces de frottement, l’énergie mécanique d’un système se conserve ; le système est dit conservatif, le poids étant une force conservative.",
+      "conceptExplanation": "Pour un solide en chute libre entre les positions A et B, le théorème de l'énergie cinétique donne $\\Delta E_c = W_{AB}(\\vec{P})$, ce qui se réécrit $E_{cB} + E_{pB} = E_{cA} + E_{pA}$, soit $E_{mB} = E_{mA}$ : au cours de la chute libre, l'énergie mécanique du solide reste constante, elle se conserve.\nLe même résultat s'obtient pour un solide qui glisse sans frottements le long d'une piste inclinée : le bilan des forces comprend le poids et la réaction, dont le travail est nul car elle est perpendiculaire au déplacement, et on aboutit encore à $\\Delta E_m = 0$.\nCondition générale : en l'absence de forces de frottement, l'énergie mécanique d'un système se conserve ; le système est dit conservatif, le poids étant une force conservative.",
       "keyRule": "Sans frottements, $\\Delta E_m = 0$ : écrire $E_{mA} = E_{mB}$ entre les deux positions pour trouver l’inconnue.",
       "formulas": [
         {
@@ -511,7 +511,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le rocher qui tombe de la falaise (exercice 2)",
+        "title": "Le rocher qui tombe d'une falaise",
         "statement": "Un rocher de masse m = 300 kg se détache d’une falaise, à l’altitude initiale H = 240 m par rapport au niveau de la mer, et tombe en chute libre. Détermine son énergie mécanique initiale, puis son énergie cinétique et sa vitesse à l’altitude correspondant au quart de H.",
         "methodSteps": [
           "Énergie mécanique initiale : lâché sans vitesse, $E_{mi} = m g H = 300 \\times 10 \\times 240 = 720$ kJ.",
@@ -519,7 +519,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "Donc $E_c = E_{mi} - E_p = 720 - 180 = 540$ kJ.",
           "Vitesse : $\\frac{1}{2} m v^2 = 540 \\times 10^{3}$ J donne v = 60 m/s."
         ],
-        "conclusion": "À cette altitude, les trois quarts de l’énergie mécanique initiale sont devenus de l’énergie cinétique : $E_c = 540$ kJ et v = 60 m/s, comme dans la solution de l’exercice 2."
+        "conclusion": "Em = m g H = 300 × 10 × 240 = 720 kJ (prends g = 10 N/kg). À l'altitude H/4 = 60 m, Ep = 180 kJ, donc Ec = 720 − 180 = 540 kJ : les trois quarts de l'énergie sont devenus cinétiques, et v = √(2Ec/m) = √(2 × 540 000/300) = 60 m/s."
       },
       "structuredSteps": [
         {
@@ -528,7 +528,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "stepTitle": "Un système conservatif",
           "stepTheme": "Un système conservatif",
           "stepBadge": "Un système conservatif",
-          "paragraphText": "• Système conservatif : système dont l’énergie mécanique se conserve, c’est-à-dire reste constante au cours du mouvement.\nLe document rattache cette propriété à l’absence de forces de frottement et précise que le poids est une force conservative.",
+          "paragraphText": "• Système conservatif : système dont l'énergie mécanique se conserve, c'est-à-dire reste constante au cours du mouvement.\nCette propriété est liée à l'absence de forces de frottement ; le poids est une force conservative.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p03_q1",
             "type": "mcq",
@@ -540,7 +540,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "Sa vitesse se conserve"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la proposition 3 de l’exercice 3 du document, dont la bonne réponse est « son énergie mécanique se conserve »."
+            "explanation": "Conservatif signifie que l'énergie mécanique se conserve ; Ec et Ep, elles, varient."
           }
         },
         {
@@ -561,7 +561,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "De l’équilibre des forces"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la démarche du §3.1 : $\\Delta E_c = W_{AB}(\\vec{P})$ se réécrit $E_{mB} = E_{mA}$."
+            "explanation": "ΔEc = W(P⃗) et W(P⃗) = −ΔEp donnent ΔEc + ΔEp = 0, soit EmB = EmA."
           }
         },
         {
@@ -582,7 +582,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "Le déplacement est nul"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le §3.2 du document le précise : la réaction, perpendiculaire au déplacement, ne travaille pas."
+            "explanation": "La réaction, perpendiculaire au déplacement, ne travaille pas : son travail est nul."
           }
         },
         {
@@ -591,7 +591,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "stepTitle": "La condition de conservation",
           "stepTheme": "La condition de conservation",
           "stepBadge": "La condition de conservation",
-          "paragraphText": "Le document énonce la condition générale au §3.3.\nEn l’absence de forces de frottement, l’énergie mécanique d’un système se conserve : sa variation est nulle.",
+          "paragraphText": "Condition générale de conservation.\nEn l'absence de forces de frottement, l'énergie mécanique d'un système se conserve : sa variation est nulle.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p03_q4",
             "type": "mcq",
@@ -603,7 +603,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "Les forces de frottement sont absentes"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est la condition du §3.3 : en l’absence de frottements, $\\Delta E_m = 0$ et le système est conservatif."
+            "explanation": "En l'absence de frottements, ΔEm = 0 : le système est conservatif."
           }
         },
         {
@@ -612,11 +612,11 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "stepTitle": "Le rocher : 720 kJ au départ",
           "stepTheme": "Le rocher : 720 kJ au départ",
           "stepBadge": "Le rocher : 720 kJ au départ",
-          "paragraphText": "L’exercice 2 lâche un rocher de 300 kg depuis une falaise de 240 m, sans vitesse initiale.\nSon énergie mécanique initiale, entièrement potentielle, vaut 720 kJ, et elle gardera cette valeur pendant toute la chute libre.",
+          "paragraphText": "Exemple : on lâche un rocher de 300 kg depuis une falaise de 240 m, sans vitesse initiale (g = 10 N/kg).\nSon énergie mécanique initiale, entièrement potentielle, vaut 720 kJ, et elle gardera cette valeur pendant toute la chute libre.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p03_q5",
             "type": "mcq",
-            "prompt": "L’énergie mécanique initiale du rocher de l’exercice 2 vaut :",
+            "prompt": "Un rocher de 300 kg se détache sans vitesse d'une falaise, à 240 m au-dessus du niveau de la mer pris comme référence (g = 10 N/kg). Son énergie mécanique initiale vaut :",
             "options": [
               "720 kJ",
               "540 kJ",
@@ -633,7 +633,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "stepTitle": "Piège : ce qui se conserve n’est ni $E_c$ ni $E_p$",
           "stepTheme": "Piège : ce qui se conserve n’est ni $E_c$ ni $E_p$",
           "stepBadge": "Piège : ce qui se conserve n’est ni $E_c$ ni $E_p$",
-          "paragraphText": "L’exercice 3 demande ce qu’est un système conservatif et écarte deux réponses tentantes.\nCe n’est ni l’énergie cinétique seule, ni l’énergie potentielle seule qui se conserve : pendant une chute, l’une augmente pendant que l’autre diminue.",
+          "paragraphText": "Que se conserve-t-il dans un système conservatif ? Deux réponses tentantes sont fausses.\nCe n'est ni l'énergie cinétique seule, ni l'énergie potentielle seule qui se conserve : pendant une chute, l'une augmente pendant que l'autre diminue.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p03_q6",
             "type": "mcq",
@@ -645,7 +645,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "Toutes les énergies restent constantes"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé de l’exercice 3 retient la conservation de l’énergie mécanique, pas celle de $E_c$ ou de $E_p$ séparément."
+            "explanation": "On retient la conservation de l'énergie mécanique, pas celle de Ec ou de Ep séparément."
           }
         }
       ],
@@ -661,7 +661,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "Sa vitesse se conserve"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la proposition 3 de l’exercice 3 du document, dont la bonne réponse est « son énergie mécanique se conserve »."
+          "explanation": "Conservatif signifie que l'énergie mécanique se conserve ; Ec et Ep, elles, varient."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p03_q2",
@@ -674,7 +674,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "De l’équilibre des forces"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la démarche du §3.1 : $\\Delta E_c = W_{AB}(\\vec{P})$ se réécrit $E_{mB} = E_{mA}$."
+          "explanation": "ΔEc = W(P⃗) et W(P⃗) = −ΔEp donnent ΔEc + ΔEp = 0, soit EmB = EmA."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p03_q3",
@@ -687,7 +687,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "Le déplacement est nul"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le §3.2 du document le précise : la réaction, perpendiculaire au déplacement, ne travaille pas."
+          "explanation": "La réaction, perpendiculaire au déplacement, ne travaille pas : son travail est nul."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p03_q4",
@@ -700,12 +700,12 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "Les forces de frottement sont absentes"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est la condition du §3.3 : en l’absence de frottements, $\\Delta E_m = 0$ et le système est conservatif."
+          "explanation": "En l'absence de frottements, ΔEm = 0 : le système est conservatif."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p03_q5",
           "type": "mcq",
-          "prompt": "L’énergie mécanique initiale du rocher de l’exercice 2 vaut :",
+          "prompt": "Un rocher de 300 kg se détache sans vitesse d'une falaise, à 240 m au-dessus du niveau de la mer pris comme référence (g = 10 N/kg). Son énergie mécanique initiale vaut :",
           "options": [
             "720 kJ",
             "540 kJ",
@@ -726,7 +726,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "Toutes les énergies restent constantes"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé de l’exercice 3 retient la conservation de l’énergie mécanique, pas celle de $E_c$ ou de $E_p$ séparément."
+          "explanation": "On retient la conservation de l'énergie mécanique, pas celle de Ec ou de Ep séparément."
         }
       ]
     },
@@ -735,7 +735,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
       "order": 4,
       "title": "Non-conservation de l’énergie mécanique",
       "summary": "Lorsqu’il existe des forces de frottement, la variation de l’énergie mécanique égale le travail des frottements : elle est négative et le système, dissipatif, perd de l’énergie.",
-      "conceptExplanation": "Le solide de masse m est maintenant soumis, sur le parcours AB d’une piste inclinée, à son poids, à la réaction normale et à des forces de frottement assimilées à une force unique f opposée au mouvement.\nEn appliquant le théorème de l’énergie cinétique entre A et B, et en utilisant $\\Delta E_p = -W_{AB}(\\vec{P})$, on obtient $\\Delta E_c + \\Delta E_p = W_{AB}(\\vec{f})$.\nDonc $\\Delta E_m = W_{AB}(\\vec{f})$ : lorsqu’il existe des forces de frottement, la variation de l’énergie mécanique est non nulle, on parle de non-conservation de l’énergie mécanique.\nRemarque du document : la force f étant opposée au sens du mouvement, son travail est résistant, donc $\\Delta E_m$ est négative : le système perd de l’énergie, il est dit dissipatif, et f est une force non conservative.",
+      "conceptExplanation": "Le solide de masse m est maintenant soumis, sur le parcours AB d'une piste inclinée, à son poids, à la réaction normale et à des forces de frottement assimilées à une force unique f opposée au mouvement.\nEn appliquant le théorème de l'énergie cinétique entre A et B, et en utilisant $\\Delta E_p = -W_{AB}(\\vec{P})$, on obtient $\\Delta E_c + \\Delta E_p = W_{AB}(\\vec{f})$.\nDonc $\\Delta E_m = W_{AB}(\\vec{f})$ : lorsqu'il existe des forces de frottement, la variation de l'énergie mécanique est non nulle, on parle de non-conservation de l'énergie mécanique.\nRemarque : la force f étant opposée au sens du mouvement, son travail est résistant, donc $\\Delta E_m$ est négative : le système perd de l'énergie, il est dit dissipatif, et f est une force non conservative.",
       "keyRule": "Avec frottements : $\\Delta E_m = W_{AB}(\\vec{f})$, un travail résistant donc négatif — l’énergie mécanique diminue.",
       "formulas": [
         {
@@ -750,7 +750,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le cube sur le profil ABCD (situation d’évaluation)",
+        "title": "Un cube sur un profil avec frottements",
         "statement": "Un cube de masse m = 1 kg glisse sans frottement sur les plans inclinés AB et CD, mais il est soumis sur la partie horizontale BC (longueur L = 2 m) à une force de frottement d’intensité f = 3,92 N. Il est lâché sans vitesse d’une hauteur $h_1 = 1$ m au-dessus de BC (g = 9,8 N/kg, énergie potentielle nulle sur BC). Détermine son énergie mécanique en C et sa vitesse en C.",
         "methodSteps": [
           "Au départ : $E_{m1} = E_{p1} = m g h_1 = 9{,}8$ J, l’énergie cinétique étant nulle.",
@@ -779,7 +779,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "En équilibre"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document conclut le §4 ainsi : le travail des frottements étant résistant, le système perd de l’énergie et il est dissipatif."
+            "explanation": "Le travail des frottements est résistant : le système perd de l'énergie mécanique, il est dissipatif."
           }
         },
         {
@@ -800,7 +800,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "$\\Delta E_m = W_{AB}(\\vec{R})$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est le résultat du §4 du document, obtenu à partir du théorème de l’énergie cinétique."
+            "explanation": "Le théorème de l'énergie cinétique avec poids, réaction et frottements donne ΔEc + ΔEp = W(f⃗), soit ΔEm = W(f⃗)."
           }
         },
         {
@@ -809,7 +809,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "stepTitle": "Un travail résistant, une variation négative",
           "stepTheme": "Un travail résistant, une variation négative",
           "stepBadge": "Un travail résistant, une variation négative",
-          "paragraphText": "La remarque du document souligne que la force de frottement f est opposée au sens du mouvement.\nSon travail est donc résistant, c’est-à-dire négatif, et la variation d’énergie mécanique est elle aussi négative.",
+          "paragraphText": "La force de frottement f est opposée au sens du mouvement.\nSon travail est donc résistant, c'est-à-dire négatif, et la variation d'énergie mécanique est elle aussi négative.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p04_q3",
             "type": "mcq",
@@ -821,20 +821,20 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "Égale à l’énergie cinétique"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le document écrit $\\Delta E_m = W_{AB}(\\vec{f})$ avec un travail résistant : la variation est strictement négative."
+            "explanation": "ΔEm = W(f⃗), et ce travail est résistant : la variation est strictement négative."
           }
         },
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "Le cube perd 7,84 J sur BC",
-          "stepTheme": "Le cube perd 7,84 J sur BC",
-          "stepBadge": "Le cube perd 7,84 J sur BC",
-          "paragraphText": "Dans la situation d’évaluation, le cube part avec une énergie mécanique de 9,8 J et les frottements de 3,92 N agissent sur les 2 m de la partie BC.\nSon énergie mécanique en C ne vaut plus que 1,96 J : il a perdu 7,84 J sur ce trajet.",
+          "stepTitle": "Un cube perd 7,84 J sur une partie avec frottements",
+          "stepTheme": "Un cube perd 7,84 J sur une partie avec frottements",
+          "stepBadge": "Un cube perd 7,84 J sur une partie avec frottements",
+          "paragraphText": "Exemple : un cube de 1 kg part avec une énergie mécanique de 9,8 J et des frottements de 3,92 N agissent sur les 2 m d'une partie horizontale BC.\nSon énergie mécanique en C ne vaut plus que 1,96 J : il a perdu 7,84 J sur ce trajet.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p04_q4",
             "type": "mcq",
-            "prompt": "L’énergie mécanique du cube lorsqu’il arrive en C vaut :",
+            "prompt": "Un cube part en B avec une énergie mécanique de 9,8 J et parcourt une partie horizontale BC de 2 m où s'exerce une force de frottement de 3,92 N. Son énergie mécanique en C vaut :",
             "options": [
               "9,8 J",
               "7,84 J",
@@ -842,7 +842,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "1,96 J"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "$E_{m2} = E_{m1} - f \\times L = 9{,}8 - 3{,}92 \\times 2 = 1{,}96$ J, comme dans la résolution du document."
+            "explanation": "Em(C) = Em(B) − f × L = 9,8 − 3,92 × 2 = 1,96 J."
           }
         },
         {
@@ -851,11 +851,11 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "stepTitle": "La remontée sur CD s’arrête à 0,2 m",
           "stepTheme": "La remontée sur CD s’arrête à 0,2 m",
           "stepBadge": "La remontée sur CD s’arrête à 0,2 m",
-          "paragraphText": "Après C, le cube remonte le plan CD sans frottements : son énergie mécanique de 1,96 J se conserve jusqu’au point d’arrêt.\nLa résolution obtient une hauteur de rebroussement $h_2$ de 0,2 m, bien inférieure à la hauteur de départ de 1 m, à cause des pertes sur BC.",
+          "paragraphText": "Après C, le cube remonte un plan CD sans frottements : son énergie mécanique de 1,96 J se conserve jusqu'au point d'arrêt.\nOn obtient une hauteur de rebroussement h₂ = 1,96/(1 × 9,8) = 0,2 m, bien inférieure à la hauteur de départ de 1 m, à cause des pertes sur BC.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p04_q5",
             "type": "mcq",
-            "prompt": "La hauteur à partir de laquelle le cube fait demi-tour le long du plan CD vaut :",
+            "prompt": "Un cube de 1 kg arrive en bas d'un plan incliné CD sans frottements avec une énergie mécanique de 1,96 J (énergie potentielle nulle en C, g = 9,8 N/kg). La hauteur à laquelle il fait demi-tour vaut :",
             "options": [
               "0,2 m",
               "0,5 m",
@@ -863,7 +863,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "2 m"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$h_2$ se déduit de $m g h_2 = E_{m2}$ : la résolution du document donne 0,2 m."
+            "explanation": "Au point d'arrêt, Em = m g h₂ : h₂ = 1,96/(1 × 9,8) = 0,2 m."
           }
         },
         {
@@ -872,7 +872,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "stepTitle": "Piège : appliquer la conservation malgré les frottements",
           "stepTheme": "Piège : appliquer la conservation malgré les frottements",
           "stepBadge": "Piège : appliquer la conservation malgré les frottements",
-          "paragraphText": "Écrire directement $E_{mA} = E_{mB}$ alors que des frottements agissent sur le trajet est l’erreur classique de cette leçon.\nIl faut d’abord repérer les trajets avec frottements et y appliquer la relation avec le travail de f, comme le fait la situation d’évaluation trajet par trajet.",
+          "paragraphText": "Écrire directement EmA = EmB alors que des frottements agissent sur le trajet est l'erreur classique de cette leçon.\nIl faut d'abord repérer les trajets avec frottements et y appliquer la relation avec le travail de f, trajet par trajet.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p04_q6",
             "type": "mcq",
@@ -884,7 +884,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "$E_{pB} = E_{pA}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la relation du §4 : la variation d’énergie mécanique égale le travail des forces de frottement."
+            "explanation": "Avec frottements, la variation d'énergie mécanique égale le travail des forces de frottement : EmB − EmA = W(f⃗)."
           }
         }
       ],
@@ -900,7 +900,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "En équilibre"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document conclut le §4 ainsi : le travail des frottements étant résistant, le système perd de l’énergie et il est dissipatif."
+          "explanation": "Le travail des frottements est résistant : le système perd de l'énergie mécanique, il est dissipatif."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p04_q2",
@@ -913,7 +913,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "$\\Delta E_m = W_{AB}(\\vec{R})$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est le résultat du §4 du document, obtenu à partir du théorème de l’énergie cinétique."
+          "explanation": "Le théorème de l'énergie cinétique avec poids, réaction et frottements donne ΔEc + ΔEp = W(f⃗), soit ΔEm = W(f⃗)."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p04_q3",
@@ -926,12 +926,12 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "Égale à l’énergie cinétique"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le document écrit $\\Delta E_m = W_{AB}(\\vec{f})$ avec un travail résistant : la variation est strictement négative."
+          "explanation": "ΔEm = W(f⃗), et ce travail est résistant : la variation est strictement négative."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p04_q4",
           "type": "mcq",
-          "prompt": "L’énergie mécanique du cube lorsqu’il arrive en C vaut :",
+          "prompt": "Un cube part en B avec une énergie mécanique de 9,8 J et parcourt une partie horizontale BC de 2 m où s'exerce une force de frottement de 3,92 N. Son énergie mécanique en C vaut :",
           "options": [
             "9,8 J",
             "7,84 J",
@@ -939,12 +939,12 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "1,96 J"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "$E_{m2} = E_{m1} - f \\times L = 9{,}8 - 3{,}92 \\times 2 = 1{,}96$ J, comme dans la résolution du document."
+          "explanation": "Em(C) = Em(B) − f × L = 9,8 − 3,92 × 2 = 1,96 J."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p04_q5",
           "type": "mcq",
-          "prompt": "La hauteur à partir de laquelle le cube fait demi-tour le long du plan CD vaut :",
+          "prompt": "Un cube de 1 kg arrive en bas d'un plan incliné CD sans frottements avec une énergie mécanique de 1,96 J (énergie potentielle nulle en C, g = 9,8 N/kg). La hauteur à laquelle il fait demi-tour vaut :",
           "options": [
             "0,2 m",
             "0,5 m",
@@ -952,7 +952,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "2 m"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$h_2$ se déduit de $m g h_2 = E_{m2}$ : la résolution du document donne 0,2 m."
+          "explanation": "Au point d'arrêt, Em = m g h₂ : h₂ = 1,96/(1 × 9,8) = 0,2 m."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p04_q6",
@@ -965,7 +965,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "$E_{pB} = E_{pA}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la relation du §4 : la variation d’énergie mécanique égale le travail des forces de frottement."
+          "explanation": "Avec frottements, la variation d'énergie mécanique égale le travail des forces de frottement : EmB − EmA = W(f⃗)."
         }
       ]
     },
@@ -974,22 +974,22 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
       "order": 5,
       "title": "Applications de la conservation de l’énergie mécanique",
       "summary": "La conservation de l’énergie mécanique donne directement une énergie mécanique de lancement, des vitesses sur une piste lisse et la position où l’énergie cinétique est maximale.",
-      "conceptExplanation": "L’exercice 1 calcule l’énergie mécanique d’une boule de masse 500 g lancée verticalement à 5 m/s depuis une hauteur de 3 m : avec le sol comme niveau de référence, elle vaut 21,25 J.\nL’exercice 4 étudie une voiturette qui part sans vitesse du point A, à l’altitude 3 m, et glisse sur une piste lisse ABCD : le système est conservatif, donc la conservation de l’énergie mécanique donne la vitesse à la bosse C, à l’altitude 2,7 m, et au creux D, à l’altitude 1 m.\nLe même exercice montre que l’énergie cinétique est maximale là où l’altitude est minimale, et que la voiturette ne peut pas dépasser, au-delà de D, un point F situé à la même altitude que A, soit 3 m.\nL’exercice 3 rappelle au passage que l’énergie potentielle de pesanteur dépend de l’altitude et de la masse, mais pas de la vitesse.",
+      "conceptExplanation": "Exemple 1 : une boule de masse 500 g est lancée verticalement à 5 m/s depuis une hauteur de 3 m ; avec le sol comme niveau de référence, son énergie mécanique vaut 21,25 J.\nExemple 2 : une voiturette part sans vitesse du point A, à l'altitude 3 m, et glisse sur une piste lisse ABCD : le système est conservatif, donc la conservation de l'énergie mécanique donne la vitesse à la bosse C, à l'altitude 2,7 m, et au creux D, à l'altitude 1 m.\nL'énergie cinétique est maximale là où l'altitude est minimale, et la voiturette ne peut pas dépasser, au-delà de D, un point F situé à la même altitude que A, soit 3 m.\nRappel : l'énergie potentielle de pesanteur dépend de l'altitude et de la masse, mais pas de la vitesse.",
       "keyRule": "Système conservatif : poser $E_m$ constante, calculer l’énergie au départ, puis l’égalité donne la vitesse ou l’altitude cherchée.",
       "formulas": [
         {
           "name": "Vitesse en un point d’altitude z (départ de A sans vitesse)",
           "formula": "v = \\sqrt{2 g (z_A - z)}",
-          "note": "Obtenue en écrivant $E_{mA} = E_m$ en ce point, comme dans l’exercice 4."
+          "note": "Obtenue en écrivant EmA = Em en ce point."
         },
         {
-          "name": "Énergie mécanique de la boule lancée (exercice 1)",
+          "name": "Énergie mécanique d'une boule lancée",
           "formula": "E_m = \\frac{1}{2} m v^2 + m g h",
           "note": "Avec h l’altitude de lancement et le sol comme référence."
         }
       ],
       "workedExample": {
-        "title": "La voiturette sur la piste lisse (exercice 4)",
+        "title": "La voiturette sur une piste lisse",
         "statement": "Une voiturette part de A sans vitesse, à l’altitude $z_A = 3$ m, et glisse sur une piste lisse jusqu’à la bosse C (altitude 2,7 m) puis au creux D (altitude 1 m), les frottements étant négligeables (g = 10 N/kg). Détermine sa vitesse en C et en D.",
         "methodSteps": [
           "Le système est conservatif : $E_{mA} = E_{mC}$, soit $m g z_A = \\frac{1}{2} m v_C^2 + m g z_C$.",
@@ -997,7 +997,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "De même en D : $v_D = \\sqrt{2 \\times 10 \\times (3 - 1)} = 6{,}32$ m/s.",
           "L’énergie cinétique est maximale au point le plus bas, en D, et la voiturette ne peut pas dépasser au-delà un point situé à 3 m d’altitude."
         ],
-        "conclusion": "La voiturette passe la bosse à 2,45 m/s et le creux à 6,32 m/s : ce sont les résultats de la solution de l’exercice 4."
+        "conclusion": "vC = √(2g(zA − zC)) = √(2 × 10 × 0,3) ≈ 2,45 m/s et vD = √(2 × 10 × 2) ≈ 6,32 m/s."
       },
       "structuredSteps": [
         {
@@ -1018,7 +1018,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "La masse est nulle"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Dans l’exercice 4, la solution commence par constater que les frottements sont négligeables, donc que le système est conservatif."
+            "explanation": "On vérifie d'abord que les frottements sont négligeables, donc que le système est conservatif."
           }
         },
         {
@@ -1027,11 +1027,11 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "stepTitle": "La boule lancée : 21,25 J",
           "stepTheme": "La boule lancée : 21,25 J",
           "stepBadge": "La boule lancée : 21,25 J",
-          "paragraphText": "L’exercice 1 lance une boule de 500 g à 5 m/s depuis une hauteur de 3 m, le sol étant le niveau de référence.\nSon énergie cinétique vaut 6,25 J et son énergie potentielle 15 J, pour une énergie mécanique totale de 21,25 J.",
+          "paragraphText": "Exemple : on lance une boule de 500 g à 5 m/s depuis une hauteur de 3 m, le sol étant le niveau de référence (g = 10 N/kg).\nSon énergie cinétique vaut 6,25 J et son énergie potentielle 15 J, pour une énergie mécanique totale de 21,25 J.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p05_q2",
             "type": "mcq",
-            "prompt": "L’énergie mécanique de la boule de l’exercice 1 à l’instant du lancement vaut :",
+            "prompt": "Une boule de 500 g est lancée verticalement à 5 m/s depuis une hauteur de 3 m (g = 10 N/kg, sol pris comme référence). Son énergie mécanique au lancement vaut :",
             "options": [
               "6,25 J",
               "15 J",
@@ -1048,7 +1048,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "stepTitle": "La bosse C franchie à 2,45 m/s",
           "stepTheme": "La bosse C franchie à 2,45 m/s",
           "stepBadge": "La bosse C franchie à 2,45 m/s",
-          "paragraphText": "La voiturette de l’exercice 4 part de 3 m d’altitude et la bosse C est à 2,7 m : elle n’a perdu que 0,3 m d’altitude.\nLa conservation de l’énergie mécanique donne une vitesse modérée en C, de 2,45 m/s.",
+          "paragraphText": "Exemple : une voiturette part sans vitesse de 3 m d'altitude et une bosse C est à 2,7 m : elle n'a perdu que 0,3 m d'altitude.\nLa conservation de l'énergie mécanique donne une vitesse modérée en C, de 2,45 m/s.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p05_q3",
             "type": "mcq",
@@ -1069,11 +1069,11 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "stepTitle": "L’énergie cinétique maximale au point le plus bas",
           "stepTheme": "L’énergie cinétique maximale au point le plus bas",
           "stepBadge": "L’énergie cinétique maximale au point le plus bas",
-          "paragraphText": "Sur une piste conservatrice, la solution de l’exercice 4 écrit l’énergie cinétique sous la forme $E_c = m g (z_A - z)$.\nElle est donc maximale quand l’altitude z est minimale, c’est-à-dire au creux D de la piste.",
+          "paragraphText": "Sur une piste sans frottements, avec un départ sans vitesse en A, on peut écrire l'énergie cinétique sous la forme $E_c = m g (z_A - z)$.\nElle est donc maximale quand l'altitude z est minimale, c'est-à-dire au point le plus bas de la piste.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p05_q4",
             "type": "mcq",
-            "prompt": "Sur la piste de l’exercice 4, l’énergie cinétique de la voiturette est maximale :",
+            "prompt": "Une voiturette part sans vitesse de A (3 m) sur une piste lisse qui passe par une bosse C (2,7 m) puis un creux D (1 m). Son énergie cinétique est maximale :",
             "options": [
               "Au point de départ A",
               "À la bosse C, la plus haute après A",
@@ -1081,7 +1081,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "Elle est constante partout"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La solution montre que $E_c$ est maximale pour l’altitude minimale, qui correspond à la position D."
+            "explanation": "Ec = m g (zA − z) est maximale quand z est minimale : au creux D."
           }
         },
         {
@@ -1102,7 +1102,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "3 m, la même que celle du point de départ A"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "La solution de l’exercice 4 montre que les points A et F sont au même niveau : $z_F = z_A = 3$ m."
+            "explanation": "Au point d'arrêt F, Ec = 0 : la conservation donne m g zF = m g zA, donc zF = zA = 3 m."
           }
         },
         {
@@ -1111,7 +1111,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "stepTitle": "Piège : l’énergie potentielle ne dépend pas de la vitesse",
           "stepTheme": "Piège : l’énergie potentielle ne dépend pas de la vitesse",
           "stepBadge": "Piège : l’énergie potentielle ne dépend pas de la vitesse",
-          "paragraphText": "La première proposition de l’exercice 3 demande de quoi dépend l’énergie potentielle de pesanteur d’un corps.\nLe corrigé retient l’altitude — et il est rappelé dans la leçon qu’elle dépend aussi de la masse — mais pas la vitesse, qui ne concerne que l’énergie cinétique.",
+          "paragraphText": "De quoi dépend l'énergie potentielle de pesanteur d'un corps ?\nElle dépend de l'altitude et de la masse, mais pas de la vitesse, qui ne concerne que l'énergie cinétique.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p05_q6",
             "type": "mcq",
@@ -1123,7 +1123,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
               "De sa position"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Dans l’exercice 3, la proposition sur l’altitude est la bonne ; la vitesse n’intervient que dans $E_c$."
+            "explanation": "Ep = m g z dépend de la masse et de l'altitude ; la vitesse n'intervient que dans Ec."
           }
         }
       ],
@@ -1139,12 +1139,12 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "La masse est nulle"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Dans l’exercice 4, la solution commence par constater que les frottements sont négligeables, donc que le système est conservatif."
+          "explanation": "On vérifie d'abord que les frottements sont négligeables, donc que le système est conservatif."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p05_q2",
           "type": "mcq",
-          "prompt": "L’énergie mécanique de la boule de l’exercice 1 à l’instant du lancement vaut :",
+          "prompt": "Une boule de 500 g est lancée verticalement à 5 m/s depuis une hauteur de 3 m (g = 10 N/kg, sol pris comme référence). Son énergie mécanique au lancement vaut :",
           "options": [
             "6,25 J",
             "15 J",
@@ -1170,7 +1170,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p05_q4",
           "type": "mcq",
-          "prompt": "Sur la piste de l’exercice 4, l’énergie cinétique de la voiturette est maximale :",
+          "prompt": "Une voiturette part sans vitesse de A (3 m) sur une piste lisse qui passe par une bosse C (2,7 m) puis un creux D (1 m). Son énergie cinétique est maximale :",
           "options": [
             "Au point de départ A",
             "À la bosse C, la plus haute après A",
@@ -1178,7 +1178,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "Elle est constante partout"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La solution montre que $E_c$ est maximale pour l’altitude minimale, qui correspond à la position D."
+          "explanation": "Ec = m g (zA − z) est maximale quand z est minimale : au creux D."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p05_q5",
@@ -1191,7 +1191,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "3 m, la même que celle du point de départ A"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "La solution de l’exercice 4 montre que les points A et F sont au même niveau : $z_F = z_A = 3$ m."
+          "explanation": "Au point d'arrêt F, Ec = 0 : la conservation donne m g zF = m g zA, donc zF = zA = 3 m."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p05_q6",
@@ -1204,7 +1204,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "De sa position"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Dans l’exercice 3, la proposition sur l’altitude est la bonne ; la vitesse n’intervient que dans $E_c$."
+          "explanation": "Ep = m g z dépend de la masse et de l'altitude ; la vitesse n'intervient que dans Ec."
         }
       ]
     }
