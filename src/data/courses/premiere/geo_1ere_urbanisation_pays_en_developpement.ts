@@ -148,7 +148,7 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "stepTitle": "Dater l'urbanisation ivoirienne du Moyen Âge européen",
           "stepTheme": "Dater l'urbanisation ivoirienne du Moyen Âge européen",
           "stepBadge": "Dater l'urbanisation ivoirienne du Moyen Âge européen",
-          "paragraphText": "Piège : l'activité d'application n°1 propose que l'urbanisation de la Côte d'Ivoire date du Moyen Âge.\nLa leçon fait commencer le processus par des cités marchandes du XVIe au XVIIIe siècle, et le fait urbain ne démarre véritablement qu'après l'indépendance.",
+          "paragraphText": "Piège : croire que l'urbanisation de la Côte d'Ivoire date du Moyen Âge.\nLe processus commence par des cités marchandes du XVIe au XVIIIe siècle, et le fait urbain ne démarre véritablement qu'après l'indépendance.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p01_q6",
             "type": "mcq",
@@ -355,7 +355,7 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "stepTitle": "Faire commencer l'explosion urbaine à la colonisation",
           "stepTheme": "Faire commencer l'explosion urbaine à la colonisation",
           "stepBadge": "Faire commencer l'explosion urbaine à la colonisation",
-          "paragraphText": "Piège : l'activité d'application n°1 propose que l'explosion urbaine débute pendant la colonisation.\nLa leçon réserve l'explosion urbaine à la phase postcoloniale : le fait urbain démarre véritablement après l'indépendance.",
+          "paragraphText": "Piège : croire que l'explosion urbaine débute pendant la colonisation.\nL'explosion urbaine appartient à la phase postcoloniale : le fait urbain démarre véritablement après l'indépendance.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p02_q5",
             "type": "mcq",
@@ -601,14 +601,14 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "La situation d'évaluation de Katiola",
-          "stepTheme": "La situation d'évaluation de Katiola",
-          "stepBadge": "La situation d'évaluation de Katiola",
-          "paragraphText": "Exemple tiré de la situation d'évaluation n°1 des exercices : Roland revient à Katiola et découvre une ville métamorphosée, en extension, avec voies bitumées, administration étoffée, supermarchés et boulangeries modernes.\nSylvain nuance : la population reste peu importante et occupée essentiellement par l'agriculture, ce qui interroge le critère d'activité de la ville.",
+          "stepTitle": "Le cas de Katiola",
+          "stepTheme": "Le cas de Katiola",
+          "stepBadge": "Le cas de Katiola",
+          "paragraphText": "Exemple : Roland revient à Katiola et découvre une ville métamorphosée, en extension, avec voies bitumées, administration étoffée, supermarchés et boulangeries modernes.\nSylvain nuance : la population reste peu importante et occupée essentiellement par l'agriculture, ce qui interroge le critère d'activité de la ville.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p03_q6",
             "type": "mcq",
-            "prompt": "Dans la situation de Katiola, quel critère de la ville semble faire défaut selon Sylvain ?",
+            "prompt": "Roland trouve Katiola métamorphosée : voies bitumées, administration étoffée, supermarchés et boulangeries modernes. Sylvain répond que la population reste peu importante et surtout agricole. Quel critère de la ville semble alors faire défaut ?",
             "options": [
               "Le critère de l'ancienneté",
               "Le critère des équipements",
@@ -689,7 +689,7 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p03_q6",
           "type": "mcq",
-          "prompt": "Dans la situation de Katiola, quel critère de la ville semble faire défaut selon Sylvain ?",
+          "prompt": "Roland trouve Katiola métamorphosée : voies bitumées, administration étoffée, supermarchés et boulangeries modernes. Sylvain répond que la population reste peu importante et surtout agricole. Quel critère de la ville semble alors faire défaut ?",
           "options": [
             "Le critère de l'ancienneté",
             "Le critère des équipements",
@@ -711,7 +711,7 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
       "formulas": [],
       "workedExample": {
         "title": "Caractériser l'urbanisation ivoirienne en trois adjectifs",
-        "statement": "La situation d'évaluation des exercices résume : « l'urbanisation en Côte d'Ivoire est un phénomène récent ; elle a connu une évolution accélérée au cours des trois dernières décennies ; le réseau urbain est dominé par Abidjan ». Justifie les deux premiers caractères.",
+        "statement": "On résume ainsi l'urbanisation ivoirienne : « l'urbanisation en Côte d'Ivoire est un phénomène récent ; elle a connu une évolution accélérée au cours des trois dernières décennies ; le réseau urbain est dominé par Abidjan ». Justifie les deux premiers caractères.",
         "methodSteps": [
           "Je justifie « récent » : le fait urbain démarre avec les Européens et se développe après l'indépendance, en 1960 ; avant, de gros bourgs, souvent capitales d'anciens royaumes.",
           "Je justifie « accélérée » par les chiffres : le taux d'urbanisation passe de 4 % en 1961 à 55 % en 2000.",
@@ -811,7 +811,7 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "stepTitle": "Une répartition égale des villes",
           "stepTheme": "Une répartition égale des villes",
           "stepBadge": "Une répartition égale des villes",
-          "paragraphText": "Piège : il existe bien une disparité dans la répartition des villes en Côte d'Ivoire.\nL'activité d'application n°1 classe cette affirmation parmi les vraies, et la leçon parle de déséquilibre urbain.",
+          "paragraphText": "Piège : croire que les villes sont également réparties en Côte d'Ivoire.\nIl existe au contraire une disparité dans la répartition des villes : on parle de déséquilibre urbain.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p04_q5",
             "type": "mcq",
@@ -832,7 +832,7 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "stepTitle": "L'exode rural, facteur d'accélération",
           "stepTheme": "L'exode rural, facteur d'accélération",
           "stepBadge": "L'exode rural, facteur d'accélération",
-          "paragraphText": "Exemple de facteur de croissance démographique urbaine : l'exode rural.\nL'activité d'application classe comme vraie l'affirmation selon laquelle le développement des villes ivoiriennes est imputable à l'exode rural, avec l'immigration étrangère et l'excédent naturel.",
+          "paragraphText": "Exemple de facteur de croissance démographique urbaine : l'exode rural.\nLe développement des villes ivoiriennes est imputable à l'exode rural, avec l'immigration étrangère et l'excédent naturel.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p04_q6",
             "type": "mcq",
@@ -934,7 +934,7 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
       "order": 5,
       "title": "Abidjan, une ville géante",
       "summary": "Présenter Abidjan : 6 millions d'habitants, un district de 2119 km², la ville la plus peuplée de la sous-région après Lagos.",
-      "conceptExplanation": "La ville d'Abidjan se caractérise par sa taille, son étendue et sa population. C'est une très grande métropole comportant plusieurs millions d'habitants (6 millions d'habitants aujourd'hui). Elle est donc la ville la plus peuplée de la sous-région après Lagos au Nigéria.\nC'est une véritable mégalopole, cinq fois plus grande que Paris. On parle aujourd'hui de district, avec une superficie de 2119 km², composé de 10 communes urbaines et de trois nouvelles sous-préfectures : Bingerville, Anyama, Songon.\nLe document 9 de la leçon (« Abidjan, ville capitale », Côte-d'Ivoire Magazine, 1998) confirme ce gigantisme : la ville est cinq fois plus vaste que Paris et comptait environ trois millions d'habitants en 1998, soit environ un cinquième de la population nationale ; les experts annonçaient près de cinq millions d'habitants à l'horizon 2010. Le document 8 (interview du ministre de la Ville, Fraternité Matin, 2020) indique qu'Abidjan, forte de trois millions d'habitants au début des années 2000, culmine aujourd'hui à plus de six millions d'âmes, et que plus de la moitié de la population ivoirienne vit en milieu urbain.",
+      "conceptExplanation": "La ville d'Abidjan se caractérise par sa taille, son étendue et sa population. C'est une très grande métropole comportant plusieurs millions d'habitants (6 millions d'habitants aujourd'hui). Elle est donc la ville la plus peuplée de la sous-région après Lagos au Nigéria.\nC'est une véritable mégalopole, cinq fois plus grande que Paris. On parle aujourd'hui de district, avec une superficie de 2119 km², composé de 10 communes urbaines et de trois nouvelles sous-préfectures : Bingerville, Anyama, Songon.\nUn article de 1998 (« Abidjan, ville capitale », Côte-d'Ivoire Magazine) confirme ce gigantisme : la ville est cinq fois plus vaste que Paris et comptait environ trois millions d'habitants en 1998, soit environ un cinquième de la population nationale ; les experts annonçaient près de cinq millions d'habitants à l'horizon 2010. En 2020, le ministre de la Ville indiquait (Fraternité Matin) qu'Abidjan, forte de trois millions d'habitants au début des années 2000, culmine aujourd'hui à plus de six millions d'âmes, et que plus de la moitié de la population ivoirienne vit en milieu urbain.",
       "keyRule": "Abidjan écrase le réseau urbain ivoirien par sa taille, son étendue et ses 6 millions d'habitants.",
       "formulas": [],
       "workedExample": {
@@ -988,7 +988,7 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
               "À égalité avec Paris"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Après Lagos seulement : c'est le rang donné par la leçon et confirmé par le document 8."
+            "explanation": "Abidjan n'est dépassée que par Lagos dans la sous-région."
           }
         },
         {
@@ -1018,11 +1018,11 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "stepTitle": "Un cinquième de la population nationale en 1998",
           "stepTheme": "Un cinquième de la population nationale en 1998",
           "stepBadge": "Un cinquième de la population nationale en 1998",
-          "paragraphText": "Selon le document 9 (1998), Abidjan comptait environ trois millions d'habitants, soit environ un cinquième de la population nationale.\nSa population n'a cessé de s'accroître sous le double effet des migrations internes et de l'immigration.",
+          "paragraphText": "En 1998, Abidjan comptait environ trois millions d'habitants, soit environ un cinquième de la population nationale.\nSa population n'a cessé de s'accroître sous le double effet des migrations internes et de l'immigration.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p05_q4",
             "type": "mcq",
-            "prompt": "En 1998, la population d'Abidjan représentait, selon le document 9 :",
+            "prompt": "En 1998, Abidjan comptait environ trois millions d'habitants. Sa population représentait alors :",
             "options": [
               "La moitié de la population nationale",
               "La totalité de la population urbaine",
@@ -1060,11 +1060,11 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "stepTitle": "Le quart de la population urbaine",
           "stepTheme": "Le quart de la population urbaine",
           "stepBadge": "Le quart de la population urbaine",
-          "paragraphText": "Exemple tiré de la situation d'évaluation des exercices : Abidjan concentre plus du quart de la population urbaine ivoirienne.\nCette concentration domine tout le réseau urbain du pays.",
+          "paragraphText": "Exemple : Abidjan concentre plus du quart de la population urbaine ivoirienne.\nCette concentration domine tout le réseau urbain du pays.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p05_q6",
             "type": "mcq",
-            "prompt": "Abidjan concentre, selon la situation d'évaluation :",
+            "prompt": "La part de la population urbaine ivoirienne concentrée à Abidjan est de :",
             "options": [
               "La moitié de la population rurale",
               "Moins d'un dixième de la population urbaine",
@@ -1101,7 +1101,7 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
             "À égalité avec Paris"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Après Lagos seulement : c'est le rang donné par la leçon et confirmé par le document 8."
+          "explanation": "Abidjan n'est dépassée que par Lagos dans la sous-région."
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p05_q3",
@@ -1119,7 +1119,7 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p05_q4",
           "type": "mcq",
-          "prompt": "En 1998, la population d'Abidjan représentait, selon le document 9 :",
+          "prompt": "En 1998, Abidjan comptait environ trois millions d'habitants. Sa population représentait alors :",
           "options": [
             "La moitié de la population nationale",
             "La totalité de la population urbaine",
@@ -1145,7 +1145,7 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p05_q6",
           "type": "mcq",
-          "prompt": "Abidjan concentre, selon la situation d'évaluation :",
+          "prompt": "La part de la population urbaine ivoirienne concentrée à Abidjan est de :",
           "options": [
             "La moitié de la population rurale",
             "Moins d'un dixième de la population urbaine",
@@ -1162,12 +1162,12 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
       "order": 6,
       "title": "Les fonctions de la ville d'Abidjan",
       "summary": "Présenter Abidjan comme capitale économique, culturelle et régionale, ville de commandement et ville relais.",
-      "conceptExplanation": "Abidjan est une ville capitale économique, culturelle et régionale. Elle concentre les sièges des institutions économiques comme la BCEAO et abrite le port autonome, qui est le poumon de l'économie ivoirienne. Sur le plan culturel, elle abrite les grandes universités, les grandes écoles et les grands centres de recherche.\nC'est une ville de commandement, ou leader, car elle exerce une influence absolue sur les autres villes de l'intérieur, qui dépendent d'elle à tous les niveaux. C'est le phénomène de macrocéphalie urbaine. Abidjan abrite également les appareils de commandement comme la présidence, les blocs ministériels, la primature, les ambassades et les sièges des institutions.\nElle est une ville relais pour les pays de la sous-région grâce à l'importance de ses infrastructures : aéroport international, chemin de fer, réseau routier dense. Le document 9 ajoute qu'à la faveur des années de forte croissance, elle est devenue le principal pôle de développement de l'Afrique de l'Ouest, abritant de nombreuses ambassades, des délégations régionales de sociétés multinationales et la plupart des organismes d'aide multilatérale du système des Nations unies, et qu'elle sert de débouché aux pays enclavés du Sahel.",
+      "conceptExplanation": "Abidjan est une ville capitale économique, culturelle et régionale. Elle concentre les sièges des institutions économiques comme la BCEAO et abrite le port autonome, qui est le poumon de l'économie ivoirienne. Sur le plan culturel, elle abrite les grandes universités, les grandes écoles et les grands centres de recherche.\nC'est une ville de commandement, ou leader, car elle exerce une influence absolue sur les autres villes de l'intérieur, qui dépendent d'elle à tous les niveaux. C'est le phénomène de macrocéphalie urbaine. Abidjan abrite également les appareils de commandement comme la présidence, les blocs ministériels, la primature, les ambassades et les sièges des institutions.\nElle est une ville relais pour les pays de la sous-région grâce à l'importance de ses infrastructures : aéroport international, chemin de fer, réseau routier dense. À la faveur des années de forte croissance, elle est devenue le principal pôle de développement de l'Afrique de l'Ouest, abritant de nombreuses ambassades, des délégations régionales de sociétés multinationales et la plupart des organismes d'aide multilatérale du système des Nations unies, et elle sert de débouché aux pays enclavés du Sahel.",
       "keyRule": "Capitale économique, culturelle et régionale, Abidjan commande tout le pays : c'est la macrocéphalie urbaine.",
       "formulas": [],
       "workedExample": {
         "title": "Compléter le texte à trous sur Abidjan",
-        "statement": "L'activité d'application n°2 demande de compléter un texte avec les mots suivants : commandement, Côte d'Ivoire, agglomération, d'Abidjan, multifonctionnelle, communes, sous-région, ville. Reconstitue les idées de ce texte.",
+        "statement": "Complète un texte sur Abidjan avec les mots suivants : commandement, Côte d'Ivoire, agglomération, d'Abidjan, multifonctionnelle, communes, sous-région, ville. Reconstitue les idées de ce texte.",
         "methodSteps": [
           "Je complète l'identité : la ville d'Abidjan est une grande agglomération composée de plusieurs communes.",
           "Je qualifie la ville : une ville multidimensionnelle et multifonctionnelle, située au sud de la Côte d'Ivoire.",
@@ -1390,12 +1390,12 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
       "order": 7,
       "title": "Les problèmes urbains en Côte d'Ivoire",
       "summary": "Lister les problèmes urbains : croissance non maîtrisée, crise des services de base, paupérisation et pathologies sociales.",
-      "conceptExplanation": "Les problèmes urbains ivoiriens sont multiples. D'abord, la non-maîtrise de la croissance de l'espace urbain : échec de la planification urbaine ; absence de viabilisation des nouveaux lotissements dans les périphéries urbaines ; non-respect des normes et dispositions préconisées par les plans d'urbanisme.\nEnsuite, la crise généralisée des services urbains de base : insuffisance et vétusté des moyens de transport ; faible accès à l'eau et à l'électricité ; insuffisances des classes au primaire, au secondaire et au supérieur ; offres insuffisantes des services de santé.\nS'y ajoute la paupérisation croissante des populations urbaines : détérioration constante des conditions de vie, cherté de la vie et du logement ; développement du chômage et du sous-emploi ; prolifération des quartiers précaires avec les installations anarchiques ; spéculation foncière dans les grandes villes.\nEnfin, le développement des pathologies sociales : développement de la délinquance juvénile, du banditisme et de la criminalité ; propagation du VIH SIDA. Le document 2 de la leçon précise qu'à Abidjan, plus de 10 % de la population vit dans des quartiers pauvres, qu'un ménage urbain sur quatre n'a pas accès à l'eau potable et que 58 % des ménages urbains ne bénéficient pas des services de ramassage des ordures ménagères.",
+      "conceptExplanation": "Les problèmes urbains ivoiriens sont multiples. D'abord, la non-maîtrise de la croissance de l'espace urbain : échec de la planification urbaine ; absence de viabilisation des nouveaux lotissements dans les périphéries urbaines ; non-respect des normes et dispositions préconisées par les plans d'urbanisme.\nEnsuite, la crise généralisée des services urbains de base : insuffisance et vétusté des moyens de transport ; faible accès à l'eau et à l'électricité ; insuffisances des classes au primaire, au secondaire et au supérieur ; offres insuffisantes des services de santé.\nS'y ajoute la paupérisation croissante des populations urbaines : détérioration constante des conditions de vie, cherté de la vie et du logement ; développement du chômage et du sous-emploi ; prolifération des quartiers précaires avec les installations anarchiques ; spéculation foncière dans les grandes villes.\nEnfin, le développement des pathologies sociales : développement de la délinquance juvénile, du banditisme et de la criminalité ; propagation du VIH SIDA. En chiffres : à Abidjan, plus de 10 % de la population vit dans des quartiers pauvres, un ménage urbain sur quatre n'a pas accès à l'eau potable et 58 % des ménages urbains ne bénéficient pas des services de ramassage des ordures ménagères.",
       "keyRule": "Croissance spatiale non maîtrisée, services de base en crise, paupérisation et pathologies sociales : quatre familles de problèmes.",
       "formulas": [],
       "workedExample": {
-        "title": "Classer les problèmes urbains de l'activité n°3",
-        "statement": "L'activité d'application n°3 demande de classer dix problèmes en problèmes d'équipements, problèmes sociaux et problèmes environnementaux : chômage, insalubrité, exode rural, quartiers précaires, mauvaise gestion des ordures ménagères, manque de structures sanitaires, difficulté d'accès à l'eau potable, insécurité grandissante, difficile évacuation des eaux usées, insuffisance d'établissements scolaires.",
+        "title": "Classer dix problèmes urbains",
+        "statement": "Classe ces dix problèmes en problèmes d'équipements, problèmes sociaux et problèmes environnementaux : chômage, insalubrité, exode rural, quartiers précaires, mauvaise gestion des ordures ménagères, manque de structures sanitaires, difficulté d'accès à l'eau potable, insécurité grandissante, difficile évacuation des eaux usées, insuffisance d'établissements scolaires.",
         "methodSteps": [
           "Je range parmi les problèmes d'équipements : le manque de structures sanitaires, la difficulté d'accès à l'eau potable et l'insuffisance d'établissements scolaires.",
           "Je range parmi les problèmes sociaux : le chômage, les quartiers précaires et l'insécurité grandissante.",
@@ -1453,11 +1453,11 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "stepTitle": "Un ménage urbain sur quatre sans eau potable",
           "stepTheme": "Un ménage urbain sur quatre sans eau potable",
           "stepBadge": "Un ménage urbain sur quatre sans eau potable",
-          "paragraphText": "Exemple chiffré du document 2 : en milieu urbain, un ménage sur quatre n'a pas accès à l'eau potable.\nLe même document indique que 58 % des ménages urbains ne bénéficient pas des services de ramassage des ordures ménagères.",
+          "paragraphText": "Exemple chiffré : en milieu urbain ivoirien, un ménage sur quatre n'a pas accès à l'eau potable.\nDe plus, 58 % des ménages urbains ne bénéficient pas des services de ramassage des ordures ménagères.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p07_q3",
             "type": "mcq",
-            "prompt": "Selon le document 2, la part des ménages urbains sans ramassage des ordures ménagères est de :",
+            "prompt": "En Côte d'Ivoire, la part des ménages urbains qui ne bénéficient pas des services de ramassage des ordures ménagères est de :",
             "options": [
               "10 %",
               "25 %",
@@ -1465,7 +1465,7 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
               "83,7 %"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "58 % des ménages urbains sans ramassage des ordures : c'est le chiffre du document 2."
+            "explanation": "58 % des ménages urbains n'ont pas de ramassage des ordures ménagères."
           }
         },
         {
@@ -1516,11 +1516,11 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "stepTitle": "Une urbanisation maîtrisée et sans crise",
           "stepTheme": "Une urbanisation maîtrisée et sans crise",
           "stepBadge": "Une urbanisation maîtrisée et sans crise",
-          "paragraphText": "Piège : le ministre de la Ville, dans la situation d'apprentissage (journal de la RTI1 du dimanche 16 février 2020), parle d'une urbanisation accélérée et incontrôlée.\nLa crise des villes ivoiriennes résulte précisément de cette absence de maîtrise.",
+          "paragraphText": "Piège : croire que l'urbanisation ivoirienne est maîtrisée. Le 16 février 2020, au journal de la RTI1, le ministre de la Ville parlait d'une urbanisation accélérée et incontrôlée.\nLa crise des villes ivoiriennes résulte précisément de cette absence de maîtrise.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p07_q6",
             "type": "mcq",
-            "prompt": "Selon le ministre cité dans la situation d'apprentissage, la crise des villes résulte :",
+            "prompt": "En 2020, le ministre ivoirien de la Ville expliquait la crise des villes du pays par :",
             "options": [
               "D'une urbanisation lente et planifiée",
               "D'un manque de population urbaine",
@@ -1562,7 +1562,7 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p07_q3",
           "type": "mcq",
-          "prompt": "Selon le document 2, la part des ménages urbains sans ramassage des ordures ménagères est de :",
+          "prompt": "En Côte d'Ivoire, la part des ménages urbains qui ne bénéficient pas des services de ramassage des ordures ménagères est de :",
           "options": [
             "10 %",
             "25 %",
@@ -1570,7 +1570,7 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
             "83,7 %"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "58 % des ménages urbains sans ramassage des ordures : c'est le chiffre du document 2."
+          "explanation": "58 % des ménages urbains n'ont pas de ramassage des ordures ménagères."
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p07_q4",
@@ -1601,7 +1601,7 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p07_q6",
           "type": "mcq",
-          "prompt": "Selon le ministre cité dans la situation d'apprentissage, la crise des villes résulte :",
+          "prompt": "En 2020, le ministre ivoirien de la Ville expliquait la crise des villes du pays par :",
           "options": [
             "D'une urbanisation lente et planifiée",
             "D'un manque de population urbaine",
@@ -1618,12 +1618,12 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
       "order": 8,
       "title": "Vers une gestion urbaine durable",
       "summary": "Présenter la gouvernance urbaine participative et le financement du développement urbain durable.",
-      "conceptExplanation": "Face aux problèmes urbains, la leçon propose une gestion urbaine durable. Elle passe d'abord par la promotion de la gouvernance urbaine. Celle-ci implique trois types d'acteurs : les autorités publiques, le secteur privé et la société civile. C'est une approche participative qui met l'accent sur la participation des citadins à la gestion et à l'amélioration de la cité, la transparence dans la gestion et l'amélioration de la cité, et l'accès à l'information.\nElle passe ensuite par le financement du développement urbain durable : le transfert effectif des compétences aux collectivités territoriales par le pouvoir central ; le renforcement des moyens financiers des communes, à travers le relèvement de leur part dans le budget, leur mise à disposition diligente et le civisme fiscal.\nLa conclusion de la leçon rappelle que les pays en voie de développement, notamment la Côte d'Ivoire, connaissent une urbanisation récente, accélérée et mal maîtrisée, qui engendre de nombreux problèmes nécessitant des mesures vigoureuses ; inciter les Ivoiriens à payer leurs impôts pourrait aider l'État dans la prise en charge de tous ses problèmes urbains. Le document 8 définit la ville durable comme la ville intelligente, productrice et inclusive, c'est-à-dire la ville verte et résiliente, où chaque citoyen dispose des services sociaux de base.",
+      "conceptExplanation": "Face aux problèmes urbains, on propose une gestion urbaine durable. Elle passe d'abord par la promotion de la gouvernance urbaine. Celle-ci implique trois types d'acteurs : les autorités publiques, le secteur privé et la société civile. C'est une approche participative qui met l'accent sur la participation des citadins à la gestion et à l'amélioration de la cité, la transparence dans la gestion et l'amélioration de la cité, et l'accès à l'information.\nElle passe ensuite par le financement du développement urbain durable : le transfert effectif des compétences aux collectivités territoriales par le pouvoir central ; le renforcement des moyens financiers des communes, à travers le relèvement de leur part dans le budget, leur mise à disposition diligente et le civisme fiscal.\nEn conclusion, les pays en voie de développement, notamment la Côte d'Ivoire, connaissent une urbanisation récente, accélérée et mal maîtrisée, qui engendre de nombreux problèmes nécessitant des mesures vigoureuses ; inciter les Ivoiriens à payer leurs impôts pourrait aider l'État dans la prise en charge de tous ses problèmes urbains. Le ministre de la Ville définit la ville durable comme la ville intelligente, productrice et inclusive, c'est-à-dire la ville verte et résiliente, où chaque citoyen dispose des services sociaux de base.",
       "keyRule": "Gouvernance participative à trois acteurs et financement renforcé des communes, notamment par le civisme fiscal.",
       "formulas": [],
       "workedExample": {
         "title": "Commenter l'appel du ministre à une urbanisation durable",
-        "statement": "La situation d'évaluation demande de commenter la proposition du ministre de la Ville : « Nous devons unir nos efforts pour une urbanisation durable dans notre pays. » Appuie ton commentaire sur les solutions de la leçon.",
+        "statement": "Le ministre de la Ville déclare : « Nous devons unir nos efforts pour une urbanisation durable dans notre pays. » Commente cette proposition en t'appuyant sur les solutions de gestion urbaine durable.",
         "methodSteps": [
           "Je définis l'effort collectif : la gouvernance urbaine implique les autorités publiques, le secteur privé et la société civile.",
           "Je précise l'approche : participation des citadins, transparence dans la gestion et accès à l'information.",
@@ -1723,7 +1723,7 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "stepTitle": "L'État seul responsable de tout",
           "stepTheme": "L'État seul responsable de tout",
           "stepBadge": "L'État seul responsable de tout",
-          "paragraphText": "Piège : la situation d'évaluation des exercices affirme que la résolution des problèmes urbains est du ressort de l'État, ce qui doit être discuté.\nLa leçon répartit la gestion durable entre autorités publiques, secteur privé et société civile, avec la participation des citadins.",
+          "paragraphText": "Piège : affirmer que la résolution des problèmes urbains est du seul ressort de l'État.\nLa gestion durable se répartit entre autorités publiques, secteur privé et société civile, avec la participation des citadins.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p08_q5",
             "type": "mcq",
@@ -1741,14 +1741,14 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "La ville durable du document 8",
-          "stepTheme": "La ville durable du document 8",
-          "stepBadge": "La ville durable du document 8",
-          "paragraphText": "Exemple de définition donnée dans le document 8 : la ville durable est la ville intelligente, productrice et inclusive, c'est-à-dire la ville verte et résiliente.\nDans la ville inclusive, chaque citoyen dispose des services sociaux de base : école, santé, espaces culturels et sportifs.",
+          "stepTitle": "La ville durable selon le ministre de la Ville",
+          "stepTheme": "La ville durable selon le ministre de la Ville",
+          "stepBadge": "La ville durable selon le ministre de la Ville",
+          "paragraphText": "Exemple de définition : la ville durable est la ville intelligente, productrice et inclusive, c'est-à-dire la ville verte et résiliente.\nDans la ville inclusive, chaque citoyen dispose des services sociaux de base : école, santé, espaces culturels et sportifs.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p08_q6",
             "type": "mcq",
-            "prompt": "Dans le document 8, la ville inclusive garantit à chaque citoyen :",
+            "prompt": "La ville inclusive, composante de la ville durable, garantit à chaque citoyen :",
             "options": [
               "Uniquement un logement précaire",
               "Uniquement des routes bitumées",
@@ -1829,7 +1829,7 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p08_q6",
           "type": "mcq",
-          "prompt": "Dans le document 8, la ville inclusive garantit à chaque citoyen :",
+          "prompt": "La ville inclusive, composante de la ville durable, garantit à chaque citoyen :",
           "options": [
             "Uniquement un logement précaire",
             "Uniquement des routes bitumées",
