@@ -22,12 +22,12 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
       "order": 1,
       "title": "Définir la conclusion du commentaire",
       "summary": "Comprendre que la conclusion est la dernière partie du devoir, consacrée à une prise de position.",
-      "conceptExplanation": "La conclusion est la dernière partie du devoir. Elle consiste en une prise de position par rapport à l’intérêt du texte.\nCette prise de position doit être précédée du bilan du débat engagé au niveau de la critique externe.\nDans la situation d’apprentissage, les élèves de la Première A1 du Lycée Moderne de Man, après la rédaction de l’introduction du commentaire de texte philosophique, sont informés qu’ils auront à rédiger une conclusion et recherchent ses éléments constitutifs, la manière de les agencer et de la construire.\nL’activité d’application sur les définitions retient que la conclusion est l’étape finale du commentaire de texte qui fait le bilan du débat engagé et propose une solution personnelle à celui-ci.",
+      "conceptExplanation": "La conclusion est la dernière partie du devoir. Elle consiste en une prise de position par rapport à l’intérêt du texte.\nCette prise de position doit être précédée du bilan du débat engagé au niveau de la critique externe.\nAprès avoir appris à rédiger l’introduction du commentaire de texte philosophique, on recherche les éléments constitutifs de la conclusion, la manière de les agencer et de la construire.\nDéfinition à retenir : la conclusion est l’étape finale du commentaire de texte qui fait le bilan du débat engagé et propose une solution personnelle à celui-ci.",
       "keyRule": "Dernière partie du devoir : bilan d’abord, prise de position ensuite, jamais l’inverse.",
       "formulas": [],
       "workedExample": {
         "title": "Choisir la bonne définition de la conclusion",
-        "statement": "Parmi les propositions de l’activité d’application, laquelle définit correctement la conclusion du commentaire de texte philosophique ?",
+        "statement": "Parmi ces propositions — poser le problème et donner sa solution immédiate ; présenter le texte et sa structure ; définir les mots essentiels ; faire le bilan du débat engagé et proposer une solution personnelle — laquelle définit correctement la conclusion du commentaire de texte philosophique ?",
         "methodSteps": [
           "Écarter la proposition qui la présente comme la dernière étape de la méthode de lecture consistant seulement à prendre une position personnelle, sans bilan.",
           "Écarter la proposition qui en fait l’étape qui pose le problème du texte et en donne la solution : c’est confondre avec le travail sur la problématique.",
@@ -84,11 +84,11 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "stepTitle": "Bilan et solution personnelle",
           "stepTheme": "Bilan et solution personnelle",
           "stepBadge": "Bilan et solution personnelle",
-          "paragraphText": "Selon l’activité d’application, la conclusion est l’étape finale du commentaire de texte.\nElle fait le bilan du débat engagé et propose une solution personnelle à celui-ci.",
+          "paragraphText": "La conclusion est l’étape finale du commentaire de texte.\nElle fait le bilan du débat engagé et propose une solution personnelle à celui-ci.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p01_q3",
             "type": "mcq",
-            "prompt": "Selon la définition retenue dans l’activité, la conclusion :",
+            "prompt": "Par définition, la conclusion du commentaire de texte philosophique :",
             "options": [
               "Pose le problème et donne sa solution immédiate",
               "Présente le texte et sa structure",
@@ -123,14 +123,14 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "La situation du Lycée Moderne de Man",
-          "stepTheme": "La situation du Lycée Moderne de Man",
-          "stepBadge": "La situation du Lycée Moderne de Man",
-          "paragraphText": "Exemple : les élèves de Première A1 du Lycée Moderne de Man, après la rédaction de l’introduction.\nIls recherchent les éléments constitutifs de la conclusion, la manière de les agencer et de la construire.",
+          "stepTitle": "Ce que l’on cherche pour la conclusion",
+          "stepTheme": "Ce que l’on cherche pour la conclusion",
+          "stepBadge": "Ce que l’on cherche pour la conclusion",
+          "paragraphText": "Exemple : des élèves de Première ont rédigé l’introduction de leur commentaire.\nIls recherchent maintenant les éléments constitutifs de la conclusion, la manière de les agencer et de la construire.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p01_q5",
             "type": "mcq",
-            "prompt": "Dans la situation d’apprentissage, les élèves recherchent :",
+            "prompt": "Des élèves qui ont déjà rédigé l’introduction de leur commentaire de texte philosophique préparent maintenant la conclusion. Ils recherchent :",
             "options": [
               "Les connecteurs logiques du texte",
               "Les éléments constitutifs de la conclusion, leur agencement et sa construction",
@@ -172,7 +172,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p01_q3",
           "type": "mcq",
-          "prompt": "Selon la définition retenue dans l’activité, la conclusion :",
+          "prompt": "Par définition, la conclusion du commentaire de texte philosophique :",
           "options": [
             "Pose le problème et donne sa solution immédiate",
             "Présente le texte et sa structure",
@@ -198,7 +198,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p01_q5",
           "type": "mcq",
-          "prompt": "Dans la situation d’apprentissage, les élèves recherchent :",
+          "prompt": "Des élèves qui ont déjà rédigé l’introduction de leur commentaire de texte philosophique préparent maintenant la conclusion. Ils recherchent :",
           "options": [
             "Les connecteurs logiques du texte",
             "Les éléments constitutifs de la conclusion, leur agencement et sa construction",
@@ -215,12 +215,12 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
       "order": 2,
       "title": "Les éléments constitutifs de la conclusion",
       "summary": "Connaître les deux éléments essentiels : bilan de la discussion et prise de position personnelle.",
-      "conceptExplanation": "Les éléments essentiels de la conclusion sont : le bilan de la discussion et la prise de position personnelle.\nL’activité d’application demande d’écrire Vrai devant les éléments permettant de rédiger la conclusion et Faux devant ceux qui ne correspondent pas. Son corrigé juge Vrai la proposition « bilan de la discussion, position personnelle sur le débat ».\nLe même corrigé juge Faux les propositions « thèse, bilan, enjeu », « rappel du thème et du problème, thèse, bilan » et « bilan, ouverture du débat ».",
+      "conceptExplanation": "Les éléments essentiels de la conclusion sont : le bilan de la discussion et la prise de position personnelle.\nParmi les propositions « bilan de la discussion, position personnelle sur le débat », « thèse, bilan, enjeu », « rappel du thème et du problème, thèse, bilan » et « bilan, ouverture du débat », seule la première est vraie.\nLes trois autres sont fausses : elles ajoutent des éléments de l’introduction ou oublient la prise de position personnelle.",
       "keyRule": "Deux éléments essentiels seulement : bilan de la discussion et prise de position personnelle.",
       "formulas": [],
       "workedExample": {
-        "title": "Appliquer le corrigé Vrai ou Faux de l’activité",
-        "statement": "Parmi quatre propositions, laquelle le corrigé de l’activité juge-t-il vraie pour rédiger la conclusion ?",
+        "title": "Repérer la bonne combinaison d’éléments",
+        "statement": "Parmi ces quatre propositions — « thèse, bilan, enjeu » ; « bilan de la discussion, position personnelle sur le débat » ; « rappel du thème et du problème, thèse, bilan » ; « bilan, ouverture du débat » — laquelle donne les éléments permettant de rédiger la conclusion ?",
         "methodSteps": [
           "Thèse, bilan, enjeu : Faux.",
           "Bilan de la discussion, position personnelle sur le débat : Vrai.",
@@ -254,14 +254,14 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
         {
           "stepNumber": 2,
           "stepKind": "propriete",
-          "stepTitle": "Le corrigé Vrai de l’activité",
-          "stepTheme": "Le corrigé Vrai de l’activité",
-          "stepBadge": "Le corrigé Vrai de l’activité",
-          "paragraphText": "Corrigé de l’activité d’application : la proposition « bilan de la discussion, position personnelle sur le débat » est jugée Vrai.\nC’est la seule proposition jugée vraie parmi les quatre proposées.",
+          "stepTitle": "La seule proposition vraie",
+          "stepTheme": "La seule proposition vraie",
+          "stepBadge": "La seule proposition vraie",
+          "paragraphText": "La proposition « bilan de la discussion, position personnelle sur le débat » est vraie.\nC’est la seule vraie parmi les quatre combinaisons habituellement proposées.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p02_q2",
             "type": "mcq",
-            "prompt": "La proposition jugée Vrai dans le corrigé est :",
+            "prompt": "Quelle proposition donne correctement les éléments essentiels de la conclusion ?",
             "options": [
               "Thèse, bilan, enjeu",
               "Bilan de la discussion, position personnelle sur le débat",
@@ -278,11 +278,11 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "stepTitle": "Ajouter l’ouverture du débat",
           "stepTheme": "Ajouter l’ouverture du débat",
           "stepBadge": "Ajouter l’ouverture du débat",
-          "paragraphText": "Piège du corrigé : la proposition « bilan, ouverture du débat » est jugée Faux.\nL’ouverture du débat ne remplace pas la prise de position personnelle parmi les éléments essentiels énumérés.",
+          "paragraphText": "Piège : la proposition « bilan, ouverture du débat » est fausse.\nL’ouverture du débat ne remplace pas la prise de position personnelle parmi les éléments essentiels.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p02_q3",
             "type": "mcq",
-            "prompt": "La proposition « bilan, ouverture du débat » est jugée dans le corrigé :",
+            "prompt": "Les éléments essentiels de la conclusion sont le bilan et la prise de position personnelle. La proposition « bilan, ouverture du débat » est donc :",
             "options": [
               "Vrai",
               "Vrai uniquement pour Epictète",
@@ -290,7 +290,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
               "Sans réponse"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé écrit Faux devant cette proposition."
+            "explanation": "Il manque la prise de position personnelle : la proposition est fausse."
           }
         },
         {
@@ -299,7 +299,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "stepTitle": "Mélanger avec l’introduction",
           "stepTheme": "Mélanger avec l’introduction",
           "stepBadge": "Mélanger avec l’introduction",
-          "paragraphText": "Autre piège du corrigé : « rappel du thème et du problème, thèse, bilan » est jugé Faux.\nLe rappel du thème, du problème et de la thèse relève du travail de présentation du texte, non des éléments essentiels de la conclusion.",
+          "paragraphText": "Autre piège : « rappel du thème et du problème, thèse, bilan » est faux.\nLe rappel du thème, du problème et de la thèse relève du travail de présentation du texte, non des éléments essentiels de la conclusion.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p02_q4",
             "type": "mcq",
@@ -311,7 +311,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
               "Faux"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le corrigé écrit Faux : ce mélange ne donne pas les éléments de la conclusion."
+            "explanation": "Ce mélange reprend l’introduction et oublie la prise de position : il ne donne pas les éléments de la conclusion."
           }
         },
         {
@@ -320,7 +320,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "stepTitle": "Thèse, bilan, enjeu : Faux",
           "stepTheme": "Thèse, bilan, enjeu : Faux",
           "stepBadge": "Thèse, bilan, enjeu : Faux",
-          "paragraphText": "Exemple du corrigé : la proposition « thèse, bilan, enjeu » est jugée Faux.\nMalgré la présence du mot bilan, l’ajout de la thèse et de l’enjeu rend la proposition fausse.",
+          "paragraphText": "Exemple : la proposition « thèse, bilan, enjeu » est fausse.\nMalgré la présence du mot bilan, l’ajout de la thèse et de l’enjeu rend la proposition fausse.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p02_q5",
             "type": "mcq",
@@ -353,7 +353,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p02_q2",
           "type": "mcq",
-          "prompt": "La proposition jugée Vrai dans le corrigé est :",
+          "prompt": "Quelle proposition donne correctement les éléments essentiels de la conclusion ?",
           "options": [
             "Thèse, bilan, enjeu",
             "Bilan de la discussion, position personnelle sur le débat",
@@ -366,7 +366,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p02_q3",
           "type": "mcq",
-          "prompt": "La proposition « bilan, ouverture du débat » est jugée dans le corrigé :",
+          "prompt": "Les éléments essentiels de la conclusion sont le bilan et la prise de position personnelle. La proposition « bilan, ouverture du débat » est donc :",
           "options": [
             "Vrai",
             "Vrai uniquement pour Epictète",
@@ -374,7 +374,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
             "Sans réponse"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé écrit Faux devant cette proposition."
+          "explanation": "Il manque la prise de position personnelle : la proposition est fausse."
         },
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p02_q4",
@@ -387,7 +387,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
             "Faux"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le corrigé écrit Faux : ce mélange ne donne pas les éléments de la conclusion."
+          "explanation": "Ce mélange reprend l’introduction et oublie la prise de position : il ne donne pas les éléments de la conclusion."
         },
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p02_q5",
@@ -409,18 +409,18 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
       "order": 3,
       "title": "Construire la conclusion",
       "summary": "Agencer bilan et prise de position, en ouvrant par une expression qui annonce la fin du travail.",
-      "conceptExplanation": "La construction de la conclusion consiste à agencer de manière cohérente les éléments constitutifs que sont le bilan de la discussion et la prise de position personnelle.\nIl est conseillé de la commencer par des expressions telles que : en définitive, au terme de notre travail, en somme, pour indiquer au lecteur que nous sommes à la fin de notre travail.\nLe corrigé de la situation d’évaluation sur Epictète et le corrigé sur Pascal commencent tous deux leur conclusion rédigée par « En définitive ».",
+      "conceptExplanation": "La construction de la conclusion consiste à agencer de manière cohérente les éléments constitutifs que sont le bilan de la discussion et la prise de position personnelle.\nIl est conseillé de la commencer par des expressions telles que : en définitive, au terme de notre travail, en somme, pour indiquer au lecteur que nous sommes à la fin de notre travail.\nPar exemple, les conclusions rédigées sur un texte d’Epictète et sur un texte de Pascal commencent toutes deux par « En définitive ».",
       "keyRule": "Commence par « en définitive » ou une expression équivalente, puis enchaîne bilan et position personnelle.",
       "formulas": [],
       "workedExample": {
-        "title": "Construire la conclusion du texte de Pascal (corrigé)",
-        "statement": "À partir du bilan et de la position personnelle donnés dans le corrigé, reconstitue la conclusion du texte de Pascal.",
+        "title": "Construire la conclusion d’un commentaire sur Pascal",
+        "statement": "Pour un texte de Pascal sur la pensée, le bilan est : la pensée apparaît comme le seul trait distinctif de l’homme, mais certaines de ses lacunes ont conduit à la psychanalyse freudienne qui infirme cette position. La position personnelle est : l’homme se définit par la conscience mais il est déterminé par l’inconscient. Rédige la conclusion.",
         "methodSteps": [
           "Ouverture : commencer par « En définitive », expression qui annonce la fin du travail.",
           "Bilan de la réflexion : la pensée apparaît comme le seul trait distinctif de l’homme, mais certaines lacunes de celle-ci ont conduit à l’avènement de la psychanalyse freudienne qui infirme cette position.",
           "Position personnelle : même si la conscience définit l’homme, il est déterminé par l’inconscient, ce qui fait de lui un être pluridimensionnel."
         ],
-        "conclusion": "La conclusion corrigée enchaîne ouverture, bilan et position personnelle en un seul texte."
+        "conclusion": "La conclusion enchaîne l’expression d’ouverture (« En définitive »), le bilan et la position personnelle en un seul texte."
       },
       "structuredSteps": [
         {
@@ -492,11 +492,11 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "stepTitle": "« En définitive » chez Epictète et Pascal",
           "stepTheme": "« En définitive » chez Epictète et Pascal",
           "stepBadge": "« En définitive » chez Epictète et Pascal",
-          "paragraphText": "Exemple : les deux conclusions rédigées des corrigés commencent par « En définitive ».\nCelle sur Epictète comme celle sur Pascal appliquent le conseil de la leçon.",
+          "paragraphText": "Exemple : deux conclusions rédigées, l’une sur un texte d’Epictète, l’autre sur un texte de Pascal, commencent par « En définitive ».\nToutes deux appliquent le conseil : annoncer au lecteur la fin du travail.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p03_q4",
             "type": "mcq",
-            "prompt": "Les conclusions corrigées sur Epictète et sur Pascal commencent par :",
+            "prompt": "Pour annoncer au lecteur la fin du travail, une conclusion de commentaire commence de préférence par :",
             "options": [
               "Premièrement",
               "Il est bon de redire",
@@ -504,7 +504,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
               "En définitive"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "« En définitive » ouvre les deux conclusions rédigées des corrigés."
+            "explanation": "« En définitive », comme « en somme » ou « au terme de notre travail », annonce la fin du devoir."
           }
         },
         {
@@ -572,7 +572,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p03_q4",
           "type": "mcq",
-          "prompt": "Les conclusions corrigées sur Epictète et sur Pascal commencent par :",
+          "prompt": "Pour annoncer au lecteur la fin du travail, une conclusion de commentaire commence de préférence par :",
           "options": [
             "Premièrement",
             "Il est bon de redire",
@@ -580,7 +580,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
             "En définitive"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "« En définitive » ouvre les deux conclusions rédigées des corrigés."
+          "explanation": "« En définitive », comme « en somme » ou « au terme de notre travail », annonce la fin du devoir."
         },
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p03_q5",
@@ -601,13 +601,13 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
       "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04",
       "order": 4,
       "title": "Applications : conclusions d’Epictète et de Pascal",
-      "summary": "Lire les conclusions rédigées des corrigés sur Epictète et sur Pascal.",
-      "conceptExplanation": "Conclusion corrigée du texte d’Epictète : en définitive, si pour Epictète et certains moralistes de l’Antiquité le philosophe et son disciple doivent observer la propreté et la décence en vue d’améliorer leur statut social, pour d’autres penseurs tels que les cyniques, la beauté corporelle est inessentielle pour le philosophe. Au demeurant, à notre sens, la propreté du corps va de pair avec celle de l’esprit.\nPour le texte de Pascal, le corrigé dégage d’abord les éléments : bilan de la réflexion, la pensée apparaît comme le seul trait distinctif de l’homme, mais certaines lacunes de celle-ci ont conduit à l’avènement de la psychanalyse freudienne qui infirme cette position ; position personnelle, l’homme se définit par la conscience, mais il est déterminé par l’inconscient, il est un être pluridimensionnel.\nLa conclusion rédigée de Pascal retient que même si la conscience définit l’homme, il est déterminé par l’inconscient, ce qui fait de lui un être pluridimensionnel.",
-      "keyRule": "Dans chaque corrigé, repère le bilan qui résume le débat, puis la phrase de position personnelle.",
+      "summary": "Lire deux conclusions rédigées, sur Epictète et sur Pascal.",
+      "conceptExplanation": "Conclusion d’un commentaire sur un texte d’Epictète consacré à la propreté du philosophe : en définitive, si pour Epictète et certains moralistes de l’Antiquité le philosophe et son disciple doivent observer la propreté et la décence en vue d’améliorer leur statut social, pour d’autres penseurs tels que les cyniques, la beauté corporelle est inessentielle pour le philosophe. Au demeurant, à notre sens, la propreté du corps va de pair avec celle de l’esprit.\nPour un texte de Pascal sur la pensée, on dégage d’abord les éléments : bilan de la réflexion, la pensée apparaît comme le seul trait distinctif de l’homme, mais certaines lacunes de celle-ci ont conduit à l’avènement de la psychanalyse freudienne qui infirme cette position ; position personnelle, l’homme se définit par la conscience, mais il est déterminé par l’inconscient, il est un être pluridimensionnel.\nLa conclusion rédigée sur Pascal retient que même si la conscience définit l’homme, il est déterminé par l’inconscient, ce qui fait de lui un être pluridimensionnel.",
+      "keyRule": "Dans chaque conclusion, repère le bilan qui résume le débat, puis la phrase de position personnelle.",
       "formulas": [],
       "workedExample": {
-        "title": "Relire la conclusion corrigée du texte d’Epictète",
-        "statement": "Reconstitue la conclusion corrigée du texte d’Epictète en distinguant bilan et position personnelle.",
+        "title": "Relire une conclusion sur Epictète",
+        "statement": "Voici une conclusion sur un texte d’Epictète : « En définitive, si pour Epictète et certains moralistes de l’Antiquité le philosophe doit observer la propreté et la décence pour améliorer son statut social, pour les cyniques la beauté corporelle est inessentielle. Au demeurant, à notre sens, la propreté du corps va de pair avec celle de l’esprit. » Distingue le bilan et la position personnelle.",
         "methodSteps": [
           "Bilan, premier versant : pour Epictète et certains moralistes de l’Antiquité, le philosophe et son disciple doivent observer la propreté et la décence en vue d’améliorer leur statut social.",
           "Bilan, second versant : pour d’autres penseurs tels que les cyniques, la beauté corporelle est inessentielle pour le philosophe.",
@@ -622,11 +622,11 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "stepTitle": "Le bilan chez Epictète : deux versants",
           "stepTheme": "Le bilan chez Epictète : deux versants",
           "stepBadge": "Le bilan chez Epictète : deux versants",
-          "paragraphText": "Bilan du corrigé sur Epictète.\n• Pour Epictète et certains moralistes de l’Antiquité : observer la propreté et la décence pour améliorer le statut social\n• Pour les cyniques : la beauté corporelle est inessentielle pour le philosophe",
+          "paragraphText": "Bilan d’une conclusion sur un texte d’Epictète consacré à la propreté du philosophe.\n• Pour Epictète et certains moralistes de l’Antiquité : observer la propreté et la décence pour améliorer le statut social\n• Pour les cyniques : la beauté corporelle est inessentielle pour le philosophe",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04_q1",
             "type": "mcq",
-            "prompt": "Dans le bilan du corrigé, les cyniques soutiennent que :",
+            "prompt": "Dans le bilan d’un commentaire sur Epictète, qui prône la propreté et la décence du philosophe, les cyniques soutiennent que :",
             "options": [
               "La propreté améliore le statut social",
               "La beauté corporelle est inessentielle pour le philosophe",
@@ -643,11 +643,11 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "stepTitle": "La position personnelle chez Epictète",
           "stepTheme": "La position personnelle chez Epictète",
           "stepBadge": "La position personnelle chez Epictète",
-          "paragraphText": "Position personnelle du corrigé sur Epictète : « Au demeurant, à notre sens, la propreté du corps va de pair avec celle de l’esprit. »\nElle vient après le bilan des deux positions du débat.",
+          "paragraphText": "Position personnelle de la conclusion sur Epictète : « Au demeurant, à notre sens, la propreté du corps va de pair avec celle de l’esprit. »\nElle vient après le bilan des deux positions du débat.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04_q2",
             "type": "mcq",
-            "prompt": "La position personnelle du corrigé sur Epictète est :",
+            "prompt": "Une conclusion sur Epictète oppose d’abord Epictète (propreté et décence du philosophe) aux cyniques (beauté corporelle inessentielle), puis ajoute « Au demeurant, à notre sens… ». La position personnelle qui suit est :",
             "options": [
               "Le philosophe doit négliger son apparence",
               "La beauté corporelle est inessentielle",
@@ -664,11 +664,11 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "stepTitle": "Les éléments à dégager chez Pascal",
           "stepTheme": "Les éléments à dégager chez Pascal",
           "stepBadge": "Les éléments à dégager chez Pascal",
-          "paragraphText": "Situation d’évaluation sur Pascal : il faut d’abord dégager les éléments de la problématique destinés à la rédaction de la conclusion.\nLe corrigé retient le bilan de la réflexion et la position personnelle.",
+          "paragraphText": "Méthode : pour un texte de Pascal sur la pensée, il faut d’abord dégager les éléments destinés à la rédaction de la conclusion.\nOn retient le bilan de la réflexion et la position personnelle.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04_q3",
             "type": "mcq",
-            "prompt": "Pour le texte de Pascal, le corrigé dégage avant la rédaction :",
+            "prompt": "Avant de rédiger la conclusion d’un commentaire sur un texte de Pascal, on dégage :",
             "options": [
               "Le thème et la structure logique",
               "L’intention et l’enjeu",
@@ -676,7 +676,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
               "Le bilan de la réflexion et la position personnelle"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Ce sont les deux éléments destinés à la conclusion, dégagés dans le corrigé."
+            "explanation": "Ce sont les deux éléments essentiels de toute conclusion."
           }
         },
         {
@@ -685,7 +685,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "stepTitle": "Le bilan chez Pascal et la psychanalyse",
           "stepTheme": "Le bilan chez Pascal et la psychanalyse",
           "stepBadge": "Le bilan chez Pascal et la psychanalyse",
-          "paragraphText": "Bilan du corrigé sur Pascal : la pensée apparaît comme le seul trait distinctif de l’homme.\nMais certaines lacunes de celle-ci ont conduit à l’avènement de la psychanalyse freudienne, qui infirme cette position.",
+          "paragraphText": "Bilan d’une conclusion sur un texte de Pascal : la pensée apparaît comme le seul trait distinctif de l’homme.\nMais certaines lacunes de celle-ci ont conduit à l’avènement de la psychanalyse freudienne, qui infirme cette position.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04_q4",
             "type": "mcq",
@@ -697,7 +697,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
               "La définition de la conscience"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le corrigé rattache l’infirmation aux lacunes de la pensée et à la psychanalyse freudienne."
+            "explanation": "Les lacunes de la pensée consciente ont conduit à la psychanalyse freudienne, qui infirme cette position."
           }
         },
         {
@@ -706,11 +706,11 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "stepTitle": "Un être pluridimensionnel",
           "stepTheme": "Un être pluridimensionnel",
           "stepBadge": "Un être pluridimensionnel",
-          "paragraphText": "Position personnelle du corrigé sur Pascal : l’homme se définit par la conscience, mais il est déterminé par l’inconscient.\nConclusion rédigée : il est un être pluridimensionnel.",
+          "paragraphText": "Position personnelle d’une conclusion sur Pascal : l’homme se définit par la conscience, mais il est déterminé par l’inconscient.\nConclusion rédigée : il est un être pluridimensionnel.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04_q5",
             "type": "mcq",
-            "prompt": "La position personnelle du corrigé sur Pascal conclut que l’homme est :",
+            "prompt": "Après un bilan où la psychanalyse freudienne nuance l’idée de Pascal selon laquelle la pensée fait la grandeur de l’homme, la position personnelle conclut que l’homme est :",
             "options": [
               "Un roseau faible sans pensée",
               "Un être pluridimensionnel, défini par la conscience mais déterminé par l’inconscient",
@@ -718,7 +718,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
               "Un philosophe qui néglige sa tenue"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Conscience et inconscient : l’homme pluridimensionnel du corrigé."
+            "explanation": "Conscience et inconscient réunis : l’homme est un être pluridimensionnel."
           }
         },
         {
@@ -727,11 +727,11 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "stepTitle": "Confondre bilan et position chez Pascal",
           "stepTheme": "Confondre bilan et position chez Pascal",
           "stepBadge": "Confondre bilan et position chez Pascal",
-          "paragraphText": "Piège : présenter la psychanalyse freudienne comme l’opinion personnelle du candidat.\nDans le corrigé, elle relève du bilan de la réflexion ; la position personnelle porte sur la conscience, l’inconscient et l’être pluridimensionnel.",
+          "paragraphText": "Piège : présenter la psychanalyse freudienne comme l’opinion personnelle du candidat.\nDans une conclusion sur Pascal, elle relève du bilan de la réflexion ; la position personnelle porte sur la conscience, l’inconscient et l’être pluridimensionnel.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04_q6",
             "type": "mcq",
-            "prompt": "Dans le corrigé sur Pascal, la mention de la psychanalyse freudienne relève :",
+            "prompt": "Dans une conclusion sur un texte de Pascal, la mention de la psychanalyse freudienne, qui infirme l’idée de la pensée comme seul trait distinctif de l’homme, relève :",
             "options": [
               "De la position personnelle",
               "De l’ouverture de l’introduction",
@@ -747,7 +747,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04_q1",
           "type": "mcq",
-          "prompt": "Dans le bilan du corrigé, les cyniques soutiennent que :",
+          "prompt": "Dans le bilan d’un commentaire sur Epictète, qui prône la propreté et la décence du philosophe, les cyniques soutiennent que :",
           "options": [
             "La propreté améliore le statut social",
             "La beauté corporelle est inessentielle pour le philosophe",
@@ -760,7 +760,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04_q2",
           "type": "mcq",
-          "prompt": "La position personnelle du corrigé sur Epictète est :",
+          "prompt": "Une conclusion sur Epictète oppose d’abord Epictète (propreté et décence du philosophe) aux cyniques (beauté corporelle inessentielle), puis ajoute « Au demeurant, à notre sens… ». La position personnelle qui suit est :",
           "options": [
             "Le philosophe doit négliger son apparence",
             "La beauté corporelle est inessentielle",
@@ -773,7 +773,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04_q3",
           "type": "mcq",
-          "prompt": "Pour le texte de Pascal, le corrigé dégage avant la rédaction :",
+          "prompt": "Avant de rédiger la conclusion d’un commentaire sur un texte de Pascal, on dégage :",
           "options": [
             "Le thème et la structure logique",
             "L’intention et l’enjeu",
@@ -781,7 +781,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
             "Le bilan de la réflexion et la position personnelle"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Ce sont les deux éléments destinés à la conclusion, dégagés dans le corrigé."
+          "explanation": "Ce sont les deux éléments essentiels de toute conclusion."
         },
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04_q4",
@@ -794,12 +794,12 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
             "La définition de la conscience"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le corrigé rattache l’infirmation aux lacunes de la pensée et à la psychanalyse freudienne."
+          "explanation": "Les lacunes de la pensée consciente ont conduit à la psychanalyse freudienne, qui infirme cette position."
         },
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04_q5",
           "type": "mcq",
-          "prompt": "La position personnelle du corrigé sur Pascal conclut que l’homme est :",
+          "prompt": "Après un bilan où la psychanalyse freudienne nuance l’idée de Pascal selon laquelle la pensée fait la grandeur de l’homme, la position personnelle conclut que l’homme est :",
           "options": [
             "Un roseau faible sans pensée",
             "Un être pluridimensionnel, défini par la conscience mais déterminé par l’inconscient",
@@ -807,12 +807,12 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
             "Un philosophe qui néglige sa tenue"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Conscience et inconscient : l’homme pluridimensionnel du corrigé."
+          "explanation": "Conscience et inconscient réunis : l’homme est un être pluridimensionnel."
         },
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04_q6",
           "type": "mcq",
-          "prompt": "Dans le corrigé sur Pascal, la mention de la psychanalyse freudienne relève :",
+          "prompt": "Dans une conclusion sur un texte de Pascal, la mention de la psychanalyse freudienne, qui infirme l’idée de la pensée comme seul trait distinctif de l’homme, relève :",
           "options": [
             "De la position personnelle",
             "De l’ouverture de l’introduction",

@@ -27,7 +27,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La limite de $2x - 1$ en $5$ (exercice de fixation)",
+        "title": "La limite de $2x - 1$ en $5$",
         "statement": "Soit $f$ la fonction définie sur $\\mathbb{R}$ par $f(x) = 2x - 1$. Parmi les affirmations $\\lim_{x \\to 5} f(x) = 8$, $\\lim_{x \\to 5} f(x) = 5$ et $\\lim_{x \\to 5} f(x) = 9$, laquelle est correcte ?",
         "methodSteps": [
           "On remplace $x$ par $5$ dans l’expression de $f$ : $2 \\times 5 - 1$.",
@@ -85,7 +85,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           "stepTitle": "Vérifier une limite par le calcul",
           "stepTheme": "Vérifier une limite par le calcul",
           "stepBadge": "Vérifier une limite par le calcul",
-          "paragraphText": "• Méthode de l’exercice de fixation : pour $f(x) = 2x - 1$, on calcule la valeur visée en remplaçant $x$ par $5$.\nOn obtient $2 \\times 5 - 1 = 9$, ce qui départage les affirmations proposées.",
+          "paragraphText": "• Méthode : pour $f(x) = 2x - 1$, on calcule la valeur visée en remplaçant $x$ par $5$.\nOn obtient $2 \\times 5 - 1 = 9$, ce qui départage les affirmations proposées.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p01_q3",
             "type": "mcq",
@@ -97,7 +97,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
               "$9$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "On calcule $2 \\times 5 - 1 = 9$ : c’est le corrigé de l’exercice de fixation."
+            "explanation": "La fonction affine $2x - 1$ est continue : on remplace $x$ par $5$, $2 \\times 5 - 1 = 9$."
           }
         },
         {
@@ -106,7 +106,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           "stepTitle": "Des valeurs plausibles mais fausses",
           "stepTheme": "Des valeurs plausibles mais fausses",
           "stepBadge": "Des valeurs plausibles mais fausses",
-          "paragraphText": "• Piège de l’exercice de fixation : les valeurs $8$ et $5$ sont proposées pour la limite de $2x - 1$ en $5$, mais le corrigé les déclare fausses.\nSeule la valeur $9$, obtenue par le calcul, est correcte.",
+          "paragraphText": "• Piège : les valeurs $8$ et $5$ peuvent sembler plausibles pour la limite de $2x - 1$ en $5$, mais elles sont fausses.\nSeule la valeur $9$, obtenue par le calcul, est correcte.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p01_q4",
             "type": "mcq",
@@ -118,7 +118,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
               "Non, la limite vaut $10$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le corrigé répond Faux à cette affirmation : $2 \\times 5 - 1 = 9$."
+            "explanation": "L’affirmation est fausse : $2 \\times 5 - 1 = 9$, et non $8$."
           }
         },
         {
@@ -202,7 +202,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
             "$9$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "On calcule $2 \\times 5 - 1 = 9$ : c’est le corrigé de l’exercice de fixation."
+          "explanation": "La fonction affine $2x - 1$ est continue : on remplace $x$ par $5$, $2 \\times 5 - 1 = 9$."
         },
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p01_q4",
@@ -215,7 +215,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
             "Non, la limite vaut $10$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le corrigé répond Faux à cette affirmation : $2 \\times 5 - 1 = 9$."
+          "explanation": "L’affirmation est fausse : $2 \\times 5 - 1 = 9$, et non $8$."
         },
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p01_q5",
@@ -250,7 +250,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
       "order": 2,
       "title": "Notion de continuité en un point",
       "summary": "Définir la continuité en un point $a$ par l’égalité entre la limite en $a$ et l’image $f(a)$.",
-      "conceptExplanation": "Propriété : soit $f$ une fonction définie en $a$. Si $f$ admet une limite en $a$, alors $\\lim_{x \\to a} f(x) = f(a)$.\nDéfinition : soit $f$ une fonction et $a$ un élément de l’ensemble de définition de $f$. On dit que la fonction $f$ est continue en $a$ lorsque $f$ admet une limite en $a$, c’est-à-dire lorsque $\\lim_{x \\to a} f(x) = f(a)$.\nExemple de la leçon : une fonction définie sur $\\mathbb{R}^*$ est continue en $2$ car elle est définie en $2$ et sa limite en $2$ égale son image en $2$ ; elle n’est pas continue en $0$ car elle n’est pas définie en $0$.\nRemarque : pour qu’une fonction $f$ soit continue en $a$, il est nécessaire qu’elle soit définie en $a$. Sur les figures de la leçon, la courbe d’une fonction continue en $a$ passe par le point d’abscisse $a$ sans rupture en ce point ; dans l’exercice graphique, ce sont les figures 3 et 5 qui présentent une fonction continue en $a$.",
+      "conceptExplanation": "Propriété : soit $f$ une fonction définie en $a$. Si $f$ admet une limite en $a$, alors $\\lim_{x \\to a} f(x) = f(a)$.\nDéfinition : soit $f$ une fonction et $a$ un élément de l’ensemble de définition de $f$. On dit que la fonction $f$ est continue en $a$ lorsque $f$ admet une limite en $a$, c’est-à-dire lorsque $\\lim_{x \\to a} f(x) = f(a)$.\nExemple : la fonction inverse $x \\mapsto \\frac{1}{x}$, définie sur $\\mathbb{R}^*$, est continue en $2$ car elle est définie en $2$ et sa limite en $2$ égale son image en $2$ ; elle n’est pas continue en $0$ car elle n’est pas définie en $0$.\nRemarque : pour qu’une fonction $f$ soit continue en $a$, il est nécessaire qu’elle soit définie en $a$. Sur un graphique, la courbe d’une fonction continue en $a$ passe par le point d’abscisse $a$ sans rupture en ce point.",
       "keyRule": "Continuité en $a$ égale : $f$ définie en $a$ et limite en $a$ égale à $f(a)$ ; sans image en $a$, pas de continuité.",
       "formulas": [
         {
@@ -260,7 +260,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La continuité de $x^2 + 3$ en $2$ (exercice 2)",
+        "title": "La continuité de $x^2 + 3$ en $2$",
         "statement": "La fonction $f$ de $\\mathbb{R}$ vers $\\mathbb{R}$ est définie par $f(x) = x^2 + 3$. Étudie la continuité de $f$ en $2$.",
         "methodSteps": [
           "La fonction $f$ est une fonction polynôme, définie sur $\\mathbb{R}$ : elle est en particulier définie en $2$.",
@@ -339,11 +339,11 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           "stepTitle": "Être définie en a est nécessaire",
           "stepTheme": "Être définie en a est nécessaire",
           "stepBadge": "Être définie en a est nécessaire",
-          "paragraphText": "• Exercice de fixation : pour une fonction définie sur $\\mathbb{R}^*$, l’affirmation $\\lim_{x \\to 0} f(x) = f(0)$ est fausse et la fonction n’admet pas de limite en $0$.\nEn revanche, elle admet une limite en $-2$, point de son ensemble de définition.",
+          "paragraphText": "• Exemple : pour la fonction inverse $x \\mapsto \\frac{1}{x}$, définie sur $\\mathbb{R}^*$, l’égalité $\\lim_{x \\to 0} f(x) = f(0)$ n’a pas de sens, car $f(0)$ n’existe pas, et la fonction n’admet pas de limite en $0$.\nEn revanche, elle admet une limite en $-2$, point de son ensemble de définition.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p02_q4",
             "type": "mcq",
-            "prompt": "Selon le corrigé de l’exercice de fixation, la fonction définie sur $\\mathbb{R}^*$ admet-elle une limite en $0$ ?",
+            "prompt": "La fonction inverse $f : x \\mapsto \\frac{1}{x}$ est définie sur $\\mathbb{R}^*$. Admet-elle une limite en $0$ ?",
             "options": [
               "Non, elle n’admet pas de limite en $0$",
               "Oui, et cette limite vaut $f(0)$",
@@ -351,7 +351,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
               "Oui, car elle admet une limite en $-2$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le corrigé répond Faux aux affirmations portant sur le point $0$, où la fonction n’est pas définie."
+            "explanation": "$f$ n’est pas définie en $0$ et ses valeurs deviennent infiniment grandes près de $0$ : elle n’admet pas de limite (finie) en $0$."
           }
         },
         {
@@ -360,32 +360,32 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           "stepTitle": "Lire la continuité sur un graphique",
           "stepTheme": "Lire la continuité sur un graphique",
           "stepBadge": "Lire la continuité sur un graphique",
-          "paragraphText": "• Illustration graphique de la leçon : dans chacun des trois premiers cas présentés, la courbe passe par le point d’abscisse $a$ sans rupture en ce point et la fonction est continue en $a$.\nDans l’exercice graphique corrigé, ce sont les figures 3 et 5 qui présentent une fonction continue en $a$.",
+          "paragraphText": "• Lecture graphique : la courbe d’une fonction continue en $a$ passe par le point d’abscisse $a$ sans rupture en ce point.\nSi la courbe fait un saut, ou si le point d’abscisse $a$ manque, la fonction n’est pas continue en $a$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p02_q5",
             "type": "mcq",
-            "prompt": "Dans l’exercice graphique de la leçon, quelles figures présentent une fonction continue en $a$ ?",
+            "prompt": "Sur un graphique, à quoi reconnaît-on qu’une fonction est continue en $a$ ?",
             "options": [
-              "Les figures 1 et 2",
-              "Les figures 3 et 5",
-              "Les figures 4 et 6",
-              "Toutes les figures"
+              "La courbe présente un saut au point d’abscisse $a$",
+              "La courbe passe par le point d’abscisse $a$ sans rupture en ce point",
+              "La courbe s’arrête juste avant le point d’abscisse $a$",
+              "Il suffit que la courbe existe à gauche de $a$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est le corrigé de l’exercice de fixation sur les figures."
+            "explanation": "Une fonction continue en $a$ a une courbe qui passe par le point d’abscisse $a$ sans saut ni trou."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "La courbe morcelée de la situation d’apprentissage",
-          "stepTheme": "La courbe morcelée de la situation d’apprentissage",
-          "stepBadge": "La courbe morcelée de la situation d’apprentissage",
-          "paragraphText": "• Situation d’apprentissage : la fonction définie par $f(x) = x^2$ si $x \\in ]-\\infty ; 1]$ et $f(x) = x + 2$ si $x \\in ]1 ; +\\infty[$ a une courbe morcelée en deux parties au point d’abscisse $1$.\nEn $1$, la première expression donne $f(1) = 1$ alors que la seconde donnerait $3$ : c’est cette particularité que la continuité permet d’expliquer.",
+          "stepTitle": "Une courbe morcelée en deux parties",
+          "stepTheme": "Une courbe morcelée en deux parties",
+          "stepBadge": "Une courbe morcelée en deux parties",
+          "paragraphText": "• Exemple : la fonction définie par $f(x) = x^2$ si $x \\in ]-\\infty ; 1]$ et $f(x) = x + 2$ si $x \\in ]1 ; +\\infty[$ a une courbe morcelée en deux parties au point d’abscisse $1$.\nEn $1$, la première expression donne $f(1) = 1$ alors que la seconde donnerait $3$ : c’est cette particularité que la continuité permet d’expliquer.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p02_q6",
             "type": "mcq",
-            "prompt": "Pour cette fonction, que vaut $f(1)$ ?",
+            "prompt": "La fonction $f$ est définie par $f(x) = x^2$ si $x \\leq 1$ et $f(x) = x + 2$ si $x > 1$. Que vaut $f(1)$ ?",
             "options": [
               "$3$",
               "$2$",
@@ -440,7 +440,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p02_q4",
           "type": "mcq",
-          "prompt": "Selon le corrigé de l’exercice de fixation, la fonction définie sur $\\mathbb{R}^*$ admet-elle une limite en $0$ ?",
+          "prompt": "La fonction inverse $f : x \\mapsto \\frac{1}{x}$ est définie sur $\\mathbb{R}^*$. Admet-elle une limite en $0$ ?",
           "options": [
             "Non, elle n’admet pas de limite en $0$",
             "Oui, et cette limite vaut $f(0)$",
@@ -448,25 +448,25 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
             "Oui, car elle admet une limite en $-2$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le corrigé répond Faux aux affirmations portant sur le point $0$, où la fonction n’est pas définie."
+          "explanation": "$f$ n’est pas définie en $0$ et ses valeurs deviennent infiniment grandes près de $0$ : elle n’admet pas de limite (finie) en $0$."
         },
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p02_q5",
           "type": "mcq",
-          "prompt": "Dans l’exercice graphique de la leçon, quelles figures présentent une fonction continue en $a$ ?",
+          "prompt": "Sur un graphique, à quoi reconnaît-on qu’une fonction est continue en $a$ ?",
           "options": [
-            "Les figures 1 et 2",
-            "Les figures 3 et 5",
-            "Les figures 4 et 6",
-            "Toutes les figures"
+            "La courbe présente un saut au point d’abscisse $a$",
+            "La courbe passe par le point d’abscisse $a$ sans rupture en ce point",
+            "La courbe s’arrête juste avant le point d’abscisse $a$",
+            "Il suffit que la courbe existe à gauche de $a$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est le corrigé de l’exercice de fixation sur les figures."
+          "explanation": "Une fonction continue en $a$ a une courbe qui passe par le point d’abscisse $a$ sans saut ni trou."
         },
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p02_q6",
           "type": "mcq",
-          "prompt": "Pour cette fonction, que vaut $f(1)$ ?",
+          "prompt": "La fonction $f$ est définie par $f(x) = x^2$ si $x \\leq 1$ et $f(x) = x + 2$ si $x > 1$. Que vaut $f(1)$ ?",
           "options": [
             "$3$",
             "$2$",
@@ -497,7 +497,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Les limites des fonctions élémentaires (exercice de fixation)",
+        "title": "Les limites des fonctions élémentaires",
         "statement": "Complète les égalités suivantes : $\\lim_{x \\to 15} \\cos x$, $\\lim_{x \\to -3} x^2$, $\\lim_{x \\to 49} \\sqrt{x}$, $\\lim_{x \\to -1{,}8} |x|$ et $\\lim_{x \\to 3} \\frac{1}{x}$.",
         "methodSteps": [
           "Les fonctions élémentaires sont continues en tout élément de leur ensemble de définition : chaque limite est l’image du point.",
@@ -532,10 +532,10 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "stepNumber": 2,
           "stepKind": "exemple",
-          "stepTitle": "Trois limites élémentaires du corrigé",
-          "stepTheme": "Trois limites élémentaires du corrigé",
-          "stepBadge": "Trois limites élémentaires du corrigé",
-          "paragraphText": "• Corrigé de l’exercice de fixation : $\\lim_{x \\to -3} x^2 = 9$, $\\lim_{x \\to -1{,}8} |x| = 1{,}8$ et $\\lim_{x \\to 3} \\frac{1}{x} = \\frac{1}{3}$.\nChaque fois, la limite est l’image du point par la fonction élémentaire.",
+          "stepTitle": "Trois limites élémentaires",
+          "stepTheme": "Trois limites élémentaires",
+          "stepBadge": "Trois limites élémentaires",
+          "paragraphText": "• Exemples : $\\lim_{x \\to -3} x^2 = 9$, $\\lim_{x \\to -1{,}8} |x| = 1{,}8$ et $\\lim_{x \\to 3} \\frac{1}{x} = \\frac{1}{3}$.\nChaque fois, la limite est l’image du point par la fonction élémentaire.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p03_q2",
             "type": "mcq",
@@ -598,11 +598,11 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           "stepTitle": "Justifier que $f^2$, $f - g$ et $4f$ sont continues en $5$",
           "stepTheme": "Justifier que $f^2$, $f - g$ et $4f$ sont continues en $5$",
           "stepBadge": "Justifier que $f^2$, $f - g$ et $4f$ sont continues en $5$",
-          "paragraphText": "• Exercice de fixation : $f$ et $g$ sont continues en $5$ ; $f^2$ est le produit $f \\times f$, donc continue en $5$.\n$-g$ est continue en $5$, donc $f - g = f + (-g)$ est continue en $5$, et $4f$ est continue en $5$ comme multiple de $f$.",
+          "paragraphText": "• Exemple : $f$ et $g$ sont continues en $5$ ; $f^2$ est le produit $f \\times f$, donc continue en $5$.\n$-g$ est continue en $5$, donc $f - g = f + (-g)$ est continue en $5$, et $4f$ est continue en $5$ comme multiple de $f$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p03_q5",
             "type": "mcq",
-            "prompt": "Pourquoi $f^2$ est-elle continue en $5$ dans cet exercice ?",
+            "prompt": "Les fonctions $f$ et $g$ sont continues en $5$. Pourquoi $f^2$ est-elle continue en $5$ ?",
             "options": [
               "Parce que $5$ est impair",
               "Parce que $f^2$ est le produit de $f$ par $f$, deux fonctions continues en $5$",
@@ -610,7 +610,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
               "Parce que $g$ est continue en $5$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est le corrigé : le produit de deux fonctions continues en un point est continu en ce point."
+            "explanation": "Le produit de deux fonctions continues en un point est continu en ce point : $f^2 = f \\times f$."
           }
         },
         {
@@ -691,7 +691,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p03_q5",
           "type": "mcq",
-          "prompt": "Pourquoi $f^2$ est-elle continue en $5$ dans cet exercice ?",
+          "prompt": "Les fonctions $f$ et $g$ sont continues en $5$. Pourquoi $f^2$ est-elle continue en $5$ ?",
           "options": [
             "Parce que $5$ est impair",
             "Parce que $f^2$ est le produit de $f$ par $f$, deux fonctions continues en $5$",
@@ -699,7 +699,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
             "Parce que $g$ est continue en $5$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est le corrigé : le produit de deux fonctions continues en un point est continu en ce point."
+          "explanation": "Le produit de deux fonctions continues en un point est continu en ce point : $f^2 = f \\times f$."
         },
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p03_q6",
@@ -721,7 +721,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
       "order": 4,
       "title": "Limites à gauche et à droite en un point",
       "summary": "Définir et noter les limites à gauche et à droite en $a$, et les calculer sur une fonction définie par morceaux.",
-      "conceptExplanation": "Présentation : lorsqu’on choisit $x$ dans $]-\\infty ; a[$ et suffisamment proche de $a$, $f(x)$ est très proche d’un nombre $l$. On dit alors que $l$ est la limite de $f$ à gauche en $a$ et on note $\\lim_{x \\to a, x < a} f(x) = l$.\nLorsqu’on choisit $x$ dans $]a ; +\\infty[$ et suffisamment proche de $a$, $f(x)$ est très proche d’un nombre $l'$. On dit alors que $l'$ est la limite de $f$ à droite en $a$ et on note $\\lim_{x \\to a, x > a} f(x) = l'$.\nExemple de l’exercice de fixation : pour la fonction définie par $f(x) = x^2$ si $x \\in ]-\\infty ; 3]$ et $f(x) = 2x + 1$ si $x \\in ]3 ; +\\infty[$, la limite à gauche en $3$ vaut $9$ et la limite à droite en $3$ vaut $7$.",
+      "conceptExplanation": "Présentation : lorsqu’on choisit $x$ dans $]-\\infty ; a[$ et suffisamment proche de $a$, $f(x)$ est très proche d’un nombre $l$. On dit alors que $l$ est la limite de $f$ à gauche en $a$ et on note $\\lim_{x \\to a, x < a} f(x) = l$.\nLorsqu’on choisit $x$ dans $]a ; +\\infty[$ et suffisamment proche de $a$, $f(x)$ est très proche d’un nombre $l'$. On dit alors que $l'$ est la limite de $f$ à droite en $a$ et on note $\\lim_{x \\to a, x > a} f(x) = l'$.\nExemple : pour la fonction définie par $f(x) = x^2$ si $x \\in ]-\\infty ; 3]$ et $f(x) = 2x + 1$ si $x \\in ]3 ; +\\infty[$, la limite à gauche en $3$ vaut $9$ et la limite à droite en $3$ vaut $7$.",
       "keyRule": "À gauche, on approche $a$ avec des $x$ plus petits que $a$ ; à droite, avec des $x$ plus grands que $a$ : choisis l’expression valable du bon côté.",
       "formulas": [
         {
@@ -734,7 +734,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Les limites latérales en $3$ (exercice de fixation)",
+        "title": "Les limites latérales en $3$",
         "statement": "On considère la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = x^2$ si $x \\in ]-\\infty ; 3]$ et $f(x) = 2x + 1$ si $x \\in ]3 ; +\\infty[$. Détermine la limite de $f$ à gauche en $3$ et sa limite à droite en $3$.",
         "methodSteps": [
           "À gauche en $3$, on utilise l’expression $x^2$ : la limite vaut $3^2 = 9$.",
@@ -791,11 +791,11 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           "stepTitle": "La limite à gauche en 3",
           "stepTheme": "La limite à gauche en 3",
           "stepBadge": "La limite à gauche en 3",
-          "paragraphText": "• Exercice de fixation : à gauche en $3$, la fonction est donnée par $f(x) = x^2$.\nLa limite à gauche en $3$ vaut donc $3^2 = 9$.",
+          "paragraphText": "• Exemple : à gauche en $3$, la fonction est donnée par $f(x) = x^2$.\nLa limite à gauche en $3$ vaut donc $3^2 = 9$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p04_q3",
             "type": "mcq",
-            "prompt": "Pour cette fonction, que vaut la limite à gauche en $3$ ?",
+            "prompt": "La fonction $f$ est définie par $f(x) = x^2$ si $x \\leq 3$ et $f(x) = 2x + 1$ si $x > 3$. Que vaut sa limite à gauche en $3$ ?",
             "options": [
               "$9$",
               "$7$",
@@ -812,11 +812,11 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           "stepTitle": "La limite à droite en 3",
           "stepTheme": "La limite à droite en 3",
           "stepBadge": "La limite à droite en 3",
-          "paragraphText": "• Exercice de fixation : à droite en $3$, la fonction est donnée par $f(x) = 2x + 1$.\nLa limite à droite en $3$ vaut donc $2 \\times 3 + 1 = 7$, ce qui rend vraie l’affirmation $\\lim_{x \\to 3, x > 3} f(x) = 7$ du corrigé.",
+          "paragraphText": "• Exemple : à droite en $3$, la fonction est donnée par $f(x) = 2x + 1$.\nLa limite à droite en $3$ vaut donc $2 \\times 3 + 1 = 7$ : on écrit $\\lim_{x \\to 3, x > 3} f(x) = 7$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p04_q4",
             "type": "mcq",
-            "prompt": "Pour cette fonction, que vaut la limite à droite en $3$ ?",
+            "prompt": "La fonction $f$ est définie par $f(x) = x^2$ si $x \\leq 3$ et $f(x) = 2x + 1$ si $x > 3$. Que vaut sa limite à droite en $3$ ?",
             "options": [
               "$9$",
               "$3$",
@@ -833,7 +833,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           "stepTitle": "Ne pas inverser les deux notations",
           "stepTheme": "Ne pas inverser les deux notations",
           "stepBadge": "Ne pas inverser les deux notations",
-          "paragraphText": "• Piège relevé par le corrigé : l’affirmation « la limite de $f$ à gauche en $3$ se note avec la condition $x > 3$ » est fausse.\nLe signe sous la limite indique le côté d’approche : $x < a$ pour la gauche, $x > a$ pour la droite.",
+          "paragraphText": "• Piège : l’affirmation « la limite de $f$ à gauche en $3$ se note avec la condition $x > 3$ » est fausse.\nLe signe sous la limite indique le côté d’approche : $x < a$ pour la gauche, $x > a$ pour la droite.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p04_q5",
             "type": "mcq",
@@ -845,7 +845,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
               "Fausse, la limite à gauche utilise la condition $x < 3$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le corrigé répond Faux : la condition $x > 3$ correspond à la limite à droite."
+            "explanation": "La condition $x > 3$ correspond à la limite à droite ; à gauche, on écrit $x < 3$."
           }
         },
         {
@@ -900,7 +900,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p04_q3",
           "type": "mcq",
-          "prompt": "Pour cette fonction, que vaut la limite à gauche en $3$ ?",
+          "prompt": "La fonction $f$ est définie par $f(x) = x^2$ si $x \\leq 3$ et $f(x) = 2x + 1$ si $x > 3$. Que vaut sa limite à gauche en $3$ ?",
           "options": [
             "$9$",
             "$7$",
@@ -913,7 +913,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p04_q4",
           "type": "mcq",
-          "prompt": "Pour cette fonction, que vaut la limite à droite en $3$ ?",
+          "prompt": "La fonction $f$ est définie par $f(x) = x^2$ si $x \\leq 3$ et $f(x) = 2x + 1$ si $x > 3$. Que vaut sa limite à droite en $3$ ?",
           "options": [
             "$9$",
             "$3$",
@@ -934,7 +934,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
             "Fausse, la limite à gauche utilise la condition $x < 3$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le corrigé répond Faux : la condition $x > 3$ correspond à la limite à droite."
+          "explanation": "La condition $x > 3$ correspond à la limite à droite ; à gauche, on écrit $x < 3$."
         },
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p04_q6",
@@ -956,7 +956,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
       "order": 5,
       "title": "Limite en un point, limites latérales et continuité",
       "summary": "Relier la limite en $a$ aux limites à gauche et à droite, selon que $f$ est définie ou non en $a$.",
-      "conceptExplanation": "Propriétés : $a$ et $l$ sont des nombres réels et $f$ est une fonction définie sur un intervalle ouvert centré en $a$, sauf éventuellement en $a$.\nSi $f$ n’est pas définie en $a$ : $f$ admet une limite $l$ en $a$ si et seulement si $f$ admet en $a$ une limite à gauche et une limite à droite égales à $l$.\nSi $f$ est définie en $a$ : $f$ admet une limite en $a$ si et seulement si $f$ admet en $a$ une limite à gauche et une limite à droite égales à $f(a)$.\nRemarque : $f$ est continue en $a$ si et seulement si ses limites à gauche et à droite en $a$ sont égales à $f(a)$.\nExemple de l’exercice de fixation : en $1$, les limites latérales d’une fonction valent $7$ et $7$ mais $f(1) = 3$, donc $f$ n’admet pas de limite en $1$ ; en $4$, où $f$ n’est pas définie, les limites latérales valent $-2$ et $-2$, donc $f$ admet une limite en $4$.",
+      "conceptExplanation": "Propriétés : $a$ et $l$ sont des nombres réels et $f$ est une fonction définie sur un intervalle ouvert centré en $a$, sauf éventuellement en $a$.\nSi $f$ n’est pas définie en $a$ : $f$ admet une limite $l$ en $a$ si et seulement si $f$ admet en $a$ une limite à gauche et une limite à droite égales à $l$.\nSi $f$ est définie en $a$ : $f$ admet une limite en $a$ si et seulement si $f$ admet en $a$ une limite à gauche et une limite à droite égales à $f(a)$.\nRemarque : $f$ est continue en $a$ si et seulement si ses limites à gauche et à droite en $a$ sont égales à $f(a)$.\nExemple : en $1$, les limites latérales d’une fonction valent $7$ et $7$ mais $f(1) = 3$, donc $f$ n’admet pas de limite en $1$ ; en $4$, où $f$ n’est pas définie, les limites latérales valent $-2$ et $-2$, donc $f$ admet une limite en $4$.",
       "keyRule": "Compare toujours les deux limites latérales entre elles, puis à $f(a)$ quand $f$ est définie en $a$.",
       "formulas": [
         {
@@ -965,13 +965,13 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Limite en $1$ et limite en $4$ (exercice de fixation)",
+        "title": "Limite en $1$ et limite en $4$",
         "statement": "$f$ est une fonction définie sur $\\mathbb{R} \\setminus \\{4\\}$ telle que ses limites à gauche et à droite en $1$ valent $7$, ses limites à gauche et à droite en $4$ valent $-2$, et $f(1) = 3$. La fonction $f$ admet-elle une limite en $1$ ? En $4$ ?",
         "methodSteps": [
           "En $1$ : $f$ est définie et $f(1) = 3$, mais les limites latérales valent $7$, différentes de $f(1)$ : $f$ n’admet pas de limite en $1$.",
           "En $4$ : $f$ n’est pas définie, et les deux limites latérales sont égales à $-2$ : $f$ admet une limite en $4$, égale à $-2$."
         ],
-        "conclusion": "Le corrigé répond : Faux pour la limite en $1$, Vrai pour la limite en $4$."
+        "conclusion": "En $1$ : $f$ est définie et $f(1) = 3 \\neq 7$, donc $f$ n’admet pas de limite en $1$. En $4$ : $f$ n’est pas définie et les deux limites latérales valent $-2$, donc $f$ admet une limite en $4$, égale à $-2$."
       },
       "structuredSteps": [
         {
@@ -1022,11 +1022,11 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           "stepTitle": "Une limite en 4 sans image en 4",
           "stepTheme": "Une limite en 4 sans image en 4",
           "stepBadge": "Une limite en 4 sans image en 4",
-          "paragraphText": "• Exercice de fixation : $f$ est définie sur $\\mathbb{R} \\setminus \\{4\\}$ et ses limites à gauche et à droite en $4$ valent toutes les deux $-2$.\nLe corrigé affirme que $f$ admet une limite en $4$.",
+          "paragraphText": "• Exemple : $f$ est définie sur $\\mathbb{R} \\setminus \\{4\\}$ et ses limites à gauche et à droite en $4$ valent toutes les deux $-2$.\n$f$ admet donc une limite en $4$, égale à $-2$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p05_q3",
             "type": "mcq",
-            "prompt": "Que vaut la limite de $f$ en $4$ dans cet exercice ?",
+            "prompt": "Une fonction $f$, définie sur $\\mathbb{R} \\setminus \\{4\\}$, a une limite à gauche et une limite à droite en $4$ toutes deux égales à $-2$. Que vaut la limite de $f$ en $4$ ?",
             "options": [
               "$7$",
               "$3$",
@@ -1043,11 +1043,11 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           "stepTitle": "Des limites latérales égales ne suffisent pas toujours",
           "stepTheme": "Des limites latérales égales ne suffisent pas toujours",
           "stepBadge": "Des limites latérales égales ne suffisent pas toujours",
-          "paragraphText": "• Piège de l’exercice de fixation : en $1$, les limites à gauche et à droite valent $7$ et $7$, mais $f(1) = 3$.\nComme $f$ est définie en $1$ et que $7 \\neq 3$, $f$ n’admet pas de limite en $1$ : le corrigé répond Faux.",
+          "paragraphText": "• Piège : en $1$, les limites à gauche et à droite valent $7$ et $7$, mais $f(1) = 3$.\nComme $f$ est définie en $1$ et que $7 \\neq 3$, $f$ n’admet pas de limite en $1$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p05_q4",
             "type": "mcq",
-            "prompt": "Dans cet exercice, pourquoi $f$ n’admet-elle pas de limite en $1$ malgré des limites latérales égales ?",
+            "prompt": "Une fonction $f$ est définie en $1$ avec $f(1) = 3$ ; ses limites à gauche et à droite en $1$ valent toutes deux $7$. Pourquoi $f$ n’admet-elle pas de limite en $1$ ?",
             "options": [
               "Parce que les limites latérales valent $7$",
               "Parce que les limites latérales sont calculées en $4$",
@@ -1085,11 +1085,11 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           "stepTitle": "Deux limites latérales différentes en 1",
           "stepTheme": "Deux limites latérales différentes en 1",
           "stepBadge": "Deux limites latérales différentes en 1",
-          "paragraphText": "• Exercice de renforcement : pour la fonction définie par $f(x) = 3x - 1$ si $x < 1$ et par la fraction de numérateur $x - 1$ et de dénominateur $x + 1$ si $x \\geq 1$, la limite à gauche en $1$ vaut $2$ et la limite à droite en $1$ vaut $0$.\nComme $2 \\neq 0$, la fonction n’admet pas de limite en $1$.",
+          "paragraphText": "• Exemple : pour la fonction définie par $f(x) = 3x - 1$ si $x < 1$ et par la fraction de numérateur $x - 1$ et de dénominateur $x + 1$ si $x \\geq 1$, la limite à gauche en $1$ vaut $2$ et la limite à droite en $1$ vaut $0$.\nComme $2 \\neq 0$, la fonction n’admet pas de limite en $1$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p05_q6",
             "type": "mcq",
-            "prompt": "Pour cette fonction, que vaut la limite à gauche en $1$ ?",
+            "prompt": "La fonction $f$ est définie par $f(x) = 3x - 1$ si $x < 1$ et $f(x) = \\frac{x - 1}{x + 1}$ si $x \\geq 1$. Que vaut sa limite à gauche en $1$ ?",
             "options": [
               "$0$",
               "$1$",
@@ -1131,7 +1131,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p05_q3",
           "type": "mcq",
-          "prompt": "Que vaut la limite de $f$ en $4$ dans cet exercice ?",
+          "prompt": "Une fonction $f$, définie sur $\\mathbb{R} \\setminus \\{4\\}$, a une limite à gauche et une limite à droite en $4$ toutes deux égales à $-2$. Que vaut la limite de $f$ en $4$ ?",
           "options": [
             "$7$",
             "$3$",
@@ -1144,7 +1144,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p05_q4",
           "type": "mcq",
-          "prompt": "Dans cet exercice, pourquoi $f$ n’admet-elle pas de limite en $1$ malgré des limites latérales égales ?",
+          "prompt": "Une fonction $f$ est définie en $1$ avec $f(1) = 3$ ; ses limites à gauche et à droite en $1$ valent toutes deux $7$. Pourquoi $f$ n’admet-elle pas de limite en $1$ ?",
           "options": [
             "Parce que les limites latérales valent $7$",
             "Parce que les limites latérales sont calculées en $4$",
@@ -1170,7 +1170,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p05_q6",
           "type": "mcq",
-          "prompt": "Pour cette fonction, que vaut la limite à gauche en $1$ ?",
+          "prompt": "La fonction $f$ est définie par $f(x) = 3x - 1$ si $x < 1$ et $f(x) = \\frac{x - 1}{x + 1}$ si $x \\geq 1$. Que vaut sa limite à gauche en $1$ ?",
           "options": [
             "$0$",
             "$1$",
@@ -1205,7 +1205,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Une limite avec une racine carrée (exercice 5)",
+        "title": "Une limite avec une racine carrée",
         "statement": "Calcule la limite en $4$ de la fraction de numérateur $x - 4$ et de dénominateur $\\sqrt{x} - 2$.",
         "methodSteps": [
           "La substitution directe donne une forme indéterminée : on multiplie le numérateur et le dénominateur par la quantité conjuguée $\\sqrt{x} + 2$.",
@@ -1233,7 +1233,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
               "$3$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "On additionne les limites : $-5 + 2 = -3$, comme dans le corrigé de l’exercice de fixation."
+            "explanation": "On additionne les limites : $-5 + 2 = -3$."
           }
         },
         {
@@ -1246,7 +1246,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p06_q2",
             "type": "mcq",
-            "prompt": "Avec les mêmes fonctions, que vaut $\\lim_{x \\to 3} (f \\times g)(x)$ ?",
+            "prompt": "Si $\\lim_{x \\to 3} f(x) = -5$ et $\\lim_{x \\to 3} g(x) = 2$, que vaut $\\lim_{x \\to 3} (f \\times g)(x)$ ?",
             "options": [
               "$-3$",
               "$-10$",
@@ -1254,7 +1254,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
               "$-7$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "On multiplie les limites : $(-5) \\times 2 = -10$, comme dans le corrigé."
+            "explanation": "On multiplie les limites : $(-5) \\times 2 = -10$."
           }
         },
         {
@@ -1263,11 +1263,11 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           "stepTitle": "La limite d’un quotient",
           "stepTheme": "La limite d’un quotient",
           "stepBadge": "La limite d’un quotient",
-          "paragraphText": "• Exercice de fixation : le quotient de $f$ par $g$ a pour limite en $3$ le quotient des limites, le dénominateur $2$ étant non nul.\nOn obtient la fraction de numérateur $-5$ et de dénominateur $2$.",
+          "paragraphText": "• Exemple : si $\\lim_{x \\to 3} f(x) = -5$ et $\\lim_{x \\to 3} g(x) = 2$, le quotient de $f$ par $g$ a pour limite en $3$ le quotient des limites, le dénominateur $2$ étant non nul.\nOn obtient la fraction de numérateur $-5$ et de dénominateur $2$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p06_q3",
             "type": "mcq",
-            "prompt": "Avec les mêmes fonctions, que vaut la limite en $3$ du quotient de $f$ par $g$ ?",
+            "prompt": "Si $\\lim_{x \\to 3} f(x) = -5$ et $\\lim_{x \\to 3} g(x) = 2$, que vaut la limite en $3$ de $\\frac{f}{g}$ ?",
             "options": [
               "$-\\frac{5}{2}$",
               "$-\\frac{2}{5}$",
@@ -1284,11 +1284,11 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           "stepTitle": "Substituer dans une expression continue",
           "stepTheme": "Substituer dans une expression continue",
           "stepBadge": "Substituer dans une expression continue",
-          "paragraphText": "• Exercice 1 : la fraction de numérateur $x^2 - 2x + 3$ et de dénominateur $x - 2$ est continue en $-5$, donc sa limite s’obtient par substitution.\nLe numérateur vaut $(-5)^2 - 2 \\times (-5) + 3 = 38$ et le dénominateur vaut $-5 - 2 = -7$.",
+          "paragraphText": "• Exemple : la fraction de numérateur $x^2 - 2x + 3$ et de dénominateur $x - 2$ est continue en $-5$, donc sa limite s’obtient par substitution.\nLe numérateur vaut $(-5)^2 - 2 \\times (-5) + 3 = 38$ et le dénominateur vaut $-5 - 2 = -7$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p06_q4",
             "type": "mcq",
-            "prompt": "Que vaut la limite en $-5$ de cette fraction ?",
+            "prompt": "Que vaut la limite en $-5$ de $\\frac{x^2 - 2x + 3}{x - 2}$ ?",
             "options": [
               "$\\frac{38}{7}$",
               "$-38$",
@@ -1296,7 +1296,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
               "$\\frac{7}{38}$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé donne la fraction de numérateur $38$ et de dénominateur $-7$, soit $-\\frac{38}{7}$."
+            "explanation": "Par substitution : $\\frac{38}{-7} = -\\frac{38}{7}$."
           }
         },
         {
@@ -1305,7 +1305,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           "stepTitle": "Un quotient trigonométrique",
           "stepTheme": "Un quotient trigonométrique",
           "stepBadge": "Un quotient trigonométrique",
-          "paragraphText": "• Exercice 1 : en $-\\frac{\\pi}{6}$, le quotient du sinus par le cosinus se calcule par substitution, le cosinus ne s’annulant pas en ce point.\nLe sinus vaut $-\\frac{1}{2}$ et le cosinus vaut $\\frac{\\sqrt{3}}{2}$ en ce point.",
+          "paragraphText": "• Exemple : en $-\\frac{\\pi}{6}$, le quotient du sinus par le cosinus se calcule par substitution, le cosinus ne s’annulant pas en ce point.\nLe sinus vaut $-\\frac{1}{2}$ et le cosinus vaut $\\frac{\\sqrt{3}}{2}$ en ce point.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p06_q5",
             "type": "mcq",
@@ -1317,7 +1317,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
               "$-\\frac{1}{2}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le quotient de $-\\frac{1}{2}$ par $\\frac{\\sqrt{3}}{2}$ vaut $-\\frac{1}{\\sqrt{3}}$, soit $-\\frac{\\sqrt{3}}{3}$ : c’est le corrigé."
+            "explanation": "Le quotient de $-\\frac{1}{2}$ par $\\frac{\\sqrt{3}}{2}$ vaut $-\\frac{1}{\\sqrt{3}}$, soit $-\\frac{\\sqrt{3}}{3}$."
           }
         },
         {
@@ -1326,11 +1326,11 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           "stepTitle": "Lever une indétermination par factorisation",
           "stepTheme": "Lever une indétermination par factorisation",
           "stepBadge": "Lever une indétermination par factorisation",
-          "paragraphText": "• Exercice 5 : la limite en $-2$ de la fraction de numérateur $x^2 - 4$ et de dénominateur $x + 2$ est indéterminée par substitution directe.\nOn factorise le numérateur en $(x - 2)(x + 2)$, on simplifie par $x + 2$, et il reste $x - 2$.",
+          "paragraphText": "• Exemple : la limite en $-2$ de la fraction de numérateur $x^2 - 4$ et de dénominateur $x + 2$ est indéterminée par substitution directe.\nOn factorise le numérateur en $(x - 2)(x + 2)$, on simplifie par $x + 2$, et il reste $x - 2$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p06_q6",
             "type": "mcq",
-            "prompt": "Que vaut cette limite en $-2$ ?",
+            "prompt": "Que vaut la limite en $-2$ de $\\frac{x^2 - 4}{x + 2}$ ?",
             "options": [
               "$0$",
               "$4$",
@@ -1338,7 +1338,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
               "$-4$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Après simplification, on calcule $(-2) - 2 = -4$ : c’est le corrigé de l’exercice 5."
+            "explanation": "Après simplification, $\\frac{x^2 - 4}{x + 2} = x - 2$, donc la limite vaut $(-2) - 2 = -4$."
           }
         }
       ],
@@ -1354,12 +1354,12 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
             "$3$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "On additionne les limites : $-5 + 2 = -3$, comme dans le corrigé de l’exercice de fixation."
+          "explanation": "On additionne les limites : $-5 + 2 = -3$."
         },
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p06_q2",
           "type": "mcq",
-          "prompt": "Avec les mêmes fonctions, que vaut $\\lim_{x \\to 3} (f \\times g)(x)$ ?",
+          "prompt": "Si $\\lim_{x \\to 3} f(x) = -5$ et $\\lim_{x \\to 3} g(x) = 2$, que vaut $\\lim_{x \\to 3} (f \\times g)(x)$ ?",
           "options": [
             "$-3$",
             "$-10$",
@@ -1367,12 +1367,12 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
             "$-7$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "On multiplie les limites : $(-5) \\times 2 = -10$, comme dans le corrigé."
+          "explanation": "On multiplie les limites : $(-5) \\times 2 = -10$."
         },
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p06_q3",
           "type": "mcq",
-          "prompt": "Avec les mêmes fonctions, que vaut la limite en $3$ du quotient de $f$ par $g$ ?",
+          "prompt": "Si $\\lim_{x \\to 3} f(x) = -5$ et $\\lim_{x \\to 3} g(x) = 2$, que vaut la limite en $3$ de $\\frac{f}{g}$ ?",
           "options": [
             "$-\\frac{5}{2}$",
             "$-\\frac{2}{5}$",
@@ -1385,7 +1385,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p06_q4",
           "type": "mcq",
-          "prompt": "Que vaut la limite en $-5$ de cette fraction ?",
+          "prompt": "Que vaut la limite en $-5$ de $\\frac{x^2 - 2x + 3}{x - 2}$ ?",
           "options": [
             "$\\frac{38}{7}$",
             "$-38$",
@@ -1393,7 +1393,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
             "$\\frac{7}{38}$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé donne la fraction de numérateur $38$ et de dénominateur $-7$, soit $-\\frac{38}{7}$."
+          "explanation": "Par substitution : $\\frac{38}{-7} = -\\frac{38}{7}$."
         },
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p06_q5",
@@ -1406,12 +1406,12 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
             "$-\\frac{1}{2}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le quotient de $-\\frac{1}{2}$ par $\\frac{\\sqrt{3}}{2}$ vaut $-\\frac{1}{\\sqrt{3}}$, soit $-\\frac{\\sqrt{3}}{3}$ : c’est le corrigé."
+          "explanation": "Le quotient de $-\\frac{1}{2}$ par $\\frac{\\sqrt{3}}{2}$ vaut $-\\frac{1}{\\sqrt{3}}$, soit $-\\frac{\\sqrt{3}}{3}$."
         },
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p06_q6",
           "type": "mcq",
-          "prompt": "Que vaut cette limite en $-2$ ?",
+          "prompt": "Que vaut la limite en $-2$ de $\\frac{x^2 - 4}{x + 2}$ ?",
           "options": [
             "$0$",
             "$4$",
@@ -1419,7 +1419,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
             "$-4$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Après simplification, on calcule $(-2) - 2 = -4$ : c’est le corrigé de l’exercice 5."
+          "explanation": "Après simplification, $\\frac{x^2 - 4}{x + 2} = x - 2$, donc la limite vaut $(-2) - 2 = -4$."
         }
       ]
     }
