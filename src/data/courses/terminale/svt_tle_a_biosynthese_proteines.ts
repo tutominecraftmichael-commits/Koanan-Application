@@ -24,8 +24,8 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
       "keyRule": "Trois acteurs à ne pas confondre : ADN bicaténaire dans le noyau, ARN monocaténaire en trois types (m, t, r) et ribosome en deux sous-unités.",
       "formulas": [],
       "workedExample": {
-        "title": "Choisir les bonnes propositions sur le gène et la protéine (exercice 2)",
-        "statement": "Pour chaque item de l'exercice 2, choisis la bonne proposition : définition d'un gène et définition d'une protéine.",
+        "title": "Définir le gène et la protéine",
+        "statement": "Choisis la bonne définition d'un gène (segment d'ADN qui programme un caractère, ou molécule de sucre ?) et celle d'une protéine (assemblage d'acides aminés, de glucoses ou d'acides gras ?).",
         "methodSteps": [
           "Un gène est un segment d'ADN (ou plus rarement d'ARN) programmant un caractère phénotypique : proposition a de l'item 1.",
           "Une protéine est une grosse molécule dont les sous-unités sont des acides aminés : proposition c de l'item 2.",
@@ -124,7 +124,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "stepTitle": "Les bases de l'ARN ne contiennent pas la thymine",
           "stepTheme": "Les bases de l'ARN ne contiennent pas la thymine",
           "stepBadge": "Les bases de l'ARN ne contiennent pas la thymine",
-          "paragraphText": "Piège de l'exercice 3 : lister la thymine parmi les bases de l'ARN.\nL'ARN contient l'adénine, l'uracile, la cytosine et la guanine ; la thymine appartient à l'ADN et est remplacée par l'uracile dans l'ARN.",
+          "paragraphText": "Piège : lister la thymine parmi les bases de l'ARN.\nL'ARN contient l'adénine, l'uracile, la cytosine et la guanine ; la thymine appartient à l'ADN et est remplacée par l'uracile dans l'ARN.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p01_q5",
             "type": "mcq",
@@ -136,7 +136,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
               "La thymine"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Exercice 3, item 1 : les bonnes bases de l'ARN sont adénine, uracile, cytosine et guanine."
+            "explanation": "Les bases de l'ARN sont adénine, uracile, cytosine et guanine : la thymine est propre à l'ADN."
           }
         },
         {
@@ -145,7 +145,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "stepTitle": "Une protéine, assemblage d'acides aminés",
           "stepTheme": "Une protéine, assemblage d'acides aminés",
           "stepBadge": "Une protéine, assemblage d'acides aminés",
-          "paragraphText": "Une protéine est une grosse molécule dont les sous-unités sont des acides aminés.\nNi glucose ni acides gras : les exercices de la leçon écartent explicitement ces deux confusions.",
+          "paragraphText": "Une protéine est une grosse molécule dont les sous-unités sont des acides aminés.\nNi glucose ni acides gras : ce sont deux confusions fréquentes à écarter.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p01_q6",
             "type": "mcq",
@@ -157,7 +157,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
               "Des nucléotides uniquement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Exercice 2, item 2, proposition c."
+            "explanation": "Une protéine est un assemblage d'acides aminés."
           }
         }
       ],
@@ -225,7 +225,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
             "La thymine"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Exercice 3, item 1 : les bonnes bases de l'ARN sont adénine, uracile, cytosine et guanine."
+          "explanation": "Les bases de l'ARN sont adénine, uracile, cytosine et guanine : la thymine est propre à l'ADN."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p01_q6",
@@ -238,7 +238,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
             "Des nucléotides uniquement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Exercice 2, item 2, proposition c."
+          "explanation": "Une protéine est un assemblage d'acides aminés."
         }
       ]
     },
@@ -251,7 +251,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
       "keyRule": "64 codons au total : 61 pour les 20 acides aminés, 3 codons stop (UAA, UAG, UGA) et un codon initiateur AUG pour démarrer.",
       "formulas": [],
       "workedExample": {
-        "title": "Associer les notions du code génétique à leurs définitions (activité d'application)",
+        "title": "Associer les notions du code génétique à leurs définitions",
         "statement": "Associe chaque notion à sa définition : codon, codon initiateur, codon stop, code génétique redondant, anticodon.",
         "methodSteps": [
           "Codon : triplet de bases de l'ARNm.",
@@ -260,7 +260,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "Code génétique redondant : existence de plusieurs codons pour un même acide aminé.",
           "Anticodon : triplet de bases complémentaire aux codons, porté par l'ARNt."
         ],
-        "conclusion": "Les cinq associations de l'activité d'application, toutes tirées des définitions de la leçon."
+        "conclusion": "Codon : triplet de l'ARNm ; codon initiateur : AUG ; codon stop : UAA, UAG ou UGA ; code redondant : plusieurs codons pour un acide aminé ; anticodon : triplet complémentaire porté par l'ARNt."
       },
       "structuredSteps": [
         {
@@ -275,13 +275,13 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
             "type": "mcq",
             "prompt": "Le mot codon désigne une séquence de 3 nucléotides constitutifs :",
             "options": [
-              "Du brin transcrit de l'ADN uniquement selon l'exercice",
+              "Du brin transcrit de l'ADN uniquement",
               "De l'ARN ribosomal",
               "De l'ARN de transfert",
               "De l'ARN messager"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Exercice 3, item 2 : bonne réponse d, l'ARN messager."
+            "explanation": "Le codon est un triplet de nucléotides de l'ARN messager."
           }
         },
         {
@@ -302,7 +302,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
               "Du brin non transcrit de l'ADN"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Exercice 3, item 3 : bonne réponse c, l'ARN de transfert."
+            "explanation": "L'anticodon est un triplet de nucléotides de l'ARN de transfert."
           }
         },
         {
@@ -332,7 +332,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "stepTitle": "Les trois codons stop",
           "stepTheme": "Les trois codons stop",
           "stepBadge": "Les trois codons stop",
-          "paragraphText": "Les codons UAA, UAG et UGA sont appelés codons stop ou codons non-sens.\nIls permettent d'arrêter la synthèse de la protéine, comme le rappelle le texte à compléter de l'exercice 1.",
+          "paragraphText": "Les codons UAA, UAG et UGA sont appelés codons stop ou codons non-sens.\nIls permettent d'arrêter la synthèse de la protéine.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p02_q4",
             "type": "mcq",
@@ -365,7 +365,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
               "Un anticodon"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Interprétation de la partie II et exercice 1 : toutes les synthèses commencent par AUG, codon initiateur."
+            "explanation": "Toutes les synthèses protéiques commencent par AUG, codon initiateur de la méthionine."
           }
         },
         {
@@ -396,13 +396,13 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "type": "mcq",
           "prompt": "Le mot codon désigne une séquence de 3 nucléotides constitutifs :",
           "options": [
-            "Du brin transcrit de l'ADN uniquement selon l'exercice",
+            "Du brin transcrit de l'ADN uniquement",
             "De l'ARN ribosomal",
             "De l'ARN de transfert",
             "De l'ARN messager"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Exercice 3, item 2 : bonne réponse d, l'ARN messager."
+          "explanation": "Le codon est un triplet de nucléotides de l'ARN messager."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p02_q2",
@@ -415,7 +415,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
             "Du brin non transcrit de l'ADN"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Exercice 3, item 3 : bonne réponse c, l'ARN de transfert."
+          "explanation": "L'anticodon est un triplet de nucléotides de l'ARN de transfert."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p02_q3",
@@ -454,7 +454,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
             "Un anticodon"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Interprétation de la partie II et exercice 1 : toutes les synthèses commencent par AUG, codon initiateur."
+          "explanation": "Toutes les synthèses protéiques commencent par AUG, codon initiateur de la méthionine."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p02_q6",
@@ -476,18 +476,18 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
       "order": 3,
       "title": "Les propriétés du code génétique : redondant, non ambigu et universel",
       "summary": "Caractériser le code génétique : redondant, non ambigu et universel.",
-      "conceptExplanation": "Plusieurs codons peuvent coder pour un même acide aminé : le code génétique est dit redondant. L'exercice 1 emploie aussi le terme dégénéré pour la même propriété : 20 acides aminés correspondent à 61 codons, donc plusieurs codons correspondent à un même acide aminé.\nUn codon ne correspond qu'à un seul et unique acide aminé : le code génétique est non ambigu, comme le montrent les bonnes propositions de l'exercice 2 (un codon code pour un acide aminé et un seul ; plusieurs codons codent pour un même acide aminé).\nLe code génétique est le même pour tous les organismes vivants : il est universel. L'exercice 1 précise qu'il permet à tous les êtres vivants de synthétiser leurs protéines.\nCes trois propriétés, redondant, non ambigu et universel, caractérisent le code génétique dans la leçon.",
+      "conceptExplanation": "Plusieurs codons peuvent coder pour un même acide aminé : le code génétique est dit redondant, ou dégénéré : 20 acides aminés correspondent à 61 codons, donc plusieurs codons correspondent à un même acide aminé.\nUn codon ne correspond qu'à un seul et unique acide aminé : le code génétique est non ambigu (un codon code pour un acide aminé et un seul ; plusieurs codons codent pour un même acide aminé).\nLe code génétique est le même pour tous les organismes vivants : il est universel ; il permet à tous les êtres vivants de synthétiser leurs protéines.\nCes trois propriétés, redondant, non ambigu et universel, caractérisent le code génétique.",
       "keyRule": "Retiens le trio : redondant (plusieurs codons pour un acide aminé), non ambigu (un codon pour un seul acide aminé) et universel (le même pour tous les vivants).",
       "formulas": [],
       "workedExample": {
-        "title": "Compléter le texte sur le code génétique (exercice 1)",
+        "title": "Compléter le texte sur le code génétique",
         "statement": "Complète : plusieurs codons correspondent à un même acide aminé, le code est dit dégénéré ou… ; un codon ne correspond qu'à un seul acide aminé, le code est dit… ; il permet à tous les êtres vivants de synthétiser leurs protéines, il est dit…",
         "methodSteps": [
           "Plusieurs codons pour un même acide aminé : le code est dégénéré ou redondant (mot 6 de la liste).",
           "Un codon pour un seul et unique acide aminé : le code est non ambigu (mot 7 de la liste).",
           "Valable pour tous les êtres vivants : le code est universel (mot 8 de la liste)."
         ],
-        "conclusion": "Redondant, non ambigu, universel : les trois propriétés enchaînées dans le texte de l'exercice 1."
+        "conclusion": "Redondant, non ambigu, universel : les trois propriétés du code génétique."
       },
       "structuredSteps": [
         {
@@ -496,7 +496,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "stepTitle": "Un code redondant",
           "stepTheme": "Un code redondant",
           "stepBadge": "Un code redondant",
-          "paragraphText": "• Code génétique redondant : plusieurs codons peuvent coder pour un même acide aminé.\nL'exercice 1 dit aussi dégénéré : 61 codons sens pour seulement 20 acides aminés.",
+          "paragraphText": "• Code génétique redondant : plusieurs codons peuvent coder pour un même acide aminé.\nOn dit aussi dégénéré : 61 codons sens pour seulement 20 acides aminés.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p03_q1",
             "type": "mcq",
@@ -508,7 +508,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
               "Il change selon les espèces"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Interprétation de la partie II."
+            "explanation": "Plusieurs codons pour un même acide aminé : c'est la redondance."
           }
         },
         {
@@ -517,7 +517,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "stepTitle": "Un code non ambigu",
           "stepTheme": "Un code non ambigu",
           "stepBadge": "Un code non ambigu",
-          "paragraphText": "Un codon ne correspond qu'à un seul et unique acide aminé.\nLe texte de l'exercice 1 en déduit que le code génétique est non ambigu : aucun codon n'hésite entre deux acides aminés.",
+          "paragraphText": "Un codon ne correspond qu'à un seul et unique acide aminé.\nLe code génétique est donc non ambigu : aucun codon n'hésite entre deux acides aminés.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p03_q2",
             "type": "mcq",
@@ -529,7 +529,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
               "Il est différent chez chaque espèce"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Texte à compléter de l'exercice 1, proposition 7."
+            "explanation": "Un codon ne correspond qu'à un seul acide aminé : le code est non ambigu."
           }
         },
         {
@@ -571,7 +571,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
               "3 acides aminés"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Exercice 1 : le tableau compte 20 acides aminés correspondant aux 61 codons restants."
+            "explanation": "Le tableau du code génétique compte 20 acides aminés pour les 61 codons sens."
           }
         },
         {
@@ -584,7 +584,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p03_q5",
             "type": "mcq",
-            "prompt": "Pendant la traduction, la bonne proposition de l'exercice 2 est :",
+            "prompt": "Pendant la traduction, quelle proposition est juste ?",
             "options": [
               "Chaque acide aminé est codé par un codon et un seul, sans exception",
               "Un codon code pour un acide aminé et un seul, et plusieurs codons codent pour un même acide aminé",
@@ -592,7 +592,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
               "Les codons stop codent la méthionine"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Exercice 2, item 4 : bonnes propositions a et c, qui combinent non-ambiguïté et redondance."
+            "explanation": "Un codon code un seul acide aminé (non-ambiguïté) et plusieurs codons codent un même acide aminé (redondance)."
           }
         },
         {
@@ -629,7 +629,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
             "Il change selon les espèces"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Interprétation de la partie II."
+          "explanation": "Plusieurs codons pour un même acide aminé : c'est la redondance."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p03_q2",
@@ -642,7 +642,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
             "Il est différent chez chaque espèce"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Texte à compléter de l'exercice 1, proposition 7."
+          "explanation": "Un codon ne correspond qu'à un seul acide aminé : le code est non ambigu."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p03_q3",
@@ -668,12 +668,12 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
             "3 acides aminés"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Exercice 1 : le tableau compte 20 acides aminés correspondant aux 61 codons restants."
+          "explanation": "Le tableau du code génétique compte 20 acides aminés pour les 61 codons sens."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p03_q5",
           "type": "mcq",
-          "prompt": "Pendant la traduction, la bonne proposition de l'exercice 2 est :",
+          "prompt": "Pendant la traduction, quelle proposition est juste ?",
           "options": [
             "Chaque acide aminé est codé par un codon et un seul, sans exception",
             "Un codon code pour un acide aminé et un seul, et plusieurs codons codent pour un même acide aminé",
@@ -681,7 +681,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
             "Les codons stop codent la méthionine"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Exercice 2, item 4 : bonnes propositions a et c, qui combinent non-ambiguïté et redondance."
+          "explanation": "Un codon code un seul acide aminé (non-ambiguïté) et plusieurs codons codent un même acide aminé (redondance)."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p03_q6",
@@ -707,14 +707,14 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
       "keyRule": "Transcription dans le noyau : l'ADN s'ouvre sur un gène, un brin sert de matrice, l'ARNm se forme par complémentarité avec U à la place de T, puis sort du noyau.",
       "formulas": [],
       "workedExample": {
-        "title": "De l'albinisme à la séquence transcrite (situation d'évaluation, exercice 1)",
-        "statement": "On donne la séquence d'un brin codant d'ADN : TAC ACG CGA TTT TAT GTA. Quelles sont les deux premières productions demandées avant la traduction ?",
+        "title": "De la séquence d'ADN à l'ARN messager",
+        "statement": "On donne la séquence d'un brin d'ADN : TAC ACG CGA TTT TAT GTA. Avant la traduction, quelles molécules faut-il établir successivement ?",
         "methodSteps": [
           "On représente d'abord la séquence correspondante du brin d'ADN complémentaire, par complémentarité des bases.",
           "On représente ensuite la séquence transcrite en ARN messager, avec l'uracile à la place de la thymine.",
           "Ces deux étapes préparent la troisième : la séquence des acides aminés de la protéine traduite à partir de l'ARNm."
         ],
-        "conclusion": "Brin complémentaire, puis ARNm, puis protéine : l'enchaînement transcription puis traduction de l'exercice."
+        "conclusion": "Brin complémentaire de l'ADN, puis ARNm, puis protéine : la transcription précède la traduction."
       },
       "structuredSteps": [
         {
@@ -756,7 +756,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
               "Uniquement chez les bactéries"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Analyse des résultats de la partie III ; l'exercice 2 écarte l'idée d'une transcription dans l'hyaloplasme."
+            "explanation": "L'ADN reste dans le noyau : la transcription s'y déroule, pas dans l'hyaloplasme."
           }
         },
         {
@@ -807,7 +807,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "stepTitle": "La transcription précède la traduction",
           "stepTheme": "La transcription précède la traduction",
           "stepBadge": "La transcription précède la traduction",
-          "paragraphText": "Piège de l'exercice 2 : inverser l'ordre des deux grandes étapes.\nLa bonne proposition est que la transcription précède la traduction ; l'inverse est faux.",
+          "paragraphText": "Piège : inverser l'ordre des deux grandes étapes.\nLa transcription précède la traduction ; l'inverse est faux.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p04_q5",
             "type": "mcq",
@@ -819,7 +819,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
               "La traduction se fait sans ARNm"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Exercice 2, item 3, proposition a."
+            "explanation": "L'ARNm doit d'abord être fabriqué (transcription) avant d'être lu (traduction)."
           }
         },
         {
@@ -869,7 +869,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
             "Uniquement chez les bactéries"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Analyse des résultats de la partie III ; l'exercice 2 écarte l'idée d'une transcription dans l'hyaloplasme."
+          "explanation": "L'ADN reste dans le noyau : la transcription s'y déroule, pas dans l'hyaloplasme."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p04_q3",
@@ -908,7 +908,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
             "La traduction se fait sans ARNm"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Exercice 2, item 3, proposition a."
+          "explanation": "L'ARNm doit d'abord être fabriqué (transcription) avant d'être lu (traduction)."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p04_q6",
@@ -1158,12 +1158,12 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
       "order": 6,
       "title": "La terminaison et l'expression des caractères",
       "summary": "Décrire l'arrêt de la traduction au codon stop et relier protéines synthétisées et caractères déterminés par les gènes.",
-      "conceptExplanation": "La traduction s'arrête lorsque le ribosome rencontre un codon non-sens, ou codon stop, codon ne correspondant à aucun acide aminé.\nIl se produit alors une dissociation entre l'ARNm et la chaîne polypeptidique : la protéine formée est libérée.\nLa synthèse des protéines se fait donc selon un mécanisme particulier comprenant deux grandes étapes, la transcription et la traduction.\nConclusion générale : la cellule synthétise ses protéines à partir des acides aminés, grâce à des acteurs et selon un mécanisme qui s'appuie sur un code génétique universel. Les protéines synthétisées contribuent à l'expression des caractères déterminés par les gènes, portions d'ADN.\nLa situation d'évaluation sur l'ocytocine et la vasopressine illustre ce lien : deux portions d'ADN très proches donnent deux chaînes polypeptidiques d'hormones très proches, dont la différence s'explique par leurs séquences.",
+      "conceptExplanation": "La traduction s'arrête lorsque le ribosome rencontre un codon non-sens, ou codon stop, codon ne correspondant à aucun acide aminé.\nIl se produit alors une dissociation entre l'ARNm et la chaîne polypeptidique : la protéine formée est libérée.\nLa synthèse des protéines se fait donc selon un mécanisme particulier comprenant deux grandes étapes, la transcription et la traduction.\nConclusion générale : la cellule synthétise ses protéines à partir des acides aminés, grâce à des acteurs et selon un mécanisme qui s'appuie sur un code génétique universel. Les protéines synthétisées contribuent à l'expression des caractères déterminés par les gènes, portions d'ADN.\nExemple : l'ocytocine et la vasopressine sont deux hormones très proches ; elles proviennent de deux portions d'ADN très proches, et leur différence s'explique par leurs séquences.",
       "keyRule": "Au codon stop, ARNm et chaîne polypeptidique se séparent ; la protéine obtenue exprime le caractère déterminé par son gène.",
       "formulas": [],
       "workedExample": {
-        "title": "Ocytocine et vasopressine, deux hormones très proches (situation d'évaluation)",
-        "statement": "Deux portions du brin non codant de l'ADN codent pour l'ocytocine et la vasopressine. Quelles sont les trois tâches demandées pour les comparer ?",
+        "title": "Ocytocine et vasopressine, deux hormones très proches",
+        "statement": "Deux portions très proches d'un brin d'ADN codent pour l'ocytocine et la vasopressine. Comment comparer ces deux hormones et expliquer leur différence ?",
         "methodSteps": [
           "Élaborer le brin codant de chaque ADN, par complémentarité avec le brin non codant donné.",
           "Déterminer les deux chaînes polypeptidiques, en passant par l'ARNm et le code génétique.",

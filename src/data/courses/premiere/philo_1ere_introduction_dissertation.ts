@@ -22,7 +22,7 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
       "order": 1,
       "title": "Définir l’introduction de la dissertation",
       "summary": "Comprendre que l’introduction est l’étape initiale qui pose clairement le problème du sujet.",
-      "conceptExplanation": "L’introduction est l’étape initiale de la rédaction de la dissertation philosophique. Elle consiste à poser clairement le problème du sujet, qui est la difficulté intellectuelle à surmonter.\nL’introduction se compose d’une amorce, de l’énoncé du problème et des aspects du problème.\nDans la situation d’apprentissage, à la suite du cours sur l’essai de problématisation, les élèves de la classe de Première A1 du lycée municipal 1 de Bonoua sont amenés à rédiger l’introduction de la dissertation philosophique et s’informent sur ses éléments constitutifs, la manière de les agencer et de construire celle-ci.",
+      "conceptExplanation": "L’introduction est l’étape initiale de la rédaction de la dissertation philosophique. Elle consiste à poser clairement le problème du sujet, qui est la difficulté intellectuelle à surmonter.\nL’introduction se compose d’une amorce, de l’énoncé du problème et des aspects du problème.\nAprès avoir étudié l’essai de problématisation, on apprend à rédiger l’introduction de la dissertation : ses éléments constitutifs, la manière de les agencer et de la construire.",
       "keyRule": "Étape initiale, problème clairement posé : l’introduction ouvre la dissertation, elle ne la développe pas.",
       "formulas": [],
       "workedExample": {
@@ -123,14 +123,14 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "La situation de Bonoua",
-          "stepTheme": "La situation de Bonoua",
-          "stepBadge": "La situation de Bonoua",
-          "paragraphText": "Exemple : les élèves de Première A1 du lycée municipal 1 de Bonoua, à la suite du cours sur l’essai de problématisation.\nIls s’informent sur les éléments constitutifs de l’introduction, la manière de les agencer et de construire celle-ci.",
+          "stepTitle": "Ce que l’on cherche pour l’introduction",
+          "stepTheme": "Ce que l’on cherche pour l’introduction",
+          "stepBadge": "Ce que l’on cherche pour l’introduction",
+          "paragraphText": "Exemple : des élèves de Première viennent d’étudier l’essai de problématisation.\nIls s’informent maintenant sur les éléments constitutifs de l’introduction, la manière de les agencer et de construire celle-ci.",
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p01_q5",
             "type": "mcq",
-            "prompt": "Dans la situation d’apprentissage, le cours précédent celui-ci porte sur :",
+            "prompt": "Pour rédiger l’introduction de la dissertation philosophique, on s’appuie sur une étape préparatoire déjà étudiée :",
             "options": [
               "La conclusion du commentaire",
               "L’essai de problématisation",
@@ -138,7 +138,7 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
               "La critique du texte"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "À la suite du cours sur l’essai de problématisation, dit la situation."
+            "explanation": "L’essai de problématisation prépare la dissertation : il fournit le problème et ses aspects."
           }
         }
       ],
@@ -198,7 +198,7 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p01_q5",
           "type": "mcq",
-          "prompt": "Dans la situation d’apprentissage, le cours précédent celui-ci porte sur :",
+          "prompt": "Pour rédiger l’introduction de la dissertation philosophique, on s’appuie sur une étape préparatoire déjà étudiée :",
           "options": [
             "La conclusion du commentaire",
             "L’essai de problématisation",
@@ -206,7 +206,7 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
             "La critique du texte"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "À la suite du cours sur l’essai de problématisation, dit la situation."
+          "explanation": "L’essai de problématisation prépare la dissertation : il fournit le problème et ses aspects."
         }
       ]
     },
@@ -215,18 +215,18 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
       "order": 2,
       "title": "L’amorce ou généralité",
       "summary": "Comprendre qu’une amorce situe le sujet par une idée, un constat, une définition ou des idées opposées.",
-      "conceptExplanation": "L’amorce peut être une idée, un constat, une définition ou des idées opposées qui situe le sujet.\nLa leçon la nomme aussi généralité : l’amorce ou la généralité.\nDans l’exemple d’introduction corrigée sur le sujet « Doit-on condamner le progrès technique ? », l’amorce est un constat : l’expérience quotidienne nous révèle le progrès vertigineux des sciences et techniques dans presque toutes les sphères de la vie, ce qui semble confirmer l’idée selon laquelle l’avenir appartient à la science et à la technique, avant de relever que cette évolution s’accompagne souvent d’une réelle menace pour l’humanité entière.",
+      "conceptExplanation": "L’amorce peut être une idée, un constat, une définition ou des idées opposées qui situe le sujet.\nOn la nomme aussi généralité : l’amorce ou la généralité.\nExemple, pour le sujet « Doit-on condamner le progrès technique ? » : l’amorce est un constat : l’expérience quotidienne nous révèle le progrès vertigineux des sciences et techniques dans presque toutes les sphères de la vie, ce qui semble confirmer l’idée selon laquelle l’avenir appartient à la science et à la technique, avant de relever que cette évolution s’accompagne souvent d’une réelle menace pour l’humanité entière.",
       "keyRule": "L’amorce situe le sujet : choisis une idée, un constat, une définition ou des idées opposées en rapport avec lui.",
       "formulas": [],
       "workedExample": {
-        "title": "Reconnaître l’amorce de l’exemple corrigé",
-        "statement": "Dans l’exemple d’introduction sur le progrès technique, quel type d’amorce est utilisé et que contient-elle ?",
+        "title": "Reconnaître le type d’une amorce",
+        "statement": "Une introduction sur le sujet « Doit-on condamner le progrès technique ? » commence ainsi : « L’expérience quotidienne nous révèle le progrès vertigineux des sciences et techniques dans presque toutes les sphères de la vie. » Quel type d’amorce est utilisé et que contient-elle ?",
         "methodSteps": [
           "L’amorce est un constat tiré de l’expérience quotidienne.",
           "Contenu : le progrès vertigineux des sciences et techniques dans presque toutes les sphères de la vie.",
           "Elle situe le sujet en évoquant l’idée que l’avenir appartient à la science et à la technique, puis la menace qui accompagne cette évolution."
         ],
-        "conclusion": "L’amorce de l’exemple est un constat qui situe le sujet avant l’énoncé du problème."
+        "conclusion": "C’est un constat qui situe le sujet avant l’énoncé du problème."
       },
       "structuredSteps": [
         {
@@ -277,11 +277,11 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           "stepTitle": "Le constat de l’expérience quotidienne",
           "stepTheme": "Le constat de l’expérience quotidienne",
           "stepBadge": "Le constat de l’expérience quotidienne",
-          "paragraphText": "Exemple corrigé : l’introduction sur le progrès technique s’ouvre sur l’expérience quotidienne.\nElle révèle le progrès vertigineux des sciences et techniques dans presque toutes les sphères de la vie.",
+          "paragraphText": "Exemple : une introduction sur le progrès technique s’ouvre sur l’expérience quotidienne.\nElle révèle le progrès vertigineux des sciences et techniques dans presque toutes les sphères de la vie.",
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p02_q3",
             "type": "mcq",
-            "prompt": "L’amorce de l’exemple corrigé repose sur :",
+            "prompt": "L’amorce « L’expérience quotidienne nous révèle le progrès vertigineux des sciences et techniques dans presque toutes les sphères de la vie » repose sur :",
             "options": [
               "Une définition du progrès technique",
               "Des idées opposées sur la religion",
@@ -298,7 +298,7 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           "stepTitle": "Une amorce sans rapport avec le sujet",
           "stepTheme": "Une amorce sans rapport avec le sujet",
           "stepBadge": "Une amorce sans rapport avec le sujet",
-          "paragraphText": "Piège : ouvrir par une idée générale sans lien avec le sujet.\nL’amorce doit situer le sujet : chez l’exemple corrigé, le constat sur les sciences et techniques conduit directement au problème de la technique nuisible.",
+          "paragraphText": "Piège : ouvrir par une idée générale sans lien avec le sujet.\nL’amorce doit situer le sujet : pour le progrès technique, le constat sur les sciences et techniques conduit directement au problème de la technique nuisible.",
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p02_q4",
             "type": "mcq",
@@ -365,7 +365,7 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p02_q3",
           "type": "mcq",
-          "prompt": "L’amorce de l’exemple corrigé repose sur :",
+          "prompt": "L’amorce « L’expérience quotidienne nous révèle le progrès vertigineux des sciences et techniques dans presque toutes les sphères de la vie » repose sur :",
           "options": [
             "Une définition du progrès technique",
             "Des idées opposées sur la religion",
@@ -408,12 +408,12 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
       "order": 3,
       "title": "Le problème et ses aspects",
       "summary": "Énoncer le problème, difficulté intellectuelle annoncée par l’amorce, et ses aspects en questions.",
-      "conceptExplanation": "Le problème est la difficulté intellectuelle liée au sujet, dont la résolution va susciter une argumentation. Il est annoncé par l’amorce.\nLes aspects du problème sont les différentes questions suscitées par le problème. Ils annoncent les axes d’analyse du sujet.\nDans l’activité d’application, l’étude parcellaire du sujet « L’autre est-il absolument mon ennemi ? » donne : l’autre, le semblable, le prochain ; absolument, forcément, toujours ; ennemi, celui qui cherche à me nuire, me détruire.\nDans l’exemple d’introduction corrigée sur le progrès technique, le problème est énoncé sous la forme : doit-on souscrire à l’idée selon laquelle la technique est nuisible ? Ses aspects sont : dans quelle mesure la puissance technique constitue-t-elle une menace ? N’est-elle pas au contraire un facteur de développement ?",
+      "conceptExplanation": "Le problème est la difficulté intellectuelle liée au sujet, dont la résolution va susciter une argumentation. Il est annoncé par l’amorce.\nLes aspects du problème sont les différentes questions suscitées par le problème. Ils annoncent les axes d’analyse du sujet.\nExemple d’étude parcellaire, pour le sujet « L’autre est-il absolument mon ennemi ? » : l’autre, le semblable, le prochain ; absolument, forcément, toujours ; ennemi, celui qui cherche à me nuire, me détruire.\nPour le sujet « Doit-on condamner le progrès technique ? », le problème est énoncé sous la forme : doit-on souscrire à l’idée selon laquelle la technique est nuisible ? Ses aspects sont : dans quelle mesure la puissance technique constitue-t-elle une menace ? N’est-elle pas au contraire un facteur de développement ?",
       "keyRule": "Problème annoncé par l’amorce, aspects en questions qui annoncent les axes : l’enchaînement est obligatoire.",
       "formulas": [],
       "workedExample": {
-        "title": "Étude parcellaire du sujet sur l’autre (application corrigée)",
-        "statement": "Fais l’étude parcellaire du sujet « L’autre est-il absolument mon ennemi ? » selon le corrigé de l’activité d’application.",
+        "title": "Étude parcellaire du sujet sur l’autre",
+        "statement": "Fais l’étude parcellaire du sujet « L’autre est-il absolument mon ennemi ? » : définis selon le contexte « l’autre », « absolument » et « ennemi ».",
         "methodSteps": [
           "L’autre : le semblable, le prochain.",
           "Absolument : forcément, toujours.",
@@ -491,11 +491,11 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           "stepTitle": "L’autre, absolument, ennemi",
           "stepTheme": "L’autre, absolument, ennemi",
           "stepBadge": "L’autre, absolument, ennemi",
-          "paragraphText": "Étude parcellaire corrigée du sujet sur l’autre.\n• L’autre : le semblable, le prochain\n• Absolument : forcément, toujours\n• Ennemi : celui qui cherche à me nuire, me détruire",
+          "paragraphText": "Étude parcellaire du sujet « L’autre est-il absolument mon ennemi ? ».\n• L’autre : le semblable, le prochain\n• Absolument : forcément, toujours\n• Ennemi : celui qui cherche à me nuire, me détruire",
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p03_q4",
             "type": "mcq",
-            "prompt": "Dans le corrigé, « absolument » est défini par :",
+            "prompt": "Dans le sujet « L’autre est-il absolument mon ennemi ? », le mot « absolument » se définit, selon le contexte, par :",
             "options": [
               "Forcément, toujours",
               "Le semblable, le prochain",
@@ -512,11 +512,11 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           "stepTitle": "Problème et aspects chez le progrès technique",
           "stepTheme": "Problème et aspects chez le progrès technique",
           "stepBadge": "Problème et aspects chez le progrès technique",
-          "paragraphText": "Exemple corrigé : problème, doit-on souscrire à l’idée selon laquelle la technique est nuisible ?\nAspects : dans quelle mesure la puissance technique constitue-t-elle une menace ? N’est-elle pas au contraire un facteur de développement ?",
+          "paragraphText": "Exemple, pour le sujet « Doit-on condamner le progrès technique ? » : problème, doit-on souscrire à l’idée selon laquelle la technique est nuisible ?\nAspects : dans quelle mesure la puissance technique constitue-t-elle une menace ? N’est-elle pas au contraire un facteur de développement ?",
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p03_q5",
             "type": "mcq",
-            "prompt": "Dans l’exemple corrigé, un aspect du problème est :",
+            "prompt": "Pour le sujet « Doit-on condamner le progrès technique ? », dont le problème est « la technique est-elle nuisible ? », un aspect du problème est :",
             "options": [
               "L’expérience quotidienne révèle le progrès des techniques",
               "Dans quelle mesure la puissance technique constitue-t-elle une menace ?",
@@ -592,7 +592,7 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p03_q4",
           "type": "mcq",
-          "prompt": "Dans le corrigé, « absolument » est défini par :",
+          "prompt": "Dans le sujet « L’autre est-il absolument mon ennemi ? », le mot « absolument » se définit, selon le contexte, par :",
           "options": [
             "Forcément, toujours",
             "Le semblable, le prochain",
@@ -605,7 +605,7 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p03_q5",
           "type": "mcq",
-          "prompt": "Dans l’exemple corrigé, un aspect du problème est :",
+          "prompt": "Pour le sujet « Doit-on condamner le progrès technique ? », dont le problème est « la technique est-elle nuisible ? », un aspect du problème est :",
           "options": [
             "L’expérience quotidienne révèle le progrès des techniques",
             "Dans quelle mesure la puissance technique constitue-t-elle une menace ?",
@@ -634,20 +634,20 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
       "id": "premiere_philo_methodologie_l05_introduction_dissertation_p04",
       "order": 4,
       "title": "Rédiger l’introduction",
-      "summary": "Agencer de façon cohérente amorce, problème et aspects, à partir de l’exemple corrigé complet.",
-      "conceptExplanation": "Rédiger une introduction consiste à agencer de façon cohérente les éléments qui composent l’introduction de la dissertation philosophique.\nL’activité d’application demande de mettre en ordre les éléments suivants de la rédaction de l’introduction : les aspects du problème, le problème, l’amorce. L’ordre est donc : l’amorce, le problème, les aspects du problème.\nL’exemple d’introduction corrigée sur le sujet « Doit-on condamner le progrès technique ? » enchaîne : une amorce par le constat de l’expérience quotidienne sur le progrès vertigineux des sciences et techniques et la menace qui l’accompagne ; l’énoncé du problème, doit-on souscrire à l’idée selon laquelle la technique est nuisible ; puis ses deux aspects en questions, la mesure de la menace technique et la technique comme facteur de développement.",
+      "summary": "Agencer de façon cohérente amorce, problème et aspects, à partir d’un exemple complet.",
+      "conceptExplanation": "Rédiger une introduction consiste à agencer de façon cohérente les éléments qui composent l’introduction de la dissertation philosophique.\nL’ordre de ces éléments est : l’amorce, le problème, les aspects du problème.\nExemple pour le sujet « Doit-on condamner le progrès technique ? » : une amorce par le constat de l’expérience quotidienne sur le progrès vertigineux des sciences et techniques et la menace qui l’accompagne ; l’énoncé du problème, doit-on souscrire à l’idée selon laquelle la technique est nuisible ; puis ses deux aspects en questions, la mesure de la menace technique et la technique comme facteur de développement.",
       "keyRule": "Amorce, problème, aspects : agence-les de façon cohérente, dans cet ordre, sans rien ajouter d’autre.",
       "formulas": [],
       "workedExample": {
-        "title": "Relire l’exemple complet d’introduction corrigée",
-        "statement": "Reconstitue l’introduction corrigée du sujet « Doit-on condamner le progrès technique ? » en suivant ses trois éléments.",
+        "title": "Rédiger une introduction complète",
+        "statement": "Pour le sujet « Doit-on condamner le progrès technique ? », on dispose d’une amorce (le progrès vertigineux des sciences et techniques, accompagné d’une menace pour l’humanité), d’un problème (la technique est-elle nuisible ?) et de deux aspects (menace ou facteur de développement ?). Rédige l’introduction.",
         "methodSteps": [
           "Amorce : l’expérience quotidienne nous révèle le progrès vertigineux des sciences et techniques dans presque toutes les sphères de la vie, et cela semble confirmer l’idée selon laquelle l’avenir appartient à la science et à la technique.",
           "Transition vers le problème : malheureusement, cette évolution de la technoscience s’accompagne souvent d’une réelle menace pour l’humanité entière.",
           "Énoncé du problème : dès lors, doit-on souscrire à l’idée selon laquelle la technique est nuisible ?",
           "Aspects du problème : dans quelle mesure la puissance technique constitue-t-elle une menace ? N’est-elle pas au contraire un facteur de développement ?"
         ],
-        "conclusion": "L’exemple enchaîne amorce, problème et aspects en un seul texte cohérent."
+        "conclusion": "L’introduction enchaîne amorce, problème et aspects en un seul texte cohérent."
       },
       "structuredSteps": [
         {
@@ -677,7 +677,7 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           "stepTitle": "Mettre les éléments en ordre",
           "stepTheme": "Mettre les éléments en ordre",
           "stepBadge": "Mettre les éléments en ordre",
-          "paragraphText": "Activité d’application : mettre en ordre les aspects du problème, le problème et l’amorce.\nL’ordre de rédaction est : amorce, puis problème, puis aspects du problème.",
+          "paragraphText": "Méthode : mettre en ordre les aspects du problème, le problème et l’amorce.\nL’ordre de rédaction est : amorce, puis problème, puis aspects du problème.",
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p04_q2",
             "type": "mcq",
@@ -698,11 +698,11 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           "stepTitle": "La menace comme transition",
           "stepTheme": "La menace comme transition",
           "stepBadge": "La menace comme transition",
-          "paragraphText": "Dans l’exemple corrigé, l’amorce se termine sur un renversement.\n« Malheureusement, cette évolution de la technoscience s’accompagne souvent d’une réelle menace pour l’humanité entière. » Cette phrase conduit à l’énoncé du problème.",
+          "paragraphText": "Dans une introduction sur le progrès technique, l’amorce se termine sur un renversement.\n« Malheureusement, cette évolution de la technoscience s’accompagne souvent d’une réelle menace pour l’humanité entière. » Cette phrase conduit à l’énoncé du problème.",
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p04_q3",
             "type": "mcq",
-            "prompt": "Dans l’exemple corrigé, la phrase sur la menace pour l’humanité sert à :",
+            "prompt": "Après le constat du progrès vertigineux des techniques, l’introduction ajoute : « Malheureusement, cette évolution de la technoscience s’accompagne souvent d’une réelle menace pour l’humanité entière. » Cette phrase sert à :",
             "options": [
               "Conclure la dissertation",
               "Annoncer un axe développé",
@@ -719,11 +719,11 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           "stepTitle": "« Dès lors » et le problème énoncé",
           "stepTheme": "« Dès lors » et le problème énoncé",
           "stepBadge": "« Dès lors » et le problème énoncé",
-          "paragraphText": "L’exemple corrigé énonce le problème après « Dès lors ».\n« Doit-on souscrire à l’idée selon laquelle la technique est nuisible ? »",
+          "paragraphText": "Dans l’introduction sur le progrès technique, le problème est énoncé après « Dès lors ».\n« Doit-on souscrire à l’idée selon laquelle la technique est nuisible ? »",
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p04_q4",
             "type": "mcq",
-            "prompt": "L’énoncé du problème dans l’exemple corrigé est :",
+            "prompt": "Pour le sujet « Doit-on condamner le progrès technique ? », l’énoncé du problème est :",
             "options": [
               "L’avenir appartient à la science et à la technique",
               "La puissance technique est un facteur de développement",
@@ -761,7 +761,7 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           "stepTitle": "Vérifier les trois éléments présents",
           "stepTheme": "Vérifier les trois éléments présents",
           "stepBadge": "Vérifier les trois éléments présents",
-          "paragraphText": "Méthode de vérification : relire son introduction et contrôler la présence des trois éléments agencés de façon cohérente.\nAmorce qui situe le sujet, problème énoncé, aspects formulés en questions : l’exemple corrigé les contient tous.",
+          "paragraphText": "Méthode de vérification : relire son introduction et contrôler la présence des trois éléments agencés de façon cohérente.\nAmorce qui situe le sujet, problème énoncé, aspects formulés en questions : une introduction complète les contient tous.",
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p04_q6",
             "type": "mcq",
@@ -807,7 +807,7 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p04_q3",
           "type": "mcq",
-          "prompt": "Dans l’exemple corrigé, la phrase sur la menace pour l’humanité sert à :",
+          "prompt": "Après le constat du progrès vertigineux des techniques, l’introduction ajoute : « Malheureusement, cette évolution de la technoscience s’accompagne souvent d’une réelle menace pour l’humanité entière. » Cette phrase sert à :",
           "options": [
             "Conclure la dissertation",
             "Annoncer un axe développé",
@@ -820,7 +820,7 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p04_q4",
           "type": "mcq",
-          "prompt": "L’énoncé du problème dans l’exemple corrigé est :",
+          "prompt": "Pour le sujet « Doit-on condamner le progrès technique ? », l’énoncé du problème est :",
           "options": [
             "L’avenir appartient à la science et à la technique",
             "La puissance technique est un facteur de développement",
