@@ -20,18 +20,18 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
       "order": 1,
       "title": "Sources et récepteurs de lumière",
       "summary": "Une source émet de la lumière (primaire si elle la produit, secondaire si elle la diffuse) ; un récepteur est sensible à la lumière reçue.",
-      "conceptExplanation": "Une source de lumière est un corps ou un dispositif qui émet de la lumière.\nOn distingue les sources primaires, qui produisent la lumière qu'elles émettent (le Soleil, une lampe électrique allumée), et les sources secondaires, qui diffusent la lumière qu'elles reçoivent d'une source primaire (la Lune, une chaise, un miroir, un diamant).\nUn récepteur de lumière est un corps ou un dispositif sensible à la lumière qu'il reçoit : sous l'action de la lumière (éclairement), il subit une transformation physique ou chimique.\nExemples de récepteurs donnés par le document : l'œil, la chlorophylle, le capteur d'une caméra, la photorésistance.",
+      "conceptExplanation": "Une source de lumière est un corps ou un dispositif qui émet de la lumière.\nOn distingue les sources primaires, qui produisent la lumière qu'elles émettent (le Soleil, une lampe électrique allumée), et les sources secondaires, qui diffusent la lumière qu'elles reçoivent d'une source primaire (la Lune, une chaise, un miroir, un diamant).\nUn récepteur de lumière est un corps ou un dispositif sensible à la lumière qu'il reçoit : sous l'action de la lumière (éclairement), il subit une transformation physique ou chimique.\nExemples de récepteurs : l'œil, la chlorophylle, le capteur d'une caméra, la photorésistance.",
       "keyRule": "Produire sa lumière = source primaire ; la diffuser = source secondaire ; être transformé par elle = récepteur.",
       "formulas": [],
       "workedExample": {
-        "title": "Le classement de l'activité d'application",
+        "title": "Classer des objets face à la lumière",
         "statement": "Classe les objets suivants : diamant, miroir, chlorophylle, Soleil, Lune, photorésistance (source primaire, source secondaire ou récepteur de lumière).",
         "methodSteps": [
           "Le Soleil produit sa propre lumière : c'est la seule source primaire de la liste.",
           "Le diamant, le miroir et la Lune ne font que diffuser la lumière reçue : ce sont des sources secondaires.",
           "La chlorophylle et la photorésistance sont transformées par la lumière reçue : ce sont des récepteurs."
         ],
-        "conclusion": "C'est le tableau corrigé de l'activité d'application du document."
+        "conclusion": "Source primaire : le Soleil. Sources secondaires : le diamant, le miroir et la Lune (ils diffusent la lumière reçue). Récepteurs : la chlorophylle et la photorésistance (la lumière les transforme)."
       },
       "structuredSteps": [
         {
@@ -40,7 +40,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "stepTitle": "La source primaire produit sa lumière",
           "stepTheme": "La source primaire produit sa lumière",
           "stepBadge": "La source primaire produit sa lumière",
-          "paragraphText": "• Source primaire de lumière : source qui produit la lumière qu'elle émet.\nLe document cite le Soleil et la lampe électrique allumée : dans les deux cas, la lumière est fabriquée par la source elle-même.",
+          "paragraphText": "• Source primaire de lumière : source qui produit la lumière qu'elle émet.\nExemples : le Soleil et la lampe électrique allumée ; dans les deux cas, la lumière est fabriquée par la source elle-même.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p01_q1",
             "type": "mcq",
@@ -52,7 +52,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "Réfléchit toute la lumière reçue"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §1.1 : le Soleil et la lampe allumée produisent leur lumière."
+            "explanation": "Une source primaire produit elle-même sa lumière, comme le Soleil ou une lampe allumée."
           }
         },
         {
@@ -61,7 +61,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "stepTitle": "La source secondaire diffuse la lumière reçue",
           "stepTheme": "La source secondaire diffuse la lumière reçue",
           "stepBadge": "La source secondaire diffuse la lumière reçue",
-          "paragraphText": "• Source secondaire de lumière : source qui diffuse la lumière qu'elle reçoit d'une source primaire.\nLe document cite la Lune et une chaise : éclairées par le Soleil, elles renvoient une partie de cette lumière vers nos yeux.",
+          "paragraphText": "• Source secondaire de lumière : source qui diffuse la lumière qu'elle reçoit d'une source primaire.\nExemples : la Lune et une chaise ; éclairées par le Soleil, elles renvoient une partie de cette lumière vers nos yeux.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p01_q2",
             "type": "mcq",
@@ -73,7 +73,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "Émet des rayons ultraviolets"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La Lune ne produit pas de lumière : elle diffuse celle du Soleil (§1.1). L'affirmation « la Lune est une source primaire » de l'exercice 1 est donc fausse."
+            "explanation": "La Lune ne produit pas de lumière : elle diffuse celle du Soleil. Dire que « la Lune est une source primaire » est donc faux."
           }
         },
         {
@@ -94,7 +94,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "Empêche la lumière de passer"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la définition du §1.2 : la transformation (physique ou chimique) est le critère du récepteur."
+            "explanation": "Un récepteur est transformé (physiquement ou chimiquement) par la lumière qu'il reçoit : c'est ce critère qui le définit."
           }
         },
         {
@@ -103,11 +103,11 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "stepTitle": "Des récepteurs : œil, chlorophylle, photorésistance",
           "stepTheme": "Des récepteurs : œil, chlorophylle, photorésistance",
           "stepBadge": "Des récepteurs : œil, chlorophylle, photorésistance",
-          "paragraphText": "Le document cite comme récepteurs l'œil, la chlorophylle et le capteur d'une caméra ; l'activité ajoute la photorésistance.\nDans l'exercice 5, le récepteur mis en jeu par l'éclair d'un orage est l'œil de l'observateur.",
+          "paragraphText": "Exemples de récepteurs : l'œil, la chlorophylle, le capteur d'une caméra et la photorésistance.\nQuand on voit l'éclair d'un orage, le récepteur mis en jeu est l'œil de l'observateur.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p01_q4",
             "type": "mcq",
-            "prompt": "D'après le document, lequel de ces objets est un récepteur de lumière ?",
+            "prompt": "Lequel de ces objets est un récepteur de lumière ?",
             "options": [
               "La Lune",
               "Un miroir",
@@ -136,7 +136,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "Fausse : la Lune est un récepteur"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la proposition 1 de l'exercice 1 : elle est fausse, la Lune diffuse la lumière solaire."
+            "explanation": "L'affirmation est fausse : la Lune ne produit pas de lumière, elle diffuse la lumière solaire."
           }
         },
         {
@@ -145,11 +145,11 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "stepTitle": "Le Soleil, source primaire de l'activité",
           "stepTheme": "Le Soleil, source primaire de l'activité",
           "stepBadge": "Le Soleil, source primaire de l'activité",
-          "paragraphText": "Dans le tableau de l'activité d'application, un seul objet est coché « source primaire » : le Soleil.\nTous les autres objets lumineux de la liste (diamant, miroir, Lune) ne font que diffuser sa lumière.",
+          "paragraphText": "Si l'on classe le diamant, le miroir, la chlorophylle, le Soleil, la Lune et la photorésistance, un seul objet est une source primaire : le Soleil.\nLes autres objets lumineux de la liste (diamant, miroir, Lune) ne font que diffuser sa lumière.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p01_q6",
             "type": "mcq",
-            "prompt": "Dans l'activité d'application, l'objet classé source primaire de lumière est :",
+            "prompt": "Parmi le diamant, le miroir, la chlorophylle, le Soleil, la Lune et la photorésistance, l'objet qui est une source primaire de lumière est :",
             "options": [
               "Le diamant",
               "Le Soleil",
@@ -157,7 +157,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "La Lune"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le corrigé de l'activité : le Soleil est la seule source primaire parmi les six objets."
+            "explanation": "Le Soleil produit sa propre lumière : c'est la seule source primaire parmi ces six objets."
           }
         }
       ],
@@ -173,7 +173,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "Réfléchit toute la lumière reçue"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §1.1 : le Soleil et la lampe allumée produisent leur lumière."
+          "explanation": "Une source primaire produit elle-même sa lumière, comme le Soleil ou une lampe allumée."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p01_q2",
@@ -186,7 +186,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "Émet des rayons ultraviolets"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La Lune ne produit pas de lumière : elle diffuse celle du Soleil (§1.1). L'affirmation « la Lune est une source primaire » de l'exercice 1 est donc fausse."
+          "explanation": "La Lune ne produit pas de lumière : elle diffuse celle du Soleil. Dire que « la Lune est une source primaire » est donc faux."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p01_q3",
@@ -199,12 +199,12 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "Empêche la lumière de passer"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la définition du §1.2 : la transformation (physique ou chimique) est le critère du récepteur."
+          "explanation": "Un récepteur est transformé (physiquement ou chimiquement) par la lumière qu'il reçoit : c'est ce critère qui le définit."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p01_q4",
           "type": "mcq",
-          "prompt": "D'après le document, lequel de ces objets est un récepteur de lumière ?",
+          "prompt": "Lequel de ces objets est un récepteur de lumière ?",
           "options": [
             "La Lune",
             "Un miroir",
@@ -225,12 +225,12 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "Fausse : la Lune est un récepteur"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la proposition 1 de l'exercice 1 : elle est fausse, la Lune diffuse la lumière solaire."
+          "explanation": "L'affirmation est fausse : la Lune ne produit pas de lumière, elle diffuse la lumière solaire."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p01_q6",
           "type": "mcq",
-          "prompt": "Dans l'activité d'application, l'objet classé source primaire de lumière est :",
+          "prompt": "Parmi le diamant, le miroir, la chlorophylle, le Soleil, la Lune et la photorésistance, l'objet qui est une source primaire de lumière est :",
           "options": [
             "Le diamant",
             "Le Soleil",
@@ -238,7 +238,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "La Lune"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le corrigé de l'activité : le Soleil est la seule source primaire parmi les six objets."
+          "explanation": "Le Soleil produit sa propre lumière : c'est la seule source primaire parmi ces six objets."
         }
       ]
     },
@@ -247,7 +247,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
       "order": 2,
       "title": "Milieu de propagation, indice de réfraction et célérité",
       "summary": "Un milieu transparent ou translucide laisse passer la lumière ; il est caractérisé par son indice n, lié aux célérités par n = c/v.",
-      "conceptExplanation": "Un milieu de propagation de la lumière est un milieu transparent ou translucide qui laisse passer la lumière : le verre, l'eau, l'alcool, l'air, le vide.\nLe milieu peut être homogène ou non, et tout milieu de propagation est caractérisé par une grandeur appelée indice de réfraction, noté $n$.\nLa célérité de la lumière est sa vitesse de propagation : dans le vide, $c = 3 \\times 10^8$ m/s ; dans l'eau, $v = 2{,}25 \\times 10^8$ m/s.\nL'indice est lié à la vitesse $v$ dans le milieu par la relation $n = \\frac{c}{v}$. Le document donne les indices usuels : air $1{,}00$, eau $1{,}33$, verre de $1{,}50$ à $1{,}70$, alcool $1{,}36$.",
+      "conceptExplanation": "Un milieu de propagation de la lumière est un milieu transparent ou translucide qui laisse passer la lumière : le verre, l'eau, l'alcool, l'air, le vide.\nLe milieu peut être homogène ou non, et tout milieu de propagation est caractérisé par une grandeur appelée indice de réfraction, noté $n$.\nLa célérité de la lumière est sa vitesse de propagation : dans le vide, $c = 3 \\times 10^8$ m/s ; dans l'eau, $v = 2{,}25 \\times 10^8$ m/s.\nL'indice est lié à la vitesse $v$ dans le milieu par la relation $n = \\frac{c}{v}$. Indices usuels : air $1{,}00$, eau $1{,}33$, verre de $1{,}50$ à $1{,}70$, alcool $1{,}36$.",
       "keyRule": "Indice et célérités sont liés par $n = \\frac{c}{v}$ : plus l'indice est grand, plus la lumière va lentement dans le milieu.",
       "formulas": [
         {
@@ -264,7 +264,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "Application numérique : $v = \\frac{3 \\times 10^8}{1{,}6}$.",
           "On obtient $v = 1{,}875 \\times 10^8$ m/s."
         ],
-        "conclusion": "C'est l'activité d'application du §1.4 ; le corrigé du document arrondit le résultat à $1{,}8 \\times 10^8$ m/s."
+        "conclusion": "v = c/n = 3 × 10⁸ / 1,6 = 1,875 × 10⁸ m/s, soit environ 1,9 × 10⁸ m/s."
       },
       "structuredSteps": [
         {
@@ -273,7 +273,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "stepTitle": "Le milieu de propagation laisse passer la lumière",
           "stepTheme": "Le milieu de propagation laisse passer la lumière",
           "stepBadge": "Le milieu de propagation laisse passer la lumière",
-          "paragraphText": "• Milieu de propagation : milieu transparent ou translucide qui laisse passer la lumière.\nLe document cite le verre, l'eau, l'alcool, l'air et le vide ; un tel milieu peut être homogène ou non.",
+          "paragraphText": "• Milieu de propagation : milieu transparent ou translucide qui laisse passer la lumière.\nExemples : le verre, l'eau, l'alcool, l'air et le vide ; un tel milieu peut être homogène ou non.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_q1",
             "type": "mcq",
@@ -285,7 +285,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "Est nécessairement un gaz"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §1.3, avec les exemples du verre, de l'eau, de l'alcool, de l'air et du vide."
+            "explanation": "Un milieu de propagation est transparent ou translucide : il laisse passer la lumière (verre, eau, alcool, air, vide)."
           }
         },
         {
@@ -294,11 +294,11 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "stepTitle": "Chaque milieu a son indice de réfraction n",
           "stepTheme": "Chaque milieu a son indice de réfraction n",
           "stepBadge": "Chaque milieu a son indice de réfraction n",
-          "paragraphText": "Tout milieu de propagation est caractérisé par son indice de réfraction, noté $n$.\nLe tableau du document donne : air $1{,}00$ ; eau $1{,}33$ ; alcool $1{,}36$ ; verre entre $1{,}50$ et $1{,}70$.",
+          "paragraphText": "Tout milieu de propagation est caractérisé par son indice de réfraction, noté $n$.\nValeurs usuelles : air $1{,}00$ ; eau $1{,}33$ ; alcool $1{,}36$ ; verre entre $1{,}50$ et $1{,}70$.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_q2",
             "type": "mcq",
-            "prompt": "D'après le tableau du document, l'indice de réfraction de l'eau vaut :",
+            "prompt": "L'indice de réfraction de l'eau vaut :",
             "options": [
               "$1{,}00$",
               "$1{,}50$",
@@ -306,7 +306,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "$1{,}36$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le tableau du §1.4 donne $n = 1{,}33$ pour l'eau ; $1{,}36$ est l'indice de l'alcool et $1{,}00$ celui de l'air."
+            "explanation": "L'eau a pour indice $n = 1{,}33$ ; $1{,}36$ est l'indice de l'alcool et $1{,}00$ celui de l'air."
           }
         },
         {
@@ -315,7 +315,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "stepTitle": "La célérité : la vitesse de propagation",
           "stepTheme": "La célérité : la vitesse de propagation",
           "stepBadge": "La célérité : la vitesse de propagation",
-          "paragraphText": "• Célérité de la lumière : vitesse de propagation de la lumière.\nDans le vide, elle vaut $c = 3 \\times 10^8$ m/s ; dans l'eau, le document donne $v = 2{,}25 \\times 10^8$ m/s : la lumière y va moins vite que dans le vide.",
+          "paragraphText": "• Célérité de la lumière : vitesse de propagation de la lumière.\nDans le vide, elle vaut $c = 3 \\times 10^8$ m/s ; dans l'eau, $v = 2{,}25 \\times 10^8$ m/s : la lumière y va moins vite que dans le vide.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_q3",
             "type": "mcq",
@@ -327,7 +327,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "$1{,}5 \\times 10^8$ m/s"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la valeur du §1.4 ; $2{,}25 \\times 10^8$ m/s est la célérité dans l'eau et $340$ m/s la célérité du son dans l'air."
+            "explanation": "Dans le vide, c = 3 × 10⁸ m/s ; 2,25 × 10⁸ m/s est la célérité dans l'eau et 340 m/s la célérité du son dans l'air."
           }
         },
         {
@@ -336,7 +336,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "stepTitle": "Relier l'indice aux célérités : n = c/v",
           "stepTheme": "Relier l'indice aux célérités : n = c/v",
           "stepBadge": "Relier l'indice aux célérités : n = c/v",
-          "paragraphText": "La relation du document est $n = \\frac{c}{v}$ : l'indice est le rapport de la célérité dans le vide à la célérité dans le milieu.\nOn en tire, selon la grandeur cherchée, $v = \\frac{c}{n}$ ou $c = n \\times v$.",
+          "paragraphText": "La relation à retenir est $n = \\frac{c}{v}$ : l'indice est le rapport de la célérité dans le vide à la célérité dans le milieu.\nOn en tire, selon la grandeur cherchée, $v = \\frac{c}{n}$ ou $c = n \\times v$.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_q4",
             "type": "mcq",
@@ -348,7 +348,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "$n = c - v$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la remarque du §1.4 : $n = \\frac{c}{v}$, d'où $v = \\frac{c}{n}$ pour l'activité sur le verre."
+            "explanation": "n = c/v : l'indice est le rapport de la célérité dans le vide à la célérité dans le milieu, d'où v = c/n."
           }
         },
         {
@@ -357,7 +357,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "stepTitle": "Dans le verre d'indice 1,6 : v = 1,875×10⁸ m/s",
           "stepTheme": "Dans le verre d'indice 1,6 : v = 1,875×10⁸ m/s",
           "stepBadge": "Dans le verre d'indice 1,6 : v = 1,875×10⁸ m/s",
-          "paragraphText": "Pour le verre de l'activité ($n = 1{,}6$) : $v = \\frac{c}{n} = \\frac{3 \\times 10^8}{1{,}6}$.\nLe calcul donne $v = 1{,}875 \\times 10^8$ m/s, valeur exacte que le corrigé du document arrondit à $1{,}8 \\times 10^8$ m/s.",
+          "paragraphText": "Exemple : pour un verre d'indice $n = 1{,}6$, $v = \\frac{c}{n} = \\frac{3 \\times 10^8}{1{,}6}$.\nLe calcul donne $v = 1{,}875 \\times 10^8$ m/s, soit environ $1{,}9 \\times 10^8$ m/s.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_q5",
             "type": "mcq",
@@ -406,12 +406,12 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "Est nécessairement un gaz"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §1.3, avec les exemples du verre, de l'eau, de l'alcool, de l'air et du vide."
+          "explanation": "Un milieu de propagation est transparent ou translucide : il laisse passer la lumière (verre, eau, alcool, air, vide)."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_q2",
           "type": "mcq",
-          "prompt": "D'après le tableau du document, l'indice de réfraction de l'eau vaut :",
+          "prompt": "L'indice de réfraction de l'eau vaut :",
           "options": [
             "$1{,}00$",
             "$1{,}50$",
@@ -419,7 +419,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "$1{,}36$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le tableau du §1.4 donne $n = 1{,}33$ pour l'eau ; $1{,}36$ est l'indice de l'alcool et $1{,}00$ celui de l'air."
+          "explanation": "L'eau a pour indice $n = 1{,}33$ ; $1{,}36$ est l'indice de l'alcool et $1{,}00$ celui de l'air."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_q3",
@@ -432,7 +432,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "$1{,}5 \\times 10^8$ m/s"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la valeur du §1.4 ; $2{,}25 \\times 10^8$ m/s est la célérité dans l'eau et $340$ m/s la célérité du son dans l'air."
+          "explanation": "Dans le vide, c = 3 × 10⁸ m/s ; 2,25 × 10⁸ m/s est la célérité dans l'eau et 340 m/s la célérité du son dans l'air."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_q4",
@@ -445,7 +445,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "$n = c - v$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la remarque du §1.4 : $n = \\frac{c}{v}$, d'où $v = \\frac{c}{n}$ pour l'activité sur le verre."
+          "explanation": "n = c/v : l'indice est le rapport de la célérité dans le vide à la célérité dans le milieu, d'où v = c/n."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_q5",
@@ -480,18 +480,18 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
       "order": 3,
       "title": "Rayon lumineux et faisceaux lumineux",
       "summary": "Dans un milieu homogène, la lumière se propage en ligne droite : son trajet est le rayon lumineux, et un ensemble de rayons forme un faisceau.",
-      "conceptExplanation": "Dans un milieu homogène, la lumière se propage en ligne droite.\nLe trajet suivi est représenté par une demi-droite appelée rayon lumineux, et le sens de propagation est représenté par une flèche sur ce rayon.\nUn faisceau lumineux est un ensemble de rayons lumineux provenant d'une même source.\nLe document distingue trois sortes de faisceaux : les faisceaux parallèles, les faisceaux convergents et les faisceaux divergents. L'exercice 2 ajoute que, dans tout système optique, le chemin suivi par la lumière est indépendant du sens de propagation.",
+      "conceptExplanation": "Dans un milieu homogène, la lumière se propage en ligne droite.\nLe trajet suivi est représenté par une demi-droite appelée rayon lumineux, et le sens de propagation est représenté par une flèche sur ce rayon.\nUn faisceau lumineux est un ensemble de rayons lumineux provenant d'une même source.\nOn distingue trois sortes de faisceaux : les faisceaux parallèles, les faisceaux convergents et les faisceaux divergents. Enfin, dans tout système optique, le chemin suivi par la lumière est indépendant du sens de propagation.",
       "keyRule": "Milieu homogène = propagation rectiligne ; le rayon est une demi-droite fléchée, le faisceau un ensemble de rayons d'une même source.",
       "formulas": [],
       "workedExample": {
-        "title": "L'altitude de l'explosion de la fusée (exercice 4)",
+        "title": "L'altitude de l'explosion d'une fusée",
         "statement": "Une fusée éclate à l'altitude H. Un observateur perçoit le son de l'explosion avec un retard de $0{,}2$ s sur la gerbe de lumière. On donne $c = 3 \\times 10^8$ m/s et la célérité du son $c' = 340$ m/s. Détermine H.",
         "methodSteps": [
           "Durée pour la lumière : $t_1 = \\frac{H}{c}$ ; durée pour le son : $t_2 = \\frac{H}{c'}$.",
           "Le retard est $\\Delta t = t_2 - t_1$, d'où $H = \\frac{c \\times c' \\times \\Delta t}{c - c'}$.",
           "L'application numérique donne $H = 68$ m."
         ],
-        "conclusion": "Ce sont les résultats du corrigé de l'exercice 4 : la source de lumière y est la gerbe lumineuse de l'explosion."
+        "conclusion": "Le son met H/c' et la lumière H/c : H/c' − H/c = 0,2 s. Comme la lumière est quasi instantanée, H ≈ c' × 0,2 = 340 × 0,2 ≈ 68 m. La source de lumière est la gerbe lumineuse de l'explosion."
       },
       "structuredSteps": [
         {
@@ -500,7 +500,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "stepTitle": "La propagation rectiligne dans un milieu homogène",
           "stepTheme": "La propagation rectiligne dans un milieu homogène",
           "stepBadge": "La propagation rectiligne dans un milieu homogène",
-          "paragraphText": "Dans un milieu homogène, la lumière se propage en ligne droite : c'est le principe rappelé au §1.5 et dans l'exercice 2.\nLe document précise, pour un milieu transparent homogène et isotrope, que le chemin suivi est indépendant du sens de propagation.",
+          "paragraphText": "Dans un milieu homogène, la lumière se propage en ligne droite : c'est le principe de propagation rectiligne.\nPour un milieu transparent homogène et isotrope, le chemin suivi est en outre indépendant du sens de propagation.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p03_q1",
             "type": "mcq",
@@ -512,7 +512,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "En revenant toujours vers la source"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le principe du §1.5, repris mot pour mot dans le corrigé de l'exercice 2."
+            "explanation": "C'est le principe de propagation rectiligne : dans un milieu homogène, la lumière va en ligne droite."
           }
         },
         {
@@ -533,7 +533,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "Une courbe sinusoïdale fermée"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition du §1.5 : demi-droite et flèche pour le sens de propagation."
+            "explanation": "Le rayon lumineux est une demi-droite, et une flèche indique le sens de propagation."
           }
         },
         {
@@ -542,7 +542,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "stepTitle": "Le faisceau : un ensemble de rayons d'une même source",
           "stepTheme": "Le faisceau : un ensemble de rayons d'une même source",
           "stepBadge": "Le faisceau : un ensemble de rayons d'une même source",
-          "paragraphText": "• Faisceau lumineux : ensemble de rayons lumineux provenant d'une même source.\nLa proposition de l'exercice 1 « un faisceau provient toujours d'une source primaire » est fausse : les rayons peuvent aussi partir d'une source secondaire qui diffuse.",
+          "paragraphText": "• Faisceau lumineux : ensemble de rayons lumineux provenant d'une même source.\nDire qu'« un faisceau provient toujours d'une source primaire » est faux : les rayons peuvent aussi partir d'une source secondaire qui diffuse.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p03_q3",
             "type": "mcq",
@@ -554,7 +554,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "Une zone d'ombre"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la définition du §1.6 : même source, plusieurs rayons."
+            "explanation": "Un faisceau est un ensemble de rayons issus d'une même source."
           }
         },
         {
@@ -563,7 +563,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "stepTitle": "Parallèle, convergent ou divergent",
           "stepTheme": "Parallèle, convergent ou divergent",
           "stepBadge": "Parallèle, convergent ou divergent",
-          "paragraphText": "Le document distingue trois faisceaux selon la disposition des rayons.\n• Parallèle : les rayons restent parallèles entre eux.\n• Convergent : les rayons se dirigent vers un même point.\n• Divergent : les rayons s'écartent à partir de la source.",
+          "paragraphText": "On distingue trois faisceaux selon la disposition des rayons.\n• Parallèle : les rayons restent parallèles entre eux.\n• Convergent : les rayons se dirigent vers un même point.\n• Divergent : les rayons s'écartent à partir de la source.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p03_q4",
             "type": "mcq",
@@ -575,20 +575,20 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "Divergent"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est l'un des trois types du §1.6 : divergent quand les rayons s'écartent, convergent quand ils se rejoignent, parallèle quand ils gardent la même direction."
+            "explanation": "Divergent quand les rayons s'écartent, convergent quand ils se rejoignent, parallèle quand ils gardent la même direction."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "L'éclair vu avant le tonnerre (exercice 5)",
-          "stepTheme": "L'éclair vu avant le tonnerre (exercice 5)",
-          "stepBadge": "L'éclair vu avant le tonnerre (exercice 5)",
+          "stepTitle": "L'éclair vu avant le tonnerre",
+          "stepTheme": "L'éclair vu avant le tonnerre",
+          "stepBadge": "L'éclair vu avant le tonnerre",
           "paragraphText": "À $10$ km d'un orage, l'éclair et le tonnerre sont produits simultanément, mais leurs célérités diffèrent énormément.\nLa lumière parcourt les $10$ km en $3{,}3 \\times 10^{-5}$ s, le son en $29{,}4$ s : on voit donc l'éclair bien avant d'entendre le tonnerre.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p03_q5",
             "type": "mcq",
-            "prompt": "Dans l'exercice 5, l'observateur à $10$ km voit l'éclair avant le tonnerre parce que :",
+            "prompt": "Un observateur est à 10 km d'un orage ; l'éclair et le tonnerre sont produits au même instant. Il voit l'éclair avant d'entendre le tonnerre parce que :",
             "options": [
               "La lumière se propage beaucoup plus vite que le son",
               "Le son ne se propage pas dans l'air",
@@ -596,7 +596,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "La lumière suit un chemin plus court"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$3 \\times 10^8$ m/s contre $340$ m/s : les durées du corrigé sont $3{,}3 \\times 10^{-5}$ s pour l'éclair et $29{,}4$ s pour le tonnerre."
+            "explanation": "3 × 10⁸ m/s contre 340 m/s : la lumière met 3,3 × 10⁻⁵ s pour parcourir 10 km, le son 29,4 s."
           }
         },
         {
@@ -605,11 +605,11 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "stepTitle": "Le chemin ne dépend pas du sens de propagation",
           "stepTheme": "Le chemin ne dépend pas du sens de propagation",
           "stepBadge": "Le chemin ne dépend pas du sens de propagation",
-          "paragraphText": "Piège : renverser le sens de parcours ne change pas le trajet. L'exercice 2 l'énonce : dans tout système optique, le chemin suivi par la lumière est indépendant du sens de propagation.\nC'est le principe du retour inverse de la lumière.",
+          "paragraphText": "Piège : renverser le sens de parcours ne change pas le trajet. Dans tout système optique, le chemin suivi par la lumière est indépendant du sens de propagation.\nC'est le principe du retour inverse de la lumière.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p03_q6",
             "type": "mcq",
-            "prompt": "D'après l'exercice 2, le chemin suivi par la lumière dans un système optique :",
+            "prompt": "Dans un système optique, le chemin suivi par la lumière :",
             "options": [
               "Change quand on inverse le sens de propagation",
               "Est indépendant du sens de propagation",
@@ -617,7 +617,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "Dépend de la couleur de la source"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la première phrase du texte complété de l'exercice 2 (principe du retour inverse)."
+            "explanation": "C'est le principe du retour inverse de la lumière : le trajet est le même dans les deux sens."
           }
         }
       ],
@@ -633,7 +633,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "En revenant toujours vers la source"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le principe du §1.5, repris mot pour mot dans le corrigé de l'exercice 2."
+          "explanation": "C'est le principe de propagation rectiligne : dans un milieu homogène, la lumière va en ligne droite."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p03_q2",
@@ -646,7 +646,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "Une courbe sinusoïdale fermée"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition du §1.5 : demi-droite et flèche pour le sens de propagation."
+          "explanation": "Le rayon lumineux est une demi-droite, et une flèche indique le sens de propagation."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p03_q3",
@@ -659,7 +659,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "Une zone d'ombre"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la définition du §1.6 : même source, plusieurs rayons."
+          "explanation": "Un faisceau est un ensemble de rayons issus d'une même source."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p03_q4",
@@ -672,12 +672,12 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "Divergent"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est l'un des trois types du §1.6 : divergent quand les rayons s'écartent, convergent quand ils se rejoignent, parallèle quand ils gardent la même direction."
+          "explanation": "Divergent quand les rayons s'écartent, convergent quand ils se rejoignent, parallèle quand ils gardent la même direction."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p03_q5",
           "type": "mcq",
-          "prompt": "Dans l'exercice 5, l'observateur à $10$ km voit l'éclair avant le tonnerre parce que :",
+          "prompt": "Un observateur est à 10 km d'un orage ; l'éclair et le tonnerre sont produits au même instant. Il voit l'éclair avant d'entendre le tonnerre parce que :",
           "options": [
             "La lumière se propage beaucoup plus vite que le son",
             "Le son ne se propage pas dans l'air",
@@ -685,12 +685,12 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "La lumière suit un chemin plus court"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$3 \\times 10^8$ m/s contre $340$ m/s : les durées du corrigé sont $3{,}3 \\times 10^{-5}$ s pour l'éclair et $29{,}4$ s pour le tonnerre."
+          "explanation": "3 × 10⁸ m/s contre 340 m/s : la lumière met 3,3 × 10⁻⁵ s pour parcourir 10 km, le son 29,4 s."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p03_q6",
           "type": "mcq",
-          "prompt": "D'après l'exercice 2, le chemin suivi par la lumière dans un système optique :",
+          "prompt": "Dans un système optique, le chemin suivi par la lumière :",
           "options": [
             "Change quand on inverse le sens de propagation",
             "Est indépendant du sens de propagation",
@@ -698,7 +698,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "Dépend de la couleur de la source"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la première phrase du texte complété de l'exercice 2 (principe du retour inverse)."
+          "explanation": "C'est le principe du retour inverse de la lumière : le trajet est le même dans les deux sens."
         }
       ]
     },
@@ -729,7 +729,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "Dans un milieu d'indice $n$, la longueur d'onde est divisée par $n$ : $\\lambda' = \\frac{\\lambda}{n}$.",
           "Application numérique : $\\lambda' = \\frac{600}{1{,}36} = 441{,}2$ nm."
         ],
-        "conclusion": "Ce sont les résultats de l'activité d'application du §2 : la fréquence reste $5 \\times 10^{14}$ Hz, seule la longueur d'onde diminue."
+        "conclusion": "N = c/λ = 3 × 10⁸ / (600 × 10⁻⁹) = 5 × 10¹⁴ Hz ; dans l'alcool, λ' = λ/n = 600/1,36 ≈ 441,2 nm. La fréquence ne change pas, seule la longueur d'onde diminue."
       },
       "structuredSteps": [
         {
@@ -738,11 +738,11 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "stepTitle": "La lumière est une onde sinusoïdale",
           "stepTheme": "La lumière est une onde sinusoïdale",
           "stepBadge": "La lumière est une onde sinusoïdale",
-          "paragraphText": "La lumière est une onde lumineuse qui se propage à partir d'une source.\nLe document précise qu'elle peut être représentée par une fonction sinusoïdale du temps, caractérisée par une fréquence, une période et une longueur d'onde.",
+          "paragraphText": "La lumière est une onde lumineuse qui se propage à partir d'une source.\nElle peut être représentée par une fonction sinusoïdale du temps, caractérisée par une fréquence, une période et une longueur d'onde.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_q1",
             "type": "mcq",
-            "prompt": "D'après le document, la lumière peut être représentée par :",
+            "prompt": "La lumière est une onde ; elle peut être représentée par :",
             "options": [
               "Une fonction sinusoïdale du temps",
               "Une droite horizontale",
@@ -750,7 +750,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "Un champ constant"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le §2.1 : nature ondulatoire et représentation sinusoïdale de la lumière."
+            "explanation": "La lumière est une onde : on la représente par une fonction sinusoïdale du temps."
           }
         },
         {
@@ -771,7 +771,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "$N = \\frac{T}{c}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le §2.2 : $N = \\frac{1}{T}$, unité le hertz."
+            "explanation": "N = 1/T, nombre de périodes par seconde, en hertz."
           }
         },
         {
@@ -780,7 +780,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "stepTitle": "La longueur d'onde : une distance par période",
           "stepTheme": "La longueur d'onde : une distance par période",
           "stepBadge": "La longueur d'onde : une distance par période",
-          "paragraphText": "• Longueur d'onde $\\lambda$ : distance parcourue par l'onde pendant une période.\nSon unité est le mètre ; dans le vide, le document donne $\\lambda = \\frac{c}{N}$.",
+          "paragraphText": "• Longueur d'onde $\\lambda$ : distance parcourue par l'onde pendant une période.\nSon unité est le mètre ; dans le vide, $\\lambda = \\frac{c}{N}$.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_q3",
             "type": "mcq",
@@ -792,7 +792,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "La durée d'une période"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la définition du §2.3 ; le nombre de périodes par seconde est la fréquence, et la durée d'une période est T."
+            "explanation": "λ est la distance parcourue pendant une période ; le nombre de périodes par seconde est la fréquence, et la durée d'une période est T."
           }
         },
         {
@@ -813,7 +813,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "$5 \\times 10^{14}$ Hz"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est le calcul de l'activité du §2 : $N = \\frac{c}{\\lambda}$ avec $\\lambda = 600 \\times 10^{-9}$ m."
+            "explanation": "N = c/λ = 3 × 10⁸ / (600 × 10⁻⁹) = 5 × 10¹⁴ Hz."
           }
         },
         {
@@ -834,7 +834,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "$136$ nm"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la solution de l'activité : on divise la longueur d'onde dans le vide par l'indice du milieu."
+            "explanation": "On divise la longueur d'onde dans le vide par l'indice : 600 / 1,36 ≈ 441,2 nm."
           }
         },
         {
@@ -863,7 +863,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_q1",
           "type": "mcq",
-          "prompt": "D'après le document, la lumière peut être représentée par :",
+          "prompt": "La lumière est une onde ; elle peut être représentée par :",
           "options": [
             "Une fonction sinusoïdale du temps",
             "Une droite horizontale",
@@ -871,7 +871,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "Un champ constant"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le §2.1 : nature ondulatoire et représentation sinusoïdale de la lumière."
+          "explanation": "La lumière est une onde : on la représente par une fonction sinusoïdale du temps."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_q2",
@@ -884,7 +884,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "$N = \\frac{T}{c}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le §2.2 : $N = \\frac{1}{T}$, unité le hertz."
+          "explanation": "N = 1/T, nombre de périodes par seconde, en hertz."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_q3",
@@ -897,7 +897,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "La durée d'une période"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la définition du §2.3 ; le nombre de périodes par seconde est la fréquence, et la durée d'une période est T."
+          "explanation": "λ est la distance parcourue pendant une période ; le nombre de périodes par seconde est la fréquence, et la durée d'une période est T."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_q4",
@@ -910,7 +910,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "$5 \\times 10^{14}$ Hz"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est le calcul de l'activité du §2 : $N = \\frac{c}{\\lambda}$ avec $\\lambda = 600 \\times 10^{-9}$ m."
+          "explanation": "N = c/λ = 3 × 10⁸ / (600 × 10⁻⁹) = 5 × 10¹⁴ Hz."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_q5",
@@ -923,7 +923,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "$136$ nm"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la solution de l'activité : on divise la longueur d'onde dans le vide par l'indice du milieu."
+          "explanation": "On divise la longueur d'onde dans le vide par l'indice : 600 / 1,36 ≈ 441,2 nm."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_q6",
@@ -945,7 +945,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
       "order": 5,
       "title": "Lumière monochromatique et domaine visible",
       "summary": "Une lumière monochromatique n'a qu'une seule couleur, donc une seule longueur d'onde ; le domaine visible s'étend de 400 à 800 nm.",
-      "conceptExplanation": "Une lumière monochromatique est une lumière constituée d'une seule couleur, caractérisée par une longueur d'onde $\\lambda$.\nLes longueurs d'onde des lumières du domaine visible sont comprises entre $400$ et $800$ nm : l'échelle du document place le violet vers $400$ nm, puis le bleu, le vert, le jaune, l'orange et le rouge vers $750$ nm, entre les ultraviolets (en dessous) et les infrarouges (au-dessus).\nÀ une longueur d'onde donnée correspond une couleur précise ; la lumière blanche, au contraire, est un ensemble d'ondes lumineuses de longueurs d'onde différentes : c'est une lumière polychromatique.\nDans un milieu d'indice $n$, la longueur d'onde devient $\\lambda = \\frac{\\lambda_0}{n}$, où $\\lambda_0$ est la longueur d'onde dans le vide.",
+      "conceptExplanation": "Une lumière monochromatique est une lumière constituée d'une seule couleur, caractérisée par une longueur d'onde $\\lambda$.\nLes longueurs d'onde des lumières du domaine visible sont comprises entre $400$ et $800$ nm : on trouve le violet vers $400$ nm, puis le bleu, le vert, le jaune, l'orange et le rouge vers $750$ nm, entre les ultraviolets (en dessous) et les infrarouges (au-dessus).\nÀ une longueur d'onde donnée correspond une couleur précise ; la lumière blanche, au contraire, est un ensemble d'ondes lumineuses de longueurs d'onde différentes : c'est une lumière polychromatique.\nDans un milieu d'indice $n$, la longueur d'onde devient $\\lambda = \\frac{\\lambda_0}{n}$, où $\\lambda_0$ est la longueur d'onde dans le vide.",
       "keyRule": "Monochromatique = une seule couleur = une seule longueur d'onde ; dans un milieu, λ est divisée par l'indice n.",
       "formulas": [
         {
@@ -955,14 +955,14 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
         }
       ],
       "workedExample": {
-        "title": "La radiation jaune du sodium (exercice 3)",
+        "title": "La radiation jaune du sodium",
         "statement": "Dans un milieu transparent, la longueur d'onde de la radiation jaune du sodium vaut $\\lambda = 587{,}5$ nm ; dans le vide, $\\lambda_0 = 589$ nm. Détermine l'indice du milieu, puis la longueur d'onde de cette radiation dans le diamant d'indice $n = 2{,}42$.",
         "methodSteps": [
           "De $\\lambda = \\frac{\\lambda_0}{n}$, on tire $n = \\frac{\\lambda_0}{\\lambda} = \\frac{589}{587{,}5}$.",
           "On obtient $n \\approx 1{,}00$ : le milieu a pratiquement l'indice de l'air.",
           "Dans le diamant : $\\lambda = \\frac{589}{2{,}42} = 243{,}4$ nm."
         ],
-        "conclusion": "Ce sont les résultats du corrigé de l'exercice 3 (243,3 nm avec l'arrondi du document)."
+        "conclusion": "n = λ₀/λ = 589/587,5 ≈ 1,003 (le milieu est l'air) ; dans le diamant, λ = λ₀/n = 589/2,42 ≈ 243,4 nm."
       },
       "structuredSteps": [
         {
@@ -971,7 +971,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "stepTitle": "La lumière monochromatique : une seule couleur",
           "stepTheme": "La lumière monochromatique : une seule couleur",
           "stepBadge": "La lumière monochromatique : une seule couleur",
-          "paragraphText": "• Lumière monochromatique : lumière constituée d'une seule couleur, caractérisée par une longueur d'onde $\\lambda$.\nC'est la définition demandée à la question 1 de la situation d'évaluation, à propos de la source laser.",
+          "paragraphText": "• Lumière monochromatique : lumière constituée d'une seule couleur, caractérisée par une longueur d'onde $\\lambda$.\nUne source laser, par exemple, émet une lumière monochromatique.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q1",
             "type": "mcq",
@@ -983,7 +983,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "Sans longueur d'onde"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §2.4 (numéroté 3.4 dans le document) et de la situation d'évaluation."
+            "explanation": "Monochromatique signifie « une seule couleur » : une seule longueur d'onde."
           }
         },
         {
@@ -996,7 +996,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q2",
             "type": "mcq",
-            "prompt": "D'après le document, les longueurs d'onde du domaine visible sont comprises entre :",
+            "prompt": "Les longueurs d'onde du domaine visible sont comprises entre :",
             "options": [
               "$200$ et $400$ nm",
               "$400$ et $800$ nm",
@@ -1004,7 +1004,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "$1$ et $100$ nm"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la phrase du §2.4, avec UV en dessous de 400 nm et IR au-dessus sur l'échelle du document."
+            "explanation": "Le visible va de 400 à 800 nm environ ; en dessous ce sont les UV, au-dessus les IR."
           }
         },
         {
@@ -1013,7 +1013,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "stepTitle": "La lumière blanche est polychromatique",
           "stepTheme": "La lumière blanche est polychromatique",
           "stepBadge": "La lumière blanche est polychromatique",
-          "paragraphText": "La lumière blanche est un ensemble d'ondes lumineuses de longueurs d'onde différentes (exercice 2).\nL'exercice 1 la dit donc polychromatique : c'est l'affirmation vraie de la liste, à l'opposé d'une lumière monochromatique.",
+          "paragraphText": "La lumière blanche est un ensemble d'ondes lumineuses de longueurs d'onde différentes.\nElle est donc polychromatique, à l'opposé d'une lumière monochromatique.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q3",
             "type": "mcq",
@@ -1025,16 +1025,16 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "Invisible"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le corrigé de l'exercice 2 : plusieurs longueurs d'onde, donc plusieurs couleurs, donc polychromatique."
+            "explanation": "Plusieurs longueurs d'onde, donc plusieurs couleurs : la lumière blanche est polychromatique."
           }
         },
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "Le laser de la situation : N ≈ 4,76×10¹⁴ Hz",
-          "stepTheme": "Le laser de la situation : N ≈ 4,76×10¹⁴ Hz",
-          "stepBadge": "Le laser de la situation : N ≈ 4,76×10¹⁴ Hz",
-          "paragraphText": "La situation d'évaluation étudie un laser émettant une lumière monochromatique de longueur d'onde $\\lambda_0 = 630$ nm dans le vide.\nSa fréquence vaut $N = \\frac{c}{\\lambda_0} = \\frac{3 \\times 10^8}{630 \\times 10^{-9}}$, soit environ $4{,}76 \\times 10^{14}$ Hz (le document arrondit à $4{,}7 \\times 10^{14}$ Hz).",
+          "stepTitle": "Un laser de 630 nm : N ≈ 4,76×10¹⁴ Hz",
+          "stepTheme": "Un laser de 630 nm : N ≈ 4,76×10¹⁴ Hz",
+          "stepBadge": "Un laser de 630 nm : N ≈ 4,76×10¹⁴ Hz",
+          "paragraphText": "Exemple : un laser émet une lumière monochromatique de longueur d'onde $\\lambda_0 = 630$ nm dans le vide.\nSa fréquence vaut $N = \\frac{c}{\\lambda_0} = \\frac{3 \\times 10^8}{630 \\times 10^{-9}}$, soit environ $4{,}76 \\times 10^{14}$ Hz.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q4",
             "type": "mcq",
@@ -1046,7 +1046,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "$4{,}76 \\times 10^{14}$ Hz"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "On applique $N = \\frac{c}{\\lambda_0}$ : c'est le calcul de la question 2 de la situation d'évaluation."
+            "explanation": "N = c/λ₀ = 3 × 10⁸ / (630 × 10⁻⁹) ≈ 4,76 × 10¹⁴ Hz."
           }
         },
         {
@@ -1055,11 +1055,11 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "stepTitle": "Le laser dans l'alcool d'indice 1,33",
           "stepTheme": "Le laser dans l'alcool d'indice 1,33",
           "stepBadge": "Le laser dans l'alcool d'indice 1,33",
-          "paragraphText": "L'énoncé de la situation donne l'alcool d'indice $n = 1{,}33$ ; on applique $v = \\frac{c}{n}$ et $\\lambda = \\frac{\\lambda_0}{n}$ avec cette valeur.\nOn obtient $v \\approx 2{,}26 \\times 10^8$ m/s et $\\lambda \\approx 474$ nm ; le corrigé du document y mélange par endroits les indices $1{,}36$ et $1{,}6$.",
+          "paragraphText": "On place ce laser dans de l'alcool d'indice $n = 1{,}33$ ; on applique $v = \\frac{c}{n}$ et $\\lambda = \\frac{\\lambda_0}{n}$.\nOn obtient $v \\approx 2{,}26 \\times 10^8$ m/s et $\\lambda \\approx 474$ nm.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q5",
             "type": "mcq",
-            "prompt": "Pour le laser ($\\lambda_0 = 630$ nm) dans l'alcool d'indice $1{,}33$ donné par l'énoncé, la longueur d'onde vaut environ :",
+            "prompt": "Un laser de longueur d'onde λ₀ = 630 nm dans le vide éclaire un alcool d'indice 1,33. La longueur d'onde dans l'alcool vaut environ :",
             "options": [
               "$474$ nm",
               "$630$ nm",
@@ -1067,7 +1067,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "$243$ nm"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Avec l'indice de l'énoncé : $\\lambda = \\frac{630}{1{,}33} \\approx 474$ nm. Les $463$ nm du corrigé correspondent à l'indice $1{,}36$, pas à celui de l'énoncé."
+            "explanation": "λ = λ₀/n = 630/1,33 ≈ 474 nm (avec un indice de 1,36, on trouverait 463 nm)."
           }
         },
         {
@@ -1076,11 +1076,11 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "stepTitle": "400 nm = violet, 750 nm = rouge",
           "stepTheme": "400 nm = violet, 750 nm = rouge",
           "stepBadge": "400 nm = violet, 750 nm = rouge",
-          "paragraphText": "Piège : sur l'échelle des couleurs, les petites longueurs d'onde sont du côté du violet et les grandes du côté du rouge.\nLe corrigé de l'exercice 2 le fixe : dans le vide, $400$ nm correspond à la couleur violette et $750$ nm à la couleur rouge.",
+          "paragraphText": "Piège : sur l'échelle des couleurs, les petites longueurs d'onde sont du côté du violet et les grandes du côté du rouge.\nDans le vide, 400 nm correspond à la couleur violette et 750 nm à la couleur rouge.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q6",
             "type": "mcq",
-            "prompt": "D'après l'exercice 2, dans le vide, $400$ nm et $750$ nm correspondent respectivement à :",
+            "prompt": "Dans le vide, les radiations de 400 nm et de 750 nm correspondent respectivement à :",
             "options": [
               "La couleur rouge et la couleur violette",
               "La couleur violette et la couleur rouge",
@@ -1088,7 +1088,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "Deux radiations invisibles"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le corrigé de l'exercice 2 : le violet est à 400 nm (petites λ), le rouge à 750 nm (grandes λ)."
+            "explanation": "Le violet est à 400 nm (petites λ), le rouge à 750 nm (grandes λ)."
           }
         }
       ],
@@ -1104,12 +1104,12 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "Sans longueur d'onde"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §2.4 (numéroté 3.4 dans le document) et de la situation d'évaluation."
+          "explanation": "Monochromatique signifie « une seule couleur » : une seule longueur d'onde."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q2",
           "type": "mcq",
-          "prompt": "D'après le document, les longueurs d'onde du domaine visible sont comprises entre :",
+          "prompt": "Les longueurs d'onde du domaine visible sont comprises entre :",
           "options": [
             "$200$ et $400$ nm",
             "$400$ et $800$ nm",
@@ -1117,7 +1117,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "$1$ et $100$ nm"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la phrase du §2.4, avec UV en dessous de 400 nm et IR au-dessus sur l'échelle du document."
+          "explanation": "Le visible va de 400 à 800 nm environ ; en dessous ce sont les UV, au-dessus les IR."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q3",
@@ -1130,7 +1130,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "Invisible"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le corrigé de l'exercice 2 : plusieurs longueurs d'onde, donc plusieurs couleurs, donc polychromatique."
+          "explanation": "Plusieurs longueurs d'onde, donc plusieurs couleurs : la lumière blanche est polychromatique."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q4",
@@ -1143,12 +1143,12 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "$4{,}76 \\times 10^{14}$ Hz"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "On applique $N = \\frac{c}{\\lambda_0}$ : c'est le calcul de la question 2 de la situation d'évaluation."
+          "explanation": "N = c/λ₀ = 3 × 10⁸ / (630 × 10⁻⁹) ≈ 4,76 × 10¹⁴ Hz."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q5",
           "type": "mcq",
-          "prompt": "Pour le laser ($\\lambda_0 = 630$ nm) dans l'alcool d'indice $1{,}33$ donné par l'énoncé, la longueur d'onde vaut environ :",
+          "prompt": "Un laser de longueur d'onde λ₀ = 630 nm dans le vide éclaire un alcool d'indice 1,33. La longueur d'onde dans l'alcool vaut environ :",
           "options": [
             "$474$ nm",
             "$630$ nm",
@@ -1156,12 +1156,12 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "$243$ nm"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Avec l'indice de l'énoncé : $\\lambda = \\frac{630}{1{,}33} \\approx 474$ nm. Les $463$ nm du corrigé correspondent à l'indice $1{,}36$, pas à celui de l'énoncé."
+          "explanation": "λ = λ₀/n = 630/1,33 ≈ 474 nm (avec un indice de 1,36, on trouverait 463 nm)."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q6",
           "type": "mcq",
-          "prompt": "D'après l'exercice 2, dans le vide, $400$ nm et $750$ nm correspondent respectivement à :",
+          "prompt": "Dans le vide, les radiations de 400 nm et de 750 nm correspondent respectivement à :",
           "options": [
             "La couleur rouge et la couleur violette",
             "La couleur violette et la couleur rouge",
@@ -1169,7 +1169,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "Deux radiations invisibles"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le corrigé de l'exercice 2 : le violet est à 400 nm (petites λ), le rouge à 750 nm (grandes λ)."
+          "explanation": "Le violet est à 400 nm (petites λ), le rouge à 750 nm (grandes λ)."
         }
       ]
     }

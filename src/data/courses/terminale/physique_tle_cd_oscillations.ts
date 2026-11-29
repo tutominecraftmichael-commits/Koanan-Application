@@ -20,7 +20,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
       "order": 1,
       "title": "Définitions : oscillateur, période et fréquence",
       "summary": "Un oscillateur effectue un mouvement périodique autour de sa position d'équilibre stable ; on le caractérise par sa période et sa fréquence.",
-      "conceptExplanation": "Un mouvement oscillatoire libre d'un solide est un mouvement périodique autour de la position d'équilibre stable de ce solide lorsqu'il est abandonné à lui-même.\nUn oscillateur mécanique est un système mécanique qui effectue un mouvement périodique autour de sa position d'équilibre ; il est dit libre lorsqu'écarté de sa position d'équilibre et abandonné à lui-même, il effectue des oscillations (exercice 3).\nLa période T est la durée d'une oscillation complète, c'est-à-dire d'un aller-retour.\nLa fréquence N (ou f) est le nombre d'oscillations complètes par seconde ; on a T = 1/N et la pulsation ω = 2πN = 2π/T.",
+      "conceptExplanation": "Un mouvement oscillatoire libre d'un solide est un mouvement périodique autour de la position d'équilibre stable de ce solide lorsqu'il est abandonné à lui-même.\nUn oscillateur mécanique est un système mécanique qui effectue un mouvement périodique autour de sa position d'équilibre ; il est dit libre lorsqu'écarté de sa position d'équilibre et abandonné à lui-même, il effectue des oscillations.\nLa période T est la durée d'une oscillation complète, c'est-à-dire d'un aller-retour.\nLa fréquence N (ou f) est le nombre d'oscillations complètes par seconde ; on a T = 1/N et la pulsation ω = 2πN = 2π/T.",
       "keyRule": "T = 1/N et ω = 2π/T : période en secondes, fréquence en hertz, pulsation en rad/s.",
       "formulas": [
         {
@@ -35,14 +35,14 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Vrai ou faux ? (exercice 3)",
+        "title": "Vrai ou faux ?",
         "statement": "« La durée d'une oscillation complète est une période » et « la fréquence correspond au nombre d'oscillations par unité de temps » : vrai ou faux ?",
         "methodSteps": [
           "La première affirmation reprend la définition de la période : vraie.",
           "La seconde reprend la définition de la fréquence : vraie.",
           "De même, un oscillateur sans aucune force dissipative est dit non amorti : vrai."
         ],
-        "conclusion": "Ce sont les réponses aux affirmations 3, 4 et 5 de l'exercice 3."
+        "conclusion": "Les deux affirmations sont vraies : la période est la durée d'une oscillation complète, et la fréquence est le nombre d'oscillations par unité de temps (par seconde)."
       },
       "structuredSteps": [
         {
@@ -63,7 +63,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "Ses oscillations sont amorties par des frottements"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §1, confirmée Vrai à l'affirmation 2 de l'exercice 3."
+            "explanation": "Un oscillateur libre est écarté de son équilibre puis abandonné à lui-même, sans apport d'énergie extérieur."
           }
         },
         {
@@ -72,7 +72,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "stepTitle": "La période d'oscillation",
           "stepTheme": "La période d'oscillation",
           "stepBadge": "La période d'oscillation",
-          "paragraphText": "• Période T : durée d'une oscillation complète, c'est-à-dire d'un va-et-vient complet du mobile.\nElle s'exprime en secondes ; l'exercice 2 rappelle qu'un va-et-vient représente une oscillation.",
+          "paragraphText": "• Période T : durée d'une oscillation complète, c'est-à-dire d'un va-et-vient complet du mobile.\nElle s'exprime en secondes ; un va-et-vient représente une oscillation.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p01_q2",
             "type": "mcq",
@@ -84,7 +84,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "La moitié de la fréquence"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition du §1, classée Vrai à l'affirmation 4 de l'exercice 3."
+            "explanation": "La période est une durée : celle d'une oscillation complète, c'est-à-dire d'un aller-retour."
           }
         },
         {
@@ -105,7 +105,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "La pulsation multipliée par 2π"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Définition du §1 (affirmation 5 de l'exercice 3 : Vrai). La liste de mots de l'exercice 2 précise « périodes par seconde »."
+            "explanation": "La fréquence est le nombre d'oscillations complètes (de périodes) par seconde, en hertz."
           }
         },
         {
@@ -126,7 +126,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "ω = 2π/T"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "ω = 2πN et N = 1/T donnent ω = 2π/T (§1 du résumé)."
+            "explanation": "ω = 2πN et N = 1/T donnent ω = 2π/T."
           }
         },
         {
@@ -135,7 +135,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "stepTitle": "L'oscillateur non amorti",
           "stepTheme": "L'oscillateur non amorti",
           "stepBadge": "L'oscillateur non amorti",
-          "paragraphText": "Lorsqu'un oscillateur n'est soumis à aucune force dissipative (pas de frottements), il est non amorti.\nL'exercice 3 classe cette affirmation Vrai : ses oscillations gardent alors la même amplitude.",
+          "paragraphText": "Lorsqu'un oscillateur n'est soumis à aucune force dissipative (pas de frottements), il est non amorti.\nSes oscillations gardent alors la même amplitude.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p01_q5",
             "type": "mcq",
@@ -147,7 +147,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "Oscille de plus en plus fort"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Affirmation 3 de l'exercice 3 : Vrai. Sans dissipation, l'énergie mécanique se conserve."
+            "explanation": "Sans force dissipative, l'énergie mécanique se conserve : l'oscillateur est non amorti."
           }
         },
         {
@@ -168,7 +168,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "200 Hz"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "N = 1/T = 20 Hz : c'est le calcul de l'exercice 1 du résumé."
+            "explanation": "N = 1/T = 1/0,05 = 20 Hz."
           }
         }
       ],
@@ -184,7 +184,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "Ses oscillations sont amorties par des frottements"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §1, confirmée Vrai à l'affirmation 2 de l'exercice 3."
+          "explanation": "Un oscillateur libre est écarté de son équilibre puis abandonné à lui-même, sans apport d'énergie extérieur."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p01_q2",
@@ -197,7 +197,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "La moitié de la fréquence"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition du §1, classée Vrai à l'affirmation 4 de l'exercice 3."
+          "explanation": "La période est une durée : celle d'une oscillation complète, c'est-à-dire d'un aller-retour."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p01_q3",
@@ -210,7 +210,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "La pulsation multipliée par 2π"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Définition du §1 (affirmation 5 de l'exercice 3 : Vrai). La liste de mots de l'exercice 2 précise « périodes par seconde »."
+          "explanation": "La fréquence est le nombre d'oscillations complètes (de périodes) par seconde, en hertz."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p01_q4",
@@ -223,7 +223,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "ω = 2π/T"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "ω = 2πN et N = 1/T donnent ω = 2π/T (§1 du résumé)."
+          "explanation": "ω = 2πN et N = 1/T donnent ω = 2π/T."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p01_q5",
@@ -236,7 +236,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "Oscille de plus en plus fort"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Affirmation 3 de l'exercice 3 : Vrai. Sans dissipation, l'énergie mécanique se conserve."
+          "explanation": "Sans force dissipative, l'énergie mécanique se conserve : l'oscillateur est non amorti."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p01_q6",
@@ -249,7 +249,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "200 Hz"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "N = 1/T = 20 Hz : c'est le calcul de l'exercice 1 du résumé."
+          "explanation": "N = 1/T = 1/0,05 = 20 Hz."
         }
       ]
     },
@@ -258,7 +258,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
       "order": 2,
       "title": "Le pendule élastique horizontal et son équation différentielle",
       "summary": "La projection du théorème du centre d'inertie donne m·ẍ + k·x = 0 : l'équation différentielle des oscillations libres non amorties.",
-      "conceptExplanation": "Le pendule élastique horizontal est constitué d'un solide de masse m accroché à un ressort de raideur k, glissant sans frottement sur un support horizontal ; l'abscisse x de son centre d'inertie est repérée par rapport à la position d'équilibre O.\nLe solide est soumis à son poids P, à la réaction normale R du support et à la tension T du ressort, de valeur T = −k·x : la force de rappel est proportionnelle à l'élongation et toujours dirigée vers la position d'équilibre.\nLa projection du théorème du centre d'inertie sur l'axe horizontal donne −k·x = m·ẍ, soit l'équation différentielle m·ẍ + k·x = 0, ou encore ẍ + (k/m)·x = 0.\nC'est la même équation obtenue dans la situation d'évaluation et dans les exercices 4 et 5.",
+      "conceptExplanation": "Le pendule élastique horizontal est constitué d'un solide de masse m accroché à un ressort de raideur k, glissant sans frottement sur un support horizontal ; l'abscisse x de son centre d'inertie est repérée par rapport à la position d'équilibre O.\nLe solide est soumis à son poids P, à la réaction normale R du support et à la tension T du ressort, de valeur T = −k·x : la force de rappel est proportionnelle à l'élongation et toujours dirigée vers la position d'équilibre.\nLa projection du théorème du centre d'inertie sur l'axe horizontal donne −k·x = m·ẍ, soit l'équation différentielle m·ẍ + k·x = 0, ou encore ẍ + (k/m)·x = 0.\nC'est l'équation de tout pendule élastique horizontal sans frottement.",
       "keyRule": "Pendule élastique : ẍ + (k/m)·x = 0 — la force de rappel −k·x ramène toujours le solide vers l'équilibre.",
       "formulas": [
         {
@@ -273,14 +273,14 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Établir l'équation (situation d'évaluation)",
+        "title": "Établir l'équation différentielle",
         "statement": "Un cylindre de masse m = 0,1 kg est relié à un ressort de raideur k = 10 N/m sur une tige horizontale, sans frottement. Établis l'équation différentielle de son mouvement.",
         "methodSteps": [
           "Système : le cylindre ; forces : le poids, la tension du ressort et la réaction normale de la tige.",
           "Poids et réaction se compensent ; la projection sur l'axe donne −T = m·a, avec T = k·x.",
           "On obtient m·ẍ + k·x = 0, soit ẍ + (k/m)·x = 0."
         ],
-        "conclusion": "C'est l'équation établie à la question 3.1 de la situation d'évaluation."
+        "conclusion": "Système : le cylindre. Forces : poids, réaction de la tige, tension T = −k·x. Le théorème du centre d'inertie projeté sur l'axe horizontal donne −k·x = m·ẍ, soit ẍ + (k/m)·x = 0, c'est-à-dire ẍ + 100·x = 0."
       },
       "structuredSteps": [
         {
@@ -298,10 +298,10 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "De l'extrémité fixe du ressort",
               "De la position d'équilibre du centre d'inertie",
               "De l'extrémité libre au repos allongé",
-              "Du bord du support"
+              "Du bord du support horizontal"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'origine O est la position de G à l'équilibre, comme dans la situation d'évaluation et l'exercice 4."
+            "explanation": "L'origine O est la position du centre d'inertie G à l'équilibre : x est l'élongation comptée depuis cette position."
           }
         },
         {
@@ -310,7 +310,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "stepTitle": "Les forces appliquées au solide",
           "stepTheme": "Les forces appliquées au solide",
           "stepBadge": "Les forces appliquées au solide",
-          "paragraphText": "Le bilan des forces de l'exercice 4 et de la situation d'évaluation comporte trois forces.\nLe poids et la réaction du support se compensent verticalement ; seule la tension du ressort intervient dans le mouvement horizontal.",
+          "paragraphText": "Le bilan des forces sur le solide comporte trois forces : le poids, la réaction du support et la tension du ressort.\nLe poids et la réaction du support se compensent verticalement ; seule la tension du ressort intervient dans le mouvement horizontal.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p02_q2",
             "type": "mcq",
@@ -322,7 +322,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "Le poids et les frottements uniquement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le bilan des forces des exercices 4 et 5 et de la situation d'évaluation."
+            "explanation": "Le solide est soumis à trois forces : son poids, la réaction du support (sans frottement) et la tension du ressort."
           }
         },
         {
@@ -343,7 +343,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "Est toujours dirigée vers la position d'équilibre (force de rappel)"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est le sens physique du signe dans la projection −k·x = m·ẍ des exercices 4 et 5."
+            "explanation": "Le signe moins traduit une force de rappel : si x > 0, la force est vers les x négatifs, et inversement ; elle ramène toujours vers l'équilibre."
           }
         },
         {
@@ -364,7 +364,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "ẋ + (k/m)·x = 0"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Elle vient de m·ẍ + k·x = 0 (§2.2) ; le signe moins de la force de rappel conduit au signe plus devant (k/m)·x."
+            "explanation": "m·ẍ + k·x = 0 donne, en divisant par m, ẍ + (k/m)·x = 0 : le signe moins de la force de rappel conduit au signe plus devant (k/m)·x."
           }
         },
         {
@@ -385,7 +385,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "L'amplitude est très grande"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le §2.2 vise les « oscillations libres non amorties » ; c'est aussi l'hypothèse de la situation d'évaluation."
+            "explanation": "Cette équation décrit les oscillations libres non amorties : elle suppose les frottements négligés."
           }
         },
         {
@@ -394,7 +394,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "stepTitle": "La démarche d'établissement",
           "stepTheme": "La démarche d'établissement",
           "stepBadge": "La démarche d'établissement",
-          "paragraphText": "La démarche, identique dans la situation et les exercices 4 et 5, comporte trois temps.\nChoisir le système et faire le bilan des forces, appliquer le théorème du centre d'inertie, puis projeter sur l'axe du mouvement.",
+          "paragraphText": "La démarche pour établir l'équation différentielle comporte trois temps.\nChoisir le système et faire le bilan des forces, appliquer le théorème du centre d'inertie, puis projeter sur l'axe du mouvement.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p02_q6",
             "type": "mcq",
@@ -419,10 +419,10 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "De l'extrémité fixe du ressort",
             "De la position d'équilibre du centre d'inertie",
             "De l'extrémité libre au repos allongé",
-            "Du bord du support"
+            "Du bord du support horizontal"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'origine O est la position de G à l'équilibre, comme dans la situation d'évaluation et l'exercice 4."
+          "explanation": "L'origine O est la position du centre d'inertie G à l'équilibre : x est l'élongation comptée depuis cette position."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p02_q2",
@@ -435,7 +435,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "Le poids et les frottements uniquement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le bilan des forces des exercices 4 et 5 et de la situation d'évaluation."
+          "explanation": "Le solide est soumis à trois forces : son poids, la réaction du support (sans frottement) et la tension du ressort."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p02_q3",
@@ -448,7 +448,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "Est toujours dirigée vers la position d'équilibre (force de rappel)"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est le sens physique du signe dans la projection −k·x = m·ẍ des exercices 4 et 5."
+          "explanation": "Le signe moins traduit une force de rappel : si x > 0, la force est vers les x négatifs, et inversement ; elle ramène toujours vers l'équilibre."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p02_q4",
@@ -461,7 +461,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "ẋ + (k/m)·x = 0"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Elle vient de m·ẍ + k·x = 0 (§2.2) ; le signe moins de la force de rappel conduit au signe plus devant (k/m)·x."
+          "explanation": "m·ẍ + k·x = 0 donne, en divisant par m, ẍ + (k/m)·x = 0 : le signe moins de la force de rappel conduit au signe plus devant (k/m)·x."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p02_q5",
@@ -474,7 +474,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "L'amplitude est très grande"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le §2.2 vise les « oscillations libres non amorties » ; c'est aussi l'hypothèse de la situation d'évaluation."
+          "explanation": "Cette équation décrit les oscillations libres non amorties : elle suppose les frottements négligés."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p02_q6",
@@ -496,7 +496,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
       "order": 3,
       "title": "La solution sinusoïdale et ses caractéristiques",
       "summary": "x(t) = Xm·cos(ω₀t + φ) avec ω₀ = √(k/m), T₀ = 2π√(m/k) et N₀ = 1/T₀.",
-      "conceptExplanation": "La solution de l'équation différentielle est sinusoïdale : x(t) = Xm·cos(ω₀t + φ), où Xm est l'élongation maximale (l'amplitude, en mètres) et φ la phase à l'origine des dates (en radians).\nLa pulsation propre de l'oscillateur est ω₀ = √(k/m), en rad/s.\nLa période propre vaut T₀ = 2π/ω₀ = 2π√(m/k), en secondes, et la fréquence propre N₀ = 1/T₀, en hertz.\nAmplitude et phase initiale se déterminent à partir des conditions initiales (position et vitesse à t = 0), par identification comme dans l'exercice 1.",
+      "conceptExplanation": "La solution de l'équation différentielle est sinusoïdale : x(t) = Xm·cos(ω₀t + φ), où Xm est l'élongation maximale (l'amplitude, en mètres) et φ la phase à l'origine des dates (en radians).\nLa pulsation propre de l'oscillateur est ω₀ = √(k/m), en rad/s.\nLa période propre vaut T₀ = 2π/ω₀ = 2π√(m/k), en secondes, et la fréquence propre N₀ = 1/T₀, en hertz.\nAmplitude et phase initiale se déterminent à partir des conditions initiales (position et vitesse à t = 0), ou par identification avec une équation horaire donnée.",
       "keyRule": "ω₀ = √(k/m) : ressort plus raide ⇒ oscillations plus rapides ; masse plus lourde ⇒ oscillations plus lentes.",
       "formulas": [
         {
@@ -511,14 +511,14 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Identifier les caractéristiques (exercice 1)",
+        "title": "Identifier les caractéristiques d'une équation horaire",
         "statement": "L'équation horaire d'un mobile est x = 2 × 10⁻²·cos(40πt − π/6) en unités SI. Précise l'amplitude, la période, la fréquence et la phase initiale.",
         "methodSteps": [
           "Par identification avec Xm·cos(ω₀t + φ) : Xm = 2 × 10⁻² m et ω₀ = 40π rad/s.",
           "T₀ = 2π/ω₀ = 0,05 s, puis N₀ = 1/T₀ = 20 Hz.",
           "La phase initiale est φ = −π/6 rad."
         ],
-        "conclusion": "Ce sont les identifications de la solution de l'exercice 1."
+        "conclusion": "Par identification avec x = Xm·cos(ω₀t + φ) : Xm = 2 × 10⁻² m = 2 cm ; ω₀ = 40π rad/s, donc T₀ = 2π/ω₀ = 0,05 s et N₀ = 1/T₀ = 20 Hz ; φ = −π/6 rad."
       },
       "structuredSteps": [
         {
@@ -539,7 +539,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "$\\omega_0 = 2\\pi k/m$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'expression du §2.3 : ω₀² = k/m identifié dans l'équation différentielle."
+            "explanation": "En identifiant ẍ + (k/m)·x = 0 à ẍ + ω₀²·x = 0, on trouve ω₀² = k/m, donc ω₀ = √(k/m)."
           }
         },
         {
@@ -581,15 +581,15 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "La fréquence"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la définition du §2.3 ; Xm est l'amplitude et (ω₀t + φ) la phase à la date t."
+            "explanation": "φ est la phase à l'origine des dates (t = 0) ; Xm est l'amplitude et (ω₀t + φ) la phase à la date t."
           }
         },
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 1 : lecture des caractéristiques",
-          "stepTheme": "L'exercice 1 : lecture des caractéristiques",
-          "stepBadge": "L'exercice 1 : lecture des caractéristiques",
+          "stepTitle": "Lire les caractéristiques d'une équation horaire",
+          "stepTheme": "Lire les caractéristiques d'une équation horaire",
+          "stepBadge": "Lire les caractéristiques d'une équation horaire",
           "paragraphText": "Pour x = 2 × 10⁻²·cos(40πt − π/6), l'identification donne une amplitude de 2 cm et une pulsation de 40π rad/s.\nLa solution en déduit T₀ = 0,05 s, N₀ = 20 Hz et φ = −π/6 rad.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p03_q4",
@@ -602,7 +602,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "Xm = 2 × 10⁻² m et N₀ = 20 Hz"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Xm est le coefficient devant le cosinus ; N₀ = ω₀/(2π) = 20 Hz (exercice 1)."
+            "explanation": "Xm est le coefficient devant le cosinus : 2 × 10⁻² m ; ω₀ = 40π rad/s donne N₀ = ω₀/(2π) = 20 Hz."
           }
         },
         {
@@ -611,7 +611,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "stepTitle": "Déterminer φ par les conditions initiales",
           "stepTheme": "Déterminer φ par les conditions initiales",
           "stepBadge": "Déterminer φ par les conditions initiales",
-          "paragraphText": "À t = 0 : x₀ = Xm·cos φ et v₀ = −ω₀·Xm·sin φ.\nLe rapport des deux donne tan φ, et le signe de cos φ (celui de x₀) permet de choisir la bonne valeur de φ, comme dans les exercices 4 et 5.",
+          "paragraphText": "À t = 0 : x₀ = Xm·cos φ et v₀ = −ω₀·Xm·sin φ.\nLe rapport des deux donne tan φ, et le signe de cos φ (celui de x₀) permet de choisir la bonne valeur de φ.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p03_q5",
             "type": "mcq",
@@ -623,20 +623,20 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "Du schéma du dispositif"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la méthode des exercices 4 et 5 et de la question 3.2 de la situation d'évaluation."
+            "explanation": "À t = 0, x₀ = Xm·cos φ et v₀ = −ω₀·Xm·sin φ : ces deux conditions initiales donnent Xm et φ."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "propriete",
-          "stepTitle": "La situation d'évaluation : ω₀ = 10 rad/s",
-          "stepTheme": "La situation d'évaluation : ω₀ = 10 rad/s",
-          "stepBadge": "La situation d'évaluation : ω₀ = 10 rad/s",
-          "paragraphText": "Avec k = 10 N/m et m = 0,1 kg, la pulsation propre vaut ω₀ = √(k/m) = 10 rad/s.\nLa solution de la situation obtient alors φ = π/4 rad et Xm = 2,82 cm, d'où x(t) = 2,82 × 10⁻²·cos(10t + π/4).",
+          "stepTitle": "Un exemple complet : ω₀ = 10 rad/s",
+          "stepTheme": "Un exemple complet : ω₀ = 10 rad/s",
+          "stepBadge": "Un exemple complet : ω₀ = 10 rad/s",
+          "paragraphText": "Exemple : avec k = 10 N/m et m = 0,1 kg, la pulsation propre vaut ω₀ = √(k/m) = 10 rad/s.\nAvec x₀ = 2 cm et v₀ = −0,2 m/s à t = 0, on obtient φ = π/4 rad et Xm = 2,82 cm, d'où x(t) = 2,82 × 10⁻²·cos(10t + π/4).",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p03_q6",
             "type": "mcq",
-            "prompt": "Pour k = 10 N/m et m = 0,1 kg, la pulsation propre et l'équation horaire (situation d'évaluation) sont :",
+            "prompt": "Un pendule élastique (k = 10 N/m, m = 0,1 kg) est, à t = 0, en x₀ = 2 cm avec la vitesse v₀ = −0,2 m/s. Sa pulsation propre et son équation horaire sont :",
             "options": [
               "ω₀ = 1 rad/s ; x(t) = 2 × 10⁻²·cos(t)",
               "ω₀ = 10 rad/s ; x(t) = 2,82 × 10⁻²·cos(10t + π/4)",
@@ -660,7 +660,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "$\\omega_0 = 2\\pi k/m$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'expression du §2.3 : ω₀² = k/m identifié dans l'équation différentielle."
+          "explanation": "En identifiant ẍ + (k/m)·x = 0 à ẍ + ω₀²·x = 0, on trouve ω₀² = k/m, donc ω₀ = √(k/m)."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p03_q2",
@@ -686,7 +686,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "La fréquence"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la définition du §2.3 ; Xm est l'amplitude et (ω₀t + φ) la phase à la date t."
+          "explanation": "φ est la phase à l'origine des dates (t = 0) ; Xm est l'amplitude et (ω₀t + φ) la phase à la date t."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p03_q4",
@@ -699,7 +699,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "Xm = 2 × 10⁻² m et N₀ = 20 Hz"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Xm est le coefficient devant le cosinus ; N₀ = ω₀/(2π) = 20 Hz (exercice 1)."
+          "explanation": "Xm est le coefficient devant le cosinus : 2 × 10⁻² m ; ω₀ = 40π rad/s donne N₀ = ω₀/(2π) = 20 Hz."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p03_q5",
@@ -712,12 +712,12 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "Du schéma du dispositif"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la méthode des exercices 4 et 5 et de la question 3.2 de la situation d'évaluation."
+          "explanation": "À t = 0, x₀ = Xm·cos φ et v₀ = −ω₀·Xm·sin φ : ces deux conditions initiales donnent Xm et φ."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p03_q6",
           "type": "mcq",
-          "prompt": "Pour k = 10 N/m et m = 0,1 kg, la pulsation propre et l'équation horaire (situation d'évaluation) sont :",
+          "prompt": "Un pendule élastique (k = 10 N/m, m = 0,1 kg) est, à t = 0, en x₀ = 2 cm avec la vitesse v₀ = −0,2 m/s. Sa pulsation propre et son équation horaire sont :",
           "options": [
             "ω₀ = 1 rad/s ; x(t) = 2 × 10⁻²·cos(t)",
             "ω₀ = 10 rad/s ; x(t) = 2,82 × 10⁻²·cos(10t + π/4)",
@@ -734,7 +734,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
       "order": 4,
       "title": "La vitesse de l'oscillateur",
       "summary": "v(t) = −ω₀·Xm·sin(ω₀t + φ) : la vitesse est maximale au passage par l'équilibre et nulle aux élongations extrêmes.",
-      "conceptExplanation": "La vitesse s'obtient en dérivant l'équation horaire : v(t) = ẋ = −ω₀·Xm·sin(ω₀t + φ).\nSon amplitude (vitesse maximale) est Vm = ω₀·Xm, atteinte au passage par la position d'équilibre, où sin vaut ±1.\nAux positions extrêmes x = ±Xm, le cosinus vaut ±1 et le sinus 0 : la vitesse s'annule, le solide rebrousse chemin.\nLe résumé représente x(t) et v(t) sur deux périodes pour φ = 0 : quand x est maximale, v est nulle ; quand x passe par zéro, |v| est maximale.",
+      "conceptExplanation": "La vitesse s'obtient en dérivant l'équation horaire : v(t) = ẋ = −ω₀·Xm·sin(ω₀t + φ).\nSon amplitude (vitesse maximale) est Vm = ω₀·Xm, atteinte au passage par la position d'équilibre, où sin vaut ±1.\nAux positions extrêmes x = ±Xm, le cosinus vaut ±1 et le sinus 0 : la vitesse s'annule, le solide rebrousse chemin.\nSi l'on trace x(t) et v(t) sur deux périodes pour φ = 0, on voit que quand x est maximale, v est nulle ; quand x passe par zéro, |v| est maximale.",
       "keyRule": "v est en quadrature avec x : |v| maximal à l'équilibre, v = 0 aux extrémités ±Xm.",
       "formulas": [
         {
@@ -749,14 +749,14 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La voiturette de l'exercice 4 (lâchée depuis x₀ = −15 cm)",
+        "title": "Une voiturette lâchée depuis x₀ = −15 cm",
         "statement": "Une voiturette de masse m = 250 g, accrochée à un ressort de raideur k = 100 N/m, est déplacée jusqu'à x₀ = −15 cm puis libérée sans vitesse initiale à t = 0. Détermine x(t) et v(t).",
         "methodSteps": [
           "Pulsation propre : ω₀ = √(k/m) = 20 rad/s.",
           "Conditions initiales : Xm = 0,15 m et, le cosinus devant être négatif, φ = π rad.",
           "D'où x(t) = 0,15·cos(20t + π) et v(t) = −3·sin(20t + π)."
         ],
-        "conclusion": "Ce sont les expressions finales de la solution de l'exercice 4."
+        "conclusion": "ω₀ = √(k/m) = √(100/0,25) = 20 rad/s. v₀ = 0 donne sin φ = 0 et x₀ < 0 donne cos φ = −1 : φ = π rad et Xm = 0,15 m. Donc x(t) = 0,15·cos(20t + π) et v(t) = −3·sin(20t + π) (en unités SI)."
       },
       "structuredSteps": [
         {
@@ -777,7 +777,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "v = −Xm·sin(ω₀t + φ)"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la dérivée de l'équation horaire (§2.3 et §2.4) : le facteur ω₀ apparaît par dérivation de la phase."
+            "explanation": "On dérive x(t) = Xm·cos(ω₀t + φ) : la dérivée de cos est −sin, et le facteur ω₀ apparaît par dérivation de la phase."
           }
         },
         {
@@ -786,7 +786,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "stepTitle": "La vitesse maximale : Vm = ω₀·Xm",
           "stepTheme": "La vitesse maximale : Vm = ω₀·Xm",
           "stepBadge": "La vitesse maximale : Vm = ω₀·Xm",
-          "paragraphText": "L'amplitude de la vitesse est Vm = ω₀·Xm, comme le montre la représentation du §2.4.\nElle est atteinte à chaque passage par la position d'équilibre, là où l'élongation est nulle.",
+          "paragraphText": "L'amplitude de la vitesse est Vm = ω₀·Xm.\nElle est atteinte à chaque passage par la position d'équilibre, là où l'élongation est nulle.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p04_q2",
             "type": "mcq",
@@ -825,10 +825,10 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 4 : une phase de π rad",
-          "stepTheme": "L'exercice 4 : une phase de π rad",
-          "stepBadge": "L'exercice 4 : une phase de π rad",
-          "paragraphText": "Lâchée sans vitesse depuis x₀ = −0,15 m, la voiturette impose sin φ = 0 et cos φ < 0.\nLa solution retient donc φ = π rad (et non 0), avec Xm = 0,15 m et ω₀ = 20 rad/s.",
+          "stepTitle": "Lâché sans vitesse d'une élongation négative : une phase de π rad",
+          "stepTheme": "Lâché sans vitesse d'une élongation négative : une phase de π rad",
+          "stepBadge": "Lâché sans vitesse d'une élongation négative : une phase de π rad",
+          "paragraphText": "Exemple : une voiturette (m = 250 g, k = 100 N/m) est lâchée sans vitesse depuis x₀ = −0,15 m ; cela impose sin φ = 0 et cos φ < 0.\nOn retient donc φ = π rad (et non 0), avec Xm = 0,15 m et ω₀ = 20 rad/s.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p04_q4",
             "type": "mcq",
@@ -840,20 +840,20 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "φ = π rad"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "v₀ = 0 donne sin φ = 0 ; x₀ < 0 impose cos φ = −1, donc φ = π (exercice 4)."
+            "explanation": "v₀ = 0 donne sin φ = 0 ; x₀ < 0 impose cos φ = −1, donc φ = π."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 5 : un départ à l'équilibre avec vitesse",
-          "stepTheme": "L'exercice 5 : un départ à l'équilibre avec vitesse",
-          "stepBadge": "L'exercice 5 : un départ à l'équilibre avec vitesse",
-          "paragraphText": "Dans l'exercice 5, le solide passe en x₀ = 0 avec la vitesse v₀ = 0,5 m/s et ω₀ = 7,85 rad/s.\nLa solution obtient φ = +π/2 rad, Xm = 0,064 m et T₀ = 0,8 s, d'où x(t) = 6,4 × 10⁻²·cos(7,85t + π/2).",
+          "stepTitle": "Un départ à l'équilibre avec vitesse",
+          "stepTheme": "Un départ à l'équilibre avec vitesse",
+          "stepBadge": "Un départ à l'équilibre avec vitesse",
+          "paragraphText": "Exemple : un solide passe en x₀ = 0 à t = 0, en se déplaçant dans le sens négatif à 0,5 m/s (v₀ = −0,5 m/s), avec ω₀ = 7,85 rad/s.\nOn obtient φ = +π/2 rad, Xm = 0,064 m et T₀ = 0,8 s, d'où x(t) = 6,4 × 10⁻²·cos(7,85t + π/2).",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p04_q5",
             "type": "mcq",
-            "prompt": "Dans l'exercice 5 (x₀ = 0, v₀ = 0,5 m/s, ω₀ = 7,85 rad/s), l'amplitude des oscillations vaut :",
+            "prompt": "Un oscillateur de pulsation propre ω₀ = 7,85 rad/s passe par sa position d'équilibre (x₀ = 0) à t = 0 avec une vitesse de valeur 0,5 m/s. L'amplitude de ses oscillations vaut :",
             "options": [
               "Xm = 0,064 m",
               "Xm = 0,5 m",
@@ -861,7 +861,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "Xm = 0,8 m"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Xm = v₀/ω₀ (avec sin φ = 1) donne 0,064 m dans la solution ; 0,8 s est la période propre T₀."
+            "explanation": "En x₀ = 0, la vitesse est maximale : |v₀| = ω₀·Xm, donc Xm = 0,5/7,85 ≈ 0,064 m ; 0,8 s est la période propre T₀."
           }
         },
         {
@@ -898,7 +898,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "v = −Xm·sin(ω₀t + φ)"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la dérivée de l'équation horaire (§2.3 et §2.4) : le facteur ω₀ apparaît par dérivation de la phase."
+          "explanation": "On dérive x(t) = Xm·cos(ω₀t + φ) : la dérivée de cos est −sin, et le facteur ω₀ apparaît par dérivation de la phase."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p04_q2",
@@ -937,12 +937,12 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "φ = π rad"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "v₀ = 0 donne sin φ = 0 ; x₀ < 0 impose cos φ = −1, donc φ = π (exercice 4)."
+          "explanation": "v₀ = 0 donne sin φ = 0 ; x₀ < 0 impose cos φ = −1, donc φ = π."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p04_q5",
           "type": "mcq",
-          "prompt": "Dans l'exercice 5 (x₀ = 0, v₀ = 0,5 m/s, ω₀ = 7,85 rad/s), l'amplitude des oscillations vaut :",
+          "prompt": "Un oscillateur de pulsation propre ω₀ = 7,85 rad/s passe par sa position d'équilibre (x₀ = 0) à t = 0 avec une vitesse de valeur 0,5 m/s. L'amplitude de ses oscillations vaut :",
           "options": [
             "Xm = 0,064 m",
             "Xm = 0,5 m",
@@ -950,7 +950,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "Xm = 0,8 m"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Xm = v₀/ω₀ (avec sin φ = 1) donne 0,064 m dans la solution ; 0,8 s est la période propre T₀."
+          "explanation": "En x₀ = 0, la vitesse est maximale : |v₀| = ω₀·Xm, donc Xm = 0,5/7,85 ≈ 0,064 m ; 0,8 s est la période propre T₀."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p04_q6",
@@ -972,7 +972,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
       "order": 5,
       "title": "Étude énergétique : la conservation de l'énergie mécanique",
       "summary": "Em = ½k·Xm² = constante pour l'oscillateur non amorti : l'énergie passe sans cesse de la forme potentielle élastique à la forme cinétique.",
-      "conceptExplanation": "L'énergie potentielle élastique du pendule vaut Epe = ½·k·x².\nL'énergie cinétique du solide vaut Ec = ½·m·v² ; avec ω₀² = k/m, le résumé les écrit Epe = ½·k·Xm²·cos²(ω₀t + φ) et Ec = ½·k·Xm²·sin²(ω₀t + φ).\nLeur somme, l'énergie mécanique, est donc constante : Em = ½·k·Xm² = ½·m·Vm².\nCette conservation permet de calculer une vitesse en un point sans passer par l'équation horaire, comme dans la situation d'évaluation : Em = 4 × 10⁻³ J donne la vitesse au passage par l'équilibre, 0,28 m/s, et les positions d'arrêt, ±0,028 m.",
+      "conceptExplanation": "L'énergie potentielle élastique du pendule vaut Epe = ½·k·x².\nL'énergie cinétique du solide vaut Ec = ½·m·v² ; avec ω₀² = k/m, on peut les écrire Epe = ½·k·Xm²·cos²(ω₀t + φ) et Ec = ½·k·Xm²·sin²(ω₀t + φ).\nLeur somme, l'énergie mécanique, est donc constante : Em = ½·k·Xm² = ½·m·Vm².\nCette conservation permet de calculer une vitesse en un point sans passer par l'équation horaire : par exemple, pour k = 10 N/m et m = 0,1 kg, Em = 4 × 10⁻³ J donne la vitesse au passage par l'équilibre, 0,28 m/s, et les positions d'arrêt, ±0,028 m.",
       "keyRule": "Non amorti : Em = ½k·Xm² = ½m·Vm² = constante — tout le calcul d'une vitesse peut passer par l'énergie.",
       "formulas": [
         {
@@ -983,18 +983,18 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
         {
           "name": "Énergie mécanique de l'oscillateur",
           "formula": "E_m = \\frac{1}{2} k X_m^2 = \\frac{1}{2} m V_m^2 = \\text{constante}",
-          "note": "Pour un oscillateur harmonique non amorti (§3.3)."
+          "note": "Pour un oscillateur harmonique non amorti."
         }
       ],
       "workedExample": {
-        "title": "La situation d'évaluation par l'énergie (k = 10 N/m, m = 0,1 kg)",
-        "statement": "À t = 0, le cylindre est en x₀ = 2 cm avec la vitesse v₀ = −0,2 m/s. Calcule son énergie mécanique, sa vitesse au passage par l'équilibre et les positions où sa vitesse s'annule.",
+        "title": "Un pendule élastique étudié par l'énergie (k = 10 N/m, m = 0,1 kg)",
+        "statement": "Un cylindre de masse m = 0,1 kg, relié à un ressort de raideur k = 10 N/m, oscille sans frottement. À t = 0, il est en x₀ = 2 cm avec la vitesse v₀ = −0,2 m/s. Calcule son énergie mécanique, sa vitesse au passage par l'équilibre et les positions où sa vitesse s'annule.",
         "methodSteps": [
           "Em = ½·m·v₀² + ½·k·x₀² = 4 × 10⁻³ J.",
           "À l'équilibre, Epe = 0 : ½·m·V² = Em donne V = 0,28 m/s.",
           "Quand la vitesse s'annule, Ec = 0 : ½·k·X² = Em donne X = ±0,028 m, soit ±2,8 cm : c'est l'amplitude."
         ],
-        "conclusion": "Ce sont les résultats des questions 1, 2.1 et 2.2 de la situation d'évaluation."
+        "conclusion": "Em = ½·m·v₀² + ½·k·x₀² = ½ × 0,1 × 0,04 + ½ × 10 × 0,02² = 4 × 10⁻³ J. À l'équilibre, ½·m·V² = Em donne V = √(2Em/m) ≈ 0,28 m/s. Vitesse nulle : ½·k·X² = Em donne X = ±√(2Em/k) ≈ ±0,028 m."
       },
       "structuredSteps": [
         {
@@ -1015,7 +1015,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "$E_{pe} = k x^2$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'expression du §3.1 du résumé."
+            "explanation": "L'énergie potentielle élastique d'un ressort d'élongation x vaut Epe = ½·k·x²."
           }
         },
         {
@@ -1036,7 +1036,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "Pour moitié gravitationnelle"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "En x = 0, Epe = 0 et la vitesse est maximale : Ec = Em (§3.2 et §3.3)."
+            "explanation": "En x = 0, Epe = 0 et la vitesse est maximale : toute l'énergie mécanique est sous forme cinétique."
           }
         },
         {
@@ -1045,7 +1045,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "stepTitle": "L'énergie mécanique est constante",
           "stepTheme": "L'énergie mécanique est constante",
           "stepBadge": "L'énergie mécanique est constante",
-          "paragraphText": "Pour l'oscillateur harmonique non amorti, Em = Ec + Epe = ½·k·Xm² ne varie pas au cours du temps.\nLe résumé le montre en additionnant les expressions en cos² et sin², dont la somme vaut 1.",
+          "paragraphText": "Pour l'oscillateur harmonique non amorti, Em = Ec + Epe = ½·k·Xm² ne varie pas au cours du temps.\nOn le montre en additionnant les expressions en cos² et sin², dont la somme vaut 1.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p05_q3",
             "type": "mcq",
@@ -1057,7 +1057,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "Em = ½·k·Xm², constante au cours du temps"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est le résultat du §3.3 : Em = ½k·Xm² = ½m·Vm² = constante."
+            "explanation": "Em = ½k·Xm²·cos² + ½k·Xm²·sin² = ½k·Xm² : elle est constante."
           }
         },
         {
@@ -1066,11 +1066,11 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "stepTitle": "La situation : Em = 4 × 10⁻³ J",
           "stepTheme": "La situation : Em = 4 × 10⁻³ J",
           "stepBadge": "La situation : Em = 4 × 10⁻³ J",
-          "paragraphText": "À t = 0, l'énergie mécanique combine les deux termes : ½·m·v₀² avec v₀ = 0,2 m/s et ½·k·x₀² avec x₀ = 2 cm.\nLa solution de la situation obtient Em = 4 × 10⁻³ J.",
+          "paragraphText": "Exemple (k = 10 N/m, m = 0,1 kg) : à t = 0, l'énergie mécanique combine les deux termes : ½·m·v₀² avec v₀ = 0,2 m/s et ½·k·x₀² avec x₀ = 2 cm.\nOn obtient Em = 2 × 10⁻³ + 2 × 10⁻³ = 4 × 10⁻³ J.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p05_q4",
             "type": "mcq",
-            "prompt": "L'énergie mécanique de l'oscillateur de la situation d'évaluation vaut :",
+            "prompt": "Un oscillateur (m = 0,1 kg, k = 10 N/m) est, à t = 0, en x₀ = 2 cm avec une vitesse de 0,2 m/s. Son énergie mécanique vaut :",
             "options": [
               "4 × 10⁻³ J",
               "4 J",
@@ -1078,7 +1078,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "0,28 J"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "E₀ = ½·m·v₀² + ½·k·x₀² = 4 × 10⁻³ J (question 1 de la situation) ; 0,28 est la vitesse à l'équilibre, en m/s."
+            "explanation": "E₀ = ½·m·v₀² + ½·k·x₀² = ½ × 0,1 × 0,2² + ½ × 10 × 0,02² = 4 × 10⁻³ J ; 0,28 est la vitesse à l'équilibre, en m/s."
           }
         },
         {
@@ -1091,7 +1091,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p05_q5",
             "type": "mcq",
-            "prompt": "La vitesse du cylindre au passage par l'équilibre (situation d'évaluation) vaut :",
+            "prompt": "Un oscillateur de masse m = 0,1 kg, sans frottement, a une énergie mécanique Em = 4 × 10⁻³ J. Sa vitesse au passage par la position d'équilibre vaut :",
             "options": [
               "0,20 m/s",
               "0,28 m/s",
@@ -1099,7 +1099,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "0,028 m/s"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la question 2.1 de la situation, résolue par la conservation de l'énergie mécanique."
+            "explanation": "À l'équilibre, toute l'énergie est cinétique : V = √(2Em/m) = √(2 × 4 × 10⁻³ / 0,1) ≈ 0,28 m/s."
           }
         },
         {
@@ -1112,7 +1112,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p05_q6",
             "type": "mcq",
-            "prompt": "Les positions où la vitesse de l'oscillateur s'annule sont, dans la situation d'évaluation :",
+            "prompt": "Un oscillateur (k = 10 N/m), sans frottement, a une énergie mécanique Em = 4 × 10⁻³ J. Les positions où sa vitesse s'annule sont :",
             "options": [
               "x = 0 uniquement",
               "x = ±2 cm",
@@ -1120,7 +1120,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "x = ±0,28 m"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Question 2.2 de la situation : X = ±√(2Em/k) = ±0,028 m, cohérent avec Xm = 2,82 cm de l'équation horaire."
+            "explanation": "Vitesse nulle : toute l'énergie est potentielle, X = ±√(2Em/k) = ±√(8 × 10⁻⁴) ≈ ±0,028 m, c'est-à-dire ±Xm."
           }
         }
       ],
@@ -1136,7 +1136,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "$E_{pe} = k x^2$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'expression du §3.1 du résumé."
+          "explanation": "L'énergie potentielle élastique d'un ressort d'élongation x vaut Epe = ½·k·x²."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p05_q2",
@@ -1149,7 +1149,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "Pour moitié gravitationnelle"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "En x = 0, Epe = 0 et la vitesse est maximale : Ec = Em (§3.2 et §3.3)."
+          "explanation": "En x = 0, Epe = 0 et la vitesse est maximale : toute l'énergie mécanique est sous forme cinétique."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p05_q3",
@@ -1162,12 +1162,12 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "Em = ½·k·Xm², constante au cours du temps"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est le résultat du §3.3 : Em = ½k·Xm² = ½m·Vm² = constante."
+          "explanation": "Em = ½k·Xm²·cos² + ½k·Xm²·sin² = ½k·Xm² : elle est constante."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p05_q4",
           "type": "mcq",
-          "prompt": "L'énergie mécanique de l'oscillateur de la situation d'évaluation vaut :",
+          "prompt": "Un oscillateur (m = 0,1 kg, k = 10 N/m) est, à t = 0, en x₀ = 2 cm avec une vitesse de 0,2 m/s. Son énergie mécanique vaut :",
           "options": [
             "4 × 10⁻³ J",
             "4 J",
@@ -1175,12 +1175,12 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "0,28 J"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "E₀ = ½·m·v₀² + ½·k·x₀² = 4 × 10⁻³ J (question 1 de la situation) ; 0,28 est la vitesse à l'équilibre, en m/s."
+          "explanation": "E₀ = ½·m·v₀² + ½·k·x₀² = ½ × 0,1 × 0,2² + ½ × 10 × 0,02² = 4 × 10⁻³ J ; 0,28 est la vitesse à l'équilibre, en m/s."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p05_q5",
           "type": "mcq",
-          "prompt": "La vitesse du cylindre au passage par l'équilibre (situation d'évaluation) vaut :",
+          "prompt": "Un oscillateur de masse m = 0,1 kg, sans frottement, a une énergie mécanique Em = 4 × 10⁻³ J. Sa vitesse au passage par la position d'équilibre vaut :",
           "options": [
             "0,20 m/s",
             "0,28 m/s",
@@ -1188,12 +1188,12 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "0,028 m/s"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la question 2.1 de la situation, résolue par la conservation de l'énergie mécanique."
+          "explanation": "À l'équilibre, toute l'énergie est cinétique : V = √(2Em/m) = √(2 × 4 × 10⁻³ / 0,1) ≈ 0,28 m/s."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p05_q6",
           "type": "mcq",
-          "prompt": "Les positions où la vitesse de l'oscillateur s'annule sont, dans la situation d'évaluation :",
+          "prompt": "Un oscillateur (k = 10 N/m), sans frottement, a une énergie mécanique Em = 4 × 10⁻³ J. Les positions où sa vitesse s'annule sont :",
           "options": [
             "x = 0 uniquement",
             "x = ±2 cm",
@@ -1201,7 +1201,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "x = ±0,28 m"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Question 2.2 de la situation : X = ±√(2Em/k) = ±0,028 m, cohérent avec Xm = 2,82 cm de l'équation horaire."
+          "explanation": "Vitesse nulle : toute l'énergie est potentielle, X = ±√(2Em/k) = ±√(8 × 10⁻⁴) ≈ ±0,028 m, c'est-à-dire ±Xm."
         }
       ]
     },
@@ -1210,7 +1210,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
       "order": 6,
       "title": "Amortissement et application : la suspension automobile",
       "summary": "Avec des forces dissipatives, l'énergie et l'amplitude diminuent ; la documentation montre le rôle conjoint du ressort et de l'amortisseur dans une suspension.",
-      "conceptExplanation": "Le texte à compléter de l'exercice 2 résume le cas amorti : lorsque l'oscillateur mécanique n'est pas amorti, son énergie totale est constante ; si les oscillations sont amorties, cette énergie diminue.\nDans ce cas, l'amplitude des oscillations diminue à cause des pertes d'énergie, et pour compenser ces pertes, un apport extérieur d'énergie est nécessaire (oscillations entretenues).\nLa documentation sur le ressort de suspension illustre le compromis réel : le ressort absorbe les irrégularités de la route pour maintenir les roues en contact avec le sol et filtrer les chocs, tandis que l'amortisseur, qui travaille de concert avec lui, limite ses oscillations en dissipant l'énergie.",
+      "conceptExplanation": "Le cas amorti se résume ainsi : lorsque l'oscillateur mécanique n'est pas amorti, son énergie totale est constante ; si les oscillations sont amorties, cette énergie diminue.\nDans ce cas, l'amplitude des oscillations diminue à cause des pertes d'énergie, et pour compenser ces pertes, un apport extérieur d'énergie est nécessaire (oscillations entretenues).\nLa suspension automobile illustre le compromis réel : le ressort absorbe les irrégularités de la route pour maintenir les roues en contact avec le sol et filtrer les chocs, tandis que l'amortisseur, qui travaille de concert avec lui, limite ses oscillations en dissipant l'énergie.",
       "keyRule": "Amorti : Em et amplitude décroissent ; entretenu : un apport extérieur compense les pertes.",
       "formulas": [
         {
@@ -1220,14 +1220,14 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le texte de l'exercice 2, complété",
+        "title": "Compléter un texte sur l'amortissement",
         "statement": "Complète : « Lorsque l'oscillateur mécanique n'est pas amorti, son énergie totale … . Cependant cette énergie … si les oscillations sont amorties. Dans ce cas, … diminue à cause des pertes d'énergie. »",
         "methodSteps": [
           "Non amorti : l'énergie totale est constante.",
           "Amorti : cette énergie diminue.",
           "C'est l'amplitude des oscillations qui diminue ; un apport extérieur d'énergie est nécessaire pour compenser."
         ],
-        "conclusion": "Ce sont les mots de la liste (est constante ; diminue ; l'amplitude des oscillations) placés dans la solution de l'exercice 2."
+        "conclusion": "« Lorsque l'oscillateur mécanique n'est pas amorti, son énergie totale est constante. Cependant cette énergie diminue si les oscillations sont amorties. Dans ce cas, l'amplitude des oscillations diminue à cause des pertes d'énergie. »"
       },
       "structuredSteps": [
         {
@@ -1248,7 +1248,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "Devient négative"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le texte complété de l'exercice 2 : les pertes d'énergie sont dues aux forces dissipatives."
+            "explanation": "Les forces dissipatives (frottements) font perdre de l'énergie à chaque oscillation : l'énergie mécanique diminue."
           }
         },
         {
@@ -1269,7 +1269,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "La période propre uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le dernier mot à placer dans le texte de l'exercice 2."
+            "explanation": "Em = ½k·Xm² : quand l'énergie diminue, l'amplitude Xm diminue aussi."
           }
         },
         {
@@ -1278,7 +1278,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "stepTitle": "Compenser les pertes : les oscillations entretenues",
           "stepTheme": "Compenser les pertes : les oscillations entretenues",
           "stepBadge": "Compenser les pertes : les oscillations entretenues",
-          "paragraphText": "Pour maintenir des oscillations d'amplitude constante malgré l'amortissement, il faut fournir de l'énergie.\nLe texte de l'exercice 2 conclut qu'un apport extérieur d'énergie est nécessaire pour compenser les pertes.",
+          "paragraphText": "Pour maintenir des oscillations d'amplitude constante malgré l'amortissement, il faut fournir de l'énergie.\nUn apport extérieur d'énergie est nécessaire pour compenser les pertes : on parle d'oscillations entretenues.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p06_q3",
             "type": "mcq",
@@ -1290,7 +1290,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "Réduire sa période"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la dernière phrase du texte de l'exercice 2 : on parle alors d'oscillations entretenues."
+            "explanation": "Un apport extérieur d'énergie compense les pertes : on parle alors d'oscillations entretenues."
           }
         },
         {
@@ -1311,7 +1311,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "Absorber les irrégularités de la route et maintenir les roues en contact avec le sol"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la fonction décrite dans la documentation qui clôt le résumé, en écho à la situation d'apprentissage."
+            "explanation": "Le ressort de suspension absorbe les irrégularités de la route et maintient les roues en contact avec le sol ; l'amortisseur limite ses oscillations."
           }
         },
         {
@@ -1341,7 +1341,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "stepTitle": "La fréquence se compte par seconde",
           "stepTheme": "La fréquence se compte par seconde",
           "stepBadge": "La fréquence se compte par seconde",
-          "paragraphText": "Attention à l'unité : la fréquence est le nombre d'oscillations (de périodes) par seconde, et elle s'exprime en hertz.\nLa liste de mots de l'exercice 2 propose d'ailleurs le groupe « période par seconde ».",
+          "paragraphText": "Attention à l'unité : la fréquence est le nombre d'oscillations (de périodes) par seconde, et elle s'exprime en hertz.\nOn peut retenir la formule : « nombre de périodes par seconde ».",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p06_q6",
             "type": "mcq",
@@ -1353,7 +1353,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "Par mètre"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition du §1, et le groupe de mots fourni dans la liste de l'exercice 2."
+            "explanation": "La fréquence se compte en périodes par seconde, d'où l'unité hertz (1 Hz = 1 oscillation par seconde)."
           }
         }
       ],
@@ -1369,7 +1369,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "Devient négative"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le texte complété de l'exercice 2 : les pertes d'énergie sont dues aux forces dissipatives."
+          "explanation": "Les forces dissipatives (frottements) font perdre de l'énergie à chaque oscillation : l'énergie mécanique diminue."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p06_q2",
@@ -1382,7 +1382,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "La période propre uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le dernier mot à placer dans le texte de l'exercice 2."
+          "explanation": "Em = ½k·Xm² : quand l'énergie diminue, l'amplitude Xm diminue aussi."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p06_q3",
@@ -1395,7 +1395,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "Réduire sa période"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la dernière phrase du texte de l'exercice 2 : on parle alors d'oscillations entretenues."
+          "explanation": "Un apport extérieur d'énergie compense les pertes : on parle alors d'oscillations entretenues."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p06_q4",
@@ -1408,7 +1408,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "Absorber les irrégularités de la route et maintenir les roues en contact avec le sol"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la fonction décrite dans la documentation qui clôt le résumé, en écho à la situation d'apprentissage."
+          "explanation": "Le ressort de suspension absorbe les irrégularités de la route et maintient les roues en contact avec le sol ; l'amortisseur limite ses oscillations."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p06_q5",
@@ -1434,7 +1434,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "Par mètre"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition du §1, et le groupe de mots fourni dans la liste de l'exercice 2."
+          "explanation": "La fréquence se compte en périodes par seconde, d'où l'unité hertz (1 Hz = 1 oscillation par seconde)."
         }
       ]
     }

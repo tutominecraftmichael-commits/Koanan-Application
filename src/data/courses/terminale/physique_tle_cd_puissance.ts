@@ -30,14 +30,14 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Développer p(t) avec les expressions du résumé",
+        "title": "Développer la puissance instantanée",
         "statement": "On pose i(t) = Im·cos(ωt) et u(t) = Um·cos(ωt + φ). Écris la puissance instantanée reçue par le dipôle.",
         "methodSteps": [
           "On applique la définition : p = u × i.",
           "On remplace u et i par leurs expressions instantanées.",
           "On obtient p = Um·Im·cos(ωt)·cos(ωt + φ), produit de deux cosinus déphasés."
         ],
-        "conclusion": "C'est l'expression établie au §1 du résumé."
+        "conclusion": "p(t) = u(t) × i(t) = Um·Im·cos(ωt)·cos(ωt + φ). En développant le produit de cosinus : p(t) = U·I·cos φ + U·I·cos(2ωt + φ), avec U et I efficaces."
       },
       "structuredSteps": [
         {
@@ -46,7 +46,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           "stepTitle": "La définition : p = u × i",
           "stepTheme": "La définition : p = u × i",
           "stepBadge": "La définition : p = u × i",
-          "paragraphText": "• Puissance instantanée : à chaque instant, la puissance électrique reçue par un dipôle est le produit de la tension à ses bornes par l'intensité qui le traverse.\nC'est la définition du §1, valable pour tout dipôle et tout régime.",
+          "paragraphText": "• Puissance instantanée : à chaque instant, la puissance électrique reçue par un dipôle est le produit de la tension à ses bornes par l'intensité qui le traverse.\nCette définition, p = u × i, est valable pour tout dipôle et tout régime.",
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p01_q1",
             "type": "mcq",
@@ -58,7 +58,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "p = u au carré"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §1 du résumé."
+            "explanation": "À chaque instant, la puissance reçue est le produit de la tension par l'intensité : p = u × i."
           }
         },
         {
@@ -79,7 +79,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "Zéro"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'expression du §1 ; U·I·cos φ est la valeur moyenne, pas l'instantanée."
+            "explanation": "p(t) = u(t) × i(t) = Um·Im·cos(ωt)·cos(ωt + φ) ; U·I·cos φ est la valeur moyenne, pas l'instantanée."
           }
         },
         {
@@ -100,7 +100,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "Est toujours nulle"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Conséquence du produit de deux cosinus déphasés du §1 : le dipôle restitue parfois de l'énergie."
+            "explanation": "Le produit de deux cosinus déphasés change de signe par moments : le dipôle restitue alors de l'énergie au générateur."
           }
         },
         {
@@ -121,7 +121,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "La puissance moyenne sur une période"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est l'objet du §2 du résumé."
+            "explanation": "Ce qui compte pour la consommation (wattmètre, facture, échauffement), c'est la puissance moyenne sur une période."
           }
         },
         {
@@ -142,7 +142,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "Des puissances"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Ce sont les amplitudes des expressions instantanées du §1."
+            "explanation": "Dans p(t), Um et Im sont les amplitudes (valeurs maximales) des expressions instantanées de u et de i."
           }
         },
         {
@@ -163,7 +163,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "La pulsation"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "φu/i est l'indice de phase utilisé dans tout le résumé (§1 et §2)."
+            "explanation": "φu/i est le déphasage de la tension par rapport à l'intensité."
           }
         }
       ],
@@ -179,7 +179,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "p = u au carré"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §1 du résumé."
+          "explanation": "À chaque instant, la puissance reçue est le produit de la tension par l'intensité : p = u × i."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p01_q2",
@@ -192,7 +192,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "Zéro"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'expression du §1 ; U·I·cos φ est la valeur moyenne, pas l'instantanée."
+          "explanation": "p(t) = u(t) × i(t) = Um·Im·cos(ωt)·cos(ωt + φ) ; U·I·cos φ est la valeur moyenne, pas l'instantanée."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p01_q3",
@@ -205,7 +205,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "Est toujours nulle"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Conséquence du produit de deux cosinus déphasés du §1 : le dipôle restitue parfois de l'énergie."
+          "explanation": "Le produit de deux cosinus déphasés change de signe par moments : le dipôle restitue alors de l'énergie au générateur."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p01_q4",
@@ -218,7 +218,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "La puissance moyenne sur une période"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est l'objet du §2 du résumé."
+          "explanation": "Ce qui compte pour la consommation (wattmètre, facture, échauffement), c'est la puissance moyenne sur une période."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p01_q5",
@@ -231,7 +231,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "Des puissances"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Ce sont les amplitudes des expressions instantanées du §1."
+          "explanation": "Dans p(t), Um et Im sont les amplitudes (valeurs maximales) des expressions instantanées de u et de i."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p01_q6",
@@ -244,7 +244,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "La pulsation"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "φu/i est l'indice de phase utilisé dans tout le résumé (§1 et §2)."
+          "explanation": "φu/i est le déphasage de la tension par rapport à l'intensité."
         }
       ]
     },
@@ -253,7 +253,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
       "order": 2,
       "title": "La puissance moyenne P = U·I·cos φ",
       "summary": "P est le produit de la puissance apparente U·I (en volt-ampères) par le facteur de puissance cos φ.",
-      "conceptExplanation": "La puissance moyenne consommée par un dipôle RLC est P = U·I·cos φu/i, avec U et I efficaces.\nLe produit U × I est la puissance apparente, notée S, exprimée en volt-ampère (V.A) — c'est ce que l'activité d'application demande d'identifier.\nLe terme cos φu/i s'appelle le facteur de puissance du circuit RLC : sans dimension, il est compris entre 0 et 1.\nDans l'exercice 1, une installation sous 110 V consommant 4,4 kW avec 50 A présente une puissance apparente de 5500 V.A et un facteur de puissance de 0,8.",
+      "conceptExplanation": "La puissance moyenne consommée par un dipôle RLC est P = U·I·cos φu/i, avec U et I efficaces.\nLe produit U × I est la puissance apparente, notée S, exprimée en volt-ampère (V.A).\nLe terme cos φu/i s'appelle le facteur de puissance du circuit RLC : sans dimension, il est compris entre 0 et 1.\nExemple : une installation sous 110 V consommant 4,4 kW avec 50 A présente une puissance apparente de 5500 V.A et un facteur de puissance de 0,8.",
       "keyRule": "P = S × cos φ, avec S = U·I en volt-ampères et cos φ le facteur de puissance.",
       "formulas": [
         {
@@ -268,14 +268,14 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'exercice 1 : puissance apparente et facteur de puissance",
+        "title": "Puissance apparente et facteur de puissance d'une installation",
         "statement": "La tension efficace aux bornes d'une installation est 110 V ; la puissance consommée est 4,4 kW pour une intensité de 50 A. Calcule la puissance apparente et le facteur de puissance.",
         "methodSteps": [
           "Puissance apparente : S = U × I = 110 × 50 = 5500 V.A.",
           "De P = U·I·cos φ, on tire cos φ = P divisé par le produit U·I.",
           "La solution obtient cos φ = 0,8."
         ],
-        "conclusion": "Ce sont les deux réponses de l'exercice 1."
+        "conclusion": "S = U × I = 110 × 50 = 5 500 V.A et cos φ = P/S = 4 400 / 5 500 = 0,8."
       },
       "structuredSteps": [
         {
@@ -296,7 +296,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "P = U·I·sin φ"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la relation du §2 ; P = U·I n'est vrai que si cos φ = 1."
+            "explanation": "P = U·I·cos φ ; P = U·I n'est vrai que si cos φ = 1."
           }
         },
         {
@@ -317,7 +317,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "Ohms"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la précision d'unité du §2, confirmée par l'activité d'application."
+            "explanation": "La puissance apparente S = U × I s'exprime en volt-ampères (V.A), pas en watts."
           }
         },
         {
@@ -338,20 +338,20 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "Le rendement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la réponse de l'activité d'application du §2."
+            "explanation": "Dans P = U·I·cos φ, le terme cos φ est le facteur de puissance, sans unité."
           }
         },
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 1 : S = 5500 V.A et cos φ = 0,8",
-          "stepTheme": "L'exercice 1 : S = 5500 V.A et cos φ = 0,8",
-          "stepBadge": "L'exercice 1 : S = 5500 V.A et cos φ = 0,8",
-          "paragraphText": "Pour l'installation de l'exercice 1 (110 V, 50 A, 4,4 kW), la puissance apparente dépasse la puissance consommée.\nLe rapport des deux donne directement le facteur de puissance : 0,8.",
+          "stepTitle": "Une installation : S = 5500 V.A et cos φ = 0,8",
+          "stepTheme": "Une installation : S = 5500 V.A et cos φ = 0,8",
+          "stepBadge": "Une installation : S = 5500 V.A et cos φ = 0,8",
+          "paragraphText": "Exemple : pour une installation sous 110 V, parcourue par 50 A et consommant 4,4 kW, la puissance apparente dépasse la puissance consommée.\nLe rapport des deux donne directement le facteur de puissance : 0,8.",
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p02_q4",
             "type": "mcq",
-            "prompt": "L'installation de l'exercice 1 (U = 110 V ; I = 50 A ; P = 4,4 kW) a pour puissance apparente et facteur de puissance :",
+            "prompt": "Une installation sous U = 110 V est parcourue par I = 50 A et consomme P = 4,4 kW. Sa puissance apparente et son facteur de puissance valent :",
             "options": [
               "S = 4,4 kV.A et cos φ = 1",
               "S = 5500 V.A et cos φ = 0,5",
@@ -389,7 +389,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           "stepTitle": "P n'est pas toujours égale à U·I",
           "stepTheme": "P n'est pas toujours égale à U·I",
           "stepBadge": "P n'est pas toujours égale à U·I",
-          "paragraphText": "Piège classique : oublier le facteur cos φ revient à confondre puissance moyenne et puissance apparente.\nDans l'exercice 1, U·I vaut 5500 V.A alors que la puissance réellement consommée n'est que de 4400 W.",
+          "paragraphText": "Piège classique : oublier le facteur cos φ revient à confondre puissance moyenne et puissance apparente.\nPar exemple, sous 110 V et 50 A, U·I vaut 5500 V.A alors que la puissance réellement consommée peut n'être que de 4400 W.",
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p02_q6",
             "type": "mcq",
@@ -417,7 +417,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "P = U·I·sin φ"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la relation du §2 ; P = U·I n'est vrai que si cos φ = 1."
+          "explanation": "P = U·I·cos φ ; P = U·I n'est vrai que si cos φ = 1."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p02_q2",
@@ -430,7 +430,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "Ohms"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la précision d'unité du §2, confirmée par l'activité d'application."
+          "explanation": "La puissance apparente S = U × I s'exprime en volt-ampères (V.A), pas en watts."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p02_q3",
@@ -443,12 +443,12 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "Le rendement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la réponse de l'activité d'application du §2."
+          "explanation": "Dans P = U·I·cos φ, le terme cos φ est le facteur de puissance, sans unité."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p02_q4",
           "type": "mcq",
-          "prompt": "L'installation de l'exercice 1 (U = 110 V ; I = 50 A ; P = 4,4 kW) a pour puissance apparente et facteur de puissance :",
+          "prompt": "Une installation sous U = 110 V est parcourue par I = 50 A et consomme P = 4,4 kW. Sa puissance apparente et son facteur de puissance valent :",
           "options": [
             "S = 4,4 kV.A et cos φ = 1",
             "S = 5500 V.A et cos φ = 0,5",
@@ -491,7 +491,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
       "order": 3,
       "title": "Toute la puissance moyenne est dissipée dans la résistance : P = R·I²",
       "summary": "Comme cos φ = R/Z, on obtient P = R·I² : bobine et condensateur parfaits ne consomment aucune puissance moyenne ; l'énergie part en chaleur.",
-      "conceptExplanation": "La puissance moyenne reçue par un dipôle RLC s'écrit P = U·I·cos φ, et comme cos φ = R/Z avec U = Z·I, elle devient P = R·I².\nToute la puissance moyenne apparaît donc sous forme thermique dans la résistance : c'est l'effet Joule.\nConséquence du résumé : un condensateur parfait et une bobine parfaite ne consomment pas de puissance — ils stockent et restituent l'énergie sans la dissiper.\nL'énergie consommée pendant une durée Δt est E = P × Δt = U·I·Δt·cos φ, et elle est transformée en chaleur (énergie thermique).",
+      "conceptExplanation": "La puissance moyenne reçue par un dipôle RLC s'écrit P = U·I·cos φ, et comme cos φ = R/Z avec U = Z·I, elle devient P = R·I².\nToute la puissance moyenne apparaît donc sous forme thermique dans la résistance : c'est l'effet Joule.\nConséquence : un condensateur parfait et une bobine parfaite ne consomment pas de puissance — ils stockent et restituent l'énergie sans la dissiper.\nL'énergie consommée pendant une durée Δt est E = P × Δt = U·I·Δt·cos φ, et elle est transformée en chaleur (énergie thermique).",
       "keyRule": "P = R·I² : seule la partie résistive consomme ; L et C parfaits échangent sans consommer.",
       "formulas": [
         {
@@ -506,14 +506,14 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'exercice 3 : puissances à la résonance",
+        "title": "Les puissances à la résonance",
         "statement": "Un circuit RLC série (R = 10 Ω, bobine de r = 2 Ω et L = 0,1 H, C = 1 µF) est alimenté sous U = 24 V. À la résonance, détermine l'intensité et la puissance moyenne consommée.",
         "methodSteps": [
           "À la résonance, Z = R + r = 12 Ω, donc I = U/Z = 2 A.",
           "La puissance moyenne est dissipée dans les deux résistances : P = (R + r)·I².",
           "La solution obtient P = 48 W."
         ],
-        "conclusion": "Ce sont les réponses aux questions 1 et 3 de l'exercice 3."
+        "conclusion": "À la résonance, Lω₀ = 1/(Cω₀) et Z = R + r = 12 Ω : I = U/Z = 24/12 = 2 A. La puissance moyenne vaut P = (R + r)·I² = 12 × 2² = 48 W."
       },
       "structuredSteps": [
         {
@@ -522,7 +522,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           "stepTitle": "De P = U·I·cos φ à P = R·I²",
           "stepTheme": "De P = U·I·cos φ à P = R·I²",
           "stepBadge": "De P = U·I·cos φ à P = R·I²",
-          "paragraphText": "Le facteur de puissance d'un circuit RLC série vaut cos φ = R/Z, et la loi d'Ohm donne U = Z·I.\nEn combinant, les Z se simplifient et il reste P = R·I² : la démonstration du §3.",
+          "paragraphText": "Le facteur de puissance d'un circuit RLC série vaut cos φ = R/Z, et la loi d'Ohm donne U = Z·I.\nEn combinant, les Z se simplifient et il reste P = U·I·cos φ = Z·I·I·R/Z = R·I².",
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p03_q1",
             "type": "mcq",
@@ -534,7 +534,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "P = Z·I²"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le résultat du §3 : P = U·I·cos φ avec cos φ = R/Z donne R·I²."
+            "explanation": "P = U·I·cos φ avec U = Z·I et cos φ = R/Z donne P = R·I²."
           }
         },
         {
@@ -543,7 +543,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           "stepTitle": "Bobine et condensateur parfaits ne consomment pas",
           "stepTheme": "Bobine et condensateur parfaits ne consomment pas",
           "stepBadge": "Bobine et condensateur parfaits ne consomment pas",
-          "paragraphText": "Puisque toute la puissance moyenne est dans le terme R·I², les éléments sans résistance ne dissipent rien en moyenne.\nLe résumé le dit : un condensateur parfait et une bobine parfaite ne consomment donc pas de puissance.",
+          "paragraphText": "Puisque toute la puissance moyenne est dans le terme R·I², les éléments sans résistance ne dissipent rien en moyenne.\nUn condensateur parfait et une bobine parfaite ne consomment donc pas de puissance.",
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p03_q2",
             "type": "mcq",
@@ -555,7 +555,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "Uniquement à la résonance"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la remarque du §3, conséquence de P = R·I²."
+            "explanation": "P = R·I² : sans résistance, pas de consommation. L et C parfaits stockent puis restituent l'énergie."
           }
         },
         {
@@ -576,7 +576,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "Sous forme de lumière uniquement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la phrase du §3 : elle apparaît sous forme thermique dans la résistance."
+            "explanation": "La puissance moyenne P = R·I² est dissipée par effet Joule : elle apparaît sous forme de chaleur dans la résistance."
           }
         },
         {
@@ -585,7 +585,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           "stepTitle": "L'énergie consommée E = P × Δt",
           "stepTheme": "L'énergie consommée E = P × Δt",
           "stepBadge": "L'énergie consommée E = P × Δt",
-          "paragraphText": "• Énergie consommée : pendant une durée Δt, un dipôle consomme E = P × Δt = U·I·Δt·cos φ.\nLe §4 précise que cette énergie est transformée en chaleur (énergie thermique).",
+          "paragraphText": "• Énergie consommée : pendant une durée Δt, un dipôle consomme E = P × Δt = U·I·Δt·cos φ.\nCette énergie est transformée en chaleur (énergie thermique).",
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p03_q4",
             "type": "mcq",
@@ -597,20 +597,20 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "E = P × Δt, transformée en chaleur"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la relation du §4 du résumé."
+            "explanation": "E = P × Δt, en joules ; cette énergie est transformée en chaleur."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 3 : P = 48 W à la résonance",
-          "stepTheme": "L'exercice 3 : P = 48 W à la résonance",
-          "stepBadge": "L'exercice 3 : P = 48 W à la résonance",
-          "paragraphText": "À la résonance de l'exercice 3, le courant vaut 2 A et traverse les deux résistances (10 Ω et 2 Ω).\nLa puissance moyenne vaut donc le produit de 12 Ω par le carré de 2 A : 48 W.",
+          "stepTitle": "P = 48 W à la résonance",
+          "stepTheme": "P = 48 W à la résonance",
+          "stepBadge": "P = 48 W à la résonance",
+          "paragraphText": "Exemple : à la résonance d'un circuit RLC série sous 24 V, le courant vaut 2 A et traverse deux résistances (10 Ω et 2 Ω pour la bobine).\nLa puissance moyenne vaut donc le produit de 12 Ω par le carré de 2 A : 48 W.",
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p03_q5",
             "type": "mcq",
-            "prompt": "La puissance moyenne consommée dans l'exercice 3 à la résonance (I = 2 A ; résistances 10 Ω et 2 Ω) vaut :",
+            "prompt": "À la résonance, un circuit RLC série est parcouru par I = 2 A ; ses résistances valent 10 Ω (résistor) et 2 Ω (bobine). La puissance moyenne consommée vaut :",
             "options": [
               "48 W",
               "24 W",
@@ -618,20 +618,20 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "96 W"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "P = (R + r)·I² = 48 W dans la solution de l'exercice 3."
+            "explanation": "P = (R + r)·I² = (10 + 2) × 2² = 48 W."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 5 : P = R·I² en continu et en alternatif",
-          "stepTheme": "L'exercice 5 : P = R·I² en continu et en alternatif",
-          "stepBadge": "L'exercice 5 : P = R·I² en continu et en alternatif",
-          "paragraphText": "L'exercice 5 mesure R = 30 Ω en courant continu (6 V, 0,2 A), où la puissance vaut 1,2 W.\nEn alternatif (I efficace = 0,1 A), la même formule P = R·I² donne 0,3 W.",
+          "stepTitle": "P = R·I² en continu et en alternatif",
+          "stepTheme": "P = R·I² en continu et en alternatif",
+          "stepBadge": "P = R·I² en continu et en alternatif",
+          "paragraphText": "Exemple : on mesure R = 30 Ω en courant continu (6 V, 0,2 A), où la puissance vaut 1,2 W.\nEn alternatif (I efficace = 0,1 A), la même formule P = R·I² donne 0,3 W.",
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p03_q6",
             "type": "mcq",
-            "prompt": "Les puissances consommées dans l'exercice 5 valent, en continu puis en alternatif :",
+            "prompt": "Un circuit (résistor de 30 Ω en série avec une bobine pure) est parcouru par 0,2 A en courant continu, puis par 0,1 A efficace en alternatif. Les puissances consommées valent, en continu puis en alternatif :",
             "options": [
               "1,2 W et 1,2 W",
               "1,2 W et 0,3 W",
@@ -655,7 +655,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "P = Z·I²"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le résultat du §3 : P = U·I·cos φ avec cos φ = R/Z donne R·I²."
+          "explanation": "P = U·I·cos φ avec U = Z·I et cos φ = R/Z donne P = R·I²."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p03_q2",
@@ -668,7 +668,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "Uniquement à la résonance"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la remarque du §3, conséquence de P = R·I²."
+          "explanation": "P = R·I² : sans résistance, pas de consommation. L et C parfaits stockent puis restituent l'énergie."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p03_q3",
@@ -681,7 +681,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "Sous forme de lumière uniquement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la phrase du §3 : elle apparaît sous forme thermique dans la résistance."
+          "explanation": "La puissance moyenne P = R·I² est dissipée par effet Joule : elle apparaît sous forme de chaleur dans la résistance."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p03_q4",
@@ -694,12 +694,12 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "E = P × Δt, transformée en chaleur"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la relation du §4 du résumé."
+          "explanation": "E = P × Δt, en joules ; cette énergie est transformée en chaleur."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p03_q5",
           "type": "mcq",
-          "prompt": "La puissance moyenne consommée dans l'exercice 3 à la résonance (I = 2 A ; résistances 10 Ω et 2 Ω) vaut :",
+          "prompt": "À la résonance, un circuit RLC série est parcouru par I = 2 A ; ses résistances valent 10 Ω (résistor) et 2 Ω (bobine). La puissance moyenne consommée vaut :",
           "options": [
             "48 W",
             "24 W",
@@ -707,12 +707,12 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "96 W"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "P = (R + r)·I² = 48 W dans la solution de l'exercice 3."
+          "explanation": "P = (R + r)·I² = (10 + 2) × 2² = 48 W."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p03_q6",
           "type": "mcq",
-          "prompt": "Les puissances consommées dans l'exercice 5 valent, en continu puis en alternatif :",
+          "prompt": "Un circuit (résistor de 30 Ω en série avec une bobine pure) est parcouru par 0,2 A en courant continu, puis par 0,1 A efficace en alternatif. Les puissances consommées valent, en continu puis en alternatif :",
           "options": [
             "1,2 W et 1,2 W",
             "1,2 W et 0,3 W",
@@ -729,7 +729,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
       "order": 4,
       "title": "Le facteur de puissance : relever cos φ pour limiter les pertes",
       "summary": "À puissance utile fixée, un cos φ faible impose un courant plus fort, donc des pertes Joule en I² plus élevées (×2,25 entre 0,6 et 0,9 dans l'activité).",
-      "conceptExplanation": "Le §5 pose la règle : le facteur de puissance cos φ doit être proche de 1 pour réduire ou minimiser les pertes par effet Joule dans les lignes.\nL'activité d'application le chiffre : pour fournir 10 kW sous 220 V, il faut 50,50 A si cos φ = 0,9, mais 75,76 A si cos φ = 0,6.\nLes pertes dans les lignes valent R·I² : elles sont donc proportionnelles au carré du courant, et le rapport des pertes entre les deux cas vaut 2,25.\nConclusion de l'activité : un facteur de puissance élevé permet de réduire les pertes de puissance par effet Joule — c'est pourquoi on relève le facteur de puissance des installations, par exemple en ajoutant un condensateur (exercice 2).",
+      "conceptExplanation": "La règle : le facteur de puissance cos φ doit être proche de 1 pour réduire ou minimiser les pertes par effet Joule dans les lignes.\nExemple chiffré : pour fournir 10 kW sous 220 V, il faut 50,50 A si cos φ = 0,9, mais 75,76 A si cos φ = 0,6.\nLes pertes dans les lignes valent R·I² : elles sont donc proportionnelles au carré du courant, et le rapport des pertes entre les deux cas vaut 2,25.\nConclusion : un facteur de puissance élevé permet de réduire les pertes de puissance par effet Joule — c'est pourquoi on relève le facteur de puissance des installations, par exemple en ajoutant un condensateur.",
       "keyRule": "À P et U fixés, I = P/(U·cos φ) : relever cos φ fait baisser I, et les pertes en R·I² chutent.",
       "formulas": [
         {
@@ -744,14 +744,14 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'exercice 2 : relever cos φ jusqu'à 1",
+        "title": "Relever cos φ jusqu'à 1",
         "statement": "Un circuit (R = 20 Ω, bobine L) alimenté à 50 Hz a un facteur de puissance de 0,8. Détermine L, puis la capacité C qui ramènerait le facteur de puissance à 1.",
         "methodSteps": [
           "De cos φ = R/Z = 0,8 et Z² = R² + (Lω)², on tire l'inductance.",
           "La solution obtient L = 0,048 H.",
           "Un facteur de puissance de 1 signifie la résonance : LC·ω² = 1, d'où C = 2,1 × 10⁻⁴ F."
         ],
-        "conclusion": "Ce sont les réponses des questions 1 et 2 de l'exercice 2."
+        "conclusion": "cos φ = 0,8 donne tan φ = 0,75 = Lω/R, donc Lω = 15 Ω et L = 15/(100π) ≈ 0,048 H. Pour cos φ = 1, il faut la résonance : LCω² = 1, donc C = 1/(Lω²) ≈ 2,1 × 10⁻⁴ F."
       },
       "structuredSteps": [
         {
@@ -760,7 +760,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           "stepTitle": "cos φ doit être proche de 1",
           "stepTheme": "cos φ doit être proche de 1",
           "stepBadge": "cos φ doit être proche de 1",
-          "paragraphText": "Le §5 est une règle d'ingénierie : le facteur de puissance doit être proche de 1.\nL'enjeu n'est pas la puissance utile — fixée par l'installation — mais tout ce qui est perdu en route.",
+          "paragraphText": "Règle d'ingénierie : le facteur de puissance doit être proche de 1.\nL'enjeu n'est pas la puissance utile — fixée par l'installation — mais tout ce qui est perdu en route.",
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p04_q1",
             "type": "mcq",
@@ -772,7 +772,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "Augmenter l'intensité transportée"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la phrase du §5 du résumé."
+            "explanation": "Un cos φ proche de 1 réduit le courant nécessaire, donc les pertes par effet Joule dans les lignes."
           }
         },
         {
@@ -802,7 +802,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           "stepTitle": "Des pertes 2,25 fois plus grandes",
           "stepTheme": "Des pertes 2,25 fois plus grandes",
           "stepBadge": "Des pertes 2,25 fois plus grandes",
-          "paragraphText": "Les pertes dans les lignes étant proportionnelles au carré de l'intensité, le rapport des pertes entre les deux cas est le carré du rapport des courants.\nLa solution de l'activité obtient un rapport de 2,25 : la perte est plus importante quand le facteur de puissance vaut 0,6.",
+          "paragraphText": "Les pertes dans les lignes étant proportionnelles au carré de l'intensité, le rapport des pertes entre les deux cas est le carré du rapport des courants.\nPour 10 kW sous 220 V : (75,76/50,50)² = (0,9/0,6)² = 2,25 ; la perte est plus importante quand le facteur de puissance vaut 0,6.",
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p04_q3",
             "type": "mcq",
@@ -814,20 +814,20 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "1"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Les pertes varient comme le carré du courant : la solution de l'activité trouve 2,25."
+            "explanation": "À puissance fixée, I est proportionnel à 1/cos φ : (0,9/0,6)² = 1,5² = 2,25."
           }
         },
         {
           "stepNumber": 4,
           "stepKind": "propriete",
-          "stepTitle": "Relever cos φ avec un condensateur (exercice 2)",
-          "stepTheme": "Relever cos φ avec un condensateur (exercice 2)",
-          "stepBadge": "Relever cos φ avec un condensateur (exercice 2)",
-          "paragraphText": "Un circuit inductif (R, L) voit son déphasage compensé par un condensateur choisi pour atteindre la résonance.\nDans l'exercice 2, ramener cos φ de 0,8 à 1 demande C = 2,1 × 10⁻⁴ F, avec L = 0,048 H.",
+          "stepTitle": "Relever cos φ avec un condensateur",
+          "stepTheme": "Relever cos φ avec un condensateur",
+          "stepBadge": "Relever cos φ avec un condensateur",
+          "paragraphText": "Un circuit inductif (R, L) voit son déphasage compensé par un condensateur choisi pour atteindre la résonance.\nExemple : pour R = 20 Ω, L = 0,048 H et f = 50 Hz, ramener cos φ de 0,8 à 1 demande C = 2,1 × 10⁻⁴ F.",
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p04_q4",
             "type": "mcq",
-            "prompt": "La capacité qui ramène le facteur de puissance à 1 dans l'exercice 2 (L = 0,048 H, 50 Hz) vaut environ :",
+            "prompt": "Un circuit inductif (R = 20 Ω ; L = 0,048 H) est alimenté à 50 Hz. La capacité à placer en série pour ramener son facteur de puissance à 1 vaut environ :",
             "options": [
               "1 µF",
               "5 µF",
@@ -835,20 +835,20 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "2,1 × 10⁻⁴ F"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "cos φ = 1 correspond à la résonance LC·ω² = 1 (question 2 de l'exercice 2)."
+            "explanation": "cos φ = 1 correspond à la résonance LCω² = 1 : C = 1/(0,048 × (100π)²) ≈ 2,1 × 10⁻⁴ F."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 5 : un facteur de puissance de 0,5",
-          "stepTheme": "L'exercice 5 : un facteur de puissance de 0,5",
-          "stepBadge": "L'exercice 5 : un facteur de puissance de 0,5",
-          "paragraphText": "Pour le circuit (R, bobine pure) de l'exercice 5 en alternatif : P = 0,3 W, U = 6 V, I = 0,1 A.\nLe facteur de puissance, rapport de P à la puissance apparente, vaut 0,5 : la moitié seulement de la puissance apparente est consommée.",
+          "stepTitle": "Un facteur de puissance de 0,5",
+          "stepTheme": "Un facteur de puissance de 0,5",
+          "stepBadge": "Un facteur de puissance de 0,5",
+          "paragraphText": "Exemple : pour un circuit (R, bobine pure) en alternatif : P = 0,3 W, U = 6 V, I = 0,1 A.\nLe facteur de puissance, rapport de P à la puissance apparente, vaut 0,5 : la moitié seulement de la puissance apparente est consommée.",
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p04_q5",
             "type": "mcq",
-            "prompt": "Le facteur de puissance du circuit de l'exercice 5 en régime sinusoïdal (P = 0,3 W ; U = 6 V ; I = 0,1 A) vaut :",
+            "prompt": "Un circuit (R, bobine pure) en régime sinusoïdal consomme P = 0,3 W sous U = 6 V avec I = 0,1 A. Son facteur de puissance vaut :",
             "options": [
               "0,5",
               "1",
@@ -856,7 +856,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "0,3"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "cos φ = P/(U·I) = 0,5 dans la solution de l'exercice 5."
+            "explanation": "cos φ = P/(U·I) = 0,3 / (6 × 0,1) = 0,5."
           }
         },
         {
@@ -865,7 +865,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           "stepTitle": "cos φ faible ≠ installation moins puissante",
           "stepTheme": "cos φ faible ≠ installation moins puissante",
           "stepBadge": "cos φ faible ≠ installation moins puissante",
-          "paragraphText": "Piège : dans l'activité, l'installation reçoit 10 kW dans les deux cas ; ce qui change, c'est le courant et donc les pertes.\nUn mauvais facteur de puissance ne réduit pas la puissance utile, il gaspille en amont.",
+          "paragraphText": "Piège : une installation peut recevoir 10 kW avec cos φ = 0,9 ou avec cos φ = 0,6 ; ce qui change, c'est le courant et donc les pertes.\nUn mauvais facteur de puissance ne réduit pas la puissance utile, il gaspille en amont.",
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p04_q6",
             "type": "mcq",
@@ -877,7 +877,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "La fréquence"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la conclusion de la question 3 de l'activité d'application."
+            "explanation": "À puissance utile constante, I = P/(U·cos φ) augmente quand cos φ diminue, et les pertes R·I² augmentent encore plus."
           }
         }
       ],
@@ -893,7 +893,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "Augmenter l'intensité transportée"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la phrase du §5 du résumé."
+          "explanation": "Un cos φ proche de 1 réduit le courant nécessaire, donc les pertes par effet Joule dans les lignes."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p04_q2",
@@ -919,12 +919,12 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "1"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Les pertes varient comme le carré du courant : la solution de l'activité trouve 2,25."
+          "explanation": "À puissance fixée, I est proportionnel à 1/cos φ : (0,9/0,6)² = 1,5² = 2,25."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p04_q4",
           "type": "mcq",
-          "prompt": "La capacité qui ramène le facteur de puissance à 1 dans l'exercice 2 (L = 0,048 H, 50 Hz) vaut environ :",
+          "prompt": "Un circuit inductif (R = 20 Ω ; L = 0,048 H) est alimenté à 50 Hz. La capacité à placer en série pour ramener son facteur de puissance à 1 vaut environ :",
           "options": [
             "1 µF",
             "5 µF",
@@ -932,12 +932,12 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "2,1 × 10⁻⁴ F"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "cos φ = 1 correspond à la résonance LC·ω² = 1 (question 2 de l'exercice 2)."
+          "explanation": "cos φ = 1 correspond à la résonance LCω² = 1 : C = 1/(0,048 × (100π)²) ≈ 2,1 × 10⁻⁴ F."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p04_q5",
           "type": "mcq",
-          "prompt": "Le facteur de puissance du circuit de l'exercice 5 en régime sinusoïdal (P = 0,3 W ; U = 6 V ; I = 0,1 A) vaut :",
+          "prompt": "Un circuit (R, bobine pure) en régime sinusoïdal consomme P = 0,3 W sous U = 6 V avec I = 0,1 A. Son facteur de puissance vaut :",
           "options": [
             "0,5",
             "1",
@@ -945,7 +945,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "0,3"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "cos φ = P/(U·I) = 0,5 dans la solution de l'exercice 5."
+          "explanation": "cos φ = P/(U·I) = 0,3 / (6 × 0,1) = 0,5."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p04_q6",
@@ -958,7 +958,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "La fréquence"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la conclusion de la question 3 de l'activité d'application."
+          "explanation": "À puissance utile constante, I = P/(U·cos φ) augmente quand cos φ diminue, et les pertes R·I² augmentent encore plus."
         }
       ]
     },
@@ -967,7 +967,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
       "order": 5,
       "title": "Le transport du courant sous haute tension",
       "summary": "Pour une même puissance transportée, élever la tension fait chuter l'intensité, donc les pertes Joule en R·I² : les lignes de transport sont à haute et très haute tension.",
-      "conceptExplanation": "L'expérience du §6 monte un conducteur de 470 Ω — qui représente la résistance des lignes — entre deux transformateurs : l'énergie fournie sous 12 V arrive très affaiblie, alors que transportée sous 220 V elle parvient presque intacte.\nInterprétation du résumé : pour la même puissance fournie par le générateur, les pertes par effet Joule sont plus faibles sous 220 V que sous 12 V ; c'est pour cela que le transport du courant s'effectue sous haute tension.\nLe mécanisme est le même qu'au point précédent : P fixée ⇒ I = P/U diminue quand U augmente, et les pertes R·I² s'effondrent.\nLa documentation précise l'organisation du réseau : le grand transport utilise la très haute tension (225 000 à 400 000 V) et la haute tension (63 000 à 90 000 V), la distribution la moyenne tension (20 000 V) puis la basse tension (230 à 400 V).",
+      "conceptExplanation": "Expérience : on monte un conducteur de 470 Ω — qui représente la résistance des lignes — entre deux transformateurs : l'énergie fournie sous 12 V arrive très affaiblie, alors que transportée sous 220 V elle parvient presque intacte.\nInterprétation : pour la même puissance fournie par le générateur, les pertes par effet Joule sont plus faibles sous 220 V que sous 12 V ; c'est pour cela que le transport du courant s'effectue sous haute tension.\nLe mécanisme est le même qu'au point précédent : P fixée ⇒ I = P/U diminue quand U augmente, et les pertes R·I² s'effondrent.\nOrganisation du réseau : le grand transport utilise la très haute tension (225 000 à 400 000 V) et la haute tension (63 000 à 90 000 V), la distribution la moyenne tension (20 000 V) puis la basse tension (230 à 400 V).",
       "keyRule": "Transporter sous haute tension : I petit ⇒ pertes Joule R·I² petites, sur de très longues distances.",
       "formulas": [
         {
@@ -977,7 +977,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'expérience du §6 : 12 V contre 220 V",
+        "title": "Une expérience : 12 V contre 220 V",
         "statement": "Un générateur de 12 V alimente, à travers une ligne représentée par un résistor de 470 Ω, une charge ; on recommence en élevant la tension à 220 V grâce à un transformateur, puis en l'abaissant à l'arrivée. Compare les pertes dans la ligne.",
         "methodSteps": [
           "La ligne est la même dans les deux cas : 470 Ω.",
@@ -997,15 +997,15 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p05_q1",
             "type": "mcq",
-            "prompt": "Dans l'expérience du §6, le conducteur ohmique de 470 Ω représente :",
+            "prompt": "Dans une expérience de transport d'énergie, un générateur alimente une charge à travers un conducteur ohmique de 470 Ω, placé entre deux transformateurs. Ce conducteur de 470 Ω représente :",
             "options": [
               "La charge à alimenter",
               "La résistance des lignes électriques",
               "Le générateur",
               "Un condensateur"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "C'est l'interprétation du §6.2 du résumé."
+            "correctAnswerIndex": 1,
+            "explanation": "Le conducteur de 470 Ω joue le rôle des résistances des lignes électriques entre la centrale et l'utilisateur."
           }
         },
         {
@@ -1026,7 +1026,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "Nulles sous 12 V"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la conclusion de l'expérience du §6.2."
+            "explanation": "À puissance égale, le courant est bien plus faible sous 220 V : les pertes R·I² dans la ligne sont donc plus faibles."
           }
         },
         {
@@ -1047,7 +1047,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "La puissance apparente augmente"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le mécanisme de l'effet Joule (P = R·I²) appliqué au transport, §6.2 et documentation."
+            "explanation": "P = R·I² : à puissance transportée égale, I = P/U diminue quand U augmente, et les pertes varient comme I²."
           }
         },
         {
@@ -1068,7 +1068,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "Des transformateurs, qui exigent le courant alternatif"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Ce sont les deux transformateurs du schéma du §6.1 (12 V/220 V et 220 V/12 V)."
+            "explanation": "On utilise un transformateur élévateur (12 V/220 V) au départ et un abaisseur (220 V/12 V) à l'arrivée."
           }
         },
         {
@@ -1118,15 +1118,15 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l15_puissance_p05_q1",
           "type": "mcq",
-          "prompt": "Dans l'expérience du §6, le conducteur ohmique de 470 Ω représente :",
+          "prompt": "Dans une expérience de transport d'énergie, un générateur alimente une charge à travers un conducteur ohmique de 470 Ω, placé entre deux transformateurs. Ce conducteur de 470 Ω représente :",
           "options": [
             "La charge à alimenter",
             "La résistance des lignes électriques",
             "Le générateur",
             "Un condensateur"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "C'est l'interprétation du §6.2 du résumé."
+          "correctAnswerIndex": 1,
+          "explanation": "Le conducteur de 470 Ω joue le rôle des résistances des lignes électriques entre la centrale et l'utilisateur."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p05_q2",
@@ -1139,7 +1139,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "Nulles sous 12 V"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la conclusion de l'expérience du §6.2."
+          "explanation": "À puissance égale, le courant est bien plus faible sous 220 V : les pertes R·I² dans la ligne sont donc plus faibles."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p05_q3",
@@ -1152,7 +1152,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "La puissance apparente augmente"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le mécanisme de l'effet Joule (P = R·I²) appliqué au transport, §6.2 et documentation."
+          "explanation": "P = R·I² : à puissance transportée égale, I = P/U diminue quand U augmente, et les pertes varient comme I²."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p05_q4",
@@ -1165,7 +1165,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "Des transformateurs, qui exigent le courant alternatif"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Ce sont les deux transformateurs du schéma du §6.1 (12 V/220 V et 220 V/12 V)."
+          "explanation": "On utilise un transformateur élévateur (12 V/220 V) au départ et un abaisseur (220 V/12 V) à l'arrivée."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p05_q5",
@@ -1200,7 +1200,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
       "order": 6,
       "title": "Puissance maximale à la résonance et bande passante",
       "summary": "À la résonance, P₀ = U²/R est maximale (φ = 0) ; les fréquences où P = P₀/2 redonnent exactement la bande passante Δf = R/(2πL).",
-      "conceptExplanation": "La situation d'évaluation écrit la puissance sous la forme P = R·U²/(R² + (Lω − 1/(Cω))²), pour un circuit de R = 500 Ω, L = 1 H et C = 4 µF sous U = 220 V.\nP est maximale quand le dénominateur est minimal, c'est-à-dire à la résonance : ω₀ = 500 rad/s, soit f₀ = 79,6 Hz, avec φ = 0 et P₀ = U²/R = 96,8 W.\nLes fréquences où la puissance tombe à la moitié de ce maximum vérifient R = ±(Lω − 1/(Cω)) : on trouve f₁ = 129 Hz et f₂ = 49,2 Hz.\nLeur écart, 79,8 Hz, coïncide avec la bande passante Δf = R/(2πL) = 79,6 Hz : conclusion de la situation, la bande passante d'un circuit RLC série est l'intervalle des fréquences où la puissance consommée est la moitié de la puissance maximale à la résonance.",
+      "conceptExplanation": "On écrit la puissance sous la forme P = R·U²/(R² + (Lω − 1/(Cω))²), par exemple pour un circuit de R = 500 Ω, L = 1 H et C = 4 µF sous U = 220 V.\nP est maximale quand le dénominateur est minimal, c'est-à-dire à la résonance : ω₀ = 500 rad/s, soit f₀ = 79,6 Hz, avec φ = 0 et P₀ = U²/R = 96,8 W.\nLes fréquences où la puissance tombe à la moitié de ce maximum vérifient R = ±(Lω − 1/(Cω)) : on trouve f₁ = 129 Hz et f₂ = 49,2 Hz.\nLeur écart, 79,8 Hz, coïncide avec la bande passante Δf = R/(2πL) = 79,6 Hz : la bande passante d'un circuit RLC série est l'intervalle des fréquences où la puissance consommée est au moins la moitié de la puissance maximale à la résonance.",
       "keyRule": "P maximale à la résonance : P₀ = U²/R ; la bande passante se lit aussi à mi-puissance.",
       "formulas": [
         {
@@ -1215,14 +1215,14 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La situation d'évaluation : P₀ et les fréquences à mi-puissance",
+        "title": "La puissance maximale et les fréquences à mi-puissance",
         "statement": "Un circuit (R = 500 Ω, L = 1 H, C = 4 µF) est alimenté sous U = 220 V à fréquence variable. Détermine la puissance maximale et les fréquences où elle est réduite de moitié.",
         "methodSteps": [
           "La puissance est maximale à la résonance : ω₀ = 1/√(LC) = 500 rad/s, soit f₀ = 79,6 Hz, et P₀ = U²/R = 96,8 W, avec φ = 0.",
           "La condition P = P₀/2 donne deux pulsations : 809 rad/s et 309 rad/s.",
           "Les fréquences correspondantes sont 129 Hz et 49,2 Hz, d'écart 79,8 Hz, égal à la bande passante."
         ],
-        "conclusion": "Ce sont les résultats des questions 2 et 3 de la situation d'évaluation."
+        "conclusion": "À la résonance, ω₀ = 1/√(LC) = 500 rad/s (f₀ ≈ 79,6 Hz) et P₀ = U²/R = 220²/500 = 96,8 W. La puissance vaut P₀/2 quand Lω − 1/(Cω) = ±R : f₁ ≈ 129 Hz et f₂ ≈ 49,2 Hz."
       },
       "structuredSteps": [
         {
@@ -1298,7 +1298,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p06_q4",
             "type": "mcq",
-            "prompt": "La conclusion de la situation d'évaluation est que la bande passante d'un circuit RLC série correspond aux fréquences où :",
+            "prompt": "Pour un circuit RLC série, les deux fréquences où la puissance tombe à la moitié de son maximum sont séparées de 79,8 Hz, et Δf = R/(2πL) = 79,6 Hz. La bande passante correspond donc aux fréquences où :",
             "options": [
               "La puissance est maximale",
               "Le courant est nul",
@@ -1306,7 +1306,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "La puissance consommée est la moitié de la puissance maximale à la résonance"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la conclusion écrite de la situation, Δf = f₁ − f₂ = 79,6 Hz."
+            "explanation": "f₁ − f₂ ≈ 79,8 Hz coïncide avec Δf = R/(2πL) ≈ 79,6 Hz : la bande passante est délimitée par les fréquences de mi-puissance."
           }
         },
         {
@@ -1333,14 +1333,14 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 4 : l'impédance et le courant du TP",
-          "stepTheme": "L'exercice 4 : l'impédance et le courant du TP",
-          "stepBadge": "L'exercice 4 : l'impédance et le courant du TP",
-          "paragraphText": "Dans l'exercice 4 (L = 20 mH, C = 5 µF, f = 400 Hz, R = 6 Ω, Um = 24√2 V), l'impédance vaut 8,48 Ω.\nL'amplitude du courant vaut donc Um/Z = 4 A, avec une tangente de phase de −1 pour φu/i.",
+          "stepTitle": "L'impédance et le courant d'un circuit RLC",
+          "stepTheme": "L'impédance et le courant d'un circuit RLC",
+          "stepBadge": "L'impédance et le courant d'un circuit RLC",
+          "paragraphText": "Exemple : un circuit RLC série a R = 6 Ω et un terme réactif Lω − 1/(Cω) = −6 Ω ; il est alimenté sous Um = 24√2 V.\nL'impédance vaut Z = √(6² + 6²) ≈ 8,48 Ω, l'amplitude du courant Um/Z = 4 A, et tan φu/i = −6/6 = −1.",
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p06_q6",
             "type": "mcq",
-            "prompt": "L'impédance et l'amplitude du courant dans l'exercice 4 (R = 6 Ω ; Um = 24√2 V) valent :",
+            "prompt": "Un circuit RLC série a pour résistance R = 6 Ω et pour terme réactif Lω − 1/(Cω) = −6 Ω ; il est alimenté par une tension d'amplitude Um = 24√2 V. L'impédance et l'amplitude du courant valent :",
             "options": [
               "Z = 6 Ω et Im = 4 A",
               "Z = 8,48 Ω et Im = 4 A",
@@ -1348,7 +1348,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "Z = 24 Ω et Im = 1 A"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Z = 8,48 Ω (question 2.1) et Im = Um/Z = 4 A (question 3) de l'exercice 4."
+            "explanation": "Z = √(R² + (Lω − 1/(Cω))²) = √(36 + 36) ≈ 8,48 Ω et Im = Um/Z = 24√2 / (6√2) = 4 A."
           }
         }
       ],
@@ -1395,7 +1395,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l15_puissance_p06_q4",
           "type": "mcq",
-          "prompt": "La conclusion de la situation d'évaluation est que la bande passante d'un circuit RLC série correspond aux fréquences où :",
+          "prompt": "Pour un circuit RLC série, les deux fréquences où la puissance tombe à la moitié de son maximum sont séparées de 79,8 Hz, et Δf = R/(2πL) = 79,6 Hz. La bande passante correspond donc aux fréquences où :",
           "options": [
             "La puissance est maximale",
             "Le courant est nul",
@@ -1403,7 +1403,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "La puissance consommée est la moitié de la puissance maximale à la résonance"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la conclusion écrite de la situation, Δf = f₁ − f₂ = 79,6 Hz."
+          "explanation": "f₁ − f₂ ≈ 79,8 Hz coïncide avec Δf = R/(2πL) ≈ 79,6 Hz : la bande passante est délimitée par les fréquences de mi-puissance."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p06_q5",
@@ -1421,7 +1421,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l15_puissance_p06_q6",
           "type": "mcq",
-          "prompt": "L'impédance et l'amplitude du courant dans l'exercice 4 (R = 6 Ω ; Um = 24√2 V) valent :",
+          "prompt": "Un circuit RLC série a pour résistance R = 6 Ω et pour terme réactif Lω − 1/(Cω) = −6 Ω ; il est alimenté par une tension d'amplitude Um = 24√2 V. L'impédance et l'amplitude du courant valent :",
           "options": [
             "Z = 6 Ω et Im = 4 A",
             "Z = 8,48 Ω et Im = 4 A",
@@ -1429,7 +1429,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "Z = 24 Ω et Im = 1 A"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Z = 8,48 Ω (question 2.1) et Im = Um/Z = 4 A (question 3) de l'exercice 4."
+          "explanation": "Z = √(R² + (Lω − 1/(Cω))²) = √(36 + 36) ≈ 8,48 Ω et Im = Um/Z = 24√2 / (6√2) = 4 A."
         }
       ]
     }

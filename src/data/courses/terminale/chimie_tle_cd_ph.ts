@@ -35,7 +35,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Vrai ou faux ? (activité d'application 1)",
+        "title": "Vrai ou faux sur l'eau et ses ions",
         "statement": "Juge les affirmations : (1) toute solution aqueuse contient des ions H₃O⁺ et OH⁻ ; (2) à toute température, [H₃O⁺]·[OH⁻] = 10⁻¹⁴ ; (3) le produit ionique de l'eau dépend de la température ; (4) l'équation d'auto-ionisation s'écrit avec une flèche simple.",
         "methodSteps": [
           "(1) Vrai : l'autoprotolyse fournit H₃O⁺ et OH⁻ à toute solution aqueuse.",
@@ -43,7 +43,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "(3) Vrai : Ke ne dépend que de la température.",
           "(4) Faux : l'autoprotolyse est un équilibre, symbolisé par la double flèche."
         ],
-        "conclusion": "On retrouve la résolution du résumé : V, F, V, F."
+        "conclusion": "(1) Vrai : l'autoprotolyse de l'eau fournit toujours H₃O⁺ et OH⁻. (2) Faux : Ke = 10⁻¹⁴ seulement à 25 °C. (3) Vrai : Ke dépend de la température. (4) Faux : c'est un équilibre, on écrit une double flèche ⇌."
       },
       "structuredSteps": [
         {
@@ -52,11 +52,11 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "stepTitle": "L'eau, un solvant dipolaire",
           "stepTheme": "L'eau, un solvant dipolaire",
           "stepBadge": "L'eau, un solvant dipolaire",
-          "paragraphText": "D'après la situation d'apprentissage, l'eau est un solvant dipolaire.\nLe résumé précise : l'eau est un solvant ionisant, dissociant, hydratant et dispersant.",
+          "paragraphText": "L'eau est un solvant dipolaire.\nC'est un solvant ionisant, dissociant, hydratant et dispersant.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p01_q1",
             "type": "mcq",
-            "prompt": "Le résumé qualifie l'eau de solvant :",
+            "prompt": "Grâce à sa molécule dipolaire, l'eau est un solvant :",
             "options": [
               "Ionisant, dissociant, hydratant et dispersant",
               "Uniquement polaire",
@@ -64,7 +64,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "Oxydant et réducteur"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Ce sont les quatre qualificatifs donnés par le résumé pour le pouvoir solvant de l'eau."
+            "explanation": "Grâce à sa molécule dipolaire, l'eau ionise, dissocie, hydrate et disperse les solutés ioniques."
           }
         },
         {
@@ -85,7 +85,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "D'électrons libres"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé attribue la conductibilité de l'eau aux ions H₃O⁺ et OH⁻ qu'elle contient."
+            "explanation": "L'eau pure contient des ions H₃O⁺ et OH⁻ (autoprotolyse) : ce sont eux qui la rendent faiblement conductrice."
           }
         },
         {
@@ -106,7 +106,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "H₂O ⇌ H₂ + O"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "L'équation-bilan du résumé fait intervenir deux molécules d'eau et la double flèche d'équilibre."
+            "explanation": "L'autoprotolyse fait réagir deux molécules d'eau, et c'est un équilibre : on écrit la double flèche ⇌."
           }
         },
         {
@@ -127,7 +127,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "[H₃O⁺] × [OH⁻]"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Ke est le produit des deux concentrations, comme l'indique le résumé."
+            "explanation": "Ke est le produit des deux concentrations : Ke = [H₃O⁺] × [OH⁻]."
           }
         },
         {
@@ -136,7 +136,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "stepTitle": "Ke = 10⁻¹⁴ seulement à 25 °C",
           "stepTheme": "Ke = 10⁻¹⁴ seulement à 25 °C",
           "stepBadge": "Ke = 10⁻¹⁴ seulement à 25 °C",
-          "paragraphText": "Piège de l'activité 1 : affirmer que [H₃O⁺]·[OH⁻] = 10⁻¹⁴ à toute température est faux.\nLe résumé donne Ke = 10⁻¹⁴ à 25 °C, mais Ke = 9,6 × 10⁻¹⁴ à 60 °C.",
+          "paragraphText": "Piège : affirmer que [H₃O⁺]·[OH⁻] = 10⁻¹⁴ à toute température est faux.\nKe = 10⁻¹⁴ à 25 °C, mais Ke = 9,6 × 10⁻¹⁴ à 60 °C.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p01_q5",
             "type": "mcq",
@@ -148,7 +148,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "1"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé donne cet exemple : Ke dépend de la température et vaut 9,6 × 10⁻¹⁴ à 60 °C."
+            "explanation": "Ke dépend de la température : il vaut 10⁻¹⁴ à 25 °C mais 9,6 × 10⁻¹⁴ à 60 °C."
           }
         },
         {
@@ -177,7 +177,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l06_ph_p01_q1",
           "type": "mcq",
-          "prompt": "Le résumé qualifie l'eau de solvant :",
+          "prompt": "Grâce à sa molécule dipolaire, l'eau est un solvant :",
           "options": [
             "Ionisant, dissociant, hydratant et dispersant",
             "Uniquement polaire",
@@ -185,7 +185,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "Oxydant et réducteur"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Ce sont les quatre qualificatifs donnés par le résumé pour le pouvoir solvant de l'eau."
+          "explanation": "Grâce à sa molécule dipolaire, l'eau ionise, dissocie, hydrate et disperse les solutés ioniques."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p01_q2",
@@ -198,7 +198,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "D'électrons libres"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé attribue la conductibilité de l'eau aux ions H₃O⁺ et OH⁻ qu'elle contient."
+          "explanation": "L'eau pure contient des ions H₃O⁺ et OH⁻ (autoprotolyse) : ce sont eux qui la rendent faiblement conductrice."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p01_q3",
@@ -211,7 +211,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "H₂O ⇌ H₂ + O"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "L'équation-bilan du résumé fait intervenir deux molécules d'eau et la double flèche d'équilibre."
+          "explanation": "L'autoprotolyse fait réagir deux molécules d'eau, et c'est un équilibre : on écrit la double flèche ⇌."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p01_q4",
@@ -224,7 +224,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "[H₃O⁺] × [OH⁻]"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Ke est le produit des deux concentrations, comme l'indique le résumé."
+          "explanation": "Ke est le produit des deux concentrations : Ke = [H₃O⁺] × [OH⁻]."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p01_q5",
@@ -237,7 +237,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "1"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé donne cet exemple : Ke dépend de la température et vaut 9,6 × 10⁻¹⁴ à 60 °C."
+          "explanation": "Ke dépend de la température : il vaut 10⁻¹⁴ à 25 °C mais 9,6 × 10⁻¹⁴ à 60 °C."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p01_q6",
@@ -279,13 +279,13 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Les bonnes relations (activité d'application 2)",
+        "title": "Les bonnes relations de concentration",
         "statement": "Une espèce X, de quantité de matière nX, est dissoute dans un volume V. Quelle est l'expression de [X], et comment relie-t-on sa concentration massique CX à [X] et à sa masse molaire M ?",
         "methodSteps": [
           "Par définition, la concentration d'une espèce est la quantité de matière par litre : [X] = nX/V (réponse c du résumé).",
           "La masse dissoute vaut m = nX × M, donc CX = m/V = [X] × M (réponse b du résumé)."
         ],
-        "conclusion": "[X] = nX/V et CX = [X]·M : ce sont les réponses recopiées dans la solution de l'activité 2."
+        "conclusion": "[X] = nX/V (concentration molaire, en mol/L) et CX = [X]·M (concentration massique, en g/L)."
       },
       "structuredSteps": [
         {
@@ -306,7 +306,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "L'évaporation"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé ordonne les étapes : dissociation, puis solvatation, puis dispersion."
+            "explanation": "La dissolution se fait en trois étapes : dissociation du cristal, puis solvatation (hydratation), puis dispersion des ions."
           }
         },
         {
@@ -327,7 +327,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "L'échauffement de la solution"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du résumé : les ions s'entourent de molécules d'eau par attraction électrostatique."
+            "explanation": "Hydrater un ion, c'est l'entourer de molécules d'eau, attirées par sa charge."
           }
         },
         {
@@ -390,7 +390,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "[Cl⁻] = 0"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'équation de dissociation CaCl₂ → Ca²⁺ + 2 Cl⁻ montre deux ions chlorure par unité dissoute (situation d'évaluation du résumé)."
+            "explanation": "L'équation de dissociation CaCl₂ → Ca²⁺ + 2 Cl⁻ montre deux ions chlorure par unité dissoute : [Cl⁻] = 2C."
           }
         },
         {
@@ -427,7 +427,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "L'évaporation"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé ordonne les étapes : dissociation, puis solvatation, puis dispersion."
+          "explanation": "La dissolution se fait en trois étapes : dissociation du cristal, puis solvatation (hydratation), puis dispersion des ions."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p02_q2",
@@ -440,7 +440,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "L'échauffement de la solution"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du résumé : les ions s'entourent de molécules d'eau par attraction électrostatique."
+          "explanation": "Hydrater un ion, c'est l'entourer de molécules d'eau, attirées par sa charge."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p02_q3",
@@ -479,7 +479,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "[Cl⁻] = 0"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'équation de dissociation CaCl₂ → Ca²⁺ + 2 Cl⁻ montre deux ions chlorure par unité dissoute (situation d'évaluation du résumé)."
+          "explanation": "L'équation de dissociation CaCl₂ → Ca²⁺ + 2 Cl⁻ montre deux ions chlorure par unité dissoute : [Cl⁻] = 2C."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p02_q6",
@@ -501,7 +501,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
       "order": 3,
       "title": "L'électroneutralité d'une solution aqueuse",
       "summary": "Dans toute solution, la quantité de charges positives égale la quantité de charges négatives.",
-      "conceptExplanation": "Dans une solution aqueuse, la quantité de charges positives est toujours égale à la quantité de charges négatives : les solutions aqueuses sont électriquement neutres.\nPour vérifier l'électroneutralité, on somme les concentrations des cations en les pondérant par leur charge, et on compare à la somme équivalente pour les anions.\nExemple de la situation d'évaluation : dans le mélange des solutions de CaCl₂ et de KCl, on vérifie que 2[Ca²⁺] + [K⁺] = [Cl⁻].",
+      "conceptExplanation": "Dans une solution aqueuse, la quantité de charges positives est toujours égale à la quantité de charges négatives : les solutions aqueuses sont électriquement neutres.\nPour vérifier l'électroneutralité, on somme les concentrations des cations en les pondérant par leur charge, et on compare à la somme équivalente pour les anions.\nExemple : dans un mélange de solutions de CaCl₂ et de KCl, on vérifie que 2[Ca²⁺] + [K⁺] = [Cl⁻].",
       "keyRule": "Électroneutralité : somme des charges + = somme des charges −, chaque concentration étant multipliée par la valeur de la charge de l'ion.",
       "formulas": [
         {
@@ -511,14 +511,14 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Vérifier la neutralité du mélange (situation d'évaluation)",
-        "statement": "Dans le mélange des deux solutions, on a [Ca²⁺] = 0,083 mol/L, [K⁺] = 0,366 mol/L et [Cl⁻] = 0,53 mol/L. Vérifie l'électroneutralité.",
+        "title": "Vérifier la neutralité d'un mélange",
+        "statement": "Dans un mélange de solutions de CaCl₂ et de KCl, on a [Ca²⁺] = 0,083 mol/L, [K⁺] = 0,366 mol/L et [Cl⁻] = 0,53 mol/L. Vérifie l'électroneutralité.",
         "methodSteps": [
           "Charges positives : 2 × 0,083 + 0,366 = 0,532 mol/L de charges.",
           "Charges négatives : [Cl⁻] = 0,53 mol/L.",
           "Les deux sommes sont égales (à l'arrondi près)."
         ],
-        "conclusion": "La neutralité électrique du mélange est vérifiée, comme dans la résolution du résumé."
+        "conclusion": "2[Ca²⁺] + [K⁺] = 2 × 0,083 + 0,366 ≈ 0,53 mol/L = [Cl⁻] : la neutralité électrique du mélange est vérifiée (H₃O⁺ et OH⁻ sont négligeables)."
       },
       "structuredSteps": [
         {
@@ -539,7 +539,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "La solution a un pH de 7"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la définition du résumé : égalité des quantités de charges, pas des concentrations."
+            "explanation": "L'électroneutralité porte sur les quantités de charges, pas sur les concentrations des ions."
           }
         },
         {
@@ -560,7 +560,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "Sa masse molaire"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Chaque ion Ca²⁺ apporte deux charges positives : sa concentration compte double, comme dans la résolution du résumé (2[Ca²⁺] + [K⁺] = [Cl⁻])."
+            "explanation": "Chaque ion Ca²⁺ apporte deux charges positives : sa concentration compte double, par exemple 2[Ca²⁺] + [K⁺] = [Cl⁻]."
           }
         },
         {
@@ -569,7 +569,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "stepTitle": "Ne pas oublier les ions de l'eau",
           "stepTheme": "Ne pas oublier les ions de l'eau",
           "stepBadge": "Ne pas oublier les ions de l'eau",
-          "paragraphText": "Piège : dans le bilan des espèces d'une solution, ne pas oublier H₃O⁺ et OH⁻, toujours présents.\nLa résolution de la situation d'évaluation liste, parmi les ions présents : K⁺, Cl⁻, OH⁻ et H₃O⁺.",
+          "paragraphText": "Piège : dans le bilan des espèces d'une solution, ne pas oublier H₃O⁺ et OH⁻, toujours présents.\nDans un mélange de CaCl₂ et de KCl, les ions présents sont Ca²⁺, K⁺, Cl⁻, mais aussi OH⁻ et H₃O⁺.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p03_q3",
             "type": "mcq",
@@ -587,14 +587,14 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "Le mélange KCl + NaOH (exercice 6)",
-          "stepTheme": "Le mélange KCl + NaOH (exercice 6)",
-          "stepBadge": "Le mélange KCl + NaOH (exercice 6)",
-          "paragraphText": "Dans l'exercice 6, on mélange une solution de KCl et une solution de NaOH.\nLa solution montre que [K⁺] + [Na⁺] = 0,2 mol/L et [Cl⁻] + [OH⁻] = 0,2 mol/L : la neutralité est vérifiée.",
+          "stepTitle": "Le mélange KCl + NaOH",
+          "stepTheme": "Le mélange KCl + NaOH",
+          "stepBadge": "Le mélange KCl + NaOH",
+          "paragraphText": "Exemple : on mélange une solution de KCl et une solution de NaOH.\nOn trouve [K⁺] + [Na⁺] = 0,2 mol/L et [Cl⁻] + [OH⁻] = 0,2 mol/L : la neutralité est vérifiée.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p03_q4",
             "type": "mcq",
-            "prompt": "Dans le mélange de l'exercice 6, la relation d'électroneutralité s'écrit :",
+            "prompt": "On mélange une solution de chlorure de potassium KCl et une solution d'hydroxyde de sodium NaOH (on néglige les ions H₃O⁺). La relation d'électroneutralité du mélange s'écrit :",
             "options": [
               "[K⁺] + [Na⁺] = [Cl⁻] + [OH⁻]",
               "[K⁺] = [Na⁺]",
@@ -602,16 +602,16 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "[K⁺] + [Cl⁻] = [Na⁺] + [OH⁻]"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "On compare la somme des cations à la somme des anions : c'est la vérification demandée dans l'exercice 6."
+            "explanation": "On compare la somme des charges des cations (K⁺, Na⁺) à celle des anions (Cl⁻, OH⁻) : [K⁺] + [Na⁺] = [Cl⁻] + [OH⁻]."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "propriete",
-          "stepTitle": "Un mélange de solutions ioniques reste neutre (exercice 3)",
-          "stepTheme": "Un mélange de solutions ioniques reste neutre (exercice 3)",
-          "stepBadge": "Un mélange de solutions ioniques reste neutre (exercice 3)",
-          "paragraphText": "L'exercice 3 prépare un mélange homogène d'hydroxyde de sodium et d'eau : le mélange est basique.\nMais basique ne veut pas dire chargé : la réponse du résumé précise que le mélange obtenu est électriquement neutre.",
+          "stepTitle": "Un mélange de solutions ioniques reste neutre",
+          "stepTheme": "Un mélange de solutions ioniques reste neutre",
+          "stepBadge": "Un mélange de solutions ioniques reste neutre",
+          "paragraphText": "Exemple : on prépare un mélange homogène d'hydroxyde de sodium et d'eau : le mélange est basique.\nMais basique ne veut pas dire chargé : le mélange obtenu est électriquement neutre.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p03_q5",
             "type": "mcq",
@@ -623,16 +623,16 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "Sans aucun ion"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Réponse c de l'exercice 3 : les ions Na⁺ compensent exactement les ions OH⁻ ; toute solution est électriquement neutre."
+            "explanation": "Les ions Na⁺ compensent exactement les ions OH⁻ : toute solution est électriquement neutre."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "methode",
-          "stepTitle": "L'opération de dissolution (exercice 3)",
-          "stepTheme": "L'opération de dissolution (exercice 3)",
-          "stepBadge": "L'opération de dissolution (exercice 3)",
-          "paragraphText": "Dans le même exercice 3, mélanger des cristaux (ou une solution) d'hydroxyde de sodium à l'eau en grande quantité est une dissolution.\nL'eau joue alors le rôle de solvant, et l'hydroxyde de sodium celui de soluté.",
+          "stepTitle": "L'opération de dissolution",
+          "stepTheme": "L'opération de dissolution",
+          "stepBadge": "L'opération de dissolution",
+          "paragraphText": "Mélanger des cristaux (ou une solution) d'hydroxyde de sodium à l'eau en grande quantité est une dissolution.\nL'eau joue alors le rôle de solvant, et l'hydroxyde de sodium celui de soluté.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p03_q6",
             "type": "mcq",
@@ -644,7 +644,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "Le précipité"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Réponse b de l'exercice 3 : l'eau, en grande quantité, est le solvant de la dissolution."
+            "explanation": "L'espèce en grande quantité, ici l'eau, est le solvant ; l'hydroxyde de sodium dissous est le soluté."
           }
         }
       ],
@@ -660,7 +660,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "La solution a un pH de 7"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la définition du résumé : égalité des quantités de charges, pas des concentrations."
+          "explanation": "L'électroneutralité porte sur les quantités de charges, pas sur les concentrations des ions."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p03_q2",
@@ -673,7 +673,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "Sa masse molaire"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Chaque ion Ca²⁺ apporte deux charges positives : sa concentration compte double, comme dans la résolution du résumé (2[Ca²⁺] + [K⁺] = [Cl⁻])."
+          "explanation": "Chaque ion Ca²⁺ apporte deux charges positives : sa concentration compte double, par exemple 2[Ca²⁺] + [K⁺] = [Cl⁻]."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p03_q3",
@@ -691,7 +691,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l06_ph_p03_q4",
           "type": "mcq",
-          "prompt": "Dans le mélange de l'exercice 6, la relation d'électroneutralité s'écrit :",
+          "prompt": "On mélange une solution de chlorure de potassium KCl et une solution d'hydroxyde de sodium NaOH (on néglige les ions H₃O⁺). La relation d'électroneutralité du mélange s'écrit :",
           "options": [
             "[K⁺] + [Na⁺] = [Cl⁻] + [OH⁻]",
             "[K⁺] = [Na⁺]",
@@ -699,7 +699,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "[K⁺] + [Cl⁻] = [Na⁺] + [OH⁻]"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "On compare la somme des cations à la somme des anions : c'est la vérification demandée dans l'exercice 6."
+          "explanation": "On compare la somme des charges des cations (K⁺, Na⁺) à celle des anions (Cl⁻, OH⁻) : [K⁺] + [Na⁺] = [Cl⁻] + [OH⁻]."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p03_q5",
@@ -712,7 +712,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "Sans aucun ion"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Réponse c de l'exercice 3 : les ions Na⁺ compensent exactement les ions OH⁻ ; toute solution est électriquement neutre."
+          "explanation": "Les ions Na⁺ compensent exactement les ions OH⁻ : toute solution est électriquement neutre."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p03_q6",
@@ -725,7 +725,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "Le précipité"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Réponse b de l'exercice 3 : l'eau, en grande quantité, est le solvant de la dissolution."
+          "explanation": "L'espèce en grande quantité, ici l'eau, est le solvant ; l'hydroxyde de sodium dissous est le soluté."
         }
       ]
     },
@@ -754,13 +754,13 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Les calculs de l'exercice 2",
+        "title": "Calculer un pH et une concentration",
         "statement": "Détermine le pH d'une solution où $[H_3O^+] = 3 \\times 10^{-3}$ mol/L, puis la concentration [H₃O⁺] d'une solution de pH = 2,4.",
         "methodSteps": [
           "pH = −log(3 × 10⁻³) = 2,52.",
           "Pour la seconde solution : [H₃O⁺] = 10^(−2,4) ≈ 4 × 10⁻³ mol/L."
         ],
-        "conclusion": "Ce sont les résultats de la solution de l'exercice 2 du résumé."
+        "conclusion": "pH = −log(3 × 10⁻³) ≈ 2,52 ; pour pH = 2,4, [H₃O⁺] = 10⁻²·⁴ ≈ 4,0 × 10⁻³ mol/L."
       },
       "structuredSteps": [
         {
@@ -781,7 +781,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "$\\mathrm{pH} = [H_3O^+] \\times [OH^-]$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'expression donnée dans le résumé."
+            "explanation": "Par définition, pH = −log[H₃O⁺], avec [H₃O⁺] en mol/L."
           }
         },
         {
@@ -790,7 +790,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "stepTitle": "Retrouver [H₃O⁺] à partir du pH",
           "stepTheme": "Retrouver [H₃O⁺] à partir du pH",
           "stepBadge": "Retrouver [H₃O⁺] à partir du pH",
-          "paragraphText": "La relation inverse est $[H_3O^+] = 10^{-pH}$.\nExemple de l'exercice 2 : pour pH = 12, [H₃O⁺] = 10⁻¹² mol/L.",
+          "paragraphText": "La relation inverse est $[H_3O^+] = 10^{-pH}$.\nExemple : pour pH = 12, [H₃O⁺] = 10⁻¹² mol/L.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p04_q2",
             "type": "mcq",
@@ -802,7 +802,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "$10^{12}$ mol/L"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "On applique la relation inverse [H₃O⁺] = 10^(−pH), comme dans l'exercice 2."
+            "explanation": "On applique la relation inverse [H₃O⁺] = 10^(−pH) = 10⁻¹² mol/L."
           }
         },
         {
@@ -811,7 +811,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "stepTitle": "L'échelle de pH à 25 °C",
           "stepTheme": "L'échelle de pH à 25 °C",
           "stepBadge": "L'échelle de pH à 25 °C",
-          "paragraphText": "Le résumé précise que le pH varie de 0 à 14 à 25 °C.\nCette échelle est liée à la valeur du produit ionique Ke = 10⁻¹⁴ à cette température.",
+          "paragraphText": "À 25 °C, le pH varie de 0 à 14.\nCette échelle est liée à la valeur du produit ionique Ke = 10⁻¹⁴ à cette température.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p04_q3",
             "type": "mcq",
@@ -823,7 +823,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "De 0 à 7 seulement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est l'intervalle donné par le résumé à 25 °C."
+            "explanation": "À 25 °C, l'échelle de pH va de 0 à 14 (car Ke = 10⁻¹⁴)."
           }
         },
         {
@@ -844,7 +844,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "Un pH-mètre"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé cite le papier pH et le pH-mètre ; le pH-mètre est l'instrument de mesure précis."
+            "explanation": "Le papier pH donne une valeur approchée ; le pH-mètre est l'instrument de mesure précis."
           }
         },
         {
@@ -853,7 +853,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "stepTitle": "Passer par Ke quand on connaît [OH⁻]",
           "stepTheme": "Passer par Ke quand on connaît [OH⁻]",
           "stepBadge": "Passer par Ke quand on connaît [OH⁻]",
-          "paragraphText": "Piège : appliquer pH = −log[OH⁻]. C'est faux : le pH fait intervenir [H₃O⁺].\nDans l'exercice 2, pour [OH⁻] = 10⁻⁵ mol/L, on calcule d'abord [H₃O⁺] = Ke/[OH⁻] = 10⁻⁹ mol/L, puis pH = 9.",
+          "paragraphText": "Piège : appliquer pH = −log[OH⁻]. C'est faux : le pH fait intervenir [H₃O⁺].\nPour [OH⁻] = 10⁻⁵ mol/L à 25 °C, on calcule d'abord [H₃O⁺] = Ke/[OH⁻] = 10⁻⁹ mol/L, puis pH = 9.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p04_q5",
             "type": "mcq",
@@ -865,7 +865,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "12"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "On passe par Ke : [H₃O⁺] = Ke/[OH⁻] = 10⁻⁹ mol/L, donc pH = 9 (exercice 2)."
+            "explanation": "On passe par Ke : [H₃O⁺] = Ke/[OH⁻] = 10⁻¹⁴/10⁻⁵ = 10⁻⁹ mol/L, donc pH = 9."
           }
         },
         {
@@ -874,7 +874,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "stepTitle": "Un pH calculé : 2,52",
           "stepTheme": "Un pH calculé : 2,52",
           "stepBadge": "Un pH calculé : 2,52",
-          "paragraphText": "Pour une solution contenant $[H_3O^+] = 3 \\times 10^{-3}$ mol/L, l'exercice 2 donne pH = −log(3 × 10⁻³) = 2,52.\nOn retiendra qu'un pH n'est pas forcément un nombre entier.",
+          "paragraphText": "Pour une solution contenant $[H_3O^+] = 3 \\times 10^{-3}$ mol/L, on calcule pH = −log(3 × 10⁻³) = 2,52.\nOn retiendra qu'un pH n'est pas forcément un nombre entier.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p04_q6",
             "type": "mcq",
@@ -886,7 +886,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "0,52"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "pH = −log(3 × 10⁻³) ≈ 2,52 : c'est le calcul de l'exercice 2."
+            "explanation": "pH = −log(3 × 10⁻³) ≈ 2,52."
           }
         }
       ],
@@ -902,7 +902,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "$\\mathrm{pH} = [H_3O^+] \\times [OH^-]$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'expression donnée dans le résumé."
+          "explanation": "Par définition, pH = −log[H₃O⁺], avec [H₃O⁺] en mol/L."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p04_q2",
@@ -915,7 +915,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "$10^{12}$ mol/L"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "On applique la relation inverse [H₃O⁺] = 10^(−pH), comme dans l'exercice 2."
+          "explanation": "On applique la relation inverse [H₃O⁺] = 10^(−pH) = 10⁻¹² mol/L."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p04_q3",
@@ -928,7 +928,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "De 0 à 7 seulement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est l'intervalle donné par le résumé à 25 °C."
+          "explanation": "À 25 °C, l'échelle de pH va de 0 à 14 (car Ke = 10⁻¹⁴)."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p04_q4",
@@ -941,7 +941,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "Un pH-mètre"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé cite le papier pH et le pH-mètre ; le pH-mètre est l'instrument de mesure précis."
+          "explanation": "Le papier pH donne une valeur approchée ; le pH-mètre est l'instrument de mesure précis."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p04_q5",
@@ -954,7 +954,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "12"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "On passe par Ke : [H₃O⁺] = Ke/[OH⁻] = 10⁻⁹ mol/L, donc pH = 9 (exercice 2)."
+          "explanation": "On passe par Ke : [H₃O⁺] = Ke/[OH⁻] = 10⁻¹⁴/10⁻⁵ = 10⁻⁹ mol/L, donc pH = 9."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p04_q6",
@@ -967,7 +967,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "0,52"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "pH = −log(3 × 10⁻³) ≈ 2,52 : c'est le calcul de l'exercice 2."
+          "explanation": "pH = −log(3 × 10⁻³) ≈ 2,52."
         }
       ]
     },
@@ -980,14 +980,14 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
       "keyRule": "À 25 °C : pH < 7 acide, pH = 7 neutre, pH > 7 basique — équivalent à comparer [H₃O⁺] et [OH⁻].",
       "formulas": [],
       "workedExample": {
-        "title": "Une solution de pH = 2,3 (activité d'application)",
+        "title": "Une solution de pH = 2,3",
         "statement": "On mesure à 25 °C le pH d'une solution aqueuse : pH = 2,3. Classe la solution et détermine [H₃O⁺] et [OH⁻].",
         "methodSteps": [
           "pH = 2,3 < 7 : la solution est acide.",
           "[H₃O⁺] = 10^(−2,3) ≈ 5 × 10⁻³ mol/L.",
           "[OH⁻] = Ke/[H₃O⁺] ≈ 2 × 10⁻¹² mol/L, très inférieure à [H₃O⁺], ce qui confirme le caractère acide."
         ],
-        "conclusion": "Ce sont les valeurs calculées dans la solution de l'activité du résumé."
+        "conclusion": "pH < 7 : la solution est acide. [H₃O⁺] = 10⁻²·³ ≈ 5,0 × 10⁻³ mol/L et [OH⁻] = Ke/[H₃O⁺] ≈ 2 × 10⁻¹² mol/L."
       },
       "structuredSteps": [
         {
@@ -1029,7 +1029,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "Son pH vaut 0"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le schéma de classification du résumé place la neutralité à pH = 7, là où les deux concentrations sont égales."
+            "explanation": "À 25 °C, la neutralité correspond à pH = 7, où [H₃O⁺] = [OH⁻] = 10⁻⁷ mol/L."
           }
         },
         {
@@ -1050,7 +1050,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "[OH⁻] = 0"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le schéma du résumé indique [H₃O⁺] < [OH⁻] dans la zone des solutions basiques."
+            "explanation": "Une solution basique (pH > 7 à 25 °C) contient moins d'ions H₃O⁺ que d'ions OH⁻."
           }
         },
         {
@@ -1071,16 +1071,16 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "2 × 10⁻¹² mol/L"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le produit ionique impose [OH⁻] = Ke/[H₃O⁺] ≈ 2 × 10⁻¹² mol/L : faible, mais non nulle (activité du résumé)."
+            "explanation": "Le produit ionique impose [OH⁻] = Ke/[H₃O⁺] = 10⁻¹⁴/(5 × 10⁻³) ≈ 2 × 10⁻¹² mol/L : faible, mais non nulle."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Le jus de citron (exercice 4)",
-          "stepTheme": "Le jus de citron (exercice 4)",
-          "stepBadge": "Le jus de citron (exercice 4)",
-          "paragraphText": "L'exercice 4 étudie un jus de citron de pH = 2,3 à 25 °C : c'est une solution acide.\nOn y calcule [H₃O⁺] = 5,01 × 10⁻³ mol/L et, dans un verre de 100 mL, une quantité d'ions hydronium de 5,01 × 10⁻⁴ mol.",
+          "stepTitle": "Le jus de citron",
+          "stepTheme": "Le jus de citron",
+          "stepBadge": "Le jus de citron",
+          "paragraphText": "Exemple : un jus de citron a un pH de 2,3 à 25 °C : c'est une solution acide.\nOn calcule [H₃O⁺] = 5,01 × 10⁻³ mol/L et, dans un verre de 100 mL, une quantité d'ions hydronium de 5,01 × 10⁻⁴ mol.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p05_q5",
             "type": "mcq",
@@ -1092,7 +1092,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "2,3 mol"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "n = [H₃O⁺] × V = 5,01 × 10⁻³ × 0,100 ≈ 5,01 × 10⁻⁴ mol : c'est le calcul de l'exercice 4."
+            "explanation": "n = [H₃O⁺] × V = 5,01 × 10⁻³ × 0,100 ≈ 5,01 × 10⁻⁴ mol."
           }
         },
         {
@@ -1101,11 +1101,11 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "stepTitle": "L'importance du pH au quotidien",
           "stepTheme": "L'importance du pH au quotidien",
           "stepBadge": "L'importance du pH au quotidien",
-          "paragraphText": "D'après la documentation du résumé, le pH intervient en chimie, en biologie, en agriculture, en aquaculture et en médecine.\nEn agriculture, on distingue les plantes acidophiles (sols acides), alcalinophiles (sols basiques) et neutrophiles (sols neutres).",
+          "paragraphText": "Le pH intervient en chimie, en biologie, en agriculture, en aquaculture et en médecine.\nEn agriculture, on distingue les plantes acidophiles (sols acides), alcalinophiles (sols basiques) et neutrophiles (sols neutres).",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p05_q6",
             "type": "mcq",
-            "prompt": "D'après la documentation, une plante qui se développe mieux sur un sol basique est dite :",
+            "prompt": "En agriculture, on classe les plantes selon le pH du sol qui leur convient. Une plante qui se développe mieux sur un sol basique est dite :",
             "options": [
               "Acidophile",
               "Alcalinophile",
@@ -1142,7 +1142,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "Son pH vaut 0"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le schéma de classification du résumé place la neutralité à pH = 7, là où les deux concentrations sont égales."
+          "explanation": "À 25 °C, la neutralité correspond à pH = 7, où [H₃O⁺] = [OH⁻] = 10⁻⁷ mol/L."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p05_q3",
@@ -1155,7 +1155,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "[OH⁻] = 0"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le schéma du résumé indique [H₃O⁺] < [OH⁻] dans la zone des solutions basiques."
+          "explanation": "Une solution basique (pH > 7 à 25 °C) contient moins d'ions H₃O⁺ que d'ions OH⁻."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p05_q4",
@@ -1168,7 +1168,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "2 × 10⁻¹² mol/L"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le produit ionique impose [OH⁻] = Ke/[H₃O⁺] ≈ 2 × 10⁻¹² mol/L : faible, mais non nulle (activité du résumé)."
+          "explanation": "Le produit ionique impose [OH⁻] = Ke/[H₃O⁺] = 10⁻¹⁴/(5 × 10⁻³) ≈ 2 × 10⁻¹² mol/L : faible, mais non nulle."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p05_q5",
@@ -1181,12 +1181,12 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "2,3 mol"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "n = [H₃O⁺] × V = 5,01 × 10⁻³ × 0,100 ≈ 5,01 × 10⁻⁴ mol : c'est le calcul de l'exercice 4."
+          "explanation": "n = [H₃O⁺] × V = 5,01 × 10⁻³ × 0,100 ≈ 5,01 × 10⁻⁴ mol."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p05_q6",
           "type": "mcq",
-          "prompt": "D'après la documentation, une plante qui se développe mieux sur un sol basique est dite :",
+          "prompt": "En agriculture, on classe les plantes selon le pH du sol qui leur convient. Une plante qui se développe mieux sur un sol basique est dite :",
           "options": [
             "Acidophile",
             "Alcalinophile",
@@ -1203,7 +1203,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
       "order": 6,
       "title": "Concentrations des ions d'une solution de sel",
       "summary": "De l'équation de dissociation aux concentrations des ions : les exemples NaCl et FeCl₂.",
-      "conceptExplanation": "Pour obtenir les concentrations des ions d'une solution, on écrit d'abord l'équation de dissociation du soluté dans l'eau.\nLes coefficients de l'équation donnent les proportions : pour NaCl → Na⁺ + Cl⁻, on a [Na⁺] = [Cl⁻] = C ; pour FeCl₂ → Fe²⁺ + 2 Cl⁻, on a [Fe²⁺] = C et [Cl⁻] = 2C.\nExemple de l'exercice 1 : 10 g de NaCl dans 100 mL d'eau donnent C = 1,71 mol/L et une concentration massique de 100 g/L.",
+      "conceptExplanation": "Pour obtenir les concentrations des ions d'une solution, on écrit d'abord l'équation de dissociation du soluté dans l'eau.\nLes coefficients de l'équation donnent les proportions : pour NaCl → Na⁺ + Cl⁻, on a [Na⁺] = [Cl⁻] = C ; pour FeCl₂ → Fe²⁺ + 2 Cl⁻, on a [Fe²⁺] = C et [Cl⁻] = 2C.\nExemple : 10 g de NaCl dans 100 mL d'eau donnent C = 1,71 mol/L et une concentration massique de 100 g/L.",
       "keyRule": "L'équation de dissociation fixe les rapports entre les concentrations des ions et celle de la solution.",
       "formulas": [
         {
@@ -1218,7 +1218,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La solution de chlorure de sodium (exercice 1)",
+        "title": "La solution de chlorure de sodium",
         "statement": "On dissout 10 g de chlorure de sodium dans 100 mL d'eau. Détermine la concentration molaire de la solution, sa concentration massique et les concentrations des ions.",
         "methodSteps": [
           "M(NaCl) = 23 + 35,5 = 58,5 g/mol, donc n ≈ 0,171 mol pour les 10 g dissous.",
@@ -1226,7 +1226,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "Cm = m/V = 100 g/L.",
           "L'équation NaCl → Na⁺ + Cl⁻ donne [Na⁺] = [Cl⁻] = C = 1,71 mol/L."
         ],
-        "conclusion": "Ce sont exactement les résultats de la solution de l'exercice 1 du résumé."
+        "conclusion": "M(NaCl) = 58,5 g/mol, donc n = 10/58,5 ≈ 0,171 mol et C = n/V = 0,171/0,100 ≈ 1,71 mol/L ; concentration massique Cm = 10/0,100 = 100 g/L ; NaCl → Na⁺ + Cl⁻ donne [Na⁺] = [Cl⁻] = 1,71 mol/L."
       },
       "structuredSteps": [
         {
@@ -1235,7 +1235,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "stepTitle": "Écrire l'équation de dissociation",
           "stepTheme": "Écrire l'équation de dissociation",
           "stepBadge": "Écrire l'équation de dissociation",
-          "paragraphText": "Méthode : écrire l'équation de dissociation du composé ionique dans l'eau, en équilibrant les charges.\nPour CaCl₂ : CaCl₂ → Ca²⁺ + 2 Cl⁻ ; pour KCl : KCl → K⁺ + Cl⁻ (situation d'évaluation).",
+          "paragraphText": "Méthode : écrire l'équation de dissociation du composé ionique dans l'eau, en équilibrant les charges.\nPour CaCl₂ : CaCl₂ → Ca²⁺ + 2 Cl⁻ ; pour KCl : KCl → K⁺ + Cl⁻.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p06_q1",
             "type": "mcq",
@@ -1247,7 +1247,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "CaCl₂ → Ca + Cl₂"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Un ion calcium Ca²⁺ et deux ions chlorure Cl⁻ : les charges sont équilibrées, comme dans la résolution du résumé."
+            "explanation": "Un ion calcium Ca²⁺ et deux ions chlorure Cl⁻ : les charges sont équilibrées (2+ et 2 × 1−)."
           }
         },
         {
@@ -1256,7 +1256,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "stepTitle": "Calculer la quantité de matière dissoute",
           "stepTheme": "Calculer la quantité de matière dissoute",
           "stepBadge": "Calculer la quantité de matière dissoute",
-          "paragraphText": "On calcule d'abord la masse molaire du soluté, puis la quantité de matière $n = \\frac{m}{M}$.\nDans la situation d'évaluation : M(CaCl₂) = 111 g/mol et n = 0,091 mol pour 10 g dissous.",
+          "paragraphText": "On calcule d'abord la masse molaire du soluté, puis la quantité de matière $n = \\frac{m}{M}$.\nExemple : M(CaCl₂) = 111 g/mol et n = 10/111 ≈ 0,091 mol pour 10 g dissous.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p06_q2",
             "type": "mcq",
@@ -1268,7 +1268,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "95 g/mol"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "M(CaCl₂) = 40 + 2 × 35,5 = 111 g/mol, valeur utilisée dans la résolution du résumé."
+            "explanation": "M(CaCl₂) = 40 + 2 × 35,5 = 111 g/mol."
           }
         },
         {
@@ -1277,7 +1277,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "stepTitle": "Le volume du mélange s'additionne",
           "stepTheme": "Le volume du mélange s'additionne",
           "stepBadge": "Le volume du mélange s'additionne",
-          "paragraphText": "Piège : après mélange de 400 mL et 700 mL de solutions, les concentrations se calculent avec le volume total, 1,1 L.\nLa résolution du résumé obtient ainsi [Ca²⁺] = 0,083 mol/L dans le mélange.",
+          "paragraphText": "Piège : après mélange de 400 mL et 700 mL de solutions, les concentrations se calculent avec le volume total, 1,1 L.\nPar exemple, 0,091 mol d'ions Ca²⁺ dans le mélange donnent [Ca²⁺] = 0,091/1,1 ≈ 0,083 mol/L.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p06_q3",
             "type": "mcq",
@@ -1289,7 +1289,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "300 mL"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Les volumes s'additionnent : 400 + 700 = 1100 mL, soit 1,1 L, volume utilisé dans les calculs du résumé."
+            "explanation": "Les volumes s'additionnent : 400 + 700 = 1 100 mL, soit 1,1 L."
           }
         },
         {
@@ -1298,11 +1298,11 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "stepTitle": "Les ions chlorure s'ajoutent dans un mélange",
           "stepTheme": "Les ions chlorure s'ajoutent dans un mélange",
           "stepBadge": "Les ions chlorure s'ajoutent dans un mélange",
-          "paragraphText": "Dans le mélange de la situation d'évaluation, les ions Cl⁻ proviennent des deux solutions : 0,182 mol apportés par le CaCl₂ et 0,403 mol par le KCl, soit 0,585 mol au total.\nLeur concentration totale dans le volume de 1,1 L vaut donc [Cl⁻] = 0,53 mol/L.",
+          "paragraphText": "Exemple : on mélange une solution de CaCl₂ et une solution de KCl (volume total 1,1 L). Les ions Cl⁻ proviennent des deux solutions : 0,182 mol apportés par le CaCl₂ et 0,403 mol par le KCl, soit 0,585 mol au total.\nLeur concentration totale dans le volume de 1,1 L vaut donc [Cl⁻] = 0,53 mol/L.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p06_q4",
             "type": "mcq",
-            "prompt": "Dans le mélange, la concentration totale en ions chlorure vaut environ :",
+            "prompt": "On mélange une solution de CaCl₂ qui apporte 0,182 mol d'ions Cl⁻ et une solution de KCl qui en apporte 0,403 mol ; le volume total est 1,1 L. La concentration totale en ions chlorure vaut environ :",
             "options": [
               "0,455 mol/L",
               "0,576 mol/L",
@@ -1310,20 +1310,20 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "0,53 mol/L"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "On additionne les quantités de Cl⁻ des deux solutions avant de diviser par le volume total : 0,53 mol/L (résolution du résumé)."
+            "explanation": "On additionne les quantités de Cl⁻ des deux solutions avant de diviser par le volume total : 0,585/1,1 ≈ 0,53 mol/L."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Préparer une solution de FeCl₂ (exercice 5)",
-          "stepTheme": "Préparer une solution de FeCl₂ (exercice 5)",
-          "stepBadge": "Préparer une solution de FeCl₂ (exercice 5)",
-          "paragraphText": "L'exercice 5 prépare une solution S₀ de FeCl₂ à C = 1 mol/L dans une fiole jaugée de 500 mL.\nLe mode opératoire : peser le solide, l'introduire dans la fiole contenant un peu d'eau, dissoudre totalement, puis compléter au trait de jauge et homogénéiser.",
+          "stepTitle": "Préparer une solution de FeCl₂",
+          "stepTheme": "Préparer une solution de FeCl₂",
+          "stepBadge": "Préparer une solution de FeCl₂",
+          "paragraphText": "Exemple : on prépare une solution S₀ de FeCl₂ à C = 1 mol/L dans une fiole jaugée de 500 mL.\nLe mode opératoire : peser le solide, l'introduire dans la fiole contenant un peu d'eau, dissoudre totalement, puis compléter au trait de jauge et homogénéiser.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p06_q5",
             "type": "mcq",
-            "prompt": "Pour préparer la solution S₀ de l'exercice 5, après dissolution totale du solide, il faut :",
+            "prompt": "On prépare 500 mL d'une solution de FeCl₂ à 1 mol/L dans une fiole jaugée. Après avoir introduit le solide pesé dans la fiole avec un peu d'eau et l'avoir dissous totalement, il faut :",
             "options": [
               "Compléter avec de l'eau distillée jusqu'au trait de jauge de la fiole, puis homogénéiser",
               "Ajouter exactement 500 mL d'eau avec une éprouvette",
@@ -1331,7 +1331,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "Filtrer la solution"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le mode opératoire décrit dans la solution de l'exercice 5 : fiole jaugée, dissolution, ajustement au trait de jauge."
+            "explanation": "On complète à l'eau distillée jusqu'au trait de jauge (ce qui donne exactement 500 mL de solution), puis on homogénéise."
           }
         },
         {
@@ -1352,7 +1352,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "3 mol/L"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Chaque FeCl₂ libère deux ions Cl⁻ : [Cl⁻] = 2C = 2 mol/L, selon l'équation de dissolution de l'exercice 5."
+            "explanation": "Chaque FeCl₂ libère deux ions Cl⁻ : [Cl⁻] = 2C = 2 mol/L."
           }
         }
       ],
@@ -1368,7 +1368,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "CaCl₂ → Ca + Cl₂"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Un ion calcium Ca²⁺ et deux ions chlorure Cl⁻ : les charges sont équilibrées, comme dans la résolution du résumé."
+          "explanation": "Un ion calcium Ca²⁺ et deux ions chlorure Cl⁻ : les charges sont équilibrées (2+ et 2 × 1−)."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p06_q2",
@@ -1381,7 +1381,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "95 g/mol"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "M(CaCl₂) = 40 + 2 × 35,5 = 111 g/mol, valeur utilisée dans la résolution du résumé."
+          "explanation": "M(CaCl₂) = 40 + 2 × 35,5 = 111 g/mol."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p06_q3",
@@ -1394,12 +1394,12 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "300 mL"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Les volumes s'additionnent : 400 + 700 = 1100 mL, soit 1,1 L, volume utilisé dans les calculs du résumé."
+          "explanation": "Les volumes s'additionnent : 400 + 700 = 1 100 mL, soit 1,1 L."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p06_q4",
           "type": "mcq",
-          "prompt": "Dans le mélange, la concentration totale en ions chlorure vaut environ :",
+          "prompt": "On mélange une solution de CaCl₂ qui apporte 0,182 mol d'ions Cl⁻ et une solution de KCl qui en apporte 0,403 mol ; le volume total est 1,1 L. La concentration totale en ions chlorure vaut environ :",
           "options": [
             "0,455 mol/L",
             "0,576 mol/L",
@@ -1407,12 +1407,12 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "0,53 mol/L"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "On additionne les quantités de Cl⁻ des deux solutions avant de diviser par le volume total : 0,53 mol/L (résolution du résumé)."
+          "explanation": "On additionne les quantités de Cl⁻ des deux solutions avant de diviser par le volume total : 0,585/1,1 ≈ 0,53 mol/L."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p06_q5",
           "type": "mcq",
-          "prompt": "Pour préparer la solution S₀ de l'exercice 5, après dissolution totale du solide, il faut :",
+          "prompt": "On prépare 500 mL d'une solution de FeCl₂ à 1 mol/L dans une fiole jaugée. Après avoir introduit le solide pesé dans la fiole avec un peu d'eau et l'avoir dissous totalement, il faut :",
           "options": [
             "Compléter avec de l'eau distillée jusqu'au trait de jauge de la fiole, puis homogénéiser",
             "Ajouter exactement 500 mL d'eau avec une éprouvette",
@@ -1420,7 +1420,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "Filtrer la solution"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le mode opératoire décrit dans la solution de l'exercice 5 : fiole jaugée, dissolution, ajustement au trait de jauge."
+          "explanation": "On complète à l'eau distillée jusqu'au trait de jauge (ce qui donne exactement 500 mL de solution), puis on homogénéise."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p06_q6",
@@ -1433,7 +1433,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "3 mol/L"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Chaque FeCl₂ libère deux ions Cl⁻ : [Cl⁻] = 2C = 2 mol/L, selon l'équation de dissolution de l'exercice 5."
+          "explanation": "Chaque FeCl₂ libère deux ions Cl⁻ : [Cl⁻] = 2C = 2 mol/L."
         }
       ]
     }
