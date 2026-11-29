@@ -20,7 +20,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
       "order": 1,
       "title": "Les alcools",
       "summary": "Groupe hydroxyle sur un carbone tétragonal, formule $\\mathrm{C_nH_{2n+2}O}$ et suffixe « ol ».",
-      "conceptExplanation": "Un alcool est un composé organique dans lequel un groupe hydroxyle –OH est fixé sur un atome de carbone tétragonal. Ce carbone est dit carbone fonctionnel.\nLa formule brute générale d'un alcool à chaîne carbonée saturée contenant n atomes de carbone est $\\mathrm{C_nH_{2n+2}O}$.\nLa nomenclature des alcools est semblable à celle des alcanes : le « e » final du nom de l'alcane analogue est remplacé par « ol », précédé de l'indice de position du carbone fonctionnel si cela est nécessaire.\nL'indice de position doit être le plus bas possible lors de la numérotation de la chaîne principale. Exemples du document : le propan-1-ol, le butan-2-ol et le 2-méthylpropan-2-ol.",
+      "conceptExplanation": "Un alcool est un composé organique dans lequel un groupe hydroxyle –OH est fixé sur un atome de carbone tétragonal. Ce carbone est dit carbone fonctionnel.\nLa formule brute générale d'un alcool à chaîne carbonée saturée contenant n atomes de carbone est $\\mathrm{C_nH_{2n+2}O}$.\nLa nomenclature des alcools est semblable à celle des alcanes : le « e » final du nom de l'alcane analogue est remplacé par « ol », précédé de l'indice de position du carbone fonctionnel si cela est nécessaire.\nL'indice de position doit être le plus bas possible lors de la numérotation de la chaîne principale. Exemples : le propan-1-ol, le butan-2-ol et le 2-méthylpropan-2-ol.",
       "keyRule": "Alcool = –OH sur un carbone tétragonal, formule $\\mathrm{C_nH_{2n+2}O}$, nom en « ol » avec le plus petit indice pour le carbone fonctionnel.",
       "formulas": [
         {
@@ -36,7 +36,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
       ],
       "workedExample": {
         "title": "Nommer l'alcool CH₃–CH₂–CH(OH)–CH₃",
-        "statement": "Donne le nom de l'alcool dont le groupe –OH est sur le carbone n°2 d'une chaîne de 4 carbones, exemple du document.",
+        "statement": "Donne le nom de l'alcool CH₃–CH₂–CH(OH)–CH₃, dont le groupe –OH est sur le carbone n°2 d'une chaîne de 4 carbones.",
         "methodSteps": [
           "La chaîne principale compte 4 carbones : c'est un dérivé du butane.",
           "On numérote pour donner au carbone fonctionnel l'indice le plus bas : le –OH est en position 2.",
@@ -63,7 +63,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
               "Une double liaison C=O en bout de chaîne"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du document : –OH sur un carbone tétragonal, dit carbone fonctionnel."
+            "explanation": "Un alcool a un groupe –OH fixé sur un carbone tétragonal, appelé carbone fonctionnel."
           }
         },
         {
@@ -126,7 +126,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
               "Sans importance"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le document impose l'indice de position le plus bas possible pour le carbone fonctionnel."
+            "explanation": "On numérote la chaîne pour que le carbone fonctionnel ait l'indice le plus bas possible."
           }
         },
         {
@@ -153,10 +153,10 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Le propan-1-ol de l'activité d'application",
-          "stepTheme": "Le propan-1-ol de l'activité d'application",
-          "stepBadge": "Le propan-1-ol de l'activité d'application",
-          "paragraphText": "L'activité d'application demande la formule semi-développée du propan-1-ol.\nSa solution écrit CH₃–CH₂–CH₂–OH : le –OH est en bout de chaîne, sur le carbone n°1.",
+          "stepTitle": "Le propan-1-ol",
+          "stepTheme": "Le propan-1-ol",
+          "stepBadge": "Le propan-1-ol",
+          "paragraphText": "Comment écrire la formule semi-développée du propan-1-ol ?\nLe –OH est en bout de chaîne, sur le carbone n°1 : CH₃–CH₂–CH₂–OH.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p01_q6",
             "type": "mcq",
@@ -184,7 +184,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
             "Une double liaison C=O en bout de chaîne"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du document : –OH sur un carbone tétragonal, dit carbone fonctionnel."
+          "explanation": "Un alcool a un groupe –OH fixé sur un carbone tétragonal, appelé carbone fonctionnel."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p01_q2",
@@ -223,7 +223,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
             "Sans importance"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le document impose l'indice de position le plus bas possible pour le carbone fonctionnel."
+          "explanation": "On numérote la chaîne pour que le carbone fonctionnel ait l'indice le plus bas possible."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p01_q5",
@@ -274,7 +274,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
       ],
       "workedExample": {
         "title": "Les deux noms de CH₃–O–CH₂–CH₃",
-        "statement": "Donne les deux noms possibles de l'éther-oxyde CH₃–O–CH₂–CH₃, d'après les exemples du document.",
+        "statement": "Donne les deux noms possibles de l'éther-oxyde CH₃–O–CH₂–CH₃.",
         "methodSteps": [
           "L'oxygène est lié à un groupe méthyle et à un groupe éthyle.",
           "Première façon : on fait suivre « oxyde » des deux groupes alkyles, par ordre alphabétique.",
@@ -364,7 +364,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
               "« oate »"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Exemple du document : éthyle devient « éthoxy » dans éthoxyéthane."
+            "explanation": "Par la deuxième méthode, « éthyle » devient « éthoxy » : l'oxyde de diéthyle s'appelle éthoxyéthane."
           }
         },
         {
@@ -373,7 +373,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "stepTitle": "Même formule brute qu'un alcool",
           "stepTheme": "Même formule brute qu'un alcool",
           "stepBadge": "Même formule brute qu'un alcool",
-          "paragraphText": "Piège : $\\mathrm{C_3H_8O}$ ne désigne pas forcément un alcool.\nL'exercice 2 du document montre que cette formule correspond aussi à un éther-oxyde, l'oxyde d'éthyle et de méthyle.",
+          "paragraphText": "Piège : $\\mathrm{C_3H_8O}$ ne désigne pas forcément un alcool.\nCette formule correspond aussi à un éther-oxyde, l'oxyde d'éthyle et de méthyle CH₃–CH₂–O–CH₃.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p02_q5",
             "type": "mcq",
@@ -394,7 +394,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "stepTitle": "L'oxyde d'éthyle et de propyle",
           "stepTheme": "L'oxyde d'éthyle et de propyle",
           "stepBadge": "L'oxyde d'éthyle et de propyle",
-          "paragraphText": "L'activité d'application demande la formule semi-développée de l'oxyde d'éthyle et de propyle.\nSa solution écrit CH₃–CH₂–O–CH₂–CH₂–CH₃ : l'oxygène relie un éthyle et un propyle.",
+          "paragraphText": "Comment écrire la formule semi-développée de l'oxyde d'éthyle et de propyle ?\nL'oxygène relie un éthyle et un propyle : CH₃–CH₂–O–CH₂–CH₂–CH₃.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p02_q6",
             "type": "mcq",
@@ -461,7 +461,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
             "« oate »"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Exemple du document : éthyle devient « éthoxy » dans éthoxyéthane."
+          "explanation": "Par la deuxième méthode, « éthyle » devient « éthoxy » : l'oxyde de diéthyle s'appelle éthoxyéthane."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p02_q5",
@@ -496,7 +496,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
       "order": 3,
       "title": "Les aldéhydes",
       "summary": "Groupe fonctionnel en bout de chaîne, formule $\\mathrm{C_nH_{2n}O}$ et suffixe « al ».",
-      "conceptExplanation": "Les aldéhydes sont des composés organiques qui possèdent un groupe fonctionnel formé d'un carbone lié à l'oxygène par une double liaison et à un hydrogène. Ce carbone est dit carbone fonctionnel.\nLa formule brute générale des aldéhydes contenant n atomes de carbone est $\\mathrm{C_nH_{2n}O}$.\nLe nom d'un aldéhyde dérive de celui de l'alcane correspondant en remplaçant le « e » final par la terminaison « al ». La chaîne carbonée se numérote toujours à partir du carbone du groupe fonctionnel.\nExemples du document : le propanal et le 3-méthylbutanal.",
+      "conceptExplanation": "Les aldéhydes sont des composés organiques qui possèdent un groupe fonctionnel formé d'un carbone lié à l'oxygène par une double liaison et à un hydrogène. Ce carbone est dit carbone fonctionnel.\nLa formule brute générale des aldéhydes contenant n atomes de carbone est $\\mathrm{C_nH_{2n}O}$.\nLe nom d'un aldéhyde dérive de celui de l'alcane correspondant en remplaçant le « e » final par la terminaison « al ». La chaîne carbonée se numérote toujours à partir du carbone du groupe fonctionnel.\nExemples : le propanal et le 3-méthylbutanal.",
       "keyRule": "Aldéhyde = groupe –CHO toujours en bout de chaîne, donc toujours carbone n°1, formule $\\mathrm{C_nH_{2n}O}$, nom en « al ».",
       "formulas": [
         {
@@ -511,8 +511,8 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Nommer l'aldéhyde à chaîne ramifiée de l'exemple",
-        "statement": "Un aldéhyde compte 4 carbones dans sa chaîne principale numérotée depuis le groupe fonctionnel, avec un méthyle sur le carbone n°3. Donne son nom, comme dans les exemples du document.",
+        "title": "Nommer un aldéhyde à chaîne ramifiée",
+        "statement": "Un aldéhyde compte 4 carbones dans sa chaîne principale numérotée depuis le groupe fonctionnel, avec un méthyle sur le carbone n°3. Donne son nom.",
         "methodSteps": [
           "Le carbone du groupe fonctionnel est le carbone n°1 par définition.",
           "La chaîne principale a 4 carbones : racine « but », terminaison « al ».",
@@ -608,10 +608,10 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "piege",
-          "stepTitle": "Le 2-méthylbutanal de l'activité",
-          "stepTheme": "Le 2-méthylbutanal de l'activité",
-          "stepBadge": "Le 2-méthylbutanal de l'activité",
-          "paragraphText": "Piège : placer le méthyle du mauvais côté en numérotant depuis le mauvais bout.\nL'activité d'application écrit le 2-méthylbutanal avec le méthyle sur le carbone voisin du groupe fonctionnel.",
+          "stepTitle": "Le 2-méthylbutanal",
+          "stepTheme": "Le 2-méthylbutanal",
+          "stepBadge": "Le 2-méthylbutanal",
+          "paragraphText": "Piège : placer le méthyle du mauvais côté en numérotant depuis le mauvais bout.\nDans le 2-méthylbutanal, CH₃–CH₂–CH(CH₃)–CHO, le méthyle est sur le carbone voisin du groupe fonctionnel.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p03_q5",
             "type": "mcq",
@@ -632,7 +632,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "stepTitle": "Le propanal",
           "stepTheme": "Le propanal",
           "stepBadge": "Le propanal",
-          "paragraphText": "Le propanal est l'aldéhyde à 3 carbones donné en exemple dans le document.\nSa formule semi-développée est CH₃–CH₂–CHO.",
+          "paragraphText": "Le propanal est l'aldéhyde à 3 carbones.\nSa formule semi-développée est CH₃–CH₂–CHO.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p03_q6",
             "type": "mcq",
@@ -734,7 +734,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
       "order": 4,
       "title": "Les cétones et les composés carbonylés",
       "summary": "Groupe carbonyle au milieu de la chaîne, formule $\\mathrm{C_nH_{2n}O}$ et suffixe « one ».",
-      "conceptExplanation": "Les cétones sont les composés organiques dont la molécule renferme un groupe fonctionnel formé d'un carbone lié à l'oxygène par une double liaison et à deux autres carbones.\nLa formule brute générale des cétones est $\\mathrm{C_nH_{2n}O}$, la même que celle des aldéhydes.\nLe nom d'une cétone dérive de celui de l'alcane analogue en remplaçant le « e » final par la terminaison « one », précédée de l'indice de position du carbone fonctionnel. On numérote la chaîne principale de manière à attribuer le plus petit indice possible au carbone fonctionnel.\nExemples du document : la butan-2-one et la 3-méthylbutan-2-one.\nRemarque du document : les aldéhydes et les cétones ont en commun un groupe caractéristique appelé groupe carbonyle. On les appelle composés carbonylés.",
+      "conceptExplanation": "Les cétones sont les composés organiques dont la molécule renferme un groupe fonctionnel formé d'un carbone lié à l'oxygène par une double liaison et à deux autres carbones.\nLa formule brute générale des cétones est $\\mathrm{C_nH_{2n}O}$, la même que celle des aldéhydes.\nLe nom d'une cétone dérive de celui de l'alcane analogue en remplaçant le « e » final par la terminaison « one », précédée de l'indice de position du carbone fonctionnel. On numérote la chaîne principale de manière à attribuer le plus petit indice possible au carbone fonctionnel.\nExemples : la butan-2-one et la 3-méthylbutan-2-one.\nRemarque : les aldéhydes et les cétones ont en commun un groupe caractéristique appelé groupe carbonyle. On les appelle composés carbonylés.",
       "keyRule": "Cétone = carbonyle au milieu de la chaîne, nom en « one » avec indice ; aldéhydes et cétones sont les composés carbonylés, de même formule $\\mathrm{C_nH_{2n}O}$.",
       "formulas": [
         {
@@ -749,14 +749,14 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Nommer la cétone de l'activité d'application",
-        "statement": "Donne le nom de la cétone dont le groupe fonctionnel est sur le carbone n°3 d'une chaîne de 5 carbones portant un méthyle sur le carbone n°2, composé demandé dans l'activité d'application.",
+        "title": "Nommer une cétone ramifiée",
+        "statement": "Donne le nom de la cétone dont le groupe fonctionnel est sur le carbone n°3 d'une chaîne de 5 carbones portant un méthyle sur le carbone n°2.",
         "methodSteps": [
           "La chaîne principale compte 5 carbones : racine « pent ».",
           "Le carbone fonctionnel est en position 3 et le méthyle en position 2, avec la numérotation donnant le plus petit indice au groupe fonctionnel.",
           "On cite le méthyle, puis la racine avec l'indice 3 et la terminaison « one »."
         ],
-        "conclusion": "Le composé est la 2-méthylpentan-3-one, dont la solution donne la formule semi-développée."
+        "conclusion": "Le composé est la 2-méthylpentan-3-one : CH₃–CH(CH₃)–CO–CH₂–CH₃."
       },
       "structuredSteps": [
         {
@@ -828,7 +828,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "stepTitle": "Le groupe carbonyle",
           "stepTheme": "Le groupe carbonyle",
           "stepBadge": "Le groupe carbonyle",
-          "paragraphText": "• Groupe carbonyle : groupe C=O commun aux aldéhydes et aux cétones.\nLe document appelle ces deux familles les composés carbonylés.",
+          "paragraphText": "• Groupe carbonyle : groupe C=O commun aux aldéhydes et aux cétones.\nCes deux familles sont appelées composés carbonylés.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p04_q4",
             "type": "mcq",
@@ -840,7 +840,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
               "La même terminaison de nom"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Leur point commun est le groupe carbonyle C=O, souligné dans la remarque du document."
+            "explanation": "Aldéhydes et cétones ont en commun le groupe carbonyle C=O : ce sont les composés carbonylés."
           }
         },
         {
@@ -870,7 +870,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "stepTitle": "La butan-2-one",
           "stepTheme": "La butan-2-one",
           "stepBadge": "La butan-2-one",
-          "paragraphText": "La butan-2-one est l'exemple de cétone du document, de formule CH₃–CO–CH₂–CH₃.\nSon carbone fonctionnel est le carbone n°2 de la chaîne de 4 carbones.",
+          "paragraphText": "La butan-2-one est une cétone de formule CH₃–CO–CH₂–CH₃.\nSon carbone fonctionnel est le carbone n°2 de la chaîne de 4 carbones.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p04_q6",
             "type": "mcq",
@@ -937,7 +937,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
             "La même terminaison de nom"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Leur point commun est le groupe carbonyle C=O, souligné dans la remarque du document."
+          "explanation": "Aldéhydes et cétones ont en commun le groupe carbonyle C=O : ce sont les composés carbonylés."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p04_q5",
@@ -972,7 +972,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
       "order": 5,
       "title": "Les acides carboxyliques",
       "summary": "Groupe carboxyle –COOH, formule $\\mathrm{C_nH_{2n}O_2}$ et nom « acide …oïque ».",
-      "conceptExplanation": "On appelle acides carboxyliques les composés organiques comportant le groupe carboxyle –COOH, formé d'un carbone lié à un oxygène par une double liaison et à un groupe –OH.\nLeur formule générale s'écrit $\\mathrm{R-COOH}$, où R est un radical alkyle ou un atome d'hydrogène. La formule brute générale des acides carboxyliques à chaîne saturée contenant n atomes de carbone est $\\mathrm{C_nH_{2n}O_2}$.\nOn nomme un acide carboxylique en remplaçant le « e » final de l'alcane correspondant par la terminaison « oïque », l'ensemble étant précédé du mot « acide ».\nOn numérote la chaîne principale à partir du carbone du groupe carboxyle. Exemples du document : l'acide propanoïque et l'acide 3-méthylbutanoïque.",
+      "conceptExplanation": "On appelle acides carboxyliques les composés organiques comportant le groupe carboxyle –COOH, formé d'un carbone lié à un oxygène par une double liaison et à un groupe –OH.\nLeur formule générale s'écrit $\\mathrm{R-COOH}$, où R est un radical alkyle ou un atome d'hydrogène. La formule brute générale des acides carboxyliques à chaîne saturée contenant n atomes de carbone est $\\mathrm{C_nH_{2n}O_2}$.\nOn nomme un acide carboxylique en remplaçant le « e » final de l'alcane correspondant par la terminaison « oïque », l'ensemble étant précédé du mot « acide ».\nOn numérote la chaîne principale à partir du carbone du groupe carboxyle. Exemples : l'acide propanoïque et l'acide 3-méthylbutanoïque.",
       "keyRule": "Acide carboxylique = –COOH toujours en position 1, formule $\\mathrm{C_nH_{2n}O_2}$, nom « acide » + racine en « oïque ».",
       "formulas": [
         {
@@ -987,14 +987,14 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Nommer l'acide de l'exemple ramifié du document",
+        "title": "Nommer un acide carboxylique ramifié",
         "statement": "Un acide carboxylique a une chaîne principale de 4 carbones numérotée depuis le groupe carboxyle et un méthyle sur le carbone n°3. Donne son nom.",
         "methodSteps": [
           "Le carbone du groupe carboxyle est le carbone n°1.",
           "La chaîne principale compte 4 carbones : racine « butan » + « oïque », précédée du mot « acide ».",
           "Le méthyle est en position 3."
         ],
-        "conclusion": "Le composé est l'acide 3-méthylbutanoïque, exemple du document."
+        "conclusion": "Chaîne de 4 carbones (butanoïque) avec un méthyle sur le carbone n°3 : c'est l'acide 3-méthylbutanoïque."
       },
       "structuredSteps": [
         {
@@ -1015,7 +1015,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
               "Éther –O–"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition du document : le groupe carboxyle définit la famille."
+            "explanation": "Les acides carboxyliques sont caractérisés par le groupe carboxyle –COOH."
           }
         },
         {
@@ -1066,7 +1066,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "stepTitle": "Le radical R de R–COOH",
           "stepTheme": "Le radical R de R–COOH",
           "stepBadge": "Le radical R de R–COOH",
-          "paragraphText": "La formule générale d'un acide s'écrit $\\mathrm{R-COOH}$.\nLe document précise que R peut être un radical alkyle ou simplement un atome d'hydrogène.",
+          "paragraphText": "La formule générale d'un acide s'écrit $\\mathrm{R-COOH}$.\nR peut être un radical alkyle ou simplement un atome d'hydrogène.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p05_q4",
             "type": "mcq",
@@ -1108,7 +1108,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "stepTitle": "L'acide propanoïque",
           "stepTheme": "L'acide propanoïque",
           "stepBadge": "L'acide propanoïque",
-          "paragraphText": "L'acide propanoïque est le premier exemple du document, de formule CH₃–CH₂–COOH.\nIl compte 3 carbones, dont celui du groupe carboxyle.",
+          "paragraphText": "L'acide propanoïque a pour formule CH₃–CH₂–COOH.\nIl compte 3 carbones, dont celui du groupe carboxyle.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p05_q6",
             "type": "mcq",
@@ -1136,7 +1136,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
             "Éther –O–"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition du document : le groupe carboxyle définit la famille."
+          "explanation": "Les acides carboxyliques sont caractérisés par le groupe carboxyle –COOH."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p05_q2",
@@ -1210,7 +1210,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
       "order": 6,
       "title": "Les esters",
       "summary": "Groupe fonctionnel –COO– lié à deux carbones, formule $\\mathrm{C_nH_{2n}O_2}$ et nom en deux termes.",
-      "conceptExplanation": "Les esters sont des composés organiques dont la molécule comporte un groupe fonctionnel formé d'un carbone lié à un oxygène par une double liaison et à un second oxygène lui-même lié à un carbone.\nLeur formule brute est $\\mathrm{C_nH_{2n}O_2}$, la même que celle des acides carboxyliques.\nLe nom d'un ester comporte deux termes : le premier, qui se termine par le suffixe « oate », est nommé comme dérivant d'un acide carboxylique ; le second est le nom du groupe alkyle lié par simple liaison covalente au deuxième atome d'oxygène.\nExemples du document : l'éthanoate de méthyle et le 3-méthylbutanoate de méthyle.",
+      "conceptExplanation": "Les esters sont des composés organiques dont la molécule comporte un groupe fonctionnel formé d'un carbone lié à un oxygène par une double liaison et à un second oxygène lui-même lié à un carbone.\nLeur formule brute est $\\mathrm{C_nH_{2n}O_2}$, la même que celle des acides carboxyliques.\nLe nom d'un ester comporte deux termes : le premier, qui se termine par le suffixe « oate », est nommé comme dérivant d'un acide carboxylique ; le second est le nom du groupe alkyle lié par simple liaison covalente au deuxième atome d'oxygène.\nExemples : l'éthanoate de méthyle et le 3-méthylbutanoate de méthyle.",
       "keyRule": "Ester = nom en deux morceaux : « …oate de …yle » ; la partie « oate » vient de l'acide, la partie alkyle est liée au second oxygène.",
       "formulas": [
         {
@@ -1226,13 +1226,13 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
       ],
       "workedExample": {
         "title": "Écrire le propanoate de propyle de l'activité",
-        "statement": "Écris la formule semi-développée du propanoate de propyle demandé dans l'activité d'application du document.",
+        "statement": "Écris la formule semi-développée du propanoate de propyle.",
         "methodSteps": [
           "La partie « propanoate » vient de l'acide propanoïque : elle compte 3 carbones, dont celui du groupe fonctionnel.",
           "La partie « propyle » est le groupe alkyle lié au deuxième oxygène : il compte 3 carbones.",
           "On relie les deux parties par l'oxygène simple."
         ],
-        "conclusion": "La solution donne CH₃–CH₂–COO–CH₂–CH₂–CH₃, un ester à 6 carbones au total."
+        "conclusion": "Partie « propanoate » : CH₃–CH₂–COO– ; partie « propyle » : –CH₂–CH₂–CH₃. D'où CH₃–CH₂–COO–CH₂–CH₂–CH₃, un ester à 6 carbones au total."
       },
       "structuredSteps": [
         {
@@ -1325,11 +1325,11 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "stepTitle": "Acide ou ester pour $\\mathrm{C_4H_8O_2}$ ?",
           "stepTheme": "Acide ou ester pour $\\mathrm{C_4H_8O_2}$ ?",
           "stepBadge": "Acide ou ester pour $\\mathrm{C_4H_8O_2}$ ?",
-          "paragraphText": "Piège : la formule $\\mathrm{C_4H_8O_2}$ convient à un acide comme à un ester.\nLa situation d'évaluation du document tranche grâce à la structure : son composé est le méthanoate d'isopropyle, un ester.",
+          "paragraphText": "Piège : la formule $\\mathrm{C_4H_8O_2}$ convient à un acide comme à un ester.\nC'est la structure qui tranche : un composé C₄H₈O₂ dont le carbone fonctionnel n'est lié qu'à un seul hydrogène et dont la chaîne est ramifiée est le méthanoate d'isopropyle, HCOO–CH(CH₃)₂, un ester.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p06_q5",
             "type": "mcq",
-            "prompt": "Le composé $\\mathrm{C_4H_8O_2}$ identifié dans la situation d'évaluation du document est :",
+            "prompt": "Un composé de formule C₄H₈O₂ a un carbone fonctionnel lié à un seul atome d'hydrogène et à deux oxygènes, et une partie alkyle ramifiée. Ce composé est :",
             "options": [
               "L'acide butanoïque",
               "Le méthanoate d'isopropyle",
@@ -1337,20 +1337,20 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
               "La butanone"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Son carbone fonctionnel n'est fixé qu'à un seul hydrogène et sa chaîne est ramifiée : la solution conclut au méthanoate d'isopropyle."
+            "explanation": "HCOO–CH(CH₃)₂ : la partie « méthanoate » vient de l'acide méthanoïque (C lié à un seul H) et la partie isopropyle est ramifiée."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "L'arôme d'ananas de l'exercice 4",
-          "stepTheme": "L'arôme d'ananas de l'exercice 4",
-          "stepBadge": "L'arôme d'ananas de l'exercice 4",
-          "paragraphText": "Dans l'exercice 4, Akoua étudie une poudre d'arôme d'ananas formée à partir d'acide butanoïque, de masse molaire $116\\ \\mathrm{g/mol}$.\nLe corrigé détermine sa formule brute, $\\mathrm{C_6H_{12}O_2}$, et la nomme butanoate d'éthyle : c'est un ester.",
+          "stepTitle": "L'arôme d'ananas",
+          "stepTheme": "L'arôme d'ananas",
+          "stepBadge": "L'arôme d'ananas",
+          "paragraphText": "Exemple : une poudre d'arôme d'ananas est un composé de masse molaire 116 g/mol, formé à partir d'acide butanoïque et d'éthanol.\nSa formule brute est C₆H₁₂O₂ et on le nomme butanoate d'éthyle : c'est un ester.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p06_q6",
             "type": "mcq",
-            "prompt": "D'après le corrigé de l'exercice 4, le composé d'arôme d'ananas est :",
+            "prompt": "L'arôme d'ananas est un composé C₆H₁₂O₂ formé à partir d'acide butanoïque et d'éthanol. C'est :",
             "options": [
               "Un acide carboxylique",
               "Un alcool",
@@ -1358,7 +1358,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
               "Une cétone"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Formé à partir d'acide butanoïque, de formule $\\mathrm{C_6H_{12}O_2}$ : le corrigé le nomme butanoate d'éthyle."
+            "explanation": "Formé à partir d'acide butanoïque et d'éthanol, de formule C₆H₁₂O₂ : c'est un ester, le butanoate d'éthyle."
           }
         }
       ],
@@ -1418,7 +1418,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p06_q5",
           "type": "mcq",
-          "prompt": "Le composé $\\mathrm{C_4H_8O_2}$ identifié dans la situation d'évaluation du document est :",
+          "prompt": "Un composé de formule C₄H₈O₂ a un carbone fonctionnel lié à un seul atome d'hydrogène et à deux oxygènes, et une partie alkyle ramifiée. Ce composé est :",
           "options": [
             "L'acide butanoïque",
             "Le méthanoate d'isopropyle",
@@ -1426,12 +1426,12 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
             "La butanone"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Son carbone fonctionnel n'est fixé qu'à un seul hydrogène et sa chaîne est ramifiée : la solution conclut au méthanoate d'isopropyle."
+          "explanation": "HCOO–CH(CH₃)₂ : la partie « méthanoate » vient de l'acide méthanoïque (C lié à un seul H) et la partie isopropyle est ramifiée."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p06_q6",
           "type": "mcq",
-          "prompt": "D'après le corrigé de l'exercice 4, le composé d'arôme d'ananas est :",
+          "prompt": "L'arôme d'ananas est un composé C₆H₁₂O₂ formé à partir d'acide butanoïque et d'éthanol. C'est :",
           "options": [
             "Un acide carboxylique",
             "Un alcool",
@@ -1439,7 +1439,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
             "Une cétone"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Formé à partir d'acide butanoïque, de formule $\\mathrm{C_6H_{12}O_2}$ : le corrigé le nomme butanoate d'éthyle."
+          "explanation": "Formé à partir d'acide butanoïque et d'éthanol, de formule C₆H₁₂O₂ : c'est un ester, le butanoate d'éthyle."
         }
       ]
     },
@@ -1448,7 +1448,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
       "order": 7,
       "title": "Intérêt général et identification d'un composé oxygéné",
       "summary": "Usages des familles oxygénées et méthode pour déterminer la formule brute d'un composé inconnu.",
-      "conceptExplanation": "Les alcools et les éthers-oxydes sont des solvants et sont utilisés en médecine comme désinfectants. L'éthanol, contenu dans les boissons alcoolisées, est aussi utilisé comme biocarburant.\nLes aldéhydes et les cétones sont des solvants beaucoup utilisés en parfumerie ; le formol, aldéhyde particulier, est utilisé pour la conservation des corps.\nLes acides carboxyliques sont utilisés dans l'alimentation : l'acide citrique dans le citron, l'acide éthanoïque dans le vinaigre.\nLes esters, présents dans les arômes naturels et les corps gras, sont utilisés dans la parfumerie et dans la savonnerie.\nPour identifier un composé, la situation d'évaluation utilise le pourcentage massique d'oxygène : pour un composé de formule $\\mathrm{C_xH_{2x}O_2}$, la masse molaire vaut $M = 14x + 32$ ; avec 36,36 % d'oxygène, on obtient $M = 88\\ \\mathrm{g/mol}$, donc $x = 4$ et la formule $\\mathrm{C_4H_8O_2}$.",
+      "conceptExplanation": "Les alcools et les éthers-oxydes sont des solvants et sont utilisés en médecine comme désinfectants. L'éthanol, contenu dans les boissons alcoolisées, est aussi utilisé comme biocarburant.\nLes aldéhydes et les cétones sont des solvants beaucoup utilisés en parfumerie ; le formol, aldéhyde particulier, est utilisé pour la conservation des corps.\nLes acides carboxyliques sont utilisés dans l'alimentation : l'acide citrique dans le citron, l'acide éthanoïque dans le vinaigre.\nLes esters, présents dans les arômes naturels et les corps gras, sont utilisés dans la parfumerie et dans la savonnerie.\nPour identifier un composé, on peut utiliser le pourcentage massique d'oxygène : pour un composé de formule $\\mathrm{C_xH_{2x}O_2}$, la masse molaire vaut $M = 14x + 32$ ; avec 36,36 % d'oxygène, on obtient $M = 88\\ \\mathrm{g/mol}$, donc $x = 4$ et la formule $\\mathrm{C_4H_8O_2}$.",
       "keyRule": "Chaque famille a ses usages, et un pourcentage massique peut livrer la masse molaire, donc la formule brute : pour $\\mathrm{C_xH_{2x}O_2}$, $M = 14x + 32$.",
       "formulas": [
         {
@@ -1458,8 +1458,8 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Déterminer la formule du composé de la situation d'évaluation",
-        "statement": "Un composé a pour formule $\\mathrm{C_xH_{2x}O_2}$ et contient en masse 36,36 % d'oxygène. Détermine sa formule brute, comme dans la solution du document.",
+        "title": "Déterminer une formule brute par le pourcentage d'oxygène",
+        "statement": "Un composé a pour formule $\\mathrm{C_xH_{2x}O_2}$ et contient en masse 36,36 % d'oxygène. Détermine sa formule brute.",
         "methodSteps": [
           "La masse molaire s'écrit $M = 14x + 32$, en g/mol.",
           "Le pourcentage d'oxygène donne $M = 88\\ \\mathrm{g/mol}$.",
@@ -1474,7 +1474,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "stepTitle": "Un composé oxygéné",
           "stepTheme": "Un composé oxygéné",
           "stepBadge": "Un composé oxygéné",
-          "paragraphText": "• Composé oxygéné : corps pur organique dont la molécule comporte au moins un atome d'oxygène, d'après la documentation.\nLes six familles de la leçon sont toutes des composés oxygénés.",
+          "paragraphText": "• Composé oxygéné : corps pur organique dont la molécule comporte au moins un atome d'oxygène.\nLes six familles de la leçon sont toutes des composés oxygénés.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p07_q1",
             "type": "mcq",
@@ -1486,7 +1486,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
               "Un groupe méthyle"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition de la partie documentation : la présence d'au moins un oxygène."
+            "explanation": "Un composé est oxygéné dès que sa molécule contient au moins un atome d'oxygène."
           }
         },
         {
@@ -1499,7 +1499,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p07_q2",
             "type": "mcq",
-            "prompt": "D'après le document, l'éthanol est notamment utilisé comme :",
+            "prompt": "Outre les boissons alcoolisées, l'éthanol est notamment utilisé comme :",
             "options": [
               "Conservateur des corps",
               "Produit de savonnerie",
@@ -1507,7 +1507,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
               "Biocarburant"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le document cite l'éthanol des boissons alcoolisées comme biocarburant ; le formol sert à la conservation des corps."
+            "explanation": "L'éthanol est utilisé comme biocarburant ; c'est le formol qui sert à la conservation des corps."
           }
         },
         {
@@ -1520,7 +1520,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p07_q3",
             "type": "mcq",
-            "prompt": "Le formol, aldéhyde particulier cité dans le document, est utilisé pour :",
+            "prompt": "Le formol, aldéhyde particulier, est utilisé pour :",
             "options": [
               "La conservation des corps",
               "L'alimentation",
@@ -1537,11 +1537,11 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "stepTitle": "Les acides dans l'alimentation",
           "stepTheme": "Les acides dans l'alimentation",
           "stepBadge": "Les acides dans l'alimentation",
-          "paragraphText": "Les acides carboxyliques sont utilisés dans l'alimentation.\nLe document cite l'acide citrique du citron et l'acide éthanoïque du vinaigre.",
+          "paragraphText": "Les acides carboxyliques sont utilisés dans l'alimentation.\nExemples : l'acide citrique du citron et l'acide éthanoïque du vinaigre.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p07_q4",
             "type": "mcq",
-            "prompt": "L'acide éthanoïque est l'acide que l'on trouve, d'après le document, dans :",
+            "prompt": "L'acide éthanoïque est l'acide que l'on trouve dans :",
             "options": [
               "Le citron",
               "Les corps gras",
@@ -1558,11 +1558,11 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "stepTitle": "Les esters ne servent pas qu'aux arômes",
           "stepTheme": "Les esters ne servent pas qu'aux arômes",
           "stepBadge": "Les esters ne servent pas qu'aux arômes",
-          "paragraphText": "Piège : réduire les esters aux seuls parfums oublie leur autre grand domaine cité.\nLe document les dit présents dans les arômes naturels et les corps gras, et utilisés en parfumerie et en savonnerie.",
+          "paragraphText": "Piège : réduire les esters aux seuls parfums oublie leur autre grand domaine.\nLes esters sont présents dans les arômes naturels et les corps gras, et utilisés en parfumerie et en savonnerie.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p07_q5",
             "type": "mcq",
-            "prompt": "D'après le document, les esters sont utilisés dans :",
+            "prompt": "Les esters sont utilisés dans :",
             "options": [
               "La parfumerie et la savonnerie",
               "La médecine uniquement",
@@ -1579,11 +1579,11 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "stepTitle": "Retrouver x grâce au pourcentage d'oxygène",
           "stepTheme": "Retrouver x grâce au pourcentage d'oxygène",
           "stepBadge": "Retrouver x grâce au pourcentage d'oxygène",
-          "paragraphText": "Dans la situation d'évaluation, le pourcentage massique d'oxygène, 36,36 %, donne la masse molaire du composé.\nOn en déduit $x = 4$, puis la formule brute.",
+          "paragraphText": "Exemple : un composé CxH₂ₓO₂ contient 36,36 % d'oxygène en masse ; ce pourcentage donne sa masse molaire : M = 32/0,3636 ≈ 88 g/mol.\nOn en déduit $x = 4$, puis la formule brute C₄H₈O₂.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p07_q6",
             "type": "mcq",
-            "prompt": "Dans la situation d'évaluation, la valeur trouvée pour x est :",
+            "prompt": "Un composé de formule CxH₂ₓO₂ contient 36,36 % d'oxygène en masse (M = 14x + 32). La valeur de x est :",
             "options": [
               "3",
               "5",
@@ -1607,12 +1607,12 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
             "Un groupe méthyle"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition de la partie documentation : la présence d'au moins un oxygène."
+          "explanation": "Un composé est oxygéné dès que sa molécule contient au moins un atome d'oxygène."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p07_q2",
           "type": "mcq",
-          "prompt": "D'après le document, l'éthanol est notamment utilisé comme :",
+          "prompt": "Outre les boissons alcoolisées, l'éthanol est notamment utilisé comme :",
           "options": [
             "Conservateur des corps",
             "Produit de savonnerie",
@@ -1620,12 +1620,12 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
             "Biocarburant"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le document cite l'éthanol des boissons alcoolisées comme biocarburant ; le formol sert à la conservation des corps."
+          "explanation": "L'éthanol est utilisé comme biocarburant ; c'est le formol qui sert à la conservation des corps."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p07_q3",
           "type": "mcq",
-          "prompt": "Le formol, aldéhyde particulier cité dans le document, est utilisé pour :",
+          "prompt": "Le formol, aldéhyde particulier, est utilisé pour :",
           "options": [
             "La conservation des corps",
             "L'alimentation",
@@ -1638,7 +1638,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p07_q4",
           "type": "mcq",
-          "prompt": "L'acide éthanoïque est l'acide que l'on trouve, d'après le document, dans :",
+          "prompt": "L'acide éthanoïque est l'acide que l'on trouve dans :",
           "options": [
             "Le citron",
             "Les corps gras",
@@ -1651,7 +1651,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p07_q5",
           "type": "mcq",
-          "prompt": "D'après le document, les esters sont utilisés dans :",
+          "prompt": "Les esters sont utilisés dans :",
           "options": [
             "La parfumerie et la savonnerie",
             "La médecine uniquement",
@@ -1664,7 +1664,7 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p07_q6",
           "type": "mcq",
-          "prompt": "Dans la situation d'évaluation, la valeur trouvée pour x est :",
+          "prompt": "Un composé de formule CxH₂ₓO₂ contient 36,36 % d'oxygène en masse (M = 14x + 32). La valeur de x est :",
           "options": [
             "3",
             "5",

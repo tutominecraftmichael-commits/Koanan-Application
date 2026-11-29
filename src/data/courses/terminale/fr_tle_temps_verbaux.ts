@@ -22,7 +22,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
       "order": 1,
       "title": "Le système du récit : présent de narration, passé simple et imparfait",
       "summary": "Distinguer le système du récit et les valeurs du présent de narration, du passé simple et de l'imparfait.",
-      "conceptExplanation": "Le système du récit concerne les textes d'historiens, les romans, les contes, les épopées, les biographies et les fables. Le texte 1 du résumé, extrait de La Princesse de Clèves de Madame de Lafayette (1678), en est un exemple : les préparatifs du mariage, l'arrivée du duc d'Albe et le souper de la reine dauphine y sont racontés au passé.\nLe présent de l'indicatif, dans le système du récit, est appelé présent de narration : il sert à rapporter les faits passés de façon à les rendre plus vivants. Le passé simple présente l'action comme achevée, comme ponctuelle ; il marque une action brève dans le passé qui ne dure pas. L'imparfait présente une action qui dure dans le passé et a une valeur descriptive et itérative.\nDans le texte 1, l'imparfait décrit le décor et les occupations (« Mme de Clèves, qui était occupée à s'habiller »), tandis que le passé simple fait avancer l'action (« elle alla au Louvre plus tard que de coutume »).",
+      "conceptExplanation": "Le système du récit concerne les textes d'historiens, les romans, les contes, les épopées, les biographies et les fables. Un extrait de La Princesse de Clèves de Madame de Lafayette (1678) en est un exemple : les préparatifs du mariage, l'arrivée du duc d'Albe et le souper de la reine dauphine y sont racontés au passé.\nLe présent de l'indicatif, dans le système du récit, est appelé présent de narration : il sert à rapporter les faits passés de façon à les rendre plus vivants. Le passé simple présente l'action comme achevée, comme ponctuelle ; il marque une action brève dans le passé qui ne dure pas. L'imparfait présente une action qui dure dans le passé et a une valeur descriptive et itérative.\nDans cet extrait, l'imparfait décrit le décor et les occupations (« Mme de Clèves, qui était occupée à s'habiller »), tandis que le passé simple fait avancer l'action (« elle alla au Louvre plus tard que de coutume »).",
       "keyRule": "Récit : présent de narration pour rendre vivant, passé simple pour l'action brève et achevée, imparfait pour la durée, la description et la répétition.",
       "formulas": [],
       "workedExample": {
@@ -55,7 +55,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Uniquement les poèmes lyriques"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Liste du résumé : textes d'historiens, romans, contes, épopées, biographies, fables."
+            "explanation": "Le système du récit concerne les textes d'historiens, les romans, les contes, les épopées, les biographies et les fables."
           }
         },
         {
@@ -64,7 +64,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Le présent de narration",
           "stepTheme": "Le présent de narration",
           "stepBadge": "Le présent de narration",
-          "paragraphText": "• Présent de narration : présent de l'indicatif employé dans le système du récit.\nIl sert à rapporter les faits passés de façon à les rendre plus vivants, comme dans l'exemple du résumé : « Hier, je sors faire des courses et qu'est-ce que je vois ? »",
+          "paragraphText": "• Présent de narration : présent de l'indicatif employé dans le système du récit.\nIl sert à rapporter les faits passés de façon à les rendre plus vivants, comme dans : « Hier, je sors faire des courses et qu'est-ce que je vois ? »",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p01_q2",
             "type": "mcq",
@@ -76,7 +76,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Marquer l'antériorité par rapport à l'imparfait"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la valeur donnée par le résumé pour le présent dans le système du récit."
+            "explanation": "Dans le récit, le présent (dit de narration) rapporte des faits passés pour les rendre plus vivants."
           }
         },
         {
@@ -85,7 +85,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Le passé simple",
           "stepTheme": "Le passé simple",
           "stepBadge": "Le passé simple",
-          "paragraphText": "• Passé simple : temps qui présente l'action comme achevée, comme ponctuelle.\nIl marque une action brève dans le passé qui ne dure pas, comme dans l'exemple du résumé tiré de Cheikh Hamidou Kane : « Il répéta la phrase sans broncher ».",
+          "paragraphText": "• Passé simple : temps qui présente l'action comme achevée, comme ponctuelle.\nIl marque une action brève dans le passé qui ne dure pas, comme dans cette phrase de Cheikh Hamidou Kane : « Il répéta la phrase sans broncher ».",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p01_q3",
             "type": "mcq",
@@ -97,7 +97,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Incertaine et souhaitée"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Définition du résumé : action achevée, ponctuelle, brève, qui ne dure pas."
+            "explanation": "Le passé simple présente une action achevée, ponctuelle, brève, qui ne dure pas."
           }
         },
         {
@@ -106,11 +106,11 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "L'imparfait",
           "stepTheme": "L'imparfait",
           "stepBadge": "L'imparfait",
-          "paragraphText": "• Imparfait : temps qui présente une action qui dure dans le passé.\nIl a une valeur descriptive et itérative, comme dans l'exemple du résumé tiré de Diégou Bailly : « Pendant que sa Mercedes avalait des kilomètres, madame Tressia se laissait emporter par la rêverie ».",
+          "paragraphText": "• Imparfait : temps qui présente une action qui dure dans le passé.\nIl a une valeur descriptive et itérative (de répétition), comme dans cette phrase de Diégou Bailly : « Pendant que sa Mercedes avalait des kilomètres, madame Tressia se laissait emporter par la rêverie ».",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p01_q4",
             "type": "mcq",
-            "prompt": "L'imparfait a pour valeurs, selon le résumé :",
+            "prompt": "L'imparfait a pour valeurs :",
             "options": [
               "L'ordre et l'interdiction",
               "Le futur proche uniquement",
@@ -118,7 +118,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "La durée dans le passé, la description et la répétition"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé lui donne une valeur descriptive et itérative, pour une action qui dure dans le passé."
+            "explanation": "L'imparfait présente une action qui dure dans le passé : il a une valeur descriptive et itérative."
           }
         },
         {
@@ -139,7 +139,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Un présent d'énonciation ordinaire du discours"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'exemple est donné par le résumé pour le présent de narration : des faits passés, signalés par hier, rapportés au présent."
+            "explanation": "« Hier » situe les faits dans le passé : le présent les rend plus vivants, c'est un présent de narration."
           }
         },
         {
@@ -148,11 +148,11 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Candide tire son épée",
           "stepTheme": "Candide tire son épée",
           "stepBadge": "Candide tire son épée",
-          "paragraphText": "Exemple 2 du résumé pour le présent de narration, tiré de Candide de Voltaire : « Il lui donna un grand coup du plat de son épée sur le visage. Candide dans l'instant tire la sienne ».\nAprès le passé simple donna, le présent tire rend l'action passée plus vivante.",
+          "paragraphText": "Exemple de présent de narration, tiré de Candide de Voltaire : « Il lui donna un grand coup du plat de son épée sur le visage. Candide dans l'instant tire la sienne ».\nAprès le passé simple donna, le présent tire rend l'action passée plus vivante.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p01_q6",
             "type": "mcq",
-            "prompt": "Dans la citation de Voltaire, le verbe « tire » au présent sert à :",
+            "prompt": "Dans « Il lui donna un grand coup du plat de son épée sur le visage. Candide dans l'instant tire la sienne » (Voltaire), le verbe « tire » au présent sert à :",
             "options": [
               "Exprimer une vérité générale",
               "Rendre un fait passé plus vivant",
@@ -160,7 +160,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Exprimer une éventualité après si"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé cite ce passage comme exemple de présent de narration après un passé simple."
+            "explanation": "Après le passé simple « donna », le présent « tire » rend l'action passée plus vivante : c'est un présent de narration."
           }
         }
       ],
@@ -176,7 +176,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Uniquement les poèmes lyriques"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Liste du résumé : textes d'historiens, romans, contes, épopées, biographies, fables."
+          "explanation": "Le système du récit concerne les textes d'historiens, les romans, les contes, les épopées, les biographies et les fables."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p01_q2",
@@ -189,7 +189,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Marquer l'antériorité par rapport à l'imparfait"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la valeur donnée par le résumé pour le présent dans le système du récit."
+          "explanation": "Dans le récit, le présent (dit de narration) rapporte des faits passés pour les rendre plus vivants."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p01_q3",
@@ -202,12 +202,12 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Incertaine et souhaitée"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Définition du résumé : action achevée, ponctuelle, brève, qui ne dure pas."
+          "explanation": "Le passé simple présente une action achevée, ponctuelle, brève, qui ne dure pas."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p01_q4",
           "type": "mcq",
-          "prompt": "L'imparfait a pour valeurs, selon le résumé :",
+          "prompt": "L'imparfait a pour valeurs :",
           "options": [
             "L'ordre et l'interdiction",
             "Le futur proche uniquement",
@@ -215,7 +215,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "La durée dans le passé, la description et la répétition"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé lui donne une valeur descriptive et itérative, pour une action qui dure dans le passé."
+          "explanation": "L'imparfait présente une action qui dure dans le passé : il a une valeur descriptive et itérative."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p01_q5",
@@ -228,12 +228,12 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Un présent d'énonciation ordinaire du discours"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'exemple est donné par le résumé pour le présent de narration : des faits passés, signalés par hier, rapportés au présent."
+          "explanation": "« Hier » situe les faits dans le passé : le présent les rend plus vivants, c'est un présent de narration."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p01_q6",
           "type": "mcq",
-          "prompt": "Dans la citation de Voltaire, le verbe « tire » au présent sert à :",
+          "prompt": "Dans « Il lui donna un grand coup du plat de son épée sur le visage. Candide dans l'instant tire la sienne » (Voltaire), le verbe « tire » au présent sert à :",
           "options": [
             "Exprimer une vérité générale",
             "Rendre un fait passé plus vivant",
@@ -241,7 +241,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Exprimer une éventualité après si"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé cite ce passage comme exemple de présent de narration après un passé simple."
+          "explanation": "Après le passé simple « donna », le présent « tire » rend l'action passée plus vivante : c'est un présent de narration."
         }
       ]
     },
@@ -250,12 +250,12 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
       "order": 2,
       "title": "L'antériorité dans le récit : plus-que-parfait, passé antérieur et passé composé",
       "summary": "Situer les actions passées les unes par rapport aux autres grâce aux temps composés du récit.",
-      "conceptExplanation": "Le plus-que-parfait indique une action passée à un moment indéterminé avant une autre action passée, exprimée le plus souvent à l'imparfait et aussi au passé composé : il marque l'antériorité par rapport à l'imparfait. Exemple du résumé, tiré d'Ahmadou Kourouma : « Les soleils des indépendances s'étaient annoncés comme un orage lointain ».\nLe passé antérieur indique une action passée à un moment déterminé, avant une autre action passée généralement exprimée au passé simple. Exemple du résumé : « Quand Pierre l'eut rejoint, ils partirent d'un pas fraternel ».\nLe passé composé exprime une action passée par rapport au moment où l'on parle ou écrit ; il peut également exprimer l'éventualité après « si », comme dans l'exemple du résumé : « Hier je suis allé à la plage avec ma famille » pour le premier emploi. Le résumé rappelle enfin que ces temps s'utilisent le plus souvent par couples : présent et passé composé, imparfait et passé simple, imparfait et plus-que-parfait, passé simple et passé antérieur.",
+      "conceptExplanation": "Le plus-que-parfait indique une action passée à un moment indéterminé avant une autre action passée, exprimée le plus souvent à l'imparfait et aussi au passé composé : il marque l'antériorité par rapport à l'imparfait. Exemple tiré d'Ahmadou Kourouma : « Les soleils des indépendances s'étaient annoncés comme un orage lointain ».\nLe passé antérieur indique une action passée à un moment déterminé, avant une autre action passée généralement exprimée au passé simple. Exemple : « Quand Pierre l'eut rejoint, ils partirent d'un pas fraternel ».\nLe passé composé exprime une action passée par rapport au moment où l'on parle ou écrit, comme dans « Hier je suis allé à la plage avec ma famille » ; il peut également exprimer l'éventualité après « si ». Enfin, ces temps s'utilisent le plus souvent par couples : présent et passé composé, imparfait et passé simple, imparfait et plus-que-parfait, passé simple et passé antérieur.",
       "keyRule": "Antériorité : plus-que-parfait avant l'imparfait (moment indéterminé), passé antérieur avant le passé simple (moment déterminé).",
       "formulas": [],
       "workedExample": {
         "title": "Quand Pierre l'eut rejoint",
-        "statement": "Dans l'exemple du résumé « Quand Pierre l'eut rejoint, ils partirent d'un pas fraternel », explique la valeur de « eut rejoint ».",
+        "statement": "Dans la phrase « Quand Pierre l'eut rejoint, ils partirent d'un pas fraternel », explique la valeur de « eut rejoint ».",
         "methodSteps": [
           "« Ils partirent » est au passé simple : c'est l'action de référence, ponctuelle.",
           "« L'eut rejoint » est au passé antérieur : l'action de rejoindre est passée avant le départ.",
@@ -283,7 +283,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Un futur proche"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Définition du résumé : action passée avant une autre action passée, le plus souvent à l'imparfait."
+            "explanation": "Le plus-que-parfait exprime une action passée antérieure à une autre action passée, le plus souvent à l'imparfait."
           }
         },
         {
@@ -292,7 +292,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Le passé antérieur",
           "stepTheme": "Le passé antérieur",
           "stepBadge": "Le passé antérieur",
-          "paragraphText": "• Passé antérieur : temps qui indique une action passée à un moment déterminé, avant une autre action passée généralement exprimée au passé simple.\nExemple du résumé : « Quand Pierre l'eut rejoint, ils partirent d'un pas fraternel ».",
+          "paragraphText": "• Passé antérieur : temps qui indique une action passée à un moment déterminé, avant une autre action passée généralement exprimée au passé simple.\nExemple : « Quand Pierre l'eut rejoint, ils partirent d'un pas fraternel ».",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p02_q2",
             "type": "mcq",
@@ -304,7 +304,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Habituelle et descriptive"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé oppose son moment déterminé au moment indéterminé du plus-que-parfait."
+            "explanation": "Le passé antérieur marque une antériorité à un moment déterminé, alors que le plus-que-parfait marque un moment indéterminé."
           }
         },
         {
@@ -313,11 +313,11 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Le passé composé dans le récit",
           "stepTheme": "Le passé composé dans le récit",
           "stepBadge": "Le passé composé dans le récit",
-          "paragraphText": "Le passé composé exprime une action passée par rapport au moment où l'on parle ou écrit.\nExemple du résumé : « Hier je suis allé à la plage avec ma famille ». Il peut également exprimer l'éventualité après « si ».",
+          "paragraphText": "Le passé composé exprime une action passée par rapport au moment où l'on parle ou écrit.\nExemple : « Hier je suis allé à la plage avec ma famille ». Il peut également exprimer l'éventualité après « si ».",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p02_q3",
             "type": "mcq",
-            "prompt": "Selon le résumé, le passé composé peut exprimer :",
+            "prompt": "Le passé composé peut exprimer :",
             "options": [
               "Uniquement une description durable",
               "Une action passée par rapport au moment où l'on parle, et l'éventualité après si",
@@ -325,7 +325,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Une vérité générale"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les deux emplois donnés par le résumé pour le passé composé."
+            "explanation": "Le passé composé exprime une action passée par rapport au moment de parole, et peut aussi exprimer l'éventualité après « si »."
           }
         },
         {
@@ -334,11 +334,11 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Les temps par couples",
           "stepTheme": "Les temps par couples",
           "stepBadge": "Les temps par couples",
-          "paragraphText": "Le résumé indique que les temps du récit s'utilisent le plus souvent par couples.\nLes couples cités sont : présent et passé composé, imparfait et passé simple, imparfait et plus-que-parfait, passé simple et passé antérieur.",
+          "paragraphText": "Les temps du récit s'utilisent le plus souvent par couples.\nCes couples sont : présent et passé composé, imparfait et passé simple, imparfait et plus-que-parfait, passé simple et passé antérieur.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p02_q4",
             "type": "mcq",
-            "prompt": "Parmi les couples cités par le résumé, on trouve :",
+            "prompt": "Les temps du récit s'utilisent souvent par couples. Parmi ces couples, on trouve :",
             "options": [
               "Présent et futur simple uniquement",
               "Subjonctif et impératif",
@@ -346,7 +346,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Passé antérieur et futur proche"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "L'imparfait et le plus-que-parfait forment l'un des quatre couples listés dans la remarque du résumé."
+            "explanation": "Les quatre couples sont : présent / passé composé, imparfait / passé simple, imparfait / plus-que-parfait, passé simple / passé antérieur."
           }
         },
         {
@@ -355,11 +355,11 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Moment déterminé ou indéterminé",
           "stepTheme": "Moment déterminé ou indéterminé",
           "stepBadge": "Moment déterminé ou indéterminé",
-          "paragraphText": "Piège : confondre plus-que-parfait et passé antérieur, qui expriment tous deux une antériorité.\nLe résumé les distingue par le moment : indéterminé pour le plus-que-parfait, déterminé pour le passé antérieur, et par le temps de référence : imparfait contre passé simple.",
+          "paragraphText": "Piège : confondre plus-que-parfait et passé antérieur, qui expriment tous deux une antériorité.\nOn les distingue par le moment : indéterminé pour le plus-que-parfait, déterminé pour le passé antérieur, et par le temps de référence : imparfait contre passé simple.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p02_q5",
             "type": "mcq",
-            "prompt": "Ce qui distingue le passé antérieur du plus-que-parfait, selon le résumé, c'est :",
+            "prompt": "Ce qui distingue le passé antérieur du plus-que-parfait, c'est :",
             "options": [
               "La personne du verbe",
               "Le moment déterminé de l'action antérieure et la référence au passé simple",
@@ -376,11 +376,11 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Les soleils des indépendances",
           "stepTheme": "Les soleils des indépendances",
           "stepBadge": "Les soleils des indépendances",
-          "paragraphText": "Exemple du résumé pour le plus-que-parfait, tiré d'Ahmadou Kourouma : « Les soleils des indépendances s'étaient annoncés comme un orage lointain ».\nLe verbe s'étaient annoncés situe l'annonce avant un autre moment passé du récit.",
+          "paragraphText": "Exemple de plus-que-parfait, tiré d'Ahmadou Kourouma : « Les soleils des indépendances s'étaient annoncés comme un orage lointain ».\nLe verbe s'étaient annoncés situe l'annonce avant un autre moment passé du récit.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p02_q6",
             "type": "mcq",
-            "prompt": "Dans la citation de Kourouma, « s'étaient annoncés » est :",
+            "prompt": "Dans « Les soleils des indépendances s'étaient annoncés comme un orage lointain » (Kourouma), le verbe « s'étaient annoncés » est :",
             "options": [
               "Au passé simple",
               "A l'imparfait",
@@ -388,7 +388,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Au plus-que-parfait"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé donne cette phrase comme exemple du plus-que-parfait, marque d'antériorité par rapport à l'imparfait."
+            "explanation": "Auxiliaire être à l'imparfait (« s'étaient ») et participe passé (« annoncés ») : c'est un plus-que-parfait, marque d'antériorité."
           }
         }
       ],
@@ -404,7 +404,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Un futur proche"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Définition du résumé : action passée avant une autre action passée, le plus souvent à l'imparfait."
+          "explanation": "Le plus-que-parfait exprime une action passée antérieure à une autre action passée, le plus souvent à l'imparfait."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p02_q2",
@@ -417,12 +417,12 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Habituelle et descriptive"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé oppose son moment déterminé au moment indéterminé du plus-que-parfait."
+          "explanation": "Le passé antérieur marque une antériorité à un moment déterminé, alors que le plus-que-parfait marque un moment indéterminé."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p02_q3",
           "type": "mcq",
-          "prompt": "Selon le résumé, le passé composé peut exprimer :",
+          "prompt": "Le passé composé peut exprimer :",
           "options": [
             "Uniquement une description durable",
             "Une action passée par rapport au moment où l'on parle, et l'éventualité après si",
@@ -430,12 +430,12 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Une vérité générale"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les deux emplois donnés par le résumé pour le passé composé."
+          "explanation": "Le passé composé exprime une action passée par rapport au moment de parole, et peut aussi exprimer l'éventualité après « si »."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p02_q4",
           "type": "mcq",
-          "prompt": "Parmi les couples cités par le résumé, on trouve :",
+          "prompt": "Les temps du récit s'utilisent souvent par couples. Parmi ces couples, on trouve :",
           "options": [
             "Présent et futur simple uniquement",
             "Subjonctif et impératif",
@@ -443,12 +443,12 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Passé antérieur et futur proche"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "L'imparfait et le plus-que-parfait forment l'un des quatre couples listés dans la remarque du résumé."
+          "explanation": "Les quatre couples sont : présent / passé composé, imparfait / passé simple, imparfait / plus-que-parfait, passé simple / passé antérieur."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p02_q5",
           "type": "mcq",
-          "prompt": "Ce qui distingue le passé antérieur du plus-que-parfait, selon le résumé, c'est :",
+          "prompt": "Ce qui distingue le passé antérieur du plus-que-parfait, c'est :",
           "options": [
             "La personne du verbe",
             "Le moment déterminé de l'action antérieure et la référence au passé simple",
@@ -461,7 +461,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p02_q6",
           "type": "mcq",
-          "prompt": "Dans la citation de Kourouma, « s'étaient annoncés » est :",
+          "prompt": "Dans « Les soleils des indépendances s'étaient annoncés comme un orage lointain » (Kourouma), le verbe « s'étaient annoncés » est :",
           "options": [
             "Au passé simple",
             "A l'imparfait",
@@ -469,7 +469,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Au plus-que-parfait"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé donne cette phrase comme exemple du plus-que-parfait, marque d'antériorité par rapport à l'imparfait."
+          "explanation": "Auxiliaire être à l'imparfait (« s'étaient ») et participe passé (« annoncés ») : c'est un plus-que-parfait, marque d'antériorité."
         }
       ]
     },
@@ -478,7 +478,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
       "order": 3,
       "title": "Le système du discours et les valeurs du présent",
       "summary": "Distinguer le système du discours et les valeurs du présent, du passé composé et du futur dans le discours.",
-      "conceptExplanation": "Le système du discours concerne les essais, les pièces de théâtre, les poèmes lyriques et les manifestes. Les textes qui relèvent du discours se caractérisent par le présent, le passé composé et le futur, qui situent l'énoncé par rapport au moment de l'énonciation. Le texte 2 du résumé, la lettre de Gustave Flaubert à Louise Colet du 16 février 1852, relève de ce système : Flaubert y parle de Ronsard et de sa lecture du matin au présent et au passé composé, en s'adressant directement à sa correspondante.\nDans le discours, le présent exprime une action qui se déroule au moment où l'on parle, comme « Je vous remercie de votre lettre » ; il peut aussi exprimer une vérité générale, comme « La terre tourne autour du soleil » ; il peut également exprimer un futur proche, comme « Je pars dans une semaine ».\nLe résumé remarque enfin que les temps verbaux étudiés dans le récit peuvent se retrouver dans le discours, par exemple l'imparfait dans « Il y a deux ans, j'avais une voiture » ou le passé composé dans « Ma mère s'est levée ce matin de bonne humeur ».",
+      "conceptExplanation": "Le système du discours concerne les essais, les pièces de théâtre, les poèmes lyriques et les manifestes. Les textes qui relèvent du discours se caractérisent par le présent, le passé composé et le futur, qui situent l'énoncé par rapport au moment de l'énonciation. Une lettre de Gustave Flaubert à Louise Colet (16 février 1852) en est un exemple : Flaubert y parle de Ronsard et de sa lecture du matin au présent et au passé composé, en s'adressant directement à sa correspondante.\nDans le discours, le présent exprime une action qui se déroule au moment où l'on parle, comme « Je vous remercie de votre lettre » ; il peut aussi exprimer une vérité générale, comme « La terre tourne autour du soleil » ; il peut également exprimer un futur proche, comme « Je pars dans une semaine ».\nEnfin, les temps verbaux étudiés dans le récit peuvent se retrouver dans le discours, par exemple l'imparfait dans « Il y a deux ans, j'avais une voiture » ou le passé composé dans « Ma mère s'est levée ce matin de bonne humeur ».",
       "keyRule": "Discours : l'énoncé se situe par rapport au moment de l'énonciation, avec le présent, le passé composé et le futur.",
       "formulas": [],
       "workedExample": {
@@ -511,7 +511,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Uniquement les épopées"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Liste du résumé pour le discours, à opposer à celle du récit : romans, contes, épopées, biographies, fables."
+            "explanation": "Le discours concerne les essais, les pièces de théâtre, les poèmes lyriques et les manifestes ; le récit, les romans, contes, épopées, biographies et fables."
           }
         },
         {
@@ -532,7 +532,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "A la naissance du héros"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la caractéristique donnée par le résumé pour les temps du discours."
+            "explanation": "Dans le discours, les temps se repèrent par rapport au moment où l'on parle ou écrit : le moment de l'énonciation."
           }
         },
         {
@@ -541,7 +541,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Le présent d'énonciation",
           "stepTheme": "Le présent d'énonciation",
           "stepBadge": "Le présent d'énonciation",
-          "paragraphText": "• Présent du discours : présent qui exprime une action qui se déroule au moment où l'on parle.\nExemple du résumé : « Je vous remercie de votre lettre ».",
+          "paragraphText": "• Présent du discours : présent qui exprime une action qui se déroule au moment où l'on parle.\nExemple : « Je vous remercie de votre lettre ».",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p03_q3",
             "type": "mcq",
@@ -553,7 +553,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Un futur proche"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le premier emploi du présent dans le discours selon le résumé : l'action coïncide avec le moment de parole."
+            "explanation": "Remercier se fait au moment même où l'on parle : c'est un présent d'énonciation."
           }
         },
         {
@@ -574,7 +574,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Une vérité générale"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé donne cette phrase comme exemple du présent de vérité générale dans le discours."
+            "explanation": "Ce fait est vrai en tout temps : c'est un présent de vérité générale."
           }
         },
         {
@@ -583,19 +583,19 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Un temps du récit dans le discours",
           "stepTheme": "Un temps du récit dans le discours",
           "stepBadge": "Un temps du récit dans le discours",
-          "paragraphText": "Piège : croire qu'un temps du récit ne peut jamais apparaître dans le discours.\nLe résumé remarque que les temps étudiés dans le récit peuvent se retrouver dans le discours, comme l'imparfait dans « Il y a deux ans, j'avais une voiture », rapporté par Serge.",
+          "paragraphText": "Piège : croire qu'un temps du récit ne peut jamais apparaître dans le discours.\nLes temps étudiés dans le récit peuvent se retrouver dans le discours, comme l'imparfait dans « Il y a deux ans, j'avais une voiture ».",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p03_q5",
             "type": "mcq",
-            "prompt": "Selon la remarque du résumé, les temps du récit dans le discours :",
+            "prompt": "Les temps du récit, employés dans le discours :",
             "options": [
               "Sont impossibles",
               "Peuvent s'y retrouver, comme l'imparfait ou le passé composé",
               "Transforment le texte en roman",
-              "Doivent toujours être corrigés"
+              "Doivent toujours être évités"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La remarque donne deux exemples : l'imparfait chez Serge et le passé composé pour la mère levée de bonne humeur."
+            "explanation": "Par exemple l'imparfait dans « Il y a deux ans, j'avais une voiture » ou le passé composé dans « Ma mère s'est levée ce matin de bonne humeur »."
           }
         },
         {
@@ -604,7 +604,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Je pars dans une semaine",
           "stepTheme": "Je pars dans une semaine",
           "stepBadge": "Je pars dans une semaine",
-          "paragraphText": "Exemple du résumé : « Je pars dans une semaine ».\nLe verbe est au présent, mais l'action de partir est située dans un futur proche par rapport au moment de l'énonciation.",
+          "paragraphText": "Exemple : « Je pars dans une semaine ».\nLe verbe est au présent, mais l'action de partir est située dans un futur proche par rapport au moment de l'énonciation.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p03_q6",
             "type": "mcq",
@@ -616,7 +616,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Une description durable"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'exemple du résumé pour le présent à valeur de futur proche dans le système du discours."
+            "explanation": "« Dans une semaine » situe le départ dans l'avenir : le présent a ici une valeur de futur proche."
           }
         }
       ],
@@ -632,7 +632,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Uniquement les épopées"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Liste du résumé pour le discours, à opposer à celle du récit : romans, contes, épopées, biographies, fables."
+          "explanation": "Le discours concerne les essais, les pièces de théâtre, les poèmes lyriques et les manifestes ; le récit, les romans, contes, épopées, biographies et fables."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p03_q2",
@@ -645,7 +645,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "A la naissance du héros"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la caractéristique donnée par le résumé pour les temps du discours."
+          "explanation": "Dans le discours, les temps se repèrent par rapport au moment où l'on parle ou écrit : le moment de l'énonciation."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p03_q3",
@@ -658,7 +658,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Un futur proche"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le premier emploi du présent dans le discours selon le résumé : l'action coïncide avec le moment de parole."
+          "explanation": "Remercier se fait au moment même où l'on parle : c'est un présent d'énonciation."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p03_q4",
@@ -671,20 +671,20 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Une vérité générale"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé donne cette phrase comme exemple du présent de vérité générale dans le discours."
+          "explanation": "Ce fait est vrai en tout temps : c'est un présent de vérité générale."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p03_q5",
           "type": "mcq",
-          "prompt": "Selon la remarque du résumé, les temps du récit dans le discours :",
+          "prompt": "Les temps du récit, employés dans le discours :",
           "options": [
             "Sont impossibles",
             "Peuvent s'y retrouver, comme l'imparfait ou le passé composé",
             "Transforment le texte en roman",
-            "Doivent toujours être corrigés"
+            "Doivent toujours être évités"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La remarque donne deux exemples : l'imparfait chez Serge et le passé composé pour la mère levée de bonne humeur."
+          "explanation": "Par exemple l'imparfait dans « Il y a deux ans, j'avais une voiture » ou le passé composé dans « Ma mère s'est levée ce matin de bonne humeur »."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p03_q6",
@@ -697,7 +697,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Une description durable"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'exemple du résumé pour le présent à valeur de futur proche dans le système du discours."
+          "explanation": "« Dans une semaine » situe le départ dans l'avenir : le présent a ici une valeur de futur proche."
         }
       ]
     },
@@ -706,19 +706,19 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
       "order": 4,
       "title": "Les modes : subjonctif, conditionnel et impératif",
       "summary": "Reconnaître les valeurs du subjonctif, du conditionnel et de l'impératif.",
-      "conceptExplanation": "Le subjonctif est un mode personnel qui exprime le souhait, l'éventualité, c'est-à-dire une action incertaine. Il se rencontre souvent après un verbe de volonté ou de sentiment (vouloir, désirer, craindre) dans une proposition subordonnée introduite par « que ». Exemple du résumé : « Il désire que je sorte », au subjonctif présent.\nLe conditionnel exprime des faits irréels ou possibles mais dont la réalisation est soumise à une condition. Exemple du résumé : « Si je révisais mes leçons et faisais mes exercices, je réussirais », au conditionnel présent.\nL'impératif s'emploie dans des phrases de type injonctif et sert à exprimer un ordre, un conseil, une demande ou une interdiction. Exemple du résumé : « Ecoutez les conseils de vos parents afin de réussir dans la vie », qui a valeur de conseil. Le texte 3 du résumé, texte inédit d'un père à son fils sur un chantier, illustre l'impératif dans le discours direct : « Quitte ces lieux » y est un ordre.",
+      "conceptExplanation": "Le subjonctif est un mode personnel qui exprime le souhait, l'éventualité, c'est-à-dire une action incertaine. Il se rencontre souvent après un verbe de volonté ou de sentiment (vouloir, désirer, craindre) dans une proposition subordonnée introduite par « que ». Exemple : « Il désire que je sorte », au subjonctif présent.\nLe conditionnel exprime des faits irréels ou possibles mais dont la réalisation est soumise à une condition. Exemple : « Si je révisais mes leçons et faisais mes exercices, je réussirais », au conditionnel présent.\nL'impératif s'emploie dans des phrases de type injonctif et sert à exprimer un ordre, un conseil, une demande ou une interdiction. Exemple : « Ecoutez les conseils de vos parents afin de réussir dans la vie », qui a valeur de conseil. Dans un texte où un père parle à son fils sur un chantier, « Quitte ces lieux » est un ordre.",
       "keyRule": "Subjonctif : souhait et éventualité après que ; conditionnel : fait possible soumis à condition ; impératif : ordre, conseil, demande, interdiction.",
       "formulas": [],
       "workedExample": {
-        "title": "Quitte ces lieux (texte 3)",
-        "statement": "Dans le texte 3, le père dit à son fils : « Quitte ces lieux ». Identifie le mode et sa valeur.",
+        "title": "Quitte ces lieux",
+        "statement": "Sur un chantier, un père dit à son fils : « Quitte ces lieux ». Identifie le mode et sa valeur.",
         "methodSteps": [
           "« Quitte » n'a pas de sujet exprimé et s'adresse directement au fils : c'est un impératif.",
           "La phrase est de type injonctif : elle ne décrit pas, elle impose une action.",
           "Le père, maître du chantier, ordonne à son fils de partir après avoir dépassé les bornes.",
           "La valeur est donc celle d'un ordre."
         ],
-        "conclusion": "Impératif à valeur d'ordre, comme le définit le résumé pour les phrases injonctives."
+        "conclusion": "Le verbe est à l'impératif (phrase injonctive, sans sujet exprimé) et il a ici la valeur d'un ordre."
       },
       "structuredSteps": [
         {
@@ -739,7 +739,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Une vérité générale"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Définition du résumé, avec les verbes déclencheurs vouloir, désirer, craindre."
+            "explanation": "Le subjonctif exprime le souhait et l'éventualité ; il suit souvent un verbe comme vouloir, désirer ou craindre."
           }
         },
         {
@@ -748,7 +748,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Il désire que je sorte",
           "stepTheme": "Il désire que je sorte",
           "stepBadge": "Il désire que je sorte",
-          "paragraphText": "Exemple du résumé : « Il désire que je sorte ».\nAprès le verbe de volonté désirer, la subordonnée introduite par que est au subjonctif présent : sorte.",
+          "paragraphText": "Exemple : « Il désire que je sorte ».\nAprès le verbe de volonté désirer, la subordonnée introduite par que est au subjonctif présent : sorte.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p04_q2",
             "type": "mcq",
@@ -760,7 +760,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Au passé simple"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé identifie un subjonctif présent après le verbe de volonté désirer et la conjonction que."
+            "explanation": "Après le verbe de volonté « désirer » et la conjonction « que », le verbe est au subjonctif présent."
           }
         },
         {
@@ -769,7 +769,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Le conditionnel",
           "stepTheme": "Le conditionnel",
           "stepBadge": "Le conditionnel",
-          "paragraphText": "• Conditionnel : mode qui exprime des faits irréels ou possibles mais dont la réalisation est soumise à une condition.\nExemple du résumé : « Si je révisais mes leçons et faisais mes exercices, je réussirais ».",
+          "paragraphText": "• Conditionnel : mode qui exprime des faits irréels ou possibles mais dont la réalisation est soumise à une condition.\nExemple : « Si je révisais mes leçons et faisais mes exercices, je réussirais ».",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p04_q3",
             "type": "mcq",
@@ -781,7 +781,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Vrais en tout temps"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Définition du résumé : la réalisation du fait dépend d'une condition, souvent introduite par si avec l'imparfait."
+            "explanation": "Le conditionnel exprime un fait dont la réalisation dépend d'une condition, souvent introduite par si avec l'imparfait."
           }
         },
         {
@@ -802,7 +802,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Un ordre, un conseil, une demande ou une interdiction"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Ce sont les quatre valeurs listées par le résumé pour l'impératif dans les phrases injonctives."
+            "explanation": "L'impératif, mode des phrases injonctives, exprime un ordre, un conseil, une demande ou une interdiction."
           }
         },
         {
@@ -811,7 +811,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Conditionnel ou futur",
           "stepTheme": "Conditionnel ou futur",
           "stepBadge": "Conditionnel ou futur",
-          "paragraphText": "Piège : « je réussirais » n'est pas un futur simple, malgré sa ressemblance.\nDans l'exemple du résumé, la réussite dépend de la condition « si je révisais mes leçons » : c'est un conditionnel présent, fait possible soumis à condition.",
+          "paragraphText": "Piège : « je réussirais » n'est pas un futur simple, malgré sa ressemblance.\nDans « Si je révisais mes leçons, je réussirais », la réussite dépend de la condition « si je révisais » : c'est un conditionnel présent, fait possible soumis à condition.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p04_q5",
             "type": "mcq",
@@ -823,7 +823,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "A l'impératif"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé identifie un conditionnel présent : fait possible dont la réalisation est soumise à la condition introduite par si."
+            "explanation": "La terminaison -rais et la condition « si + imparfait » signalent le conditionnel présent (le futur serait « réussirai »)."
           }
         },
         {
@@ -832,11 +832,11 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Repérer le mode par son déclencheur",
           "stepTheme": "Repérer le mode par son déclencheur",
           "stepBadge": "Repérer le mode par son déclencheur",
-          "paragraphText": "Méthode du résumé : chaque mode a ses indices.\nVerbe de volonté ou de sentiment suivi de que pour le subjonctif, si de condition pour le conditionnel, phrase injonctive sans sujet pour l'impératif.",
+          "paragraphText": "Méthode : chaque mode a ses indices.\nVerbe de volonté ou de sentiment suivi de que pour le subjonctif, si de condition pour le conditionnel, phrase injonctive sans sujet pour l'impératif.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p04_q6",
             "type": "mcq",
-            "prompt": "Pour reconnaître le subjonctif, l'indice le plus sûr selon le résumé est :",
+            "prompt": "Pour reconnaître le subjonctif, l'indice le plus sûr est :",
             "options": [
               "La présence d'un verbe de volonté ou de sentiment suivi de que",
               "La présence d'un décor à l'imparfait",
@@ -844,7 +844,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "La présence d'un point d'exclamation seul"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé rattache le subjonctif aux verbes vouloir, désirer, craindre et à la subordonnée en que."
+            "explanation": "Le subjonctif apparaît souvent après un verbe comme vouloir, désirer ou craindre, dans une subordonnée en « que »."
           }
         }
       ],
@@ -860,7 +860,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Une vérité générale"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Définition du résumé, avec les verbes déclencheurs vouloir, désirer, craindre."
+          "explanation": "Le subjonctif exprime le souhait et l'éventualité ; il suit souvent un verbe comme vouloir, désirer ou craindre."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p04_q2",
@@ -873,7 +873,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Au passé simple"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé identifie un subjonctif présent après le verbe de volonté désirer et la conjonction que."
+          "explanation": "Après le verbe de volonté « désirer » et la conjonction « que », le verbe est au subjonctif présent."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p04_q3",
@@ -886,7 +886,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Vrais en tout temps"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Définition du résumé : la réalisation du fait dépend d'une condition, souvent introduite par si avec l'imparfait."
+          "explanation": "Le conditionnel exprime un fait dont la réalisation dépend d'une condition, souvent introduite par si avec l'imparfait."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p04_q4",
@@ -899,7 +899,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Un ordre, un conseil, une demande ou une interdiction"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Ce sont les quatre valeurs listées par le résumé pour l'impératif dans les phrases injonctives."
+          "explanation": "L'impératif, mode des phrases injonctives, exprime un ordre, un conseil, une demande ou une interdiction."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p04_q5",
@@ -912,12 +912,12 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "A l'impératif"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé identifie un conditionnel présent : fait possible dont la réalisation est soumise à la condition introduite par si."
+          "explanation": "La terminaison -rais et la condition « si + imparfait » signalent le conditionnel présent (le futur serait « réussirai »)."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p04_q6",
           "type": "mcq",
-          "prompt": "Pour reconnaître le subjonctif, l'indice le plus sûr selon le résumé est :",
+          "prompt": "Pour reconnaître le subjonctif, l'indice le plus sûr est :",
           "options": [
             "La présence d'un verbe de volonté ou de sentiment suivi de que",
             "La présence d'un décor à l'imparfait",
@@ -925,7 +925,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "La présence d'un point d'exclamation seul"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé rattache le subjonctif aux verbes vouloir, désirer, craindre et à la subordonnée en que."
+          "explanation": "Le subjonctif apparaît souvent après un verbe comme vouloir, désirer ou craindre, dans une subordonnée en « que »."
         }
       ]
     },
@@ -933,8 +933,8 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
       "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p05",
       "order": 5,
       "title": "Identifier les temps du récit et du discours en contexte",
-      "summary": "Appliquer le traitement de l'évaluation sur le texte de Balzac, Une ténébreuse affaire.",
-      "conceptExplanation": "La situation d'évaluation propose un extrait d'Une ténébreuse affaire de Balzac (1843), mêlant dialogue et narration sur Michu, régisseur de Gondreville. Son traitement distingue les deux systèmes dans le même texte.\nDans le récit : le passé simple avec « siffla » et « accourut » pour les actions ponctuelles ; l'imparfait avec « démontrait », « était » et « inspirait » pour les descriptions et les habitudes ; le plus-que-parfait avec « étaient partagées » selon le traitement ; le futur simple avec « achèveront » dans une intervention du narrateur. Dans le discours, c'est-à-dire dans les paroles des personnages : le présent avec « est », « rôde » et « dit », situés au moment de l'énonciation, et le passé simple « demanda » qui introduit la prise de parole dans la narration.\nCe texte montre donc que récit et discours coexistent : le dialogue relève du discours par ses présents d'énonciation, tandis que la narration qui l'encadre relève du récit par son couple imparfait et passé simple.",
+      "summary": "Repérer le récit et le discours dans un extrait de Balzac, Une ténébreuse affaire.",
+      "conceptExplanation": "Exemple : un extrait d'Une ténébreuse affaire de Balzac (1843) mêle dialogue et narration sur Michu, régisseur de Gondreville. On y distingue les deux systèmes dans le même texte.\nDans le récit : le passé simple avec « siffla » et « accourut » pour les actions ponctuelles ; l'imparfait avec « démontrait », « était » et « inspirait » pour les descriptions et les habitudes ; le plus-que-parfait avec « étaient partagées » ; le futur simple avec « achèveront » dans une intervention du narrateur. Dans le discours, c'est-à-dire dans les paroles des personnages : le présent avec « est », « rôde » et « dit », situés au moment de l'énonciation, et le passé simple « demanda » qui introduit la prise de parole dans la narration.\nCe texte montre donc que récit et discours coexistent : le dialogue relève du discours par ses présents d'énonciation, tandis que la narration qui l'encadre relève du récit par son couple imparfait et passé simple.",
       "keyRule": "Dans un texte mixte, sépare les paroles (discours, présents d'énonciation) de la narration (récit, imparfait et passé simple).",
       "formulas": [],
       "workedExample": {
