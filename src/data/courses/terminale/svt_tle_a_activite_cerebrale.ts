@@ -24,7 +24,7 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
       "keyRule": "Aires motrices en avant du sillon de Rolando, dans le lobe frontal : aire motrice pour les mouvements intentionnels, aire psychomotrice pour la coordination, l'écriture et le langage parlé.",
       "formulas": [],
       "workedExample": {
-        "title": "Associer lobes et aires (activité d'application 1)",
+        "title": "Associer lobes et aires",
         "statement": "Associe chaque lobe à ses aires : frontal, occipital, pariétal, temporal ; aires proposées : visuelle, sensibilité générale, motrice, psychomotrice, langage parlé.",
         "methodSteps": [
           "Le lobe frontal porte l'aire motrice et l'aire psychomotrice.",
@@ -32,7 +32,7 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "Le lobe pariétal porte l'aire de la sensibilité générale.",
           "Le lobe temporal est associé dans le corrigé à l'aire du langage parlé proposée dans l'exercice."
         ],
-        "conclusion": "Corrigé de la leçon : frontal-motrice et psychomotrice ; occipital-visuelle ; pariétal-sensibilité générale ; temporal-langage parlé."
+        "conclusion": "Frontal : aires motrice et psychomotrice ; occipital : aire visuelle ; pariétal : sensibilité générale ; temporal : langage parlé."
       },
       "structuredSteps": [
         {
@@ -125,11 +125,11 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "stepTitle": "Chaque aire a sa fonction",
           "stepTheme": "Chaque aire a sa fonction",
           "stepBadge": "Chaque aire a sa fonction",
-          "paragraphText": "Piège : l'activité d'application corrige deux affirmations fausses.\nLe langage chez l'Homme n'est pas contrôlé par les aires auditives, et chaque aire cérébrale ne commande pas n'importe quelle fonction : les aires sont spécialisées.",
+          "paragraphText": "Piège : deux affirmations fréquentes sont fausses.\nLe langage chez l'Homme n'est pas contrôlé par les aires auditives, et chaque aire cérébrale ne commande pas n'importe quelle fonction : les aires sont spécialisées.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p01_q5",
             "type": "mcq",
-            "prompt": "Selon le corrigé de l'activité d'application, « le langage est contrôlé par les aires auditives » est :",
+            "prompt": "L'affirmation « le langage est contrôlé par les aires auditives » est :",
             "options": [
               "Vrai",
               "Vrai seulement chez l'enfant",
@@ -137,7 +137,7 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
               "Faux"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Corrigé de la leçon : affirmation 1 fausse, affirmation 2 fausse, affirmation 3 (la mémoire est une manifestation de l'activité cérébrale) vraie."
+            "explanation": "Le langage dépend d'aires spécialisées du langage, pas des aires auditives : l'affirmation est fausse. En revanche, la mémoire est bien une manifestation de l'activité cérébrale."
           }
         },
         {
@@ -218,7 +218,7 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p01_q5",
           "type": "mcq",
-          "prompt": "Selon le corrigé de l'activité d'application, « le langage est contrôlé par les aires auditives » est :",
+          "prompt": "L'affirmation « le langage est contrôlé par les aires auditives » est :",
           "options": [
             "Vrai",
             "Vrai seulement chez l'enfant",
@@ -226,7 +226,7 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
             "Faux"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Corrigé de la leçon : affirmation 1 fausse, affirmation 2 fausse, affirmation 3 (la mémoire est une manifestation de l'activité cérébrale) vraie."
+          "explanation": "Le langage dépend d'aires spécialisées du langage, pas des aires auditives : l'affirmation est fausse. En revanche, la mémoire est bien une manifestation de l'activité cérébrale."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p01_q6",
@@ -252,14 +252,14 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
       "keyRule": "En arrière du sillon de Rolando : occipital pour voir et reconnaître, temporal pour entendre et comprendre, plus sensibilité générale et compréhension des mots.",
       "formulas": [],
       "workedExample": {
-        "title": "Le camarade victime d'une commotion cérébrale (situation d'évaluation)",
+        "title": "Un camarade victime d'une commotion cérébrale",
         "statement": "Après un choc à la tête, un élève voit des éclairs lumineux, ne reconnaît plus les membres de sa famille et ne peut plus articuler un mot entendu. Quelles aires sont impliquées ?",
         "methodSteps": [
           "Ne plus reconnaître les visages et voir des éclairs renvoient à l'aire psycho-visuelle, qui permet de reconnaître les objets et les personnes.",
           "Entendre un mot sans pouvoir l'articuler, sans paralysie de la langue, renvoie à l'aire d'articulation du langage verbal.",
           "Le corrigé nomme donc deux aires impliquées : l'aire d'articulation du langage verbal et l'aire psycho-visuelle."
         ],
-        "conclusion": "Corrigé de la leçon : lésions au niveau de l'aire psycho-visuelle et de l'aire d'articulation du langage verbal."
+        "conclusion": "Il voit des éclairs mais ne reconnaît plus ses proches et n'articule plus : lésions de l'aire psycho-visuelle et de l'aire d'articulation du langage verbal."
       },
       "structuredSteps": [
         {
@@ -310,7 +310,7 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "stepTitle": "Voir et reconnaître sont deux rôles liés",
           "stepTheme": "Voir et reconnaître sont deux rôles liés",
           "stepBadge": "Voir et reconnaître sont deux rôles liés",
-          "paragraphText": "L'aire visuelle permet de voir, tandis que l'aire psycho-visuelle permet de reconnaître ce qui est vu.\nC'est pourquoi une lésion psycho-visuelle peut laisser la vue tout en empêchant la reconnaissance des personnes, comme dans la situation d'évaluation.",
+          "paragraphText": "L'aire visuelle permet de voir, tandis que l'aire psycho-visuelle permet de reconnaître ce qui est vu.\nC'est pourquoi une lésion psycho-visuelle peut laisser la vue tout en empêchant la reconnaissance des personnes, par exemple après une commotion cérébrale.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p02_q3",
             "type": "mcq",
@@ -322,20 +322,20 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
               "L'aire auditive"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé de la situation d'évaluation attribue la non-reconnaissance des proches à des lésions de l'aire psycho-visuelle."
+            "explanation": "Ne plus reconnaître ses proches tout en voyant traduit une lésion de l'aire psycho-visuelle."
           }
         },
         {
           "stepNumber": 4,
           "stepKind": "methode",
-          "stepTitle": "Identifier les aires sur le document",
-          "stepTheme": "Identifier les aires sur le document",
-          "stepBadge": "Identifier les aires sur le document",
-          "paragraphText": "Méthode du corrigé : repérer d'abord le sillon de Rolando, puis classer les aires.\nAires motrices du document : aire motrice, aire motrice des muscles de la langue, aire d'articulation du langage verbal ; aires de la sensibilité : aires visuelle, psycho-visuelle, auditive et psycho-auditive.",
+          "stepTitle": "Classer les aires du cortex",
+          "stepTheme": "Classer les aires du cortex",
+          "stepBadge": "Classer les aires du cortex",
+          "paragraphText": "Méthode : repérer d'abord le sillon de Rolando, puis classer les aires.\nAires motrices : aire motrice, aire motrice des muscles de la langue, aire d'articulation du langage verbal ; aires de la sensibilité : aires visuelle, psycho-visuelle, auditive et psycho-auditive.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p02_q4",
             "type": "mcq",
-            "prompt": "Dans le document de la situation d'évaluation, l'aire motrice des muscles de la langue est classée parmi :",
+            "prompt": "Sur une vue du cortex cérébral, l'aire motrice des muscles de la langue est classée parmi :",
             "options": [
               "Les aires de la sensibilité",
               "Les aires motrices",
@@ -343,7 +343,7 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
               "Les lobes"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé la range avec l'aire motrice et l'aire d'articulation du langage verbal, parmi les aires motrices."
+            "explanation": "Elle commande des muscles : elle se range avec l'aire motrice et l'aire d'articulation du langage verbal, parmi les aires motrices."
           }
         },
         {
@@ -352,11 +352,11 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "stepTitle": "Localisations fausses à repérer",
           "stepTheme": "Localisations fausses à repérer",
           "stepBadge": "Localisations fausses à repérer",
-          "paragraphText": "Piège de l'activité d'application 2 : plusieurs localisations proposées sont fausses.\nL'aire auditive n'est pas dans le lobe frontal, l'aire motrice n'est pas dans le lobe temporal et la sensibilité générale n'est pas en avant du sillon de Rolando.",
+          "paragraphText": "Piège : plusieurs localisations courantes sont fausses.\nL'aire auditive n'est pas dans le lobe frontal, l'aire motrice n'est pas dans le lobe temporal et la sensibilité générale n'est pas en avant du sillon de Rolando.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p02_q5",
             "type": "mcq",
-            "prompt": "Selon le corrigé de l'activité d'application 2, « l'aire psychomotrice est localisée dans le lobe frontal » est :",
+            "prompt": "L'affirmation « l'aire psychomotrice est localisée dans le lobe frontal » est :",
             "options": [
               "Faux",
               "Vrai",
@@ -364,7 +364,7 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
               "Non traité dans la leçon"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Corrigé : 1 faux, 2 faux, 3 vrai, 4 vrai, 5 faux. L'aire psychomotrice est bien dans le lobe frontal."
+            "explanation": "L'aire psychomotrice est bien dans le lobe frontal, en avant de l'aire motrice : l'affirmation est vraie."
           }
         },
         {
@@ -427,12 +427,12 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
             "L'aire auditive"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé de la situation d'évaluation attribue la non-reconnaissance des proches à des lésions de l'aire psycho-visuelle."
+          "explanation": "Ne plus reconnaître ses proches tout en voyant traduit une lésion de l'aire psycho-visuelle."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p02_q4",
           "type": "mcq",
-          "prompt": "Dans le document de la situation d'évaluation, l'aire motrice des muscles de la langue est classée parmi :",
+          "prompt": "Sur une vue du cortex cérébral, l'aire motrice des muscles de la langue est classée parmi :",
           "options": [
             "Les aires de la sensibilité",
             "Les aires motrices",
@@ -440,12 +440,12 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
             "Les lobes"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé la range avec l'aire motrice et l'aire d'articulation du langage verbal, parmi les aires motrices."
+          "explanation": "Elle commande des muscles : elle se range avec l'aire motrice et l'aire d'articulation du langage verbal, parmi les aires motrices."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p02_q5",
           "type": "mcq",
-          "prompt": "Selon le corrigé de l'activité d'application 2, « l'aire psychomotrice est localisée dans le lobe frontal » est :",
+          "prompt": "L'affirmation « l'aire psychomotrice est localisée dans le lobe frontal » est :",
           "options": [
             "Faux",
             "Vrai",
@@ -453,7 +453,7 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
             "Non traité dans la leçon"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Corrigé : 1 faux, 2 faux, 3 vrai, 4 vrai, 5 faux. L'aire psychomotrice est bien dans le lobe frontal."
+          "explanation": "L'aire psychomotrice est bien dans le lobe frontal, en avant de l'aire motrice : l'affirmation est vraie."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p02_q6",
@@ -570,7 +570,7 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
               "Oublie l'objet"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la description de la phase préparatoire dans l'interprétation de la leçon, reprise dans le corrigé de l'activité d'application 3."
+            "explanation": "Dans la phase préparatoire, le sujet localise l'objet grâce aux informations sensorielles, avant de programmer le geste."
           }
         },
         {
@@ -667,7 +667,7 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
             "Oublie l'objet"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la description de la phase préparatoire dans l'interprétation de la leçon, reprise dans le corrigé de l'activité d'application 3."
+          "explanation": "Dans la phase préparatoire, le sujet localise l'objet grâce aux informations sensorielles, avant de programmer le geste."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p03_q5",
@@ -706,14 +706,14 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
       "keyRule": "Programmer avant d'exécuter : latéralisation, distance, direction et force sont réglés par les aires motrice supplémentaire, prémotrice et pariétale postérieure, puis le message part vers la moelle et les muscles.",
       "formulas": [],
       "workedExample": {
-        "title": "Ordonner les trois phases (activité d'application 3)",
+        "title": "Ordonner les trois phases de la motricité volontaire",
         "statement": "Associe chaque phase à sa description : préparation, programmation, exécution ; descriptions : localisation de l'objet, déplacement du message de l'aire d'association vers noyau gris et cervelet, déplacement du message du cortex moteur vers l'effecteur.",
         "methodSteps": [
           "La phase de préparation correspond à la localisation de l'objet à prendre dans l'espace à partir d'informations sensorielles.",
           "La phase de programmation correspond au déplacement du message depuis l'aire d'association jusqu'au noyau gris et au cervelet, selon le corrigé.",
           "La phase d'exécution correspond au déplacement du message depuis le cortex moteur jusqu'à l'effecteur."
         ],
-        "conclusion": "Corrigé de la leçon : préparation-localisation ; programmation-message vers noyau gris et cervelet ; exécution-message vers l'effecteur."
+        "conclusion": "Préparation : localisation de l'objet ; programmation : message de l'aire d'association vers noyau gris et cervelet ; exécution : message du cortex moteur vers l'effecteur."
       },
       "structuredSteps": [
         {
@@ -806,7 +806,7 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "stepTitle": "La programmation n'est pas la dernière phase",
           "stepTheme": "La programmation n'est pas la dernière phase",
           "stepBadge": "La programmation n'est pas la dernière phase",
-          "paragraphText": "Piège corrigé dans l'activité d'application : affirmer que la phase de programmation est la dernière phase est faux.\nL'ordre est préparation, programmation, puis exécution.",
+          "paragraphText": "Piège : affirmer que la phase de programmation est la dernière phase est faux.\nL'ordre est préparation, programmation, puis exécution.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p04_q5",
             "type": "mcq",
@@ -818,7 +818,7 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
               "Fausse, la dernière phase est l'exécution"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Corrigé de l'activité d'application : a faux ; la programmation précède l'exécution."
+            "explanation": "La programmation précède l'exécution, qui est la dernière phase."
           }
         },
         {
@@ -907,7 +907,7 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
             "Fausse, la dernière phase est l'exécution"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Corrigé de l'activité d'application : a faux ; la programmation précède l'exécution."
+          "explanation": "La programmation précède l'exécution, qui est la dernière phase."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p04_q6",
@@ -1161,14 +1161,14 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
       "keyRule": "Trois phases à retenir dans l'ordre : acquisition dans les circuits réverbérants, consolidation avec nouveaux circuits et protéines spécifiques, restitution du souvenir ; l'amnésie est la perte de mémoire.",
       "formulas": [],
       "workedExample": {
-        "title": "Se rappeler une chanson qu'on vient d'écouter (situation d'évaluation 2)",
+        "title": "Se rappeler une chanson qu'on vient d'écouter",
         "statement": "Explique le phénomène qui permet de se rappeler une chanson qu'on vient d'écouter.",
         "methodSteps": [
           "Le phénomène en jeu est l'acquisition, première phase du mécanisme mnésique.",
           "L'information parvient aux structures neuronales spécifiques de l'encéphale sous forme de message nerveux.",
           "Elle persiste dans les circuits neuroniques fermés, ou circuits réverbérants, capables de réinjections itératives d'une même information."
         ],
-        "conclusion": "Corrigé de la leçon : c'est l'acquisition, avec persistance de l'information dans les circuits réverbérants."
+        "conclusion": "C'est l'acquisition : l'information persiste dans les circuits réverbérants de neurones."
       },
       "structuredSteps": [
         {
@@ -1189,7 +1189,7 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
               "Un type de circuit neuronique"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Corrigé de la situation d'évaluation 2 : l'amnésie est la diminution ou la perte de mémoire."
+            "explanation": "L'amnésie est la diminution ou la perte de mémoire ; ce n'est pas un synonyme de mémoire."
           }
         },
         {
@@ -1240,7 +1240,7 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "stepTitle": "La base biochimique de la mémoire",
           "stepTheme": "La base biochimique de la mémoire",
           "stepBadge": "La base biochimique de la mémoire",
-          "paragraphText": "Méthode : retenir le support moléculaire décrit par la leçon.\nLe codage repose sur plusieurs molécules, notamment des protéines spécifiques qui modifient la structure et les propriétés du neurone.",
+          "paragraphText": "Méthode : retenir le support moléculaire de la mémoire.\nLe codage repose sur plusieurs molécules, notamment des protéines spécifiques qui modifient la structure et les propriétés du neurone.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p06_q4",
             "type": "mcq",
@@ -1261,19 +1261,19 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "stepTitle": "La restitution est bien la dernière phase",
           "stepTheme": "La restitution est bien la dernière phase",
           "stepBadge": "La restitution est bien la dernière phase",
-          "paragraphText": "Piège inverse de l'activité d'application : « la restitution est la dernière phase du mécanisme mnésique » est vrai.\nEn revanche, « l'amnésie et la mnésie ont la même signification » est faux selon le corrigé.",
+          "paragraphText": "Piège inverse : « la restitution est la dernière phase du mécanisme mnésique » est vrai.\nEn revanche, « l'amnésie et la mnésie ont la même signification » est faux.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p06_q5",
             "type": "mcq",
-            "prompt": "Selon le corrigé de l'activité d'application, « la restitution est la dernière phase du mécanisme mnésique » est :",
+            "prompt": "L'affirmation « la restitution est la dernière phase du mécanisme mnésique » est :",
             "options": [
               "Faux",
-              "Non corrigé",
+              "Impossible à juger",
               "Vrai seulement pour H. M.",
               "Vrai"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Corrigé de la leçon : a faux, b vrai, c faux, d vrai."
+            "explanation": "Acquisition, consolidation et stockage, puis restitution : la restitution est bien la dernière phase."
           }
         },
         {
@@ -1310,7 +1310,7 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
             "Un type de circuit neuronique"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Corrigé de la situation d'évaluation 2 : l'amnésie est la diminution ou la perte de mémoire."
+          "explanation": "L'amnésie est la diminution ou la perte de mémoire ; ce n'est pas un synonyme de mémoire."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p06_q2",
@@ -1354,15 +1354,15 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p06_q5",
           "type": "mcq",
-          "prompt": "Selon le corrigé de l'activité d'application, « la restitution est la dernière phase du mécanisme mnésique » est :",
+          "prompt": "L'affirmation « la restitution est la dernière phase du mécanisme mnésique » est :",
           "options": [
             "Faux",
-            "Non corrigé",
+            "Impossible à juger",
             "Vrai seulement pour H. M.",
             "Vrai"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Corrigé de la leçon : a faux, b vrai, c faux, d vrai."
+          "explanation": "Acquisition, consolidation et stockage, puis restitution : la restitution est bien la dernière phase."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p06_q6",

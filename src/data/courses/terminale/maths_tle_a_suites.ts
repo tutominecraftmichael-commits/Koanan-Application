@@ -76,7 +76,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "stepTitle": "Reconnaître grâce à la différence de deux termes",
           "stepTheme": "Reconnaître grâce à la différence de deux termes",
           "stepBadge": "Reconnaître grâce à la différence de deux termes",
-          "paragraphText": "• $(u_n)$ est une suite arithmétique de raison $r$ lorsque pour tout entier $n$, $u_{n+1} - u_n = r$.\nLa différence de deux termes consécutifs est donc constante.\nC'est le test utilisé dans l'exercice 2 de la leçon pour la suite définie par $u_n = 5n - 4$.",
+          "paragraphText": "• $(u_n)$ est une suite arithmétique de raison $r$ lorsque pour tout entier $n$, $u_{n+1} - u_n = r$.\nLa différence de deux termes consécutifs est donc constante.\nPar exemple, on applique ce test à la suite définie par $u_n = 5n - 4$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p01_q2",
             "type": "mcq",
@@ -160,7 +160,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "stepTitle": "Ni arithmétique ni géométrique",
           "stepTheme": "Ni arithmétique ni géométrique",
           "stepBadge": "Ni arithmétique ni géométrique",
-          "paragraphText": "• Piège : la relation $u_{n+1} = 2u_n + 3$ mélange une multiplication et une addition.\nLa différence $u_{n+1} - u_n$ n'est pas constante, et le quotient de deux termes consécutifs ne l'est pas non plus.\nD'après l'exercice 1 de la leçon, une telle suite n'est ni arithmétique ni géométrique : l'affirmation est vraie.",
+          "paragraphText": "• Piège : la relation $u_{n+1} = 2u_n + 3$ mélange une multiplication et une addition.\nLa différence $u_{n+1} - u_n$ n'est pas constante, et le quotient de deux termes consécutifs ne l'est pas non plus.\nUne telle suite n'est donc ni arithmétique ni géométrique.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p01_q6",
             "type": "mcq",
@@ -172,7 +172,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
               "Ni arithmétique ni géométrique"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la réponse à l'exercice 1 de la leçon : la relation ne correspond ni à l'ajout d'une constante, ni à la multiplication par une constante."
+            "explanation": "La relation ne correspond ni à l'ajout d'une constante, ni à la multiplication par une constante : la suite n'est ni arithmétique ni géométrique."
           }
         }
       ],
@@ -253,7 +253,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
             "Ni arithmétique ni géométrique"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la réponse à l'exercice 1 de la leçon : la relation ne correspond ni à l'ajout d'une constante, ni à la multiplication par une constante."
+          "explanation": "La relation ne correspond ni à l'ajout d'une constante, ni à la multiplication par une constante : la suite n'est ni arithmétique ni géométrique."
         }
       ]
     },
@@ -325,7 +325,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
               "Ni croissante ni décroissante"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La raison $-2$ est négative : d'après la propriété, la suite est décroissante. C'est le cas a) de l'exercice de fixation de la leçon."
+            "explanation": "La raison $-2$ est négative : d'après la propriété, la suite est décroissante."
           }
         },
         {
@@ -334,7 +334,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "stepTitle": "Trois raisons, trois comportements",
           "stepTheme": "Trois raisons, trois comportements",
           "stepBadge": "Trois raisons, trois comportements",
-          "paragraphText": "• Cas $r = -2$ : la raison est négative, la suite est décroissante.\n• Cas $r = 0$ : la raison est nulle, la suite est constante.\n• Cas $r = 10$ : la raison est positive, la suite est croissante.\nCe sont les trois cas traités dans l'exercice de fixation de la leçon.",
+          "paragraphText": "• Cas $r = -2$ : la raison est négative, la suite est décroissante.\n• Cas $r = 0$ : la raison est nulle, la suite est constante.\n• Cas $r = 10$ : la raison est positive, la suite est croissante.\nLe signe de la raison suffit à conclure.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p02_q3",
             "type": "mcq",
@@ -409,7 +409,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
               "$496$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la question 4 de l'exercice 2 de la leçon : $u_0 = -4$, $u_{15} = 71$, et $16 \\times \\frac{-4 + 71}{2} = 536$."
+            "explanation": "$u_0 = -4$, $u_{15} = 71$, et $16 \\times \\frac{-4 + 71}{2} = 536$."
           }
         },
         {
@@ -459,7 +459,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
             "Ni croissante ni décroissante"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La raison $-2$ est négative : d'après la propriété, la suite est décroissante. C'est le cas a) de l'exercice de fixation de la leçon."
+          "explanation": "La raison $-2$ est négative : d'après la propriété, la suite est décroissante."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p02_q3",
@@ -511,7 +511,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
             "$496$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la question 4 de l'exercice 2 de la leçon : $u_0 = -4$, $u_{15} = 71$, et $16 \\times \\frac{-4 + 71}{2} = 536$."
+          "explanation": "$u_0 = -4$, $u_{15} = 71$, et $16 \\times \\frac{-4 + 71}{2} = 536$."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p02_q7",
@@ -652,7 +652,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "stepTitle": "Reconnaître grâce au quotient de deux termes",
           "stepTheme": "Reconnaître grâce au quotient de deux termes",
           "stepBadge": "Reconnaître grâce au quotient de deux termes",
-          "paragraphText": "• Si les termes d'une suite géométrique ne sont pas tous nuls, alors $\\frac{v_{n+1}}{v_n} = q$ pour tout $n$.\nUn quotient de deux termes consécutifs constant caractérise donc une suite géométrique, et ce quotient est sa raison.\nC'est la méthode utilisée dans l'exercice 3 de la leçon pour la suite définie par $V_n = 3^n$.",
+          "paragraphText": "• Si les termes d'une suite géométrique ne sont pas tous nuls, alors $\\frac{v_{n+1}}{v_n} = q$ pour tout $n$.\nUn quotient de deux termes consécutifs constant caractérise donc une suite géométrique, et ce quotient est sa raison.\nPar exemple, on applique cette méthode à la suite définie par $V_n = 3^n$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p03_q5",
             "type": "mcq",
@@ -673,7 +673,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "stepTitle": "La raison géométrique multiplie, elle n'ajoute pas",
           "stepTheme": "La raison géométrique multiplie, elle n'ajoute pas",
           "stepBadge": "La raison géométrique multiplie, elle n'ajoute pas",
-          "paragraphText": "• Piège : pour une suite géométrique, on multiplie par la raison ; pour une suite arithmétique, on l'ajoute.\nDans l'exercice 5 de la leçon, $u_0 = 2$ et $u_{n+1} = \\frac{1}{3} u_n$ : la suite est géométrique de raison $\\frac{1}{3}$.\nDonc $u_1 = \\frac{1}{3} \\times 2$, et non $2 + \\frac{1}{3}$.",
+          "paragraphText": "• Piège : pour une suite géométrique, on multiplie par la raison ; pour une suite arithmétique, on l'ajoute.\nPar exemple, si $u_0 = 2$ et $u_{n+1} = \\frac{1}{3} u_n$, la suite est géométrique de raison $\\frac{1}{3}$.\nDonc $u_1 = \\frac{1}{3} \\times 2$, et non $2 + \\frac{1}{3}$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p03_q6",
             "type": "mcq",
@@ -840,7 +840,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
               "Ni croissante ni décroissante"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le premier terme et la raison sont positifs et $q = 7 > 1$ : d'après la propriété, la suite est croissante. C'est le cas a) de l'exercice de fixation de la leçon."
+            "explanation": "Le premier terme et la raison sont positifs et $q = 7 > 1$ : d'après la propriété, la suite est croissante."
           }
         },
         {
@@ -849,7 +849,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "stepTitle": "Une raison comprise entre 0 et 1",
           "stepTheme": "Une raison comprise entre 0 et 1",
           "stepBadge": "Une raison comprise entre 0 et 1",
-          "paragraphText": "• Cas de l'exercice de fixation : $v_0 = 21$ et $q = 0{,}6$.\nLe premier terme et la raison sont positifs et $0 < q < 1$.\nLa suite est donc à termes positifs et décroissante.",
+          "paragraphText": "• Exemple : $v_0 = 21$ et $q = 0{,}6$.\nLe premier terme et la raison sont positifs et $0 < q < 1$.\nLa suite est donc à termes positifs et décroissante.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_q3",
             "type": "mcq",
@@ -861,7 +861,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
               "Ni croissante ni décroissante"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Comme $0 < 0{,}6 < 1$, la propriété donne une suite décroissante. C'est le cas b) de l'exercice de fixation de la leçon."
+            "explanation": "Comme $0 < 0{,}6 < 1$, la propriété donne une suite décroissante."
           }
         },
         {
@@ -924,7 +924,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
               "$6$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "De $v_3 = v_1 \\times \\frac{1}{4} = 12$, on tire $v_1 = 4 \\times 12 = 48$. C'est la question 1 de l'exercice de fixation de la leçon."
+            "explanation": "De $v_3 = v_1 \\times \\frac{1}{4} = 12$, on tire $v_1 = 4 \\times 12 = 48$."
           }
         },
         {
@@ -974,7 +974,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
             "Ni croissante ni décroissante"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le premier terme et la raison sont positifs et $q = 7 > 1$ : d'après la propriété, la suite est croissante. C'est le cas a) de l'exercice de fixation de la leçon."
+          "explanation": "Le premier terme et la raison sont positifs et $q = 7 > 1$ : d'après la propriété, la suite est croissante."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_q3",
@@ -987,7 +987,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
             "Ni croissante ni décroissante"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Comme $0 < 0{,}6 < 1$, la propriété donne une suite décroissante. C'est le cas b) de l'exercice de fixation de la leçon."
+          "explanation": "Comme $0 < 0{,}6 < 1$, la propriété donne une suite décroissante."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_q4",
@@ -1026,7 +1026,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
             "$6$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "De $v_3 = v_1 \\times \\frac{1}{4} = 12$, on tire $v_1 = 4 \\times 12 = 48$. C'est la question 1 de l'exercice de fixation de la leçon."
+          "explanation": "De $v_3 = v_1 \\times \\frac{1}{4} = 12$, on tire $v_1 = 4 \\times 12 = 48$."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_q7",
@@ -1048,7 +1048,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
       "order": 5,
       "title": "Comparer et appliquer : placements et salaires",
       "summary": "Distinguer arithmétique et géométrique grâce au tableau récapitulatif et appliquer les deux modèles aux placements et aux salaires.",
-      "conceptExplanation": "Le tableau récapitulatif de la leçon oppose les deux modèles. Suite arithmétique : $u_{n+1} = u_n + r$, $u_n = nr + u_0$, somme $(n + 1) \\times \\frac{u_0 + u_n}{2}$. Suite géométrique : $v_{n+1} = qv_n$, $v_n = v_0 q^n$, somme $v_0 \\times \\frac{1 - q^{n+1}}{1 - q}$ si $q \\neq 1$.\nCes deux modèles décrivent les situations d'augmentation régulière : une augmentation d'un montant fixe (salaire de Monsieur Yao, exercice 4 ; plan A de Monsieur Nahoua, exercice 6) suit une suite arithmétique, une augmentation d'un pourcentage fixe (intérêts composés de Madame Koffi ; plan B de Monsieur Nahoua) suit une suite géométrique.\nDans la situation complexe de la leçon, le capital de Madame Koffi suit la suite géométrique $u_n = 2000000 \\times (1{,}1)^n$, et $u_{25}$ dépasse les $20000000$ F CFA nécessaires pour sa maison.",
+      "conceptExplanation": "On peut opposer les deux modèles. Suite arithmétique : $u_{n+1} = u_n + r$, $u_n = nr + u_0$, somme $(n + 1) \\times \\frac{u_0 + u_n}{2}$. Suite géométrique : $v_{n+1} = qv_n$, $v_n = v_0 q^n$, somme $v_0 \\times \\frac{1 - q^{n+1}}{1 - q}$ si $q \\neq 1$.\nCes deux modèles décrivent les situations d'augmentation régulière : une augmentation d'un montant fixe (un salaire augmenté de $12000$ F CFA par an, par exemple) suit une suite arithmétique, une augmentation d'un pourcentage fixe (des intérêts composés, un salaire augmenté de $4{,}5\\%$ par an) suit une suite géométrique.\nPar exemple, un capital de $2000000$ F CFA placé à $10\\%$ par an suit la suite géométrique $u_n = 2000000 \\times (1{,}1)^n$, et $u_{25}$ dépasse $20000000$ F CFA.",
       "keyRule": "Montant fixe ajouté : modèle arithmétique ; pourcentage fixe appliqué : modèle géométrique.",
       "formulas": [
         {
@@ -1078,7 +1078,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "stepTitle": "Deux modèles d'augmentation régulière",
           "stepTheme": "Deux modèles d'augmentation régulière",
           "stepBadge": "Deux modèles d'augmentation régulière",
-          "paragraphText": "• Une augmentation d'un montant fixe à chaque étape ajoute toujours la même quantité : elle est modélisée par une suite arithmétique, comme l'option 1 du placement de la promotion, qui augmente de $2500$ F CFA par mois.\n• Une augmentation d'un pourcentage fixe multiplie à chaque étape par le même coefficient : elle est modélisée par une suite géométrique, comme l'option 2 du même placement, qui augmente de $5\\%$ par mois.\nDistinguer ces deux modèles est la première étape des exercices d'application de la leçon.",
+          "paragraphText": "• Une augmentation d'un montant fixe à chaque étape ajoute toujours la même quantité : elle est modélisée par une suite arithmétique, par exemple un capital qui augmente de $2500$ F CFA par mois.\n• Une augmentation d'un pourcentage fixe multiplie à chaque étape par le même coefficient : elle est modélisée par une suite géométrique, par exemple un capital qui augmente de $5\\%$ par mois.\nDistinguer ces deux modèles est la première étape de tout problème de placement ou de salaire.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q1",
             "type": "mcq",
@@ -1090,7 +1090,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
               "Ni arithmétique ni géométrique"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Une augmentation en pourcentage multiplie chaque année par le coefficient $1{,}045$ : c'est le plan B de l'exercice 6, une suite géométrique. Un montant fixe ajouté donnerait une suite arithmétique."
+            "explanation": "Une augmentation en pourcentage multiplie chaque année par le coefficient $1{,}045$ : c'est une suite géométrique. Un montant fixe ajouté donnerait une suite arithmétique."
           }
         },
         {
@@ -1099,7 +1099,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "stepTitle": "Le terme médian d'une suite arithmétique",
           "stepTheme": "Le terme médian d'une suite arithmétique",
           "stepBadge": "Le terme médian d'une suite arithmétique",
-          "paragraphText": "• D'après l'exercice 1 de la leçon, si $(u_n)$ est arithmétique, alors pour tout entier non nul $n$, $\\frac{u_{n-1} + u_{n+1}}{2} = u_n$ : l'affirmation est vraie.\nLe terme $u_n$ est la moyenne de ses deux voisins.\nC'est une conséquence directe de la formule de la somme de trois termes consécutifs.",
+          "paragraphText": "• Si $(u_n)$ est arithmétique, alors pour tout entier non nul $n$, $\\frac{u_{n-1} + u_{n+1}}{2} = u_n$.\nLe terme $u_n$ est la moyenne de ses deux voisins.\nC'est une conséquence directe de $u_{n-1} = u_n - r$ et $u_{n+1} = u_n + r$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q2",
             "type": "mcq",
@@ -1111,7 +1111,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
               "$2u_n$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "L'exercice 1 de la leçon répond « vrai » : dans une suite arithmétique, chaque terme est la moyenne de ses deux voisins."
+            "explanation": "Dans une suite arithmétique, $u_{n-1} + u_{n+1} = (u_n - r) + (u_n + r) = 2u_n$ : chaque terme est la moyenne de ses deux voisins."
           }
         },
         {
@@ -1120,7 +1120,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "stepTitle": "Deux affirmations fausses à repérer",
           "stepTheme": "Deux affirmations fausses à repérer",
           "stepBadge": "Deux affirmations fausses à repérer",
-          "paragraphText": "• Piège de l'exercice 1 : « si $u_{n+1} + u_n = r$ où $r$ est une constante, alors $(u_n)$ est arithmétique » est faux.\nDe même, « si $u_{n+1} \\times u_n = q$ où $q$ est une constante, alors $(u_n)$ est géométrique » est faux.\nCe qui caractérise une suite arithmétique, c'est la différence $u_{n+1} - u_n$ constante ; une suite géométrique, le quotient $\\frac{u_{n+1}}{u_n}$ constant.",
+          "paragraphText": "• Piège : « si $u_{n+1} + u_n = r$ où $r$ est une constante, alors $(u_n)$ est arithmétique » est faux.\nDe même, « si $u_{n+1} \\times u_n = q$ où $q$ est une constante, alors $(u_n)$ est géométrique » est faux.\nCe qui caractérise une suite arithmétique, c'est la différence $u_{n+1} - u_n$ constante ; une suite géométrique, le quotient $\\frac{u_{n+1}}{u_n}$ constant.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q3",
             "type": "mcq",
@@ -1132,7 +1132,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
               "Fausse uniquement si $r < 0$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Réponse de l'exercice 1 de la leçon : faux. Une suite arithmétique est caractérisée par une différence de termes consécutifs constante, pas par leur somme."
+            "explanation": "Faux : une suite arithmétique est caractérisée par une différence de termes consécutifs constante, pas par leur somme."
           }
         },
         {
@@ -1141,7 +1141,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "stepTitle": "La somme des seize premiers termes de $V_n = 3^n$",
           "stepTheme": "La somme des seize premiers termes de $V_n = 3^n$",
           "stepBadge": "La somme des seize premiers termes de $V_n = 3^n$",
-          "paragraphText": "• La suite définie par $V_n = 3^n$ est géométrique de premier terme $V_0 = 1$ et de raison $3$, donc croissante.\nLa somme de ses seize premiers termes compte $16$ termes : $V_0 + V_1 + \\cdots + V_{15} = 1 \\times \\frac{1 - 3^{16}}{1 - 3}$.\nLe calcul donne le résultat ci-dessous (exercice 3 de la leçon).",
+          "paragraphText": "• La suite définie par $V_n = 3^n$ est géométrique de premier terme $V_0 = 1$ et de raison $3$, donc croissante.\nLa somme de ses seize premiers termes compte $16$ termes : $V_0 + V_1 + \\cdots + V_{15} = 1 \\times \\frac{1 - 3^{16}}{1 - 3}$.\nIl reste à faire le calcul.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q4",
             "type": "mcq",
@@ -1153,7 +1153,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
               "$65536$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "$V_0 + \\cdots + V_{15} = \\frac{3^{16} - 1}{2} = \\frac{43046720}{2} = 21523360$, comme dans la solution de l'exercice 3."
+            "explanation": "$V_0 + \\cdots + V_{15} = \\frac{3^{16} - 1}{2} = \\frac{43046720}{2} = 21523360$."
           }
         },
         {
@@ -1162,11 +1162,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "stepTitle": "Le salaire de Monsieur Yao en 2020 (modèle arithmétique)",
           "stepTheme": "Le salaire de Monsieur Yao en 2020 (modèle arithmétique)",
           "stepBadge": "Le salaire de Monsieur Yao en 2020 (modèle arithmétique)",
-          "paragraphText": "• Monsieur Yao est embauché le 1er janvier 2015 avec un salaire mensuel initial de $125000$ F CFA, augmenté de $12000$ F CFA chaque année (exercice 4).\nSes salaires mensuels forment une suite arithmétique : $U_1 = 137000$, $U_2 = 149000$, $U_3 = 161000$.\nLe salaire de janvier 2020 est le terme $U_5$.",
+          "paragraphText": "• Monsieur Yao est embauché le 1er janvier 2015 avec un salaire mensuel initial de $125000$ F CFA, augmenté de $12000$ F CFA chaque année.\nSes salaires mensuels forment une suite arithmétique : $U_1 = 137000$, $U_2 = 149000$, $U_3 = 161000$.\nLe salaire de janvier 2020 est le terme $U_5$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q5",
             "type": "mcq",
-            "prompt": "Dans l'exercice 4, le salaire mensuel de Monsieur Yao au 1er janvier 2020 vaut :",
+            "prompt": "Monsieur Yao est embauché le 1er janvier 2015 avec un salaire mensuel de $125000$ F CFA, augmenté de $12000$ F CFA chaque 1er janvier. Son salaire mensuel au 1er janvier 2020 vaut :",
             "options": [
               "$173000$ F CFA",
               "$161000$ F CFA",
@@ -1183,11 +1183,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "stepTitle": "Les deux plans de Monsieur Nahoua après 20 ans",
           "stepTheme": "Les deux plans de Monsieur Nahoua après 20 ans",
           "stepBadge": "Les deux plans de Monsieur Nahoua après 20 ans",
-          "paragraphText": "• Plan A (exercice 6) : le salaire mensuel augmente de $5000$ F CFA par an, donc $U_n = 92000 + 5000n$ et $U_{20} = 192000$ F CFA.\n• Plan B : le salaire augmente de $4{,}5\\%$ par an, donc $V_{n+1} = 1{,}045 V_n$, $V_n = 92000 \\times (1{,}045)^n$ et $V_{20} = 221877{,}69$ F CFA.\nAprès 20 ans, les deux plans ne donnent pas le même salaire mensuel.",
+          "paragraphText": "• Plan A : le salaire mensuel de $92000$ F CFA augmente de $5000$ F CFA par an, donc $U_n = 92000 + 5000n$ et $U_{20} = 192000$ F CFA.\n• Plan B : le salaire augmente de $4{,}5\\%$ par an, donc $V_{n+1} = 1{,}045 V_n$, $V_n = 92000 \\times (1{,}045)^n$ et $V_{20} = 221877{,}69$ F CFA.\nAprès 20 ans, les deux plans ne donnent pas le même salaire mensuel.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q6",
             "type": "mcq",
-            "prompt": "Dans l'exercice 6, après 20 ans, quel plan donne le salaire mensuel le plus élevé, et de combien ?",
+            "prompt": "Monsieur Nahoua gagne $92000$ F CFA par mois. Plan A : $+5000$ F CFA par an. Plan B : $+4{,}5\\%$ par an. Après 20 ans, quel plan donne le salaire mensuel le plus élevé ?",
             "options": [
               "Le plan A, avec $192000$ F CFA",
               "Le plan B, avec $221877{,}69$ F CFA",
@@ -1204,11 +1204,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "stepTitle": "Le placement de la promotion : quelle option atteint 400 000 F CFA ?",
           "stepTheme": "Le placement de la promotion : quelle option atteint 400 000 F CFA ?",
           "stepBadge": "Le placement de la promotion : quelle option atteint 400 000 F CFA ?",
-          "paragraphText": "• Situation d'apprentissage : la promotion place $300000$ F CFA et vise $400000$ F CFA.\nOption 1 : le capital augmente de $2500$ F CFA par mois (suite arithmétique) ; il faut un gain de $100000$ F CFA, soit $40$ mois.\nOption 2 : le capital augmente de $5\\%$ par mois (suite géométrique) ; au bout de $6$ mois, il vaut $300000 \\times (1{,}05)^6 = 402028{,}69$ F CFA.",
+          "paragraphText": "• Exemple : une promotion d'élèves place $300000$ F CFA et vise $400000$ F CFA.\nOption 1 : le capital augmente de $2500$ F CFA par mois (suite arithmétique) ; il faut un gain de $100000$ F CFA, soit $40$ mois.\nOption 2 : le capital augmente de $5\\%$ par mois (suite géométrique) ; au bout de $6$ mois, il vaut $300000 \\times (1{,}05)^6 = 402028{,}69$ F CFA.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q7",
             "type": "mcq",
-            "prompt": "Dans la situation d'apprentissage, avec l'option 2 (augmentation de $5\\%$ par mois), au bout de combien de mois le capital placé de $300000$ F CFA dépasse-t-il $400000$ F CFA ?",
+            "prompt": "Une promotion place $300000$ F CFA à $5\\%$ par mois. Au bout de combien de mois le capital dépasse-t-il $400000$ F CFA ?",
             "options": [
               "$40$ mois",
               "$12$ mois",
@@ -1232,7 +1232,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
             "Ni arithmétique ni géométrique"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Une augmentation en pourcentage multiplie chaque année par le coefficient $1{,}045$ : c'est le plan B de l'exercice 6, une suite géométrique. Un montant fixe ajouté donnerait une suite arithmétique."
+          "explanation": "Une augmentation en pourcentage multiplie chaque année par le coefficient $1{,}045$ : c'est une suite géométrique. Un montant fixe ajouté donnerait une suite arithmétique."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q2",
@@ -1245,7 +1245,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
             "$2u_n$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "L'exercice 1 de la leçon répond « vrai » : dans une suite arithmétique, chaque terme est la moyenne de ses deux voisins."
+          "explanation": "Dans une suite arithmétique, $u_{n-1} + u_{n+1} = (u_n - r) + (u_n + r) = 2u_n$ : chaque terme est la moyenne de ses deux voisins."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q3",
@@ -1258,7 +1258,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
             "Fausse uniquement si $r < 0$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Réponse de l'exercice 1 de la leçon : faux. Une suite arithmétique est caractérisée par une différence de termes consécutifs constante, pas par leur somme."
+          "explanation": "Faux : une suite arithmétique est caractérisée par une différence de termes consécutifs constante, pas par leur somme."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q4",
@@ -1271,12 +1271,12 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
             "$65536$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "$V_0 + \\cdots + V_{15} = \\frac{3^{16} - 1}{2} = \\frac{43046720}{2} = 21523360$, comme dans la solution de l'exercice 3."
+          "explanation": "$V_0 + \\cdots + V_{15} = \\frac{3^{16} - 1}{2} = \\frac{43046720}{2} = 21523360$."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q5",
           "type": "mcq",
-          "prompt": "Dans l'exercice 4, le salaire mensuel de Monsieur Yao au 1er janvier 2020 vaut :",
+          "prompt": "Monsieur Yao est embauché le 1er janvier 2015 avec un salaire mensuel de $125000$ F CFA, augmenté de $12000$ F CFA chaque 1er janvier. Son salaire mensuel au 1er janvier 2020 vaut :",
           "options": [
             "$173000$ F CFA",
             "$161000$ F CFA",
@@ -1289,7 +1289,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q6",
           "type": "mcq",
-          "prompt": "Dans l'exercice 6, après 20 ans, quel plan donne le salaire mensuel le plus élevé, et de combien ?",
+          "prompt": "Monsieur Nahoua gagne $92000$ F CFA par mois. Plan A : $+5000$ F CFA par an. Plan B : $+4{,}5\\%$ par an. Après 20 ans, quel plan donne le salaire mensuel le plus élevé ?",
           "options": [
             "Le plan A, avec $192000$ F CFA",
             "Le plan B, avec $221877{,}69$ F CFA",
@@ -1302,7 +1302,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q7",
           "type": "mcq",
-          "prompt": "Dans la situation d'apprentissage, avec l'option 2 (augmentation de $5\\%$ par mois), au bout de combien de mois le capital placé de $300000$ F CFA dépasse-t-il $400000$ F CFA ?",
+          "prompt": "Une promotion place $300000$ F CFA à $5\\%$ par mois. Au bout de combien de mois le capital dépasse-t-il $400000$ F CFA ?",
           "options": [
             "$40$ mois",
             "$12$ mois",
