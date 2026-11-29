@@ -899,15 +899,24 @@ export function App() {
     updateGamification((prev) => spendEnergy(prev.gamification, exercisePlan));
     return true;
   };
+  // Message « +25 % » : préparé dans la mise à jour d'état, affiché une fois l'état réellement appliqué
+  // (une variable locale lue juste après setState restait souvent vide : React applique la mise à jour plus tard).
+  const pendingBatteryToastRef = useRef<string | null>(null);
+  useEffect(() => {
+    const msg = pendingBatteryToastRef.current;
+    if (!msg) return;
+    pendingBatteryToastRef.current = null;
+    showToast(msg, 4500);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [state.koneBattery, state.koneBatteryUpdatedAt]);
   const handleRechargeKoneBattery = useCallback((activityLabel: string) => {
-    let gainedToast: string | null = null;
     setState((prev) => {
       const before = clampKoneBattery(prev.koneBattery, KONE_BATTERY_DEFAULT);
       const after = rechargeKoneBattery(before, 1);
       if (after === before && typeof prev.koneBattery === 'number') return prev;
       const nowIso = new Date().toISOString();
       if (after > before) {
-        gainedToast = `⚡ Batterie de KONÉ : ${after} % (+${after - before} % grâce à ta ${activityLabel}) !`;
+        pendingBatteryToastRef.current = `Batterie de KONÉ : ${after} % (+${after - before} % grâce à ta ${activityLabel}) !`;
       }
       const next: AppState = {
         ...prev,
@@ -928,8 +937,6 @@ export function App() {
       }
       return next;
     });
-    if (gainedToast) showToast(gainedToast, 4500);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const handleFinishSeries = (mistakes: number, startedAt: Date, total: number): number => {
