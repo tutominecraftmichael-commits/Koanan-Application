@@ -22,7 +22,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
       "order": 1,
       "title": "Répondre aux consignes-questions",
       "summary": "Dégager le thème du texte « Foot africain : danger ! » et expliquer en contexte une phrase du texte.",
-      "conceptExplanation": "La première séance apprend à répondre aux consignes-questions posées sur le texte « Foot africain : danger ! » d’Alphonse Boolamou de Ligouri, paru dans Stades d’Afrique n° 31 du mercredi 05 avril 2006.\nLe sujet comporte trois parties : les questions, le résumé et la production écrite. Les questions sont au nombre de deux : dégager le thème du texte, et expliquer en contexte la phrase « le football professionnel a fini par sacrifier l’idéal de Coubertin sur l’autel du dieu argent ».\nLe thème abordé dans ce texte est : les entraves du football en Afrique. L’explication en contexte retient que le monde du sport est dominé par le désir de gagner de l’argent au détriment de la passion réelle pour le football, et que l’esprit mercantiliste a pris le pas sur la passion et la simple participation au sport.",
+      "conceptExplanation": "On apprend d’abord à répondre aux consignes-questions posées sur le texte « Foot africain : danger ! » d’Alphonse Boolamou de Ligouri, paru dans Stades d’Afrique n° 31 du mercredi 05 avril 2006.\nLe sujet comporte trois parties : les questions, le résumé et la production écrite. Les questions sont au nombre de deux : dégager le thème du texte, et expliquer en contexte la phrase « le football professionnel a fini par sacrifier l’idéal de Coubertin sur l’autel du dieu argent ».\nLe thème abordé dans ce texte est : les entraves du football en Afrique. L’explication en contexte retient que le monde du sport est dominé par le désir de gagner de l’argent au détriment de la passion réelle pour le football, et que l’esprit mercantiliste a pris le pas sur la passion et la simple participation au sport.",
       "keyRule": "Réponds exactement à chaque consigne : le thème se dégage en une formule, et une phrase s’explique en contexte, dans le sens qu’elle prend dans le texte.",
       "formulas": [],
       "workedExample": {
@@ -33,7 +33,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "Explication, premier sens : le monde du sport est dominé par le désir de gagner de l’argent au détriment de la passion réelle pour le football.",
           "Explication, second sens : l’esprit mercantiliste a pris le pas sur la passion et la simple participation au sport."
         ],
-        "conclusion": "Thème dégagé et phrase expliquée en contexte : les deux consignes-questions de la séance 1 sont traitées."
+        "conclusion": "Thème dégagé (les entraves du football en Afrique) et phrase expliquée en contexte (l’argent a pris le pas sur la passion du sport) : les deux consignes-questions sont traitées."
       },
       "structuredSteps": [
         {
@@ -109,7 +109,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p01_q4",
             "type": "mcq",
-            "prompt": "Le sujet de la leçon 3 comporte, après les questions :",
+            "prompt": "Un sujet de production écrite comporte, après les questions sur le texte :",
             "options": [
               "Un commentaire composé et une dissertation",
               "Un résumé du texte et la production écrite",
@@ -206,7 +206,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p01_q4",
           "type": "mcq",
-          "prompt": "Le sujet de la leçon 3 comporte, après les questions :",
+          "prompt": "Un sujet de production écrite comporte, après les questions sur le texte :",
           "options": [
             "Un commentaire composé et une dissertation",
             "Un résumé du texte et la production écrite",
@@ -249,12 +249,12 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
       "order": 2,
       "title": "Identifier la situation d’argumentation",
       "summary": "Relever le thème, la thèse et la visée du texte, puis dégager sa structure paragraphe par paragraphe.",
-      "conceptExplanation": "La séance 2 identifie la situation d’argumentation du texte « Foot africain : danger ! » en quatre éléments.\n• Le thème : les entraves du football en Afrique.\n• La thèse de l’auteur : l’auteur soutient que le football africain émerge malgré les difficultés rencontrées.\n• La visée argumentative : l’auteur soutient que les difficultés rencontrées dans le football n’empêchent pas la floraison de talents.\n• La structure du texte, en huit paragraphes titrés : constat de l’infortune des footballeurs africains ; indifférence généralisée face à cette situation ; questionnement sur les raisons d’une telle situation ; football africain, faitière de talents ; difficultés financières du football africain ; les menaces des sélections nationales face aux exigences des clubs internationaux ; chute du niveau des compétitions africaines en l’absence des professionnels ; préoccupations financières au détriment de la déchéance du football mondial.",
+      "conceptExplanation": "On identifie la situation d’argumentation du texte « Foot africain : danger ! » en quatre éléments.\n• Le thème : les entraves du football en Afrique.\n• La thèse de l’auteur : l’auteur soutient que le football africain émerge malgré les difficultés rencontrées.\n• La visée argumentative : l’auteur soutient que les difficultés rencontrées dans le football n’empêchent pas la floraison de talents.\n• La structure du texte, en huit paragraphes titrés : constat de l’infortune des footballeurs africains ; indifférence généralisée face à cette situation ; questionnement sur les raisons d’une telle situation ; football africain, faitière de talents ; difficultés financières du football africain ; les menaces des sélections nationales face aux exigences des clubs internationaux ; chute du niveau des compétitions africaines en l’absence des professionnels ; préoccupations financières au détriment de la déchéance du football mondial.",
       "keyRule": "Situation d’argumentation complète = thème, thèse, visée argumentative et structure du texte, paragraphe par paragraphe.",
       "formulas": [],
       "workedExample": {
         "title": "Identifier la situation d’argumentation de « Foot africain : danger ! »",
-        "statement": "Relève le thème, la thèse, la visée argumentative et la structure du texte support.",
+        "statement": "Relève le thème, la thèse, la visée argumentative et la structure du texte « Foot africain : danger ! » d’Alphonse Boolamou de Ligouri.",
         "methodSteps": [
           "Thème : les entraves du football en Afrique.",
           "Thèse : le football africain émerge malgré les difficultés rencontrées.",
@@ -270,7 +270,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "stepTitle": "La situation d’argumentation",
           "stepTheme": "La situation d’argumentation",
           "stepBadge": "La situation d’argumentation",
-          "paragraphText": "• Situation d’argumentation : ensemble formé par le thème du texte, la thèse de l’auteur et sa visée argumentative, complété par la structure du texte.\nC’est l’objet de la séance 2, après les réponses aux consignes-questions de la séance 1.",
+          "paragraphText": "• Situation d’argumentation : ensemble formé par le thème du texte, la thèse de l’auteur et sa visée argumentative, complété par la structure du texte.\nOn l’identifie après avoir répondu aux consignes-questions.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_q1",
             "type": "mcq",
@@ -282,7 +282,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "La biographie de son auteur"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La séance 2 relève le thème, la thèse et la visée, puis dégage la structure du texte."
+            "explanation": "On relève le thème, la thèse et la visée, puis on dégage la structure du texte."
           }
         },
         {
@@ -303,7 +303,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "L’Afrique doit abandonner le football"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la thèse formulée dans l’identification de la situation d’argumentation de la séance 2."
+            "explanation": "Pour l’auteur, le football africain émerge malgré les difficultés rencontrées."
           }
         },
         {
@@ -316,7 +316,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_q3",
             "type": "mcq",
-            "prompt": "La visée argumentative du texte support est de soutenir que :",
+            "prompt": "Dans « Foot africain : danger ! », la visée argumentative de l’auteur est de soutenir que :",
             "options": [
               "Les talents africains doivent rester inconnus",
               "Le racisme doit être encouragé",
@@ -324,7 +324,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "Les difficultés rencontrées dans le football n’empêchent pas la floraison de talents"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est la visée donnée par la séance 2 : malgré les difficultés, les talents continuent d’éclore."
+            "explanation": "Malgré les difficultés, les talents africains continuent d’éclore : c’est ce que l’auteur veut faire admettre."
           }
         },
         {
@@ -424,7 +424,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "La biographie de son auteur"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La séance 2 relève le thème, la thèse et la visée, puis dégage la structure du texte."
+          "explanation": "On relève le thème, la thèse et la visée, puis on dégage la structure du texte."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_q2",
@@ -437,12 +437,12 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "L’Afrique doit abandonner le football"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la thèse formulée dans l’identification de la situation d’argumentation de la séance 2."
+          "explanation": "Pour l’auteur, le football africain émerge malgré les difficultés rencontrées."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_q3",
           "type": "mcq",
-          "prompt": "La visée argumentative du texte support est de soutenir que :",
+          "prompt": "Dans « Foot africain : danger ! », la visée argumentative de l’auteur est de soutenir que :",
           "options": [
             "Les talents africains doivent rester inconnus",
             "Le racisme doit être encouragé",
@@ -450,7 +450,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "Les difficultés rencontrées dans le football n’empêchent pas la floraison de talents"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est la visée donnée par la séance 2 : malgré les difficultés, les talents continuent d’éclore."
+          "explanation": "Malgré les difficultés, les talents africains continuent d’éclore : c’est ce que l’auteur veut faire admettre."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_q4",
@@ -511,12 +511,12 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
       "order": 3,
       "title": "Sélectionner les idées essentielles et établir l’enchaînement logique",
       "summary": "Retirer de chaque paragraphe les idées essentielles du texte et les conserver dans l’ordre de leur enchaînement.",
-      "conceptExplanation": "La séance 3 sélectionne les idées essentielles du texte, paragraphe par paragraphe, et établit leur enchaînement logique en les conservant dans l’ordre du texte.\n• Paragraphe 1 : des footballeurs professionnels noirs continuent d’être traqués, humiliés ; de grandes vedettes du ballon rond, au talent reconnu et confirmé, n’ont pour seul crime que d’être des gens de couleur.\n• Paragraphe 2 : face à l’ampleur et à la gravité du mal, on se pose la question des raisons d’un tel regain de racisme dans ces temples du football, lieux réputés pour célébrer l’amitié, la tolérance, la fraternité et la solidarité sportive ; le hic, c’est l’indulgence, voire l’impunité dont semblent jouir ces fauteurs de trouble.\n• Paragraphes 3 et 4 : pourquoi ce sont toujours les joueurs africains de renom qui sont la cible de ces attaques ; l’Afrique a vite réduit l’écart de son retard dans le football ; ce déficit semble relativement comblé par les immenses talents dont regorge le football africain et dont raffolent les clubs européens huppés.\n• Paragraphes 5 à 8 : le football professionnel a sacrifié l’idéal de Coubertin sur l’autel du dieu argent ; les clubs réclament des compensations financières pour la libération des joueurs ; les sélections nationales, à ossature de joueurs professionnels expatriés, risquent de ne pas obtenir cette libération ; cela aurait une incidence négative sur leur niveau et serait un recul pour le football mondial.",
+      "conceptExplanation": "On sélectionne les idées essentielles du texte « Foot africain : danger ! », paragraphe par paragraphe, et on établit leur enchaînement logique en les conservant dans l’ordre du texte.\n• Paragraphe 1 : des footballeurs professionnels noirs continuent d’être traqués, humiliés ; de grandes vedettes du ballon rond, au talent reconnu et confirmé, n’ont pour seul crime que d’être des gens de couleur.\n• Paragraphe 2 : face à l’ampleur et à la gravité du mal, on se pose la question des raisons d’un tel regain de racisme dans ces temples du football, lieux réputés pour célébrer l’amitié, la tolérance, la fraternité et la solidarité sportive ; le hic, c’est l’indulgence, voire l’impunité dont semblent jouir ces fauteurs de trouble.\n• Paragraphes 3 et 4 : pourquoi ce sont toujours les joueurs africains de renom qui sont la cible de ces attaques ; l’Afrique a vite réduit l’écart de son retard dans le football ; ce déficit semble relativement comblé par les immenses talents dont regorge le football africain et dont raffolent les clubs européens huppés.\n• Paragraphes 5 à 8 : le football professionnel a sacrifié l’idéal de Coubertin sur l’autel du dieu argent ; les clubs réclament des compensations financières pour la libération des joueurs ; les sélections nationales, à ossature de joueurs professionnels expatriés, risquent de ne pas obtenir cette libération ; cela aurait une incidence négative sur leur niveau et serait un recul pour le football mondial.",
       "keyRule": "Sélectionne paragraphe par paragraphe : ne retiens que les idées essentielles, dans l’ordre où le texte les enchaîne.",
       "formulas": [],
       "workedExample": {
         "title": "Sélectionner les idées essentielles des paragraphes 3 et 4",
-        "statement": "À partir des paragraphes 3 et 4 du texte support, retiens les idées essentielles dans leur ordre d’enchaînement.",
+        "statement": "Les paragraphes 3 et 4 de « Foot africain : danger ! » se demandent pourquoi les joueurs africains de renom sont toujours la cible des attaques, constatent que l’Afrique a vite réduit son retard dans le football, et que ce déficit est comblé par les immenses talents africains dont raffolent les clubs européens. Retiens les idées essentielles dans leur ordre d’enchaînement.",
         "methodSteps": [
           "Idée 1 : pourquoi ce sont toujours les joueurs africains de renom, véritables icônes du football du continent, qui sont la cible de ces attaques.",
           "Idée 2 : s’il y a un domaine dans lequel l’Afrique a vite réduit l’écart de son retard par rapport aux autres continents, notamment l’Europe, c’est bien dans celui du football.",
@@ -531,11 +531,11 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "stepTitle": "Sélectionner les idées essentielles",
           "stepTheme": "Sélectionner les idées essentielles",
           "stepBadge": "Sélectionner les idées essentielles",
-          "paragraphText": "• Sélection des idées essentielles : retenir, dans chaque paragraphe, les idées qui portent le raisonnement de l’auteur.\nLa séance 3 procède paragraphe par paragraphe : paragraphe 1, paragraphe 2, paragraphes 3 et 4, puis paragraphes 5 à 8.",
+          "paragraphText": "• Sélection des idées essentielles : retenir, dans chaque paragraphe, les idées qui portent le raisonnement de l’auteur.\nOn procède paragraphe par paragraphe : paragraphe 1, paragraphe 2, paragraphes 3 et 4, puis paragraphes 5 à 8.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p03_q1",
             "type": "mcq",
-            "prompt": "La sélection des idées essentielles de la séance 3 se fait :",
+            "prompt": "La sélection des idées essentielles d’un texte se fait :",
             "options": [
               "Au hasard, en choisissant les phrases les plus longues",
               "Paragraphe par paragraphe, dans l’ordre du texte",
@@ -633,14 +633,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "La sélection du texte 2 (évaluation)",
-          "stepTheme": "La sélection du texte 2 (évaluation)",
-          "stepBadge": "La sélection du texte 2 (évaluation)",
-          "paragraphText": "Exemple d’application : pour le texte 2, la sélection retient au paragraphe 1 que nombre d’écrivains écrivent comme ils respirent et que, pour ceux-là, le lecteur n’apparaît nullement comme le destinataire obligé de leur écrit.\nAu dernier paragraphe, elle retient que le livre est fait pour être publié, lancé, acheté, lu, et qu’un livre écrit mais non lu n’existe pleinement pas.",
+          "stepTitle": "La sélection d’un autre texte",
+          "stepTheme": "La sélection d’un autre texte",
+          "stepBadge": "La sélection d’un autre texte",
+          "paragraphText": "Exemple d’application : pour un texte sur l’écrivain et son lecteur, la sélection retient au premier paragraphe que nombre d’écrivains écrivent comme ils respirent et que, pour ceux-là, le lecteur n’apparaît nullement comme le destinataire obligé de leur écrit.\nAu dernier paragraphe, elle retient que le livre est fait pour être publié, lancé, acheté, lu, et qu’un livre écrit mais non lu n’existe pleinement pas.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p03_q6",
             "type": "mcq",
-            "prompt": "Dans la sélection du texte 2, quelle idée est retenue au dernier paragraphe ?",
+            "prompt": "Un texte sur l’écrivain et son lecteur affirme, dans son dernier paragraphe, que le livre est fait pour être publié, lancé, acheté et lu. Quelle idée essentielle retient-on de ce paragraphe ?",
             "options": [
               "Un livre écrit, mais non lu, n’existe pleinement pas",
               "Les écrivains ressemblent à des artisans en chambre",
@@ -648,7 +648,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "Les écrivains écrivent d’abord à la main"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est une des idées essentielles retenues pour le paragraphe 4 du texte 2 : le livre non lu n’a qu’une demi-existence."
+            "explanation": "Le dernier paragraphe insiste sur la lecture : un livre non lu n’a qu’une demi-existence."
           }
         }
       ],
@@ -656,7 +656,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p03_q1",
           "type": "mcq",
-          "prompt": "La sélection des idées essentielles de la séance 3 se fait :",
+          "prompt": "La sélection des idées essentielles d’un texte se fait :",
           "options": [
             "Au hasard, en choisissant les phrases les plus longues",
             "Paragraphe par paragraphe, dans l’ordre du texte",
@@ -721,7 +721,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p03_q6",
           "type": "mcq",
-          "prompt": "Dans la sélection du texte 2, quelle idée est retenue au dernier paragraphe ?",
+          "prompt": "Un texte sur l’écrivain et son lecteur affirme, dans son dernier paragraphe, que le livre est fait pour être publié, lancé, acheté et lu. Quelle idée essentielle retient-on de ce paragraphe ?",
           "options": [
             "Un livre écrit, mais non lu, n’existe pleinement pas",
             "Les écrivains ressemblent à des artisans en chambre",
@@ -729,7 +729,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "Les écrivains écrivent d’abord à la main"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est une des idées essentielles retenues pour le paragraphe 4 du texte 2 : le livre non lu n’a qu’une demi-existence."
+          "explanation": "Le dernier paragraphe insiste sur la lecture : un livre non lu n’a qu’une demi-existence."
         }
       ]
     },
@@ -738,12 +738,12 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
       "order": 4,
       "title": "Reformuler les idées essentielles",
       "summary": "Reprendre les idées sélectionnées dans des formulations nouvelles, paragraphe par paragraphe, sans changer leur sens.",
-      "conceptExplanation": "La séance 4 reformule les idées essentielles sélectionnées à la séance 3, paragraphe par paragraphe.\n• Paragraphe 1 : des footballeurs noirs sont humiliés dans les stades d’Europe ; leur crime est tout simplement la couleur de leur peau.\n• Paragraphe 2 : l’ampleur de ce racisme a des raisons ignobles quand bien même le football prône la fraternité et l’altruisme ; les instances en charge du football restent impassibles devant cette situation ahurissante.\n• Paragraphes 3 et 4 : les principales victimes sont les vedettes africaines ; dans le domaine du football, l’Afrique égale l’Europe ; les aptitudes des footballeurs africains convoités par les clubs européens occultent les problèmes footballistiques du continent.\n• Paragraphes 5 à 8 : dans ce football européen où l’esprit mercantiliste a pris le dessus, règne l’hypocrisie ; c’est un véritable scandale, la coïncidence entre les dédommagements réclamés par les grands clubs européens et le racisme qui règne dans ce milieu ; le mal des pays africains serait l’incapacité à honorer les revendications financières des clubs employeurs ; cette situation est préjudiciable aux équipes africaines si elles devaient reposer sur les locaux à l’expérience limitée, et elle favoriserait la régression du football mondial.",
+      "conceptExplanation": "On reformule ensuite les idées essentielles sélectionnées, paragraphe par paragraphe.\n• Paragraphe 1 : des footballeurs noirs sont humiliés dans les stades d’Europe ; leur crime est tout simplement la couleur de leur peau.\n• Paragraphe 2 : l’ampleur de ce racisme a des raisons ignobles quand bien même le football prône la fraternité et l’altruisme ; les instances en charge du football restent impassibles devant cette situation ahurissante.\n• Paragraphes 3 et 4 : les principales victimes sont les vedettes africaines ; dans le domaine du football, l’Afrique égale l’Europe ; les aptitudes des footballeurs africains convoités par les clubs européens occultent les problèmes footballistiques du continent.\n• Paragraphes 5 à 8 : dans ce football européen où l’esprit mercantiliste a pris le dessus, règne l’hypocrisie ; c’est un véritable scandale, la coïncidence entre les dédommagements réclamés par les grands clubs européens et le racisme qui règne dans ce milieu ; le mal des pays africains serait l’incapacité à honorer les revendications financières des clubs employeurs ; cette situation est préjudiciable aux équipes africaines si elles devaient reposer sur les locaux à l’expérience limitée, et elle favoriserait la régression du football mondial.",
       "keyRule": "Reformule chaque idée essentielle avec tes propres formulations, paragraphe par paragraphe, en gardant exactement le sens de l’idée sélectionnée.",
       "formulas": [],
       "workedExample": {
         "title": "Reformuler les idées essentielles du paragraphe 1",
-        "statement": "Les idées sélectionnées du paragraphe 1 disent que des footballeurs professionnels noirs sont traqués et humiliés en Europe, et que de grandes vedettes n’ont pour seul crime que d’être des gens de couleur. Reformule-les comme la séance 4.",
+        "statement": "Les idées sélectionnées du paragraphe 1 disent que des footballeurs professionnels noirs sont traqués et humiliés en Europe, et que de grandes vedettes n’ont pour seul crime que d’être des gens de couleur. Reformule-les.",
         "methodSteps": [
           "Première reformulation : des footballeurs noirs sont humiliés dans les stades d’Europe.",
           "Deuxième reformulation : leur crime est tout simplement la couleur de leur peau."
@@ -757,7 +757,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "stepTitle": "Reformuler une idée essentielle",
           "stepTheme": "Reformuler une idée essentielle",
           "stepBadge": "Reformuler une idée essentielle",
-          "paragraphText": "• Reformulation : reprise d’une idée essentielle sélectionnée dans une formulation nouvelle.\nLa séance 4 reformule les idées du texte paragraphe par paragraphe, après leur sélection à la séance 3.",
+          "paragraphText": "• Reformulation : reprise d’une idée essentielle sélectionnée dans une formulation nouvelle.\nOn reformule les idées du texte paragraphe par paragraphe, après leur sélection.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p04_q1",
             "type": "mcq",
@@ -769,7 +769,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "Les supprimer purement et simplement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les reformulations de la séance 4 disent les mêmes idées autrement : par exemple, des footballeurs noirs sont humiliés dans les stades d’Europe."
+            "explanation": "Une reformulation dit la même idée autrement : par exemple, des footballeurs noirs sont humiliés dans les stades d’Europe."
           }
         },
         {
@@ -790,7 +790,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "Leurs transferts ont frôlé la folie"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la reformulation donnée par la séance 4 pour la fin du paragraphe 1."
+            "explanation": "« N’ont pour seul crime que d’être des gens de couleur » devient « leur crime est tout simplement la couleur de leur peau »."
           }
         },
         {
@@ -911,7 +911,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "Les supprimer purement et simplement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les reformulations de la séance 4 disent les mêmes idées autrement : par exemple, des footballeurs noirs sont humiliés dans les stades d’Europe."
+          "explanation": "Une reformulation dit la même idée autrement : par exemple, des footballeurs noirs sont humiliés dans les stades d’Europe."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p04_q2",
@@ -924,7 +924,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "Leurs transferts ont frôlé la folie"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la reformulation donnée par la séance 4 pour la fin du paragraphe 1."
+          "explanation": "« N’ont pour seul crime que d’être des gens de couleur » devient « leur crime est tout simplement la couleur de leur peau »."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p04_q3",
@@ -998,7 +998,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
       "order": 5,
       "title": "Rédiger un résumé",
       "summary": "Calculer le volume attendu au quart, puis rédiger le texte en enchaînant les idées reformulées.",
-      "conceptExplanation": "La séance 5 apprend à résumer le texte « Foot africain : danger ! ».\nAvant de rédiger, on calcule le nombre de mots attendu : le texte fait 730 mots, la réduction au quart revient à faire 730 divisé par 4, soit 182,5, environ 183 mots. La marge de tolérance est de plus ou moins 10 pour cent, soit 18,3 mots en moins ou en plus : ton texte doit compter entre 165 et 201 mots.\nLa rédaction enchaîne ensuite les idées reformulées à la séance 4, reliées par des connecteurs : les footballeurs noirs humiliés en Europe du simple fait de la couleur de leur peau ; l’ampleur de ce racisme qui va à l’encontre de l’esprit de fraternité et d’altruisme prôné dans le football ; les instances impassibles devant une situation visant principalement les vedettes africaines ; malgré la faiblesse des infrastructures et le manque de moyens financiers, l’Afrique produit de grands talents ; cependant, le règne de l’hypocrisie et de l’esprit mercantiliste a pris le dessus dans le football européen ; le scandale de la coïncidence entre les dédommagements réclamés par les grands clubs et le racisme ; l’incapacité des pays africains à honorer ces revendications financières ; une situation préjudiciable aux équipes africaines dépourvues de joueurs expérimentés, qui favoriserait la régression du football mondial. Un résumé ainsi rédigé compte 172 mots : il respecte l’intervalle.",
+      "conceptExplanation": "On résume enfin le texte « Foot africain : danger ! ».\nAvant de rédiger, on calcule le nombre de mots attendu : le texte fait 730 mots, la réduction au quart revient à faire 730 divisé par 4, soit 182,5, environ 183 mots. La marge de tolérance est de plus ou moins 10 pour cent, soit 18,3 mots en moins ou en plus : ton texte doit compter entre 165 et 201 mots.\nLa rédaction enchaîne ensuite les idées reformulées, reliées par des connecteurs : les footballeurs noirs humiliés en Europe du simple fait de la couleur de leur peau ; l’ampleur de ce racisme qui va à l’encontre de l’esprit de fraternité et d’altruisme prôné dans le football ; les instances impassibles devant une situation visant principalement les vedettes africaines ; malgré la faiblesse des infrastructures et le manque de moyens financiers, l’Afrique produit de grands talents ; cependant, le règne de l’hypocrisie et de l’esprit mercantiliste a pris le dessus dans le football européen ; le scandale de la coïncidence entre les dédommagements réclamés par les grands clubs et le racisme ; l’incapacité des pays africains à honorer ces revendications financières ; une situation préjudiciable aux équipes africaines dépourvues de joueurs expérimentés, qui favoriserait la régression du football mondial. Un résumé ainsi rédigé compte 172 mots : il respecte l’intervalle.",
       "keyRule": "Avant de rédiger, calcule le quart du volume et la marge de tolérance ; puis enchaîne les idées reformulées, dans l’ordre du texte, avec des connecteurs.",
       "formulas": [],
       "workedExample": {
@@ -1031,7 +1031,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "73 mots"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le quart de 730 est 182,5, soit environ 183 mots : c’est le calcul fait au début de la séance 5."
+            "explanation": "Le quart de 730 est 182,5, soit environ 183 mots."
           }
         },
         {
@@ -1052,7 +1052,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "165 et 201 mots"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "183 moins 18 donne 165, et 183 plus 18 donne 201 : l’intervalle calculé dans la séance 5."
+            "explanation": "183 moins 18 donne 165, et 183 plus 18 donne 201."
           }
         },
         {
@@ -1061,7 +1061,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "stepTitle": "Enchaîner les idées reformulées",
           "stepTheme": "Enchaîner les idées reformulées",
           "stepBadge": "Enchaîner les idées reformulées",
-          "paragraphText": "Méthode : pour rédiger, on enchaîne les idées reformulées à la séance 4, dans l’ordre du texte.\nDes connecteurs relient les idées : « par ailleurs », « malgré », « cependant », « de plus », « malheureusement », « pourtant ».",
+          "paragraphText": "Méthode : pour rédiger, on enchaîne les idées reformulées, dans l’ordre du texte.\nDes connecteurs relient les idées : « par ailleurs », « malgré », « cependant », « de plus », « malheureusement », « pourtant ».",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q3",
             "type": "mcq",
@@ -1128,7 +1128,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q6",
             "type": "mcq",
-            "prompt": "Quel élève ne respecte pas la démarche de la séance 5 ?",
+            "prompt": "Pour résumer un texte de 730 mots au quart, avec une marge de plus ou moins 10 pour cent, quel élève ne respecte pas la démarche ?",
             "options": [
               "Celui qui calcule le quart, puis la marge, avant de rédiger",
               "Celui qui enchaîne les idées reformulées dans l’ordre du texte",
@@ -1152,7 +1152,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "73 mots"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le quart de 730 est 182,5, soit environ 183 mots : c’est le calcul fait au début de la séance 5."
+          "explanation": "Le quart de 730 est 182,5, soit environ 183 mots."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q2",
@@ -1165,7 +1165,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "165 et 201 mots"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "183 moins 18 donne 165, et 183 plus 18 donne 201 : l’intervalle calculé dans la séance 5."
+          "explanation": "183 moins 18 donne 165, et 183 plus 18 donne 201."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q3",
@@ -1209,7 +1209,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q6",
           "type": "mcq",
-          "prompt": "Quel élève ne respecte pas la démarche de la séance 5 ?",
+          "prompt": "Pour résumer un texte de 730 mots au quart, avec une marge de plus ou moins 10 pour cent, quel élève ne respecte pas la démarche ?",
           "options": [
             "Celui qui calcule le quart, puis la marge, avant de rédiger",
             "Celui qui enchaîne les idées reformulées dans l’ordre du texte",
@@ -1488,12 +1488,12 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
       "order": 7,
       "title": "Rédiger un paragraphe argumentatif",
       "summary": "Composer un paragraphe avec l’exposition de l’argument, son explication et un exemple, clos par une conclusion partielle.",
-      "conceptExplanation": "La séance 9 apprend à rédiger un paragraphe argumentatif, à partir des idées recherchées pour le sujet sur le football africain.\nLe développement de la production écrite est constitué de paragraphes argumentatifs, au moins trois. Un paragraphe argumentatif est composé de trois éléments : l’exposition de l’argument, son explication et l’exemple d’illustration.\nLe premier paragraphe argumentatif du développement est précédé d’une phrase d’introduction. Comme tous les autres paragraphes, il se termine par une conclusion partielle, qui comprend le bilan partiel et l’annonce du paragraphe suivant.\nLa rédaction collective de la leçon illustre cette structure : « Les vedettes du football africain sont des catalyseurs du rayonnement de leur pays. En effet, des pays africains sont honorés et connus sur l’échiquier mondial. Ces pays ont un regain de notoriété grâce aux vedettes du football qui en sont originaires. Ils en constituent de vrais ambassadeurs. C’est le cas de Didier Drogba dont le talent a fait connaître la Côte d’Ivoire à travers le monde au même titre que les autres pays européens. »",
+      "conceptExplanation": "On apprend ensuite à rédiger un paragraphe argumentatif, à partir des idées recherchées pour le sujet sur le football africain.\nLe développement de la production écrite est constitué de paragraphes argumentatifs, au moins trois. Un paragraphe argumentatif est composé de trois éléments : l’exposition de l’argument, son explication et l’exemple d’illustration.\nLe premier paragraphe argumentatif du développement est précédé d’une phrase d’introduction. Comme tous les autres paragraphes, il se termine par une conclusion partielle, qui comprend le bilan partiel et l’annonce du paragraphe suivant.\nExemple de paragraphe : « Les vedettes du football africain sont des catalyseurs du rayonnement de leur pays. En effet, des pays africains sont honorés et connus sur l’échiquier mondial. Ces pays ont un regain de notoriété grâce aux vedettes du football qui en sont originaires. Ils en constituent de vrais ambassadeurs. C’est le cas de Didier Drogba dont le talent a fait connaître la Côte d’Ivoire à travers le monde au même titre que les autres pays européens. »",
       "keyRule": "Un paragraphe argumentatif complet = exposition de l’argument, explication, exemple d’illustration, et conclusion partielle en fin de paragraphe.",
       "formulas": [],
       "workedExample": {
         "title": "Rédiger le premier paragraphe sur les vedettes africaines",
-        "statement": "À partir de l’idée « les vedettes du football africain sont des catalyseurs du rayonnement de leur pays », rédige le paragraphe argumentatif comme la rédaction collective de la séance 9.",
+        "statement": "À partir de l’idée « les vedettes du football africain sont des catalyseurs du rayonnement de leur pays », rédige un paragraphe argumentatif : argument, explication, exemple.",
         "methodSteps": [
           "Exposition de l’argument : les vedettes du football africain sont des catalyseurs du rayonnement de leur pays.",
           "Explication : des pays africains sont honorés et connus sur l’échiquier mondial ; ils ont un regain de notoriété grâce aux vedettes qui en sont originaires, de vrais ambassadeurs.",
@@ -1520,7 +1520,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "Uniquement des exemples"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les trois composantes énumérées au début de la séance 9."
+            "explanation": "Ce sont les trois composantes obligatoires d’un paragraphe argumentatif."
           }
         },
         {
@@ -1541,7 +1541,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "Dix paragraphes argumentatifs"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La séance 9 le précise : le développement est constitué de paragraphes argumentatifs, au moins trois."
+            "explanation": "Le développement est constitué de paragraphes argumentatifs, au moins trois."
           }
         },
         {
@@ -1562,7 +1562,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "La présentation de l’auteur du sujet"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la composition donnée par la séance 9 : bilan partiel, puis annonce du paragraphe suivant."
+            "explanation": "La conclusion partielle fait le bilan partiel, puis annonce le paragraphe suivant."
           }
         },
         {
@@ -1583,7 +1583,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "Les vedettes du football africain sont des catalyseurs du rayonnement de leur pays"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est la première phrase du paragraphe rédigé collectivement dans la séance 9."
+            "explanation": "Le paragraphe s’ouvre sur l’argument : les vedettes du football africain sont des catalyseurs du rayonnement de leur pays."
           }
         },
         {
@@ -1617,7 +1617,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p07_q6",
             "type": "mcq",
-            "prompt": "Quel paragraphe est incomplet au sens de la séance 9 ?",
+            "prompt": "Quel paragraphe argumentatif est incomplet ?",
             "options": [
               "Celui qui expose l’argument, l’explique et l’illustre par un exemple",
               "Celui qui se termine par une conclusion partielle",
@@ -1662,7 +1662,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "Uniquement des exemples"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les trois composantes énumérées au début de la séance 9."
+          "explanation": "Ce sont les trois composantes obligatoires d’un paragraphe argumentatif."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p07_q2",
@@ -1675,7 +1675,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "Dix paragraphes argumentatifs"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La séance 9 le précise : le développement est constitué de paragraphes argumentatifs, au moins trois."
+          "explanation": "Le développement est constitué de paragraphes argumentatifs, au moins trois."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p07_q3",
@@ -1688,7 +1688,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "La présentation de l’auteur du sujet"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la composition donnée par la séance 9 : bilan partiel, puis annonce du paragraphe suivant."
+          "explanation": "La conclusion partielle fait le bilan partiel, puis annonce le paragraphe suivant."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p07_q4",
@@ -1701,7 +1701,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "Les vedettes du football africain sont des catalyseurs du rayonnement de leur pays"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est la première phrase du paragraphe rédigé collectivement dans la séance 9."
+          "explanation": "Le paragraphe s’ouvre sur l’argument : les vedettes du football africain sont des catalyseurs du rayonnement de leur pays."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p07_q5",
@@ -1719,7 +1719,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p07_q6",
           "type": "mcq",
-          "prompt": "Quel paragraphe est incomplet au sens de la séance 9 ?",
+          "prompt": "Quel paragraphe argumentatif est incomplet ?",
           "options": [
             "Celui qui expose l’argument, l’explique et l’illustre par un exemple",
             "Celui qui se termine par une conclusion partielle",
@@ -1749,12 +1749,12 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
       "order": 8,
       "title": "Rédiger l’introduction et la conclusion",
       "summary": "Construire l’introduction (accrochage, prise de position et plan) et la conclusion (bilan et ouverture) de la production écrite.",
-      "conceptExplanation": "La séance 10 rédige l’introduction et la conclusion de la production écrite. La production écrite comporte trois articulations : l’introduction, le développement et la conclusion.\n• L’introduction est la porte d’entrée du devoir. Elle est composée d’une phrase d’accrochage, qui donne l’identité de l’auteur, la source de la citation (l’intitulé du texte ou de l’article, le titre de l’ouvrage ou de la revue, sa date de publication, la maison d’édition) et la citation elle-même ; puis d’une phrase qui annonce la prise de position et le plan : la position adoptée dans le développement, selon la consigne « étayez » ou « réfutez », et les domaines ou axes à développer.\nL’introduction rédigée pour le sujet 1 présente Alphonse Boolamou de Ligouri, dont le texte est extrait de Stades d’Afrique n° 31 du mercredi 05 avril 2006, soutenant que l’Afrique avoisine le développement de l’Occident en matière footballistique, puis annonce que l’affirmation sera étayée sur les plans de la valeur marchande et de la compétitivité du joueur, des infrastructures, et des joueurs catalyseurs du rayonnement de leur pays.\n• La conclusion consiste à faire le bilan de l’argumentation et une ouverture, en voyant d’autres orientations possibles de la thématique ou des limites à la thèse de l’auteur. La conclusion rédigée retient que le football africain a contribué à sortir le continent de sa léthargie par le biais du talent de ses joueurs, et propose de doter ce sport de moyens et d’infrastructures conséquents afin de redorer le blason du continent africain.",
+      "conceptExplanation": "On rédige enfin l’introduction et la conclusion de la production écrite. La production écrite comporte trois articulations : l’introduction, le développement et la conclusion.\n• L’introduction est la porte d’entrée du devoir. Elle est composée d’une phrase d’accrochage, qui donne l’identité de l’auteur, la source de la citation (l’intitulé du texte ou de l’article, le titre de l’ouvrage ou de la revue, sa date de publication, la maison d’édition) et la citation elle-même ; puis d’une phrase qui annonce la prise de position et le plan : la position adoptée dans le développement, selon la consigne « étayez » ou « réfutez », et les domaines ou axes à développer.\nExemple d’introduction : elle présente Alphonse Boolamou de Ligouri, dont le texte est extrait de Stades d’Afrique n° 31 du mercredi 05 avril 2006, soutenant que l’Afrique avoisine le développement de l’Occident en matière footballistique, puis annonce que l’affirmation sera étayée sur les plans de la valeur marchande et de la compétitivité du joueur, des infrastructures, et des joueurs catalyseurs du rayonnement de leur pays.\n• La conclusion consiste à faire le bilan de l’argumentation et une ouverture, en voyant d’autres orientations possibles de la thématique ou des limites à la thèse de l’auteur. Exemple de conclusion : le football africain a contribué à sortir le continent de sa léthargie par le biais du talent de ses joueurs, et il faudrait doter ce sport de moyens et d’infrastructures conséquents afin de redorer le blason du continent africain.",
       "keyRule": "Introduction : accrochage (auteur, source, citation), puis prise de position et plan. Conclusion : bilan de l’argumentation, puis ouverture.",
       "formulas": [],
       "workedExample": {
         "title": "Rédiger l’introduction du sujet 1 sur le football africain",
-        "statement": "Rédige l’introduction du sujet qui demande d’étayer l’assertion d’Alphonse Boolamou de Ligouri, comme la rédaction de la séance 10.",
+        "statement": "Alphonse Boolamou de Ligouri, dans « Foot africain : danger ! » (Stades d’Afrique n° 31, 05 avril 2006), soutient que l’Afrique avoisine le développement de l’Occident en matière footballistique. Rédige l’introduction d’un devoir qui demande d’étayer cette assertion.",
         "methodSteps": [
           "Accrochage : Alphonse Boolamou de Ligouri, dans son texte extrait de Stades d’Afrique n° 31 du mercredi 05 avril 2006, soutient l’idée selon laquelle l’Afrique avoisine le développement de l’Occident en matière footballistique.",
           "Prise de position : dans un développement illustré d’exemples, nous étayerons cette affirmation.",
@@ -1769,7 +1769,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "stepTitle": "Les trois articulations de la production écrite",
           "stepTheme": "Les trois articulations de la production écrite",
           "stepBadge": "Les trois articulations de la production écrite",
-          "paragraphText": "• Production écrite : devoir en trois articulations, l’introduction, le développement et la conclusion.\nLa séance 10 est consacrée aux deux articulations qui encadrent le développement : l’introduction et la conclusion.",
+          "paragraphText": "• Production écrite : devoir en trois articulations, l’introduction, le développement et la conclusion.\nL’introduction et la conclusion encadrent le développement.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p08_q1",
             "type": "mcq",
@@ -1781,7 +1781,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "L’argument, l’explication et l’exemple"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Ce sont les trois articulations énoncées au début de la séance 10."
+            "explanation": "Introduction, développement et conclusion : ce sont les trois articulations de la production écrite."
           }
         },
         {
@@ -1802,7 +1802,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "Une conclusion partielle et un exemple"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la composition donnée par la séance 10 : accrochage d’abord, annonce de la position et du plan ensuite."
+            "explanation": "Accrochage d’abord, annonce de la position et du plan ensuite."
           }
         },
         {
@@ -1823,7 +1823,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "Les exemples du développement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Identité de l’auteur, source de la citation et citation : ce sont les éléments de l’accrochage listés dans la séance 10."
+            "explanation": "Identité de l’auteur, source de la citation et citation : ce sont les éléments de l’accrochage."
           }
         },
         {
@@ -1844,7 +1844,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "De la date de publication du texte"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La séance 10 le précise : la position adoptée dans le développement suit la consigne, étayez ou réfutez."
+            "explanation": "La position adoptée dans le développement suit la consigne : étayez ou réfutez."
           }
         },
         {
@@ -1920,7 +1920,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p08_q8",
             "type": "mcq",
-            "prompt": "Quelle introduction est incomplète au sens de la séance 10 ?",
+            "prompt": "Quelle introduction de production écrite est incomplète ?",
             "options": [
               "Celle qui annonce la position et les axes du développement",
               "Celle qui donne l’identité de l’auteur et la source de la citation",
@@ -1944,7 +1944,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "L’argument, l’explication et l’exemple"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Ce sont les trois articulations énoncées au début de la séance 10."
+          "explanation": "Introduction, développement et conclusion : ce sont les trois articulations de la production écrite."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p08_q2",
@@ -1957,7 +1957,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "Une conclusion partielle et un exemple"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la composition donnée par la séance 10 : accrochage d’abord, annonce de la position et du plan ensuite."
+          "explanation": "Accrochage d’abord, annonce de la position et du plan ensuite."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p08_q3",
@@ -1970,7 +1970,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "Les exemples du développement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Identité de l’auteur, source de la citation et citation : ce sont les éléments de l’accrochage listés dans la séance 10."
+          "explanation": "Identité de l’auteur, source de la citation et citation : ce sont les éléments de l’accrochage."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p08_q4",
@@ -1983,7 +1983,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "De la date de publication du texte"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La séance 10 le précise : la position adoptée dans le développement suit la consigne, étayez ou réfutez."
+          "explanation": "La position adoptée dans le développement suit la consigne : étayez ou réfutez."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p08_q5",
@@ -2027,7 +2027,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p08_q8",
           "type": "mcq",
-          "prompt": "Quelle introduction est incomplète au sens de la séance 10 ?",
+          "prompt": "Quelle introduction de production écrite est incomplète ?",
           "options": [
             "Celle qui annonce la position et les axes du développement",
             "Celle qui donne l’identité de l’auteur et la source de la citation",

@@ -24,7 +24,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
       "keyRule": "Un couple A et B peut avoir des enfants A, B, AB et O : l'arbre généalogique le montre génération par génération.",
       "formulas": [],
       "workedExample": {
-        "title": "La famille de l'exercice 1 : mère A, père B",
+        "title": "Une famille : mère A, père B",
         "statement": "Une mère de groupe A et un père de groupe B ont une fille AB, un garçon B et deux filles O. Relève les groupes présents dans cette famille.",
         "methodSteps": [
           "Les parents apportent les groupes A (mère) et B (père).",
@@ -32,7 +32,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
           "Les deux autres sœurs sont du groupe O.",
           "La famille présente donc les quatre groupes : A, B, AB et O."
         ],
-        "conclusion": "Corrigé de l'exercice 1 : les groupes sanguins révélés sont O, AB, A et B."
+        "conclusion": "Les groupes sanguins présents dans cette famille sont O, AB, A et B."
       },
       "structuredSteps": [
         {
@@ -125,19 +125,19 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
           "stepTitle": "Des enfants O chez des parents A et B",
           "stepTheme": "Des enfants O chez des parents A et B",
           "stepBadge": "Des enfants O chez des parents A et B",
-          "paragraphText": "Piège : croire impossible qu'un couple A et B ait des enfants de groupe O.\nC'est pourtant ce que montre l'arbre : des enfants II1 et II2 ont des groupes différents de ceux des parents, dont le groupe O.",
+          "paragraphText": "Piège : croire impossible qu'un couple A et B ait des enfants de groupe O.\nC'est pourtant possible : dans une famille où la mère est A et le père B, des enfants peuvent avoir des groupes différents de ceux des parents, dont le groupe O.",
           "exercise": {
             "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p01_q5",
             "type": "mcq",
-            "prompt": "Un couple de groupes A et B peut-il avoir un enfant de groupe O, selon la leçon ?",
+            "prompt": "Un couple de groupes A et B peut-il avoir un enfant de groupe O ?",
             "options": [
               "Non, jamais",
-              "Oui, l'arbre généalogique étudié en présente",
+              "Oui, si chaque parent porte l'allèle O masqué",
               "Seulement si un parent est O",
               "Seulement pour les filles"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'enquête familiale et l'exercice 1 montrent des enfants O nés de parents A et B."
+            "explanation": "Si la mère est AO et le père BO, chacun peut transmettre l'allèle O : l'enfant OO est de groupe O."
           }
         },
         {
@@ -218,15 +218,15 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
         {
           "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p01_q5",
           "type": "mcq",
-          "prompt": "Un couple de groupes A et B peut-il avoir un enfant de groupe O, selon la leçon ?",
+          "prompt": "Un couple de groupes A et B peut-il avoir un enfant de groupe O ?",
           "options": [
             "Non, jamais",
-            "Oui, l'arbre généalogique étudié en présente",
+            "Oui, si chaque parent porte l'allèle O masqué",
             "Seulement si un parent est O",
             "Seulement pour les filles"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'enquête familiale et l'exercice 1 montrent des enfants O nés de parents A et B."
+          "explanation": "Si la mère est AO et le père BO, chacun peut transmettre l'allèle O : l'enfant OO est de groupe O."
         },
         {
           "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p01_q6",
@@ -248,18 +248,18 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
       "order": 2,
       "title": "Récessivité de O et codominance de A et B",
       "summary": "Expliquer l'apparition des phénotypes O et AB dans la descendance d'un couple A et B.",
-      "conceptExplanation": "L'apparition du phénotype O dans la descendance montre que l'allèle O est présent chez les parents, mais qu'il ne s'exprime pas devant les allèles A et B : il est dit allèle récessif, ou masqué.\nL'apparition du phénotype AB dans la descendance montre que les allèles A et B s'expriment simultanément : l'un ne domine pas l'autre. Ce sont des allèles codominants.\nL'enfant du groupe AB est forcément hétérozygote : il reçoit du père l'allèle B et de la mère l'allèle A, dans l'exemple de la leçon.\nL'activité d'application confirme : dans le système ABO, un individu de groupe sanguin AB est hétérozygote, et un gène polyallélique est un gène qui a plusieurs formes alléliques.",
+      "conceptExplanation": "L'apparition du phénotype O dans la descendance montre que l'allèle O est présent chez les parents, mais qu'il ne s'exprime pas devant les allèles A et B : il est dit allèle récessif, ou masqué.\nL'apparition du phénotype AB dans la descendance montre que les allèles A et B s'expriment simultanément : l'un ne domine pas l'autre. Ce sont des allèles codominants.\nL'enfant du groupe AB est forcément hétérozygote : il reçoit par exemple du père l'allèle B et de la mère l'allèle A.\nÀ retenir : dans le système ABO, un individu de groupe sanguin AB est hétérozygote, et un gène polyallélique est un gène qui a plusieurs formes alléliques.",
       "keyRule": "O est récessif et masqué par A et B ; A et B sont codominants et s'expriment ensemble dans le groupe AB, toujours hétérozygote.",
       "formulas": [],
       "workedExample": {
-        "title": "Expliquer les groupes des enfants (exercice 1, question 3)",
+        "title": "Expliquer les groupes des enfants",
         "statement": "Explique l'apparition des groupes AB, B et O chez les enfants d'une mère A et d'un père B.",
         "methodSteps": [
           "La fille du groupe AB a reçu l'allèle A de sa mère et l'allèle B de son père : les deux s'expriment, ils sont codominants.",
           "Le garçon du groupe B a reçu l'allèle B de son père et l'allèle O de sa mère : O est masqué par B.",
           "Les filles du groupe O ont reçu l'allèle O de chaque parent : seul cas où l'allèle récessif s'exprime."
         ],
-        "conclusion": "Corrigé de l'exercice 1 : chaque groupe d'enfant s'explique par un allèle reçu de chaque parent."
+        "conclusion": "Chaque groupe d'enfant s'explique par un allèle reçu de chaque parent : la mère est AO, le père BO."
       },
       "structuredSteps": [
         {
@@ -322,7 +322,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
               "Sans allèle du système ABO"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Affirmation 4 de l'activité d'application, retenue juste dans le corrigé (affirmations justes : 2, 3 et 4)."
+            "explanation": "L'individu AB porte deux allèles différents, A et B : il est forcément hétérozygote."
           }
         },
         {
@@ -331,11 +331,11 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
           "stepTitle": "O n'est pas dominant",
           "stepTheme": "O n'est pas dominant",
           "stepBadge": "O n'est pas dominant",
-          "paragraphText": "Piège de l'activité d'application : affirmer que, dans le système ABO, l'allèle O est un allèle dominant est faux.\nDe même, un phénotype récessif peut apparaître dans la descendance, contrairement à une autre affirmation proposée.",
+          "paragraphText": "Piège : affirmer que, dans le système ABO, l'allèle O est un allèle dominant est faux.\nDe même, il est faux de dire qu'un phénotype récessif ne peut pas apparaître dans la descendance.",
           "exercise": {
             "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p02_q4",
             "type": "mcq",
-            "prompt": "Selon le corrigé de l'activité d'application, les affirmations justes sont :",
+            "prompt": "Voici cinq affirmations sur le système ABO : 1) l'allèle O est dominant ; 2) les allèles A et B sont codominants ; 3) un gène polyallélique a plusieurs formes alléliques ; 4) un individu de groupe AB est hétérozygote ; 5) un phénotype récessif ne peut jamais apparaître dans la descendance. Les affirmations justes sont :",
             "options": [
               "1, 2 et 5",
               "2, 3 et 4",
@@ -343,20 +343,20 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
               "Toutes les affirmations"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Corrigé de la leçon : affirmations justes 2 (A et B codominants dans l'esprit de l'exercice), 3 (gène polyallélique) et 4 (AB hétérozygote)."
+            "explanation": "Affirmations justes : 2 (A et B codominants), 3 (gène polyallélique) et 4 (AB hétérozygote). O est récessif et un phénotype récessif peut apparaître."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Les filles O de l'exercice 1",
-          "stepTheme": "Les filles O de l'exercice 1",
-          "stepBadge": "Les filles O de l'exercice 1",
-          "paragraphText": "Les deux sœurs de groupe O, dans l'exercice 1, illustrent l'expression de l'allèle récessif.\nElles ont reçu l'allèle O de chaque parent, bien que ni la mère (A) ni le père (B) ne soit de groupe O.",
+          "stepTitle": "Deux filles de groupe O",
+          "stepTheme": "Deux filles de groupe O",
+          "stepBadge": "Deux filles de groupe O",
+          "paragraphText": "Dans une famille où la mère est A et le père B, deux sœurs de groupe O illustrent l'expression de l'allèle récessif.\nElles ont reçu l'allèle O de chaque parent, bien que ni la mère (A) ni le père (B) ne soit de groupe O.",
           "exercise": {
             "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p02_q5",
             "type": "mcq",
-            "prompt": "Les filles de groupe O de l'exercice 1 ont reçu :",
+            "prompt": "Une mère de groupe A et un père de groupe B ont deux filles de groupe O. Ces filles ont reçu :",
             "options": [
               "L'allèle O d'un seul parent",
               "L'allèle A des deux parents",
@@ -364,7 +364,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
               "L'allèle B de chaque parent"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Corrigé de l'exercice 1 : elles ont reçu l'allèle O de chaque parent."
+            "explanation": "O est récessif : pour être de groupe O, il faut avoir reçu l'allèle O de chaque parent."
           }
         },
         {
@@ -385,7 +385,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
               "Supposer qu'il copie toujours le père"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la démarche suivie dans tout le corrigé de l'exercice 1."
+            "explanation": "Chaque enfant reçoit un allèle de chaque parent : on identifie d'abord ces deux allèles."
           }
         }
       ],
@@ -427,12 +427,12 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "Sans allèle du système ABO"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Affirmation 4 de l'activité d'application, retenue juste dans le corrigé (affirmations justes : 2, 3 et 4)."
+          "explanation": "L'individu AB porte deux allèles différents, A et B : il est forcément hétérozygote."
         },
         {
           "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p02_q4",
           "type": "mcq",
-          "prompt": "Selon le corrigé de l'activité d'application, les affirmations justes sont :",
+          "prompt": "Voici cinq affirmations sur le système ABO : 1) l'allèle O est dominant ; 2) les allèles A et B sont codominants ; 3) un gène polyallélique a plusieurs formes alléliques ; 4) un individu de groupe AB est hétérozygote ; 5) un phénotype récessif ne peut jamais apparaître dans la descendance. Les affirmations justes sont :",
           "options": [
             "1, 2 et 5",
             "2, 3 et 4",
@@ -440,12 +440,12 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "Toutes les affirmations"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Corrigé de la leçon : affirmations justes 2 (A et B codominants dans l'esprit de l'exercice), 3 (gène polyallélique) et 4 (AB hétérozygote)."
+          "explanation": "Affirmations justes : 2 (A et B codominants), 3 (gène polyallélique) et 4 (AB hétérozygote). O est récessif et un phénotype récessif peut apparaître."
         },
         {
           "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p02_q5",
           "type": "mcq",
-          "prompt": "Les filles de groupe O de l'exercice 1 ont reçu :",
+          "prompt": "Une mère de groupe A et un père de groupe B ont deux filles de groupe O. Ces filles ont reçu :",
           "options": [
             "L'allèle O d'un seul parent",
             "L'allèle A des deux parents",
@@ -453,7 +453,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "L'allèle B de chaque parent"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Corrigé de l'exercice 1 : elles ont reçu l'allèle O de chaque parent."
+          "explanation": "O est récessif : pour être de groupe O, il faut avoir reçu l'allèle O de chaque parent."
         },
         {
           "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p02_q6",
@@ -466,7 +466,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "Supposer qu'il copie toujours le père"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la démarche suivie dans tout le corrigé de l'exercice 1."
+          "explanation": "Chaque enfant reçoit un allèle de chaque parent : on identifie d'abord ces deux allèles."
         }
       ]
     },
@@ -507,7 +507,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
               "46 chromosomes"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Ce sont les trois allèles A, B et O, affirmation 3 de l'activité d'application."
+            "explanation": "Ce sont les trois allèles A, B et O."
           }
         },
         {
@@ -628,7 +628,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "46 chromosomes"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Ce sont les trois allèles A, B et O, affirmation 3 de l'activité d'application."
+          "explanation": "Ce sont les trois allèles A, B et O."
         },
         {
           "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p03_q2",
@@ -702,18 +702,18 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
       "order": 4,
       "title": "Les chromosomes sexuels XX et XY",
       "summary": "Décrire les chromosomes sexuels de la femme et de l'Homme et leur segment homologue.",
-      "conceptExplanation": "Le document 1 est relatif aux chromosomes sexuels.\nLa femme possède deux chromosomes sexuels identiques, X et X. Chez l'Homme, au contraire, les deux chromosomes sexuels sont différents : X et Y.\nLes chromosomes X et Y présentent un segment homologue, mais une partie du chromosome X est inexistante sur le chromosome Y, très petit.\nC'est cette différence entre les deux parents qui fonde le déterminisme du sexe étudié ensuite.",
+      "conceptExplanation": "On étudie les chromosomes sexuels des deux parents.\nLa femme possède deux chromosomes sexuels identiques, X et X. Chez l'Homme, au contraire, les deux chromosomes sexuels sont différents : X et Y.\nLes chromosomes X et Y présentent un segment homologue, mais une partie du chromosome X est inexistante sur le chromosome Y, très petit.\nC'est cette différence entre les deux parents qui fonde le déterminisme du sexe étudié ensuite.",
       "keyRule": "Femme XX avec deux chromosomes identiques, Homme XY avec deux chromosomes différents : toute la suite découle de cette différence.",
       "formulas": [],
       "workedExample": {
-        "title": "Observer les chromosomes sexuels (document 1)",
-        "statement": "Que montre le document 1 sur les chromosomes sexuels des deux parents ?",
+        "title": "Observer les chromosomes sexuels",
+        "statement": "Le caryotype d'une femme montre deux chromosomes sexuels de même taille ; celui d'un homme montre un chromosome X et un chromosome beaucoup plus petit. Que montrent ces observations sur les chromosomes sexuels des deux parents ?",
         "methodSteps": [
           "Chez la femme, les deux chromosomes sexuels sont identiques : X et X.",
           "Chez l'Homme, les deux chromosomes sexuels sont différents : X et Y.",
           "X et Y ont un segment homologue, mais une partie de X est inexistante sur le petit chromosome Y."
         ],
-        "conclusion": "Résultat du document 1 : XX chez la femme, XY chez l'Homme."
+        "conclusion": "XX chez la femme, XY chez l'Homme."
       },
       "structuredSteps": [
         {
@@ -734,7 +734,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
               "Un seul chromosome X"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Résultat du document 1 pour la femme."
+            "explanation": "La femme possède deux chromosomes sexuels identiques : XX."
           }
         },
         {
@@ -755,7 +755,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
               "Uniquement Y"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Résultat du document 1 pour l'Homme."
+            "explanation": "L'Homme possède un chromosome X et un chromosome Y, beaucoup plus petit : XY."
           }
         },
         {
@@ -776,7 +776,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
               "Ils n'ont aucun point commun"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'analyse du document 1."
+            "explanation": "X et Y ont un segment homologue, mais Y, très petit, n'a pas toute la partie présente sur X."
           }
         },
         {
@@ -797,7 +797,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
               "Absents chez le garçon"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Analyse du document 1 : différents chez l'Homme, identiques chez la femme."
+            "explanation": "Chez l'Homme, les chromosomes sexuels sont différents (X et Y) ; chez la femme, ils sont identiques (XX)."
           }
         },
         {
@@ -824,14 +824,14 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "methode",
-          "stepTitle": "Comparer les deux parents sur le document",
-          "stepTheme": "Comparer les deux parents sur le document",
-          "stepBadge": "Comparer les deux parents sur le document",
-          "paragraphText": "Méthode : lire le document 1 parent par parent.\nOn constate d'abord l'identité des deux X de la femme, puis la différence entre le X et le Y de l'Homme, avant de passer aux gamètes du document 2.",
+          "stepTitle": "Comparer les deux parents",
+          "stepTheme": "Comparer les deux parents",
+          "stepBadge": "Comparer les deux parents",
+          "paragraphText": "Méthode : comparer les chromosomes sexuels parent par parent.\nOn constate d'abord l'identité des deux X de la femme, puis la différence entre le X et le Y de l'Homme, avant de passer aux gamètes.",
           "exercise": {
             "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p04_q6",
             "type": "mcq",
-            "prompt": "La première différence à relever sur le document 1 est :",
+            "prompt": "En comparant les chromosomes sexuels d'une femme et d'un homme, la première différence à relever est :",
             "options": [
               "La taille des gamètes",
               "L'identité des chromosomes chez la femme contre leur différence chez l'Homme",
@@ -839,7 +839,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
               "Les groupes sanguins des parents"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'analyse du document 1 dans la leçon."
+            "explanation": "On relève d'abord que la femme a deux X identiques et l'Homme un X et un Y différents."
           }
         }
       ],
@@ -855,7 +855,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "Un seul chromosome X"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Résultat du document 1 pour la femme."
+          "explanation": "La femme possède deux chromosomes sexuels identiques : XX."
         },
         {
           "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p04_q2",
@@ -868,7 +868,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "Uniquement Y"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Résultat du document 1 pour l'Homme."
+          "explanation": "L'Homme possède un chromosome X et un chromosome Y, beaucoup plus petit : XY."
         },
         {
           "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p04_q3",
@@ -881,7 +881,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "Ils n'ont aucun point commun"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'analyse du document 1."
+          "explanation": "X et Y ont un segment homologue, mais Y, très petit, n'a pas toute la partie présente sur X."
         },
         {
           "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p04_q4",
@@ -894,7 +894,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "Absents chez le garçon"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Analyse du document 1 : différents chez l'Homme, identiques chez la femme."
+          "explanation": "Chez l'Homme, les chromosomes sexuels sont différents (X et Y) ; chez la femme, ils sont identiques (XX)."
         },
         {
           "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p04_q5",
@@ -912,7 +912,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
         {
           "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p04_q6",
           "type": "mcq",
-          "prompt": "La première différence à relever sur le document 1 est :",
+          "prompt": "En comparant les chromosomes sexuels d'une femme et d'un homme, la première différence à relever est :",
           "options": [
             "La taille des gamètes",
             "L'identité des chromosomes chez la femme contre leur différence chez l'Homme",
@@ -920,7 +920,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "Les groupes sanguins des parents"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'analyse du document 1 dans la leçon."
+          "explanation": "On relève d'abord que la femme a deux X identiques et l'Homme un X et un Y différents."
         }
       ]
     },
@@ -929,19 +929,19 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
       "order": 5,
       "title": "Les gamètes et l'échiquier de croisement",
       "summary": "Montrer que l'Homme produit deux types de spermatozoïdes, la femme un seul type d'ovule, et que le bilan est de moitié filles, moitié garçons.",
-      "conceptExplanation": "Chez le garçon et l'Homme, l'existence de deux chromosomes sexuels (X et Y) conduit, en raison de la méiose, à la production de deux catégories de spermatozoïdes : les uns contenant le chromosome X, les autres contenant le chromosome Y, en proportion égale.\nChez la femme, l'existence de deux chromosomes sexuels identiques (X et X) conduit, en raison de la méiose, à la production d'une seule catégorie d'ovule, portant le chromosome X.\nLe document 2 est un échiquier de croisement : il présente les rencontres possibles des gamètes. On obtient autant de filles que de garçons.\nLa situation d'évaluation confirme le bilan des rencontres : 50 pour cent de filles et 50 pour cent de garçons. L'union des gamètes se fait au hasard, ce qui explique l'égale probabilité des deux sexes dans la population.",
+      "conceptExplanation": "Chez le garçon et l'Homme, l'existence de deux chromosomes sexuels (X et Y) conduit, en raison de la méiose, à la production de deux catégories de spermatozoïdes : les uns contenant le chromosome X, les autres contenant le chromosome Y, en proportion égale.\nChez la femme, l'existence de deux chromosomes sexuels identiques (X et X) conduit, en raison de la méiose, à la production d'une seule catégorie d'ovule, portant le chromosome X.\nUn échiquier de croisement présente les rencontres possibles des gamètes : on obtient autant de filles que de garçons.\nLe bilan des rencontres est donc de 50 pour cent de filles et 50 pour cent de garçons. L'union des gamètes se fait au hasard, ce qui explique l'égale probabilité des deux sexes dans la population.",
       "keyRule": "Un seul type d'ovule (X) contre deux types de spermatozoïdes (X et Y) en proportion égale : l'échiquier donne moitié filles, moitié garçons.",
       "formulas": [],
       "workedExample": {
-        "title": "Exploiter l'échiquier de croisement (situation d'évaluation)",
-        "statement": "À partir du document de la situation d'évaluation, relève les types de gamètes de chaque parent et fais le bilan des rencontres.",
+        "title": "Exploiter l'échiquier de croisement",
+        "statement": "Un homme XY et une femme XX ont des enfants. Relève les types de gamètes de chaque parent, construis l'échiquier de croisement et fais le bilan des rencontres.",
         "methodSteps": [
           "Le document est un échiquier de croisement.",
           "L'Homme produit deux types de gamètes : l'un porteur du chromosome X, l'autre porteur du chromosome Y.",
           "La femme produit un seul type d'ovule, porteur du chromosome X.",
           "Le bilan des rencontres est de 50 pour cent de filles et 50 pour cent de garçons."
         ],
-        "conclusion": "Corrigé de la situation d'évaluation : deux types de spermatozoïdes, un seul type d'ovule, bilan moitié-moitié."
+        "conclusion": "Deux types de spermatozoïdes (X et Y), un seul type d'ovule (X) : bilan moitié filles, moitié garçons."
       },
       "structuredSteps": [
         {
@@ -962,7 +962,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
               "Uniquement des spermatozoïdes Y"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Résultat du document 2 et corrigé de la situation d'évaluation."
+            "explanation": "La méiose sépare X et Y : l'Homme produit autant de spermatozoïdes X que de spermatozoïdes Y."
           }
         },
         {
@@ -983,7 +983,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
               "Des ovules Y chez les mères de garçons"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Résultat du document 2 : une seule catégorie d'ovule chez la femme."
+            "explanation": "La femme XX ne produit qu'une seule catégorie d'ovule, porteur du chromosome X."
           }
         },
         {
@@ -1004,7 +1004,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
               "100 pour cent de filles"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Corrigé de la situation d'évaluation, question 3."
+            "explanation": "Un ovule X et deux spermatozoïdes équiprobables X et Y : moitié XX (filles), moitié XY (garçons)."
           }
         },
         {
@@ -1034,7 +1034,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
           "stepTitle": "Relier chaque chromosome au bon descendant",
           "stepTheme": "Relier chaque chromosome au bon descendant",
           "stepBadge": "Relier chaque chromosome au bon descendant",
-          "paragraphText": "Piège de l'activité d'application : inverser les flèches entre chromosomes du père et descendants.\nLe spermatozoïde X du père donne une fille, le spermatozoïde Y donne un garçon ; la mère transmet toujours un X, à la fille comme au garçon.",
+          "paragraphText": "Piège : inverser les liens entre chromosomes du père et descendants.\nLe spermatozoïde X du père donne une fille, le spermatozoïde Y donne un garçon ; la mère transmet toujours un X, à la fille comme au garçon.",
           "exercise": {
             "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p05_q5",
             "type": "mcq",
@@ -1055,11 +1055,11 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
           "stepTitle": "Autant de filles que de garçons",
           "stepTheme": "Autant de filles que de garçons",
           "stepBadge": "Autant de filles que de garçons",
-          "paragraphText": "Le résultat du document 2 se résume en une phrase de la leçon.\nOn obtient autant de filles que de garçons à l'issue des rencontres des gamètes.",
+          "paragraphText": "Le résultat de l'échiquier de croisement se résume en une phrase.\nOn obtient autant de filles que de garçons à l'issue des rencontres des gamètes.",
           "exercise": {
             "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p05_q6",
             "type": "mcq",
-            "prompt": "Selon le document 2, on obtient :",
+            "prompt": "Un échiquier de croisement entre un homme XY et une femme XX montre que l'on obtient :",
             "options": [
               "Plus de filles que de garçons",
               "Plus de garçons que de filles",
@@ -1067,7 +1067,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
               "Uniquement des filles chez les couples XY"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Résultat du document 2, troisième point."
+            "explanation": "Deux cases XX et deux cases XY : autant de filles que de garçons."
           }
         }
       ],
@@ -1083,7 +1083,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "Uniquement des spermatozoïdes Y"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Résultat du document 2 et corrigé de la situation d'évaluation."
+          "explanation": "La méiose sépare X et Y : l'Homme produit autant de spermatozoïdes X que de spermatozoïdes Y."
         },
         {
           "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p05_q2",
@@ -1096,7 +1096,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "Des ovules Y chez les mères de garçons"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Résultat du document 2 : une seule catégorie d'ovule chez la femme."
+          "explanation": "La femme XX ne produit qu'une seule catégorie d'ovule, porteur du chromosome X."
         },
         {
           "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p05_q3",
@@ -1109,7 +1109,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "100 pour cent de filles"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Corrigé de la situation d'évaluation, question 3."
+          "explanation": "Un ovule X et deux spermatozoïdes équiprobables X et Y : moitié XX (filles), moitié XY (garçons)."
         },
         {
           "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p05_q4",
@@ -1140,7 +1140,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
         {
           "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p05_q6",
           "type": "mcq",
-          "prompt": "Selon le document 2, on obtient :",
+          "prompt": "Un échiquier de croisement entre un homme XY et une femme XX montre que l'on obtient :",
           "options": [
             "Plus de filles que de garçons",
             "Plus de garçons que de filles",
@@ -1148,7 +1148,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "Uniquement des filles chez les couples XY"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Résultat du document 2, troisième point."
+          "explanation": "Deux cases XX et deux cases XY : autant de filles que de garçons."
         }
       ]
     },
@@ -1157,11 +1157,11 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
       "order": 6,
       "title": "C'est le père qui détermine le sexe de l'enfant",
       "summary": "Conclure que le spermatozoïde détermine le sexe et que le hasard de la fécondation explique l'égale probabilité des deux sexes.",
-      "conceptExplanation": "Au moment de la fécondation, lorsqu'un ovule est fécondé par un spermatozoïde X, l'enfant qui naîtra sera une fille (XX) ; au contraire, si l'ovule est fécondé par un spermatozoïde Y, on aura un garçon (XY).\nC'est donc le spermatozoïde qui détermine le sexe de l'enfant à naître. C'est donc au père qu'incombe la responsabilité du sexe du futur enfant.\nL'homme produit deux types de gamètes qui ont la même chance de féconder l'unique type d'ovule : la rencontre entre le gamète mâle X et l'ovule X donne naissance à une fille, la fusion du gamète mâle Y avec l'ovule X donne un garçon.\nL'union des gamètes se fait au hasard, ce qui explique l'égale probabilité des deux sexes dans la population.\nConclusion : la transmission du sexe chez l'Homme se fait par l'un des parents, mais c'est le père qui détermine le sexe de l'enfant à naître. C'est la réponse à la situation d'apprentissage, où un père reprochait à sa femme de ne donner naissance qu'à des filles.",
+      "conceptExplanation": "Au moment de la fécondation, lorsqu'un ovule est fécondé par un spermatozoïde X, l'enfant qui naîtra sera une fille (XX) ; au contraire, si l'ovule est fécondé par un spermatozoïde Y, on aura un garçon (XY).\nC'est donc le spermatozoïde qui détermine le sexe de l'enfant à naître. C'est donc au père qu'incombe la responsabilité du sexe du futur enfant.\nL'homme produit deux types de gamètes qui ont la même chance de féconder l'unique type d'ovule : la rencontre entre le gamète mâle X et l'ovule X donne naissance à une fille, la fusion du gamète mâle Y avec l'ovule X donne un garçon.\nL'union des gamètes se fait au hasard, ce qui explique l'égale probabilité des deux sexes dans la population.\nConclusion : la transmission du sexe chez l'Homme se fait par l'un des parents, mais c'est le père qui détermine le sexe de l'enfant à naître. Un père qui reproche à sa femme de ne donner naissance qu'à des filles se trompe donc.",
       "keyRule": "L'ovule apporte toujours X : fille si le spermatozoïde apporte X, garçon s'il apporte Y ; le père détermine donc le sexe, au hasard de la fécondation.",
       "formulas": [],
       "workedExample": {
-        "title": "Répondre au père de la situation d'apprentissage",
+        "title": "Répondre à un père qui accuse sa femme",
         "statement": "Un père menace de divorcer car sa femme ne donne naissance qu'à des filles. Que lui explique la leçon ?",
         "methodSteps": [
           "La mère ne produit qu'un seul type d'ovule, toujours porteur du chromosome X : elle ne peut pas déterminer le sexe.",
@@ -1169,7 +1169,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
           "Si des filles naissent, c'est que des spermatozoïdes X ont fécondé les ovules : le sexe dépend du gamète du père.",
           "L'union des gamètes se faisant au hasard, aucune faute ne peut être imputée à la mère."
         ],
-        "conclusion": "Conclusion de la partie II : c'est au père qu'incombe la responsabilité du sexe de l'enfant à naître."
+        "conclusion": "C'est le spermatozoïde, donc le père, qui détermine le sexe de l'enfant à naître, au hasard de la fécondation."
       },
       "structuredSteps": [
         {
@@ -1262,7 +1262,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
           "stepTitle": "Une série de filles n'est pas une faute de la mère",
           "stepTheme": "Une série de filles n'est pas une faute de la mère",
           "stepBadge": "Une série de filles n'est pas une faute de la mère",
-          "paragraphText": "Piège de la situation d'apprentissage : attribuer à la mère la naissance répétée de filles.\nLa mère ne transmet que X ; ce sont les spermatozoïdes X du père qui, au hasard, ont fécondé les ovules.",
+          "paragraphText": "Piège : attribuer à la mère la naissance répétée de filles.\nLa mère ne transmet que X ; ce sont les spermatozoïdes X du père qui, au hasard, ont fécondé les ovules.",
           "exercise": {
             "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p06_q5",
             "type": "mcq",
@@ -1283,7 +1283,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
           "stepTitle": "Fille XX, garçon XY",
           "stepTheme": "Fille XX, garçon XY",
           "stepBadge": "Fille XX, garçon XY",
-          "paragraphText": "Exemple de synthèse de la partie II : les deux issues possibles de la fécondation.\nGamète mâle X avec ovule X : une fille ; gamète mâle Y avec ovule X : un garçon, selon le corrigé de la situation d'évaluation.",
+          "paragraphText": "Exemple : les deux issues possibles de la fécondation.\nGamète mâle X avec ovule X : une fille ; gamète mâle Y avec ovule X : un garçon.",
           "exercise": {
             "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p06_q6",
             "type": "mcq",
@@ -1295,7 +1295,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
               "Un enfant de groupe O"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Corrigé de la situation d'évaluation, question 4."
+            "explanation": "Y apporté par le père et X apporté par la mère : l'enfant XY est un garçon."
           }
         }
       ],
@@ -1376,7 +1376,7 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "Un enfant de groupe O"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Corrigé de la situation d'évaluation, question 4."
+          "explanation": "Y apporté par le père et X apporté par la mère : l'enfant XY est un garçon."
         }
       ]
     }
