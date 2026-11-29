@@ -31,7 +31,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "Ici, l'épaisseur est plus grande au centre que sur les bords : les bords sont donc minces.",
           "Le résumé attribue les bords minces aux lentilles convergentes."
         ],
-        "conclusion": "C'est une lentille convergente : la reconnaissance se fait uniquement sur le profil de la lentille (§2 du résumé)."
+        "conclusion": "C'est une lentille convergente : une lentille plus épaisse au centre qu'aux bords est convergente, et on la reconnaît uniquement à son profil, sans aucun calcul."
       },
       "structuredSteps": [
         {
@@ -52,7 +52,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Un prisme triangulaire"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la première définition du §1 du résumé."
+            "explanation": "Une lentille est limitée par deux calottes sphériques, ou par une calotte sphérique et un plan : ce sont ces surfaces courbes qui dévient la lumière. Deux plans parallèles ne forment pas une lentille."
           }
         },
         {
@@ -73,7 +73,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Elle ne dévie aucun rayon"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §1 du résumé, avec les rayons R1 et R2 des deux calottes."
+            "explanation": "Une lentille est mince quand son épaisseur est négligeable devant les rayons R1 et R2 des deux calottes sphériques qui la limitent."
           }
         },
         {
@@ -82,7 +82,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "stepTitle": "Les lentilles convergentes : des bords minces",
           "stepTheme": "Les lentilles convergentes : des bords minces",
           "stepBadge": "Les lentilles convergentes : des bords minces",
-          "paragraphText": "Les lentilles convergentes sont les lentilles minces à bords minces.\nLeur épaisseur est plus grande au centre que sur les bords : c'est le critère de reconnaissance donné au §2.1.",
+          "paragraphText": "Les lentilles convergentes sont les lentilles minces à bords minces.\nLeur épaisseur est plus grande au centre que sur les bords : c'est le critère qui permet de les reconnaître.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p01_q3",
             "type": "mcq",
@@ -94,7 +94,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Toujours utilisée en loupe"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la description du §2.1 du résumé : les convergentes sont les lentilles à bords minces."
+            "explanation": "Une lentille convergente a des bords minces : elle est plus épaisse au centre qu'aux bords."
           }
         },
         {
@@ -103,7 +103,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "stepTitle": "Les lentilles divergentes : des bords épais",
           "stepTheme": "Les lentilles divergentes : des bords épais",
           "stepBadge": "Les lentilles divergentes : des bords épais",
-          "paragraphText": "Les lentilles divergentes sont les lentilles minces à bords épais.\nLeur épaisseur est plus grande à leurs bords qu'à leur centre : c'est le critère de reconnaissance donné au §2.2.",
+          "paragraphText": "Les lentilles divergentes sont les lentilles minces à bords épais.\nLeur épaisseur est plus grande à leurs bords qu'à leur centre : c'est le critère qui permet de les reconnaître.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p01_q4",
             "type": "mcq",
@@ -115,7 +115,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "À bords épais, plus épaisse aux bords qu'au centre"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la description du §2.2 du résumé : les divergentes sont les lentilles à bords épais."
+            "explanation": "Une lentille divergente a des bords épais : elle est plus épaisse aux bords qu'au centre."
           }
         },
         {
@@ -145,7 +145,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "stepTitle": "Le piège : centre épais ne veut pas dire divergente",
           "stepTheme": "Le piège : centre épais ne veut pas dire divergente",
           "stepBadge": "Le piège : centre épais ne veut pas dire divergente",
-          "paragraphText": "Piège fréquent : confondre les deux profils. Il faut retenir l'association complète : centre épais et bords minces pour la convergente, centre mince et bords épais pour la divergente.\nL'exercice 3 de la leçon teste exactement ce point pour une lentille de vergence négative.",
+          "paragraphText": "Piège fréquent : confondre les deux profils. Il faut retenir l'association complète : centre épais et bords minces pour la convergente, centre mince et bords épais pour la divergente.\nUne lentille de vergence négative, par exemple, est divergente : elle a donc des bords épais.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p01_q6",
             "type": "mcq",
@@ -157,7 +157,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Une lentille à capacité variable"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le profil des lentilles divergentes (§2.2), également la réponse c attendue à la question 1 de l'exercice 3."
+            "explanation": "Une épaisseur plus grande aux bords qu'au centre, c'est le profil d'une lentille divergente."
           }
         }
       ],
@@ -173,7 +173,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Un prisme triangulaire"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la première définition du §1 du résumé."
+          "explanation": "Une lentille est limitée par deux calottes sphériques, ou par une calotte sphérique et un plan : ce sont ces surfaces courbes qui dévient la lumière. Deux plans parallèles ne forment pas une lentille."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p01_q2",
@@ -186,7 +186,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Elle ne dévie aucun rayon"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §1 du résumé, avec les rayons R1 et R2 des deux calottes."
+          "explanation": "Une lentille est mince quand son épaisseur est négligeable devant les rayons R1 et R2 des deux calottes sphériques qui la limitent."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p01_q3",
@@ -199,7 +199,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Toujours utilisée en loupe"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la description du §2.1 du résumé : les convergentes sont les lentilles à bords minces."
+          "explanation": "Une lentille convergente a des bords minces : elle est plus épaisse au centre qu'aux bords."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p01_q4",
@@ -212,7 +212,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "À bords épais, plus épaisse aux bords qu'au centre"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la description du §2.2 du résumé : les divergentes sont les lentilles à bords épais."
+          "explanation": "Une lentille divergente a des bords épais : elle est plus épaisse aux bords qu'au centre."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p01_q5",
@@ -238,7 +238,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Une lentille à capacité variable"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le profil des lentilles divergentes (§2.2), également la réponse c attendue à la question 1 de l'exercice 3."
+          "explanation": "Une épaisseur plus grande aux bords qu'au centre, c'est le profil d'une lentille divergente."
         }
       ]
     },
@@ -258,7 +258,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "Tous les rayons émergents convergent en un même point de l'axe optique, situé de l'autre côté de la lentille.",
           "Ce point de convergence est le foyer principal image F' ; le plan perpendiculaire à l'axe en F' est le plan focal image."
         ],
-        "conclusion": "C'est la définition du foyer principal image d'une lentille convergente donnée au §3.2.1 du résumé."
+        "conclusion": "Les rayons émergents convergent tous en un même point F' de l'axe optique, situé après la lentille : c'est le foyer principal image de la lentille convergente."
       },
       "structuredSteps": [
         {
@@ -279,7 +279,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "De rencontre des deux foyers secondaires"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §3.1 du résumé."
+            "explanation": "Le centre optique O est le point où l'axe optique principal traverse la lentille mince."
           }
         },
         {
@@ -300,7 +300,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Passe nécessairement par le foyer objet"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la propriété du §3.1, également l'affirmation vraie n° 1 de l'exercice 1 de la leçon."
+            "explanation": "Le centre optique a une propriété fondamentale : tout rayon qui passe par O traverse la lentille en ligne droite, sans être dévié."
           }
         },
         {
@@ -321,7 +321,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Aucun point particulier"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition du foyer principal image au §3.2.1 du résumé."
+            "explanation": "Par définition, le foyer principal image F' est le point de l'axe où convergent, après la lentille, tous les rayons incidents parallèles à l'axe."
           }
         },
         {
@@ -330,7 +330,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "stepTitle": "Le foyer principal objet d'une convergente",
           "stepTheme": "Le foyer principal objet d'une convergente",
           "stepBadge": "Le foyer principal objet d'une convergente",
-          "paragraphText": "Le foyer principal objet F est le point de l'axe tel que tout rayon incident passant par F émerge parallèlement à l'axe optique.\nLes foyers objet et image d'une lentille convergente sont réels, et le résumé précise que les distances OF et OF' sont égales.",
+          "paragraphText": "Le foyer principal objet F est le point de l'axe tel que tout rayon incident passant par F émerge parallèlement à l'axe optique.\nLes foyers objet et image d'une lentille convergente sont réels, et les distances OF et OF' sont égales.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p02_q4",
             "type": "mcq",
@@ -342,7 +342,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Parallèlement à l'axe optique"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la définition du foyer principal objet au §3.2.1, réciproque de celle du foyer image."
+            "explanation": "Par définition du foyer principal objet F, tout rayon incident qui passe par F émerge parallèlement à l'axe optique. C'est la propriété réciproque de celle du foyer image."
           }
         },
         {
@@ -351,7 +351,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "stepTitle": "Les foyers d'une divergente sont virtuels",
           "stepTheme": "Les foyers d'une divergente sont virtuels",
           "stepBadge": "Les foyers d'une divergente sont virtuels",
-          "paragraphText": "Pour une lentille divergente, les rayons parallèles à l'axe divergent en sortant de la lentille : ce sont leurs prolongements qui se coupent en F'.\nLe résumé conclut que les foyers objet et image d'une lentille divergente sont virtuels, avec OF = OF'.",
+          "paragraphText": "Pour une lentille divergente, les rayons parallèles à l'axe divergent en sortant de la lentille : ce sont leurs prolongements qui se coupent en F'.\nLes foyers objet et image d'une lentille divergente sont donc virtuels, avec OF = OF'.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p02_q5",
             "type": "mcq",
@@ -363,7 +363,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Infiniment éloignés dans tous les cas"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la conclusion du §3.2.2 du résumé sur les lentilles divergentes."
+            "explanation": "Après une lentille divergente, les rayons émergents s'écartent : ils ne se coupent jamais réellement, seuls leurs prolongements se coupent. Les foyers sont donc virtuels."
           }
         },
         {
@@ -372,7 +372,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "stepTitle": "Après une divergente, un rayon parallèle semble venir de F'",
           "stepTheme": "Après une divergente, un rayon parallèle semble venir de F'",
           "stepBadge": "Après une divergente, un rayon parallèle semble venir de F'",
-          "paragraphText": "Piège de l'exercice 1 : pour une lentille divergente, un rayon parallèle à l'axe ne semble pas provenir du foyer objet, mais du foyer image.\nLes rayons émergents s'écartent comme s'ils venaient de F', situé du même côté que la lumière incidente.",
+          "paragraphText": "Piège fréquent : pour une lentille divergente, un rayon parallèle à l'axe ne semble pas provenir du foyer objet, mais du foyer image.\nLes rayons émergents s'écartent comme s'ils venaient de F', situé du même côté que la lumière incidente.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p02_q6",
             "type": "mcq",
@@ -384,7 +384,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "D'un foyer secondaire quelconque"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Les prolongements des rayons émergents se coupent en F' (§3.2.2) : c'est le foyer image, pas le foyer objet."
+            "explanation": "Les prolongements des rayons émergents se coupent en F' : c'est le foyer image, pas le foyer objet."
           }
         },
         {
@@ -393,7 +393,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "stepTitle": "Le faisceau parallèle sur une lentille divergente (description)",
           "stepTheme": "Le faisceau parallèle sur une lentille divergente (description)",
           "stepBadge": "Le faisceau parallèle sur une lentille divergente (description)",
-          "paragraphText": "Exemple décrit au §3.2.2 : un faisceau de rayons parallèles à l'axe principal arrive sur une lentille divergente.\nEn sortant de la lentille, les rayons s'écartent les uns des autres ; en les prolongeant en arrière, du côté de la lumière incidente, on trouve qu'ils semblent tous provenir du foyer principal image F'.",
+          "paragraphText": "Exemple : un faisceau de rayons parallèles à l'axe principal arrive sur une lentille divergente.\nEn sortant de la lentille, les rayons s'écartent les uns des autres ; en les prolongeant en arrière, du côté de la lumière incidente, on trouve qu'ils semblent tous provenir du foyer principal image F'.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p02_q7",
             "type": "mcq",
@@ -405,7 +405,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Passent tous par le foyer objet F"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la description du §3.2.2 : le foyer image d'une divergente est virtuel, atteint par les prolongements des rayons émergents."
+            "explanation": "Les rayons émergents divergent : ils ne se coupent pas réellement, mais leurs prolongements se coupent en F'. Le foyer image d'une divergente est virtuel."
           }
         }
       ],
@@ -421,7 +421,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "De rencontre des deux foyers secondaires"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §3.1 du résumé."
+          "explanation": "Le centre optique O est le point où l'axe optique principal traverse la lentille mince."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p02_q2",
@@ -434,7 +434,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Passe nécessairement par le foyer objet"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la propriété du §3.1, également l'affirmation vraie n° 1 de l'exercice 1 de la leçon."
+          "explanation": "Le centre optique a une propriété fondamentale : tout rayon qui passe par O traverse la lentille en ligne droite, sans être dévié."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p02_q3",
@@ -447,7 +447,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Aucun point particulier"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition du foyer principal image au §3.2.1 du résumé."
+          "explanation": "Par définition, le foyer principal image F' est le point de l'axe où convergent, après la lentille, tous les rayons incidents parallèles à l'axe."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p02_q4",
@@ -460,7 +460,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Parallèlement à l'axe optique"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la définition du foyer principal objet au §3.2.1, réciproque de celle du foyer image."
+          "explanation": "Par définition du foyer principal objet F, tout rayon incident qui passe par F émerge parallèlement à l'axe optique. C'est la propriété réciproque de celle du foyer image."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p02_q5",
@@ -473,7 +473,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Infiniment éloignés dans tous les cas"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la conclusion du §3.2.2 du résumé sur les lentilles divergentes."
+          "explanation": "Après une lentille divergente, les rayons émergents s'écartent : ils ne se coupent jamais réellement, seuls leurs prolongements se coupent. Les foyers sont donc virtuels."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p02_q6",
@@ -486,7 +486,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "D'un foyer secondaire quelconque"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Les prolongements des rayons émergents se coupent en F' (§3.2.2) : c'est le foyer image, pas le foyer objet."
+          "explanation": "Les prolongements des rayons émergents se coupent en F' : c'est le foyer image, pas le foyer objet."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p02_q7",
@@ -499,7 +499,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Passent tous par le foyer objet F"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la description du §3.2.2 : le foyer image d'une divergente est virtuel, atteint par les prolongements des rayons émergents."
+          "explanation": "Les rayons émergents divergent : ils ne se coupent pas réellement, mais leurs prolongements se coupent en F'. Le foyer image d'une divergente est virtuel."
         }
       ]
     },
@@ -523,14 +523,14 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'exercice 3 : la vergence d'une lentille de distance focale 20 cm",
+        "title": "La vergence d'une lentille de distance focale 20 cm",
         "statement": "Une lentille mince L2 a une distance focale f2 = +20 cm. Calcule sa vergence C2 et précise son type.",
         "methodSteps": [
           "On convertit la distance focale en mètres : f2 = 0,20 m.",
           "La vergence est l'inverse de la distance focale algébrique : C2 = 1 divisé par 0,20, soit 5 δ.",
           "La vergence est positive : L2 est une lentille convergente."
         ],
-        "conclusion": "C2 = 5 δ : c'est la réponse b de la question 2 de l'exercice 3 de la leçon."
+        "conclusion": "C2 = 1 / 0,20 m = 5 δ. La vergence est positive : L2 est une lentille convergente."
       },
       "structuredSteps": [
         {
@@ -551,7 +551,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Un point situé sur le bord de la lentille"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition du §3.2.3 du résumé : les foyers secondaires appartiennent aux plans focaux."
+            "explanation": "Un foyer secondaire image est un point du plan focal image autre que F' : les foyers secondaires appartiennent toujours aux plans focaux."
           }
         },
         {
@@ -572,7 +572,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Dans le sens opposé à la lumière"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la convention du §4.1 du résumé, qui fonde toutes les formules algébriques de la leçon."
+            "explanation": "Par convention, l'axe principal est orienté dans le sens de propagation de la lumière : c'est cette convention qui donne leur signe aux distances algébriques."
           }
         },
         {
@@ -593,7 +593,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Le bord de la lentille et son centre"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la définition du §4.2 : f = OF = OF'. La distance entre les deux foyers vaudrait 2f."
+            "explanation": "La distance focale est f = OF = OF' : elle se mesure depuis le centre optique. La distance entre les deux foyers vaudrait 2f."
           }
         },
         {
@@ -614,7 +614,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Le watt (W)"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le §4.3 du résumé : la vergence s'exprime en dioptries, de symbole δ."
+            "explanation": "La vergence s'exprime en dioptries, de symbole δ (avec la distance focale en mètres)."
           }
         },
         {
@@ -635,20 +635,20 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Négative"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la remarque du §4.3 : OF' négative pour une divergente, donc C négative."
+            "explanation": "Pour une divergente, OF' est négative ; comme C = 1/OF', la vergence est négative."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "La lentille L1 de l'exercice 3 : C1 = −5 δ",
-          "stepTheme": "La lentille L1 de l'exercice 3 : C1 = −5 δ",
-          "stepBadge": "La lentille L1 de l'exercice 3 : C1 = −5 δ",
-          "paragraphText": "Dans l'exercice 3, la lentille L1 a pour vergence C1 = −5 δ.\nLe signe négatif suffit à la classer : c'est une lentille divergente, d'épaisseur plus grande à ses bords qu'à son centre.",
+          "stepTitle": "Une lentille de vergence C1 = −5 δ",
+          "stepTheme": "Une lentille de vergence C1 = −5 δ",
+          "stepBadge": "Une lentille de vergence C1 = −5 δ",
+          "paragraphText": "Exemple : une lentille L1 a pour vergence C1 = −5 δ.\nLe signe négatif suffit à la classer : c'est une lentille divergente, d'épaisseur plus grande à ses bords qu'à son centre.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p03_q6",
             "type": "mcq",
-            "prompt": "La lentille L1 de l'exercice 3, de vergence C1 = −5 δ, est :",
+            "prompt": "Une lentille L1 de vergence C1 = −5 δ est :",
             "options": [
               "Convergente à bords minces",
               "Divergente, d'épaisseur plus grande à ses bords qu'à son centre",
@@ -656,7 +656,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Sans foyer"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Vergence négative donc lentille divergente : c'est la réponse c de la question 1 de l'exercice 3."
+            "explanation": "La vergence est négative, donc la lentille est divergente : elle est plus épaisse à ses bords qu'à son centre."
           }
         }
       ],
@@ -672,7 +672,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Un point situé sur le bord de la lentille"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition du §3.2.3 du résumé : les foyers secondaires appartiennent aux plans focaux."
+          "explanation": "Un foyer secondaire image est un point du plan focal image autre que F' : les foyers secondaires appartiennent toujours aux plans focaux."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p03_q2",
@@ -685,7 +685,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Dans le sens opposé à la lumière"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la convention du §4.1 du résumé, qui fonde toutes les formules algébriques de la leçon."
+          "explanation": "Par convention, l'axe principal est orienté dans le sens de propagation de la lumière : c'est cette convention qui donne leur signe aux distances algébriques."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p03_q3",
@@ -698,7 +698,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Le bord de la lentille et son centre"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la définition du §4.2 : f = OF = OF'. La distance entre les deux foyers vaudrait 2f."
+          "explanation": "La distance focale est f = OF = OF' : elle se mesure depuis le centre optique. La distance entre les deux foyers vaudrait 2f."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p03_q4",
@@ -711,7 +711,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Le watt (W)"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le §4.3 du résumé : la vergence s'exprime en dioptries, de symbole δ."
+          "explanation": "La vergence s'exprime en dioptries, de symbole δ (avec la distance focale en mètres)."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p03_q5",
@@ -724,12 +724,12 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Négative"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la remarque du §4.3 : OF' négative pour une divergente, donc C négative."
+          "explanation": "Pour une divergente, OF' est négative ; comme C = 1/OF', la vergence est négative."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p03_q6",
           "type": "mcq",
-          "prompt": "La lentille L1 de l'exercice 3, de vergence C1 = −5 δ, est :",
+          "prompt": "Une lentille L1 de vergence C1 = −5 δ est :",
           "options": [
             "Convergente à bords minces",
             "Divergente, d'épaisseur plus grande à ses bords qu'à son centre",
@@ -737,7 +737,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Sans foyer"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Vergence négative donc lentille divergente : c'est la réponse c de la question 1 de l'exercice 3."
+          "explanation": "La vergence est négative, donc la lentille est divergente : elle est plus épaisse à ses bords qu'à son centre."
         }
       ]
     },
@@ -746,7 +746,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
       "order": 4,
       "title": "Construction de l'image d'un objet (description des constructions)",
       "summary": "L'image d'un point est l'intersection des rayons émergents ou de leurs prolongements ; deux rayons particuliers suffisent pour la construire.",
-      "conceptExplanation": "L'image d'un objet est la somme des images de chacun des points de l'objet.\nL'image d'un point objet est le point d'intersection des rayons émergents ou de leurs supports (prolongements).\nPour tracer les rayons émergents, il suffit d'utiliser les propriétés des foyers principaux et du centre optique : le rayon passant par O n'est pas dévié, le rayon parallèle à l'axe passe par F' (ou semble en provenir), et le rayon passant par F émerge parallèlement à l'axe.\nPremier exemple du résumé, le principe de l'appareil photo : l'objet réel donne une image réelle, qui peut être recueillie sur un écran (la pellicule), et renversée.\nDeuxième exemple, le principe de la loupe : l'image est virtuelle, car elle ne peut pas être recueillie sur un écran, et non renversée.\nTroisième exemple, le principe de la lunette de myope : la lentille divergente donne de l'objet réel une image virtuelle.",
+      "conceptExplanation": "L'image d'un objet est la somme des images de chacun des points de l'objet.\nL'image d'un point objet est le point d'intersection des rayons émergents ou de leurs supports (prolongements).\nPour tracer les rayons émergents, il suffit d'utiliser les propriétés des foyers principaux et du centre optique : le rayon passant par O n'est pas dévié, le rayon parallèle à l'axe passe par F' (ou semble en provenir), et le rayon passant par F émerge parallèlement à l'axe.\nPremier exemple, le principe de l'appareil photo : l'objet réel donne une image réelle, qui peut être recueillie sur un écran (la pellicule), et renversée.\nDeuxième exemple, le principe de la loupe : l'image est virtuelle, car elle ne peut pas être recueillie sur un écran, et non renversée.\nTroisième exemple, le principe de la lunette de myope : la lentille divergente donne de l'objet réel une image virtuelle.",
       "keyRule": "Construction : deux rayons particuliers issus de B suffisent ; si les émergents se coupent, l'image est réelle, si ce sont leurs prolongements, elle est virtuelle.",
       "formulas": [],
       "workedExample": {
@@ -758,7 +758,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "Les deux rayons émergents se coupent réellement en un point B', image de B ; on projette B' perpendiculairement sur l'axe en A'.",
           "L'image A'B' est réelle (elle peut être recueillie sur la pellicule) et renversée par rapport à l'objet."
         ],
-        "conclusion": "Ce sont les caractéristiques du premier exemple du résumé, le principe de l'appareil photo."
+        "conclusion": "On trace le rayon issu de B qui passe par O (non dévié) et le rayon issu de B parallèle à l'axe (il ressort en passant par F'). Ils se coupent réellement en B', de l'autre côté de la lentille : l'image A'B' est réelle (elle se recueille sur un écran) et renversée. C'est le principe de l'appareil photo."
       },
       "structuredSteps": [
         {
@@ -779,7 +779,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Un point du plan focal objet dans tous les cas"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §5.1 du résumé, valable pour les images réelles comme virtuelles."
+            "explanation": "L'image d'un point objet est le point où se coupent les rayons émergents (image réelle) ou leurs prolongements (image virtuelle)."
           }
         },
         {
@@ -800,7 +800,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Rayons uniquement parallèles entre eux"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est l'affirmation vraie n° 2 de l'exercice 1 : deux rayons particuliers suffisent, grâce aux propriétés de O, F et F'."
+            "explanation": "Deux rayons particuliers suffisent : leur intersection donne déjà l'image du point, grâce aux propriétés connues de O, F et F'."
           }
         },
         {
@@ -809,7 +809,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "stepTitle": "L'image réelle se recueille sur un écran",
           "stepTheme": "L'image réelle se recueille sur un écran",
           "stepBadge": "L'image réelle se recueille sur un écran",
-          "paragraphText": "Une image est réelle lorsque les rayons émergents se coupent effectivement en un point.\nLe résumé le précise pour l'appareil photo : l'image est réelle car elle peut être recueillie sur un écran, ici la pellicule.",
+          "paragraphText": "Une image est réelle lorsque les rayons émergents se coupent effectivement en un point.\nDans un appareil photo, par exemple, l'image est réelle car elle peut être recueillie sur un écran : la pellicule.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p04_q3",
             "type": "mcq",
@@ -821,7 +821,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Ne peut pas être observée à l'œil"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le critère donné dans le premier exemple du résumé (appareil photo) : l'image réelle se recueille sur la pellicule."
+            "explanation": "Une image réelle est formée par les rayons eux-mêmes : on peut donc la recueillir sur un écran, comme la pellicule d'un appareil photo."
           }
         },
         {
@@ -830,7 +830,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "stepTitle": "L'image virtuelle ne se recueille pas sur un écran",
           "stepTheme": "L'image virtuelle ne se recueille pas sur un écran",
           "stepBadge": "L'image virtuelle ne se recueille pas sur un écran",
-          "paragraphText": "Piège : chercher à projeter une image virtuelle sur un écran est impossible, où que l'on place l'écran.\nUne image est virtuelle lorsque ce sont les prolongements des rayons émergents qui se coupent, et non les rayons eux-mêmes.\nLe résumé le précise pour la loupe : l'image est virtuelle car elle ne peut pas être recueillie sur un écran ; on l'observe en regardant à travers la lentille.",
+          "paragraphText": "Piège : chercher à projeter une image virtuelle sur un écran est impossible, où que l'on place l'écran.\nUne image est virtuelle lorsque ce sont les prolongements des rayons émergents qui se coupent, et non les rayons eux-mêmes.\nC'est le cas de la loupe : l'image est virtuelle car elle ne peut pas être recueillie sur un écran ; on l'observe en regardant à travers la lentille.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p04_q4",
             "type": "mcq",
@@ -842,7 +842,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Elle n'existe que pour les objets virtuels"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le commentaire du deuxième exemple du résumé, le principe de la loupe."
+            "explanation": "Avec une loupe, seuls les prolongements des rayons émergents se coupent : l'image ne peut pas être recueillie sur un écran, elle est donc virtuelle."
           }
         },
         {
@@ -851,11 +851,11 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "stepTitle": "L'appareil photo : image réelle et renversée",
           "stepTheme": "L'appareil photo : image réelle et renversée",
           "stepBadge": "L'appareil photo : image réelle et renversée",
-          "paragraphText": "Dans le premier exemple du résumé, l'objet réel placé devant la lentille convergente donne une image sur la pellicule, située après le foyer image.\nCette image est réelle et renversée par rapport à l'objet : c'est le principe de l'appareil photo.",
+          "paragraphText": "Dans un appareil photo, l'objet réel placé devant la lentille convergente donne une image sur la pellicule, située après le foyer image.\nCette image est réelle et renversée par rapport à l'objet : c'est le principe de l'appareil photo.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p04_q5",
             "type": "mcq",
-            "prompt": "Dans le principe de l'appareil photo (premier exemple du résumé), l'image obtenue est :",
+            "prompt": "Dans un appareil photo (objet réel placé devant une lentille convergente, au-delà du foyer objet), l'image obtenue sur la pellicule est :",
             "options": [
               "Virtuelle et droite",
               "Réelle et renversée",
@@ -863,7 +863,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Réelle et droite"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les caractéristiques écrites dans le premier exemple du §5.1 : image réelle, recueillie sur la pellicule, et renversée."
+            "explanation": "L'image se forme sur la pellicule, donc elle est réelle ; les rayons se croisent avant de l'atteindre, donc elle est renversée."
           }
         },
         {
@@ -876,7 +876,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p04_q6",
             "type": "mcq",
-            "prompt": "L'image donnée par une loupe (deuxième exemple du résumé) est :",
+            "prompt": "L'image donnée par une loupe (objet placé entre le foyer objet et une lentille convergente) est :",
             "options": [
               "Réelle et renversée",
               "Virtuelle et renversée",
@@ -884,7 +884,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Virtuelle et non renversée"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Ce sont les caractéristiques écrites dans le deuxième exemple du §5.1 : image virtuelle, non renversée."
+            "explanation": "Avec une loupe, l'image ne se recueille pas sur un écran (virtuelle) et l'œil voit l'objet droit et agrandi (non renversée)."
           }
         }
       ],
@@ -900,7 +900,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Un point du plan focal objet dans tous les cas"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §5.1 du résumé, valable pour les images réelles comme virtuelles."
+          "explanation": "L'image d'un point objet est le point où se coupent les rayons émergents (image réelle) ou leurs prolongements (image virtuelle)."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p04_q2",
@@ -913,7 +913,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Rayons uniquement parallèles entre eux"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est l'affirmation vraie n° 2 de l'exercice 1 : deux rayons particuliers suffisent, grâce aux propriétés de O, F et F'."
+          "explanation": "Deux rayons particuliers suffisent : leur intersection donne déjà l'image du point, grâce aux propriétés connues de O, F et F'."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p04_q3",
@@ -926,7 +926,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Ne peut pas être observée à l'œil"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le critère donné dans le premier exemple du résumé (appareil photo) : l'image réelle se recueille sur la pellicule."
+          "explanation": "Une image réelle est formée par les rayons eux-mêmes : on peut donc la recueillir sur un écran, comme la pellicule d'un appareil photo."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p04_q4",
@@ -939,12 +939,12 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Elle n'existe que pour les objets virtuels"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le commentaire du deuxième exemple du résumé, le principe de la loupe."
+          "explanation": "Avec une loupe, seuls les prolongements des rayons émergents se coupent : l'image ne peut pas être recueillie sur un écran, elle est donc virtuelle."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p04_q5",
           "type": "mcq",
-          "prompt": "Dans le principe de l'appareil photo (premier exemple du résumé), l'image obtenue est :",
+          "prompt": "Dans un appareil photo (objet réel placé devant une lentille convergente, au-delà du foyer objet), l'image obtenue sur la pellicule est :",
           "options": [
             "Virtuelle et droite",
             "Réelle et renversée",
@@ -952,12 +952,12 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Réelle et droite"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les caractéristiques écrites dans le premier exemple du §5.1 : image réelle, recueillie sur la pellicule, et renversée."
+          "explanation": "L'image se forme sur la pellicule, donc elle est réelle ; les rayons se croisent avant de l'atteindre, donc elle est renversée."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p04_q6",
           "type": "mcq",
-          "prompt": "L'image donnée par une loupe (deuxième exemple du résumé) est :",
+          "prompt": "L'image donnée par une loupe (objet placé entre le foyer objet et une lentille convergente) est :",
           "options": [
             "Réelle et renversée",
             "Virtuelle et renversée",
@@ -965,7 +965,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Virtuelle et non renversée"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Ce sont les caractéristiques écrites dans le deuxième exemple du §5.1 : image virtuelle, non renversée."
+          "explanation": "Avec une loupe, l'image ne se recueille pas sur un écran (virtuelle) et l'œil voit l'objet droit et agrandi (non renversée)."
         }
       ]
     },
@@ -974,7 +974,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
       "order": 5,
       "title": "Grandissement et formule de conjugaison",
       "summary": "Le grandissement γ = OA' divisé par OA donne le sens et la taille relative de l'image ; la formule de conjugaison relie OA, OA' et OF'.",
-      "conceptExplanation": "Le grandissement est le rapport $\\gamma = \\frac{\\overline{A'B'}}{\\overline{AB}} = \\frac{\\overline{OA'}}{\\overline{OA}}$ ; il est sans unité et les grandeurs sont algébriques.\nSi γ > 0, l'image est droite par rapport à l'objet ; si γ < 0, l'image est renversée par rapport à l'objet.\nSi la valeur absolue de γ est supérieure à 1, l'image est plus grande que l'objet ; si elle est inférieure à 1, l'image est plus petite que l'objet.\nLa formule de conjugaison relie la position de l'objet, celle de l'image et la distance focale image : $\\frac{1}{\\overline{OA'}} - \\frac{1}{\\overline{OA}} = \\frac{1}{\\overline{OF'}}$.\nDans la situation d'évaluation (lentille convergente de distance focale 20 cm, objet réel de 10 cm placé à 50 cm de la lentille), elle donne une image réelle située à 33 cm de la lentille, renversée et plus petite que l'objet.",
+      "conceptExplanation": "Le grandissement est le rapport $\\gamma = \\frac{\\overline{A'B'}}{\\overline{AB}} = \\frac{\\overline{OA'}}{\\overline{OA}}$ ; il est sans unité et les grandeurs sont algébriques.\nSi γ > 0, l'image est droite par rapport à l'objet ; si γ < 0, l'image est renversée par rapport à l'objet.\nSi la valeur absolue de γ est supérieure à 1, l'image est plus grande que l'objet ; si elle est inférieure à 1, l'image est plus petite que l'objet.\nLa formule de conjugaison relie la position de l'objet, celle de l'image et la distance focale image : $\\frac{1}{\\overline{OA'}} - \\frac{1}{\\overline{OA}} = \\frac{1}{\\overline{OF'}}$.\nExemple : avec une lentille convergente de distance focale 20 cm et un objet réel de 10 cm placé à 50 cm de la lentille, elle donne une image réelle située à 33 cm de la lentille, renversée et plus petite que l'objet.",
       "keyRule": "Conjugaison pour trouver OA', grandissement pour le sens et la taille : signe de γ pour le sens, valeur absolue de γ pour la taille.",
       "formulas": [
         {
@@ -989,7 +989,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La situation d'évaluation : l'image d'un objet de 10 cm à 50 cm",
+        "title": "L'image d'un objet de 10 cm placé à 50 cm d'une lentille",
         "statement": "Un objet réel AB, de 10 cm de hauteur, perpendiculaire à l'axe principal, est placé à 50 cm d'une lentille mince convergente de 20 cm de distance focale. Détermine la position de l'image, sa nature, son sens et sa grandeur.",
         "methodSteps": [
           "Avec la convention du cours, l'objet réel est à gauche de la lentille : son abscisse algébrique vaut OA = −50 cm, et OF' = +20 cm.",
@@ -997,7 +997,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "OA' est positif, du côté opposé à l'objet : l'image est réelle.",
           "Le grandissement vaut γ = OA' divisé par OA, soit environ −0,67 : l'image est renversée et sa hauteur vaut environ 6,7 cm."
         ],
-        "conclusion": "Image réelle à 33 cm de la lentille, renversée, de hauteur environ 6,7 cm : ce sont les caractéristiques établies dans le corrigé de la situation et de l'exercice 5."
+        "conclusion": "Avec OA = −50 cm et OF' = +20 cm : 1/OA' = 1/20 − 1/50 = 3/100, donc OA' ≈ +33 cm : l'image est réelle. γ = OA'/OA ≈ 33/(−50) ≈ −0,67 : elle est renversée et mesure environ 0,67 × 10 ≈ 6,7 cm."
       },
       "structuredSteps": [
         {
@@ -1006,7 +1006,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "stepTitle": "L'expression du grandissement",
           "stepTheme": "L'expression du grandissement",
           "stepBadge": "L'expression du grandissement",
-          "paragraphText": "Le grandissement est défini par $\\gamma = \\frac{\\overline{A'B'}}{\\overline{AB}} = \\frac{\\overline{OA'}}{\\overline{OA}}$.\nLe résumé précise qu'il est sans unité, car c'est un rapport de deux longueurs algébriques.",
+          "paragraphText": "Le grandissement est défini par $\\gamma = \\frac{\\overline{A'B'}}{\\overline{AB}} = \\frac{\\overline{OA'}}{\\overline{OA}}$.\nIl est sans unité, car c'est un rapport de deux longueurs algébriques.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p05_q1",
             "type": "mcq",
@@ -1018,7 +1018,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "$\\gamma$ s'exprime en dioptries"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §5.2.1 : γ = A'B' divisé par AB = OA' divisé par OA, sans unité."
+            "explanation": "Par définition, γ = A'B' / AB = OA' / OA : c'est un rapport de longueurs, donc sans unité."
           }
         },
         {
@@ -1027,7 +1027,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "stepTitle": "Le signe de γ donne le sens de l'image",
           "stepTheme": "Le signe de γ donne le sens de l'image",
           "stepBadge": "Le signe de γ donne le sens de l'image",
-          "paragraphText": "Le résumé donne la lecture du signe : si γ > 0, l'image est droite par rapport à l'objet.\nSi γ < 0, l'image est renversée par rapport à l'objet, comme dans l'appareil photo.",
+          "paragraphText": "Le signe de γ donne le sens de l'image : si γ > 0, l'image est droite par rapport à l'objet.\nSi γ < 0, l'image est renversée par rapport à l'objet, comme dans l'appareil photo.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p05_q2",
             "type": "mcq",
@@ -1039,7 +1039,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Toujours plus grande que l'objet"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la règle du §5.2.1 : γ < 0 signifie image renversée ; γ > 0 signifie image droite."
+            "explanation": "γ < 0 signifie que A'B' et AB sont de signes contraires : l'image est renversée. γ > 0 signifierait une image droite."
           }
         },
         {
@@ -1048,7 +1048,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "stepTitle": "La valeur absolue de γ donne la taille relative",
           "stepTheme": "La valeur absolue de γ donne la taille relative",
           "stepBadge": "La valeur absolue de γ donne la taille relative",
-          "paragraphText": "Piège : pour juger la taille de l'image, c'est la valeur absolue de γ qu'il faut comparer à 1, et non son signe, qui donne le sens de l'image.\nLe résumé compare la valeur absolue du grandissement à 1 : si elle est supérieure à 1, l'image est plus grande que l'objet.\nSi elle est inférieure à 1, l'image est plus petite que l'objet, comme dans la situation d'évaluation.",
+          "paragraphText": "Piège : pour juger la taille de l'image, c'est la valeur absolue de γ qu'il faut comparer à 1, et non son signe, qui donne le sens de l'image.\nSi la valeur absolue du grandissement est supérieure à 1, l'image est plus grande que l'objet.\nSi elle est inférieure à 1, l'image est plus petite que l'objet : par exemple |γ| ≈ 0,67 pour un objet placé à 50 cm d'une lentille de distance focale 20 cm.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p05_q3",
             "type": "mcq",
@@ -1060,7 +1060,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Nécessairement virtuelle"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la règle du §5.2.1 : |γ| < 1 donne une image plus petite que l'objet."
+            "explanation": "|γ| = A'B' / AB : si ce rapport est inférieur à 1, l'image est plus petite que l'objet."
           }
         },
         {
@@ -1069,7 +1069,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "stepTitle": "La formule de conjugaison",
           "stepTheme": "La formule de conjugaison",
           "stepBadge": "La formule de conjugaison",
-          "paragraphText": "La formule de conjugaison du résumé relie les trois distances algébriques : celle de l'objet, celle de l'image et la distance focale image.\nElle s'écrit $\\frac{1}{\\overline{OA'}} - \\frac{1}{\\overline{OA}} = \\frac{1}{\\overline{OF'}}$ : connaissant deux des grandeurs, on calcule la troisième.",
+          "paragraphText": "La formule de conjugaison relie les trois distances algébriques : celle de l'objet, celle de l'image et la distance focale image.\nElle s'écrit $\\frac{1}{\\overline{OA'}} - \\frac{1}{\\overline{OA}} = \\frac{1}{\\overline{OF'}}$ : connaissant deux des grandeurs, on calcule la troisième.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p05_q4",
             "type": "mcq",
@@ -1081,7 +1081,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "$\\frac{1}{\\overline{OF'}} = \\overline{OA'} - \\overline{OA}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la formule du §5.2.2 du résumé, avec les distances algébriques mesurées depuis le centre optique."
+            "explanation": "La formule de conjugaison s'écrit 1/OA' − 1/OA = 1/OF', avec les distances algébriques mesurées depuis le centre optique."
           }
         },
         {
@@ -1090,11 +1090,11 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "stepTitle": "La position de l'image dans la situation : +33 cm",
           "stepTheme": "La position de l'image dans la situation : +33 cm",
           "stepBadge": "La position de l'image dans la situation : +33 cm",
-          "paragraphText": "Méthode : écrire OA et OF' avec leurs signes (objet réel à gauche : OA = −50 cm ; lentille convergente : OF' = +20 cm), puis appliquer la formule de conjugaison.\nLe corrigé obtient une abscisse d'image positive : l'image se forme à 33 cm de la lentille, de l'autre côté que l'objet.",
+          "paragraphText": "Méthode : écrire OA et OF' avec leurs signes (objet réel à gauche : OA = −50 cm ; lentille convergente : OF' = +20 cm), puis appliquer la formule de conjugaison.\n1/OA' = 1/20 − 1/50 = 3/100, donc OA' ≈ +33 cm : l'image se forme à 33 cm de la lentille, de l'autre côté que l'objet.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p05_q5",
             "type": "mcq",
-            "prompt": "La position de l'image dans la situation d'évaluation (f' = 20 cm, objet à 50 cm) est :",
+            "prompt": "Un objet réel est placé à 50 cm devant une lentille convergente de distance focale 20 cm (OA = −50 cm, OF' = +20 cm). La position de l'image est :",
             "options": [
               "OA' = −33 cm",
               "OA' = +33 cm",
@@ -1102,7 +1102,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "OA' = +20 cm"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé donne OA' = +33 cm : l'image est de l'autre côté de la lentille que l'objet, elle est donc réelle."
+            "explanation": "1/OA' = 1/OF' + 1/OA = 1/20 − 1/50 = 3/100, donc OA' ≈ +33 cm : l'image est de l'autre côté de la lentille que l'objet, elle est donc réelle."
           }
         },
         {
@@ -1111,11 +1111,11 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "stepTitle": "Le grandissement de la situation : environ −0,67",
           "stepTheme": "Le grandissement de la situation : environ −0,67",
           "stepBadge": "Le grandissement de la situation : environ −0,67",
-          "paragraphText": "Le grandissement se calcule par γ = OA' divisé par OA, avec les valeurs algébriques +33 cm et −50 cm.\nLe corrigé de l'exercice 5, qui reprend exactement la même situation, obtient γ ≈ −0,67 : l'image de 10 cm de hauteur mesure alors environ 6,7 cm.",
+          "paragraphText": "Le grandissement se calcule par γ = OA' divisé par OA, avec les valeurs algébriques +33 cm et −50 cm.\nOn obtient γ ≈ −0,67 : l'image d'un objet de 10 cm de hauteur mesure alors environ 6,7 cm.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p05_q6",
             "type": "mcq",
-            "prompt": "Le grandissement et la hauteur de l'image dans la situation d'évaluation valent environ :",
+            "prompt": "Un objet réel de 10 cm de hauteur est placé à 50 cm d'une lentille convergente de distance focale 20 cm ; son image se forme à OA' = +33 cm. Le grandissement et la hauteur de l'image valent environ :",
             "options": [
               "γ = +0,67 et 6,7 cm, image droite",
               "γ = −1,5 et 15 cm, image renversée",
@@ -1123,7 +1123,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "γ = −0,67 et 10 cm, image renversée"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "γ = 33 divisé par (−50) ≈ −0,67 < 0 : image renversée ; |γ| < 1 : hauteur 10 × 0,67 ≈ 6,7 cm (corrigé de l'exercice 5)."
+            "explanation": "γ = 33 divisé par (−50) ≈ −0,67 < 0 : image renversée ; |γ| < 1 : hauteur 10 × 0,67 ≈ 6,7 cm, image plus petite."
           }
         }
       ],
@@ -1139,7 +1139,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "$\\gamma$ s'exprime en dioptries"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §5.2.1 : γ = A'B' divisé par AB = OA' divisé par OA, sans unité."
+          "explanation": "Par définition, γ = A'B' / AB = OA' / OA : c'est un rapport de longueurs, donc sans unité."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p05_q2",
@@ -1152,7 +1152,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Toujours plus grande que l'objet"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la règle du §5.2.1 : γ < 0 signifie image renversée ; γ > 0 signifie image droite."
+          "explanation": "γ < 0 signifie que A'B' et AB sont de signes contraires : l'image est renversée. γ > 0 signifierait une image droite."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p05_q3",
@@ -1165,7 +1165,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Nécessairement virtuelle"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la règle du §5.2.1 : |γ| < 1 donne une image plus petite que l'objet."
+          "explanation": "|γ| = A'B' / AB : si ce rapport est inférieur à 1, l'image est plus petite que l'objet."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p05_q4",
@@ -1178,12 +1178,12 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "$\\frac{1}{\\overline{OF'}} = \\overline{OA'} - \\overline{OA}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la formule du §5.2.2 du résumé, avec les distances algébriques mesurées depuis le centre optique."
+          "explanation": "La formule de conjugaison s'écrit 1/OA' − 1/OA = 1/OF', avec les distances algébriques mesurées depuis le centre optique."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p05_q5",
           "type": "mcq",
-          "prompt": "La position de l'image dans la situation d'évaluation (f' = 20 cm, objet à 50 cm) est :",
+          "prompt": "Un objet réel est placé à 50 cm devant une lentille convergente de distance focale 20 cm (OA = −50 cm, OF' = +20 cm). La position de l'image est :",
           "options": [
             "OA' = −33 cm",
             "OA' = +33 cm",
@@ -1191,12 +1191,12 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "OA' = +20 cm"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé donne OA' = +33 cm : l'image est de l'autre côté de la lentille que l'objet, elle est donc réelle."
+          "explanation": "1/OA' = 1/OF' + 1/OA = 1/20 − 1/50 = 3/100, donc OA' ≈ +33 cm : l'image est de l'autre côté de la lentille que l'objet, elle est donc réelle."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p05_q6",
           "type": "mcq",
-          "prompt": "Le grandissement et la hauteur de l'image dans la situation d'évaluation valent environ :",
+          "prompt": "Un objet réel de 10 cm de hauteur est placé à 50 cm d'une lentille convergente de distance focale 20 cm ; son image se forme à OA' = +33 cm. Le grandissement et la hauteur de l'image valent environ :",
           "options": [
             "γ = +0,67 et 6,7 cm, image droite",
             "γ = −1,5 et 15 cm, image renversée",
@@ -1204,7 +1204,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "γ = −0,67 et 10 cm, image renversée"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "γ = 33 divisé par (−50) ≈ −0,67 < 0 : image renversée ; |γ| < 1 : hauteur 10 × 0,67 ≈ 6,7 cm (corrigé de l'exercice 5)."
+          "explanation": "γ = 33 divisé par (−50) ≈ −0,67 < 0 : image renversée ; |γ| < 1 : hauteur 10 × 0,67 ≈ 6,7 cm, image plus petite."
         }
       ]
     },
@@ -1213,7 +1213,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
       "order": 6,
       "title": "Lentilles accolées : le théorème des vergences et applications",
       "summary": "Deux lentilles accolées se comportent comme une lentille unique de vergence C = C1 + C2.",
-      "conceptExplanation": "Soient deux lentilles minces L1 et L2, de vergences respectives C1 et C2.\nCes deux lentilles accolées se comportent comme une lentille unique L de vergence $C = C_1 + C_2$ : c'est le théorème des vergences.\nDans l'exercice 3, la lentille L1 (C1 = −5 δ, divergente) est accolée à la lentille L2 de distance focale f2 = +20 cm, donc de vergence C2 = +5 δ : l'ensemble a une vergence nulle.\nL'exercice 6 applique la construction à la loupe : un objet placé à 4 cm d'une lentille convergente de distance focale 10 cm, donc entre le foyer objet et la lentille, donne une image virtuelle, droite et plus grande que l'objet, ce qui justifie l'usage en loupe.",
+      "conceptExplanation": "Soient deux lentilles minces L1 et L2, de vergences respectives C1 et C2.\nCes deux lentilles accolées se comportent comme une lentille unique L de vergence $C = C_1 + C_2$ : c'est le théorème des vergences.\nExemple : une lentille L1 (C1 = −5 δ, divergente) est accolée à une lentille L2 de distance focale f2 = +20 cm, donc de vergence C2 = +5 δ : l'ensemble a une vergence nulle.\nApplication à la loupe : un objet placé à 4 cm d'une lentille convergente de distance focale 10 cm, donc entre le foyer objet et la lentille, donne une image virtuelle, droite et plus grande que l'objet, ce qui justifie l'usage en loupe.",
       "keyRule": "Lentilles accolées : on additionne les vergences, avec leurs signes, C = C1 + C2.",
       "formulas": [
         {
@@ -1223,14 +1223,14 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'exercice 3 : deux lentilles accolées de vergence totale nulle",
+        "title": "Deux lentilles accolées de vergence totale nulle",
         "statement": "Une lentille mince L1 de vergence C1 = −5 δ et une autre lentille mince L2 de distance focale f2 = +20 cm sont accolées. Détermine le type de L1, la vergence de L2 et la vergence de l'ensemble.",
         "methodSteps": [
           "C1 est négative : L1 est divergente, d'épaisseur plus grande à ses bords qu'à son centre.",
           "La vergence de L2 est l'inverse de sa distance focale en mètres : C2 = 1 divisé par 0,20, soit +5 δ.",
           "Par le théorème des vergences, C = C1 + C2 = −5 + 5 = 0 δ."
         ],
-        "conclusion": "L'ensemble des deux lentilles accolées a une vergence nulle : ce sont les réponses des questions 1 à 4 de l'exercice 3."
+        "conclusion": "L1 a une vergence négative : elle est divergente. C2 = 1 / 0,20 m = +5 δ. Par le théorème des vergences, C = C1 + C2 = −5 + 5 = 0 δ : l'ensemble des deux lentilles accolées a une vergence nulle."
       },
       "structuredSteps": [
         {
@@ -1251,20 +1251,20 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "$C = C_1 \\times C_2$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le théorème des vergences énoncé à la fin du §5.2.2 du résumé."
+            "explanation": "C'est le théorème des vergences : deux lentilles minces accolées équivalent à une lentille unique de vergence C = C1 + C2."
           }
         },
         {
           "stepNumber": 2,
           "stepKind": "methode",
-          "stepTitle": "Calculer d'abord chaque vergence (exercice 3)",
-          "stepTheme": "Calculer d'abord chaque vergence (exercice 3)",
-          "stepBadge": "Calculer d'abord chaque vergence (exercice 3)",
-          "paragraphText": "Méthode de l'exercice 3 : avant d'appliquer le théorème, convertir chaque donnée en vergence.\nPour L2, donnée par sa distance focale f2 = +20 cm, la vergence est l'inverse de 0,20 m, soit +5 δ.",
+          "stepTitle": "Calculer d'abord chaque vergence",
+          "stepTheme": "Calculer d'abord chaque vergence",
+          "stepBadge": "Calculer d'abord chaque vergence",
+          "paragraphText": "Méthode : avant d'appliquer le théorème des vergences, convertir chaque donnée en vergence.\nPar exemple, pour une lentille L2 donnée par sa distance focale f2 = +20 cm, la vergence est l'inverse de 0,20 m, soit +5 δ.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p06_q2",
             "type": "mcq",
-            "prompt": "La vergence de la lentille L2 de l'exercice 3 (distance focale +20 cm) vaut :",
+            "prompt": "La vergence d'une lentille L2 de distance focale +20 cm vaut :",
             "options": [
               "0,05 δ",
               "−5 δ",
@@ -1272,16 +1272,16 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "+20 δ"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C2 = 1 divisé par 0,20 = +5 δ : c'est la réponse b de la question 2 de l'exercice 3."
+            "explanation": "C2 = 1 divisé par 0,20 m = +5 δ (la distance focale doit être en mètres)."
           }
         },
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "La vergence de l'ensemble de l'exercice 3 : 0 δ",
-          "stepTheme": "La vergence de l'ensemble de l'exercice 3 : 0 δ",
-          "stepBadge": "La vergence de l'ensemble de l'exercice 3 : 0 δ",
-          "paragraphText": "En additionnant les vergences avec leurs signes, les effets des deux lentilles se compensent dans l'exercice 3.\nL'ensemble L1 + L2 a donc une vergence nulle : il ne fait ni converger ni diverger un faisceau parallèle.",
+          "stepTitle": "Deux lentilles de vergences −5 δ et +5 δ accolées : 0 δ",
+          "stepTheme": "Deux lentilles de vergences −5 δ et +5 δ accolées : 0 δ",
+          "stepBadge": "Deux lentilles de vergences −5 δ et +5 δ accolées : 0 δ",
+          "paragraphText": "En additionnant les vergences avec leurs signes, les effets de L1 (−5 δ) et de L2 (+5 δ) se compensent.\nL'ensemble L1 + L2 a donc une vergence nulle : il ne fait ni converger ni diverger un faisceau parallèle.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p06_q3",
             "type": "mcq",
@@ -1293,7 +1293,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "−10 δ"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C = C1 + C2 = −5 + 5 = 0 δ par le théorème des vergences (question 4 de l'exercice 3)."
+            "explanation": "C = C1 + C2 = −5 + 5 = 0 δ par le théorème des vergences."
           }
         },
         {
@@ -1302,11 +1302,11 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "stepTitle": "La lunette de myope : une lentille divergente",
           "stepTheme": "La lunette de myope : une lentille divergente",
           "stepBadge": "La lunette de myope : une lentille divergente",
-          "paragraphText": "Le troisième exemple de construction du résumé est le principe de la lunette de myope.\nLe verre correcteur de la myopie est une lentille divergente : il donne de l'objet réel une image virtuelle, que l'œil myope peut ensuite voir nettement.",
+          "paragraphText": "Un troisième exemple de construction est le principe de la lunette de myope.\nLe verre correcteur de la myopie est une lentille divergente : il donne de l'objet réel une image virtuelle, que l'œil myope peut ensuite voir nettement.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p06_q4",
             "type": "mcq",
-            "prompt": "Le verre correcteur utilisé dans la lunette de myope (troisième exemple du résumé) est une lentille :",
+            "prompt": "Le verre correcteur utilisé dans la lunette d'un myope est une lentille :",
             "options": [
               "Convergente",
               "À capacité variable",
@@ -1314,20 +1314,20 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Plane sans vergence"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le troisième exemple du §5.1 : la correction de la myopie utilise une lentille divergente."
+            "explanation": "La myopie se corrige avec une lentille divergente : elle donne de l'objet réel une image virtuelle que l'œil myope voit nettement."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "La loupe de l'exercice 6 : objet entre le foyer et la lentille",
-          "stepTheme": "La loupe de l'exercice 6 : objet entre le foyer et la lentille",
-          "stepBadge": "La loupe de l'exercice 6 : objet entre le foyer et la lentille",
-          "paragraphText": "Dans l'exercice 6, l'objet de hauteur 2 cm est placé à 4 cm d'une lentille convergente de distance focale 10 cm : il se trouve donc entre le foyer objet F et le centre optique O.\nLa construction graphique donne une image virtuelle, située du même côté que l'objet, droite et plus grande que lui (hauteur lue sur le schéma : environ 3,2 cm).",
+          "stepTitle": "La loupe : objet entre le foyer et la lentille",
+          "stepTheme": "La loupe : objet entre le foyer et la lentille",
+          "stepBadge": "La loupe : objet entre le foyer et la lentille",
+          "paragraphText": "Exemple : un objet de hauteur 2 cm est placé à 4 cm d'une lentille convergente de distance focale 10 cm : il se trouve donc entre le foyer objet F et le centre optique O.\nLa construction graphique donne une image virtuelle, située du même côté que l'objet, droite et plus grande que lui (le calcul donne une hauteur d'environ 3,3 cm).",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p06_q5",
             "type": "mcq",
-            "prompt": "Dans l'exercice 6, l'objet placé entre le foyer objet et la lentille donne une image :",
+            "prompt": "Un objet de 2 cm est placé à 4 cm d'une lentille convergente de distance focale 10 cm, donc entre le foyer objet et la lentille. Son image est :",
             "options": [
               "Réelle, renversée et plus petite",
               "Virtuelle, droite et plus grande que l'objet",
@@ -1335,7 +1335,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Virtuelle, renversée et plus petite"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le résultat de la construction de l'exercice 6 : une image virtuelle et agrandie, du même côté que l'objet."
+            "explanation": "L'objet est entre F et O : les rayons émergents divergent et seuls leurs prolongements se coupent, du même côté que l'objet. L'image est virtuelle, droite et agrandie (OA' ≈ −6,7 cm, γ ≈ +1,7)."
           }
         },
         {
@@ -1344,7 +1344,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "stepTitle": "Justifier l'usage en loupe : γ supérieur à 1",
           "stepTheme": "Justifier l'usage en loupe : γ supérieur à 1",
           "stepBadge": "Justifier l'usage en loupe : γ supérieur à 1",
-          "paragraphText": "La dernière question de l'exercice 6 demande de justifier que la lentille utilisée est une loupe.\nLa correction s'appuie sur le grandissement : γ > 1, l'image est plus grande que l'objet, et elle est non renversée — les deux conditions d'une loupe.",
+          "paragraphText": "Pour justifier qu'une lentille est utilisée en loupe, on s'appuie sur le grandissement.\nPour l'objet placé à 4 cm de la lentille de distance focale 10 cm, γ ≈ +1,7 : γ > 1, l'image est plus grande que l'objet, et elle est non renversée — les deux conditions d'une loupe.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p06_q6",
             "type": "mcq",
@@ -1356,7 +1356,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Toujours au foyer image"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la justification de la correction de l'exercice 6 : γ > 1 et image non renversée caractérisent la loupe."
+            "explanation": "Une loupe donne une image droite (γ > 0) et agrandie (γ > 1) : ce sont les deux conditions qui justifient son usage."
           }
         }
       ],
@@ -1372,12 +1372,12 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "$C = C_1 \\times C_2$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le théorème des vergences énoncé à la fin du §5.2.2 du résumé."
+          "explanation": "C'est le théorème des vergences : deux lentilles minces accolées équivalent à une lentille unique de vergence C = C1 + C2."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p06_q2",
           "type": "mcq",
-          "prompt": "La vergence de la lentille L2 de l'exercice 3 (distance focale +20 cm) vaut :",
+          "prompt": "La vergence d'une lentille L2 de distance focale +20 cm vaut :",
           "options": [
             "0,05 δ",
             "−5 δ",
@@ -1385,7 +1385,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "+20 δ"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C2 = 1 divisé par 0,20 = +5 δ : c'est la réponse b de la question 2 de l'exercice 3."
+          "explanation": "C2 = 1 divisé par 0,20 m = +5 δ (la distance focale doit être en mètres)."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p06_q3",
@@ -1398,12 +1398,12 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "−10 δ"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C = C1 + C2 = −5 + 5 = 0 δ par le théorème des vergences (question 4 de l'exercice 3)."
+          "explanation": "C = C1 + C2 = −5 + 5 = 0 δ par le théorème des vergences."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p06_q4",
           "type": "mcq",
-          "prompt": "Le verre correcteur utilisé dans la lunette de myope (troisième exemple du résumé) est une lentille :",
+          "prompt": "Le verre correcteur utilisé dans la lunette d'un myope est une lentille :",
           "options": [
             "Convergente",
             "À capacité variable",
@@ -1411,12 +1411,12 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Plane sans vergence"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le troisième exemple du §5.1 : la correction de la myopie utilise une lentille divergente."
+          "explanation": "La myopie se corrige avec une lentille divergente : elle donne de l'objet réel une image virtuelle que l'œil myope voit nettement."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p06_q5",
           "type": "mcq",
-          "prompt": "Dans l'exercice 6, l'objet placé entre le foyer objet et la lentille donne une image :",
+          "prompt": "Un objet de 2 cm est placé à 4 cm d'une lentille convergente de distance focale 10 cm, donc entre le foyer objet et la lentille. Son image est :",
           "options": [
             "Réelle, renversée et plus petite",
             "Virtuelle, droite et plus grande que l'objet",
@@ -1424,7 +1424,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Virtuelle, renversée et plus petite"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le résultat de la construction de l'exercice 6 : une image virtuelle et agrandie, du même côté que l'objet."
+          "explanation": "L'objet est entre F et O : les rayons émergents divergent et seuls leurs prolongements se coupent, du même côté que l'objet. L'image est virtuelle, droite et agrandie (OA' ≈ −6,7 cm, γ ≈ +1,7)."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p06_q6",
@@ -1437,7 +1437,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Toujours au foyer image"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la justification de la correction de l'exercice 6 : γ > 1 et image non renversée caractérisent la loupe."
+          "explanation": "Une loupe donne une image droite (γ > 0) et agrandie (γ > 1) : ce sont les deux conditions qui justifient son usage."
         }
       ]
     }

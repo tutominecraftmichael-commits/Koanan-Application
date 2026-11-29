@@ -20,23 +20,23 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
       "order": 1,
       "title": "Mise en évidence de l'auto-induction",
       "summary": "Retard à l'allumage et à l'extinction d'une lampe en série avec une bobine : la bobine s'oppose à l'établissement et à l'annulation du courant.",
-      "conceptExplanation": "Deux lampes identiques sont montées en parallèle : L1 en série avec une résistance R (égale à la résistance de la bobine), L2 en série avec la bobine.\nÀ la fermeture de l'interrupteur K, L1 s'allume instantanément tandis que L2 s'allume progressivement ; à l'ouverture, L1 s'éteint avant L2.\nConclusion du résumé : la bobine s'oppose à l'installation et à l'annulation du courant électrique dans le circuit — ce phénomène porte le nom d'auto-induction.\nÀ l'oscilloscope, la tension uBM = R·i aux bornes d'un conducteur ohmique a la même forme que i(t) : le régime pendant lequel i varie est le régime transitoire, celui où i est constant (i = Imax) est le régime permanent ; l'auto-induction résulte de la variation du flux magnétique à travers la bobine elle-même.",
+      "conceptExplanation": "Deux lampes identiques sont montées en parallèle : L1 en série avec une résistance R (égale à la résistance de la bobine), L2 en série avec la bobine.\nÀ la fermeture de l'interrupteur K, L1 s'allume instantanément tandis que L2 s'allume progressivement ; à l'ouverture, L1 s'éteint avant L2.\nConclusion : la bobine s'oppose à l'installation et à l'annulation du courant électrique dans le circuit — ce phénomène porte le nom d'auto-induction.\nÀ l'oscilloscope, la tension uBM = R·i aux bornes d'un conducteur ohmique a la même forme que i(t) : le régime pendant lequel i varie est le régime transitoire, celui où i est constant (i = Imax) est le régime permanent ; l'auto-induction résulte de la variation du flux magnétique à travers la bobine elle-même.",
       "keyRule": "Auto-induction : la bobine s'oppose à toute variation du courant qui la traverse — établissement retardé, annulation retardée.",
       "formulas": [
         {
           "name": "Cause du phénomène",
           "formula": "\\text{Auto-induction} = \\text{induction de la bobine par son propre champ}",
-          "note": "Le flux qui varie est le flux propre de la bobine (§1.2.4)."
+          "note": "Le flux qui varie est le flux propre de la bobine, créé par son propre courant."
         }
       ],
       "workedExample": {
-        "title": "Les phrases de l'exercice 1, remises en ordre",
+        "title": "Deux phrases correctes sur l'auto-induction",
         "statement": "Réarrange les mots pour former deux phrases correctes sur l'auto-induction.",
         "methodSteps": [
           "Première phrase : « Une bobine placée dans un circuit s'oppose à l'établissement d'un courant ou à sa rupture ; ce phénomène porte le nom d'auto-induction. »",
           "Deuxième phrase : « La variation de l'intensité du courant dans un circuit comportant une bobine fait apparaître dans la bobine une f.é.m. e appelée force électromotrice d'auto-induction. »"
         ],
-        "conclusion": "Ce sont les deux phrases de la correction de l'exercice 1."
+        "conclusion": "Par exemple : « L'auto-induction est le phénomène par lequel une bobine s'oppose à l'établissement et à l'annulation du courant qui la traverse. » et « Ce phénomène résulte de la variation du flux magnétique propre de la bobine. »"
       },
       "structuredSteps": [
         {
@@ -57,7 +57,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "En clignotant"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la première observation du §1.1.2 du résumé."
+            "explanation": "À la fermeture, la bobine s'oppose à l'établissement du courant : la lampe en série avec elle s'allume progressivement, l'autre instantanément."
           }
         },
         {
@@ -78,7 +78,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "L2 explose"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Deuxième observation du §1.1.2 : la bobine retarde aussi la disparition du courant."
+            "explanation": "À l'ouverture, la bobine s'oppose à l'annulation du courant : elle le maintient un instant, donc L2 s'éteint après L1."
           }
         },
         {
@@ -99,7 +99,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "Supprime la résistance du circuit"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la conclusion du §1.1.3, reprise dans la phrase de l'exercice 1."
+            "explanation": "Une bobine s'oppose à toute variation du courant qui la traverse : à son établissement comme à son annulation. C'est l'auto-induction."
           }
         },
         {
@@ -120,7 +120,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "Régime transitoire"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la remarque du §1.2.3 du résumé ; en régime permanent, i = Imax est constant."
+            "explanation": "Pendant le régime transitoire, l'intensité varie ; en régime permanent, i = Imax est constant."
           }
         },
         {
@@ -141,7 +141,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "i est toujours constant"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le N.B. du §1.2.1 du résumé."
+            "explanation": "L'oscilloscope ne mesure que des tensions : comme u = R·i, la courbe de u a exactement la forme de i(t)."
           }
         },
         {
@@ -150,7 +150,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "stepTitle": "La cause : le flux propre qui varie",
           "stepTheme": "La cause : le flux propre qui varie",
           "stepBadge": "La cause : le flux propre qui varie",
-          "paragraphText": "Piège : l'auto-induction n'est pas due à un champ extérieur, comme l'induction des leçons précédentes.\nLe résumé conclut qu'elle résulte de la variation du flux magnétique à travers la bobine, flux créé par la bobine elle-même.",
+          "paragraphText": "Piège : l'auto-induction n'est pas due à un champ extérieur, comme l'induction classique.\nElle résulte de la variation du flux magnétique à travers la bobine, flux créé par la bobine elle-même.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p01_q6",
             "type": "mcq",
@@ -162,7 +162,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "De la chaleur du conducteur"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la conclusion du §1.2.4 : « propre » signifie créé par le circuit lui-même."
+            "explanation": "Le flux qui varie est le flux propre : il est créé par le courant de la bobine elle-même, pas par un aimant extérieur."
           }
         }
       ],
@@ -178,7 +178,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "En clignotant"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la première observation du §1.1.2 du résumé."
+          "explanation": "À la fermeture, la bobine s'oppose à l'établissement du courant : la lampe en série avec elle s'allume progressivement, l'autre instantanément."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p01_q2",
@@ -191,7 +191,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "L2 explose"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Deuxième observation du §1.1.2 : la bobine retarde aussi la disparition du courant."
+          "explanation": "À l'ouverture, la bobine s'oppose à l'annulation du courant : elle le maintient un instant, donc L2 s'éteint après L1."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p01_q3",
@@ -204,7 +204,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "Supprime la résistance du circuit"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la conclusion du §1.1.3, reprise dans la phrase de l'exercice 1."
+          "explanation": "Une bobine s'oppose à toute variation du courant qui la traverse : à son établissement comme à son annulation. C'est l'auto-induction."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p01_q4",
@@ -217,7 +217,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "Régime transitoire"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la remarque du §1.2.3 du résumé ; en régime permanent, i = Imax est constant."
+          "explanation": "Pendant le régime transitoire, l'intensité varie ; en régime permanent, i = Imax est constant."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p01_q5",
@@ -230,7 +230,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "i est toujours constant"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le N.B. du §1.2.1 du résumé."
+          "explanation": "L'oscilloscope ne mesure que des tensions : comme u = R·i, la courbe de u a exactement la forme de i(t)."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p01_q6",
@@ -243,7 +243,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "De la chaleur du conducteur"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la conclusion du §1.2.4 : « propre » signifie créé par le circuit lui-même."
+          "explanation": "Le flux qui varie est le flux propre : il est créé par le courant de la bobine elle-même, pas par un aimant extérieur."
         }
       ]
     },
@@ -252,7 +252,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
       "order": 2,
       "title": "Flux propre et inductance d'une bobine",
       "summary": "Φp = L·i : l'inductance L = Φp/i, en henrys, vaut μ₀·N²·S/ℓ pour un solénoïde.",
-      "conceptExplanation": "On appelle flux magnétique propre Φp le flux créé par le champ magnétique de la bobine à travers sa propre surface : Φp = B·S·cos θ, grandeur algébrique.\nPour un solénoïde de N spires, de longueur ℓ et de section S, le champ intérieur B = μ₀·(N/ℓ)·I donne un flux total Φp = μ₀·(N²/ℓ)·S·I : le flux propre est proportionnel à l'intensité.\nL'inductance L de la bobine est le quotient du flux propre par l'intensité : L = Φp/I = μ₀·(N²/ℓ)·S ; elle s'exprime en henrys (H).\nDans l'exercice d'application 1 (N = 100 spires, ℓ = 40 cm, S = 20 cm², I = 100 mA), le champ intérieur vaut B = 3,14 × 10⁻⁵ T ; dans l'exercice d'application 2 (ℓ = 0,5 m, diamètre 5 cm, 2 × 10⁴ spires), l'inductance vaut L = 1,97 H.",
+      "conceptExplanation": "On appelle flux magnétique propre Φp le flux créé par le champ magnétique de la bobine à travers sa propre surface : Φp = B·S·cos θ, grandeur algébrique.\nPour un solénoïde de N spires, de longueur ℓ et de section S, le champ intérieur B = μ₀·(N/ℓ)·I donne un flux total Φp = μ₀·(N²/ℓ)·S·I : le flux propre est proportionnel à l'intensité.\nL'inductance L de la bobine est le quotient du flux propre par l'intensité : L = Φp/I = μ₀·(N²/ℓ)·S ; elle s'exprime en henrys (H).\nExemples : pour N = 100 spires, ℓ = 40 cm et I = 100 mA, le champ intérieur vaut B = 3,14 × 10⁻⁵ T ; pour ℓ = 0,5 m, un diamètre de 5 cm et 2 × 10⁴ spires, l'inductance vaut L = 1,97 H.",
       "keyRule": "L = Φp/I = μ₀·N²·S/ℓ : une caractéristique de la bobine seule (géométrie), indépendante du courant.",
       "formulas": [
         {
@@ -267,14 +267,14 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'exercice d'application 2 : un QCM d'inductance",
+        "title": "Calculer l'inductance d'un solénoïde",
         "statement": "Un solénoïde de longueur ℓ = 0,5 m et de diamètre d = 5 cm comporte 2 × 10⁴ spires. Son inductance vaut-elle 0,97 H, 1,5 H ou 1,97 H ?",
         "methodSteps": [
           "La section d'une spire est S = π·(d/2)².",
           "On applique L = μ₀·(N²/ℓ)·S avec N = 2 × 10⁴ et ℓ = 0,5 m.",
           "Le calcul conduit à la proposition (c) : L = 1,97 H."
         ],
-        "conclusion": "C'est la réponse de l'exercice d'application 2 du résumé."
+        "conclusion": "S = π × (0,025)² ≈ 1,96 × 10⁻³ m² ; L = μ₀·N²·S/ℓ = 4π × 10⁻⁷ × (2 × 10⁴)² × 1,96 × 10⁻³ / 0,5 ≈ 1,97 H."
       },
       "structuredSteps": [
         {
@@ -295,7 +295,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "Toujours nul"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition du §2.1 du résumé."
+            "explanation": "Le flux propre est créé par le champ de la bobine elle-même, à travers sa propre surface."
           }
         },
         {
@@ -316,7 +316,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "Le nombre de spires augmente"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "B = μ₀·(N/ℓ)·I : toute la géométrie étant fixe, Φp suit I (§2.1)."
+            "explanation": "B = μ₀·(N/ℓ)·I : toute la géométrie étant fixe, B et donc Φp sont proportionnels à I."
           }
         },
         {
@@ -337,7 +337,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "L = Φp − I"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la définition du §2.2 : L est le coefficient de proportionnalité entre Φp et I."
+            "explanation": "L est le coefficient de proportionnalité entre le flux propre et l'intensité : L = Φp/I, en henrys."
           }
         },
         {
@@ -358,20 +358,20 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "$L = N^2 S/(\\mu_0 \\ell)$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le N² vient du double rôle des spires : elles créent le champ et elles sont traversées par le flux (§2.2)."
+            "explanation": "Le N² vient du double rôle des spires : elles créent le champ (B proportionnel à N) et elles sont traversées par le flux (Φp proportionnel à N)."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice d'application 1 : le champ du solénoïde",
-          "stepTheme": "L'exercice d'application 1 : le champ du solénoïde",
-          "stepBadge": "L'exercice d'application 1 : le champ du solénoïde",
-          "paragraphText": "Le solénoïde de l'exercice d'application 1 compte 100 spires sur 40 cm, parcourues par 100 mA.\nLa solution donne les caractéristiques du champ intérieur : direction l'axe, sens de la face sud vers la face nord, et norme B = 3,14 × 10⁻⁵ T.",
+          "stepTitle": "Le champ à l'intérieur d'un solénoïde",
+          "stepTheme": "Le champ à l'intérieur d'un solénoïde",
+          "stepBadge": "Le champ à l'intérieur d'un solénoïde",
+          "paragraphText": "Exemple : un solénoïde compte 100 spires sur 40 cm, parcourues par 100 mA.\nLe champ intérieur a pour direction l'axe, pour sens de la face sud vers la face nord, et pour norme B = μ₀·(N/ℓ)·I = 3,14 × 10⁻⁵ T.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p02_q5",
             "type": "mcq",
-            "prompt": "Le champ à l'intérieur du solénoïde de l'exercice d'application 1 (100 spires ; 40 cm ; 100 mA) vaut :",
+            "prompt": "Un solénoïde de 100 spires, long de 40 cm, est parcouru par un courant de 100 mA. Le champ à l'intérieur vaut :",
             "options": [
               "3,14 × 10⁻⁵ T",
               "3,14 × 10⁻³ T",
@@ -379,7 +379,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "1,97 T"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "B = μ₀·(N/ℓ)·I donne 3,14 × 10⁻⁵ T ; 6,1 × 10⁻³ T est le champ de l'exercice 5, 1,97 H une inductance."
+            "explanation": "B = μ₀·(N/ℓ)·I = 4π × 10⁻⁷ × (100 / 0,40) × 0,1 ≈ 3,14 × 10⁻⁵ T."
           }
         },
         {
@@ -400,7 +400,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "Devient nulle"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le sens de la remarque du §2.2 : L est un coefficient de proportionnalité propre à la bobine."
+            "explanation": "L = Φp/I ne dépend que de la géométrie de la bobine : si I double, Φp double aussi et le rapport ne change pas."
           }
         }
       ],
@@ -416,7 +416,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "Toujours nul"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition du §2.1 du résumé."
+          "explanation": "Le flux propre est créé par le champ de la bobine elle-même, à travers sa propre surface."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p02_q2",
@@ -429,7 +429,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "Le nombre de spires augmente"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "B = μ₀·(N/ℓ)·I : toute la géométrie étant fixe, Φp suit I (§2.1)."
+          "explanation": "B = μ₀·(N/ℓ)·I : toute la géométrie étant fixe, B et donc Φp sont proportionnels à I."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p02_q3",
@@ -442,7 +442,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "L = Φp − I"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la définition du §2.2 : L est le coefficient de proportionnalité entre Φp et I."
+          "explanation": "L est le coefficient de proportionnalité entre le flux propre et l'intensité : L = Φp/I, en henrys."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p02_q4",
@@ -455,12 +455,12 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "$L = N^2 S/(\\mu_0 \\ell)$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le N² vient du double rôle des spires : elles créent le champ et elles sont traversées par le flux (§2.2)."
+          "explanation": "Le N² vient du double rôle des spires : elles créent le champ (B proportionnel à N) et elles sont traversées par le flux (Φp proportionnel à N)."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p02_q5",
           "type": "mcq",
-          "prompt": "Le champ à l'intérieur du solénoïde de l'exercice d'application 1 (100 spires ; 40 cm ; 100 mA) vaut :",
+          "prompt": "Un solénoïde de 100 spires, long de 40 cm, est parcouru par un courant de 100 mA. Le champ à l'intérieur vaut :",
           "options": [
             "3,14 × 10⁻⁵ T",
             "3,14 × 10⁻³ T",
@@ -468,7 +468,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "1,97 T"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "B = μ₀·(N/ℓ)·I donne 3,14 × 10⁻⁵ T ; 6,1 × 10⁻³ T est le champ de l'exercice 5, 1,97 H une inductance."
+          "explanation": "B = μ₀·(N/ℓ)·I = 4π × 10⁻⁷ × (100 / 0,40) × 0,1 ≈ 3,14 × 10⁻⁵ T."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p02_q6",
@@ -481,7 +481,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "Devient nulle"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le sens de la remarque du §2.2 : L est un coefficient de proportionnalité propre à la bobine."
+          "explanation": "L = Φp/I ne dépend que de la géométrie de la bobine : si I double, Φp double aussi et le rapport ne change pas."
         }
       ]
     },
@@ -490,7 +490,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
       "order": 3,
       "title": "La force électromotrice d'auto-induction",
       "summary": "e = −L·di/dt : la bobine se comporte comme un générateur en opposition ; e est nulle dès que le courant est constant.",
-      "conceptExplanation": "La variation du flux propre engendre une force électromotrice induite : la bobine se comporte comme un générateur en opposition avec le générateur d'alimentation du circuit.\nComme Φp = L·i, la loi de Faraday donne la f.é.m. d'auto-induction : e = −dΦp/dt = −L·(di/dt), en volts.\nElle est proportionnelle à la rapidité de variation du courant et s'annule quand le courant est constant.\nDans l'exercice d'application 3 (L = 12 mH), un courant croissant à 4 A/s donne e = −48 mV, un palier donne e = 0, et une décroissance à −6 A/s donne e = +72 mV ; dans l'exercice 4 (L = 0,1 H), les valeurs sont −0,4 V et +0,6 V.",
+      "conceptExplanation": "La variation du flux propre engendre une force électromotrice induite : la bobine se comporte comme un générateur en opposition avec le générateur d'alimentation du circuit.\nComme Φp = L·i, la loi de Faraday donne la f.é.m. d'auto-induction : e = −dΦp/dt = −L·(di/dt), en volts.\nElle est proportionnelle à la rapidité de variation du courant et s'annule quand le courant est constant.\nExemple : pour L = 12 mH, un courant croissant à 4 A/s donne e = −48 mV, un palier donne e = 0, et une décroissance à −6 A/s donne e = +72 mV ; pour L = 0,1 H et les mêmes pentes, on obtient −0,4 V et +0,6 V.",
       "keyRule": "e = −L·di/dt : signe opposé à la variation ; courant constant ⇒ e = 0.",
       "formulas": [
         {
@@ -500,14 +500,14 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'exercice d'application 3 : trois intervalles, trois valeurs",
+        "title": "Trois intervalles, trois valeurs de la f.é.m.",
         "statement": "Une bobine de L = 12 mH et de résistance négligeable est parcourue par un courant qui croît de 4 A/s, reste constant, puis décroît de 6 A/s. Calcule la f.é.m. sur chaque intervalle.",
         "methodSteps": [
           "Croissance : e = −L × 4 = −48 mV.",
           "Palier : di/dt = 0, donc e = 0 V.",
           "Décroissance : e = −L × (−6) = +72 mV : la f.é.m. change de signe et soutient le courant."
         ],
-        "conclusion": "Ce sont les trois valeurs de la solution de l'exercice d'application 3."
+        "conclusion": "e = −L·di/dt avec L = 12 × 10⁻³ H : montée, e = −0,012 × 4 = −48 mV ; palier, e = 0 ; descente, e = −0,012 × (−6) = +72 mV."
       },
       "structuredSteps": [
         {
@@ -528,7 +528,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "$e = L \\times di/dt$ avec le signe plus"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'expression du §2.3, héritée de e = −dΦ/dt avec Φp = L·i."
+            "explanation": "La loi de Faraday e = −dΦ/dt appliquée au flux propre Φp = L·i donne e = −L·di/dt."
           }
         },
         {
@@ -537,7 +537,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "stepTitle": "Un générateur en opposition",
           "stepTheme": "Un générateur en opposition",
           "stepBadge": "Un générateur en opposition",
-          "paragraphText": "Le résumé décrit la bobine en régime transitoire comme un générateur en opposition avec le générateur d'alimentation.\nÀ l'établissement du courant, sa f.é.m. freine la croissance ; à la rupture, elle tend au contraire à maintenir le courant.",
+          "paragraphText": "En régime transitoire, la bobine se comporte comme un générateur en opposition avec le générateur d'alimentation.\nÀ l'établissement du courant, sa f.é.m. freine la croissance ; à la rupture, elle tend au contraire à maintenir le courant.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p03_q2",
             "type": "mcq",
@@ -549,7 +549,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "Un interrupteur ouvert"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'interprétation du §2.3 : manifestation directe de la loi de Lenz."
+            "explanation": "La f.é.m. d'auto-induction s'oppose à la variation du courant (loi de Lenz) : à l'établissement, elle freine la croissance."
           }
         },
         {
@@ -570,20 +570,20 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "Égale à L × 10"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le cas du régime permanent : e = −L·0 = 0, comme sur le palier de l'exercice d'application 3."
+            "explanation": "Courant constant : di/dt = 0, donc e = −L × 0 = 0, quelle que soit l'intensité."
           }
         },
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice d'application 3 : −48 mV, 0, +72 mV",
-          "stepTheme": "L'exercice d'application 3 : −48 mV, 0, +72 mV",
-          "stepBadge": "L'exercice d'application 3 : −48 mV, 0, +72 mV",
+          "stepTitle": "L = 12 mH : −48 mV, 0, +72 mV",
+          "stepTheme": "L = 12 mH : −48 mV, 0, +72 mV",
+          "stepBadge": "L = 12 mH : −48 mV, 0, +72 mV",
           "paragraphText": "Pour L = 12 mH : la croissance à 4 A/s donne e = −48 mV ; le palier donne 0.\nLa décroissance à −6 A/s donne e = +72 mV : remarquez que la valeur absolue est plus grande car la pente est plus forte.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p03_q4",
             "type": "mcq",
-            "prompt": "Quand le courant décroît à −6 A/s dans la bobine de 12 mH, la f.é.m. vaut :",
+            "prompt": "Une bobine de 12 mH, de résistance négligeable, est parcourue par un courant qui décroît à −6 A/s. La f.é.m. d'auto-induction vaut :",
             "options": [
               "−48 mV",
               "−72 mV",
@@ -591,20 +591,20 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "+72 mV"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "e = −L·(di/dt) avec di/dt négatif donne un e positif : solution de l'exercice d'application 3."
+            "explanation": "e = −L·(di/dt) = −0,012 × (−6) = +0,072 V = +72 mV : di/dt négatif donne un e positif."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 4 : −0,4 V et +0,6 V",
-          "stepTheme": "L'exercice 4 : −0,4 V et +0,6 V",
-          "stepBadge": "L'exercice 4 : −0,4 V et +0,6 V",
-          "paragraphText": "Dans l'exercice 4, une bobine de 0,1 H est parcourue par un courant triangulaire d'amplitude 12 mA.\nLa correction obtient e = −0,4 V sur les montées (pente 4 A/s en unités du graphe) et e = +0,6 V sur les descentes (pente −6).",
+          "stepTitle": "L = 0,1 H : −0,4 V et +0,6 V",
+          "stepTheme": "L = 0,1 H : −0,4 V et +0,6 V",
+          "stepBadge": "L = 0,1 H : −0,4 V et +0,6 V",
+          "paragraphText": "Exemple : une bobine de 0,1 H est parcourue par un courant triangulaire qui croît à 4 A/s puis décroît à −6 A/s.\nOn obtient e = −0,4 V sur les montées et e = +0,6 V sur les descentes.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p03_q5",
             "type": "mcq",
-            "prompt": "Dans l'exercice 4 (L = 0,1 H), la f.é.m. pendant les phases de décroissance du courant vaut :",
+            "prompt": "Une bobine de 0,1 H est parcourue par un courant qui décroît à −6 A/s. La f.é.m. d'auto-induction pendant cette décroissance vaut :",
             "options": [
               "+0,6 V",
               "−0,4 V",
@@ -649,7 +649,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "$e = L \\times di/dt$ avec le signe plus"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'expression du §2.3, héritée de e = −dΦ/dt avec Φp = L·i."
+          "explanation": "La loi de Faraday e = −dΦ/dt appliquée au flux propre Φp = L·i donne e = −L·di/dt."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p03_q2",
@@ -662,7 +662,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "Un interrupteur ouvert"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'interprétation du §2.3 : manifestation directe de la loi de Lenz."
+          "explanation": "La f.é.m. d'auto-induction s'oppose à la variation du courant (loi de Lenz) : à l'établissement, elle freine la croissance."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p03_q3",
@@ -675,12 +675,12 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "Égale à L × 10"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le cas du régime permanent : e = −L·0 = 0, comme sur le palier de l'exercice d'application 3."
+          "explanation": "Courant constant : di/dt = 0, donc e = −L × 0 = 0, quelle que soit l'intensité."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p03_q4",
           "type": "mcq",
-          "prompt": "Quand le courant décroît à −6 A/s dans la bobine de 12 mH, la f.é.m. vaut :",
+          "prompt": "Une bobine de 12 mH, de résistance négligeable, est parcourue par un courant qui décroît à −6 A/s. La f.é.m. d'auto-induction vaut :",
           "options": [
             "−48 mV",
             "−72 mV",
@@ -688,12 +688,12 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "+72 mV"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "e = −L·(di/dt) avec di/dt négatif donne un e positif : solution de l'exercice d'application 3."
+          "explanation": "e = −L·(di/dt) = −0,012 × (−6) = +0,072 V = +72 mV : di/dt négatif donne un e positif."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p03_q5",
           "type": "mcq",
-          "prompt": "Dans l'exercice 4 (L = 0,1 H), la f.é.m. pendant les phases de décroissance du courant vaut :",
+          "prompt": "Une bobine de 0,1 H est parcourue par un courant qui décroît à −6 A/s. La f.é.m. d'auto-induction pendant cette décroissance vaut :",
           "options": [
             "+0,6 V",
             "−0,4 V",
@@ -723,24 +723,24 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
       "order": 4,
       "title": "La tension aux bornes d'une bobine",
       "summary": "uAB = r·i + L·di/dt ; inductance pure si r = 0 ; en régime permanent, la bobine se comporte comme une simple résistance.",
-      "conceptExplanation": "Une bobine réelle est modélisée par une inductance L en série avec sa résistance interne r ; la convention du résumé donne uAB = r·i − e.\nEn remplaçant e par −L·(di/dt), on obtient la loi d'Ohm pour une bobine : uAB = r·i + L·(di/dt).\nSi r = 0, la bobine est une inductance pure et uAB = −e = L·(di/dt).\nEn régime continu ou permanent, I est constant : le terme en di/dt disparaît et la bobine se comporte comme une résistance pure, UAB = r·I — c'est pourquoi une bobine ne « bloque » pas le courant continu établi.",
+      "conceptExplanation": "Une bobine réelle est modélisée par une inductance L en série avec sa résistance interne r ; avec la convention récepteur, uAB = r·i − e.\nEn remplaçant e par −L·(di/dt), on obtient la loi d'Ohm pour une bobine : uAB = r·i + L·(di/dt).\nSi r = 0, la bobine est une inductance pure et uAB = −e = L·(di/dt).\nEn régime continu ou permanent, I est constant : le terme en di/dt disparaît et la bobine se comporte comme une résistance pure, UAB = r·I — c'est pourquoi une bobine ne « bloque » pas le courant continu établi.",
       "keyRule": "u = r·i + L·di/dt ; régime permanent ⇒ u = r·I ; r = 0 ⇒ u = L·di/dt.",
       "formulas": [
         {
           "name": "Tension aux bornes d'une bobine",
           "formula": "u_{AB} = r i + L \\frac{di}{dt}",
-          "note": "Avec uAB = r·i − e et e = −L·di/dt (§3.2)."
+          "note": "Avec uAB = r·i − e et e = −L·di/dt."
         }
       ],
       "workedExample": {
-        "title": "L'activité d'application 4 : i = 5 − 2,5t",
+        "title": "La tension pour i = 5 − 2,5t",
         "statement": "Une bobine de L = 0,5 H et r = 8 Ω est parcourue par un courant d'intensité i = 5 − 2,5t (en ampères). Détermine la tension à ses bornes, puis sa valeur à t = 1 s.",
         "methodSteps": [
           "La dérivée du courant est constante : di/dt = −2,5 A/s.",
           "u = r·i + L·(di/dt) donne u = 38,75 − 20t.",
           "À t = 1 s : u = 18,75 V."
         ],
-        "conclusion": "Ce sont les deux résultats de la solution de l'activité d'application 4."
+        "conclusion": "di/dt = −2,5 A/s, donc u = r·i + L·di/dt = 8(5 − 2,5t) + 0,5 × (−2,5) = 38,75 − 20t (en volts). À t = 1 s : u = 38,75 − 20 = 18,75 V."
       },
       "structuredSteps": [
         {
@@ -761,7 +761,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "$u = r i - L \\times i$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la loi d'Ohm du §3.2, obtenue à partir de uAB = r·i − e."
+            "explanation": "uAB = r·i − e avec e = −L·di/dt donne uAB = r·i + L·di/dt."
           }
         },
         {
@@ -770,7 +770,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "stepTitle": "Le cas de l'inductance pure (r = 0)",
           "stepTheme": "Le cas de l'inductance pure (r = 0)",
           "stepBadge": "Le cas de l'inductance pure (r = 0)",
-          "paragraphText": "Si la résistance interne est nulle ou négligeable, la bobine est une inductance pure.\nLa remarque du résumé donne alors uAB = −e, c'est-à-dire uAB = L·(di/dt).",
+          "paragraphText": "Si la résistance interne est nulle ou négligeable, la bobine est une inductance pure.\nOn a alors uAB = −e, c'est-à-dire uAB = L·(di/dt).",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p04_q2",
             "type": "mcq",
@@ -782,7 +782,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "u = L·i"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la première remarque du §3.2 ; elle est utilisée dans les exercices 5 et 6 (uAC = L·di/dt)."
+            "explanation": "Avec r = 0, il ne reste que le terme d'auto-induction : u = L·di/dt = −e."
           }
         },
         {
@@ -803,7 +803,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "Un court-circuit dans tous les cas"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la deuxième remarque du §3.2 ; si de plus r = 0, elle devient un court-circuit en régime permanent."
+            "explanation": "En régime permanent, di/dt = 0 : il reste u = r·I, la bobine se comporte comme une résistance pure. Si de plus r = 0, elle devient un court-circuit."
           }
         },
         {
@@ -824,20 +824,20 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "18,75 V"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "u = 38,75 − 20 × 1 = 18,75 V dans la solution de l'activité 4."
+            "explanation": "u = 8(5 − 2,5t) + 0,5 × (−2,5) = 38,75 − 20t ; à t = 1 s, u = 18,75 V."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 3 : u = 2,835 V",
-          "stepTheme": "L'exercice 3 : u = 2,835 V",
-          "stepBadge": "L'exercice 3 : u = 2,835 V",
-          "paragraphText": "Dans l'exercice 3, la bobine (R = 4 Ω, L = 0,5 H) est parcourue par i = 0,63·t.\nLa correction calcule la tension à t = 1 s : u = r·i + L·(di/dt) = 2,835 V, les deux termes contribuant.",
+          "stepTitle": "La tension pour i = 0,63t",
+          "stepTheme": "La tension pour i = 0,63t",
+          "stepBadge": "La tension pour i = 0,63t",
+          "paragraphText": "Exemple : une bobine (r = 4 Ω, L = 0,5 H) est parcourue par i = 0,63·t.\nÀ t = 1 s : u = r·i + L·(di/dt) = 4 × 0,63 + 0,5 × 0,63 = 2,835 V, les deux termes contribuant.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p04_q5",
             "type": "mcq",
-            "prompt": "La tension aux bornes de la bobine de l'exercice 3 à t = 1 s (i = 0,63t) vaut :",
+            "prompt": "Une bobine de résistance r = 4 Ω et d'inductance L = 0,5 H est parcourue par un courant i = 0,63t (en ampères). La tension à ses bornes à t = 1 s vaut :",
             "options": [
               "2,835 V",
               "0,63 V",
@@ -866,7 +866,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "Aucun des deux termes"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la structure même de la loi d'Ohm du §3.2."
+            "explanation": "Pour une bobine réelle, u = r·i + L·di/dt : un terme ohmique et un terme d'auto-induction."
           }
         }
       ],
@@ -882,7 +882,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "$u = r i - L \\times i$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la loi d'Ohm du §3.2, obtenue à partir de uAB = r·i − e."
+          "explanation": "uAB = r·i − e avec e = −L·di/dt donne uAB = r·i + L·di/dt."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p04_q2",
@@ -895,7 +895,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "u = L·i"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la première remarque du §3.2 ; elle est utilisée dans les exercices 5 et 6 (uAC = L·di/dt)."
+          "explanation": "Avec r = 0, il ne reste que le terme d'auto-induction : u = L·di/dt = −e."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p04_q3",
@@ -908,7 +908,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "Un court-circuit dans tous les cas"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la deuxième remarque du §3.2 ; si de plus r = 0, elle devient un court-circuit en régime permanent."
+          "explanation": "En régime permanent, di/dt = 0 : il reste u = r·I, la bobine se comporte comme une résistance pure. Si de plus r = 0, elle devient un court-circuit."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p04_q4",
@@ -921,12 +921,12 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "18,75 V"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "u = 38,75 − 20 × 1 = 18,75 V dans la solution de l'activité 4."
+          "explanation": "u = 8(5 − 2,5t) + 0,5 × (−2,5) = 38,75 − 20t ; à t = 1 s, u = 18,75 V."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p04_q5",
           "type": "mcq",
-          "prompt": "La tension aux bornes de la bobine de l'exercice 3 à t = 1 s (i = 0,63t) vaut :",
+          "prompt": "Une bobine de résistance r = 4 Ω et d'inductance L = 0,5 H est parcourue par un courant i = 0,63t (en ampères). La tension à ses bornes à t = 1 s vaut :",
           "options": [
             "2,835 V",
             "0,63 V",
@@ -947,7 +947,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "Aucun des deux termes"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la structure même de la loi d'Ohm du §3.2."
+          "explanation": "Pour une bobine réelle, u = r·i + L·di/dt : un terme ohmique et un terme d'auto-induction."
         }
       ]
     },
@@ -956,7 +956,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
       "order": 5,
       "title": "L'énergie emmagasinée dans une bobine",
       "summary": "E = ½·L·i² : la puissance reçue se partage entre l'effet Joule (r·i²) et l'énergie magnétique stockée, restituée à la rupture.",
-      "conceptExplanation": "La puissance électrique reçue par une bobine est P = uAB·i = r·i² + L·i·(di/dt), que le résumé réécrit r·i² + d(½·L·i²)/dt.\nLe premier terme est la puissance dissipée par effet Joule ; le second est la puissance emmagasinée par la bobine.\nL'énergie magnétique emmagasinée par une bobine parcourue par un courant i est donc E = ½·L·i².\nDans l'activité d'application 6 (L = 1,5 H, I = 2 A), elle vaut E = 3 J, et elle est multipliée par 4 lorsque l'intensité double ; dans l'exercice 3, elle vaut 9,92 × 10⁻² J à t = 1 s.",
+      "conceptExplanation": "La puissance électrique reçue par une bobine est P = uAB·i = r·i² + L·i·(di/dt), qu'on peut réécrire r·i² + d(½·L·i²)/dt.\nLe premier terme est la puissance dissipée par effet Joule ; le second est la puissance emmagasinée par la bobine.\nL'énergie magnétique emmagasinée par une bobine parcourue par un courant i est donc E = ½·L·i².\nExemples : pour L = 1,5 H et I = 2 A, elle vaut E = 3 J, et elle est multipliée par 4 lorsque l'intensité double ; pour L = 0,5 H et i = 0,63 A, elle vaut 9,92 × 10⁻² J.",
       "keyRule": "E = ½·L·i² : proportionnelle au carré du courant — doubler i quadruple l'énergie stockée.",
       "formulas": [
         {
@@ -967,18 +967,18 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         {
           "name": "Puissance reçue par une bobine",
           "formula": "P = r i^2 + \\frac{d}{dt}\\left(\\frac{1}{2} L i^2\\right)",
-          "note": "Effet Joule + variation de l'énergie stockée (§4.1)."
+          "note": "Effet Joule + variation de l'énergie stockée."
         }
       ],
       "workedExample": {
-        "title": "L'activité d'application 6 : doubler le courant",
+        "title": "Doubler le courant dans une bobine",
         "statement": "Calcule l'énergie emmagasinée dans une bobine de L = 1,5 H parcourue par I = 2 A, et dis ce qu'elle devient si l'intensité double.",
         "methodSteps": [
           "E = ½·L·I² donne 3 J.",
           "Si I passe à 4 A, le terme I² est multiplié par 4.",
           "L'énergie emmagasinée est donc multipliée par 4 : elle passe à 12 J."
         ],
-        "conclusion": "Ce sont les réponses de la solution de l'activité d'application 6."
+        "conclusion": "E = ½·L·I² = ½ × 1,5 × 2² = 3 J. L'énergie varie comme I² : si l'intensité double, l'énergie est multipliée par 4, soit 12 J."
       },
       "structuredSteps": [
         {
@@ -999,7 +999,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "$E = L i^2$ sans le facteur un demi"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le résultat du §4.2 du résumé."
+            "explanation": "L'énergie emmagasinée dans une bobine vaut E = ½·L·i², en joules."
           }
         },
         {
@@ -1020,7 +1020,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "La puissance du générateur"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'identification du §4.1 du résumé."
+            "explanation": "Le terme r·i² est la puissance dissipée par effet Joule dans la résistance interne ; l'autre terme fait varier l'énergie stockée."
           }
         },
         {
@@ -1029,7 +1029,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "stepTitle": "Doubler le courant quadruple l'énergie",
           "stepTheme": "Doubler le courant quadruple l'énergie",
           "stepBadge": "Doubler le courant quadruple l'énergie",
-          "paragraphText": "L'énergie varie comme le carré de l'intensité : la solution de l'activité 6 le souligne.\nSi le courant est multiplié par 2, l'énergie stockée est multipliée par 4 ; par 3, elle est multipliée par 9.",
+          "paragraphText": "L'énergie varie comme le carré de l'intensité.\nSi le courant est multiplié par 2, l'énergie stockée est multipliée par 4 ; par 3, elle est multipliée par 9.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p05_q3",
             "type": "mcq",
@@ -1041,7 +1041,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "Elle ne change pas"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "E varie en i² : c'est la seconde réponse de l'activité d'application 6."
+            "explanation": "E = ½·L·i² : si i devient 2i, E devient ½·L·(2i)² = 4 × ½·L·i²."
           }
         },
         {
@@ -1050,11 +1050,11 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "stepTitle": "L'activité 6 : E = 3 J",
           "stepTheme": "L'activité 6 : E = 3 J",
           "stepBadge": "L'activité 6 : E = 3 J",
-          "paragraphText": "Pour une inductance de 1,5 H et un courant de 2 A, l'énergie stockée est déjà de quelques joules.\nLa solution calcule E = 3 J : c'est l'énergie que la bobine restituera si le courant s'annule.",
+          "paragraphText": "Pour une inductance de 1,5 H et un courant de 2 A, l'énergie stockée est déjà de quelques joules.\nOn calcule E = ½ × 1,5 × 2² = 3 J : c'est l'énergie que la bobine restituera si le courant s'annule.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p05_q4",
             "type": "mcq",
-            "prompt": "L'énergie emmagasinée dans la bobine de l'activité 6 (L = 1,5 H ; I = 2 A) vaut :",
+            "prompt": "L'énergie emmagasinée dans une bobine d'inductance L = 1,5 H parcourue par un courant I = 2 A vaut :",
             "options": [
               "1,5 J",
               "6 J",
@@ -1062,20 +1062,20 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "3 J"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "E = ½ × 1,5 × 2² = 3 J dans la solution de l'activité."
+            "explanation": "E = ½ × 1,5 × 2² = 3 J."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 3 : E à t = 1 s",
-          "stepTheme": "L'exercice 3 : E à t = 1 s",
-          "stepBadge": "L'exercice 3 : E à t = 1 s",
-          "paragraphText": "Dans l'exercice 3, le courant croît selon i = 0,63·t : à t = 1 s, il vaut 0,63 A.\nLa correction calcule alors l'énergie emmagasinée dans la bobine de 0,5 H : E = 9,92 × 10⁻² J.",
+          "stepTitle": "L'énergie stockée à t = 1 s",
+          "stepTheme": "L'énergie stockée à t = 1 s",
+          "stepBadge": "L'énergie stockée à t = 1 s",
+          "paragraphText": "Exemple : dans une bobine de 0,5 H, le courant croît selon i = 0,63·t : à t = 1 s, il vaut 0,63 A.\nL'énergie emmagasinée vaut alors E = ½ × 0,5 × 0,63² ≈ 9,92 × 10⁻² J.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p05_q5",
             "type": "mcq",
-            "prompt": "L'énergie emmagasinée dans la bobine de l'exercice 3 à t = 1 s vaut environ :",
+            "prompt": "Une bobine d'inductance L = 0,5 H est parcourue par un courant i = 0,63t (en ampères). L'énergie emmagasinée à t = 1 s vaut environ :",
             "options": [
               "9,92 × 10⁻² J",
               "2,835 J",
@@ -1120,7 +1120,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "$E = L i^2$ sans le facteur un demi"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le résultat du §4.2 du résumé."
+          "explanation": "L'énergie emmagasinée dans une bobine vaut E = ½·L·i², en joules."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p05_q2",
@@ -1133,7 +1133,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "La puissance du générateur"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'identification du §4.1 du résumé."
+          "explanation": "Le terme r·i² est la puissance dissipée par effet Joule dans la résistance interne ; l'autre terme fait varier l'énergie stockée."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p05_q3",
@@ -1146,12 +1146,12 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "Elle ne change pas"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "E varie en i² : c'est la seconde réponse de l'activité d'application 6."
+          "explanation": "E = ½·L·i² : si i devient 2i, E devient ½·L·(2i)² = 4 × ½·L·i²."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p05_q4",
           "type": "mcq",
-          "prompt": "L'énergie emmagasinée dans la bobine de l'activité 6 (L = 1,5 H ; I = 2 A) vaut :",
+          "prompt": "L'énergie emmagasinée dans une bobine d'inductance L = 1,5 H parcourue par un courant I = 2 A vaut :",
           "options": [
             "1,5 J",
             "6 J",
@@ -1159,12 +1159,12 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "3 J"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "E = ½ × 1,5 × 2² = 3 J dans la solution de l'activité."
+          "explanation": "E = ½ × 1,5 × 2² = 3 J."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p05_q5",
           "type": "mcq",
-          "prompt": "L'énergie emmagasinée dans la bobine de l'exercice 3 à t = 1 s vaut environ :",
+          "prompt": "Une bobine d'inductance L = 0,5 H est parcourue par un courant i = 0,63t (en ampères). L'énergie emmagasinée à t = 1 s vaut environ :",
           "options": [
             "9,92 × 10⁻² J",
             "2,835 J",
@@ -1194,29 +1194,29 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
       "order": 6,
       "title": "Déterminations pratiques et étincelle de rupture",
       "summary": "On détermine L par le flux propre ou par la tension u = L·di/dt ; la documentation explique l'étincelle de rupture et ses remèdes.",
-      "conceptExplanation": "Plusieurs voies mènent à l'inductance : par le flux propre (L = Φp/i, comme dans la situation d'évaluation où Φp = L·i = 10⁻³ Wb pour L = 5 mH et i = 0,2 A), ou par la géométrie du solénoïde.\nDans l'exercice 5, le solénoïde (N = 400 spires, ℓ = 41,2 cm) parcouru par 5 A crée un champ B = 6,1 × 10⁻³ T ; de résistance négligeable, sa tension est u = L·di/dt : avec L = 10⁻³ H, elle vaut 0,05 V quand le courant croît à 50 A/s et −0,2 V quand il décroît à −200 A/s.\nLa documentation décrit l'étincelle de rupture : en débranchant brusquement un appareil à bobines, de fortes étincelles apparaissent à la prise — utilisées dans les allumeurs, mais parasites pour la radio.\nOn y remédie en plaçant en parallèle aux bornes de la bobine une résistance et une diode, ou un condensateur aux bornes de l'interrupteur.",
+      "conceptExplanation": "Plusieurs voies mènent à l'inductance : par le flux propre (L = Φp/i ; par exemple Φp = L·i = 10⁻³ Wb pour L = 5 mH et i = 0,2 A), ou par la géométrie du solénoïde.\nExemple : un solénoïde de N = 400 spires et de longueur ℓ = 41,2 cm, parcouru par 5 A, crée un champ B = 6,1 × 10⁻³ T ; de résistance négligeable, sa tension est u = L·di/dt : avec L = 10⁻³ H, elle vaut 0,05 V quand le courant croît à 50 A/s et −0,2 V quand il décroît à −200 A/s.\nL'étincelle de rupture : en débranchant brusquement un appareil à bobines, de fortes étincelles apparaissent à la prise — utilisées dans les allumeurs, mais parasites pour la radio.\nOn y remédie en plaçant en parallèle aux bornes de la bobine une résistance et une diode, ou un condensateur aux bornes de l'interrupteur.",
       "keyRule": "L se mesure par Φp/i ou par u/(di/dt) ; à la rupture, la bobine restitue son énergie — parfois en étincelle.",
       "formulas": [
         {
           "name": "Flux propre à partir de L",
           "formula": "\\phi_p = L \\times i",
-          "note": "Le calcul de la situation d'évaluation : 5 mH sous 0,2 A donnent 10⁻³ Wb."
+          "note": "Exemple : 5 mH sous 0,2 A donnent 10⁻³ Wb."
         },
         {
           "name": "Tension d'une inductance pure",
           "formula": "u = L \\frac{di}{dt}",
-          "note": "Utilisée dans l'exercice 5 pour tracer u(t) à partir de i(t)."
+          "note": "Permet de tracer u(t) à partir de la courbe i(t) d'une bobine de résistance négligeable."
         }
       ],
       "workedExample": {
-        "title": "La situation d'évaluation : le flux propre de la bobine de TP",
+        "title": "Le flux propre d'une bobine de TP",
         "statement": "Une bobine sans noyau a une inductance L = 5 mH et une résistance r = 2 Ω. Calcule son flux propre quand elle est parcourue par un courant de 0,2 A.",
         "methodSteps": [
           "Par définition de l'inductance, Φp = L·i.",
           "Avec L = 5 × 10⁻³ H et i = 0,2 A, on obtient Φp = 1 × 10⁻³ Wb.",
           "Ce flux ne varie — et n'induit de f.é.m. — que sur les intervalles où le courant visualisé varie."
         ],
-        "conclusion": "C'est le calcul demandé à la question 2 de la situation d'évaluation."
+        "conclusion": "Φp = L·i = 5 × 10⁻³ × 0,2 = 10⁻³ Wb (la résistance r n'intervient pas dans le flux)."
       },
       "structuredSteps": [
         {
@@ -1225,7 +1225,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "stepTitle": "Le flux propre de la situation : 10⁻³ Wb",
           "stepTheme": "Le flux propre de la situation : 10⁻³ Wb",
           "stepBadge": "Le flux propre de la situation : 10⁻³ Wb",
-          "paragraphText": "La bobine de la situation d'évaluation a une inductance de 5 mH.\nParcourue par 0,2 A, son flux propre vaut Φp = L·i = 10⁻³ Wb.",
+          "paragraphText": "Exemple : une bobine sans noyau a une inductance de 5 mH.\nParcourue par 0,2 A, son flux propre vaut Φp = L·i = 10⁻³ Wb.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p06_q1",
             "type": "mcq",
@@ -1243,35 +1243,35 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         {
           "stepNumber": 2,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 5 : le champ du solénoïde de 400 spires",
-          "stepTheme": "L'exercice 5 : le champ du solénoïde de 400 spires",
-          "stepBadge": "L'exercice 5 : le champ du solénoïde de 400 spires",
-          "paragraphText": "Le solénoïde de l'exercice 5 compte 400 spires sur 41,2 cm, parcourues par un courant continu de 5 A.\nLa correction calcule le champ intérieur : B = 6,1 × 10⁻³ T, avant d'en déduire flux propre et inductance.",
+          "stepTitle": "Le champ d'un solénoïde de 400 spires",
+          "stepTheme": "Le champ d'un solénoïde de 400 spires",
+          "stepBadge": "Le champ d'un solénoïde de 400 spires",
+          "paragraphText": "Exemple : un solénoïde compte 400 spires sur 41,2 cm, parcourues par un courant continu de 5 A.\nSon champ intérieur vaut B = μ₀·(N/ℓ)·I ≈ 6,1 × 10⁻³ T ; on peut en déduire ensuite son flux propre et son inductance.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p06_q2",
             "type": "mcq",
-            "prompt": "Le champ créé par le solénoïde de l'exercice 5 (400 spires ; 41,2 cm ; 5 A) vaut environ :",
+            "prompt": "Un solénoïde de 400 spires, long de 41,2 cm, est parcouru par un courant continu de 5 A. Le champ qu'il crée à l'intérieur vaut environ :",
             "options": [
               "3,14 × 10⁻⁵ T",
               "6,1 × 10⁻³ T",
-              "3 mT exactement comme l'exercice 6",
+              "3 × 10⁻³ T",
               "1,97 T"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "B = μ₀·(N/ℓ)·I donne 6,1 × 10⁻³ T dans la correction de l'exercice 5."
+            "explanation": "B = μ₀·(N/ℓ)·I = 4π × 10⁻⁷ × (400 / 0,412) × 5 ≈ 6,1 × 10⁻³ T."
           }
         },
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "La tension en créneaux de l'exercice 5",
-          "stepTheme": "La tension en créneaux de l'exercice 5",
-          "stepBadge": "La tension en créneaux de l'exercice 5",
+          "stepTitle": "La tension aux bornes d'une inductance pure",
+          "stepTheme": "La tension aux bornes d'une inductance pure",
+          "stepBadge": "La tension aux bornes d'une inductance pure",
           "paragraphText": "La résistance du solénoïde étant négligeable, uAC = L·di/dt : la tension suit la pente du courant.\nAvec L = 10⁻³ H : montée à 50 A/s ⇒ u = 0,05 V ; descente à −200 A/s ⇒ u = −0,2 V.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p06_q3",
             "type": "mcq",
-            "prompt": "Pendant la décroissance rapide du courant (−200 A/s) dans l'exercice 5 (L = 10⁻³ H, r négligeable), la tension vaut :",
+            "prompt": "Une bobine d'inductance L = 10⁻³ H, de résistance négligeable, est parcourue par un courant qui décroît rapidement à −200 A/s. La tension à ses bornes vaut :",
             "options": [
               "+0,05 V",
               "0 V",
@@ -1300,7 +1300,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "À la forte f.é.m. d'auto-induction des bobines lors de l'annulation brusque du courant"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est l'explication de la documentation qui clôt le résumé."
+            "explanation": "En débranchant brusquement l'appareil, le courant s'annule très vite : di/dt est énorme, donc la f.é.m. d'auto-induction des bobines aussi, ce qui crée l'étincelle."
           }
         },
         {
@@ -1342,7 +1342,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "Font fondre les fusibles"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la dernière précision de la documentation du résumé."
+            "explanation": "Une étincelle émet des ondes électromagnétiques, qui sont captées par l'antenne des récepteurs radio et créent des parasites."
           }
         }
       ],
@@ -1363,20 +1363,20 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l10_auto_induction_p06_q2",
           "type": "mcq",
-          "prompt": "Le champ créé par le solénoïde de l'exercice 5 (400 spires ; 41,2 cm ; 5 A) vaut environ :",
+          "prompt": "Un solénoïde de 400 spires, long de 41,2 cm, est parcouru par un courant continu de 5 A. Le champ qu'il crée à l'intérieur vaut environ :",
           "options": [
             "3,14 × 10⁻⁵ T",
             "6,1 × 10⁻³ T",
-            "3 mT exactement comme l'exercice 6",
+            "3 × 10⁻³ T",
             "1,97 T"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "B = μ₀·(N/ℓ)·I donne 6,1 × 10⁻³ T dans la correction de l'exercice 5."
+          "explanation": "B = μ₀·(N/ℓ)·I = 4π × 10⁻⁷ × (400 / 0,412) × 5 ≈ 6,1 × 10⁻³ T."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p06_q3",
           "type": "mcq",
-          "prompt": "Pendant la décroissance rapide du courant (−200 A/s) dans l'exercice 5 (L = 10⁻³ H, r négligeable), la tension vaut :",
+          "prompt": "Une bobine d'inductance L = 10⁻³ H, de résistance négligeable, est parcourue par un courant qui décroît rapidement à −200 A/s. La tension à ses bornes vaut :",
           "options": [
             "+0,05 V",
             "0 V",
@@ -1397,7 +1397,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "À la forte f.é.m. d'auto-induction des bobines lors de l'annulation brusque du courant"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est l'explication de la documentation qui clôt le résumé."
+          "explanation": "En débranchant brusquement l'appareil, le courant s'annule très vite : di/dt est énorme, donc la f.é.m. d'auto-induction des bobines aussi, ce qui crée l'étincelle."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p06_q5",
@@ -1423,7 +1423,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "Font fondre les fusibles"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la dernière précision de la documentation du résumé."
+          "explanation": "Une étincelle émet des ondes électromagnétiques, qui sont captées par l'antenne des récepteurs radio et créent des parasites."
         }
       ]
     }

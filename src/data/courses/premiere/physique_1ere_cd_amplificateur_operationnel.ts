@@ -24,14 +24,14 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
       "keyRule": "Retiens les bornes utiles : 2 = E-, 3 = E+, 6 = sortie, 4 et 7 = alimentations.",
       "formulas": [],
       "workedExample": {
-        "title": "Le texte complété de l'exercice 2",
+        "title": "Compléter un texte sur l'amplificateur opérationnel",
         "statement": "Complète : « L'amplificateur opérationnel fait partie de la famille des ……… ; il se présente sous la forme d'un ……… possédant ……… de branchement. Si la tension différentielle est nulle, il fonctionne en ……… ; sinon, il fonctionne en ……… ».",
         "methodSteps": [
           "Famille de l'AO : les circuits intégrés ; présentation : un boîtier à huit bornes de branchement.",
           "Les courants entrant par ses deux bornes d'entrées sont extrêmement faibles.",
           "Tension différentielle nulle : régime linéaire ; tension différentielle non nulle : régime saturé."
         ],
-        "conclusion": "C'est le texte complété et corrigé de l'exercice 2."
+        "conclusion": "« L'amplificateur opérationnel fait partie de la famille des circuits intégrés linéaires ; il se présente sous la forme d'un boîtier possédant huit bornes de branchement. Si la tension différentielle est nulle, il fonctionne en régime linéaire ; sinon, il fonctionne en régime saturé »."
       },
       "structuredSteps": [
         {
@@ -52,7 +52,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "Des piles électrochimiques"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la première phrase du §1.1 et du texte de l'exercice 2."
+            "explanation": "L'amplificateur opérationnel est un composant de la famille des circuits intégrés linéaires."
           }
         },
         {
@@ -73,7 +73,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "Douze bornes"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le §1.1 : huit bornes, numérotées à partir de l'encoche du boîtier."
+            "explanation": "Le boîtier d'un AO possède huit bornes, numérotées à partir de l'encoche du boîtier."
           }
         },
         {
@@ -94,7 +94,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "Les deux bornes de réglage d'offset"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la liste du §1.1 : borne 2 = E-, borne 3 = E+."
+            "explanation": "Sur le boîtier d'un AO, la borne 2 est l'entrée inverseuse E- et la borne 3 l'entrée non inverseuse E+."
           }
         },
         {
@@ -115,7 +115,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "6"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est le §1.1 : sortie en borne 6 ; les bornes 4 et 7 servent à l'alimentation."
+            "explanation": "La sortie S est la borne 6 ; les bornes 4 et 7 servent à l'alimentation."
           }
         },
         {
@@ -124,7 +124,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "stepTitle": "Offset (bornes 1 et 5) et borne 8 non connectée",
           "stepTheme": "Offset (bornes 1 et 5) et borne 8 non connectée",
           "stepBadge": "Offset (bornes 1 et 5) et borne 8 non connectée",
-          "paragraphText": "Les bornes 1 et 5 sont les bornes de réglage d'offset.\nLa borne 8, elle, n'est pas connectée : le document la note NC, pour Non Connectée ; elle ne joue aucun rôle dans les montages de la leçon.",
+          "paragraphText": "Les bornes 1 et 5 sont les bornes de réglage d'offset.\nLa borne 8, elle, n'est pas connectée : on la note NC, pour Non Connectée ; elle ne joue aucun rôle dans les montages étudiés.",
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p01_q5",
             "type": "mcq",
@@ -136,7 +136,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "L'alimentation positive"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le dernier point de la liste du §1.1 ; les bornes 1 et 5 servent au réglage d'offset."
+            "explanation": "La borne 8 est notée NC (Non Connectée) ; les bornes 1 et 5 servent au réglage d'offset."
           }
         },
         {
@@ -157,7 +157,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "Aux bornes de réglage d'offset"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les entrées du signal sont E- et E+ (§1.1) ; l'alimentation ne fait que fournir l'énergie au composant."
+            "explanation": "Le signal entre par E- (borne 2) ou E+ (borne 3) ; l'alimentation (bornes 4 et 7) ne fait que fournir l'énergie au composant."
           }
         }
       ],
@@ -173,7 +173,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "Des piles électrochimiques"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la première phrase du §1.1 et du texte de l'exercice 2."
+          "explanation": "L'amplificateur opérationnel est un composant de la famille des circuits intégrés linéaires."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p01_q2",
@@ -186,7 +186,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "Douze bornes"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le §1.1 : huit bornes, numérotées à partir de l'encoche du boîtier."
+          "explanation": "Le boîtier d'un AO possède huit bornes, numérotées à partir de l'encoche du boîtier."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p01_q3",
@@ -199,7 +199,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "Les deux bornes de réglage d'offset"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la liste du §1.1 : borne 2 = E-, borne 3 = E+."
+          "explanation": "Sur le boîtier d'un AO, la borne 2 est l'entrée inverseuse E- et la borne 3 l'entrée non inverseuse E+."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p01_q4",
@@ -212,7 +212,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "6"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est le §1.1 : sortie en borne 6 ; les bornes 4 et 7 servent à l'alimentation."
+          "explanation": "La sortie S est la borne 6 ; les bornes 4 et 7 servent à l'alimentation."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p01_q5",
@@ -225,7 +225,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "L'alimentation positive"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le dernier point de la liste du §1.1 ; les bornes 1 et 5 servent au réglage d'offset."
+          "explanation": "La borne 8 est notée NC (Non Connectée) ; les bornes 1 et 5 servent au réglage d'offset."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p01_q6",
@@ -238,7 +238,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "Aux bornes de réglage d'offset"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les entrées du signal sont E- et E+ (§1.1) ; l'alimentation ne fait que fournir l'énergie au composant."
+          "explanation": "Le signal entre par E- (borne 2) ou E+ (borne 3) ; l'alimentation (bornes 4 et 7) ne fait que fournir l'énergie au composant."
         }
       ]
     },
@@ -262,14 +262,14 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
         }
       ],
       "workedExample": {
-        "title": "Vrai ou faux sur la caractéristique (exercice 1)",
+        "title": "Vrai ou faux sur la caractéristique",
         "statement": "Juge les propositions : (a) en régime linéaire, la tension différentielle est différente de zéro pour un AO réel ; (b) en régime de saturation, $U_s = \\pm V_{sat}$ ; (c) en régime linéaire, $U_s > V_{sat}$.",
         "methodSteps": [
           "(a) Pour l'exercice 1, la proposition « en fonctionnement linéaire la tension différentielle est différente de zéro » est jugée fausse dans le cadre de l'AO idéal étudié ensuite : en linéaire idéal, $U_d = 0$.",
           "(b) Vrai : c'est la définition du régime saturé, proposition 5 de l'exercice 1.",
           "(c) Faux : en régime linéaire, la tension de sortie reste toujours inférieure à la tension de saturation."
         ],
-        "conclusion": "Ce sont les réponses 3, 5 et 7 du corrigé de l'exercice 1."
+        "conclusion": "(a) Vrai : pour un AO réel en linéaire, Ud est très petite mais non nulle (elle n'est nulle que pour l'AO idéal). (b) Vrai : en saturation, Us = ±Vsat. (c) Faux : en régime linéaire, |Us| < Vsat."
       },
       "structuredSteps": [
         {
@@ -290,7 +290,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "$U_d = V_{cc} - V_{sat}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §2 : $U_d$ compare les deux entrées E+ et E-."
+            "explanation": "Par définition, Ud = V+ − V- : on compare le potentiel de l'entrée E+ à celui de l'entrée E-."
           }
         },
         {
@@ -311,7 +311,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "$U_s = V_{cc}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le §2.1 : proportionnalité de coefficient G dans la partie centrale de la caractéristique."
+            "explanation": "Dans la partie centrale de la caractéristique, Us est proportionnelle à Ud, de coefficient G : Us = G × Ud."
           }
         },
         {
@@ -320,7 +320,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "stepTitle": "Le gain différentiel : très grand, infini pour l'idéal",
           "stepTheme": "Le gain différentiel : très grand, infini pour l'idéal",
           "stepBadge": "Le gain différentiel : très grand, infini pour l'idéal",
-          "paragraphText": "Le gain différentiel $G$ d'un AO réel est très grand.\nPour l'AO idéal (parfait), le document précise que le gain est infini : la moindre tension différentielle non nulle fait basculer la sortie en saturation.",
+          "paragraphText": "Le gain différentiel $G$ d'un AO réel est très grand.\nPour l'AO idéal (parfait), le gain est infini : la moindre tension différentielle non nulle fait basculer la sortie en saturation.",
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p02_q3",
             "type": "mcq",
@@ -332,7 +332,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "Toujours négatif"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le §2.2 : gain infini pour l'AO parfait, très grand pour l'AO réel."
+            "explanation": "Le gain d'un AO réel est très grand ; pour l'AO idéal (parfait), on le considère infini."
           }
         },
         {
@@ -353,7 +353,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "$+V_{sat}$ ou $-V_{sat}$, avec $\\lvert V_{sat} \\rvert < \\lvert V_{cc} \\rvert$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est le §2.1 : deux plateaux de saturation, toujours en dessous des tensions d'alimentation."
+            "explanation": "En saturation, la sortie reste bloquée sur l'un des deux plateaux ±Vsat, toujours un peu en dessous des tensions d'alimentation."
           }
         },
         {
@@ -362,7 +362,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "stepTitle": "En linéaire, Us reste inférieure à Vsat",
           "stepTheme": "En linéaire, Us reste inférieure à Vsat",
           "stepBadge": "En linéaire, Us reste inférieure à Vsat",
-          "paragraphText": "Piège de l'exercice 1 (proposition 7, fausse) : même en régime linéaire, la tension de sortie ne dépasse jamais la saturation.\nLe document l'écrit comme une propriété de l'AO idéal en linéaire : $\\lvert U_s \\rvert < V_{sat}$.",
+          "paragraphText": "Piège : même en régime linéaire, la tension de sortie ne dépasse jamais la saturation.\nC'est une propriété de l'AO idéal en linéaire : $\\lvert U_s \\rvert < V_{sat}$.",
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p02_q5",
             "type": "mcq",
@@ -374,20 +374,20 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "Impossible à décider"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la proposition 7 de l'exercice 1, corrigée « faux » : la saturation borne toujours la sortie."
+            "explanation": "La saturation borne toujours la sortie : en linéaire, |Us| < Vsat, donc l'affirmation est fausse."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Deux régimes, deux usages (exercice 3)",
-          "stepTheme": "Deux régimes, deux usages (exercice 3)",
-          "stepBadge": "Deux régimes, deux usages (exercice 3)",
-          "paragraphText": "L'exercice 3 résume la leçon en une phrase : un amplificateur opérationnel peut fonctionner comme un amplificateur de tension en régime linéaire et comme un comparateur de tension en régime saturé.\nChaque régime a donc son application propre, détaillée dans les montages des points suivants.",
+          "stepTitle": "Deux régimes, deux usages",
+          "stepTheme": "Deux régimes, deux usages",
+          "stepBadge": "Deux régimes, deux usages",
+          "paragraphText": "Un amplificateur opérationnel peut fonctionner comme un amplificateur de tension en régime linéaire et comme un comparateur de tension en régime saturé.\nChaque régime a donc son application propre, détaillée dans les montages des points suivants.",
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p02_q6",
             "type": "mcq",
-            "prompt": "D'après l'exercice 3, un AO fonctionne comme amplificateur de tension en régime :",
+            "prompt": "Un AO peut fonctionner comme amplificateur de tension ou comme comparateur de tension selon son régime. Il fonctionne comme amplificateur de tension en régime :",
             "options": [
               "Saturé uniquement",
               "Linéaire ; le régime saturé sert au comparateur de tension",
@@ -395,7 +395,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "D'alimentation"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la phrase reconstituée de l'exercice 3 : amplifier en linéaire, comparer en saturé."
+            "explanation": "En régime linéaire, Us est proportionnelle à l'entrée : l'AO amplifie ; en régime saturé, la sortie ne prend que deux valeurs : l'AO compare."
           }
         }
       ],
@@ -411,7 +411,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "$U_d = V_{cc} - V_{sat}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §2 : $U_d$ compare les deux entrées E+ et E-."
+          "explanation": "Par définition, Ud = V+ − V- : on compare le potentiel de l'entrée E+ à celui de l'entrée E-."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p02_q2",
@@ -424,7 +424,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "$U_s = V_{cc}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le §2.1 : proportionnalité de coefficient G dans la partie centrale de la caractéristique."
+          "explanation": "Dans la partie centrale de la caractéristique, Us est proportionnelle à Ud, de coefficient G : Us = G × Ud."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p02_q3",
@@ -437,7 +437,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "Toujours négatif"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le §2.2 : gain infini pour l'AO parfait, très grand pour l'AO réel."
+          "explanation": "Le gain d'un AO réel est très grand ; pour l'AO idéal (parfait), on le considère infini."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p02_q4",
@@ -450,7 +450,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "$+V_{sat}$ ou $-V_{sat}$, avec $\\lvert V_{sat} \\rvert < \\lvert V_{cc} \\rvert$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est le §2.1 : deux plateaux de saturation, toujours en dessous des tensions d'alimentation."
+          "explanation": "En saturation, la sortie reste bloquée sur l'un des deux plateaux ±Vsat, toujours un peu en dessous des tensions d'alimentation."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p02_q5",
@@ -463,12 +463,12 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "Impossible à décider"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la proposition 7 de l'exercice 1, corrigée « faux » : la saturation borne toujours la sortie."
+          "explanation": "La saturation borne toujours la sortie : en linéaire, |Us| < Vsat, donc l'affirmation est fausse."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p02_q6",
           "type": "mcq",
-          "prompt": "D'après l'exercice 3, un AO fonctionne comme amplificateur de tension en régime :",
+          "prompt": "Un AO peut fonctionner comme amplificateur de tension ou comme comparateur de tension selon son régime. Il fonctionne comme amplificateur de tension en régime :",
           "options": [
             "Saturé uniquement",
             "Linéaire ; le régime saturé sert au comparateur de tension",
@@ -476,7 +476,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "D'alimentation"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la phrase reconstituée de l'exercice 3 : amplifier en linéaire, comparer en saturé."
+          "explanation": "En régime linéaire, Us est proportionnelle à l'entrée : l'AO amplifie ; en régime saturé, la sortie ne prend que deux valeurs : l'AO compare."
         }
       ]
     },
@@ -485,7 +485,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
       "order": 3,
       "title": "L'AO idéal en régime linéaire : les propriétés fondamentales",
       "summary": "Résistance d'entrée infinie, courants d'entrée nuls, tension différentielle nulle et sortie inférieure à la saturation : les hypothèses de tous les calculs de montages.",
-      "conceptExplanation": "L'amplificateur opérationnel idéal présente une résistance d'entrée infinie.\nPar conséquent, les courants d'entrée sont négligeables : $i_- = i_+ = 0$.\nL'entrée inverseuse E- et l'entrée non inverseuse E+ sont au même potentiel : la tension différentielle est nulle, $U_d = U_+ - U_- = 0$.\nEnfin, la tension de sortie est toujours inférieure à la tension de saturation de l'AO : $\\lvert U_s \\rvert < V_{sat}$.\nCe sont ces trois propriétés, rappelées dans la situation d'évaluation et l'exercice 5, qui permettent d'établir les relations entrée-sortie de tous les montages en régime linéaire.",
+      "conceptExplanation": "L'amplificateur opérationnel idéal présente une résistance d'entrée infinie.\nPar conséquent, les courants d'entrée sont négligeables : $i_- = i_+ = 0$.\nL'entrée inverseuse E- et l'entrée non inverseuse E+ sont au même potentiel : la tension différentielle est nulle, $U_d = U_+ - U_- = 0$.\nEnfin, la tension de sortie est toujours inférieure à la tension de saturation de l'AO : $\\lvert U_s \\rvert < V_{sat}$.\nCe sont ces propriétés qui permettent d'établir les relations entrée-sortie de tous les montages en régime linéaire.",
       "keyRule": "AO idéal en linéaire : $i_+ = i_- = 0$, $U_d = 0$ (donc $U_+ = U_-$) et $\\lvert U_s \\rvert < V_{sat}$.",
       "formulas": [
         {
@@ -502,7 +502,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "Le potentiel de l'entrée inverseuse vaut donc $U_- = 2$ V.",
           "La résistance d'entrée étant infinie, les courants d'entrée sont nuls : $i_+ = i_- = 0$."
         ],
-        "conclusion": "C'est l'application directe des propriétés du §3, utilisées dans tous les montages du document."
+        "conclusion": "En régime linéaire, Ud = 0 donc U- = U+ = 2 V ; la résistance d'entrée étant infinie, les courants d'entrée sont nuls : i+ = i- = 0."
       },
       "structuredSteps": [
         {
@@ -511,7 +511,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "stepTitle": "Une résistance d'entrée infinie",
           "stepTheme": "Une résistance d'entrée infinie",
           "stepBadge": "Une résistance d'entrée infinie",
-          "paragraphText": "L'AO idéal présente une résistance d'entrée infinie entre ses deux entrées.\nC'est le point de départ du §3 : aucune charge n'est prélevée sur les circuits branchés aux entrées.",
+          "paragraphText": "L'AO idéal présente une résistance d'entrée infinie entre ses deux entrées.\nC'est le point de départ de l'étude : aucun courant n'est prélevé sur les circuits branchés aux entrées.",
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p03_q1",
             "type": "mcq",
@@ -523,7 +523,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "Égale à la résistance de sortie"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la première phrase du §3 ; l'exercice 1 la reprend sous la forme « résistance entre les bornes d'entrée infinie »."
+            "explanation": "Pour l'AO idéal, la résistance entre les bornes d'entrée est infinie."
           }
         },
         {
@@ -532,7 +532,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "stepTitle": "Les courants d'entrée sont nuls : i+ = i- = 0",
           "stepTheme": "Les courants d'entrée sont nuls : i+ = i- = 0",
           "stepBadge": "Les courants d'entrée sont nuls : i+ = i- = 0",
-          "paragraphText": "Conséquence de la résistance d'entrée infinie : les courants d'entrée sont négligeables.\nLe document l'écrit $i_- = i_+ = 0$ ; la proposition 1 de l'exercice 1 (« les intensités des courants d'entrée sont élevées ») est donc fausse, et la proposition 6 est vraie.",
+          "paragraphText": "Conséquence de la résistance d'entrée infinie : les courants d'entrée sont négligeables.\nOn écrit $i_- = i_+ = 0$ ; dire que « les intensités des courants d'entrée sont élevées » est donc faux.",
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p03_q2",
             "type": "mcq",
@@ -544,7 +544,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "Ils dépendent de la tension d'alimentation"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le §3 et la proposition 6 (vraie) de l'exercice 1 ; la proposition 1, inverse, est fausse."
+            "explanation": "La résistance d'entrée étant infinie, aucun courant n'entre dans l'AO : i+ = i- = 0."
           }
         },
         {
@@ -565,7 +565,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "$U_d = V_{cc}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le §3 : gain infini et sortie finie imposent $U_d = 0$ en régime linéaire."
+            "explanation": "Avec un gain infini et une sortie finie (|Us| < Vsat), il faut Ud = Us/G = 0 en régime linéaire."
           }
         },
         {
@@ -586,20 +586,20 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "Peut être non nulle, tout en restant inférieure à $V_{sat}$ en valeur absolue"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le §3 impose seulement $\\lvert U_s \\rvert < V_{sat}$ : le suiveur donne par exemple $U_s = U_e$ avec $U_d = 0$."
+            "explanation": "Ud = 0 concerne les entrées ; la sortie doit seulement vérifier |Us| < Vsat : le suiveur donne par exemple Us = Ue avec Ud = 0."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Les hypothèses de calcul de l'exercice 5",
-          "stepTheme": "Les hypothèses de calcul de l'exercice 5",
-          "stepBadge": "Les hypothèses de calcul de l'exercice 5",
-          "paragraphText": "Dans l'exercice 5 (montage sommateur), le corrigé commence par poser les conditions d'étude : $i_+ = i_- = 0$ et $U_d = 0$.\nCe sont exactement les propriétés du §3, appliquées avant d'écrire les lois des mailles et la loi des nœuds.",
+          "stepTitle": "Les hypothèses de calcul d'un montage",
+          "stepTheme": "Les hypothèses de calcul d'un montage",
+          "stepBadge": "Les hypothèses de calcul d'un montage",
+          "paragraphText": "Pour étudier un montage en régime linéaire (par exemple un sommateur), on commence par poser les conditions d'étude : $i_+ = i_- = 0$ et $U_d = 0$.\nCe sont exactement les propriétés de l'AO idéal, appliquées avant d'écrire les lois des mailles et la loi des nœuds.",
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p03_q5",
             "type": "mcq",
-            "prompt": "Au début du corrigé de l'exercice 5, les conditions d'étude posées sont :",
+            "prompt": "Pour étudier un montage à AO idéal fonctionnant en régime linéaire, les conditions d'étude que l'on pose d'abord sont :",
             "options": [
               "$i_+ = i_- = 0$ et $U_d = 0$",
               "$U_s = V_{sat}$ et $U_d \\neq 0$",
@@ -607,7 +607,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "$U_+ = 0$ et $U_- = 0$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la première ligne du corrigé de l'exercice 5 : les deux propriétés de l'AO idéal en régime linéaire."
+            "explanation": "On pose d'abord les deux propriétés de l'AO idéal en régime linéaire : courants d'entrée nuls et tension différentielle nulle."
           }
         },
         {
@@ -616,7 +616,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "stepTitle": "Le montage suiveur annoncé par les propriétés",
           "stepTheme": "Le montage suiveur annoncé par les propriétés",
           "stepBadge": "Le montage suiveur annoncé par les propriétés",
-          "paragraphText": "Le document illustre les propriétés par le montage suiveur : la tension d'entrée est appliquée directement à l'entrée non inverseuse et la sortie est reliée à l'entrée inverseuse.\nComme $U_- = U_+$, on obtient $U_s = U_e$ : la sortie suit l'entrée, d'où l'exemple du voltmètre électronique.",
+          "paragraphText": "Exemple d'application : le montage suiveur. La tension d'entrée est appliquée directement à l'entrée non inverseuse et la sortie est reliée à l'entrée inverseuse.\nComme $U_- = U_+$, on obtient $U_s = U_e$ : la sortie suit l'entrée, d'où l'exemple du voltmètre électronique.",
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p03_q6",
             "type": "mcq",
@@ -628,7 +628,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "$U_s = 0$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le §4.1 : $U_e = U_s$ parce que $U_- = U_+$ en régime linéaire idéal."
+            "explanation": "U+ = Ue (entrée sur E+) et U- = Us (sortie reliée à E-) ; comme U- = U+ en régime linéaire idéal, Us = Ue."
           }
         }
       ],
@@ -644,7 +644,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "Égale à la résistance de sortie"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la première phrase du §3 ; l'exercice 1 la reprend sous la forme « résistance entre les bornes d'entrée infinie »."
+          "explanation": "Pour l'AO idéal, la résistance entre les bornes d'entrée est infinie."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p03_q2",
@@ -657,7 +657,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "Ils dépendent de la tension d'alimentation"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le §3 et la proposition 6 (vraie) de l'exercice 1 ; la proposition 1, inverse, est fausse."
+          "explanation": "La résistance d'entrée étant infinie, aucun courant n'entre dans l'AO : i+ = i- = 0."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p03_q3",
@@ -670,7 +670,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "$U_d = V_{cc}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le §3 : gain infini et sortie finie imposent $U_d = 0$ en régime linéaire."
+          "explanation": "Avec un gain infini et une sortie finie (|Us| < Vsat), il faut Ud = Us/G = 0 en régime linéaire."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p03_q4",
@@ -683,12 +683,12 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "Peut être non nulle, tout en restant inférieure à $V_{sat}$ en valeur absolue"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le §3 impose seulement $\\lvert U_s \\rvert < V_{sat}$ : le suiveur donne par exemple $U_s = U_e$ avec $U_d = 0$."
+          "explanation": "Ud = 0 concerne les entrées ; la sortie doit seulement vérifier |Us| < Vsat : le suiveur donne par exemple Us = Ue avec Ud = 0."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p03_q5",
           "type": "mcq",
-          "prompt": "Au début du corrigé de l'exercice 5, les conditions d'étude posées sont :",
+          "prompt": "Pour étudier un montage à AO idéal fonctionnant en régime linéaire, les conditions d'étude que l'on pose d'abord sont :",
           "options": [
             "$i_+ = i_- = 0$ et $U_d = 0$",
             "$U_s = V_{sat}$ et $U_d \\neq 0$",
@@ -696,7 +696,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "$U_+ = 0$ et $U_- = 0$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la première ligne du corrigé de l'exercice 5 : les deux propriétés de l'AO idéal en régime linéaire."
+          "explanation": "On pose d'abord les deux propriétés de l'AO idéal en régime linéaire : courants d'entrée nuls et tension différentielle nulle."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p03_q6",
@@ -709,7 +709,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "$U_s = 0$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le §4.1 : $U_e = U_s$ parce que $U_- = U_+$ en régime linéaire idéal."
+          "explanation": "U+ = Ue (entrée sur E+) et U- = Us (sortie reliée à E-) ; comme U- = U+ en régime linéaire idéal, Us = Ue."
         }
       ]
     },
@@ -740,7 +740,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "Avec $R_2 = 2 R_1$, le rapport vaut $2$ : $U_s = -2 \\times U_e$.",
           "Application numérique : $U_s = -2 \\times 2 = -4$ V."
         ],
-        "conclusion": "C'est la solution de l'activité d'application du §4.2 : gain 2, avec inversion du signe."
+        "conclusion": "Us = −(R2/R1) × Ue = −2 × Ue ; pour Ue = 2 V, Us = −4 V : la tension est amplifiée d'un facteur 2 et son signe est inversé."
       },
       "structuredSteps": [
         {
@@ -761,7 +761,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "Le montage comparateur"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le §4.1 : $U_e = U_s$, d'où le nom de suiveur."
+            "explanation": "Dans le suiveur, Us = Ue : la sortie « suit » l'entrée, d'où son nom."
           }
         },
         {
@@ -782,7 +782,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "$U_s = U_e$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la relation établie au §4.2 à partir de $U_d = 0$ et $I_1 = I_2$."
+            "explanation": "Ud = 0 donne U- = 0 ; comme i- = 0, I1 = I2 ; les mailles Ue = R1·I1 et Us = −R2·I2 donnent Us = −(R2/R1) × Ue."
           }
         },
         {
@@ -803,7 +803,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "$G = R_2 - R_1$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le §4.2 : $G = \\frac{\\lvert U_s \\rvert}{\\lvert U_e \\rvert} = \\frac{R_2}{R_1}$, en valeur absolue pour faire disparaître le signe moins."
+            "explanation": "G = |Us|/|Ue| = R2/R1 : on prend les valeurs absolues pour faire disparaître le signe moins."
           }
         },
         {
@@ -812,7 +812,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "stepTitle": "Ue = 2 V et R2 = 2R1 donnent Us = -4 V",
           "stepTheme": "Ue = 2 V et R2 = 2R1 donnent Us = -4 V",
           "stepBadge": "Ue = 2 V et R2 = 2R1 donnent Us = -4 V",
-          "paragraphText": "Dans l'activité du §4.2 : $U_s = -\\frac{R_2}{R_1} \\times U_e = -2 \\times U_e$.\nPour $U_e = 2$ V, on obtient $U_s = -4$ V : l'amplitude est doublée et le signe est inversé.",
+          "paragraphText": "Exemple : avec $R_2 = 2 R_1$, on a $U_s = -\\frac{R_2}{R_1} \\times U_e = -2 \\times U_e$.\nPour $U_e = 2$ V, on obtient $U_s = -4$ V : l'amplitude est doublée et le signe est inversé.",
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p04_q4",
             "type": "mcq",
@@ -824,20 +824,20 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "$-4$ V"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la solution de l'activité : $U_s = -2 \\times 2 = -4$ V."
+            "explanation": "Us = −(R2/R1) × Ue = −2 × 2 = −4 V."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 4 : une pente de -2 pour R1 = 1 kΩ, R2 = 2 kΩ",
-          "stepTheme": "L'exercice 4 : une pente de -2 pour R1 = 1 kΩ, R2 = 2 kΩ",
-          "stepBadge": "L'exercice 4 : une pente de -2 pour R1 = 1 kΩ, R2 = 2 kΩ",
-          "paragraphText": "Dans l'exercice 4, le tableau des mesures donne des sorties opposées aux entrées : pour $U_e = 1$ V, $U_s = -2$ V ; pour $U_e = 4$ V, $U_s = -7{,}8$ V.\nLa pente de la courbe $U_s = f(U_e)$ vaut environ $-2$, égale à $-\\frac{R_2}{R_1}$ avec $R_1 = 1$ kΩ et $R_2 = 2$ kΩ : c'est un amplificateur inverseur.",
+          "stepTitle": "Reconnaître un inverseur à sa pente de −2",
+          "stepTheme": "Reconnaître un inverseur à sa pente de −2",
+          "stepBadge": "Reconnaître un inverseur à sa pente de −2",
+          "paragraphText": "Exemple : un tableau de mesures donne des sorties opposées aux entrées : pour $U_e = 1$ V, $U_s = -2$ V ; pour $U_e = 4$ V, $U_s = -7{,}8$ V.\nLa pente de la courbe $U_s = f(U_e)$ vaut environ $-2$, égale à $-\\frac{R_2}{R_1}$ avec $R_1 = 1$ kΩ et $R_2 = 2$ kΩ : c'est un amplificateur inverseur.",
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p04_q5",
             "type": "mcq",
-            "prompt": "Le montage de l'exercice 4, dont la caractéristique $U_s = f(U_e)$ a une pente d'environ $-2$, est :",
+            "prompt": "Un montage à AO (R1 = 1 kΩ, R2 = 2 kΩ) donne Us = −2 V pour Ue = 1 V et Us = −7,8 V pour Ue = 4 V : sa caractéristique Us = f(Ue) a une pente d'environ −2. Ce montage est :",
             "options": [
               "Un amplificateur inverseur de gain $2$",
               "Un suiveur",
@@ -845,7 +845,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "Un comparateur"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le corrigé nomme le montage « amplificateur inverseur » et compare la pente à $-\\frac{R_2}{R_1} = -2$."
+            "explanation": "Une pente négative signale une inversion, et −2 = −R2/R1 avec R1 = 1 kΩ et R2 = 2 kΩ : c'est un amplificateur inverseur de gain 2."
           }
         },
         {
@@ -854,7 +854,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "stepTitle": "Le signe moins n'est pas une erreur",
           "stepTheme": "Le signe moins n'est pas une erreur",
           "stepBadge": "Le signe moins n'est pas une erreur",
-          "paragraphText": "Piège : le signe moins de $U_s = -\\frac{R_2}{R_1} \\times U_e$ fait partie de la formule de l'inverseur.\nLe gain en tension, lui, se donne en valeur absolue ($G = \\frac{R_2}{R_1}$) : confondre les deux écritures conduit à des sorties de signe faux, comme dans le départage de la situation d'évaluation.",
+          "paragraphText": "Piège : le signe moins de $U_s = -\\frac{R_2}{R_1} \\times U_e$ fait partie de la formule de l'inverseur.\nLe gain en tension, lui, se donne en valeur absolue ($G = \\frac{R_2}{R_1}$) : confondre les deux écritures conduit à des sorties de signe faux, ou à prendre un inverseur pour un non inverseur.",
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p04_q6",
             "type": "mcq",
@@ -866,7 +866,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "Le montage est en saturation"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le §4.2 définit le gain avec des valeurs absolues précisément parce que $U_s$ et $U_e$ sont de signes opposés."
+            "explanation": "Us et Ue sont de signes opposés : la sortie est inversée. C'est pour cela que le gain se définit avec des valeurs absolues."
           }
         }
       ],
@@ -882,7 +882,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "Le montage comparateur"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le §4.1 : $U_e = U_s$, d'où le nom de suiveur."
+          "explanation": "Dans le suiveur, Us = Ue : la sortie « suit » l'entrée, d'où son nom."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p04_q2",
@@ -895,7 +895,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "$U_s = U_e$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la relation établie au §4.2 à partir de $U_d = 0$ et $I_1 = I_2$."
+          "explanation": "Ud = 0 donne U- = 0 ; comme i- = 0, I1 = I2 ; les mailles Ue = R1·I1 et Us = −R2·I2 donnent Us = −(R2/R1) × Ue."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p04_q3",
@@ -908,7 +908,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "$G = R_2 - R_1$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le §4.2 : $G = \\frac{\\lvert U_s \\rvert}{\\lvert U_e \\rvert} = \\frac{R_2}{R_1}$, en valeur absolue pour faire disparaître le signe moins."
+          "explanation": "G = |Us|/|Ue| = R2/R1 : on prend les valeurs absolues pour faire disparaître le signe moins."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p04_q4",
@@ -921,12 +921,12 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "$-4$ V"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la solution de l'activité : $U_s = -2 \\times 2 = -4$ V."
+          "explanation": "Us = −(R2/R1) × Ue = −2 × 2 = −4 V."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p04_q5",
           "type": "mcq",
-          "prompt": "Le montage de l'exercice 4, dont la caractéristique $U_s = f(U_e)$ a une pente d'environ $-2$, est :",
+          "prompt": "Un montage à AO (R1 = 1 kΩ, R2 = 2 kΩ) donne Us = −2 V pour Ue = 1 V et Us = −7,8 V pour Ue = 4 V : sa caractéristique Us = f(Ue) a une pente d'environ −2. Ce montage est :",
           "options": [
             "Un amplificateur inverseur de gain $2$",
             "Un suiveur",
@@ -934,7 +934,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "Un comparateur"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le corrigé nomme le montage « amplificateur inverseur » et compare la pente à $-\\frac{R_2}{R_1} = -2$."
+          "explanation": "Une pente négative signale une inversion, et −2 = −R2/R1 avec R1 = 1 kΩ et R2 = 2 kΩ : c'est un amplificateur inverseur de gain 2."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p04_q6",
@@ -947,7 +947,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "Le montage est en saturation"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le §4.2 définit le gain avec des valeurs absolues précisément parce que $U_s$ et $U_e$ sont de signes opposés."
+          "explanation": "Us et Ue sont de signes opposés : la sortie est inversée. C'est pour cela que le gain se définit avec des valeurs absolues."
         }
       ]
     },
@@ -956,7 +956,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
       "order": 5,
       "title": "Montages amplificateur non inverseur et sommateur inverseur",
       "summary": "Le non inverseur donne un gain G = 1 + R2/R1 sans inversion ; le sommateur inverseur additionne les entrées avec le signe moins.",
-      "conceptExplanation": "Dans le montage amplificateur non inverseur, la tension d'entrée est appliquée à l'entrée non inverseuse ; le gain en tension vaut $G = \\frac{U_s}{U_e} = 1 + \\frac{R_2}{R_1}$, toujours supérieur à 1, et la sortie a le même signe que l'entrée.\nLa situation d'évaluation le distingue du montage inverseur : pour le non inverseur, $U_s = \\frac{R_1 + R_2}{R_1} \\times U_e$, résultat positif, alors que l'inverseur donne $U_s = -\\frac{R_2}{R_1} \\times U_e$.\nDans le montage sommateur inverseur, deux tensions $U_1$ et $U_2$ entrent par E- à travers $R_1$ et $R_2$, avec une résistance $R_3$ en contre-réaction ; la loi des nœuds en E- donne $U_s = -R_3 \\times \\left( \\frac{U_1}{R_1} + \\frac{U_2}{R_2} \\right)$.\nSi les résistances sont égales, l'exercice 5 obtient $U_s = -(U_1 + U_2)$ : la sortie est l'opposée de la somme des entrées.",
+      "conceptExplanation": "Dans le montage amplificateur non inverseur, la tension d'entrée est appliquée à l'entrée non inverseuse ; le gain en tension vaut $G = \\frac{U_s}{U_e} = 1 + \\frac{R_2}{R_1}$, toujours supérieur à 1, et la sortie a le même signe que l'entrée.\nOn le distingue ainsi du montage inverseur : pour le non inverseur, $U_s = \\frac{R_1 + R_2}{R_1} \\times U_e$, résultat de même signe que $U_e$, alors que l'inverseur donne $U_s = -\\frac{R_2}{R_1} \\times U_e$.\nDans le montage sommateur inverseur, deux tensions $U_1$ et $U_2$ entrent par E- à travers $R_1$ et $R_2$, avec une résistance $R_3$ en contre-réaction ; la loi des nœuds en E- donne $U_s = -R_3 \\times \\left( \\frac{U_1}{R_1} + \\frac{U_2}{R_2} \\right)$.\nSi les résistances sont égales, on obtient $U_s = -(U_1 + U_2)$ : la sortie est l'opposée de la somme des entrées.",
       "keyRule": "Non inverseur : $G = 1 + \\frac{R_2}{R_1}$ et pas de changement de signe ; sommateur : la sortie vaut l'opposée de la somme pondérée des entrées.",
       "formulas": [
         {
@@ -971,14 +971,14 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
         }
       ],
       "workedExample": {
-        "title": "Départager les deux montages de la situation d'évaluation",
+        "title": "Choisir le bon montage pour un amplificateur non inverseur",
         "statement": "Deux schémas sont proposés pour réaliser un amplificateur non inverseur : le montage n°1 donne $U_s = -\\frac{R_2}{R_1} \\times U_e$ et le montage n°2 donne $U_s = \\frac{R_1 + R_2}{R_1} \\times U_e$. Lequel faut-il réaliser ?",
         "methodSteps": [
           "Gain du montage n°1 : $G = \\frac{R_2}{R_1}$, avec une sortie de signe opposé à l'entrée : c'est un inverseur.",
           "Gain du montage n°2 : $G = \\frac{R_1 + R_2}{R_1} = 1 + \\frac{R_2}{R_1}$, avec $U_s$ du même signe que $U_e$.",
           "Un amplificateur non inverseur ne doit pas changer le signe : c'est donc le montage n°2."
         ],
-        "conclusion": "C'est la justification du corrigé de la situation d'évaluation : le montage à réaliser est le n°2, car $U_s > 0$ pour $U_e > 0$."
+        "conclusion": "Il faut réaliser le montage n°2 : il donne Us = ((R1 + R2)/R1) × Ue, donc Us > 0 pour Ue > 0, sans inversion. Le montage n°1 est un inverseur (signe moins)."
       },
       "structuredSteps": [
         {
@@ -987,7 +987,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "stepTitle": "Le gain du non inverseur : G = 1 + R2/R1",
           "stepTheme": "Le gain du non inverseur : G = 1 + R2/R1",
           "stepBadge": "Le gain du non inverseur : G = 1 + R2/R1",
-          "paragraphText": "Pour le montage amplificateur non inverseur, le document donne directement le gain en tension.\n$G = 1 + \\frac{R_2}{R_1}$ : comme le rapport des résistances est positif, le gain est toujours supérieur à $1$.",
+          "paragraphText": "Pour le montage amplificateur non inverseur, le gain en tension vaut :\n$G = 1 + \\frac{R_2}{R_1}$ : comme le rapport des résistances est positif, le gain est toujours supérieur à $1$.",
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p05_q1",
             "type": "mcq",
@@ -999,7 +999,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "$G = \\frac{R_1}{R_2}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la relation du §4.3 ; la forme $\\frac{R_2}{R_1}$ seule est celle du gain de l'inverseur."
+            "explanation": "Pour le non inverseur, G = 1 + R2/R1 ; la forme R2/R1 seule est celle du gain de l'inverseur."
           }
         },
         {
@@ -1008,7 +1008,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "stepTitle": "R2 = 2R1 donnent un gain de 3",
           "stepTheme": "R2 = 2R1 donnent un gain de 3",
           "stepBadge": "R2 = 2R1 donnent un gain de 3",
-          "paragraphText": "Dans l'activité du §4.3, $R_2 = 2 R_1$ : $G = 1 + \\frac{R_2}{R_1} = 1 + 2$.\nLe gain vaut donc $3$ : une entrée de $1$ V donnerait une sortie de $3$ V, de même signe.",
+          "paragraphText": "Exemple : avec $R_2 = 2 R_1$, $G = 1 + \\frac{R_2}{R_1} = 1 + 2$.\nLe gain vaut donc $3$ : une entrée de $1$ V donnerait une sortie de $3$ V, de même signe.",
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p05_q2",
             "type": "mcq",
@@ -1020,7 +1020,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "$-3$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la solution de l'activité : $G = 1 + 2 = 3$."
+            "explanation": "G = 1 + R2/R1 = 1 + 2 = 3."
           }
         },
         {
@@ -1029,7 +1029,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "stepTitle": "Pas d'inversion : Us garde le signe de Ue",
           "stepTheme": "Pas d'inversion : Us garde le signe de Ue",
           "stepBadge": "Pas d'inversion : Us garde le signe de Ue",
-          "paragraphText": "Dans la situation d'évaluation, le critère de choix est le signe de la sortie.\nLe montage n°2 donne $U_s = \\frac{R_1 + R_2}{R_1} \\times U_e$, positif pour une entrée positive : c'est bien le comportement d'un amplificateur non inverseur.",
+          "paragraphText": "Pour reconnaître un non inverseur, le critère est le signe de la sortie.\nUn montage qui donne $U_s = \\frac{R_1 + R_2}{R_1} \\times U_e$, positif pour une entrée positive, a bien le comportement d'un amplificateur non inverseur.",
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p05_q3",
             "type": "mcq",
@@ -1041,7 +1041,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "Sa tension de sortie a le même signe que la tension d'entrée"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la justification du corrigé de la situation : le montage n°2 est choisi car $U_s > 0$ comme $U_e$."
+            "explanation": "Un non inverseur ne change pas le signe : Us = ((R1 + R2)/R1) × Ue a le même signe que Ue."
           }
         },
         {
@@ -1062,20 +1062,20 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "La moyenne des résistances"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la relation établie au §4.4 et retrouvée dans l'activité qui l'accompagne."
+            "explanation": "La loi des nœuds en E- (i3 = i1 + i2) donne Us = −R3 × (U1/R1 + U2/R2) : une somme pondérée, changée de signe."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 5 : Us = -(U1 + U2) = -10 V",
-          "stepTheme": "L'exercice 5 : Us = -(U1 + U2) = -10 V",
-          "stepBadge": "L'exercice 5 : Us = -(U1 + U2) = -10 V",
-          "paragraphText": "Dans l'exercice 5, les trois résistances sont égales ($R = 250$ Ω) et les entrées valent $U_1 = 4$ V et $U_2 = 6$ V.\nLa relation devient $U_s = -(U_1 + U_2)$, soit $U_s = -10$ V : le corrigé conclut à un montage sommateur inverseur.",
+          "stepTitle": "Un sommateur : Us = −(U1 + U2) = −10 V",
+          "stepTheme": "Un sommateur : Us = −(U1 + U2) = −10 V",
+          "stepBadge": "Un sommateur : Us = −(U1 + U2) = −10 V",
+          "paragraphText": "Exemple : dans un sommateur inverseur, les trois résistances sont égales ($R = 250$ Ω) et les entrées valent $U_1 = 4$ V et $U_2 = 6$ V.\nLa relation devient $U_s = -(U_1 + U_2)$, soit $U_s = -10$ V.",
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p05_q5",
             "type": "mcq",
-            "prompt": "Pour $U_1 = 4$ V, $U_2 = 6$ V et des résistances égales, la sortie du sommateur de l'exercice 5 vaut :",
+            "prompt": "Un montage sommateur inverseur a trois résistances égales (R = 250 Ω) et reçoit U1 = 4 V et U2 = 6 V. Sa tension de sortie vaut :",
             "options": [
               "$10$ V",
               "$-10$ V",
@@ -1083,7 +1083,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "$2$ V"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le calcul final du corrigé : $U_s = -(4 + 6) = -10$ V."
+            "explanation": "Avec des résistances égales, Us = −(U1 + U2) = −(4 + 6) = −10 V."
           }
         },
         {
@@ -1092,7 +1092,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "stepTitle": "Inverseur ou non inverseur : regarder le signe et le gain",
           "stepTheme": "Inverseur ou non inverseur : regarder le signe et le gain",
           "stepBadge": "Inverseur ou non inverseur : regarder le signe et le gain",
-          "paragraphText": "Piège de la situation d'évaluation : les deux montages se ressemblent, mais leurs formules diffèrent.\nInverseur : $U_s = -\\frac{R_2}{R_1} \\times U_e$ (signe changé) ; non inverseur : $G = \\frac{R_1 + R_2}{R_1}$ (signe conservé) ; suiveur : $U_s = U_e$. Identifier la formule avant de conclure.",
+          "paragraphText": "Piège : l'inverseur et le non inverseur se ressemblent, mais leurs formules diffèrent.\nInverseur : $U_s = -\\frac{R_2}{R_1} \\times U_e$ (signe changé) ; non inverseur : $G = \\frac{R_1 + R_2}{R_1}$ (signe conservé) ; suiveur : $U_s = U_e$. Identifier la formule avant de conclure.",
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p05_q6",
             "type": "mcq",
@@ -1104,7 +1104,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "Le montage comparateur"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le montage n°2 de la situation d'évaluation, équivalent à $G = 1 + \\frac{R_2}{R_1}$."
+            "explanation": "(R1 + R2)/R1 = 1 + R2/R1 : c'est le gain du non inverseur, et la sortie garde le signe de l'entrée."
           }
         }
       ],
@@ -1120,7 +1120,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "$G = \\frac{R_1}{R_2}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la relation du §4.3 ; la forme $\\frac{R_2}{R_1}$ seule est celle du gain de l'inverseur."
+          "explanation": "Pour le non inverseur, G = 1 + R2/R1 ; la forme R2/R1 seule est celle du gain de l'inverseur."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p05_q2",
@@ -1133,7 +1133,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "$-3$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la solution de l'activité : $G = 1 + 2 = 3$."
+          "explanation": "G = 1 + R2/R1 = 1 + 2 = 3."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p05_q3",
@@ -1146,7 +1146,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "Sa tension de sortie a le même signe que la tension d'entrée"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la justification du corrigé de la situation : le montage n°2 est choisi car $U_s > 0$ comme $U_e$."
+          "explanation": "Un non inverseur ne change pas le signe : Us = ((R1 + R2)/R1) × Ue a le même signe que Ue."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p05_q4",
@@ -1159,12 +1159,12 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "La moyenne des résistances"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la relation établie au §4.4 et retrouvée dans l'activité qui l'accompagne."
+          "explanation": "La loi des nœuds en E- (i3 = i1 + i2) donne Us = −R3 × (U1/R1 + U2/R2) : une somme pondérée, changée de signe."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p05_q5",
           "type": "mcq",
-          "prompt": "Pour $U_1 = 4$ V, $U_2 = 6$ V et des résistances égales, la sortie du sommateur de l'exercice 5 vaut :",
+          "prompt": "Un montage sommateur inverseur a trois résistances égales (R = 250 Ω) et reçoit U1 = 4 V et U2 = 6 V. Sa tension de sortie vaut :",
           "options": [
             "$10$ V",
             "$-10$ V",
@@ -1172,7 +1172,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "$2$ V"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le calcul final du corrigé : $U_s = -(4 + 6) = -10$ V."
+          "explanation": "Avec des résistances égales, Us = −(U1 + U2) = −(4 + 6) = −10 V."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p05_q6",
@@ -1185,7 +1185,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "Le montage comparateur"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le montage n°2 de la situation d'évaluation, équivalent à $G = 1 + \\frac{R_2}{R_1}$."
+          "explanation": "(R1 + R2)/R1 = 1 + R2/R1 : c'est le gain du non inverseur, et la sortie garde le signe de l'entrée."
         }
       ]
     },
@@ -1211,7 +1211,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "Comme $U_d > 0$, le montage est en régime saturé du côté positif.",
           "La sortie vaut donc $U_s = +V_{sat}$."
         ],
-        "conclusion": "C'est l'application de la règle du §5.2 : si $U_1 < U_2$, alors $U_s = +V_{sat}$."
+        "conclusion": "Ud = U2 − U1 = 5 − 3 = 2 V > 0 : la sortie est saturée positivement, Us = +Vsat."
       },
       "structuredSteps": [
         {
@@ -1232,7 +1232,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "$G \\times U_d$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la première propriété du §5.1 ; $G \\times U_d$ est la loi du régime linéaire."
+            "explanation": "En régime saturé, la sortie ne prend que deux valeurs, +Vsat ou −Vsat ; Us = G × Ud est la loi du régime linéaire."
           }
         },
         {
@@ -1253,7 +1253,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "$U_d = V_{cc}$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la seconde propriété du §5.1, opposée au $U_d = 0$ du régime linéaire (§3)."
+            "explanation": "En régime saturé, Ud ≠ 0, à l'opposé du régime linéaire où Ud = 0."
           }
         },
         {
@@ -1266,7 +1266,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p06_q3",
             "type": "mcq",
-            "prompt": "Dans le montage comparateur du document, $U_d$ s'exprime par :",
+            "prompt": "Dans un montage comparateur, U1 est la tension de référence et U2 la tension à comparer ; la loi des mailles s'écrit U2 − U1 − Ud = 0. La tension différentielle Ud s'exprime par :",
             "options": [
               "$U_d = U_1 - U_2$",
               "$U_d = U_1 + U_2$",
@@ -1274,7 +1274,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "$U_d = U_2 - U_1$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la maille du §5.2 : $U_2 - U_1 - U_d = 0$, donc $U_d = U_2 - U_1$."
+            "explanation": "La maille U2 − U1 − Ud = 0 donne Ud = U2 − U1."
           }
         },
         {
@@ -1295,7 +1295,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "$U_s = U_2 - U_1$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la règle du §5.2 : $U_d > 0$ donne $U_s = +V_{sat}$."
+            "explanation": "U1 < U2 donne Ud = U2 − U1 > 0, donc la sortie bascule à +Vsat."
           }
         },
         {
@@ -1304,7 +1304,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "stepTitle": "Si U1 dépasse U2, la sortie passe à -Vsat",
           "stepTheme": "Si U1 dépasse U2, la sortie passe à -Vsat",
           "stepBadge": "Si U1 dépasse U2, la sortie passe à -Vsat",
-          "paragraphText": "Piège : inverser la comparaison inverse la sortie. Si $U_1 > U_2$, alors $U_d = U_2 - U_1 < 0$.\nLe document conclut alors $U_s = -V_{sat}$ : il faut donc toujours calculer le signe de $U_d$ avant de donner l'état de sortie.",
+          "paragraphText": "Piège : inverser la comparaison inverse la sortie. Si $U_1 > U_2$, alors $U_d = U_2 - U_1 < 0$.\nOn a alors $U_s = -V_{sat}$ : il faut donc toujours calculer le signe de $U_d$ avant de donner l'état de sortie.",
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p06_q5",
             "type": "mcq",
@@ -1316,7 +1316,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "$U_s$ est indéterminée"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la règle du §5.2 : $U_d < 0$ donne $U_s = -V_{sat}$."
+            "explanation": "U1 > U2 donne Ud = U2 − U1 < 0, donc la sortie bascule à −Vsat."
           }
         },
         {
@@ -1325,11 +1325,11 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "stepTitle": "Amplifier en linéaire, comparer en saturé",
           "stepTheme": "Amplifier en linéaire, comparer en saturé",
           "stepBadge": "Amplifier en linéaire, comparer en saturé",
-          "paragraphText": "L'exercice 3 résume les deux régimes par leurs usages : amplificateur de tension en régime linéaire, comparateur de tension en régime saturé.\nUne radio, citée à l'exercice 1, utilise d'ailleurs des amplificateurs opérationnels : la proposition est vraie.",
+          "paragraphText": "Les deux régimes se résument par leurs usages : amplificateur de tension en régime linéaire, comparateur de tension en régime saturé.\nDe nombreux appareils, comme une radio, utilisent des amplificateurs opérationnels.",
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p06_q6",
             "type": "mcq",
-            "prompt": "D'après l'exercice 3, un AO fonctionne comme comparateur de tension :",
+            "prompt": "Un AO fonctionne comme amplificateur de tension dans un régime et comme comparateur de tension dans l'autre. Il fonctionne comme comparateur de tension :",
             "options": [
               "En régime linéaire",
               "Uniquement avec un gain de $1$",
@@ -1337,7 +1337,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
               "Sans alimentation"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la phrase reconstituée de l'exercice 3 : comparaison en saturé, amplification en linéaire."
+            "explanation": "Comparer, c'est donner une sortie à deux états (±Vsat) : c'est le régime saturé. L'amplification se fait en régime linéaire."
           }
         }
       ],
@@ -1353,7 +1353,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "$G \\times U_d$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la première propriété du §5.1 ; $G \\times U_d$ est la loi du régime linéaire."
+          "explanation": "En régime saturé, la sortie ne prend que deux valeurs, +Vsat ou −Vsat ; Us = G × Ud est la loi du régime linéaire."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p06_q2",
@@ -1366,12 +1366,12 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "$U_d = V_{cc}$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la seconde propriété du §5.1, opposée au $U_d = 0$ du régime linéaire (§3)."
+          "explanation": "En régime saturé, Ud ≠ 0, à l'opposé du régime linéaire où Ud = 0."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p06_q3",
           "type": "mcq",
-          "prompt": "Dans le montage comparateur du document, $U_d$ s'exprime par :",
+          "prompt": "Dans un montage comparateur, U1 est la tension de référence et U2 la tension à comparer ; la loi des mailles s'écrit U2 − U1 − Ud = 0. La tension différentielle Ud s'exprime par :",
           "options": [
             "$U_d = U_1 - U_2$",
             "$U_d = U_1 + U_2$",
@@ -1379,7 +1379,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "$U_d = U_2 - U_1$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la maille du §5.2 : $U_2 - U_1 - U_d = 0$, donc $U_d = U_2 - U_1$."
+          "explanation": "La maille U2 − U1 − Ud = 0 donne Ud = U2 − U1."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p06_q4",
@@ -1392,7 +1392,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "$U_s = U_2 - U_1$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la règle du §5.2 : $U_d > 0$ donne $U_s = +V_{sat}$."
+          "explanation": "U1 < U2 donne Ud = U2 − U1 > 0, donc la sortie bascule à +Vsat."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p06_q5",
@@ -1405,12 +1405,12 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "$U_s$ est indéterminée"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la règle du §5.2 : $U_d < 0$ donne $U_s = -V_{sat}$."
+          "explanation": "U1 > U2 donne Ud = U2 − U1 < 0, donc la sortie bascule à −Vsat."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p06_q6",
           "type": "mcq",
-          "prompt": "D'après l'exercice 3, un AO fonctionne comme comparateur de tension :",
+          "prompt": "Un AO fonctionne comme amplificateur de tension dans un régime et comme comparateur de tension dans l'autre. Il fonctionne comme comparateur de tension :",
           "options": [
             "En régime linéaire",
             "Uniquement avec un gain de $1$",
@@ -1418,7 +1418,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "Sans alimentation"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la phrase reconstituée de l'exercice 3 : comparaison en saturé, amplification en linéaire."
+          "explanation": "Comparer, c'est donner une sortie à deux états (±Vsat) : c'est le régime saturé. L'amplification se fait en régime linéaire."
         }
       ]
     }

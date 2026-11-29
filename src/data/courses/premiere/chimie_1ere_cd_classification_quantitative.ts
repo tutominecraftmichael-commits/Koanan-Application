@@ -52,7 +52,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
               "L'énergie lumineuse en énergie électrique"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document définit la pile électrochimique comme un dispositif qui transforme l'énergie chimique en énergie électrique."
+            "explanation": "Une pile électrochimique produit de l'électricité à partir d'une réaction chimique : elle transforme l'énergie chimique en énergie électrique."
           }
         },
         {
@@ -94,7 +94,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
               "La production des ions cuivre"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le document indique que le contact électrique entre les deux couples est assuré par le pont salin. Les électrons, eux, circulent dans les fils du circuit extérieur."
+            "explanation": "Le pont salin assure le contact électrique entre les deux couples (par ses ions). Les électrons, eux, circulent dans les fils du circuit extérieur."
           }
         },
         {
@@ -115,7 +115,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
               "Chaque compartiment, formé d'une électrode et de sa solution"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la remarque du document : chaque compartiment constitue une demi-pile, et les deux lames sont appelées électrodes."
+            "explanation": "Chaque compartiment, formé d'une électrode et de la solution où elle plonge, constitue une demi-pile ; les deux lames sont appelées électrodes."
           }
         },
         {
@@ -136,7 +136,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
               "Ajouter un acide concentré au mélange"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le principe énoncé au début du document : séparer les deux couples et faire circuler les électrons grâce à un circuit extérieur."
+            "explanation": "Pour obtenir un courant utilisable, il faut séparer les deux couples et obliger les électrons à passer par un circuit extérieur."
           }
         },
         {
@@ -145,7 +145,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           "stepTitle": "La tension détectée par le voltmètre",
           "stepTheme": "La tension détectée par le voltmètre",
           "stepBadge": "La tension détectée par le voltmètre",
-          "paragraphText": "Dans l'expérience du document, les deux lames sont reliées à un voltmètre par des fils électriques.\nUne tension électrique est détectée par le voltmètre : c'est la preuve que la pile débite une énergie électrique.",
+          "paragraphText": "Dans la pile de Daniell, les deux lames (zinc et cuivre) sont reliées à un voltmètre par des fils électriques.\nUne tension électrique est détectée par le voltmètre : c'est la preuve que la pile débite une énergie électrique.",
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p01_q6",
             "type": "mcq",
@@ -157,7 +157,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
               "Une masse"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le document rapporte qu'une tension électrique est détectée par le voltmètre relié aux deux lames."
+            "explanation": "Le voltmètre relié aux deux lames détecte une tension électrique : la pile fournit de l'énergie électrique."
           }
         }
       ],
@@ -173,7 +173,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "L'énergie lumineuse en énergie électrique"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document définit la pile électrochimique comme un dispositif qui transforme l'énergie chimique en énergie électrique."
+          "explanation": "Une pile électrochimique produit de l'électricité à partir d'une réaction chimique : elle transforme l'énergie chimique en énergie électrique."
         },
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p01_q2",
@@ -199,7 +199,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "La production des ions cuivre"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le document indique que le contact électrique entre les deux couples est assuré par le pont salin. Les électrons, eux, circulent dans les fils du circuit extérieur."
+          "explanation": "Le pont salin assure le contact électrique entre les deux couples (par ses ions). Les électrons, eux, circulent dans les fils du circuit extérieur."
         },
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p01_q4",
@@ -212,7 +212,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "Chaque compartiment, formé d'une électrode et de sa solution"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la remarque du document : chaque compartiment constitue une demi-pile, et les deux lames sont appelées électrodes."
+          "explanation": "Chaque compartiment, formé d'une électrode et de la solution où elle plonge, constitue une demi-pile ; les deux lames sont appelées électrodes."
         },
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p01_q5",
@@ -225,7 +225,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "Ajouter un acide concentré au mélange"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le principe énoncé au début du document : séparer les deux couples et faire circuler les électrons grâce à un circuit extérieur."
+          "explanation": "Pour obtenir un courant utilisable, il faut séparer les deux couples et obliger les électrons à passer par un circuit extérieur."
         },
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p01_q6",
@@ -238,7 +238,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "Une masse"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le document rapporte qu'une tension électrique est détectée par le voltmètre relié aux deux lames."
+          "explanation": "Le voltmètre relié aux deux lames détecte une tension électrique : la pile fournit de l'énergie électrique."
         }
       ]
     },
@@ -247,7 +247,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
       "order": 2,
       "title": "Fonctionnement de la pile de Daniell",
       "summary": "Écrire les demi-équations aux électrodes, l'équation-bilan et la notation conventionnelle de la pile de Daniell.",
-      "conceptExplanation": "À l'électrode de zinc, pôle négatif, les atomes de zinc cèdent des électrons et se transforment en ions $\\mathrm{Zn^{2+}}$ : c'est une oxydation, $\\mathrm{Zn \\longrightarrow Zn^{2+} + 2\\,e^-}$.\nÀ l'électrode de cuivre, pôle positif, les ions $\\mathrm{Cu^{2+}}$ captent les électrons et se transforment en métal cuivre : c'est une réduction, $\\mathrm{Cu^{2+} + 2\\,e^- \\longrightarrow Cu}$.\nL'équation-bilan est donc $\\mathrm{Zn + Cu^{2+} \\longrightarrow Cu + Zn^{2+}}$. Le document rappelle que le pôle négatif est toujours le siège d'une oxydation et le pôle positif le siège d'une réduction ; la masse de la lame de zinc diminue, tandis que la masse de cuivre augmente.",
+      "conceptExplanation": "À l'électrode de zinc, pôle négatif, les atomes de zinc cèdent des électrons et se transforment en ions $\\mathrm{Zn^{2+}}$ : c'est une oxydation, $\\mathrm{Zn \\longrightarrow Zn^{2+} + 2\\,e^-}$.\nÀ l'électrode de cuivre, pôle positif, les ions $\\mathrm{Cu^{2+}}$ captent les électrons et se transforment en métal cuivre : c'est une réduction, $\\mathrm{Cu^{2+} + 2\\,e^- \\longrightarrow Cu}$.\nL'équation-bilan est donc $\\mathrm{Zn + Cu^{2+} \\longrightarrow Cu + Zn^{2+}}$. Le pôle négatif est toujours le siège d'une oxydation et le pôle positif le siège d'une réduction ; la masse de la lame de zinc diminue, tandis que la masse de cuivre augmente.",
       "keyRule": "Pôle négatif : oxydation ; pôle positif : réduction. Pour la pile de Daniell, le zinc est le pôle négatif et le cuivre le pôle positif.",
       "formulas": [
         {
@@ -267,14 +267,14 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
         }
       ],
       "workedExample": {
-        "title": "Le dépôt sur une lame de zinc (exercice 1)",
+        "title": "Le dépôt sur une lame de zinc",
         "statement": "Une lame de zinc introduite dans une solution de sulfate de cuivre II se recouvre d'un dépôt brun-rouge, alors qu'une lame de cuivre introduite dans une solution de sulfate de zinc ne se recouvre pas de dépôt. Écris l'équation-bilan de la réaction qui a lieu.",
         "methodSteps": [
           "Le dépôt brun-rouge est du cuivre métallique : les ions $\\mathrm{Cu^{2+}}$ sont réduits en Cu.",
           "Le zinc est donc oxydé en ions $\\mathrm{Zn^{2+}}$, selon $\\mathrm{Zn \\longrightarrow Zn^{2+} + 2\\,e^-}$.",
           "En ajoutant la réduction $\\mathrm{Cu^{2+} + 2\\,e^- \\longrightarrow Cu}$, les électrons se compensent."
         ],
-        "conclusion": "L'équation-bilan est $\\mathrm{Cu^{2+} + Zn \\longrightarrow Cu + Zn^{2+}}$, comme dans la solution de l'exercice 1 ; la réaction inverse n'a pas lieu spontanément."
+        "conclusion": "Le dépôt brun-rouge est du cuivre : les ions $\\mathrm{Cu^{2+}}$ oxydent le zinc. L'équation-bilan est $\\mathrm{Cu^{2+} + Zn \\longrightarrow Cu + Zn^{2+}}$ ; la réaction inverse n'a pas lieu spontanément, puisque le cuivre ne se recouvre d'aucun dépôt."
       },
       "structuredSteps": [
         {
@@ -295,7 +295,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
               "$\\mathrm{Cu \\longrightarrow Cu^{2+} + 2\\,e^-}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "À l'électrode de zinc, les atomes de zinc cèdent des électrons : c'est la demi-équation d'oxydation donnée dans l'interprétation du document."
+            "explanation": "À l'électrode de zinc, les atomes de zinc cèdent des électrons : c'est l'oxydation Zn → Zn²⁺ + 2 e⁻."
           }
         },
         {
@@ -325,7 +325,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           "stepTitle": "La polarité et le type de réaction",
           "stepTheme": "La polarité et le type de réaction",
           "stepBadge": "La polarité et le type de réaction",
-          "paragraphText": "Remarque du document : le pôle négatif d'une pile est toujours le siège d'une réaction d'oxydation.\nLe pôle positif est toujours le siège d'une réaction de réduction : pour Daniell, zinc au pôle négatif et cuivre au pôle positif.",
+          "paragraphText": "Remarque importante : le pôle négatif d'une pile est toujours le siège d'une réaction d'oxydation.\nLe pôle positif est toujours le siège d'une réaction de réduction : pour Daniell, zinc au pôle négatif et cuivre au pôle positif.",
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p02_q3",
             "type": "mcq",
@@ -337,7 +337,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
               "D'une estérification"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la remarque générale du document : oxydation au pôle négatif, réduction au pôle positif."
+            "explanation": "Au pôle négatif, le métal cède des électrons au circuit : c'est une oxydation. La réduction a lieu au pôle positif."
           }
         },
         {
@@ -406,14 +406,14 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
         {
           "stepNumber": 7,
           "stepKind": "exemple",
-          "stepTitle": "La pile cuivre et argent (activité d'application)",
-          "stepTheme": "La pile cuivre et argent (activité d'application)",
-          "stepBadge": "La pile cuivre et argent (activité d'application)",
-          "paragraphText": "L'activité d'application concerne une pile formée des couples cuivre et argent.\nSa solution indique que la masse de l'électrode de cuivre diminue et que la masse de l'électrode d'argent augmente : le cuivre s'oxyde et les ions argent se réduisent.",
+          "stepTitle": "La pile cuivre et argent",
+          "stepTheme": "La pile cuivre et argent",
+          "stepBadge": "La pile cuivre et argent",
+          "paragraphText": "Exemple : une pile est formée des couples cuivre (Cu²⁺/Cu, 0,34 V) et argent (Ag⁺/Ag, 0,80 V).\nLa masse de l'électrode de cuivre diminue et la masse de l'électrode d'argent augmente : le cuivre s'oxyde et les ions argent se réduisent.",
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p02_q7",
             "type": "mcq",
-            "prompt": "Dans la pile cuivre et argent de l'activité d'application, la masse de l'électrode d'argent :",
+            "prompt": "On réalise une pile avec les couples Cu²⁺/Cu (0,34 V) et Ag⁺/Ag (0,80 V). Pendant son fonctionnement, la masse de l'électrode d'argent :",
             "options": [
               "Augmente",
               "Diminue",
@@ -421,7 +421,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
               "Disparaît complètement"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La solution de l'activité indique que l'affirmation « la masse de l'électrode d'argent augmente » est vraie : les ions argent se déposent en métal sur l'électrode."
+            "explanation": "L'argent est le pôle positif (potentiel le plus élevé) : les ions Ag⁺ se réduisent et se déposent en métal sur l'électrode, dont la masse augmente."
           }
         }
       ],
@@ -437,7 +437,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "$\\mathrm{Cu \\longrightarrow Cu^{2+} + 2\\,e^-}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "À l'électrode de zinc, les atomes de zinc cèdent des électrons : c'est la demi-équation d'oxydation donnée dans l'interprétation du document."
+          "explanation": "À l'électrode de zinc, les atomes de zinc cèdent des électrons : c'est l'oxydation Zn → Zn²⁺ + 2 e⁻."
         },
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p02_q2",
@@ -463,7 +463,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "D'une estérification"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la remarque générale du document : oxydation au pôle négatif, réduction au pôle positif."
+          "explanation": "Au pôle négatif, le métal cède des électrons au circuit : c'est une oxydation. La réduction a lieu au pôle positif."
         },
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p02_q4",
@@ -507,7 +507,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p02_q7",
           "type": "mcq",
-          "prompt": "Dans la pile cuivre et argent de l'activité d'application, la masse de l'électrode d'argent :",
+          "prompt": "On réalise une pile avec les couples Cu²⁺/Cu (0,34 V) et Ag⁺/Ag (0,80 V). Pendant son fonctionnement, la masse de l'électrode d'argent :",
           "options": [
             "Augmente",
             "Diminue",
@@ -515,7 +515,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "Disparaît complètement"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La solution de l'activité indique que l'affirmation « la masse de l'électrode d'argent augmente » est vraie : les ions argent se déposent en métal sur l'électrode."
+          "explanation": "L'argent est le pôle positif (potentiel le plus élevé) : les ions Ag⁺ se réduisent et se déposent en métal sur l'électrode, dont la masse augmente."
         }
       ]
     },
@@ -524,7 +524,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
       "order": 3,
       "title": "Autres exemples de piles et généralisation",
       "summary": "Construire une pile à partir de deux couples : le métal le plus réducteur forme le pôle négatif.",
-      "conceptExplanation": "Le document donne d'autres exemples de piles : cuivre et plomb, plomb et fer, plomb et zinc.\nGénéralisation : soient deux couples dont les métaux sont notés M et M'. Pour obtenir une pile à partir de ces couples, la borne négative est constituée par le métal le plus réducteur et la borne positive par le métal le moins réducteur, dont l'oxydant est le plus fort.\nAinsi, dans la pile plomb et fer, le fer, plus réducteur, s'oxyde au pôle négatif et les ions $\\mathrm{Pb^{2+}}$ se réduisent au pôle positif : l'équation-bilan est $\\mathrm{Fe + Pb^{2+} \\longrightarrow Fe^{2+} + Pb}$.",
+      "conceptExplanation": "Autres exemples de piles : cuivre et plomb, plomb et fer, plomb et zinc.\nGénéralisation : soient deux couples dont les métaux sont notés M et M'. Pour obtenir une pile à partir de ces couples, la borne négative est constituée par le métal le plus réducteur et la borne positive par le métal le moins réducteur, dont l'oxydant est le plus fort.\nAinsi, dans la pile plomb et fer, le fer, plus réducteur, s'oxyde au pôle négatif et les ions $\\mathrm{Pb^{2+}}$ se réduisent au pôle positif : l'équation-bilan est $\\mathrm{Fe + Pb^{2+} \\longrightarrow Fe^{2+} + Pb}$.",
       "keyRule": "Dans une pile, le pôle négatif est le métal le plus réducteur ; le pôle positif correspond à l'oxydant le plus fort.",
       "formulas": [
         {
@@ -545,7 +545,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
       ],
       "workedExample": {
         "title": "La pile plomb et zinc du tableau",
-        "statement": "À partir du tableau du document, donne les demi-équations aux deux pôles de la pile plomb et zinc, puis son équation-bilan.",
+        "statement": "Une pile est formée des couples Pb²⁺/Pb et Zn²⁺/Zn ; le zinc est plus réducteur que le plomb. Donne les demi-équations aux deux pôles de cette pile, puis son équation-bilan.",
         "methodSteps": [
           "Le tableau donne le plomb comme pôle positif et le zinc comme pôle négatif.",
           "Au pôle positif, réduction : $\\mathrm{Pb^{2+} + 2\\,e^- \\longrightarrow Pb}$.",
@@ -560,7 +560,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           "stepTitle": "Le métal le plus réducteur au pôle négatif",
           "stepTheme": "Le métal le plus réducteur au pôle négatif",
           "stepBadge": "Le métal le plus réducteur au pôle négatif",
-          "paragraphText": "• Généralisation du document : la borne négative d'une pile est constituée par le métal le plus réducteur.\nLa borne positive est constituée par le métal le moins réducteur, celui dont l'oxydant est le plus fort.",
+          "paragraphText": "• Règle générale : la borne négative d'une pile est constituée par le métal le plus réducteur.\nLa borne positive est constituée par le métal le moins réducteur, celui dont l'oxydant est le plus fort.",
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p03_q1",
             "type": "mcq",
@@ -572,7 +572,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
               "Le métal dont l'ion est le plus concentré"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la généralisation du document : borne négative pour le métal le plus réducteur, borne positive pour le métal le moins réducteur."
+            "explanation": "Le métal le plus réducteur s'oxyde : il constitue la borne négative ; le moins réducteur forme la borne positive."
           }
         },
         {
@@ -665,11 +665,11 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           "stepTitle": "Vrai ou faux sur la pile cuivre et argent",
           "stepTheme": "Vrai ou faux sur la pile cuivre et argent",
           "stepBadge": "Vrai ou faux sur la pile cuivre et argent",
-          "paragraphText": "L'activité d'application demande de juger quatre affirmations sur une pile cuivre et argent.\nLa solution déclare fausse l'affirmation « la masse de l'électrode de cuivre augmente » et vraie l'affirmation « la masse de l'électrode de cuivre diminue ».",
+          "paragraphText": "On juge des affirmations sur une pile cuivre et argent (Cu²⁺/Cu : 0,34 V ; Ag⁺/Ag : 0,80 V).\n« La masse de l'électrode de cuivre augmente » est fausse ; « la masse de l'électrode de cuivre diminue » est vraie.",
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p03_q6",
             "type": "mcq",
-            "prompt": "D'après la solution de l'activité, dans la pile cuivre et argent, la masse de l'électrode de cuivre :",
+            "prompt": "Dans une pile formée des couples Cu²⁺/Cu (0,34 V) et Ag⁺/Ag (0,80 V), la masse de l'électrode de cuivre :",
             "options": [
               "Augmente",
               "Diminue",
@@ -693,7 +693,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "Le métal dont l'ion est le plus concentré"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la généralisation du document : borne négative pour le métal le plus réducteur, borne positive pour le métal le moins réducteur."
+          "explanation": "Le métal le plus réducteur s'oxyde : il constitue la borne négative ; le moins réducteur forme la borne positive."
         },
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p03_q2",
@@ -750,7 +750,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p03_q6",
           "type": "mcq",
-          "prompt": "D'après la solution de l'activité, dans la pile cuivre et argent, la masse de l'électrode de cuivre :",
+          "prompt": "Dans une pile formée des couples Cu²⁺/Cu (0,34 V) et Ag⁺/Ag (0,80 V), la masse de l'électrode de cuivre :",
           "options": [
             "Augmente",
             "Diminue",
@@ -788,13 +788,13 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
       ],
       "workedExample": {
         "title": "Le signe du potentiel du zinc",
-        "statement": "Le métal zinc est plus réducteur que le dihydrogène. Que peut-on dire du signe de son potentiel d'oxydoréduction, et quelle est sa valeur dans le tableau du document ?",
+        "statement": "Le métal zinc est plus réducteur que le dihydrogène. Que peut-on dire du signe du potentiel d'oxydoréduction du couple Zn²⁺/Zn ?",
         "methodSteps": [
           "On applique la remarque du document : si le métal est plus réducteur que le dihydrogène, son potentiel est inférieur à celui de la référence.",
           "Le potentiel de référence vaut 0 V, donc le potentiel du couple du zinc est négatif.",
           "Le tableau des exemples de potentiels standards donne, pour le couple zinc, la valeur $-0{,}77$ V."
         ],
-        "conclusion": "Le potentiel du couple du zinc est négatif et vaut $-0{,}77$ V dans le tableau du document."
+        "conclusion": "Le zinc étant plus réducteur que le dihydrogène, le potentiel de son couple est inférieur à 0 V : il est négatif (il vaut −0,77 V)."
       },
       "structuredSteps": [
         {
@@ -815,7 +815,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
               "Un pont salin rempli de dihydrogène"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document décrit une électrode de platine plongeant dans une solution d'acide, tandis qu'un courant de dihydrogène barbote au-dessus d'elle."
+            "explanation": "La demi-pile à hydrogène : une électrode de platine plongée dans une solution d'acide, au-dessus de laquelle barbote un courant de dihydrogène."
           }
         },
         {
@@ -845,7 +845,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           "stepTitle": "Définition du potentiel d'oxydoréduction",
           "stepTheme": "Définition du potentiel d'oxydoréduction",
           "stepBadge": "Définition du potentiel d'oxydoréduction",
-          "paragraphText": "• Potentiel d'oxydoréduction d'un couple : force électromotrice de la pile constituée en associant la demi-pile de ce couple à la demi-pile de référence.\nLe document l'écrit comme la différence entre le potentiel de la lame du métal et celui de l'électrode standard à hydrogène.",
+          "paragraphText": "• Potentiel d'oxydoréduction d'un couple : force électromotrice de la pile constituée en associant la demi-pile de ce couple à la demi-pile de référence.\nC'est la différence entre le potentiel de la lame du métal et celui de l'électrode standard à hydrogène.",
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p04_q3",
             "type": "mcq",
@@ -857,7 +857,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
               "La somme des potentiels des deux couples"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le document définit ce potentiel comme la force électromotrice de la pile constituée avec la demi-pile à hydrogène."
+            "explanation": "Le potentiel d'un couple est la force électromotrice de la pile formée avec la demi-pile de référence à hydrogène."
           }
         },
         {
@@ -866,7 +866,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           "stepTitle": "Le signe du potentiel",
           "stepTheme": "Le signe du potentiel",
           "stepBadge": "Le signe du potentiel",
-          "paragraphText": "Remarque du document : si le métal est moins réducteur que le dihydrogène, son potentiel est positif.\nSi le métal est plus réducteur que le dihydrogène, son potentiel est négatif, comme celui du zinc.",
+          "paragraphText": "Remarque : si le métal est moins réducteur que le dihydrogène, son potentiel est positif.\nSi le métal est plus réducteur que le dihydrogène, son potentiel est négatif, comme celui du zinc.",
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p04_q4",
             "type": "mcq",
@@ -878,7 +878,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
               "Il est négatif"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "D'après la remarque du document, un métal plus réducteur que le dihydrogène a un potentiel inférieur à la référence, donc négatif."
+            "explanation": "Un métal plus réducteur que le dihydrogène a un potentiel inférieur à celui de la référence (0 V) : il est négatif."
           }
         },
         {
@@ -899,7 +899,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
               "La demi-pile fer"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document désigne la demi-pile cuivre comme électrode de référence secondaire, d'emploi plus commode et de potentiel bien connu."
+            "explanation": "L'électrode à hydrogène est délicate à réaliser : on la remplace par la demi-pile cuivre, plus commode et de potentiel bien connu (0,34 V)."
           }
         },
         {
@@ -920,7 +920,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
               "$-0{,}13$ V"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le document donne $0{,}34$ V pour le cuivre, $0$ V pour le couple hydrogène, $0{,}80$ V pour l'argent et $-0{,}13$ V pour le plomb."
+            "explanation": "Le potentiel normal du cuivre vaut 0,34 V ; seul le couple hydrogène vaut 0 V (l'argent vaut 0,80 V et le plomb −0,13 V)."
           }
         },
         {
@@ -929,11 +929,11 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           "stepTitle": "Quelques potentiels standards du tableau",
           "stepTheme": "Quelques potentiels standards du tableau",
           "stepBadge": "Quelques potentiels standards du tableau",
-          "paragraphText": "Le tableau du document donne les potentiels standards de plusieurs couples de métaux.\nOn y lit notamment $0{,}80$ V pour l'argent, $-0{,}44$ V pour le fer et $-0{,}77$ V pour le zinc.",
+          "paragraphText": "Quelques potentiels standards de couples de métaux sont à connaître.\nPar exemple : 0,80 V pour l'argent, −0,44 V pour le fer et −0,77 V pour le zinc.",
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p04_q7",
             "type": "mcq",
-            "prompt": "D'après le tableau du document, le potentiel standard du couple du fer vaut :",
+            "prompt": "Les potentiels standards de quelques couples sont : Ag⁺/Ag 0,80 V ; Cu²⁺/Cu 0,34 V ; Pb²⁺/Pb −0,13 V ; Fe²⁺/Fe −0,44 V ; Zn²⁺/Zn −0,77 V. Le potentiel standard du couple du fer vaut :",
             "options": [
               "$-0{,}44$ V",
               "$-0{,}13$ V",
@@ -957,7 +957,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "Un pont salin rempli de dihydrogène"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document décrit une électrode de platine plongeant dans une solution d'acide, tandis qu'un courant de dihydrogène barbote au-dessus d'elle."
+          "explanation": "La demi-pile à hydrogène : une électrode de platine plongée dans une solution d'acide, au-dessus de laquelle barbote un courant de dihydrogène."
         },
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p04_q2",
@@ -983,7 +983,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "La somme des potentiels des deux couples"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le document définit ce potentiel comme la force électromotrice de la pile constituée avec la demi-pile à hydrogène."
+          "explanation": "Le potentiel d'un couple est la force électromotrice de la pile formée avec la demi-pile de référence à hydrogène."
         },
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p04_q4",
@@ -996,7 +996,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "Il est négatif"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "D'après la remarque du document, un métal plus réducteur que le dihydrogène a un potentiel inférieur à la référence, donc négatif."
+          "explanation": "Un métal plus réducteur que le dihydrogène a un potentiel inférieur à celui de la référence (0 V) : il est négatif."
         },
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p04_q5",
@@ -1009,7 +1009,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "La demi-pile fer"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document désigne la demi-pile cuivre comme électrode de référence secondaire, d'emploi plus commode et de potentiel bien connu."
+          "explanation": "L'électrode à hydrogène est délicate à réaliser : on la remplace par la demi-pile cuivre, plus commode et de potentiel bien connu (0,34 V)."
         },
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p04_q6",
@@ -1022,12 +1022,12 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "$-0{,}13$ V"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le document donne $0{,}34$ V pour le cuivre, $0$ V pour le couple hydrogène, $0{,}80$ V pour l'argent et $-0{,}13$ V pour le plomb."
+          "explanation": "Le potentiel normal du cuivre vaut 0,34 V ; seul le couple hydrogène vaut 0 V (l'argent vaut 0,80 V et le plomb −0,13 V)."
         },
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p04_q7",
           "type": "mcq",
-          "prompt": "D'après le tableau du document, le potentiel standard du couple du fer vaut :",
+          "prompt": "Les potentiels standards de quelques couples sont : Ag⁺/Ag 0,80 V ; Cu²⁺/Cu 0,34 V ; Pb²⁺/Pb −0,13 V ; Fe²⁺/Fe −0,44 V ; Zn²⁺/Zn −0,77 V. Le potentiel standard du couple du fer vaut :",
           "options": [
             "$-0{,}44$ V",
             "$-0{,}13$ V",
@@ -1055,18 +1055,18 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
         {
           "name": "Pile cuivre et zinc",
           "formula": "E^\\circ = 0{,}34 - (-0{,}77) = 1{,}11\\ \\mathrm{V}",
-          "note": "Valeur du tableau du document."
+          "note": "Avec E°(Cu²⁺/Cu) = 0,34 V et E°(Zn²⁺/Zn) = −0,77 V."
         }
       ],
       "workedExample": {
-        "title": "La pile fer et argent (activité d'application)",
+        "title": "La pile fer et argent",
         "statement": "On réalise une pile avec les couples du fer, de potentiel $-0{,}44$ V, et de l'argent, de potentiel $+0{,}80$ V. Donne le pôle positif, le pôle négatif et la force électromotrice de cette pile.",
         "methodSteps": [
           "Le potentiel le plus élevé est celui de l'argent : l'électrode d'argent est la borne positive.",
           "Le potentiel le plus bas est celui du fer : l'électrode de fer est la borne négative.",
           "On calcule la différence : $0{,}80 - (-0{,}44)$, soit $1{,}24$ V."
         ],
-        "conclusion": "La borne positive est l'argent, la borne négative le fer, et la force électromotrice vaut $1{,}24$ V, comme dans la solution de l'activité."
+        "conclusion": "Le couple de potentiel le plus élevé, l'argent, forme la borne positive ; le fer est la borne négative. E° = 0,80 − (−0,44) = 1,24 V."
       },
       "structuredSteps": [
         {
@@ -1075,7 +1075,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           "stepTitle": "Définition de la force électromotrice",
           "stepTheme": "Définition de la force électromotrice",
           "stepBadge": "Définition de la force électromotrice",
-          "paragraphText": "• Force électromotrice d'une pile : différence entre le potentiel du couple dont l'électrode constitue le pôle positif et le potentiel du couple dont l'électrode constitue le pôle négatif.\nC'est aussi la réponse attendue à la première question de la situation d'évaluation.",
+          "paragraphText": "• Force électromotrice d'une pile : différence entre le potentiel du couple dont l'électrode constitue le pôle positif et le potentiel du couple dont l'électrode constitue le pôle négatif.\nElle s'écrit E° = E°(+) − E°(−) et elle est toujours positive.",
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p05_q1",
             "type": "mcq",
@@ -1087,7 +1087,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
               "La différence entre les masses des deux électrodes"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition du document, reprise dans le corrigé de la situation d'évaluation."
+            "explanation": "La f.é.m. est la différence E°(+) − E°(−) entre le potentiel du couple du pôle positif et celui du couple du pôle négatif."
           }
         },
         {
@@ -1108,7 +1108,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
               "$0{,}77$ V"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "On calcule $0{,}34 - (-0{,}77) = 1{,}11$ V : c'est la valeur du tableau des forces électromotrices du document."
+            "explanation": "E° = E°(Cu²⁺/Cu) − E°(Zn²⁺/Zn) = 0,34 − (−0,77) = 1,11 V."
           }
         },
         {
@@ -1117,7 +1117,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           "stepTitle": "Les forces électromotrices du tableau",
           "stepTheme": "Les forces électromotrices du tableau",
           "stepBadge": "Les forces électromotrices du tableau",
-          "paragraphText": "Le tableau du document donne $0{,}47$ V pour la pile cuivre et plomb et $0{,}64$ V pour la pile plomb et zinc.\nPour la pile plomb et fer, le calcul à partir des potentiels du tableau, $-0{,}13$ V et $-0{,}44$ V, donne $0{,}31$ V.",
+          "paragraphText": "Avec les potentiels standards, on calcule par exemple 0,34 − (−0,13) = 0,47 V pour la pile cuivre et plomb et −0,13 − (−0,77) = 0,64 V pour la pile plomb et zinc.\nPour la pile plomb et fer, le calcul à partir des potentiels −0,13 V et −0,44 V donne 0,31 V.",
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p05_q3",
             "type": "mcq",
@@ -1138,11 +1138,11 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           "stepTitle": "L'axe de classification des couples",
           "stepTheme": "L'axe de classification des couples",
           "stepBadge": "L'axe de classification des couples",
-          "paragraphText": "• Classification quantitative : classement des couples sur un axe de potentiels croissants, de $-0{,}77$ V pour le zinc à $0{,}80$ V pour l'argent dans les exemples du document.\nEn montant sur l'axe, le pouvoir oxydant croît ; en descendant, le pouvoir réducteur croît.",
+          "paragraphText": "• Classification quantitative : classement des couples sur un axe de potentiels croissants, par exemple de −0,77 V pour le zinc à 0,80 V pour l'argent.\nEn montant sur l'axe, le pouvoir oxydant croît ; en descendant, le pouvoir réducteur croît.",
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p05_q4",
             "type": "mcq",
-            "prompt": "Sur l'axe de classification du document, le couple placé le plus haut parmi les exemples est :",
+            "prompt": "On classe sur un axe de potentiels croissants les couples du zinc (−0,77 V), du fer (−0,44 V), de l'hydrogène (0 V) et de l'argent (0,80 V). Le couple placé le plus haut est :",
             "options": [
               "Le couple du zinc",
               "Le couple du fer",
@@ -1159,11 +1159,11 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           "stepTitle": "Potentiel, pouvoir oxydant et pouvoir réducteur",
           "stepTheme": "Potentiel, pouvoir oxydant et pouvoir réducteur",
           "stepBadge": "Potentiel, pouvoir oxydant et pouvoir réducteur",
-          "paragraphText": "Conclusion du document : plus l'oxydant d'un couple est fort, plus son potentiel est élevé.\nÀ l'inverse, plus le réducteur d'un couple est fort, plus son potentiel est faible.",
+          "paragraphText": "Conclusion : plus l'oxydant d'un couple est fort, plus son potentiel est élevé.\nÀ l'inverse, plus le réducteur d'un couple est fort, plus son potentiel est faible.",
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p05_q5",
             "type": "mcq",
-            "prompt": "D'après la conclusion du document, plus un réducteur est fort :",
+            "prompt": "Sur l'échelle des potentiels standards, plus un réducteur est fort :",
             "options": [
               "Plus le potentiel de son couple est faible",
               "Plus le potentiel de son couple est élevé",
@@ -1171,20 +1171,20 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
               "Moins il peut former une pile"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le document conclut que le réducteur le plus fort correspond au potentiel le plus faible, et l'oxydant le plus fort au potentiel le plus élevé."
+            "explanation": "Le réducteur le plus fort correspond au potentiel le plus faible, et l'oxydant le plus fort au potentiel le plus élevé."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "piege",
-          "stepTitle": "Comparer deux oxydants (exercice 5)",
-          "stepTheme": "Comparer deux oxydants (exercice 5)",
-          "stepBadge": "Comparer deux oxydants (exercice 5)",
-          "paragraphText": "Piège : comparer les pouvoirs oxydants à partir des métaux au lieu des potentiels des couples.\nDans l'exercice 5, le potentiel du cuivre, $0{,}34$ V, est supérieur à celui de l'étain, $-0{,}14$ V : l'ion cuivre est donc l'oxydant le plus fort.",
+          "stepTitle": "Comparer deux oxydants",
+          "stepTheme": "Comparer deux oxydants",
+          "stepBadge": "Comparer deux oxydants",
+          "paragraphText": "Piège : comparer les pouvoirs oxydants à partir des métaux au lieu des potentiels des couples.\nPar exemple, le potentiel du cuivre, 0,34 V, est supérieur à celui de l'étain, −0,14 V : l'ion cuivre est donc l'oxydant le plus fort.",
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p05_q6",
             "type": "mcq",
-            "prompt": "D'après la solution de l'exercice 5, l'oxydant le plus fort entre les ions cuivre et les ions étain est :",
+            "prompt": "Les potentiels standards valent 0,34 V pour le couple Cu²⁺/Cu et −0,14 V pour le couple Sn²⁺/Sn. L'oxydant le plus fort entre les ions cuivre et les ions étain est :",
             "options": [
               "L'ion étain, car son potentiel est négatif",
               "L'ion cuivre, car le potentiel de son couple est le plus élevé",
@@ -1198,14 +1198,14 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
         {
           "stepNumber": 7,
           "stepKind": "exemple",
-          "stepTitle": "Retrouver un potentiel inconnu (exercice 5)",
-          "stepTheme": "Retrouver un potentiel inconnu (exercice 5)",
-          "stepBadge": "Retrouver un potentiel inconnu (exercice 5)",
-          "paragraphText": "Dans l'exercice 5, une pile cuivre et étain a pour pôle négatif l'électrode d'étain et une force électromotrice de $0{,}48$ V.\nOn en déduit le potentiel de l'étain : $0{,}34 - 0{,}48$, soit $-0{,}14$ V.",
+          "stepTitle": "Retrouver un potentiel inconnu",
+          "stepTheme": "Retrouver un potentiel inconnu",
+          "stepBadge": "Retrouver un potentiel inconnu",
+          "paragraphText": "Exemple : une pile cuivre et étain a pour pôle négatif l'électrode d'étain et une force électromotrice de 0,48 V.\nOn en déduit le potentiel de l'étain : 0,34 − 0,48, soit −0,14 V.",
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p05_q7",
             "type": "mcq",
-            "prompt": "D'après l'exercice 5, le potentiel standard du couple de l'étain vaut :",
+            "prompt": "Une pile cuivre et étain a une force électromotrice de 0,48 V ; l'électrode d'étain est le pôle négatif et E°(Cu²⁺/Cu) = 0,34 V. Le potentiel standard du couple de l'étain vaut :",
             "options": [
               "$0{,}82$ V",
               "$0{,}14$ V",
@@ -1229,7 +1229,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "La différence entre les masses des deux électrodes"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition du document, reprise dans le corrigé de la situation d'évaluation."
+          "explanation": "La f.é.m. est la différence E°(+) − E°(−) entre le potentiel du couple du pôle positif et celui du couple du pôle négatif."
         },
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p05_q2",
@@ -1242,7 +1242,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "$0{,}77$ V"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "On calcule $0{,}34 - (-0{,}77) = 1{,}11$ V : c'est la valeur du tableau des forces électromotrices du document."
+          "explanation": "E° = E°(Cu²⁺/Cu) − E°(Zn²⁺/Zn) = 0,34 − (−0,77) = 1,11 V."
         },
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p05_q3",
@@ -1260,7 +1260,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p05_q4",
           "type": "mcq",
-          "prompt": "Sur l'axe de classification du document, le couple placé le plus haut parmi les exemples est :",
+          "prompt": "On classe sur un axe de potentiels croissants les couples du zinc (−0,77 V), du fer (−0,44 V), de l'hydrogène (0 V) et de l'argent (0,80 V). Le couple placé le plus haut est :",
           "options": [
             "Le couple du zinc",
             "Le couple du fer",
@@ -1273,7 +1273,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p05_q5",
           "type": "mcq",
-          "prompt": "D'après la conclusion du document, plus un réducteur est fort :",
+          "prompt": "Sur l'échelle des potentiels standards, plus un réducteur est fort :",
           "options": [
             "Plus le potentiel de son couple est faible",
             "Plus le potentiel de son couple est élevé",
@@ -1281,12 +1281,12 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "Moins il peut former une pile"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le document conclut que le réducteur le plus fort correspond au potentiel le plus faible, et l'oxydant le plus fort au potentiel le plus élevé."
+          "explanation": "Le réducteur le plus fort correspond au potentiel le plus faible, et l'oxydant le plus fort au potentiel le plus élevé."
         },
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p05_q6",
           "type": "mcq",
-          "prompt": "D'après la solution de l'exercice 5, l'oxydant le plus fort entre les ions cuivre et les ions étain est :",
+          "prompt": "Les potentiels standards valent 0,34 V pour le couple Cu²⁺/Cu et −0,14 V pour le couple Sn²⁺/Sn. L'oxydant le plus fort entre les ions cuivre et les ions étain est :",
           "options": [
             "L'ion étain, car son potentiel est négatif",
             "L'ion cuivre, car le potentiel de son couple est le plus élevé",
@@ -1299,7 +1299,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p05_q7",
           "type": "mcq",
-          "prompt": "D'après l'exercice 5, le potentiel standard du couple de l'étain vaut :",
+          "prompt": "Une pile cuivre et étain a une force électromotrice de 0,48 V ; l'électrode d'étain est le pôle négatif et E°(Cu²⁺/Cu) = 0,34 V. Le potentiel standard du couple de l'étain vaut :",
           "options": [
             "$0{,}82$ V",
             "$0{,}14$ V",
@@ -1316,34 +1316,34 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
       "order": 6,
       "title": "Prévision des réactions et piles usuelles",
       "summary": "Prévoir la réaction spontanée entre deux couples et connaître quelques piles électrochimiques usuelles.",
-      "conceptExplanation": "D'après le document, la seule réaction spontanée possible entre deux couples oxydant et réducteur est celle entre l'oxydant le plus fort et le réducteur le plus fort.\nOn le vérifie avec les potentiels : l'ion hydrogène réagit avec le manganèse, de potentiel $-1{,}18$ V, mais pas avec le platine, de potentiel $1{,}2$ V (exercice 2).\nLe document présente ensuite quelques piles : la pile de Volta, inventée en 1800, la pile Leclanché, première pile saline, la pile alcaline, dont l'électrolyte est basique, et les accumulateurs, qui peuvent être rechargés par électrolyse.",
+      "conceptExplanation": "La seule réaction spontanée possible entre deux couples oxydant et réducteur est celle entre l'oxydant le plus fort et le réducteur le plus fort.\nOn le vérifie avec les potentiels : l'ion hydrogène réagit avec le manganèse, de potentiel −1,18 V, mais pas avec le platine, de potentiel 1,2 V.\nQuelques piles usuelles : la pile de Volta, inventée en 1800, la pile Leclanché, première pile saline, la pile alcaline, dont l'électrolyte est basique, et les accumulateurs, qui peuvent être rechargés par électrolyse.",
       "keyRule": "Réaction spontanée : l'oxydant le plus fort (potentiel le plus élevé) réagit avec le réducteur le plus fort (potentiel le plus faible).",
       "formulas": [
         {
-          "name": "Pile de Volta : bilan donné par le document",
+          "name": "Pile de Volta : bilan",
           "formula": "\\mathrm{Zn + 2\\,H_2O \\longrightarrow Zn^{2+} + 2\\,HO^- + H_2}",
           "note": "Pile inventée en 1800 par Alessandro Volta."
         },
         {
-          "name": "Pile Leclanché : bilan donné par le document",
+          "name": "Pile Leclanché : bilan",
           "formula": "\\mathrm{Zn + 2\\,MnO_2 + 2\\,H^+ \\longrightarrow Zn^{2+} + 2\\,MnO(OH)}",
           "note": "Première pile saline, inventée par Georges Leclanché."
         },
         {
-          "name": "Réaction du manganèse avec l'acide (exercice 2)",
+          "name": "Réaction du manganèse avec un acide",
           "formula": "\\mathrm{Mn + 2\\,H^+ \\longrightarrow H_2 + Mn^{2+}}",
           "note": "Le potentiel du manganèse est inférieur à celui du couple hydrogène."
         }
       ],
       "workedExample": {
-        "title": "La réaction entre le magnésium et les ions or (exercice 3)",
+        "title": "La réaction entre le magnésium et les ions or",
         "statement": "Les potentiels normaux valent $1{,}5$ V pour le couple de l'or et $-2{,}37$ V pour le couple du magnésium. Détermine la réaction possible entre ces couples et écris son équation-bilan.",
         "methodSteps": [
           "Le potentiel de l'or est supérieur à celui du magnésium : les ions or sont l'oxydant le plus fort et le magnésium le réducteur le plus fort.",
           "Oxydation : $\\mathrm{Mg \\longrightarrow Mg^{2+} + 2\\,e^-}$, à multiplier par 3 pour échanger 6 électrons.",
           "Réduction : $\\mathrm{Au^{3+} + 3\\,e^- \\longrightarrow Au}$, à multiplier par 2 pour échanger 6 électrons."
         ],
-        "conclusion": "L'équation-bilan est $\\mathrm{3\\,Mg + 2\\,Au^{3+} \\longrightarrow 3\\,Mg^{2+} + 2\\,Au}$, comme dans la solution de l'exercice 3."
+        "conclusion": "L'oxydant le plus fort est Au³⁺ (1,5 V) et le réducteur le plus fort Mg (−2,37 V). Mg cède 2 électrons et Au³⁺ en capte 3 : on équilibre avec 3 Mg et 2 Au³⁺, d'où $\\mathrm{3\\,Mg + 2\\,Au^{3+} \\longrightarrow 3\\,Mg^{2+} + 2\\,Au}$."
       },
       "structuredSteps": [
         {
@@ -1364,7 +1364,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
               "Les deux réducteurs des deux couples"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la règle énoncée dans la partie « Prévision des réactions » du document."
+            "explanation": "Entre deux couples, la réaction spontanée a lieu entre l'oxydant le plus fort et le réducteur le plus fort."
           }
         },
         {
@@ -1373,11 +1373,11 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           "stepTitle": "Comparer les potentiels pour prévoir",
           "stepTheme": "Comparer les potentiels pour prévoir",
           "stepBadge": "Comparer les potentiels pour prévoir",
-          "paragraphText": "Méthode de l'exercice 2 : comparer le potentiel de chaque couple à celui du couple hydrogène, placé à l'origine de la classification avec 0 V.\nUn métal de potentiel inférieur à 0 V est attaqué par les ions hydrogène ; un métal de potentiel supérieur ne l'est pas.",
+          "paragraphText": "Méthode : comparer le potentiel de chaque couple à celui du couple hydrogène, placé à l'origine de la classification avec 0 V.\nUn métal de potentiel inférieur à 0 V est attaqué par les ions hydrogène ; un métal de potentiel supérieur ne l'est pas.",
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p06_q2",
             "type": "mcq",
-            "prompt": "D'après l'exercice 2, l'acide chlorhydrique peut réagir avec le manganèse, de potentiel $-1{,}18$ V, parce que ce potentiel est :",
+            "prompt": "L'acide chlorhydrique (ions H⁺, couple H⁺/H₂ de potentiel 0 V) peut réagir avec le manganèse, de potentiel −1,18 V, parce que ce potentiel est :",
             "options": [
               "Supérieur à celui du couple hydrogène",
               "Égal à celui du platine",
@@ -1394,7 +1394,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           "stepTitle": "Le platine n'est pas attaqué par l'acide",
           "stepTheme": "Le platine n'est pas attaqué par l'acide",
           "stepBadge": "Le platine n'est pas attaqué par l'acide",
-          "paragraphText": "Le potentiel du couple du platine vaut $1{,}2$ V, supérieur à celui du couple hydrogène.\nLa solution de l'exercice 2 conclut donc que les ions hydrogène ne peuvent pas réagir avec le platine.",
+          "paragraphText": "Le potentiel du couple du platine vaut 1,2 V, supérieur à celui du couple hydrogène.\nLes ions hydrogène ne peuvent donc pas réagir avec le platine.",
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p06_q3",
             "type": "mcq",
@@ -1419,7 +1419,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p06_q4",
             "type": "mcq",
-            "prompt": "La pile Leclanché est présentée dans le document comme :",
+            "prompt": "Parmi les piles usuelles, la pile Leclanché, inventée par Georges Leclanché, est :",
             "options": [
               "La première pile alcaline",
               "La première pile rechargeable",
@@ -1427,7 +1427,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
               "La pile inventée par Volta en 1800"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le document attribue à Georges Leclanché l'invention de la première pile saline ; la pile de 1800 est celle de Volta."
+            "explanation": "Georges Leclanché a inventé la première pile saline (elle contient un sel) ; la pile de 1800 est celle de Volta."
           }
         },
         {
@@ -1436,7 +1436,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           "stepTitle": "Pile alcaline et accumulateurs",
           "stepTheme": "Pile alcaline et accumulateurs",
           "stepBadge": "Pile alcaline et accumulateurs",
-          "paragraphText": "• Pile alcaline : pile dont l'électrolyte est alcalin, c'est-à-dire basique ; le document cite en exemple la pile Duracell.\n• Accumulateurs : composants qui peuvent être rechargés, en branchant un générateur qui impose un courant de sens inverse, par électrolyse.",
+          "paragraphText": "• Pile alcaline : pile dont l'électrolyte est alcalin, c'est-à-dire basique ; la plupart des piles du commerce sont des piles alcalines.\n• Accumulateurs : composants qui peuvent être rechargés, en branchant un générateur qui impose un courant de sens inverse, par électrolyse.",
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p06_q5",
             "type": "mcq",
@@ -1448,7 +1448,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
               "Le fonctionnement est toujours réversible"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du document, qui cite la pile Duracell comme exemple de pile alcaline."
+            "explanation": "Une pile alcaline a un électrolyte alcalin, c'est-à-dire basique."
           }
         },
         {
@@ -1457,11 +1457,11 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           "stepTitle": "Une pile usagée ne se recharge pas",
           "stepTheme": "Une pile usagée ne se recharge pas",
           "stepBadge": "Une pile usagée ne se recharge pas",
-          "paragraphText": "Piège : vouloir recharger une pile ordinaire usagée comme un accumulateur.\nLa remarque du document précise qu'une pile neuve est chargée, qu'elle se décharge à l'usage quand l'un des réactifs est entièrement consommé, et qu'elle ne doit pas être rechargée ; seuls les accumulateurs sont rechargeables.",
+          "paragraphText": "Piège : vouloir recharger une pile ordinaire usagée comme un accumulateur.\nUne pile neuve est chargée ; elle se décharge à l'usage, jusqu'à ce que l'un des réactifs soit entièrement consommé, et elle ne doit pas être rechargée : seuls les accumulateurs sont rechargeables.",
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p06_q6",
             "type": "mcq",
-            "prompt": "D'après la remarque du document, une pile ordinaire usagée :",
+            "prompt": "Une pile ordinaire usagée, dont l'un des réactifs est entièrement consommé :",
             "options": [
               "Se rebranche comme un accumulateur",
               "Ne doit pas être rechargée, car l'un de ses réactifs est entièrement consommé",
@@ -1469,20 +1469,20 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
               "Se recharge en ajoutant du pont salin"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document distingue les piles, non rechargeables, des accumulateurs, qui se rechargent par électrolyse avec un courant de sens inverse."
+            "explanation": "Les piles ordinaires ne sont pas rechargeables ; seuls les accumulateurs se rechargent, par électrolyse avec un courant de sens inverse."
           }
         },
         {
           "stepNumber": 7,
           "stepKind": "exemple",
-          "stepTitle": "Les deux piles de la situation d'évaluation",
-          "stepTheme": "Les deux piles de la situation d'évaluation",
-          "stepBadge": "Les deux piles de la situation d'évaluation",
-          "paragraphText": "La situation d'évaluation forme une pile zinc et argent, de force électromotrice $1{,}56$ V, et une pile cuivre et mercure, de force électromotrice $0{,}52$ V.\nPour la première, le bilan s'écrit avec deux ions argent, car chaque ion argent ne capte qu'un seul électron.",
+          "stepTitle": "Deux piles à équilibrer",
+          "stepTheme": "Deux piles à équilibrer",
+          "stepBadge": "Deux piles à équilibrer",
+          "paragraphText": "Exemples : une pile zinc et argent a une force électromotrice de 1,56 V, et une pile cuivre et mercure une force électromotrice de 0,52 V.\nPour la première, le bilan s'écrit avec deux ions argent, car chaque ion argent ne capte qu'un seul électron.",
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p06_q7",
             "type": "mcq",
-            "prompt": "D'après le corrigé de la situation d'évaluation, l'équation-bilan de la pile zinc et argent est :",
+            "prompt": "Dans une pile zinc et argent, le zinc s'oxyde (Zn → Zn²⁺ + 2 e⁻) et les ions argent se réduisent (Ag⁺ + e⁻ → Ag). L'équation-bilan de cette pile est :",
             "options": [
               "$\\mathrm{Zn + Ag^+ \\longrightarrow Zn^{2+} + Ag}$",
               "$\\mathrm{2\\,Zn + Ag^+ \\longrightarrow 2\\,Zn^{2+} + Ag}$",
@@ -1506,12 +1506,12 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "Les deux réducteurs des deux couples"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la règle énoncée dans la partie « Prévision des réactions » du document."
+          "explanation": "Entre deux couples, la réaction spontanée a lieu entre l'oxydant le plus fort et le réducteur le plus fort."
         },
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p06_q2",
           "type": "mcq",
-          "prompt": "D'après l'exercice 2, l'acide chlorhydrique peut réagir avec le manganèse, de potentiel $-1{,}18$ V, parce que ce potentiel est :",
+          "prompt": "L'acide chlorhydrique (ions H⁺, couple H⁺/H₂ de potentiel 0 V) peut réagir avec le manganèse, de potentiel −1,18 V, parce que ce potentiel est :",
           "options": [
             "Supérieur à celui du couple hydrogène",
             "Égal à celui du platine",
@@ -1537,7 +1537,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p06_q4",
           "type": "mcq",
-          "prompt": "La pile Leclanché est présentée dans le document comme :",
+          "prompt": "Parmi les piles usuelles, la pile Leclanché, inventée par Georges Leclanché, est :",
           "options": [
             "La première pile alcaline",
             "La première pile rechargeable",
@@ -1545,7 +1545,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "La pile inventée par Volta en 1800"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le document attribue à Georges Leclanché l'invention de la première pile saline ; la pile de 1800 est celle de Volta."
+          "explanation": "Georges Leclanché a inventé la première pile saline (elle contient un sel) ; la pile de 1800 est celle de Volta."
         },
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p06_q5",
@@ -1558,12 +1558,12 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "Le fonctionnement est toujours réversible"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du document, qui cite la pile Duracell comme exemple de pile alcaline."
+          "explanation": "Une pile alcaline a un électrolyte alcalin, c'est-à-dire basique."
         },
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p06_q6",
           "type": "mcq",
-          "prompt": "D'après la remarque du document, une pile ordinaire usagée :",
+          "prompt": "Une pile ordinaire usagée, dont l'un des réactifs est entièrement consommé :",
           "options": [
             "Se rebranche comme un accumulateur",
             "Ne doit pas être rechargée, car l'un de ses réactifs est entièrement consommé",
@@ -1571,12 +1571,12 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "Se recharge en ajoutant du pont salin"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document distingue les piles, non rechargeables, des accumulateurs, qui se rechargent par électrolyse avec un courant de sens inverse."
+          "explanation": "Les piles ordinaires ne sont pas rechargeables ; seuls les accumulateurs se rechargent, par électrolyse avec un courant de sens inverse."
         },
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p06_q7",
           "type": "mcq",
-          "prompt": "D'après le corrigé de la situation d'évaluation, l'équation-bilan de la pile zinc et argent est :",
+          "prompt": "Dans une pile zinc et argent, le zinc s'oxyde (Zn → Zn²⁺ + 2 e⁻) et les ions argent se réduisent (Ag⁺ + e⁻ → Ag). L'équation-bilan de cette pile est :",
           "options": [
             "$\\mathrm{Zn + Ag^+ \\longrightarrow Zn^{2+} + Ag}$",
             "$\\mathrm{2\\,Zn + Ag^+ \\longrightarrow 2\\,Zn^{2+} + Ag}$",
