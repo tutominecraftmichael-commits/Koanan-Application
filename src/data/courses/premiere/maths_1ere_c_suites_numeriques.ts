@@ -27,7 +27,7 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Les cinq premiers termes de l’exercice 3",
+        "title": "Les cinq premiers termes de $U_n = -5n + n^2$",
         "statement": "Calcule les cinq premiers termes de la suite de terme général $U_n = -5n + n^2$.",
         "methodSteps": [
           "On remplace $n$ par $0$ : $U_0 = 0$.",
@@ -85,7 +85,7 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "stepTitle": "Calculer les premiers termes d’une suite explicite",
           "stepTheme": "Calculer les premiers termes d’une suite explicite",
           "stepBadge": "Calculer les premiers termes d’une suite explicite",
-          "paragraphText": "• Exercice 3 de la leçon : pour la suite de terme général $U_n = -5n + n^2$, on remplace $n$ par $0$, $1$, $2$, $3$ puis $4$.\nOn obtient successivement $0$, $-4$, $-6$, $-6$ et $-4$.",
+          "paragraphText": "• Exemple : pour la suite de terme général $U_n = -5n + n^2$, on remplace $n$ par $0$, $1$, $2$, $3$ puis $4$.\nOn obtient successivement $0$, $-4$, $-6$, $-6$ et $-4$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p01_q3",
             "type": "mcq",
@@ -127,7 +127,7 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "stepTitle": "Ne pas confondre indice et valeur du terme",
           "stepTheme": "Ne pas confondre indice et valeur du terme",
           "stepBadge": "Ne pas confondre indice et valeur du terme",
-          "paragraphText": "• Piège : l’indice $n$ indique la position du terme, pas sa valeur.\nPour la suite de l’exercice 3, les termes d’indices $2$ et $3$ ont la même valeur $-6$ : deux indices différents peuvent donner le même terme.",
+          "paragraphText": "• Piège : l’indice $n$ indique la position du terme, pas sa valeur.\nPour la suite $U_n = -5n + n^2$, les termes d’indices $2$ et $3$ ont la même valeur $-6$ : deux indices différents peuvent donner le même terme.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p01_q5",
             "type": "mcq",
@@ -145,14 +145,14 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Lire les cinq premiers termes de l’exercice 3",
-          "stepTheme": "Lire les cinq premiers termes de l’exercice 3",
-          "stepBadge": "Lire les cinq premiers termes de l’exercice 3",
-          "paragraphText": "• Exercice 3 de la leçon : les cinq premiers termes de la suite $U_n = -5n + n^2$ sont ceux d’indices $0$ à $4$.\nDans l’ordre, ce sont $0$, $-4$, $-6$, $-6$ et $-4$.",
+          "stepTitle": "Lister les cinq premiers termes",
+          "stepTheme": "Lister les cinq premiers termes",
+          "stepBadge": "Lister les cinq premiers termes",
+          "paragraphText": "• Exemple : les cinq premiers termes de la suite $U_n = -5n + n^2$ sont ceux d’indices $0$ à $4$.\nDans l’ordre, ce sont $0$, $-4$, $-6$, $-6$ et $-4$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p01_q6",
             "type": "mcq",
-            "prompt": "La liste des termes $U_0$ à $U_4$ de cette suite est :",
+            "prompt": "Pour la suite $U_n = -5n + n^2$, la liste des termes $U_0$ à $U_4$ est :",
             "options": [
               "$0$, $-4$, $-6$, $-6$, $-4$",
               "$0$, $-5$, $-6$, $-5$, $0$",
@@ -233,7 +233,7 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p01_q6",
           "type": "mcq",
-          "prompt": "La liste des termes $U_0$ à $U_4$ de cette suite est :",
+          "prompt": "Pour la suite $U_n = -5n + n^2$, la liste des termes $U_0$ à $U_4$ est :",
           "options": [
             "$0$, $-4$, $-6$, $-6$, $-4$",
             "$0$, $-5$, $-6$, $-5$, $0$",
@@ -490,7 +490,7 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
       "keyRule": "Le graphique d’une suite vit sur les abscisses entières ; la bissectrice sert de pont entre deux termes consécutifs.",
       "formulas": [],
       "workedExample": {
-        "title": "Les quatre premiers termes de l’exercice 9",
+        "title": "Placer les premiers termes sur l’axe des abscisses",
         "statement": "Pour la suite définie par $U_0 = 1$ et $U_{n+1} = 2U_n + 1$, détermine les termes à représenter sur l’axe des abscisses.",
         "methodSteps": [
           "Le terme de départ est $U_0 = 1$.",
@@ -587,14 +587,14 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "L’exercice 9 : quatre termes sur l’axe des abscisses",
-          "stepTheme": "L’exercice 9 : quatre termes sur l’axe des abscisses",
-          "stepBadge": "L’exercice 9 : quatre termes sur l’axe des abscisses",
-          "paragraphText": "• Exercice 9 de la leçon : on représente sur l’axe des abscisses les quatre premiers termes de la suite définie par $U_0 = 1$ et $U_{n+1} = 2U_n + 1$.\nPar le calcul, ces termes sont $1$, $3$, $7$ et $15$ : ce sont eux que la construction place sur l’axe.",
+          "stepTitle": "Quatre termes sur l’axe des abscisses",
+          "stepTheme": "Quatre termes sur l’axe des abscisses",
+          "stepBadge": "Quatre termes sur l’axe des abscisses",
+          "paragraphText": "• Exemple : on représente sur l’axe des abscisses les quatre premiers termes de la suite définie par $U_0 = 1$ et $U_{n+1} = 2U_n + 1$.\nPar le calcul, ces termes sont $1$, $3$, $7$ et $15$ : ce sont eux que la construction place sur l’axe.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p03_q5",
             "type": "mcq",
-            "prompt": "Les quatre premiers termes de cette suite sont :",
+            "prompt": "La suite est définie par $U_0 = 1$ et $U_{n+1} = 2U_n + 1$. Ses quatre premiers termes sont :",
             "options": [
               "$1$, $3$, $5$, $7$",
               "$1$, $3$, $7$, $15$",
@@ -683,7 +683,7 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p03_q5",
           "type": "mcq",
-          "prompt": "Les quatre premiers termes de cette suite sont :",
+          "prompt": "La suite est définie par $U_0 = 1$ et $U_{n+1} = 2U_n + 1$. Ses quatre premiers termes sont :",
           "options": [
             "$1$, $3$, $5$, $7$",
             "$1$, $3$, $7$, $15$",
@@ -726,7 +726,7 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le terme général de l’exercice de fixation",
+        "title": "Le terme général d’une suite arithmétique",
         "statement": "Exprime en fonction de $n$ le terme général de la suite arithmétique de raison $-4$ et de premier terme $U_0 = 5$.",
         "methodSteps": [
           "On utilise le cas particulier $U_n = U_0 + n \\times r$.",
@@ -809,14 +809,14 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "L’exercice de fixation : raison négative",
-          "stepTheme": "L’exercice de fixation : raison négative",
-          "stepBadge": "L’exercice de fixation : raison négative",
-          "paragraphText": "• Exercice de fixation : la suite arithmétique de raison $-4$ et de premier terme $U_0 = 5$ a pour terme général $U_n = 5 + (-4) \\times n$.\nOn retient l’écriture simplifiée $U_n = 5 - 4n$.",
+          "stepTitle": "Une raison négative",
+          "stepTheme": "Une raison négative",
+          "stepBadge": "Une raison négative",
+          "paragraphText": "• Exemple : la suite arithmétique de raison $-4$ et de premier terme $U_0 = 5$ a pour terme général $U_n = 5 + (-4) \\times n$.\nOn retient l’écriture simplifiée $U_n = 5 - 4n$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p04_q4",
             "type": "mcq",
-            "prompt": "Le terme général de cette suite est :",
+            "prompt": "Le terme général de la suite arithmétique de raison $-4$ et de premier terme $U_0 = 5$ est :",
             "options": [
               "$U_n = 5 - 4n$",
               "$U_n = -4 + 5n$",
@@ -833,11 +833,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "stepTitle": "Partir d’un terme autre que le premier",
           "stepTheme": "Partir d’un terme autre que le premier",
           "stepBadge": "Partir d’un terme autre que le premier",
-          "paragraphText": "• Exercice 4 de la leçon : la suite arithmétique de premier terme connu $U_2 = 5$ et de raison $-3$ vérifie $U_n = U_2 + (n - 2) \\times (-3)$.\nLe développement donne $U_n = -3n + 11$.",
+          "paragraphText": "• Exemple : la suite arithmétique de premier terme connu $U_2 = 5$ et de raison $-3$ vérifie $U_n = U_2 + (n - 2) \\times (-3)$.\nLe développement donne $U_n = -3n + 11$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p04_q5",
             "type": "mcq",
-            "prompt": "Le terme général de cette suite est :",
+            "prompt": "Le terme général de la suite arithmétique de raison $-3$ telle que $U_2 = 5$ est :",
             "options": [
               "$U_n = -3n + 5$",
               "$U_n = 3n + 11$",
@@ -854,11 +854,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "stepTitle": "Retrouver la raison entre deux termes éloignés",
           "stepTheme": "Retrouver la raison entre deux termes éloignés",
           "stepBadge": "Retrouver la raison entre deux termes éloignés",
-          "paragraphText": "• Exercice 5 de la leçon : pour une suite arithmétique, $U_9 = U_6 + 3 \\times r$, car trois pas séparent les indices $6$ et $9$.\nAvec $U_6 = -3$ et $U_9 = -6$, on obtient $3 \\times r = -3$. Le piège serait de diviser par l’écart des valeurs au lieu de l’écart des indices.",
+          "paragraphText": "• Exemple : pour une suite arithmétique, $U_9 = U_6 + 3 \\times r$, car trois pas séparent les indices $6$ et $9$.\nAvec $U_6 = -3$ et $U_9 = -6$, on obtient $3 \\times r = -3$. Le piège serait de diviser par l’écart des valeurs au lieu de l’écart des indices.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p04_q6",
             "type": "mcq",
-            "prompt": "La raison de cette suite est :",
+            "prompt": "Une suite arithmétique vérifie $U_6 = -3$ et $U_9 = -6$. Sa raison est :",
             "options": [
               "$-3$",
               "$1$",
@@ -913,7 +913,7 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p04_q4",
           "type": "mcq",
-          "prompt": "Le terme général de cette suite est :",
+          "prompt": "Le terme général de la suite arithmétique de raison $-4$ et de premier terme $U_0 = 5$ est :",
           "options": [
             "$U_n = 5 - 4n$",
             "$U_n = -4 + 5n$",
@@ -926,7 +926,7 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p04_q5",
           "type": "mcq",
-          "prompt": "Le terme général de cette suite est :",
+          "prompt": "Le terme général de la suite arithmétique de raison $-3$ telle que $U_2 = 5$ est :",
           "options": [
             "$U_n = -3n + 5$",
             "$U_n = 3n + 11$",
@@ -939,7 +939,7 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p04_q6",
           "type": "mcq",
-          "prompt": "La raison de cette suite est :",
+          "prompt": "Une suite arithmétique vérifie $U_6 = -3$ et $U_9 = -6$. Sa raison est :",
           "options": [
             "$-3$",
             "$1$",
@@ -1068,7 +1068,7 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "stepTitle": "La somme des cent premiers nombres impairs",
           "stepTheme": "La somme des cent premiers nombres impairs",
           "stepBadge": "La somme des cent premiers nombres impairs",
-          "paragraphText": "• Exercice 7 de la leçon : la suite $U_n = 2n + 1$ est arithmétique de raison $2$ ; ses termes sont les nombres impairs.\nLa somme des cent premiers nombres impairs est la somme des termes d’indices $0$ à $99$, avec $U_{99} = 199$.",
+          "paragraphText": "• Exemple : la suite $U_n = 2n + 1$ est arithmétique de raison $2$ ; ses termes sont les nombres impairs.\nLa somme des cent premiers nombres impairs est la somme des termes d’indices $0$ à $99$, avec $U_{99} = 199$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p05_q5",
             "type": "mcq",
@@ -1204,7 +1204,7 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le terme général de l’exercice de fixation",
+        "title": "Le terme général d’une suite arithmétique",
         "statement": "Exprime en fonction de $n$ le terme général de la suite géométrique de raison $3$ et de premier terme $V_1 = 3$.",
         "methodSteps": [
           "On utilise le cas particulier $V_n = V_1 \\times q^{n - 1}$ pour $n \\geq 1$.",
@@ -1287,14 +1287,14 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "L’exercice de fixation : une puissance pure",
-          "stepTheme": "L’exercice de fixation : une puissance pure",
-          "stepBadge": "L’exercice de fixation : une puissance pure",
-          "paragraphText": "• Exercice de fixation : la suite géométrique de raison $3$ et de premier terme $V_1 = 3$ vérifie $V_n = 3 \\times 3^{n - 1}$.\nLes puissances se rejoignent : le terme général est une puissance pure de $3$.",
+          "stepTitle": "Une puissance pure",
+          "stepTheme": "Une puissance pure",
+          "stepBadge": "Une puissance pure",
+          "paragraphText": "• Exemple : la suite géométrique de raison $3$ et de premier terme $V_1 = 3$ vérifie $V_n = 3 \\times 3^{n - 1}$.\nLes puissances se rejoignent : le terme général est une puissance pure de $3$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p06_q4",
             "type": "mcq",
-            "prompt": "Le terme général de cette suite est :",
+            "prompt": "Le terme général de la suite géométrique de raison $3$ et de premier terme $V_1 = 3$ est :",
             "options": [
               "$V_n = 3n$",
               "$V_n = 3 + 3^{n - 1}$",
@@ -1308,14 +1308,14 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Le terme général de l’exercice 2",
-          "stepTheme": "Le terme général de l’exercice 2",
-          "stepBadge": "Le terme général de l’exercice 2",
-          "paragraphText": "• Exercice 2 de la leçon : la suite géométrique définie par $V_1 = -2$ et $V_{n+1} = -5 \\times V_n$ a pour raison $-5$.\nSon terme général s’écrit donc à partir de $V_1$ avec la puissance $n - 1$.",
+          "stepTitle": "Une raison négative pour une suite géométrique",
+          "stepTheme": "Une raison négative pour une suite géométrique",
+          "stepBadge": "Une raison négative pour une suite géométrique",
+          "paragraphText": "• Exemple : la suite géométrique définie par $V_1 = -2$ et $V_{n+1} = -5 \\times V_n$ a pour raison $-5$.\nSon terme général s’écrit donc à partir de $V_1$ avec la puissance $n - 1$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p06_q5",
             "type": "mcq",
-            "prompt": "Le terme général de cette suite est :",
+            "prompt": "Le terme général de la suite géométrique définie par $V_1 = -2$ et $V_{n+1} = -5 \\times V_n$ est :",
             "options": [
               "$V_n = -2 \\times (-5)^n$",
               "$V_n = -2 \\times 5^{n - 1}$",
@@ -1329,14 +1329,14 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "piege",
-          "stepTitle": "Retrouver la raison au carré : l’exercice 6",
-          "stepTheme": "Retrouver la raison au carré : l’exercice 6",
-          "stepBadge": "Retrouver la raison au carré : l’exercice 6",
-          "paragraphText": "• Exercice 6 de la leçon : pour une suite géométrique, $V_3 = q^2 \\times V_1$, car deux multiplications séparent les indices $1$ et $3$.\nAvec $V_1 = -\\frac{3}{2}$ et $V_3 = -\\frac{27}{2}$, on obtient $q^2 = 9$ : le piège est d’oublier que deux raisons sont possibles.",
+          "stepTitle": "Retrouver la raison à partir de son carré",
+          "stepTheme": "Retrouver la raison à partir de son carré",
+          "stepBadge": "Retrouver la raison à partir de son carré",
+          "paragraphText": "• Exemple : pour une suite géométrique, $V_3 = q^2 \\times V_1$, car deux multiplications séparent les indices $1$ et $3$.\nAvec $V_1 = -\\frac{3}{2}$ et $V_3 = -\\frac{27}{2}$, on obtient $q^2 = 9$ : le piège est d’oublier que deux raisons sont possibles.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p06_q6",
             "type": "mcq",
-            "prompt": "Les valeurs possibles de la raison dans cet exercice sont :",
+            "prompt": "Une suite géométrique vérifie $V_1 = -\\frac{3}{2}$ et $V_3 = -\\frac{27}{2}$. Les valeurs possibles de sa raison sont :",
             "options": [
               "$q = 3$ seulement",
               "$q = 9$ ou $q = -9$",
@@ -1391,7 +1391,7 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p06_q4",
           "type": "mcq",
-          "prompt": "Le terme général de cette suite est :",
+          "prompt": "Le terme général de la suite géométrique de raison $3$ et de premier terme $V_1 = 3$ est :",
           "options": [
             "$V_n = 3n$",
             "$V_n = 3 + 3^{n - 1}$",
@@ -1404,7 +1404,7 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p06_q5",
           "type": "mcq",
-          "prompt": "Le terme général de cette suite est :",
+          "prompt": "Le terme général de la suite géométrique définie par $V_1 = -2$ et $V_{n+1} = -5 \\times V_n$ est :",
           "options": [
             "$V_n = -2 \\times (-5)^n$",
             "$V_n = -2 \\times 5^{n - 1}$",
@@ -1417,7 +1417,7 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p06_q6",
           "type": "mcq",
-          "prompt": "Les valeurs possibles de la raison dans cet exercice sont :",
+          "prompt": "Une suite géométrique vérifie $V_1 = -\\frac{3}{2}$ et $V_3 = -\\frac{27}{2}$. Les valeurs possibles de sa raison sont :",
           "options": [
             "$q = 3$ seulement",
             "$q = 9$ ou $q = -9$",
@@ -1447,7 +1447,7 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La somme T de l’exercice de fixation",
+        "title": "La somme de sept termes géométriques",
         "statement": "Calcule la somme des termes d’indices $1$ à $7$ de la suite de terme général $V_n = \\left(\\frac{1}{3}\\right)^n$.",
         "methodSteps": [
           "La somme compte $7$ termes, de premier terme $\\frac{1}{3}$ et de raison $\\frac{1}{3}$.",
@@ -1505,14 +1505,14 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "L’exercice de fixation : la somme T",
-          "stepTheme": "L’exercice de fixation : la somme T",
-          "stepBadge": "L’exercice de fixation : la somme T",
-          "paragraphText": "• Exercice de fixation : pour la suite de terme général $V_n = \\left(\\frac{1}{3}\\right)^n$, la somme des termes d’indices $1$ à $7$ compte $7$ termes de premier terme $\\frac{1}{3}$ et de raison $\\frac{1}{3}$.\nLa formule donne une fraction de dénominateur $2187$.",
+          "stepTitle": "La somme des termes d’indices 1 à 7",
+          "stepTheme": "La somme des termes d’indices 1 à 7",
+          "stepBadge": "La somme des termes d’indices 1 à 7",
+          "paragraphText": "• Exemple : pour la suite de terme général $V_n = \\left(\\frac{1}{3}\\right)^n$, la somme des termes d’indices $1$ à $7$ compte $7$ termes de premier terme $\\frac{1}{3}$ et de raison $\\frac{1}{3}$.\nLa formule donne une fraction de dénominateur $2187$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p07_q3",
             "type": "mcq",
-            "prompt": "Cette somme des termes d’indices $1$ à $7$ vaut :",
+            "prompt": "Pour la suite $V_n = \\left(\\frac{1}{3}\\right)^n$, la somme des termes d’indices $1$ à $7$ vaut :",
             "options": [
               "$\\frac{2186}{2187}$",
               "$\\frac{1093}{729}$",
@@ -1617,7 +1617,7 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p07_q3",
           "type": "mcq",
-          "prompt": "Cette somme des termes d’indices $1$ à $7$ vaut :",
+          "prompt": "Pour la suite $V_n = \\left(\\frac{1}{3}\\right)^n$, la somme des termes d’indices $1$ à $7$ vaut :",
           "options": [
             "$\\frac{2186}{2187}$",
             "$\\frac{1093}{729}$",

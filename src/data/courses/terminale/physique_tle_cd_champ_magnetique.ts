@@ -30,7 +30,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'aiguille aimantée du réparateur (situation d'apprentissage)",
+        "title": "L'aiguille aimantée qui dévie",
         "statement": "Un élève observe qu'une aiguille aimantée dévie près d'un aimant ou d'une bobine parcourue par un courant électrique. Qu'en conclure ?",
         "methodSteps": [
           "L'aiguille aimantée est sensible aux interactions magnétiques : elle s'oriente selon le champ présent.",
@@ -46,7 +46,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "stepTitle": "Deux pôles de même nom se repoussent",
           "stepTheme": "Deux pôles de même nom se repoussent",
           "stepBadge": "Deux pôles de même nom se repoussent",
-          "paragraphText": "L'expérience du §I.1 est sans ambiguïté : deux pôles nord, ou deux pôles sud, se repoussent.\nC'est la même règle que pour les charges électriques de même signe.",
+          "paragraphText": "L'expérience est sans ambiguïté : deux pôles nord, ou deux pôles sud, se repoussent.\nC'est la même règle que pour les charges électriques de même signe.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p01_q1",
             "type": "mcq",
@@ -79,7 +79,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "N'ont aucun effet l'un sur l'autre"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Deuxième observation du §I.1 : les pôles de noms différents s'attirent."
+            "explanation": "Les pôles de noms différents (nord et sud) s'attirent."
           }
         },
         {
@@ -100,7 +100,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Créent un courant dans l'air"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est l'observation du §I.1 pour les bobines : un courant crée donc un champ magnétique."
+            "explanation": "Une bobine parcourue par un courant agit comme un aimant : un courant crée donc un champ magnétique."
           }
         },
         {
@@ -121,7 +121,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Un champ magnétique"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la conclusion du §I.2, qui motive la définition de l'espace champ magnétique."
+            "explanation": "Aimants et courants modifient l'espace qui les entoure : c'est ce qui définit un espace champ magnétique."
           }
         },
         {
@@ -130,11 +130,11 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "stepTitle": "L'aiguille aimantée : un détecteur de champ",
           "stepTheme": "L'aiguille aimantée : un détecteur de champ",
           "stepBadge": "L'aiguille aimantée : un détecteur de champ",
-          "paragraphText": "Placée dans un champ magnétique, une aiguille aimantée libre dévie et s'oriente.\nC'est l'observation de la situation d'apprentissage : l'aiguille réagit à l'aimant comme à la bobine alimentée.",
+          "paragraphText": "Placée dans un champ magnétique, une aiguille aimantée libre dévie et s'oriente.\nElle réagit à un aimant comme à une bobine alimentée.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p01_q5",
             "type": "mcq",
-            "prompt": "Dans la situation d'apprentissage, l'aiguille aimantée dévie lorsqu'elle est proche :",
+            "prompt": "Un élève observe qu'une aiguille aimantée dévie. Elle dévie lorsqu'elle est proche :",
             "options": [
               "D'un aimant ou d'une bobine parcourue par un courant électrique",
               "D'un morceau de bois",
@@ -163,7 +163,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Jamais : seuls les aimants en créent"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Toutes les expériences du §I précisent « bobine parcourue par un courant électrique »."
+            "explanation": "Une bobine ne crée de champ magnétique que si elle est parcourue par un courant électrique."
           }
         }
       ],
@@ -192,7 +192,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "N'ont aucun effet l'un sur l'autre"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Deuxième observation du §I.1 : les pôles de noms différents s'attirent."
+          "explanation": "Les pôles de noms différents (nord et sud) s'attirent."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p01_q3",
@@ -205,7 +205,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Créent un courant dans l'air"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est l'observation du §I.1 pour les bobines : un courant crée donc un champ magnétique."
+          "explanation": "Une bobine parcourue par un courant agit comme un aimant : un courant crée donc un champ magnétique."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p01_q4",
@@ -218,12 +218,12 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Un champ magnétique"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la conclusion du §I.2, qui motive la définition de l'espace champ magnétique."
+          "explanation": "Aimants et courants modifient l'espace qui les entoure : c'est ce qui définit un espace champ magnétique."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p01_q5",
           "type": "mcq",
-          "prompt": "Dans la situation d'apprentissage, l'aiguille aimantée dévie lorsqu'elle est proche :",
+          "prompt": "Un élève observe qu'une aiguille aimantée dévie. Elle dévie lorsqu'elle est proche :",
           "options": [
             "D'un aimant ou d'une bobine parcourue par un courant électrique",
             "D'un morceau de bois",
@@ -244,7 +244,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Jamais : seuls les aimants en créent"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Toutes les expériences du §I précisent « bobine parcourue par un courant électrique »."
+          "explanation": "Une bobine ne crée de champ magnétique que si elle est parcourue par un courant électrique."
         }
       ]
     },
@@ -312,7 +312,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Les masses et la gravitation"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les trois sources listées au §II.1 ; une charge immobile ne crée pas de champ magnétique."
+            "explanation": "Les sources de champ magnétique sont les aimants, les courants électriques et la Terre ; une charge immobile ne crée pas de champ magnétique."
           }
         },
         {
@@ -333,7 +333,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Celle du rayon lumineux qui passe en M"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la caractéristique « direction » du §II.2."
+            "explanation": "La direction du champ en un point est celle de l'axe sud-nord d'une petite aiguille aimantée placée en ce point."
           }
         },
         {
@@ -375,7 +375,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "D'une boussole graduée en ampères"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'indication du §II.2 : la valeur de B est mesurée au teslamètre."
+            "explanation": "La valeur de B se mesure au teslamètre, en tesla (T)."
           }
         },
         {
@@ -396,7 +396,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Le pôle nord seulement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la première caractéristique du §II.2 : le champ est une grandeur définie en tout point de l'espace."
+            "explanation": "Le champ magnétique est une grandeur définie en tout point de l'espace."
           }
         }
       ],
@@ -425,7 +425,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Les masses et la gravitation"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les trois sources listées au §II.1 ; une charge immobile ne crée pas de champ magnétique."
+          "explanation": "Les sources de champ magnétique sont les aimants, les courants électriques et la Terre ; une charge immobile ne crée pas de champ magnétique."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p02_q3",
@@ -438,7 +438,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Celle du rayon lumineux qui passe en M"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la caractéristique « direction » du §II.2."
+          "explanation": "La direction du champ en un point est celle de l'axe sud-nord d'une petite aiguille aimantée placée en ce point."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p02_q4",
@@ -464,7 +464,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "D'une boussole graduée en ampères"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'indication du §II.2 : la valeur de B est mesurée au teslamètre."
+          "explanation": "La valeur de B se mesure au teslamètre, en tesla (T)."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p02_q6",
@@ -477,7 +477,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Le pôle nord seulement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la première caractéristique du §II.2 : le champ est une grandeur définie en tout point de l'espace."
+          "explanation": "Le champ magnétique est une grandeur définie en tout point de l'espace."
         }
       ]
     },
@@ -545,7 +545,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Le graphique de B en fonction du temps"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition qui suit celle de ligne de champ au §II.3."
+            "explanation": "L'ensemble des lignes de champ d'une source forme son spectre magnétique."
           }
         },
         {
@@ -593,14 +593,14 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "propriete",
-          "stepTitle": "Un champ vectoriel (documentation)",
-          "stepTheme": "Un champ vectoriel (documentation)",
-          "stepBadge": "Un champ vectoriel (documentation)",
-          "paragraphText": "La documentation définit le champ magnétique comme une grandeur ayant le caractère d'un champ vectoriel.\nElle est caractérisée par une norme, une direction et un sens, définis en tout point de l'espace.",
+          "stepTitle": "Un champ vectoriel",
+          "stepTheme": "Un champ vectoriel",
+          "stepBadge": "Un champ vectoriel",
+          "paragraphText": "Le champ magnétique est une grandeur ayant le caractère d'un champ vectoriel.\nEn chaque point, il est représenté par un vecteur.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p03_q5",
             "type": "mcq",
-            "prompt": "D'après la documentation, le champ magnétique est une grandeur vectorielle caractérisée par :",
+            "prompt": "Le champ magnétique est une grandeur vectorielle caractérisée par :",
             "options": [
               "Une norme seulement",
               "Une température et une pression",
@@ -614,14 +614,14 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "propriete",
-          "stepTitle": "La force de Lorentz (documentation)",
-          "stepTheme": "La force de Lorentz (documentation)",
-          "stepBadge": "La force de Lorentz (documentation)",
-          "paragraphText": "La documentation indique que la présence du champ magnétique se traduit par une force sur les charges électriques en mouvement.\nCette force, dite force de Lorentz, est à l'origine de nombreux effets sur les matériaux (ferromagnétisme, paramagnétisme…).",
+          "stepTitle": "La force de Lorentz",
+          "stepTheme": "La force de Lorentz",
+          "stepBadge": "La force de Lorentz",
+          "paragraphText": "La présence du champ magnétique se traduit par une force sur les charges électriques en mouvement : la force de Lorentz.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p03_q6",
             "type": "mcq",
-            "prompt": "D'après la documentation, le champ magnétique exerce la force de Lorentz sur :",
+            "prompt": "Le champ magnétique exerce la force de Lorentz sur :",
             "options": [
               "Les charges électriques en mouvement",
               "Les charges électriques immobiles",
@@ -629,7 +629,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Les photons uniquement"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'effet cité par la documentation ; une charge immobile ne subit pas de force magnétique."
+            "explanation": "La force de Lorentz n'agit que sur des charges en mouvement ; une charge immobile ne subit pas de force magnétique."
           }
         }
       ],
@@ -658,7 +658,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Le graphique de B en fonction du temps"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition qui suit celle de ligne de champ au §II.3."
+          "explanation": "L'ensemble des lignes de champ d'une source forme son spectre magnétique."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p03_q3",
@@ -689,7 +689,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p03_q5",
           "type": "mcq",
-          "prompt": "D'après la documentation, le champ magnétique est une grandeur vectorielle caractérisée par :",
+          "prompt": "Le champ magnétique est une grandeur vectorielle caractérisée par :",
           "options": [
             "Une norme seulement",
             "Une température et une pression",
@@ -702,7 +702,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p03_q6",
           "type": "mcq",
-          "prompt": "D'après la documentation, le champ magnétique exerce la force de Lorentz sur :",
+          "prompt": "Le champ magnétique exerce la force de Lorentz sur :",
           "options": [
             "Les charges électriques en mouvement",
             "Les charges électriques immobiles",
@@ -710,7 +710,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Les photons uniquement"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'effet cité par la documentation ; une charge immobile ne subit pas de force magnétique."
+          "explanation": "La force de Lorentz n'agit que sur des charges en mouvement ; une charge immobile ne subit pas de force magnétique."
         }
       ]
     },
@@ -725,7 +725,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         {
           "name": "Condition de solénoïde",
           "formula": "L \\geq 10 \\times R",
-          "note": "L longueur de la bobine, R son rayon : c'est la définition du §II.4.1."
+          "note": "L longueur de la bobine, R son rayon : le solénoïde est dit long quand L est grand devant R."
         }
       ],
       "workedExample": {
@@ -778,7 +778,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Maximal aux extrémités seulement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la propriété du §II.4.1 : B garde même direction, même sens et même valeur à l'intérieur."
+            "explanation": "À l'intérieur d'un long solénoïde, B garde même direction, même sens et même valeur : le champ est uniforme."
           }
         },
         {
@@ -799,7 +799,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Verticale dans tous les cas"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la première caractéristique du champ intérieur donnée au §II.4.1."
+            "explanation": "Le champ intérieur a pour direction l'axe du solénoïde."
           }
         },
         {
@@ -891,7 +891,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Maximal aux extrémités seulement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la propriété du §II.4.1 : B garde même direction, même sens et même valeur à l'intérieur."
+          "explanation": "À l'intérieur d'un long solénoïde, B garde même direction, même sens et même valeur : le champ est uniforme."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p04_q3",
@@ -904,7 +904,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Verticale dans tous les cas"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la première caractéristique du champ intérieur donnée au §II.4.1."
+          "explanation": "Le champ intérieur a pour direction l'axe du solénoïde."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p04_q4",
@@ -990,7 +990,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "$B = \\mu_0 n/I$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la formule du §II.4.1, avec n le nombre de spires par mètre."
+            "explanation": "B = μ₀ n I, avec n le nombre de spires par mètre."
           }
         },
         {
@@ -1111,7 +1111,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "$B = \\mu_0 n/I$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la formule du §II.4.1, avec n le nombre de spires par mètre."
+          "explanation": "B = μ₀ n I, avec n le nombre de spires par mètre."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p05_q2",
@@ -1270,7 +1270,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "1592 spires"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Question 4.4 : on répartit les 637 spires sur les 4 couches."
+            "explanation": "On répartit les 637 spires sur les 4 couches : 637 ÷ 4 ≈ 160 spires par couche."
           }
         },
         {
@@ -1375,7 +1375,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "1592 spires"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Question 4.4 : on répartit les 637 spires sur les 4 couches."
+          "explanation": "On répartit les 637 spires sur les 4 couches : 637 ÷ 4 ≈ 160 spires par couche."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p06_q4",

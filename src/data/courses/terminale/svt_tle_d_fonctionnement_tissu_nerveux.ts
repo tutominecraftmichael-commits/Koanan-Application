@@ -23,14 +23,14 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Annoter la coupe transversale d’un nerf et la structure d’un neurone",
-        "statement": "À partir des annotations du document I, identifie les éléments numérotés de la structure du neurone : dendrite, péricaryon, axone, gaine de myéline, nœud de Ranvier et arborisation terminale.",
+        "statement": "Un neurone comporte des dendrites, un corps cellulaire (péricaryon), un axone entouré d’une gaine de myéline interrompue par des nœuds de Ranvier, et une arborisation terminale. Situe chacun de ces éléments, du corps cellulaire jusqu’à l’extrémité de l’axone.",
         "methodSteps": [
           "L’annotation donne : 3 égale dendrite et 4 égale péricaryon, partie qui contient le corps cellulaire.",
           "6 égale axone, 7 égale gaine de myéline et 8 égale nœud de Ranvier, interruption de la gaine.",
           "10 égale arborisation terminale, extrémité ramifiée de l’axone.",
           "Les autres numéros désignent la membrane, le cytoplasme, la cellule gliale et la cellule de Schwann."
         ],
-        "conclusion": "Ce sont les annotations du document I de la leçon."
+        "conclusion": "Dendrites et péricaryon d’un côté, puis axone gainé de myéline coupée par les nœuds de Ranvier, enfin l’arborisation terminale."
       },
       "structuredSteps": [
         {
@@ -51,7 +51,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
               "Cellules musculaires regroupées"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est l’analyse du document I : le nerf contient des faisceaux de fibres et des vaisseaux sanguins, entourés par l’épinèvre."
+            "explanation": "Le nerf contient des faisceaux de fibres et des vaisseaux sanguins dans un tissu conjonctif, le tout entouré par l’épinèvre."
           }
         },
         {
@@ -114,7 +114,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
               "Les axones et les dendrites"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la distinction faite dans l’analyse du document I."
+            "explanation": "On distingue les fibres myélinisées, avec gaine de myéline, et les fibres amyélinisées, sans gaine."
           }
         },
         {
@@ -141,14 +141,14 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Lire les annotations du document I",
-          "stepTheme": "Lire les annotations du document I",
-          "stepBadge": "Lire les annotations du document I",
-          "paragraphText": "L’annotation du document I associe notamment le numéro 7 à la gaine de myéline et le numéro 9 à la cellule de Schwann.\nLe numéro 8 désigne le nœud de Ranvier.",
+          "stepTitle": "Les enveloppes de l’axone",
+          "stepTheme": "Les enveloppes de l’axone",
+          "stepBadge": "Les enveloppes de l’axone",
+          "paragraphText": "L’axone d’une fibre myélinisée est entouré d’une gaine de myéline, formée par les cellules de Schwann.\nCette gaine s’interrompt régulièrement : ce sont les nœuds de Ranvier.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p01_q6",
             "type": "mcq",
-            "prompt": "Dans l’annotation du document I, le numéro 7 désigne :",
+            "prompt": "L’enveloppe qui entoure l’axone d’une fibre myélinisée et qui s’interrompt au niveau des nœuds de Ranvier est :",
             "options": [
               "Le péricaryon",
               "La gaine de myéline",
@@ -156,7 +156,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
               "La dendrite"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Annotation du document I : 7 égale gaine de myéline, 8 égale nœud de Ranvier, 9 égale cellule de Schwann."
+            "explanation": "La gaine de myéline, formée par les cellules de Schwann, entoure l’axone et s’interrompt aux nœuds de Ranvier."
           }
         }
       ],
@@ -172,7 +172,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "Cellules musculaires regroupées"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est l’analyse du document I : le nerf contient des faisceaux de fibres et des vaisseaux sanguins, entourés par l’épinèvre."
+          "explanation": "Le nerf contient des faisceaux de fibres et des vaisseaux sanguins dans un tissu conjonctif, le tout entouré par l’épinèvre."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p01_q2",
@@ -211,7 +211,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "Les axones et les dendrites"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la distinction faite dans l’analyse du document I."
+          "explanation": "On distingue les fibres myélinisées, avec gaine de myéline, et les fibres amyélinisées, sans gaine."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p01_q5",
@@ -229,7 +229,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p01_q6",
           "type": "mcq",
-          "prompt": "Dans l’annotation du document I, le numéro 7 désigne :",
+          "prompt": "L’enveloppe qui entoure l’axone d’une fibre myélinisée et qui s’interrompt au niveau des nœuds de Ranvier est :",
           "options": [
             "Le péricaryon",
             "La gaine de myéline",
@@ -237,7 +237,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "La dendrite"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Annotation du document I : 7 égale gaine de myéline, 8 égale nœud de Ranvier, 9 égale cellule de Schwann."
+          "explanation": "La gaine de myéline, formée par les cellules de Schwann, entoure l’axone et s’interrompt aux nœuds de Ranvier."
         }
       ]
     },
@@ -257,7 +257,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "Avec une électrode interne, l’intérieur apparaît électronégatif par rapport à la surface : la différence vaut moins 70 millivolts.",
           "Cette valeur au repos est le potentiel de repos ou potentiel de membrane."
         ],
-        "conclusion": "Ce sont les interprétations des figures A-1 et A-2 du document II."
+        "conclusion": "Électrodes en surface : 0 mV, toute la surface est au même potentiel. Électrode dans l’axone : −70 mV, l’intérieur est négatif par rapport à l’extérieur : c’est le potentiel de repos."
       },
       "structuredSteps": [
         {
@@ -383,7 +383,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
               "Un cœur isolé"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le principe des expériences du document II repose sur l’axone géant de calmar et l’oscillographe cathodique."
+            "explanation": "Les expériences utilisent l’axone géant de calmar et l’oscilloscope cathodique."
           }
         }
       ],
@@ -464,7 +464,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "Un cœur isolé"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le principe des expériences du document II repose sur l’axone géant de calmar et l’oscillographe cathodique."
+          "explanation": "Les expériences utilisent l’axone géant de calmar et l’oscilloscope cathodique."
         }
       ]
     },
@@ -484,7 +484,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "Phase CD : les canaux sodium se ferment, les canaux potassium s’ouvrent et les ions potassium sortent, ramenant la polarité initiale.",
           "Phase DE : les canaux potassium restent longtemps ouverts, la sortie excessive de potassium fait descendre le potentiel sous le potentiel de repos."
         ],
-        "conclusion": "Ce sont les interprétations de la figure B du document II."
+        "conclusion": "BC : entrée massive de Na⁺ (dépolarisation) ; CD : sortie de K⁺ (repolarisation) ; DE : sortie prolongée de K⁺ (hyperpolarisation)."
       },
       "structuredSteps": [
         {
@@ -931,14 +931,14 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
       "keyRule": "Fibre égale tout ou rien ; nerf égale sommation par recrutement ; après une réponse, période réfractaire absolue puis relative.",
       "formulas": [],
       "workedExample": {
-        "title": "Vrai ou faux sur le nerf et la fibre (exercice 1 de la leçon)",
-        "statement": "Juge les affirmations de l’exercice 1 : toutes les fibres sont myélinisées ; la loi du tout ou rien caractérise le fonctionnement d’un nerf ; dans l’organisme, l’influx est transmis dans un seul sens au niveau d’un neurone.",
+        "title": "Vrai ou faux sur le nerf et la fibre",
+        "statement": "Juge ces affirmations : toutes les fibres sont myélinisées ; la loi du tout ou rien caractérise le fonctionnement d’un nerf ; dans l’organisme, l’influx est transmis dans un seul sens au niveau d’un neurone.",
         "methodSteps": [
           "Toutes les fibres sont myélinisées : faux, il existe aussi des fibres amyélinisées.",
           "La loi du tout ou rien caractérise un nerf : faux, elle caractérise la fibre nerveuse ; le nerf obéit à la sommation.",
           "Dans l’organisme, l’influx est transmis dans un seul sens au niveau d’un neurone : vrai."
         ],
-        "conclusion": "Ce sont les corrections attendues d’après les conclusions des parties B, C et D de la leçon."
+        "conclusion": "Faux (il existe des fibres amyélinisées) ; faux (le tout ou rien concerne la fibre, le nerf obéit à la sommation) ; vrai."
       },
       "structuredSteps": [
         {
@@ -1031,7 +1031,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "stepTitle": "Attribuer le tout ou rien au nerf",
           "stepTheme": "Attribuer le tout ou rien au nerf",
           "stepBadge": "Attribuer le tout ou rien au nerf",
-          "paragraphText": "Piège de l’exercice 1 : dire que la loi du tout ou rien caractérise le fonctionnement d’un nerf.\nC’est faux : elle caractérise la fibre, tandis que le nerf, formé de nombreuses fibres, obéit à la loi de sommation.",
+          "paragraphText": "Piège : dire que la loi du tout ou rien caractérise le fonctionnement d’un nerf.\nC’est faux : elle caractérise la fibre, tandis que le nerf, formé de nombreuses fibres, obéit à la loi de sommation.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p05_q5",
             "type": "mcq",
@@ -1043,7 +1043,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
               "Sans rapport avec la leçon"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les conclusions de la partie B opposent sommation pour le nerf et tout ou rien pour la fibre."
+            "explanation": "Le nerf obéit à la sommation, la fibre isolée au tout ou rien."
           }
         },
         {
@@ -1132,7 +1132,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "Sans rapport avec la leçon"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les conclusions de la partie B opposent sommation pour le nerf et tout ou rien pour la fibre."
+          "explanation": "Le nerf obéit à la sommation, la fibre isolée au tout ou rien."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p05_q6",
@@ -1158,14 +1158,14 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
       "keyRule": "Conduction continue et lente sans myéline, conduction saltatoire et rapide avec myéline ; vitesse égale différence de distance divisée par différence de temps.",
       "formulas": [],
       "workedExample": {
-        "title": "Identifier les fibres du tableau de la situation d’évaluation",
+        "title": "Relier diamètre et vitesse des fibres",
         "statement": "Le tableau donne : fibre A, diamètre 0,5 à 1 micromètre, vitesse 1 à 3 mètres par seconde ; fibre B, diamètre 4 à 8 micromètres, vitesse 24 à 48 mètres par seconde. Analyse la relation entre diamètre et vitesse.",
         "methodSteps": [
           "La fibre B a un diamètre nettement plus grand que la fibre A.",
           "Sa vitesse de propagation est aussi nettement plus élevée : 24 à 48 mètres par seconde contre 1 à 3 mètres par seconde.",
           "Pour des fibres de même nature, la vitesse de l’influx augmente donc avec le diamètre."
         ],
-        "conclusion": "C’est l’une des relations établies dans la partie E de la leçon."
+        "conclusion": "Plus le diamètre de la fibre est grand, plus la vitesse de conduction est élevée."
       },
       "structuredSteps": [
         {
@@ -1258,7 +1258,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "stepTitle": "Croire la conduction plus rapide sans myéline",
           "stepTheme": "Croire la conduction plus rapide sans myéline",
           "stepBadge": "Croire la conduction plus rapide sans myéline",
-          "paragraphText": "Piège de l’exercice 1 : affirmer que la vitesse de conduction est plus rapide au niveau des fibres non myélinisées.\nC’est l’inverse : la conduction continue des fibres amyéliniques est lente, la conduction saltatoire des fibres myélinisées est plus rapide.",
+          "paragraphText": "Piège : affirmer que la vitesse de conduction est plus rapide au niveau des fibres non myélinisées.\nC’est l’inverse : la conduction continue des fibres amyéliniques est lente, la conduction saltatoire des fibres myélinisées est plus rapide.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p06_q5",
             "type": "mcq",
@@ -1270,7 +1270,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
               "Aucune, la vitesse est toujours nulle"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Analyse de la partie E : la vitesse est plus élevée dans les fibres myélinisées que dans les fibres amyéliniques."
+            "explanation": "La conduction saltatoire, de nœud en nœud, rend les fibres myélinisées plus rapides que les fibres amyéliniques."
           }
         },
         {
@@ -1359,7 +1359,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "Aucune, la vitesse est toujours nulle"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Analyse de la partie E : la vitesse est plus élevée dans les fibres myélinisées que dans les fibres amyéliniques."
+          "explanation": "La conduction saltatoire, de nœud en nœud, rend les fibres myélinisées plus rapides que les fibres amyéliniques."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p06_q6",
@@ -1385,7 +1385,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
       "keyRule": "À la synapse, le message électrique devient chimique : calcium, exocytose, fixation, dépolarisation ou hyperpolarisation, puis hydrolyse du médiateur.",
       "formulas": [],
       "workedExample": {
-        "title": "Remettre en ordre le fonctionnement d’une synapse excitatrice (exercice 2)",
+        "title": "Remettre en ordre le fonctionnement d’une synapse excitatrice",
         "statement": "Remets dans l’ordre chronologique : exocytose du neuromédiateur, entrée des ions sodium, entrée des ions calcium, fixation du neuromédiateur sur les récepteurs postsynaptiques, naissance du potentiel d’action postsynaptique, dépolarisation postsynaptique, arrivée du potentiel d’action présynaptique.",
         "methodSteps": [
           "Arrivée du potentiel d’action à l’extrémité du neurone présynaptique.",
@@ -1402,7 +1402,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "stepTitle": "Les types de jonctions entre neurones",
           "stepTheme": "Les types de jonctions entre neurones",
           "stepBadge": "Les types de jonctions entre neurones",
-          "paragraphText": "La figure 1 du document III présente trois types de contact entre neurones.\n• Jonction axo-axonique, entre deux axones.\n• Jonction axo-dendritique, entre un axone et une dendrite.\n• Jonction axo-somatique, entre un axone et le corps cellulaire ou soma.",
+          "paragraphText": "On distingue trois types de contact entre neurones.\n• Jonction axo-axonique, entre deux axones.\n• Jonction axo-dendritique, entre un axone et une dendrite.\n• Jonction axo-somatique, entre un axone et le corps cellulaire ou soma.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p07_q1",
             "type": "mcq",
@@ -1414,7 +1414,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
               "Plaque motrice"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Analyse du document III, figure 1."
+            "explanation": "Axone et dendrite : la jonction est axo-dendritique."
           }
         },
         {
@@ -1435,7 +1435,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
               "Péricaryon"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Figure 2 du document III : ultrastructure d’une plaque motrice."
+            "explanation": "La plaque motrice est la synapse entre un neurone et une cellule musculaire."
           }
         },
         {
@@ -1456,7 +1456,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
               "La contraction définitive du muscle"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Étapes 1 à 3 de l’analyse du document IV."
+            "explanation": "Arrivée de l’influx, entrée du calcium, puis exocytose du neurotransmetteur."
           }
         },
         {
@@ -1477,7 +1477,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
               "La destruction immédiate de la fibre musculaire"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Interprétation du document IV pour la synapse neuro-musculaire."
+            "explanation": "La fixation de l’acétylcholine ouvre les canaux sodium : la membrane musculaire se dépolarise."
           }
         },
         {
@@ -1498,7 +1498,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
               "Expulsée par les nœuds de Ranvier"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Interprétation du document IV : rôle de l’acétylcholinestérase et réabsorption de la choline."
+            "explanation": "L’acétylcholinestérase hydrolyse l’acétylcholine en acétate et choline ; la choline est réabsorbée."
           }
         },
         {
@@ -1519,7 +1519,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
               "Axo-axonique obligatoirement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Distinction faite à la fin de l’interprétation du document IV."
+            "explanation": "Hyperpolarisation postsynaptique : la synapse est inhibitrice, elle donne un PPSI."
           }
         }
       ],
@@ -1535,7 +1535,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "Plaque motrice"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Analyse du document III, figure 1."
+          "explanation": "Axone et dendrite : la jonction est axo-dendritique."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p07_q2",
@@ -1548,7 +1548,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "Péricaryon"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Figure 2 du document III : ultrastructure d’une plaque motrice."
+          "explanation": "La plaque motrice est la synapse entre un neurone et une cellule musculaire."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p07_q3",
@@ -1561,7 +1561,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "La contraction définitive du muscle"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Étapes 1 à 3 de l’analyse du document IV."
+          "explanation": "Arrivée de l’influx, entrée du calcium, puis exocytose du neurotransmetteur."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p07_q4",
@@ -1574,7 +1574,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "La destruction immédiate de la fibre musculaire"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Interprétation du document IV pour la synapse neuro-musculaire."
+          "explanation": "La fixation de l’acétylcholine ouvre les canaux sodium : la membrane musculaire se dépolarise."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p07_q5",
@@ -1587,7 +1587,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "Expulsée par les nœuds de Ranvier"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Interprétation du document IV : rôle de l’acétylcholinestérase et réabsorption de la choline."
+          "explanation": "L’acétylcholinestérase hydrolyse l’acétylcholine en acétate et choline ; la choline est réabsorbée."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p07_q6",
@@ -1600,7 +1600,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "Axo-axonique obligatoirement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Distinction faite à la fin de l’interprétation du document IV."
+          "explanation": "Hyperpolarisation postsynaptique : la synapse est inhibitrice, elle donne un PPSI."
         }
       ]
     }
