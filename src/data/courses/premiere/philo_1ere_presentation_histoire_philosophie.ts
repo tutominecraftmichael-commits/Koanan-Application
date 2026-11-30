@@ -26,8 +26,8 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
       "keyRule": "Quatre grandes périodes structurent l'histoire de la philosophie, et l'Antiquité pose trois questions : l'Être, la vérité et le bonheur.",
       "formulas": [],
       "workedExample": {
-        "title": "Trancher le débat sur Platon (situation d'apprentissage)",
-        "statement": "Après le premier trimestre, le chef de la classe de première A2 du lycée moderne 3 de Gagnoa, qui se fait appeler « Platon », affirme que Platon est un philosophe moderne ; ses camarades soutiennent qu'il est de la période antique. Qui a raison ?",
+        "title": "Trancher un débat sur Platon",
+        "statement": "Un élève de Première, qui se fait appeler « Platon », affirme que Platon est un philosophe moderne ; ses camarades soutiennent qu'il est de la période antique. Qui a raison ?",
         "methodSteps": [
           "L'Antiquité s'étend du VIe siècle avant J.-C. au Ve siècle après J.-C. et comprend la période socratique.",
           "Platon, élève de Socrate, appartient aux penseurs socratiques étudiés dans la période antique.",
@@ -144,14 +144,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Le débat de Gagnoa sur Platon",
-          "stepTheme": "Le débat de Gagnoa sur Platon",
-          "stepBadge": "Le débat de Gagnoa sur Platon",
-          "paragraphText": "Exemple : la situation d'apprentissage oppose un élève qui dit Platon moderne et ses camarades qui le disent antique.\nLa recherche sur les auteurs de la période antique et leurs conceptions permet de trancher en faveur des camarades.",
+          "stepTitle": "Un débat sur Platon",
+          "stepTheme": "Un débat sur Platon",
+          "stepBadge": "Un débat sur Platon",
+          "paragraphText": "Exemple : un élève dit Platon moderne, ses camarades le disent antique.\nLa recherche sur les auteurs de la période antique et leurs conceptions permet de trancher en faveur des camarades.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p01_q6",
             "type": "mcq",
-            "prompt": "Dans la situation d'apprentissage, Platon doit être rangé :",
+            "prompt": "Dans l'histoire de la philosophie, Platon, élève de Socrate, doit être rangé :",
             "options": [
               "Dans la période contemporaine",
               "Dans la période antique",
@@ -232,7 +232,7 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p01_q6",
           "type": "mcq",
-          "prompt": "Dans la situation d'apprentissage, Platon doit être rangé :",
+          "prompt": "Dans l'histoire de la philosophie, Platon, élève de Socrate, doit être rangé :",
           "options": [
             "Dans la période contemporaine",
             "Dans la période antique",
@@ -249,12 +249,12 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
       "order": 2,
       "title": "La question ontologique : Héraclite et le devenir",
       "summary": "Comprendre l'ontologie et la thèse d'Héraclite : l'Être est instabilité, mouvement et harmonie des contraires.",
-      "conceptExplanation": "Le thème majeur de la période présocratique est la question ontologique. L'ontologie se définit comme la science qui s'interroge sur la signification de l'Être.\nHéraclite est un philosophe présocratique grec né vers 540 avant J.-C. à Éphèse et mort vers 470 avant J.-C. Issu d'une famille noble d'Éphèse, il se fait surnommer « l'obscur » à cause de la nature énigmatique de ses écrits. Sa philosophie s'articule autour de trois concepts clés : le logos, l'harmonie des contraires et le devenir. Ses œuvres nous sont parvenues sous forme de fragments.\nDans le texte support, il affirme : « On ne peut pas descendre deux fois dans le même fleuve », phrase qui traduit l'écoulement, l'instabilité, le mouvement, le changement perpétuel. Le monde est une harmonie de tensions tour à tour tendues et détendues, comme celle de la lyre et de l'arc. Pour Héraclite, l'Être se caractérise par l'instabilité et le mouvement.",
+      "conceptExplanation": "Le thème majeur de la période présocratique est la question ontologique. L'ontologie se définit comme la science qui s'interroge sur la signification de l'Être.\nHéraclite est un philosophe présocratique grec né vers 540 avant J.-C. à Éphèse et mort vers 470 avant J.-C. Issu d'une famille noble d'Éphèse, il se fait surnommer « l'obscur » à cause de la nature énigmatique de ses écrits. Sa philosophie s'articule autour de trois concepts clés : le logos, l'harmonie des contraires et le devenir. Ses œuvres nous sont parvenues sous forme de fragments.\nDans un fragment célèbre, il affirme : « On ne peut pas descendre deux fois dans le même fleuve », phrase qui traduit l'écoulement, l'instabilité, le mouvement, le changement perpétuel. Le monde est une harmonie de tensions tour à tour tendues et détendues, comme celle de la lyre et de l'arc. Pour Héraclite, l'Être se caractérise par l'instabilité et le mouvement.",
       "keyRule": "Pour Héraclite, tout coule : l'Être est devenir, mouvement et harmonie des contraires.",
       "formulas": [],
       "workedExample": {
         "title": "Expliquer la phrase du fleuve d'Héraclite",
-        "statement": "À partir du texte support, explique « On ne peut pas descendre deux fois dans le même fleuve » et dégage la position d'Héraclite sur l'Être.",
+        "statement": "Héraclite affirme : « On ne peut pas descendre deux fois dans le même fleuve. » Explique cette phrase et dégage la position d'Héraclite sur l'Être.",
         "methodSteps": [
           "La phrase traduit l'écoulement, l'instabilité, le mouvement et le changement perpétuel.",
           "La substance périssable se disperse et se réunit sans cesse par la promptitude de sa métamorphose, c'est-à-dire sa transformation.",
@@ -332,7 +332,7 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "stepTitle": "Le fleuve qu'on ne descend pas deux fois",
           "stepTheme": "Le fleuve qu'on ne descend pas deux fois",
           "stepBadge": "Le fleuve qu'on ne descend pas deux fois",
-          "paragraphText": "Exemple du texte support : « On ne peut pas descendre deux fois dans le même fleuve. »\nCette phrase traduit l'écoulement, l'instabilité, le mouvement, le changement perpétuel de la matière qui, sans commencer ni finir, naît et meurt.",
+          "paragraphText": "Exemple, chez Héraclite : « On ne peut pas descendre deux fois dans le même fleuve. »\nCette phrase traduit l'écoulement, l'instabilité, le mouvement, le changement perpétuel de la matière qui, sans commencer ni finir, naît et meurt.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p02_q4",
             "type": "mcq",
@@ -480,7 +480,7 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
       "keyRule": "Pour Parménide, l'Être est : incréé, impérissable, immobile et éternel ; le Non-Être est impensable.",
       "formulas": [],
       "workedExample": {
-        "title": "Présenter la doctrine de Parménide (situation d'évaluation 1)",
+        "title": "Présenter la doctrine de Parménide",
         "statement": "Le prochain devoir portera sur Parménide, penseur présocratique. Le texte d'appui dit : « La vérité c'est que l'Etre est, le non-Etre n'est pas. » Donne les caractéristiques de l'Être et explique sa thèse.",
         "methodSteps": [
           "L'Être est éternel et indestructible, il est immuable.",
@@ -788,7 +788,7 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "stepTitle": "Nature contre loi : le plus fort commande",
           "stepTheme": "Nature contre loi : le plus fort commande",
           "stepBadge": "Nature contre loi : le plus fort commande",
-          "paragraphText": "Exemple du texte 1 : la nature montre, chez les animaux comme dans les cités, qu'il est juste que le plus fort commande au plus faible et l'emporte sur lui.\nLes lois, au contraire, sont établies par les faibles et la multitude, à leur profit.",
+          "paragraphText": "Exemple : dans le Gorgias de Platon, Calliclès soutient que la nature montre, chez les animaux comme dans les cités, qu'il est juste que le plus fort commande au plus faible et l'emporte sur lui.\nLes lois, au contraire, sont établies par les faibles et la multitude, à leur profit.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p04_q4",
             "type": "mcq",
@@ -800,7 +800,7 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
               "Les dieux de la cité"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le cœur du texte 1 : les faibles établissent les lois pour se protéger et brider les plus forts."
+            "explanation": "Pour Calliclès, les faibles établissent les lois pour se protéger et brider les plus forts."
           }
         },
         {
@@ -821,7 +821,7 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
               "Suspendre son jugement sur tout"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le texte 2 le dit en toute franchise : le luxe, l'incontinence et la liberté soutenus par la force constituent la vertu et le bonheur selon Calliclès."
+            "explanation": "Calliclès le dit en toute franchise : le luxe, l'incontinence et la liberté soutenus par la force constituent la vertu et le bonheur."
           }
         },
         {
@@ -897,7 +897,7 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
             "Les dieux de la cité"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le cœur du texte 1 : les faibles établissent les lois pour se protéger et brider les plus forts."
+          "explanation": "Pour Calliclès, les faibles établissent les lois pour se protéger et brider les plus forts."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p04_q5",
@@ -910,7 +910,7 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
             "Suspendre son jugement sur tout"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le texte 2 le dit en toute franchise : le luxe, l'incontinence et la liberté soutenus par la force constituent la vertu et le bonheur selon Calliclès."
+          "explanation": "Calliclès le dit en toute franchise : le luxe, l'incontinence et la liberté soutenus par la force constituent la vertu et le bonheur."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p04_q6",
@@ -1028,7 +1028,7 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
               "Les passions et les désirs"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'ouverture du texte 1 des Seconds analytiques cité dans la leçon."
+            "explanation": "C'est l'ouverture des Seconds analytiques d'Aristote : on apprend par induction ou par démonstration."
           }
         },
         {
@@ -1125,7 +1125,7 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
             "Les passions et les désirs"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'ouverture du texte 1 des Seconds analytiques cité dans la leçon."
+          "explanation": "C'est l'ouverture des Seconds analytiques d'Aristote : on apprend par induction ou par démonstration."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p05_q5",
@@ -1164,7 +1164,7 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
       "keyRule": "Scepticisme : suspendre son jugement (épochè) et garder le silence (aphasie) pour atteindre la quiétude (ataraxie).",
       "formulas": [],
       "workedExample": {
-        "title": "Résumer la doctrine sceptique du bonheur (situation d'évaluation 2)",
+        "title": "Résumer la doctrine sceptique du bonheur",
         "statement": "Un texte présente Pyrrhon, véritable fondateur de l'école sceptique, qui pense avoir trouvé le secret du bonheur. Résume sa doctrine en propositions.",
         "methodSteps": [
           "Sur toutes les questions, il faut suspendre son jugement, ne rien affirmer, ne rien dire : c'est le doute universel des sophistes repris et systématisé.",
@@ -1392,8 +1392,8 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
       "keyRule": "Épicure : satisfaire seulement les désirs naturels nécessaires ; stoïcisme : ne regarder comme à soi que ce qui dépend de nous.",
       "formulas": [],
       "workedExample": {
-        "title": "Définir les trois doctrines du bonheur (activité d'application)",
-        "statement": "L'activité d'application demande de définir le scepticisme, le stoïcisme et l'épicurisme et de citer leur chef de file. Réponds pour l'épicurisme et le stoïcisme.",
+        "title": "Définir les trois doctrines du bonheur",
+        "statement": "Définis le scepticisme, le stoïcisme et l'épicurisme, et cite leur chef de file. Réponds pour l'épicurisme et le stoïcisme.",
         "methodSteps": [
           "Épicurisme : doctrine d'Épicure ; en satisfaisant uniquement les désirs naturels nécessaires et en se libérant de la peur de la mort, l'homme atteint l'ataraxie, plaisir simple et mesuré.",
           "Stoïcisme : doctrine fondée par Zénon de Cittium ; l'homme heureux distingue ce qui dépend de lui de ce qui n'en dépend pas et se conforme à la nature et à la raison.",

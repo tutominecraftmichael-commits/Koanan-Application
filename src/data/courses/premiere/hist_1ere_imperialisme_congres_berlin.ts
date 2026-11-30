@@ -27,7 +27,7 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Expliquer la citation de Jules Ferry sur les capitaux",
-        "statement": "Dans la situation d'évaluation, l'animateur cite Jules Ferry : il y a une forme de colonisation qui s'adapte bien aux pays riches qui ont un superflu de capitaux ou un excédent de produits. Explique ce passage.",
+        "statement": "Lors d'un débat, un animateur cite Jules Ferry : « il y a une forme de colonisation qui s'adapte bien aux pays riches qui ont un superflu de capitaux ou un excédent de produits ». Explique ce passage.",
         "methodSteps": [
           "Les pays riches européens ont un surplus de capitaux à placer et un excédent de produits à écouler.",
           "Les colonies offrent un placement de capitaux avantageux, avec des taux d'intérêt plus élevés qu'en Europe.",
@@ -138,7 +138,7 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
               "Une politique d'entraide entre continents"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la bonne réponse de l'exercice de la leçon : domination des États forts sur les États faibles."
+            "explanation": "L'impérialisme est la domination des États forts sur les États faibles, à tous les niveaux."
           }
         },
         {
@@ -147,7 +147,7 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           "stepTitle": "Le discours de Jules Ferry de 1885",
           "stepTheme": "Le discours de Jules Ferry de 1885",
           "stepBadge": "Le discours de Jules Ferry de 1885",
-          "paragraphText": "Exemple : le document de la leçon reproduit le discours de Jules Ferry à la Chambre des députés, le 28 juillet 1885.\nIl y affirme que les colonies sont un placement de capitaux des plus avantageux et que la fondation d'une colonie, c'est la création d'un débouché.",
+          "paragraphText": "Exemple : le 28 juillet 1885, devant la Chambre des députés, Jules Ferry prononce un discours sur la colonisation.\nIl y affirme que les colonies sont un placement de capitaux des plus avantageux et que la fondation d'une colonie, c'est la création d'un débouché.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p01_q6",
             "type": "mcq",
@@ -159,7 +159,7 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
               "Un acte purement militaire"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le document cite Jules Ferry : fonder une colonie, c'est créer un débouché pour l'industrie qui en manque."
+            "explanation": "Pour Jules Ferry, fonder une colonie, c'est créer un débouché pour l'industrie qui en manque."
           }
         }
       ],
@@ -227,7 +227,7 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
             "Une politique d'entraide entre continents"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la bonne réponse de l'exercice de la leçon : domination des États forts sur les États faibles."
+          "explanation": "L'impérialisme est la domination des États forts sur les États faibles, à tous les niveaux."
         },
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p01_q6",
@@ -240,7 +240,7 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
             "Un acte purement militaire"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le document cite Jules Ferry : fonder une colonie, c'est créer un débouché pour l'industrie qui en manque."
+          "explanation": "Pour Jules Ferry, fonder une colonie, c'est créer un débouché pour l'industrie qui en manque."
         }
       ]
     },
@@ -253,8 +253,8 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
       "keyRule": "Prestige et bases navales côté politique, surplus de population côté démographique, exploration côté scientifique, évangélisation et lutte contre la traite côté civilisateur.",
       "formulas": [],
       "workedExample": {
-        "title": "Classer les mobiles de l'activité d'application",
-        "statement": "L'activité d'application demande de classer : constituer un empire colonial, déporter le surplus de la population européenne, se ravitailler en matières premières, conquérir des zones d'investissement, répandre le mode de vie européen, évangéliser, rechercher de nouvelles terres et exprimer son rayonnement.",
+        "title": "Classer les mobiles de l'impérialisme",
+        "statement": "Classe ces mobiles de l'impérialisme selon leur nature (économique, politique, démographique, civilisatrice) : constituer un empire colonial, déporter le surplus de la population européenne, se ravitailler en matières premières, conquérir des zones d'investissement, répandre le mode de vie européen, évangéliser, rechercher de nouvelles terres et exprimer son rayonnement.",
         "methodSteps": [
           "Causes économiques : se ravitailler en matières premières et conquérir des zones d'investissement.",
           "Causes politiques : constituer un empire colonial et exprimer son rayonnement.",
@@ -366,7 +366,7 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
               "Démographiques"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "L'exercice de la leçon classe l'évangélisation parmi les causes religieuses et humanitaires, avec la lutte contre l'anthropophagie et les maladies."
+            "explanation": "L'évangélisation fait partie des causes religieuses et humanitaires, avec la lutte contre l'anthropophagie et les maladies."
           }
         },
         {
@@ -387,7 +387,7 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
               "Démographique"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'activité d'application classe l'approvisionnement en matières premières et l'écoulement du surplus parmi les causes économiques."
+            "explanation": "L'approvisionnement en matières premières et l'écoulement du surplus industriel sont des causes économiques."
           }
         }
       ],
@@ -455,7 +455,7 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
             "Démographiques"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "L'exercice de la leçon classe l'évangélisation parmi les causes religieuses et humanitaires, avec la lutte contre l'anthropophagie et les maladies."
+          "explanation": "L'évangélisation fait partie des causes religieuses et humanitaires, avec la lutte contre l'anthropophagie et les maladies."
         },
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p02_q6",
@@ -468,7 +468,7 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
             "Démographique"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'activité d'application classe l'approvisionnement en matières premières et l'écoulement du surplus parmi les causes économiques."
+          "explanation": "L'approvisionnement en matières premières et l'écoulement du surplus industriel sont des causes économiques."
         }
       ]
     },
@@ -481,8 +481,8 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
       "keyRule": "Rivalités sur le Congo, missions de Stanley pour Léopold II et de Brazza pour la France, puis congrès convoqué par Bismarck de novembre 1884 à février 1885.",
       "formulas": [],
       "workedExample": {
-        "title": "Compléter le texte de l'activité sur le congrès",
-        "statement": "L'activité d'application demande de compléter : Bismarck réunit à Berlin, de novembre 1884 à février 1885, une conférence qui n'a regroupé que les représentants des nations occidentales ; ses résolutions donnent le signal de la conquête et du partage de l'Afrique.",
+        "title": "Compléter un texte sur le congrès de Berlin",
+        "statement": "Complète : … réunit à Berlin, de novembre 1884 à février 1885, une conférence qui n'a regroupé que les représentants des nations … ; ses résolutions donnent le signal de la conquête et du … de l'Afrique.",
         "methodSteps": [
           "Identifier le convocateur : Otto von Bismarck, chancelier de l'Empire allemand.",
           "Retenir les dates : du 15 novembre 1884 au 26 février 1885.",
@@ -593,7 +593,7 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
               "Du 15 février 1885 au 25 novembre 1886"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la bonne réponse de l'exercice de la leçon : du 15 novembre 1884 au 26 février 1885."
+            "explanation": "Le Congrès de Berlin s'est tenu du 15 novembre 1884 au 26 février 1885."
           }
         },
         {
@@ -682,7 +682,7 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
             "Du 15 février 1885 au 25 novembre 1886"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la bonne réponse de l'exercice de la leçon : du 15 novembre 1884 au 26 février 1885."
+          "explanation": "Le Congrès de Berlin s'est tenu du 15 novembre 1884 au 26 février 1885."
         },
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p03_q6",
@@ -709,7 +709,7 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Distinguer résolutions et conséquences",
-        "statement": "L'exercice de la leçon demande de classer : liberté de commerce sur les fleuves africains, début de la course au clocher, balkanisation de l'Afrique, lutte contre la traite négrière, occupation de l'hinterland et séparation des peuples africains.",
+        "statement": "Classe en résolutions du congrès de Berlin ou en conséquences : liberté de commerce sur les fleuves africains, début de la course au clocher, balkanisation de l'Afrique, lutte contre la traite négrière, occupation de l'hinterland et séparation des peuples africains.",
         "methodSteps": [
           "Résolutions : la liberté de commerce sur les fleuves, la lutte contre la traite négrière et l'obligation d'implanter l'occupation dans l'hinterland.",
           "Conséquences : le début de la course au clocher, la balkanisation de l'Afrique et la séparation des peuples africains."
@@ -744,11 +744,11 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           "stepTitle": "La liberté de commerce sur le Congo et le Niger",
           "stepTheme": "La liberté de commerce sur le Congo et le Niger",
           "stepBadge": "La liberté de commerce sur le Congo et le Niger",
-          "paragraphText": "Résolution d'ordre économique : les bassins du Congo et du Niger sont libres pour le commerce international.\nC'est la liberté de commerce sur les fleuves africains demandée dans les exercices.",
+          "paragraphText": "Résolution d'ordre économique : les bassins du Congo et du Niger sont libres pour le commerce international.\nC'est la liberté de commerce sur les fleuves africains.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p04_q2",
             "type": "mcq",
-            "prompt": "La résolution économique du congrès décide que :",
+            "prompt": "La résolution économique du congrès de Berlin décide que :",
             "options": [
               "Le commerce est réservé au seul Portugal",
               "Les bassins du Congo et du Niger sont libres pour le commerce international",
@@ -861,7 +861,7 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p04_q2",
           "type": "mcq",
-          "prompt": "La résolution économique du congrès décide que :",
+          "prompt": "La résolution économique du congrès de Berlin décide que :",
           "options": [
             "Le commerce est réservé au seul Portugal",
             "Les bassins du Congo et du Niger sont libres pour le commerce international",
@@ -930,12 +930,12 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
       "order": 5,
       "title": "Les conséquences du Congrès de Berlin",
       "summary": "Apprécier les effets du congrès : ruée coloniale, morcellement de l'Afrique et annonce des résistances.",
-      "conceptExplanation": "Le congrès active la course au clocher, encore appelée la ruée coloniale ou scramble : les puissances européennes se précipitent pour occuper l'Afrique. Sur le plan territorial et politique, l'Afrique entière est morcelée entre les puissances européennes en plusieurs territoires coloniaux : c'est la balkanisation, qui sépare des peuples africains.\nLa conclusion de la leçon rappelle que l'impérialisme compte plusieurs causes et que le Congrès de Berlin a favorisé le partage et l'occupation effective du continent. Des valeurs africaines étant remises en cause, plusieurs manifestations de résistances à la colonisation auront lieu partout en Afrique, par l'entremise de grands résistants. Dans la situation d'évaluation, un second intervenant soutient que les résolutions qui paraissent avantageuses pour l'Afrique ne l'ont été que pour servir les intérêts des Européens.",
+      "conceptExplanation": "Le congrès active la course au clocher, encore appelée la ruée coloniale ou scramble : les puissances européennes se précipitent pour occuper l'Afrique. Sur le plan territorial et politique, l'Afrique entière est morcelée entre les puissances européennes en plusieurs territoires coloniaux : c'est la balkanisation, qui sépare des peuples africains.\nEn conclusion, l'impérialisme compte plusieurs causes et le Congrès de Berlin a favorisé le partage et l'occupation effective du continent. Des valeurs africaines étant remises en cause, plusieurs manifestations de résistances à la colonisation auront lieu partout en Afrique, par l'entremise de grands résistants. Certains historiens soutiennent que les résolutions qui paraissent avantageuses pour l'Afrique ne l'ont été que pour servir les intérêts des Européens.",
       "keyRule": "Course au clocher et balkanisation sont les deux grandes conséquences ; elles préparent les résistances africaines étudiées dans les leçons suivantes.",
       "formulas": [],
       "workedExample": {
         "title": "Débattre des effets du congrès pour l'Afrique",
-        "statement": "Dans la situation d'évaluation sur France 24, un intervenant affirme que certaines clauses du congrès ont été bénéfiques pour l'Afrique ; un second soutient que les résolutions avantageuses en apparence ne servaient que les intérêts des Européens. Quels éléments appuient le second avis ?",
+        "statement": "Lors d'un débat télévisé, un intervenant affirme que certaines clauses du congrès de Berlin ont été bénéfiques pour l'Afrique ; un second soutient que les résolutions avantageuses en apparence ne servaient que les intérêts des Européens. Quels éléments appuient le second avis ?",
         "methodSteps": [
           "Le congrès s'est tenu sans aucun Africain et a organisé le partage du continent.",
           "La liberté de commerce et l'occupation effective ont activé la ruée coloniale et la balkanisation.",
