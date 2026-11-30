@@ -249,12 +249,12 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
       "order": 2,
       "title": "Adverbes de liaison et prépositions",
       "summary": "Reconnaître les adverbes de liaison et les prépositions qui fonctionnent comme connecteurs logiques.",
-      "conceptExplanation": "Troisième classe de connecteurs : les adverbes de liaison et locutions adverbiales. La leçon cite : d'abord, premièrement, d'une part, d'autre part, en somme, cependant, toutefois, néanmoins, pourtant, etc. Exemple : « Il est robuste, pourtant, il a un moral faible ».\nQuatrième classe : les prépositions introduisant un groupe prépositionnel complément circonstanciel. On peut citer : pour, malgré + GN, sauf, grâce à, à cause de, avec, contrairement à, etc. Exemples : « Je pars à cause du froid » et « Malgré sa timidité, elle est allée voir la maitresse ».\nL'exercice de la leçon demande d'identifier la nature des connecteurs dans quatre phrases, dont : « Malgré les recommandations de ses parents, il s'est engagé dans l'armée », « L'enfant pleure car il a faim », « Le Corona virus est mortel donc il faut se protéger » et « Son ordinateur ne fonctionne plus pourtant elle est neuve ».",
+      "conceptExplanation": "Troisième classe de connecteurs : les adverbes de liaison et locutions adverbiales, par exemple : d'abord, premièrement, d'une part, d'autre part, en somme, cependant, toutefois, néanmoins, pourtant, etc. Exemple : « Il est robuste, pourtant, il a un moral faible ».\nQuatrième classe : les prépositions introduisant un groupe prépositionnel complément circonstanciel. On peut citer : pour, malgré + GN, sauf, grâce à, à cause de, avec, contrairement à, etc. Exemples : « Je pars à cause du froid » et « Malgré sa timidité, elle est allée voir la maitresse ».\nPour s'entraîner, on identifie la nature des connecteurs dans des phrases comme : « Malgré les recommandations de ses parents, il s'est engagé dans l'armée », « L'enfant pleure car il a faim », « Le Corona virus est mortel donc il faut se protéger » et « Son ordinateur ne fonctionne plus pourtant il est neuf ».",
       "keyRule": "Adverbes de liaison (pourtant, cependant, d'abord...) et prépositions (malgré, à cause de, grâce à...) sont aussi des connecteurs logiques.",
       "formulas": [],
       "workedExample": {
-        "title": "L'exercice d'identification de la leçon",
-        "statement": "Identifie la nature du connecteur dans chacune des phrases de l'exercice : « Malgré les recommandations de ses parents, il s'est engagé dans l'armée » et « L'enfant pleure car il a faim ».",
+        "title": "Identifier la nature d'un connecteur",
+        "statement": "Identifie la nature du connecteur dans chacune de ces phrases : « Malgré les recommandations de ses parents, il s'est engagé dans l'armée » et « L'enfant pleure car il a faim ».",
         "methodSteps": [
           "« Malgré » introduit le groupe nominal « les recommandations de ses parents » : c'est une préposition introduisant un groupe prépositionnel.",
           "« Car » appartient à la liste des conjonctions de coordination.",
@@ -374,7 +374,7 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "stepTitle": "Identifier la nature d'un connecteur",
           "stepTheme": "Identifier la nature d'un connecteur",
           "stepBadge": "Identifier la nature d'un connecteur",
-          "paragraphText": "Méthode de l'exercice de la leçon : repérer le connecteur, puis regarder ce qu'il introduit.\nS'il introduit un groupe nominal, c'est une préposition ; s'il relie deux propositions de même niveau, une coordination ; s'il ouvre une subordonnée, une subordination ; sinon, vérifier la liste des adverbes de liaison.",
+          "paragraphText": "Méthode : repérer le connecteur, puis regarder ce qu'il introduit.\nS'il introduit un groupe nominal, c'est une préposition ; s'il relie deux propositions de même niveau, une coordination ; s'il ouvre une subordonnée, une subordination ; sinon, vérifier la liste des adverbes de liaison.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p02_q6",
             "type": "mcq",
@@ -476,12 +476,12 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
       "order": 3,
       "title": "Les valeurs de cause et de conséquence",
       "summary": "Employer les connecteurs qui apportent une justification (cause) et ceux qui donnent le résultat d'un fait (conséquence).",
-      "conceptExplanation": "Les connecteurs logiques peuvent exprimer plusieurs rapports. Le rapport de cause : les connecteurs qui marquent la cause apportent des preuves, des justifications. Ce sont : comme, car, parce que, étant donné que, en raison de, vu que, sous prétexte que, puisque, etc. Exemple : « Je pense que je ne vais pas venir parce qu'il pleut ».\nLe rapport de conséquence : les connecteurs qui expriment la conséquence donnent les résultats d'un fait. Ce sont : donc, de sorte que, si bien que, au point que, par conséquent, aussi, c'est pourquoi, etc. Exemple : « Il pleut, par conséquent je ne vais pas venir ».\nL'exercice de la leçon demande de transformer des phrases en établissant un rapport de conséquence, par exemple : les pluies ont été abondantes et les rivières ont débordé ; il pleuvait de plus en plus et il ouvrit son parapluie.",
+      "conceptExplanation": "Les connecteurs logiques peuvent exprimer plusieurs rapports. Le rapport de cause : les connecteurs qui marquent la cause apportent des preuves, des justifications. Ce sont : comme, car, parce que, étant donné que, en raison de, vu que, sous prétexte que, puisque, etc. Exemple : « Je pense que je ne vais pas venir parce qu'il pleut ».\nLe rapport de conséquence : les connecteurs qui expriment la conséquence donnent les résultats d'un fait. Ce sont : donc, de sorte que, si bien que, au point que, par conséquent, aussi, c'est pourquoi, etc. Exemple : « Il pleut, par conséquent je ne vais pas venir ».\nEntraînement : transformer des couples de faits en phrases exprimant la conséquence, par exemple : les pluies ont été abondantes et les rivières ont débordé ; il pleuvait de plus en plus et il ouvrit son parapluie.",
       "keyRule": "Cause = preuve ou justification (parce que, car, puisque...) ; conséquence = résultat d'un fait (donc, par conséquent, si bien que...).",
       "formulas": [],
       "workedExample": {
         "title": "Transformer deux faits en rapport de conséquence",
-        "statement": "Transforme, comme le demande l'exercice de la leçon, les deux faits « les pluies ont été abondantes » et « les rivières ont débordé » en une phrase exprimant un rapport de conséquence.",
+        "statement": "Transforme les deux faits « les pluies ont été abondantes » et « les rivières ont débordé » en une phrase exprimant un rapport de conséquence.",
         "methodSteps": [
           "On repère le fait de départ : les pluies ont été abondantes.",
           "On repère le résultat : les rivières ont débordé.",
@@ -704,7 +704,7 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
       "order": 4,
       "title": "Les valeurs d'opposition et d'addition",
       "summary": "Employer les connecteurs qui réfutent l'argument opposé et ceux qui introduisent une idée nouvelle.",
-      "conceptExplanation": "Le rapport d'opposition ou de concession : les connecteurs qui le marquent réfutent l'argument opposé. Ce sont : pourtant, bien que, quoi que, tandis que, toutefois, cependant, néanmoins, en revanche, au contraire, malgré tout, certes, etc. Exemple : « Luc est très malade cependant il reste dévoué à la tâche ». L'exercice de la leçon demande des phrases avec les connecteurs « malgré » et « au lieu de ».\nLe rapport d'addition : les connecteurs qui le marquent introduisent une idée ou une information nouvelle. Ce sont : et, de même que, sans compter, ainsi que, d'ailleurs, encore, de plus, quant à, de surcroît, etc. Exemple : « Il est arrivé en retard, de surcroît il a salué avec arrogance ». L'exercice demande des phrases avec « encore », « d'ailleurs » et « quant à ».",
+      "conceptExplanation": "Le rapport d'opposition ou de concession : les connecteurs qui le marquent réfutent l'argument opposé. Ce sont : pourtant, bien que, quoi que, tandis que, toutefois, cependant, néanmoins, en revanche, au contraire, malgré tout, certes, etc. Exemple : « Luc est très malade cependant il reste dévoué à la tâche ». On peut s'exercer avec « malgré » et « au lieu de ».\nLe rapport d'addition : les connecteurs qui le marquent introduisent une idée ou une information nouvelle. Ce sont : et, de même que, sans compter, ainsi que, d'ailleurs, encore, de plus, quant à, de surcroît, etc. Exemple : « Il est arrivé en retard, de surcroît il a salué avec arrogance ». On peut s'exercer avec « encore », « d'ailleurs » et « quant à ».",
       "keyRule": "Opposition : le connecteur réfute ou concède (cependant, pourtant, bien que...) ; addition : il ajoute une idée nouvelle (de plus, d'ailleurs, de surcroît...).",
       "formulas": [],
       "workedExample": {
@@ -829,11 +829,11 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "stepTitle": "Employer « malgré » et « au lieu de »",
           "stepTheme": "Employer « malgré » et « au lieu de »",
           "stepBadge": "Employer « malgré » et « au lieu de »",
-          "paragraphText": "Méthode de l'exercice de la leçon : faire des phrases avec « malgré » et « au lieu de ».\n« Malgré » est une préposition suivie d'un groupe nominal ; il marque l'opposition entre ce qui était attendu et ce qui se produit.",
+          "paragraphText": "Méthode : faire des phrases avec « malgré » et « au lieu de ».\n« Malgré » est une préposition suivie d'un groupe nominal ; il marque l'opposition entre ce qui était attendu et ce qui se produit.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p04_q6",
             "type": "mcq",
-            "prompt": "Laquelle de ces phrases emploie « malgré » comme dans l'exercice de la leçon ?",
+            "prompt": "Laquelle de ces phrases emploie correctement « malgré » ?",
             "options": [
               "Il travaille malgré que la nuit tombe",
               "Malgré, il est venu",
@@ -914,7 +914,7 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p04_q6",
           "type": "mcq",
-          "prompt": "Laquelle de ces phrases emploie « malgré » comme dans l'exercice de la leçon ?",
+          "prompt": "Laquelle de ces phrases emploie correctement « malgré » ?",
           "options": [
             "Il travaille malgré que la nuit tombe",
             "Malgré, il est venu",
@@ -931,7 +931,7 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
       "order": 5,
       "title": "Les valeurs de condition et de but",
       "summary": "Employer les connecteurs qui indiquent une condition ou une hypothèse et ceux qui indiquent une finalité.",
-      "conceptExplanation": "Le rapport de condition ou d'hypothèse : les connecteurs qui l'introduisent indiquent une condition ou une hypothèse. Ce sont : si, au cas où, en cas de, à condition de, pourvu que, etc. Exemple : « Tu peux réussir brillamment au bac pourvu que tu te mettes au travail ». L'exercice de la leçon demande deux phrases où le connecteur exprime un rapport de condition par subordination.\nLe rapport de but : les connecteurs qui l'introduisent indiquent une finalité, un objectif. Ce sont : pour que, de peur que, de crainte que, afin que, pour, dans le but que, etc. Exemples : « Je vais à l'école pour apprendre » et « Il prend des précautions pour que ses enfants ne tombent pas malades ». L'exercice demande des phrases avec « de peur de », « afin de » et « en vue de ».",
+      "conceptExplanation": "Le rapport de condition ou d'hypothèse : les connecteurs qui l'introduisent indiquent une condition ou une hypothèse. Ce sont : si, au cas où, en cas de, à condition de, pourvu que, etc. Exemple : « Tu peux réussir brillamment au bac pourvu que tu te mettes au travail ». On peut s'exercer à écrire deux phrases où le connecteur exprime un rapport de condition par subordination.\nLe rapport de but : les connecteurs qui l'introduisent indiquent une finalité, un objectif. Ce sont : pour que, de peur que, de crainte que, afin que, pour, dans le but que, etc. Exemples : « Je vais à l'école pour apprendre » et « Il prend des précautions pour que ses enfants ne tombent pas malades ». On peut s'exercer avec « de peur de », « afin de » et « en vue de ».",
       "keyRule": "Condition : le fait dépend d'une hypothèse (si, pourvu que, à condition de...) ; but : le connecteur annonce la finalité visée (pour que, afin que, pour...).",
       "formulas": [],
       "workedExample": {
@@ -1056,7 +1056,7 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "stepTitle": "Construire une condition par subordination",
           "stepTheme": "Construire une condition par subordination",
           "stepBadge": "Construire une condition par subordination",
-          "paragraphText": "Méthode de l'exercice de la leçon : construire des phrases où le connecteur exprime un rapport de condition par subordination.\nOn choisit un connecteur subordonnant de la liste (si, au cas où, pourvu que) et on le place en tête de la proposition qui pose la condition.",
+          "paragraphText": "Méthode : construire des phrases où le connecteur exprime un rapport de condition par subordination.\nOn choisit un connecteur subordonnant de la liste (si, au cas où, pourvu que) et on le place en tête de la proposition qui pose la condition.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p05_q6",
             "type": "mcq",
@@ -1158,12 +1158,12 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
       "order": 6,
       "title": "Les valeurs d'ordre, de conclusion et de comparaison",
       "summary": "Ordonner les arguments, introduire une conclusion et exprimer un rapport de comparaison avec les bons connecteurs.",
-      "conceptExplanation": "Le rapport d'ordre : ces connecteurs indiquent l'ordre des arguments dans le discours. Ce sont : d'abord, ensuite, enfin, premièrement, en premier lieu, d'une part, d'autre part. Exemple : « Nous corrigerons d'abord l'exercice d'hier, ensuite nous passerons au cours du jour ». L'application de la leçon demande d'employer « d'une part » et « d'autre part » dans une phrase.\nLe rapport de conclusion : ces connecteurs résument ou introduisent une conclusion. Ce sont : donc, ainsi, en somme, bref, en définitive, pour conclure, finalement, etc. Exemple : « Il a étudié au cours de l'année scolaire, ainsi il est passé en classe supérieure ». L'exercice demande deux phrases avec « pour conclure », « en définitive », « en bref », etc.\nLe rapport de comparaison : ces connecteurs expriment un rapport de comparaison quand ils mettent en rapport deux personnes, deux choses ou deux faits pour indiquer une ressemblance, une différence, une égalité, une inégalité ou une proportion. La leçon cite « plus... que », « aussi... que », etc., et donne l'exemple : « La mer est toute ronde comme une belle montre ». Elle demande aussi des phrases avec « ainsi que » et « à la manière de ».",
+      "conceptExplanation": "Le rapport d'ordre : ces connecteurs indiquent l'ordre des arguments dans le discours. Ce sont : d'abord, ensuite, enfin, premièrement, en premier lieu, d'une part, d'autre part. Exemple : « Nous corrigerons d'abord le devoir d'hier, ensuite nous passerons au cours du jour ». On peut s'exercer à employer « d'une part » et « d'autre part » dans une phrase.\nLe rapport de conclusion : ces connecteurs résument ou introduisent une conclusion. Ce sont : donc, ainsi, en somme, bref, en définitive, pour conclure, finalement, etc. Exemple : « Il a étudié au cours de l'année scolaire, ainsi il est passé en classe supérieure ». On peut s'exercer avec « pour conclure », « en définitive », « en bref », etc.\nLe rapport de comparaison : ces connecteurs expriment un rapport de comparaison quand ils mettent en rapport deux personnes, deux choses ou deux faits pour indiquer une ressemblance, une différence, une égalité, une inégalité ou une proportion. Par exemple « plus... que », « aussi... que », etc. : « La mer est toute ronde comme une belle montre ». On peut aussi s'exercer avec « ainsi que » et « à la manière de ».",
       "keyRule": "Ordre (d'abord, ensuite, enfin), conclusion (ainsi, en somme, pour conclure) et comparaison (plus... que, aussi... que) structurent et ferment le discours.",
       "formulas": [],
       "workedExample": {
         "title": "Ordonner, conclure, comparer",
-        "statement": "Classe les connecteurs des exemples de la leçon : « d'abord » et « ensuite » dans la correction de l'exercice, « ainsi » dans le passage en classe supérieure, « comme » dans la phrase sur la mer.",
+        "statement": "Classe les connecteurs de ces exemples : « d'abord » et « ensuite » dans « Nous corrigerons d'abord le devoir d'hier, ensuite nous passerons au cours du jour » ; « ainsi » dans « Il a étudié toute l'année, ainsi il est passé en classe supérieure » ; « comme » dans « La mer est toute ronde comme une belle montre ».",
         "methodSteps": [
           "« D'abord » et « ensuite » indiquent la succession des tâches : rapport d'ordre.",
           "« Ainsi » résume et conclut à partir du travail de l'année : rapport de conclusion.",
@@ -1238,14 +1238,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "L'ordre dans l'exemple de la leçon",
-          "stepTheme": "L'ordre dans l'exemple de la leçon",
-          "stepBadge": "L'ordre dans l'exemple de la leçon",
-          "paragraphText": "Exemple de la leçon : « Nous corrigerons d'abord l'exercice d'hier, ensuite nous passerons au cours du jour ».\n« D'abord » annonce la première tâche, « ensuite » la seconde.",
+          "stepTitle": "L'ordre dans une phrase",
+          "stepTheme": "L'ordre dans une phrase",
+          "stepBadge": "L'ordre dans une phrase",
+          "paragraphText": "Exemple : « Nous corrigerons d'abord le devoir d'hier, ensuite nous passerons au cours du jour ».\n« D'abord » annonce la première tâche, « ensuite » la seconde.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p06_q4",
             "type": "mcq",
-            "prompt": "Dans cet exemple, « ensuite » marque :",
+            "prompt": "Dans « Nous corrigerons d'abord le devoir d'hier, ensuite nous passerons au cours du jour », « ensuite » marque :",
             "options": [
               "La fin du discours",
               "Une conséquence",
@@ -1253,7 +1253,7 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
               "La tâche qui vient après la première"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "« Ensuite » est un connecteur d'ordre : il place le cours du jour après la correction de l'exercice d'hier."
+            "explanation": "« Ensuite » est un connecteur d'ordre : il place le cours du jour après la correction du devoir d'hier."
           }
         },
         {
@@ -1342,7 +1342,7 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p06_q4",
           "type": "mcq",
-          "prompt": "Dans cet exemple, « ensuite » marque :",
+          "prompt": "Dans « Nous corrigerons d'abord le devoir d'hier, ensuite nous passerons au cours du jour », « ensuite » marque :",
           "options": [
             "La fin du discours",
             "Une conséquence",
@@ -1350,7 +1350,7 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
             "La tâche qui vient après la première"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "« Ensuite » est un connecteur d'ordre : il place le cours du jour après la correction de l'exercice d'hier."
+          "explanation": "« Ensuite » est un connecteur d'ordre : il place le cours du jour après la correction du devoir d'hier."
         },
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p06_q5",

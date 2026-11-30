@@ -68,7 +68,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTitle": "Les qualités de la réaction de dosage",
           "stepTheme": "Les qualités de la réaction de dosage",
           "stepBadge": "Les qualités de la réaction de dosage",
-          "paragraphText": "La réaction chimique entre l'espèce à doser et le réactif titrant doit être unique, rapide et totale.\nLes réactions acido-basiques étudiées dans la leçon 10 remplissent ces trois conditions.",
+          "paragraphText": "La réaction chimique entre l'espèce à doser et le réactif titrant doit être unique, rapide et totale.\nLes réactions acido-basiques entre un acide et une base forte (ou une base et un acide fort) remplissent ces trois conditions.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p01_q2",
             "type": "mcq",
@@ -291,7 +291,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "Chauffé à ébullition"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la préparation du §II.1 : dilution au dixième du prélèvement de 10 mL."
+            "explanation": "On dilue au dixième un prélèvement de 10 mL de vinaigre avant de le doser."
           }
         },
         {
@@ -333,7 +333,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "20 mL"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est l'observation du §II.3 : le mélange devient rose violacé à 13 mL de soude versée."
+            "explanation": "Le mélange devient rose violacé, de façon persistante, quand 13 mL de soude ont été versés."
           }
         },
         {
@@ -354,7 +354,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "L'équivalence acido-basique, avec nA = nB"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est l'interprétation du §II.4 : le virage signale que les réactifs sont en proportions stœchiométriques."
+            "explanation": "Le virage signale que les réactifs ont été mélangés en proportions stœchiométriques : c'est l'équivalence, nA = nB."
           }
         },
         {
@@ -384,7 +384,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTitle": "Le pH au virage : 8,8",
           "stepTheme": "Le pH au virage : 8,8",
           "stepBadge": "Le pH au virage : 8,8",
-          "paragraphText": "Au moment du virage, le pH du mélange vaut 8,8 : c'est le pH à l'équivalence de ce dosage d'acide faible par une base forte.\nIl est supérieur à 7, en accord avec la leçon 10 : il reste la base conjuguée CH₃COO⁻.",
+          "paragraphText": "Au moment du virage, le pH du mélange vaut 8,8 : c'est le pH à l'équivalence de ce dosage d'acide faible par une base forte.\nIl est supérieur à 7, car il reste en solution la base conjuguée CH₃COO⁻.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p02_q6",
             "type": "mcq",
@@ -412,7 +412,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "Chauffé à ébullition"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la préparation du §II.1 : dilution au dixième du prélèvement de 10 mL."
+          "explanation": "On dilue au dixième un prélèvement de 10 mL de vinaigre avant de le doser."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p02_q2",
@@ -438,7 +438,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "20 mL"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est l'observation du §II.3 : le mélange devient rose violacé à 13 mL de soude versée."
+          "explanation": "Le mélange devient rose violacé, de façon persistante, quand 13 mL de soude ont été versés."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p02_q4",
@@ -451,7 +451,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "L'équivalence acido-basique, avec nA = nB"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est l'interprétation du §II.4 : le virage signale que les réactifs sont en proportions stœchiométriques."
+          "explanation": "Le virage signale que les réactifs ont été mélangés en proportions stœchiométriques : c'est l'équivalence, nA = nB."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p02_q5",
@@ -517,7 +517,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "Sa zone de virage contient toujours 7"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le critère appliqué au §II.5 pour la phénolphtaléine (8,2 < 8,8 < 10)."
+            "explanation": "Le pH à l'équivalence doit être dans la zone de virage : pour la phénolphtaléine, 8,2 < 8,8 < 10 convient."
           }
         },
         {
@@ -538,7 +538,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "Aucun indicateur ne convient"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Réponse 1 de l'activité 2 : la zone de virage du BBT contient le pH d'équivalence 7."
+            "explanation": "La zone de virage du BBT (6–7,6) contient le pH d'équivalence 7 d'un dosage acide fort/base forte."
           }
         },
         {
@@ -559,7 +559,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "Le rouge de méthyle uniquement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Réponse 3 de l'activité 2 : la zone de virage basique de la phénolphtaléine (8,2–10) encadre le pHE."
+            "explanation": "La zone de virage de la phénolphtaléine (8,2–10) encadre le pH d'équivalence, supérieur à 7."
           }
         },
         {
@@ -580,7 +580,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "L'hélianthine"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Réponse 4 de l'activité 2 : l'hélianthine vire dans la zone acide où se situe le pHE."
+            "explanation": "L'hélianthine vire en zone acide (3,1–4,4), là où se situe le pH d'équivalence, inférieur à 7."
           }
         },
         {
@@ -601,7 +601,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "pHE = 7 et l'hélianthine"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Réponse 2 de l'activité 2 : l'équivalence fort/fort est neutre quel que soit le sens du versement."
+            "explanation": "L'équivalence entre un acide fort et une base forte est neutre, pHE = 7, quel que soit le sens du versement : le BBT convient."
           }
         },
         {
@@ -622,7 +622,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "Aucun indicateur n'existe"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la remarque de la documentation : la quatrième famille ne permet pas de conclure a priori sur la zone d'équivalence."
+            "explanation": "Pour un couple acide faible/base faible, on ne peut pas conclure a priori sur la zone d'équivalence : un calcul avec les pKa est nécessaire."
           }
         }
       ],
@@ -638,7 +638,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "Sa zone de virage contient toujours 7"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le critère appliqué au §II.5 pour la phénolphtaléine (8,2 < 8,8 < 10)."
+          "explanation": "Le pH à l'équivalence doit être dans la zone de virage : pour la phénolphtaléine, 8,2 < 8,8 < 10 convient."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p03_q2",
@@ -651,7 +651,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "Aucun indicateur ne convient"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Réponse 1 de l'activité 2 : la zone de virage du BBT contient le pH d'équivalence 7."
+          "explanation": "La zone de virage du BBT (6–7,6) contient le pH d'équivalence 7 d'un dosage acide fort/base forte."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p03_q3",
@@ -664,7 +664,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "Le rouge de méthyle uniquement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Réponse 3 de l'activité 2 : la zone de virage basique de la phénolphtaléine (8,2–10) encadre le pHE."
+          "explanation": "La zone de virage de la phénolphtaléine (8,2–10) encadre le pH d'équivalence, supérieur à 7."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p03_q4",
@@ -677,7 +677,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "L'hélianthine"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Réponse 4 de l'activité 2 : l'hélianthine vire dans la zone acide où se situe le pHE."
+          "explanation": "L'hélianthine vire en zone acide (3,1–4,4), là où se situe le pH d'équivalence, inférieur à 7."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p03_q5",
@@ -690,7 +690,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "pHE = 7 et l'hélianthine"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Réponse 2 de l'activité 2 : l'équivalence fort/fort est neutre quel que soit le sens du versement."
+          "explanation": "L'équivalence entre un acide fort et une base forte est neutre, pHE = 7, quel que soit le sens du versement : le BBT convient."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p03_q6",
@@ -703,7 +703,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "Aucun indicateur n'existe"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la remarque de la documentation : la quatrième famille ne permet pas de conclure a priori sur la zone d'équivalence."
+          "explanation": "Pour un couple acide faible/base faible, on ne peut pas conclure a priori sur la zone d'équivalence : un calcul avec les pKa est nécessaire."
         }
       ]
     },
@@ -755,7 +755,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "$C_a = V_{bE}/(C_b \\times V_a)$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la relation du §II.6.1, issue de l'égalité des quantités de matière à l'équivalence."
+            "explanation": "À l'équivalence, les quantités de matière sont égales : Ca × Va = Cb × VbE, d'où Ca = Cb × VbE/Va."
           }
         },
         {
@@ -839,7 +839,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "Exactement 0 mol/L"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le résultat du §II.6.3.2 : il reste une trace d'acide, égale à [OH⁻]."
+            "explanation": "À l'équivalence, il ne reste qu'une trace d'acide éthanoïque, de concentration égale à celle des ions OH⁻, environ 6,25 × 10⁻⁶ mol/L."
           }
         },
         {
@@ -860,7 +860,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "1,6 × 10⁻⁹ mol/L"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la valeur calculée au §II.6.3.2 ; 1,6 × 10⁻⁹ mol/L est [H₃O⁺] et 6,25 × 10⁻⁶ mol/L est [OH⁻]."
+            "explanation": "[Na⁺] ≈ 56 × 10⁻³ mol/L ; 1,6 × 10⁻⁹ mol/L est [H₃O⁺] et 6,25 × 10⁻⁶ mol/L est [OH⁻]."
           }
         }
       ],
@@ -876,7 +876,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "$C_a = V_{bE}/(C_b \\times V_a)$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la relation du §II.6.1, issue de l'égalité des quantités de matière à l'équivalence."
+          "explanation": "À l'équivalence, les quantités de matière sont égales : Ca × Va = Cb × VbE, d'où Ca = Cb × VbE/Va."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p04_q2",
@@ -928,7 +928,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "Exactement 0 mol/L"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le résultat du §II.6.3.2 : il reste une trace d'acide, égale à [OH⁻]."
+          "explanation": "À l'équivalence, il ne reste qu'une trace d'acide éthanoïque, de concentration égale à celle des ions OH⁻, environ 6,25 × 10⁻⁶ mol/L."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p04_q6",
@@ -941,7 +941,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "1,6 × 10⁻⁹ mol/L"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la valeur calculée au §II.6.3.2 ; 1,6 × 10⁻⁹ mol/L est [H₃O⁺] et 6,25 × 10⁻⁶ mol/L est [OH⁻]."
+          "explanation": "[Na⁺] ≈ 56 × 10⁻³ mol/L ; 1,6 × 10⁻⁹ mol/L est [H₃O⁺] et 6,25 × 10⁻⁶ mol/L est [OH⁻]."
         }
       ]
     },
@@ -1326,7 +1326,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "Sa masse volumique uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'objectif de la situation d'apprentissage : contrôler la teneur réelle du produit commercial."
+            "explanation": "Le dosage permet de contrôler la teneur réelle en acide éthanoïque d'un vinaigre du commerce."
           }
         }
       ],
@@ -1407,7 +1407,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "Sa masse volumique uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'objectif de la situation d'apprentissage : contrôler la teneur réelle du produit commercial."
+          "explanation": "Le dosage permet de contrôler la teneur réelle en acide éthanoïque d'un vinaigre du commerce."
         }
       ]
     }
