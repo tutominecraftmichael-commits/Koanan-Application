@@ -229,7 +229,7 @@ export const SubscriptionView: React.FC<Props> = ({ info, loading, loadError, on
             <p className="text-sm text-slate-700 dark:text-slate-300">Le paiement de KONAN {name} n’est pas encore ouvert. Reviens bientôt.</p>
           )}
           {info && config?.enabled && canBuy && !useSaspay && providers.length === 0 && (
-            <p className="text-sm text-slate-700 dark:text-slate-300">Le numéro de paiement n’est pas encore configuré. Reviens bientôt.</p>
+            <p className="text-sm text-slate-700 dark:text-slate-300">Le paiement en ligne n’est pas encore ouvert. Reviens bientôt.</p>
           )}
           {info && config?.enabled && canBuy && offers.length === 0 && (
             <p className="text-sm text-slate-700 dark:text-slate-300">KONAN {name} n’est pas encore en vente. Reviens bientôt.</p>

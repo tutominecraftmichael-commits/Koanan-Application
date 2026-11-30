@@ -50,10 +50,19 @@ export async function uidOfKonanId(db, konanId) {
   const id = normalizeKonanId(konanId);
   if (!id) return null;
   const users = db.collection('users');
-  let snap = await users.where('konanId', '==', id).limit(2).get();
-  if (snap.empty) snap = await users.where('userAccount.konanId', '==', id).limit(2).get();
-  if (snap.empty) snap = await leagueCol(db, 'league_players').where('konanId', '==', id).limit(2).get();
-  return !snap.empty ? snap.docs[0].id : null;
+  // Le champ konanId de la fiche est écrit par l'appli : un tricheur peut y recopier l'ID d'un autre élève
+  // (audit sécurité 2026-11-30). Plusieurs comptes avec le même ID → on garde le VRAI propriétaire, celui dont
+  // l'identifiant de compte donne cet ID (calcul fixe, impossible à imiter).
+  const pick = (snap) => {
+    if (snap.empty) return null;
+    const owner = snap.docs.find((d) => konanIdFromUid(d.id) === id);
+    if (owner) return owner.id;
+    return snap.docs.length === 1 ? snap.docs[0].id : null; // ambigu et aucun vrai propriétaire : personne
+  };
+  const found = pick(await users.where('konanId', '==', id).limit(5).get())
+    || pick(await users.where('userAccount.konanId', '==', id).limit(5).get())
+    || pick(await leagueCol(db, 'league_players').where('konanId', '==', id).limit(5).get());
+  return found;
 }
 
 /** Infos publiques de plusieurs élèves : nom, photo, ID, formule, XP au total, division, nombre d'amis. */

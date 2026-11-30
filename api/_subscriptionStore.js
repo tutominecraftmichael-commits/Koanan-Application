@@ -7,7 +7,7 @@
  * Sur l'ordinateur, le préfixe est toujours « zz_test_ » (zone de test) : voir paymentCollectionPrefix.
  */
 import {
-  PAYMENT_STATUS, PERIOD_DAYS, PRICES, PROVIDERS, SELLABLE_TIERS,
+  PAYMENT_STATUS, PERIOD_DAYS, PRICES, SELLABLE_TIERS,
   adminDecision, computeEntitlement, expectedAmount, isTrustBlocked, paymentCollectionPrefix,
   launchGraceUntil, paymentsEnabled, publicStatus, serverTierFrom, validateDeclaration, validateSaspayStart,
 } from './_subscriptionRules.js';
@@ -18,6 +18,9 @@ import {
 
 export const isProduction = (env = process.env) => Boolean(env.VERCEL) || env.NODE_ENV === 'production';
 
+/** Paiement par numéro de transaction recopié : fermé (seul SasPay, vérifié automatiquement, active un abonnement). */
+export const MANUAL_PAYMENTS_CLOSED = true;
+
 export function payCol(db, name, env = process.env) {
   return db.collection(`${paymentCollectionPrefix(env, isProduction(env))}${name}`);
 }
@@ -25,10 +28,10 @@ export function payCol(db, name, env = process.env) {
 /** Réglages lus dans les variables du serveur (numéros de paiement, prix de test hors production). */
 export function paymentConfig(env = process.env) {
   const production = isProduction(env);
-  const clean = (v) => String(v || '').replace(/[^\d+ ]/g, '').trim().slice(0, 20);
+  // Paiement « à la main » (numéro de transaction recopié) FERMÉ le 2026-11-30 (choix du fondateur, audit
+  // sécurité) : un faux numéro donnait Pro/Plus jusqu'à la vérification. Seul SasPay (vérifié auprès de SasPay)
+  // active un abonnement. Aucun numéro de réception n'est plus proposé, même si KONAN_WAVE_NUMBER reste sur Vercel.
   const receivers = {};
-  if (clean(env.KONAN_WAVE_NUMBER)) receivers.wave = { label: PROVIDERS.wave, number: clean(env.KONAN_WAVE_NUMBER) };
-  if (clean(env.KONAN_ORANGE_NUMBER)) receivers.orange = { label: PROVIDERS.orange, number: clean(env.KONAN_ORANGE_NUMBER) };
   const offers = SELLABLE_TIERS.flatMap((tier) => Object.keys(PERIOD_DAYS).map((period) => ({
     tier, period, days: PERIOD_DAYS[period], amount: expectedAmount(tier, period), normalAmount: PRICES[tier][period],
   })));
@@ -83,6 +86,7 @@ export async function getStatus(db, uid, nowMs = Date.now(), env = process.env) 
 export async function declarePayment(db, uid, body, who = {}, nowMs = Date.now(), env = process.env) {
   const config = paymentConfig(env);
   if (!config.enabled) return { ok: false, error: 'PAYMENTS_DISABLED' };
+  if (MANUAL_PAYMENTS_CLOSED) return { ok: false, error: 'MANUAL_PAYMENT_CLOSED' };
   if (!config.receivers[String(body?.provider || '')]) return { ok: false, error: 'BAD_PROVIDER' };
   const subRef = payCol(db, 'subscriptions', env).doc(uid);
   try {

@@ -19,11 +19,22 @@ service cloud.firestore {
     // Helper de validation de palier :
     // L'offre KONAN PRO (Version PRO ouverte) est actuellement accessible à tous les étudiants inscrits.
     // Le palier 'plus' reste réservé à la validation administrative / liste d'attente.
+    // 2026-11-30 : 'plus' accepté. Ce champ n'est qu'une COPIE d'affichage de la formule : le serveur ne s'en sert
+    // jamais pour ouvrir Plus (paiements vérifiés dans subscriptions/ ; Plus refusé si le paiement est éteint).
+    // Avant, la sauvegarde complète d'un abonné Plus était refusée (planTier 'plus' interdit) et ne partait plus.
     function isSubscriptionAllowed() {
       return (
-        (!('planTier' in request.resource.data) || request.resource.data.planTier in ['free', 'pro']) &&
-        (!('tier' in request.resource.data) || request.resource.data.tier in ['free', 'pro'])
+        (!('planTier' in request.resource.data) || request.resource.data.planTier in ['free', 'pro', 'plus']) &&
+        (!('tier' in request.resource.data) || request.resource.data.tier in ['free', 'pro', 'plus'])
       );
+    }
+
+    // Champs tenus par le SERVEUR seulement (audit sécurité 2026-11-30) : l'Or et les objets d'avatar achetés.
+    // Un élève qui écrit directement dans la base ne peut ni se donner de l'Or ni se débloquer des objets.
+    // (L'appli ne les envoie jamais : syncUserStateToCloud les retire avant d'écrire.)
+    function serverFieldsUntouched() {
+      return !request.resource.data.diff(resource == null ? {} : resource.data)
+        .affectedKeys().hasAny(['gold', 'unlockedItems']);
     }
 
     // Helper : autorise toutes les méthodes d'apprentissage académiques
@@ -47,12 +58,16 @@ service cloud.firestore {
     // AUCUNE lecture ni écriture publique n'est autorisée.
     match /users/{userId} {
       allow read: if isOwner(userId);
-      allow write: if isOwner(userId)
+      allow create, update: if isOwner(userId)
         && isSubscriptionAllowed()
-        && arePacingMethodsAllowed();
+        && arePacingMethodsAllowed()
+        && serverFieldsUntouched();
 
-      // Sous-documents éventuels protégés avec la même isolation stricte
-      match /{document=**} {
+      // Sous-documents éventuels protégés avec la même isolation stricte.
+      // ATTENTION (2026-11-30) : « /{document=**} » seul couvre AUSSI la fiche users/{userId} elle-même (joker
+      // récursif = zéro segment ou plus, règles v2) et annulait toutes les vérifications ci-dessus. Le segment
+      // « {sub} » oblige à viser un vrai sous-document.
+      match /{sub}/{document=**} {
         allow read, write: if isOwner(userId);
       }
     }
