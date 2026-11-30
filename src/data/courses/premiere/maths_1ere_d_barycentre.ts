@@ -32,7 +32,7 @@ export const MATHS_1ERE_D_L07_BARYCENTRE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Lire un barycentre dans une égalité vectorielle (exercice de fixation)",
+        "title": "Lire un barycentre dans une égalité vectorielle",
         "statement": "Soient $A$, $B$ et $G$ trois points du plan tels que $2\\overrightarrow{GA} - 3\\overrightarrow{BG} = \\vec{0}$. Détermine les points pondérés pour lesquels $G$ est le barycentre.",
         "methodSteps": [
           "On remplace $\\overrightarrow{BG}$ par $-\\overrightarrow{GB}$ dans l’égalité.",
@@ -90,7 +90,7 @@ export const MATHS_1ERE_D_L07_BARYCENTRE: CurriculumChapter = {
           "stepTitle": "Lire les coefficients dans une égalité",
           "stepTheme": "Lire les coefficients dans une égalité",
           "stepBadge": "Lire les coefficients dans une égalité",
-          "paragraphText": "• Méthode : pour reconnaître un barycentre, on écrit l’égalité sous la forme $a\\overrightarrow{GA} + b\\overrightarrow{GB} = \\vec{0}$.\nDans l’exercice de fixation, $2\\overrightarrow{GA} - 3\\overrightarrow{BG} = \\vec{0}$ devient $2\\overrightarrow{GA} + 3\\overrightarrow{GB} = \\vec{0}$ car $\\overrightarrow{BG} = -\\overrightarrow{GB}$.",
+          "paragraphText": "• Méthode : pour reconnaître un barycentre, on écrit l’égalité sous la forme $a\\overrightarrow{GA} + b\\overrightarrow{GB} = \\vec{0}$.\nExemple : $2\\overrightarrow{GA} - 3\\overrightarrow{BG} = \\vec{0}$ devient $2\\overrightarrow{GA} + 3\\overrightarrow{GB} = \\vec{0}$ car $\\overrightarrow{BG} = -\\overrightarrow{GB}$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l07_barycentre_p01_q3",
             "type": "mcq",
@@ -265,7 +265,7 @@ export const MATHS_1ERE_D_L07_BARYCENTRE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Appliquer l’homogénéité (exercice de fixation)",
+        "title": "Appliquer l’homogénéité",
         "statement": "On donne $G = \\mathrm{bar}\\{(A, 2) ; (B, 7)\\}$. Détermine le nombre réel $a$ tel que $G = \\mathrm{bar}\\{(A, a) ; (B, 21)\\}$.",
         "methodSteps": [
           "On compare les coefficients de $B$ : $21 = 3 \\times 7$, donc le facteur commun est $k = 3$.",
@@ -343,7 +343,7 @@ export const MATHS_1ERE_D_L07_BARYCENTRE: CurriculumChapter = {
           "stepTitle": "Retrouver un coefficient par homogénéité",
           "stepTheme": "Retrouver un coefficient par homogénéité",
           "stepBadge": "Retrouver un coefficient par homogénéité",
-          "paragraphText": "• Méthode : on repère le facteur $k$ qui fait passer d’un ancien coefficient au nouveau, puis on l’applique à l’autre coefficient.\nDans l’exercice de fixation, $21 = 3 \\times 7$ donne $k = 3$, appliqué ensuite au coefficient de $A$.",
+          "paragraphText": "• Méthode : on repère le facteur $k$ qui fait passer d’un ancien coefficient au nouveau, puis on l’applique à l’autre coefficient.\nExemple : pour passer de $(B, 7)$ à $(B, 21)$, $21 = 3 \\times 7$ donne $k = 3$, appliqué ensuite au coefficient de $A$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l07_barycentre_p02_q4",
             "type": "mcq",
@@ -500,7 +500,7 @@ export const MATHS_1ERE_D_L07_BARYCENTRE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Coordonnées d’un barycentre de deux points (exercice de fixation)",
+        "title": "Coordonnées d’un barycentre de deux points",
         "statement": "Soient $A(1 ; 2)$ et $B(-1 ; 3)$ dans un repère $(O, \\vec{i}, \\vec{j})$. Détermine les coordonnées du barycentre $G$ du système $\\{(A, -1) ; (B, 2)\\}$.",
         "methodSteps": [
           "La somme des coefficients est $-1 + 2 = 1$.",
@@ -537,7 +537,7 @@ export const MATHS_1ERE_D_L07_BARYCENTRE: CurriculumChapter = {
           "stepTitle": "Réduire avec les coefficients 3 et 1",
           "stepTheme": "Réduire avec les coefficients 3 et 1",
           "stepBadge": "Réduire avec les coefficients 3 et 1",
-          "paragraphText": "• Exercice de fixation : soit $K$ le barycentre des points pondérés $(C, 3)$ et $(D, 1)$.\nPour tout point $M$ du plan, la réduction donne $3\\overrightarrow{MC} + \\overrightarrow{MD} = 4\\overrightarrow{MK}$.",
+          "paragraphText": "• Exemple : soit $K$ le barycentre des points pondérés $(C, 3)$ et $(D, 1)$.\nPour tout point $M$ du plan, la réduction donne $3\\overrightarrow{MC} + \\overrightarrow{MD} = 4\\overrightarrow{MK}$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l07_barycentre_p03_q2",
             "type": "mcq",
@@ -579,7 +579,7 @@ export const MATHS_1ERE_D_L07_BARYCENTRE: CurriculumChapter = {
           "stepTitle": "Calculer l’abscisse du barycentre",
           "stepTheme": "Calculer l’abscisse du barycentre",
           "stepBadge": "Calculer l’abscisse du barycentre",
-          "paragraphText": "• Méthode : l’abscisse de $G$ est la moyenne pondérée des abscisses, $x_G = \\frac{a x_A + b x_B}{a + b}$.\nDans l’exercice de fixation, $A(1 ; 2)$, $B(-1 ; 3)$ et les coefficients $-1$ et $2$ donnent $x_G = -3$.",
+          "paragraphText": "• Méthode : l’abscisse de $G$ est la moyenne pondérée des abscisses, $x_G = \\frac{a x_A + b x_B}{a + b}$.\nExemple : $A(1 ; 2)$, $B(-1 ; 3)$ et les coefficients $-1$ et $2$ donnent $x_G = -3$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l07_barycentre_p03_q4",
             "type": "mcq",
@@ -600,7 +600,7 @@ export const MATHS_1ERE_D_L07_BARYCENTRE: CurriculumChapter = {
           "stepTitle": "Calculer l’ordonnée du barycentre",
           "stepTheme": "Calculer l’ordonnée du barycentre",
           "stepBadge": "Calculer l’ordonnée du barycentre",
-          "paragraphText": "• Méthode : l’ordonnée de $G$ se calcule comme l’abscisse, avec les ordonnées des points.\nDans l’exercice de fixation, $y_G = \\frac{-1 \\times 2 + 2 \\times 3}{1} = 4$.",
+          "paragraphText": "• Méthode : l’ordonnée de $G$ se calcule comme l’abscisse, avec les ordonnées des points.\nExemple : pour $\\{(A, -1) ; (B, 2)\\}$ avec $A(1 ; 2)$ et $B(-1 ; 3)$, $y_G = \\frac{-1 \\times 2 + 2 \\times 3}{1} = 4$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l07_barycentre_p03_q5",
             "type": "mcq",
@@ -773,7 +773,7 @@ export const MATHS_1ERE_D_L07_BARYCENTRE: CurriculumChapter = {
           "stepTitle": "Lire un barycentre de trois points",
           "stepTheme": "Lire un barycentre de trois points",
           "stepBadge": "Lire un barycentre de trois points",
-          "paragraphText": "• Méthode de l’exercice de fixation : l’égalité $\\overrightarrow{AG} + 2\\overrightarrow{BG} + \\overrightarrow{GC} = \\vec{0}$ se réécrit avec les vecteurs d’origine $G$.\nComme $\\overrightarrow{AG} = -\\overrightarrow{GA}$ et $\\overrightarrow{BG} = -\\overrightarrow{GB}$ alors que $\\overrightarrow{GC}$ garde son origine $G$, on obtient $-\\overrightarrow{GA} - 2\\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0}$.",
+          "paragraphText": "• Méthode : l’égalité $\\overrightarrow{AG} + 2\\overrightarrow{BG} + \\overrightarrow{GC} = \\vec{0}$ se réécrit avec les vecteurs d’origine $G$.\nComme $\\overrightarrow{AG} = -\\overrightarrow{GA}$ et $\\overrightarrow{BG} = -\\overrightarrow{GB}$ alors que $\\overrightarrow{GC}$ garde son origine $G$, on obtient $-\\overrightarrow{GA} - 2\\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0}$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l07_barycentre_p04_q2",
             "type": "mcq",
@@ -815,7 +815,7 @@ export const MATHS_1ERE_D_L07_BARYCENTRE: CurriculumChapter = {
           "stepTitle": "L’homogénéité avec trois points",
           "stepTheme": "L’homogénéité avec trois points",
           "stepBadge": "L’homogénéité avec trois points",
-          "paragraphText": "• Exercice de fixation : on donne $G = \\mathrm{bar}\\{(A, 1) ; (B, -7) ; (C, -4)\\}$ et on cherche les coefficients $a$ et $c$ quand celui de $B$ devient $\\frac{14}{3}$.\nLe facteur est $k = -\\frac{2}{3}$, car $\\frac{14}{3} = -\\frac{2}{3} \\times (-7)$ ; d’où $a = -\\frac{2}{3}$ et $c = \\frac{8}{3}$.",
+          "paragraphText": "• Exemple : on donne $G = \\mathrm{bar}\\{(A, 1) ; (B, -7) ; (C, -4)\\}$ et on cherche les coefficients $a$ et $c$ quand celui de $B$ devient $\\frac{14}{3}$.\nLe facteur est $k = -\\frac{2}{3}$, car $\\frac{14}{3} = -\\frac{2}{3} \\times (-7)$ ; d’où $a = -\\frac{2}{3}$ et $c = \\frac{8}{3}$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l07_barycentre_p04_q4",
             "type": "mcq",
@@ -857,7 +857,7 @@ export const MATHS_1ERE_D_L07_BARYCENTRE: CurriculumChapter = {
           "stepTitle": "Réduction et coordonnées pour trois points",
           "stepTheme": "Réduction et coordonnées pour trois points",
           "stepBadge": "Réduction et coordonnées pour trois points",
-          "paragraphText": "• Exercice de fixation : $E$ barycentre de $(A, -1)$, $(B, 4)$ et $(C, -7)$ donne, pour tout point $M$, $-\\overrightarrow{MA} + 4\\overrightarrow{MB} - 7\\overrightarrow{MC} = -4\\overrightarrow{ME}$.\nAutre exercice : pour $A(1 ; 2)$, $B(-1 ; 3)$, $C(0 ; -2)$ et le système $\\{(A, -1) ; (B, 2) ; (C, 3)\\}$, les coordonnées de $G$ sont $x_G = \\frac{-3}{4}$ et $y_G = \\frac{-2}{4}$.",
+          "paragraphText": "• Exemple : $E$ barycentre de $(A, -1)$, $(B, 4)$ et $(C, -7)$ donne, pour tout point $M$, $-\\overrightarrow{MA} + 4\\overrightarrow{MB} - 7\\overrightarrow{MC} = -4\\overrightarrow{ME}$.\nAutre exemple : pour $A(1 ; 2)$, $B(-1 ; 3)$, $C(0 ; -2)$ et le système $\\{(A, -1) ; (B, 2) ; (C, 3)\\}$, les coordonnées de $G$ sont $x_G = \\frac{-3}{4}$ et $y_G = \\frac{-2}{4}$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l07_barycentre_p04_q6",
             "type": "mcq",
@@ -1032,7 +1032,7 @@ export const MATHS_1ERE_D_L07_BARYCENTRE: CurriculumChapter = {
           "stepTitle": "Un isobarycentre obtenu par regroupement",
           "stepTheme": "Un isobarycentre obtenu par regroupement",
           "stepBadge": "Un isobarycentre obtenu par regroupement",
-          "paragraphText": "• Exercice de fixation : soit $G = \\mathrm{bar}\\{(A, 1) ; (B, 2) ; (C, 3)\\}$ et $H = \\mathrm{bar}\\{(A, 1) ; (B, 2)\\}$.\nAlors $G = \\mathrm{bar}\\{(H, 3) ; (C, 3)\\}$ : $G$ est l’isobarycentre des points $H$ et $C$.",
+          "paragraphText": "• Exemple : soit $G = \\mathrm{bar}\\{(A, 1) ; (B, 2) ; (C, 3)\\}$ et $H = \\mathrm{bar}\\{(A, 1) ; (B, 2)\\}$.\nAlors $G = \\mathrm{bar}\\{(H, 3) ; (C, 3)\\}$ : $G$ est l’isobarycentre des points $H$ et $C$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l07_barycentre_p05_q3",
             "type": "mcq",
@@ -1206,7 +1206,7 @@ export const MATHS_1ERE_D_L07_BARYCENTRE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La ligne de niveau 122 de $M \\mapsto MA^2 + MB^2$ (exercice de fixation)",
+        "title": "La ligne de niveau 122 de $M \\mapsto MA^2 + MB^2$",
         "statement": "On donne deux points $A$ et $B$ tels que $AB = 12$. Soit l’application $f : M \\mapsto MA^2 + MB^2$. Détermine la ligne de niveau $122$ de $f$.",
         "methodSteps": [
           "Soit $G$ l’isobarycentre de $A$ et $B$ : $G$ est le milieu de $[AB]$, donc $GA = GB = 6$.",
@@ -1285,11 +1285,11 @@ export const MATHS_1ERE_D_L07_BARYCENTRE: CurriculumChapter = {
           "stepTitle": "Calculer un rayon de ligne de niveau",
           "stepTheme": "Calculer un rayon de ligne de niveau",
           "stepBadge": "Calculer un rayon de ligne de niveau",
-          "paragraphText": "• Exercice de fixation : pour $AB = 12$ et $f(M) = MA^2 + MB^2$, le milieu $G$ de $[AB]$ vérifie $GA = GB = 6$.\nLa ligne de niveau $122$ donne $2MG^2 + 72 = 122$, donc $MG = 5$.",
+          "paragraphText": "• Exemple : pour $AB = 12$ et $f(M) = MA^2 + MB^2$, le milieu $G$ de $[AB]$ vérifie $GA = GB = 6$.\nLa ligne de niveau $122$ donne $2MG^2 + 72 = 122$, donc $MG = 5$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l07_barycentre_p06_q4",
             "type": "mcq",
-            "prompt": "Dans cet exercice, la ligne de niveau $122$ est :",
+            "prompt": "Pour $AB = 12$, $G$ milieu de $[AB]$ et $f(M) = MA^2 + MB^2 = 2MG^2 + 72$, la ligne de niveau $122$ de $f$ est :",
             "options": [
               "Le cercle de centre $G$ et de rayon $12$",
               "Le point $G$",
@@ -1327,7 +1327,7 @@ export const MATHS_1ERE_D_L07_BARYCENTRE: CurriculumChapter = {
           "stepTitle": "Le rayon pour le niveau 3 de $\\frac{MA}{MB}$",
           "stepTheme": "Le rayon pour le niveau 3 de $\\frac{MA}{MB}$",
           "stepBadge": "Le rayon pour le niveau 3 de $\\frac{MA}{MB}$",
-          "paragraphText": "• Exercice de fixation : pour $AB = 6$, la ligne de niveau $3$ de $M \\mapsto \\frac{MA}{MB}$ passe par le barycentre $G$ de $(A, 1)$ et $(B, -9)$.\nLe calcul donne $MG^2 = 9GB^2$, donc $MG = 3GB$ : c’est un cercle de centre $G$ et de rayon $3GB$, et non une ligne de niveau $0$.",
+          "paragraphText": "• Exemple : pour $AB = 6$, la ligne de niveau $3$ de $M \\mapsto \\frac{MA}{MB}$ passe par le barycentre $G$ de $(A, 1)$ et $(B, -9)$.\nLe calcul donne $MG^2 = 9GB^2$, donc $MG = 3GB$ : c’est un cercle de centre $G$ et de rayon $3GB$, et non une ligne de niveau $0$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l07_barycentre_p06_q6",
             "type": "mcq",
@@ -1386,7 +1386,7 @@ export const MATHS_1ERE_D_L07_BARYCENTRE: CurriculumChapter = {
         {
           "id": "premiere_d_maths_geometrie_l07_barycentre_p06_q4",
           "type": "mcq",
-          "prompt": "Dans cet exercice, la ligne de niveau $122$ est :",
+          "prompt": "Pour $AB = 12$, $G$ milieu de $[AB]$ et $f(M) = MA^2 + MB^2 = 2MG^2 + 72$, la ligne de niveau $122$ de $f$ est :",
           "options": [
             "Le cercle de centre $G$ et de rayon $12$",
             "Le point $G$",
