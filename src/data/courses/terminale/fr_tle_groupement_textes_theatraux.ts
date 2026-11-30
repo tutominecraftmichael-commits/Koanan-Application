@@ -43,7 +43,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "stepTitle": "Un groupement de textes",
           "stepTheme": "Un groupement de textes",
           "stepBadge": "Un groupement de textes",
-          "paragraphText": "• Groupement de textes : ensemble de quatre ou six passages d'œuvres différentes, retenus parce qu'une thématique littéraire commune y est traitée.\nDans la situation d'apprentissage, les œuvres sont celles d'écrivains de la même époque, découvertes dans un bibliobus.",
+          "paragraphText": "• Groupement de textes : ensemble de quatre ou six passages d'œuvres différentes, retenus parce qu'une thématique littéraire commune y est traitée.\nPar exemple, des pièces d'écrivains de la même époque, autour du héros historique africain.",
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p01_q1",
             "type": "mcq",
@@ -55,7 +55,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
               "Uniquement des textes d'un même auteur"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La situation d'apprentissage précise que quatre ou six passages d'œuvres d'écrivains de la même époque, autour d'une thématique commune, constituent le groupement."
+            "explanation": "Un groupement réunit quatre ou six passages d'œuvres différentes autour d'une thématique littéraire commune."
           }
         },
         {
@@ -106,11 +106,11 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "stepTitle": "Les temps de l'étude du groupement",
           "stepTheme": "Les temps de l'étude du groupement",
           "stepBadge": "Les temps de l'étude du groupement",
-          "paragraphText": "Méthode : l'étude d'un groupement suit un parcours organisé.\nConnaître les genres dramatiques, introduire le groupement, en construire le sens, puis faire le bilan : ce sont les temps annoncés dans la situation d'apprentissage.",
+          "paragraphText": "Méthode : l'étude d'un groupement suit un parcours organisé.\nConnaître les genres dramatiques, introduire le groupement, en construire le sens, puis faire le bilan.",
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p01_q4",
             "type": "mcq",
-            "prompt": "Dans quel ordre les élèves organisent-ils l'étude du groupement ?",
+            "prompt": "Dans quel ordre s'organise l'étude d'un groupement de textes théâtraux ?",
             "options": [
               "Faire le bilan, puis découvrir les textes",
               "Connaître les genres dramatiques, introduire le groupement, construire le sens, faire le bilan",
@@ -118,7 +118,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
               "Apprendre les textes par cœur sans les analyser"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La situation d'apprentissage énonce cet ordre : genres dramatiques, introduction, construction du sens, bilan."
+            "explanation": "On connaît d'abord les genres dramatiques, puis on introduit le groupement, on en construit le sens et on fait le bilan."
           }
         },
         {
@@ -131,7 +131,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p01_q5",
             "type": "mcq",
-            "prompt": "Dans le texte support, Chaka est :",
+            "prompt": "Dans le poème dramatique « Chaka » de Léopold Sédar Senghor (Ethiopiques), Chaka est :",
             "options": [
               "L'auteur du recueil Ethiopiques",
               "Le héros zoulou qui a combattu l'envahisseur blanc",
@@ -139,7 +139,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
               "Un griot de la tradition orale"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La présentation du texte support dit que le texte est inspiré de l'histoire de Chaka, héros zoulou ; l'auteur est Senghor."
+            "explanation": "Le texte s'inspire de l'histoire de Chaka, héros zoulou ; l'auteur est Senghor."
           }
         },
         {
@@ -176,7 +176,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
             "Uniquement des textes d'un même auteur"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La situation d'apprentissage précise que quatre ou six passages d'œuvres d'écrivains de la même époque, autour d'une thématique commune, constituent le groupement."
+          "explanation": "Un groupement réunit quatre ou six passages d'œuvres différentes autour d'une thématique littéraire commune."
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p01_q2",
@@ -207,7 +207,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p01_q4",
           "type": "mcq",
-          "prompt": "Dans quel ordre les élèves organisent-ils l'étude du groupement ?",
+          "prompt": "Dans quel ordre s'organise l'étude d'un groupement de textes théâtraux ?",
           "options": [
             "Faire le bilan, puis découvrir les textes",
             "Connaître les genres dramatiques, introduire le groupement, construire le sens, faire le bilan",
@@ -215,12 +215,12 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
             "Apprendre les textes par cœur sans les analyser"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La situation d'apprentissage énonce cet ordre : genres dramatiques, introduction, construction du sens, bilan."
+          "explanation": "On connaît d'abord les genres dramatiques, puis on introduit le groupement, on en construit le sens et on fait le bilan."
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p01_q5",
           "type": "mcq",
-          "prompt": "Dans le texte support, Chaka est :",
+          "prompt": "Dans le poème dramatique « Chaka » de Léopold Sédar Senghor (Ethiopiques), Chaka est :",
           "options": [
             "L'auteur du recueil Ethiopiques",
             "Le héros zoulou qui a combattu l'envahisseur blanc",
@@ -228,7 +228,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
             "Un griot de la tradition orale"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La présentation du texte support dit que le texte est inspiré de l'histoire de Chaka, héros zoulou ; l'auteur est Senghor."
+          "explanation": "Le texte s'inspire de l'histoire de Chaka, héros zoulou ; l'auteur est Senghor."
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p01_q6",
@@ -477,11 +477,11 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
       "order": 3,
       "title": "L'action dramatique, le drame moderne, le théâtre de l'absurde et les auteurs dramatiques",
       "summary": "Connaître l'intrigue et le schéma actantiel, les genres dramatiques modernes et quelques auteurs dramatiques.",
-      "conceptExplanation": "L'intrigue est l'enchaînement des événements qui forment le nœud de l'action. Elle comprend trois parties : le prologue et la scène d'exposition, le nœud de l'intrigue, le dénouement. Le schéma actantiel organise les rôles autour du héros : dans la situation d'évaluation, un héros qui veut épouser celle qu'il aime et chercher une fleur très rare est émetteur et destinataire, la fleur est l'objet, ses frères sont les adjuvants et son adversaire, qui convoite aussi la même jeune fille, est l'opposant.\nLe drame moderne naît au début du XXe siècle ; il se caractérise par un mélange de genres, de tons, de techniques et de langages, et traite de sujets sociaux, voire politiques. Exemple donné : Hernani de Victor Hugo.\nLe théâtre de l'absurde est un style de théâtre apparu au XXe siècle, à l'époque de la Seconde Guerre mondiale ; il se caractérise par une rupture totale avec les genres plus classiques comme la tragédie, la comédie ou la tragi-comédie, rupture traduite par exemple par un manque total de continuité dans les actions ou l'absence d'histoire. Exemple : La Cantatrice chauve d'Eugène Ionesco.\nQuelques auteurs dramatiques : en littérature ivoirienne, Bernard Binlin Dadié (Les Voix dans le vent, Béatrice du Congo) et Soro Guéfala (L'Ordonnance) ; en littérature africaine, Sony Labou Tansi (La Mort et l'écuyer du roi, La Route) et Wolé Soyinka (Le Lion et la perle) ; en littérature étrangère, Aimé Césaire (La Tragédie du roi Christophe) et Pierre Corneille (L'Illusion comique).",
+      "conceptExplanation": "L'intrigue est l'enchaînement des événements qui forment le nœud de l'action. Elle comprend trois parties : le prologue et la scène d'exposition, le nœud de l'intrigue, le dénouement. Le schéma actantiel organise les rôles autour du héros : par exemple, un héros qui veut épouser celle qu'il aime et chercher une fleur très rare est émetteur et destinataire, la fleur est l'objet, ses frères sont les adjuvants et son adversaire, qui convoite aussi la même jeune fille, est l'opposant.\nLe drame moderne naît au début du XXe siècle ; il se caractérise par un mélange de genres, de tons, de techniques et de langages, et traite de sujets sociaux, voire politiques. Le drame romantique, comme Hernani de Victor Hugo (1830), avait déjà ouvert la voie au mélange des genres.\nLe théâtre de l'absurde est un style de théâtre apparu au XXe siècle, à l'époque de la Seconde Guerre mondiale ; il se caractérise par une rupture totale avec les genres plus classiques comme la tragédie, la comédie ou la tragi-comédie, rupture traduite par exemple par un manque total de continuité dans les actions ou l'absence d'histoire. Exemple : La Cantatrice chauve d'Eugène Ionesco.\nQuelques auteurs dramatiques : en littérature ivoirienne, Bernard Binlin Dadié (Les Voix dans le vent, Béatrice du Congo) et Soro Guéfala (L'Ordonnance) ; en littérature africaine, Sony Labou Tansi (La Parenthèse de sang) et Wolé Soyinka (Le Lion et la perle, La Mort et l'écuyer du roi, La Route) ; en littérature étrangère, Aimé Césaire (La Tragédie du roi Christophe) et Pierre Corneille (L'Illusion comique).",
       "keyRule": "Intrigue : exposition, nœud, dénouement ; drame moderne : mélange des genres et sujets sociaux ; absurde : rupture et absence d'histoire.",
       "formulas": [],
       "workedExample": {
-        "title": "Relever les constituants du schéma actantiel (situation d'évaluation)",
+        "title": "Relever les constituants du schéma actantiel",
         "statement": "Un héros, pour épouser celle qu'il aime, doit aller chercher une fleur très rare ; dans sa quête, il est aidé par ses frères, mais son adversaire, qui convoite aussi la même jeune fille, s'oppose à son projet. Releve les constituants du schéma actantiel.",
         "methodSteps": [
           "Le héros conduit la quête : il est émetteur et destinataire.",
@@ -531,7 +531,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
               "Des sujets uniquement mythologiques"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la caractérisation donnée dans la séance 2 : mélange et sujets sociaux, voire politiques."
+            "explanation": "Le drame moderne mêle genres, tons, techniques et langages, et traite de sujets sociaux, voire politiques."
           }
         },
         {
@@ -565,7 +565,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p03_q4",
             "type": "mcq",
-            "prompt": "Dans la situation d'évaluation, les frères du héros sont :",
+            "prompt": "Un héros veut épouser celle qu'il aime et doit chercher une fleur très rare ; ses frères l'aident, un rival s'y oppose. Dans le schéma actantiel, les frères du héros sont :",
             "options": [
               "Les opposants",
               "L'objet de la quête",
@@ -603,7 +603,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "stepTitle": "Des auteurs dramatiques par origine",
           "stepTheme": "Des auteurs dramatiques par origine",
           "stepBadge": "Des auteurs dramatiques par origine",
-          "paragraphText": "Exemples de la séance : Bernard Dadié et Soro Guéfala pour la littérature ivoirienne, Sony Labou Tansi et Wolé Soyinka pour la littérature africaine, Aimé Césaire et Pierre Corneille pour la littérature étrangère.\nDans la situation d'évaluation, les auteurs dramatiques retenus sont Charles Nokan, Hyacinthe Kacou et Bernard Dadié (Ivoiriens), Wolé Soyinka (Africain) et Victor Hugo (étranger).",
+          "paragraphText": "Exemples : Bernard Dadié et Soro Guéfala pour la littérature ivoirienne, Sony Labou Tansi et Wolé Soyinka pour la littérature africaine, Aimé Césaire et Pierre Corneille pour la littérature étrangère.\nOn peut aussi citer Charles Nokan et Hyacinthe Kacou (Ivoiriens) ou Victor Hugo (étranger).",
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p03_q6",
             "type": "mcq",
@@ -644,7 +644,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
             "Des sujets uniquement mythologiques"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la caractérisation donnée dans la séance 2 : mélange et sujets sociaux, voire politiques."
+          "explanation": "Le drame moderne mêle genres, tons, techniques et langages, et traite de sujets sociaux, voire politiques."
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p03_q3",
@@ -662,7 +662,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p03_q4",
           "type": "mcq",
-          "prompt": "Dans la situation d'évaluation, les frères du héros sont :",
+          "prompt": "Un héros veut épouser celle qu'il aime et doit chercher une fleur très rare ; ses frères l'aident, un rival s'y oppose. Dans le schéma actantiel, les frères du héros sont :",
           "options": [
             "Les opposants",
             "L'objet de la quête",
@@ -703,7 +703,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
     {
       "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p04",
       "order": 4,
-      "title": "Le texte support CHAKA : lecture méthodique, premier axe",
+      "title": "« Chaka » de Senghor : lecture méthodique, premier axe",
       "summary": "Situer le texte CHAKA, formuler l'hypothèse générale et vérifier son premier axe par la typographie et le lexique.",
       "conceptExplanation": "Le texte est extrait du poème dramatique « Chaka », tiré du recueil poétique Ethiopiques ; il est écrit par Léopold Sédar Senghor, poète sénégalais, membre fondateur de la Négritude. Il fait suite à l'assassinat de Nolivé, sa fiancée, par Chaka, et sera étudié selon l'axe de la représentation du héros épique dans le théâtre historique africain.\nHypothèse générale : texte théâtral à tonalité lyrique dans lequel Chaka justifie l'assassinat de sa bien-aimée.\nPremier axe de lecture : texte théâtral à tonalité lyrique. Par la typographie, on relève l'intervention de Chaka (vers 1 à 21 : « La faiblesse… mon peuple noir ») et les répliques de la Voix Blanche (vers 22 à 31) ; cet échange de paroles entre Chaka et la Voix Blanche est appelé réplique, ce qui est une des caractéristiques du théâtre. Par le lexique, les relevés « Je ne l'aurais pas tuée si moins aimée », « Sa voix dans ma tête », « Ce carcan qui étranglait toute action », « Cette longue nuit sans sommeil » sont des propositions et groupes nominaux renvoyant au champ lexical de la souffrance : après le meurtre de Nolivé, Chaka connaît une souffrance morale ; en le faisant, il a tué une partie de lui-même pour atteindre son objectif.",
       "keyRule": "Lecture méthodique : situer, formuler une hypothèse générale, puis la vérifier axe par axe avec des relevés, des analyses et des interprétations.",
@@ -843,7 +843,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
               "Un personnage de comédie"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la réplique citée dans le texte support : la Voix Blanche interpelle Chaka comme poète, beau parleur et politicien."
+            "explanation": "La Voix Blanche interpelle Chaka comme poète, beau parleur et politicien."
           }
         }
       ],
@@ -924,7 +924,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
             "Un personnage de comédie"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la réplique citée dans le texte support : la Voix Blanche interpelle Chaka comme poète, beau parleur et politicien."
+          "explanation": "La Voix Blanche interpelle Chaka comme poète, beau parleur et politicien."
         }
       ]
     },
@@ -933,11 +933,11 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
       "order": 5,
       "title": "Le texte CHAKA : justification, bilan et conclusion du groupement",
       "summary": "Vérifier le second axe de lecture, faire le bilan de la lecture et conclure l'étude du groupement de textes théâtraux.",
-      "conceptExplanation": "Second axe de lecture : la justification de l'assassinat de Nolivé. Par les figures de style, les relevés « Ma négresse blonde d'huile de palme à la taille de plume », « Cuisse de loutre en surprise et de neige du Kilimandjaro », « Seins de rizières mûres et de collines d'acacias sous le Vent d'Est » sont des métaphores filées : Chaka magnifie Nolivé, qui était d'une grande beauté ; elle était un frein à l'accomplissement de sa mission à l'endroit de son peuple.\nDans la situation d'évaluation, l'entrée correspondant aux indices « Ah ! Tu crois que je ne l'ai pas aimée ? », « Je ne l'aurais pas tuée si moins aimée » et « Il fallait échapper au doute » est les types de phrases : phrase exclamative et phrases déclaratives ; Chaka explique son forfait par la passion, l'amour sans limite qu'il avait pour sa fiancée.\nBilan de la lecture : l'étude de la typographie, du lexique, des figures de style et des types de phrases a révélé l'abnégation du héros Chaka, qui tue sa passion, son amour, pour se consacrer entièrement à sa mission libératrice. L'hypothèse générale est vérifiée et enrichie.\nConclusion du groupement (séance 10) : l'étude de ces textes théâtraux a mis en relief plusieurs thèmes : le patriotisme, la bravoure, le sacrifice de soi, la dignité. Ces personnages de l'histoire africaine, qui ont réellement existé, ont permis à leurs peuples de se libérer du joug de l'envahisseur, de l'oppresseur ; ces héros africains, le plus souvent des guerriers, continuent d'être présents dans la conscience populaire africaine. Si autrefois leurs exploits étaient racontés par les griots ou autres tenants de la tradition orale, de nos jours ce sont plutôt les écrivains et les artistes qui en sont le relais.",
+      "conceptExplanation": "Second axe de lecture : la justification de l'assassinat de Nolivé. Par les figures de style, les relevés « Ma négresse blonde d'huile de palme à la taille de plume », « Cuisse de loutre en surprise et de neige du Kilimandjaro », « Seins de rizières mûres et de collines d'acacias sous le Vent d'Est » sont des métaphores filées : Chaka magnifie Nolivé, qui était d'une grande beauté ; elle était un frein à l'accomplissement de sa mission à l'endroit de son peuple.\nPar les types de phrases, les indices « Ah ! Tu crois que je ne l'ai pas aimée ? », « Je ne l'aurais pas tuée si moins aimée » et « Il fallait échapper au doute » (phrase exclamative et phrases déclaratives) montrent que Chaka explique son forfait par la passion, l'amour sans limite qu'il avait pour sa fiancée.\nBilan de la lecture : l'étude de la typographie, du lexique, des figures de style et des types de phrases a révélé l'abnégation du héros Chaka, qui tue sa passion, son amour, pour se consacrer entièrement à sa mission libératrice. L'hypothèse générale est vérifiée et enrichie.\nConclusion du groupement : l'étude de ces textes théâtraux a mis en relief plusieurs thèmes : le patriotisme, la bravoure, le sacrifice de soi, la dignité. Ces personnages de l'histoire africaine, qui ont réellement existé, ont permis à leurs peuples de se libérer du joug de l'envahisseur, de l'oppresseur ; ces héros africains, le plus souvent des guerriers, continuent d'être présents dans la conscience populaire africaine. Si autrefois leurs exploits étaient racontés par les griots ou autres tenants de la tradition orale, de nos jours ce sont plutôt les écrivains et les artistes qui en sont le relais.",
       "keyRule": "Second axe : Chaka magnifie Nolivé par des métaphores filées, mais elle était un frein à sa mission ; conclusion du groupement : patriotisme, bravoure, sacrifice de soi et dignité.",
       "formulas": [],
       "workedExample": {
-        "title": "Traiter la situation d'évaluation sur les types de phrases",
+        "title": "Analyser les types de phrases dans « Chaka »",
         "statement": "Indices : « Ah ! Tu crois que je ne l'ai pas aimée ? », « Je ne l'aurais pas tuée si moins aimée », « Il fallait échapper au doute ». Donne l'entrée, analyse les indices et interprète.",
         "methodSteps": [
           "L'entrée correspondant à ces indices est les types de phrases.",
@@ -999,7 +999,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p05_q3",
             "type": "mcq",
-            "prompt": "L'entrée correspondant aux indices cités dans la situation d'évaluation est :",
+            "prompt": "Dans « Chaka », les indices « Ah ! Tu crois que je ne l'ai pas aimée ? » et « Je ne l'aurais pas tuée si moins aimée » relèvent de l'entrée :",
             "options": [
               "La typographie",
               "Le lexique de la souffrance",
@@ -1007,7 +1007,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
               "Les figures de style uniquement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le traitement de la situation d'évaluation range ces indices sous l'entrée des types de phrases."
+            "explanation": "Exclamative et déclaratives : ces indices se rangent sous l'entrée des types de phrases."
           }
         },
         {
@@ -1049,7 +1049,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
               "Les personnages de comédie"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La conclusion de la séance 10 attribue ce relais, de nos jours, aux écrivains et aux artistes."
+            "explanation": "De nos jours, ce sont surtout les écrivains et les artistes qui relaient les exploits des héros."
           }
         },
         {
@@ -1104,7 +1104,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p05_q3",
           "type": "mcq",
-          "prompt": "L'entrée correspondant aux indices cités dans la situation d'évaluation est :",
+          "prompt": "Dans « Chaka », les indices « Ah ! Tu crois que je ne l'ai pas aimée ? » et « Je ne l'aurais pas tuée si moins aimée » relèvent de l'entrée :",
           "options": [
             "La typographie",
             "Le lexique de la souffrance",
@@ -1112,7 +1112,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
             "Les figures de style uniquement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le traitement de la situation d'évaluation range ces indices sous l'entrée des types de phrases."
+          "explanation": "Exclamative et déclaratives : ces indices se rangent sous l'entrée des types de phrases."
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p05_q4",
@@ -1138,7 +1138,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
             "Les personnages de comédie"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La conclusion de la séance 10 attribue ce relais, de nos jours, aux écrivains et aux artistes."
+          "explanation": "De nos jours, ce sont surtout les écrivains et les artistes qui relaient les exploits des héros."
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p05_q6",

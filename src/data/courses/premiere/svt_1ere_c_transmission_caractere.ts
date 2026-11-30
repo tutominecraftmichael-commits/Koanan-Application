@@ -29,7 +29,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "L’allèle est une forme d’un gène occupant un locus sur un chromosome.",
           "L’hétérozygote comporte deux allèles différents en un locus."
         ],
-        "conclusion": "Le corrigé associe chaque mot à sa signification exacte."
+        "conclusion": "Génétique : science de l’hérédité ; hétérozygote : deux allèles différents en un locus ; gène autosomal : fragment d’ADN d’un chromosome non sexuel ; allèle : une des formes d’un gène ; fécondation : union des gamètes."
       },
       "structuredSteps": [
         {
@@ -59,7 +59,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "stepTitle": "Le locus",
           "stepTheme": "Le locus",
           "stepBadge": "Le locus",
-          "paragraphText": "• Locus : emplacement d’un gène sur le chromosome.\nLe document montre le locus des allèles du système ABO sur un chromosome.",
+          "paragraphText": "• Locus : emplacement d’un gène sur le chromosome.\nPar exemple, les allèles A, B et O du système ABO occupent le même locus sur un chromosome.",
           "exercise": {
             "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p01_q2",
             "type": "mcq",
@@ -71,7 +71,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
               "La forme d’un gène"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé définit le locus comme l’emplacement du gène."
+            "explanation": "Le locus est l’emplacement du gène sur le chromosome."
           }
         },
         {
@@ -113,7 +113,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
               "Aucun agglutinogène"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est la phrase exacte de l’analyse du document."
+            "explanation": "L’allèle O ne produit aucun agglutinogène, contrairement aux allèles A et B."
           }
         },
         {
@@ -155,7 +155,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
               "Aucun allèle"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le tableau de l’activité d’application donne cette signification."
+            "explanation": "Hétérozygote : deux allèles différents au même locus."
           }
         }
       ],
@@ -184,7 +184,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "La forme d’un gène"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé définit le locus comme l’emplacement du gène."
+          "explanation": "Le locus est l’emplacement du gène sur le chromosome."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p01_q3",
@@ -210,7 +210,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "Aucun agglutinogène"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est la phrase exacte de l’analyse du document."
+          "explanation": "L’allèle O ne produit aucun agglutinogène, contrairement aux allèles A et B."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p01_q5",
@@ -236,7 +236,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "Aucun allèle"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le tableau de l’activité d’application donne cette signification."
+          "explanation": "Hétérozygote : deux allèles différents au même locus."
         }
       ]
     },
@@ -319,7 +319,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
               "Dominant"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé définit l’homozygote par deux allèles identiques."
+            "explanation": "Deux allèles identiques : l’individu est homozygote."
           }
         },
         {
@@ -382,7 +382,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
               "La transmission d’un caractère héréditaire chez les diploïdes"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est la définition du corrigé de la situation d’évaluation 1 de consolidation."
+            "explanation": "Le monohybridisme est la transmission d’un seul caractère héréditaire chez les diploïdes."
           }
         }
       ],
@@ -424,7 +424,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "Dominant"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé définit l’homozygote par deux allèles identiques."
+          "explanation": "Deux allèles identiques : l’individu est homozygote."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p02_q4",
@@ -463,7 +463,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "La transmission d’un caractère héréditaire chez les diploïdes"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est la définition du corrigé de la situation d’évaluation 1 de consolidation."
+          "explanation": "Le monohybridisme est la transmission d’un seul caractère héréditaire chez les diploïdes."
         }
       ]
     },
@@ -476,7 +476,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
       "keyRule": "F1 homogène égale parents de lignée pure ; F2 en trois quarts, un quart égale dominance complète.",
       "formulas": [],
       "workedExample": {
-        "title": "Exploiter les croisements de souris de l’exercice",
+        "title": "Exploiter des croisements de souris",
         "statement": "Premier croisement : grise par blanche donne uniquement des grises. Deuxième : les grises obtenues donnent 6 grises et 2 blanches. Analyse et interprète.",
         "methodSteps": [
           "La F1 est homogène à phénotype gris alors que les parents ont des phénotypes différents.",
@@ -546,7 +546,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
               "Trois quarts de gris, un quart de blanc"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le calcul des proportions du résumé donne trois quarts et un quart."
+            "explanation": "54 gris sur 72 font trois quarts, 18 blancs font un quart."
           }
         },
         {
@@ -576,7 +576,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "stepTitle": "La première loi de Mendel",
           "stepTheme": "La première loi de Mendel",
           "stepBadge": "La première loi de Mendel",
-          "paragraphText": "Selon les affirmations corrigées, l’uniformité des hybrides de la première génération est la première loi de Mendel : l’affirmation est vraie.\nEn revanche, dire qu’un croisement entre individus de race pure donne toujours une descendance hétérogène est faux.",
+          "paragraphText": "L’uniformité des hybrides de la première génération est la première loi de Mendel.\nEn revanche, dire qu’un croisement entre individus de race pure donne toujours une descendance hétérogène est faux.",
           "exercise": {
             "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p03_q5",
             "type": "mcq",
@@ -588,7 +588,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
               "Une erreur de croisement"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le corrigé des affirmations donne vrai à cette proposition."
+            "explanation": "Le croisement de deux lignées pures donne une F1 uniforme : c’est la première loi de Mendel."
           }
         },
         {
@@ -609,7 +609,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
               "Aucun gris"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé conclut à la conformité des résultats théoriques et expérimentaux."
+            "explanation": "Les résultats théoriques de l’échiquier sont conformes aux résultats expérimentaux."
           }
         }
       ],
@@ -651,7 +651,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "Trois quarts de gris, un quart de blanc"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le calcul des proportions du résumé donne trois quarts et un quart."
+          "explanation": "54 gris sur 72 font trois quarts, 18 blancs font un quart."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p03_q4",
@@ -677,7 +677,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "Une erreur de croisement"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le corrigé des affirmations donne vrai à cette proposition."
+          "explanation": "Le croisement de deux lignées pures donne une F1 uniforme : c’est la première loi de Mendel."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p03_q6",
@@ -690,7 +690,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "Aucun gris"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé conclut à la conformité des résultats théoriques et expérimentaux."
+          "explanation": "Les résultats théoriques de l’échiquier sont conformes aux résultats expérimentaux."
         }
       ]
     },
@@ -710,7 +710,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "Trois quarts, un quart correspond à des parents hétérozygotes avec dominance complète.",
           "Un quart, un demi, un quart correspond à des hétérozygotes avec codominance."
         ],
-        "conclusion": "Le corrigé des associations donne la correspondance pour chaque ségrégation."
+        "conclusion": "Trois quarts / un quart : F2 avec dominance ; moitié / moitié : test-cross ; un quart / un demi / un quart : F2 avec codominance ; descendance uniforme : F1 de lignées pures."
       },
       "structuredSteps": [
         {
@@ -719,7 +719,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "stepTitle": "Définition du test-cross",
           "stepTheme": "Définition du test-cross",
           "stepBadge": "Définition du test-cross",
-          "paragraphText": "• Test-cross : croisement entre un hybride et un parent homozygote récessif.\nDire qu’il s’agit d’un croisement avec un parent homozygote dominant est faux, d’après le corrigé des affirmations.",
+          "paragraphText": "• Test-cross : croisement entre un hybride et un parent homozygote récessif.\nDire qu’il s’agit d’un croisement avec un parent homozygote dominant est faux.",
           "exercise": {
             "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p04_q1",
             "type": "mcq",
@@ -731,7 +731,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
               "Lui-même uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé juge fausse la version avec homozygote dominant ; le cours croise l’hybride avec le parent blanc récessif."
+            "explanation": "Le test-cross croise l’hybride avec le parent homozygote récessif, par exemple la souris blanche."
           }
         },
         {
@@ -815,7 +815,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
               "Un test-cross"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le troisième croisement, en deux moitiés, est identifié comme un test-cross dans le résumé."
+            "explanation": "Une descendance en deux moitiés égales est la signature d’un test-cross."
           }
         },
         {
@@ -852,7 +852,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "Lui-même uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé juge fausse la version avec homozygote dominant ; le cours croise l’hybride avec le parent blanc récessif."
+          "explanation": "Le test-cross croise l’hybride avec le parent homozygote récessif, par exemple la souris blanche."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p04_q2",
@@ -904,7 +904,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "Un test-cross"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le troisième croisement, en deux moitiés, est identifié comme un test-cross dans le résumé."
+          "explanation": "Une descendance en deux moitiés égales est la signature d’un test-cross."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p04_q6",
@@ -1000,7 +1000,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
               "Moitié, moitié"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le calcul des proportions du résumé donne un quart, un demi, un quart."
+            "explanation": "Rouges, roses et blanches dans les proportions un quart, un demi, un quart : c’est la codominance."
           }
         },
         {
@@ -1021,7 +1021,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
               "BR, les deux initiales en majuscule"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le choix des symboles du résumé écrit l’allèle rose avec les deux initiales en majuscule."
+            "explanation": "Le phénotype rose, intermédiaire, s’écrit avec les deux initiales majuscules : [BR], car les deux allèles s’expriment."
           }
         },
         {
@@ -1105,7 +1105,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "Moitié, moitié"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le calcul des proportions du résumé donne un quart, un demi, un quart."
+          "explanation": "Rouges, roses et blanches dans les proportions un quart, un demi, un quart : c’est la codominance."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p05_q4",
@@ -1118,7 +1118,7 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "BR, les deux initiales en majuscule"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le choix des symboles du résumé écrit l’allèle rose avec les deux initiales en majuscule."
+          "explanation": "Le phénotype rose, intermédiaire, s’écrit avec les deux initiales majuscules : [BR], car les deux allèles s’expriment."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p05_q5",
