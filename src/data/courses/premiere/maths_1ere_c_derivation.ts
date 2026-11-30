@@ -315,10 +315,10 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "La tangente en $2$ de l’exercice de fixation",
-          "stepTheme": "La tangente en $2$ de l’exercice de fixation",
-          "stepBadge": "La tangente en $2$ de l’exercice de fixation",
-          "paragraphText": "• Exercice de fixation : $f(2) = -4$ et $f^\\prime(2) = -3$.\nLa tangente a pour équation $y = -3(x - 2) - 4$, soit $y = -3x + 2$.",
+          "stepTitle": "La tangente au point d’abscisse $2$",
+          "stepTheme": "La tangente au point d’abscisse $2$",
+          "stepBadge": "La tangente au point d’abscisse $2$",
+          "paragraphText": "• Exemple : $f(2) = -4$ et $f^\\prime(2) = -3$.\nLa tangente a pour équation $y = -3(x - 2) - 4$, soit $y = -3x + 2$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p02_q3",
             "type": "mcq",
@@ -364,7 +364,7 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p02_q5",
             "type": "mcq",
-            "prompt": "Dans l’exercice de fixation en $2$, le nombre $-3$ représente :",
+            "prompt": "On sait que $f(2) = -4$ et $f^\\prime(2) = -3$, et la tangente en $2$ a pour équation $y = -3(x - 2) - 4$. Dans cette équation, le nombre $-3$ représente :",
             "options": [
               "L’image $f(2)$",
               "L’abscisse du point",
@@ -453,7 +453,7 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p02_q5",
           "type": "mcq",
-          "prompt": "Dans l’exercice de fixation en $2$, le nombre $-3$ représente :",
+          "prompt": "On sait que $f(2) = -4$ et $f^\\prime(2) = -3$, et la tangente en $2$ a pour équation $y = -3(x - 2) - 4$. Dans cette équation, le nombre $-3$ représente :",
           "options": [
             "L’image $f(2)$",
             "L’abscisse du point",
@@ -487,14 +487,14 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
       "keyRule": "Dérivable en un point implique toujours continue en ce point, mais continue n’implique pas dérivable.",
       "formulas": [],
       "workedExample": {
-        "title": "Les trois affirmations de l’exercice d’application",
+        "title": "Trois affirmations sur continuité et dérivabilité",
         "statement": "Réponds par Vrai ou Faux : 1) toute fonction continue en $x_0$ est dérivable en $x_0$ ; 2) toute fonction non continue en $x_0$ n’est pas dérivable en $x_0$ ; 3) toute fonction dérivable en $x_0$ est continue en $x_0$.",
         "methodSteps": [
           "L’affirmation 1 est la réciproque de la propriété : elle est fausse, la racine carrée en $0$ le montre.",
           "L’affirmation 2 est la contraposée de la propriété : elle est vraie.",
           "L’affirmation 3 est la propriété elle-même : elle est vraie."
         ],
-        "conclusion": "Les réponses de la leçon sont : Faux, Vrai, Vrai."
+        "conclusion": "Faux, Vrai, Vrai : dérivable implique continue, mais la réciproque est fausse."
       },
       "structuredSteps": [
         {
@@ -566,7 +566,7 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "stepTitle": "La contraposée utile",
           "stepTheme": "La contraposée utile",
           "stepBadge": "La contraposée utile",
-          "paragraphText": "• Conséquence : si $f$ n’est pas continue en $x_0$, alors $f$ n’est pas dérivable en $x_0$.\nC’est la contraposée de la propriété, utilisée dans l’exercice d’application de la leçon.",
+          "paragraphText": "• Conséquence : si $f$ n’est pas continue en $x_0$, alors $f$ n’est pas dérivable en $x_0$.\nC’est la contraposée de « dérivable implique continue ».",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p03_q4",
             "type": "mcq",
@@ -584,14 +584,14 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "methode",
-          "stepTitle": "Répondre aux affirmations de l’exercice",
-          "stepTheme": "Répondre aux affirmations de l’exercice",
-          "stepBadge": "Répondre aux affirmations de l’exercice",
-          "paragraphText": "• Exercice d’application : « continue implique dérivable » est faux, « non continue implique non dérivable » est vrai, « dérivable implique continue » est vrai.\nOn retient la solution de la leçon : Faux, Vrai, Vrai.",
+          "stepTitle": "Répondre aux trois affirmations",
+          "stepTheme": "Répondre aux trois affirmations",
+          "stepBadge": "Répondre aux trois affirmations",
+          "paragraphText": "• Bilan : « continue implique dérivable » est faux, « non continue implique non dérivable » est vrai, « dérivable implique continue » est vrai.\nOn retient : Faux, Vrai, Vrai.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p03_q5",
             "type": "mcq",
-            "prompt": "Dans l’exercice d’application, l’affirmation « toute fonction dérivable en $x_0$ est continue en $x_0$ » est :",
+            "prompt": "L’affirmation « toute fonction dérivable en $x_0$ est continue en $x_0$ » est :",
             "options": [
               "Fausse",
               "Indécidable",
@@ -680,7 +680,7 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p03_q5",
           "type": "mcq",
-          "prompt": "Dans l’exercice d’application, l’affirmation « toute fonction dérivable en $x_0$ est continue en $x_0$ » est :",
+          "prompt": "L’affirmation « toute fonction dérivable en $x_0$ est continue en $x_0$ » est :",
           "options": [
             "Fausse",
             "Indécidable",
@@ -969,7 +969,7 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Dériver un quotient (exercice de fixation)",
+        "title": "Dériver un quotient",
         "statement": "Détermine la fonction dérivée de $g(x) = \\frac{x^2}{x + 5}$.",
         "methodSteps": [
           "$g$ est dérivable sur $\\mathbb{R}$ privé de $-5$, où le dénominateur s’annule.",
@@ -1048,7 +1048,7 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "stepTitle": "Un mélange somme, inverse et cosinus",
           "stepTheme": "Un mélange somme, inverse et cosinus",
           "stepBadge": "Un mélange somme, inverse et cosinus",
-          "paragraphText": "• Exercice de fixation : pour $f(x) = x^3 + \\frac{1}{x} + \\cos x$, dérivable sur $\\mathbb{R}^*$, on obtient $f^\\prime(x) = 3x^2 - \\frac{1}{x^2} - \\sin x$.\nChaque terme se dérive séparément, puis on additionne.",
+          "paragraphText": "• Exemple : pour $f(x) = x^3 + \\frac{1}{x} + \\cos x$, dérivable sur $\\mathbb{R}^*$, on obtient $f^\\prime(x) = 3x^2 - \\frac{1}{x^2} - \\sin x$.\nChaque terme se dérive séparément, puis on additionne.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p05_q4",
             "type": "mcq",
@@ -1069,7 +1069,7 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "stepTitle": "Un quotient : $g(x) = \\frac{x^2}{x + 5}$",
           "stepTheme": "Un quotient : $g(x) = \\frac{x^2}{x + 5}$",
           "stepBadge": "Un quotient : $g(x) = \\frac{x^2}{x + 5}$",
-          "paragraphText": "• Exercice de fixation : $g$ est dérivable sur $\\mathbb{R}$ privé de $-5$.\nLe quotient donne $g^\\prime(x) = \\frac{x^2 + 10x}{(x + 5)^2}$.",
+          "paragraphText": "• Exemple : $g(x) = \\frac{x^2}{x + 5}$ est dérivable sur $\\mathbb{R}$ privé de $-5$.\nLe quotient donne $g^\\prime(x) = \\frac{x^2 + 10x}{(x + 5)^2}$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p05_q5",
             "type": "mcq",
@@ -1090,7 +1090,7 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "stepTitle": "La racine d’une fonction affine",
           "stepTheme": "La racine d’une fonction affine",
           "stepBadge": "La racine d’une fonction affine",
-          "paragraphText": "• Exercice de fixation : pour $h(x) = \\sqrt{3x + 6}$, dérivable sur $]-2 ; +\\infty[$, on a $h^\\prime(x) = \\frac{3}{2\\sqrt{3x + 6}}$.\nPiège : oublier le facteur $3$, dérivée de $3x + 6$, donne un résultat faux.",
+          "paragraphText": "• Exemple : pour $h(x) = \\sqrt{3x + 6}$, dérivable sur $]-2 ; +\\infty[$, on a $h^\\prime(x) = \\frac{3}{2\\sqrt{3x + 6}}$.\nPiège : oublier le facteur $3$, dérivée de $3x + 6$, donne un résultat faux.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p05_q6",
             "type": "mcq",
@@ -1259,7 +1259,7 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "stepTitle": "La dérivée de $f(x) = x^3 - 3x$",
           "stepTheme": "La dérivée de $f(x) = x^3 - 3x$",
           "stepBadge": "La dérivée de $f(x) = x^3 - 3x$",
-          "paragraphText": "• Exercice de fixation : $f$ est dérivable sur $\\mathbb{R}$ et $f^\\prime(x) = 3x^2 - 3$.\nCette dérivée se factorise en $3(x + 1)(x - 1)$.",
+          "paragraphText": "• Exemple : $f(x) = x^3 - 3x$ est dérivable sur $\\mathbb{R}$ et $f^\\prime(x) = 3x^2 - 3$.\nCette dérivée se factorise en $3(x + 1)(x - 1)$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p06_q3",
             "type": "mcq",
@@ -1280,7 +1280,7 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "stepTitle": "Étudier le signe de $f^\\prime$",
           "stepTheme": "Étudier le signe de $f^\\prime$",
           "stepBadge": "Étudier le signe de $f^\\prime$",
-          "paragraphText": "• Méthode de l’exercice : $f^\\prime(x) = 0$ pour $x = -1$ ou $x = 1$ ; $f^\\prime(x) < 0$ sur $]-1 ; 1[$.\n$f^\\prime(x) > 0$ sur $]-\\infty ; -1[$ et sur $]1 ; +\\infty[$.",
+          "paragraphText": "• Méthode : pour $f(x) = x^3 - 3x$, $f^\\prime(x) = 0$ pour $x = -1$ ou $x = 1$ ; $f^\\prime(x) < 0$ sur $]-1 ; 1[$.\n$f^\\prime(x) > 0$ sur $]-\\infty ; -1[$ et sur $]1 ; +\\infty[$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p06_q4",
             "type": "mcq",
@@ -1301,7 +1301,7 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "stepTitle": "En déduire les variations",
           "stepTheme": "En déduire les variations",
           "stepBadge": "En déduire les variations",
-          "paragraphText": "• Conclusion de l’exercice : $f$ est strictement décroissante sur $]-1 ; 1[$.\n$f$ est strictement croissante sur $]-\\infty ; -1[$ et sur $]1 ; +\\infty[$.",
+          "paragraphText": "• Conclusion : $f(x) = x^3 - 3x$ est strictement décroissante sur $]-1 ; 1[$.\nElle est strictement croissante sur $]-\\infty ; -1[$ et sur $]1 ; +\\infty[$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p06_q5",
             "type": "mcq",
@@ -1424,7 +1424,7 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
       "order": 7,
       "title": "Extremums relatifs et optimisation",
       "summary": "Reconnaître un extremum relatif au changement de signe de la dérivée et résoudre le problème d’optimisation de la leçon.",
-      "conceptExplanation": "Soit $f$ une fonction dérivable sur un intervalle ouvert $K$ et $x_0$ un élément de $K$. Si $f^\\prime$ s’annule et change de signe en $x_0$, alors $f(x_0)$ est un extremum relatif de $f$ : un maximum relatif si $f^\\prime$ passe du plus au moins, un minimum relatif si $f^\\prime$ passe du moins au plus.\nApplication : pour la caisse de volume $8$ dont la base est un carré de côté $x$, la hauteur est $h = \\frac{8}{x^2}$ et l’aire totale est $f(x) = 2x^2 + \\frac{32}{x}$. La dérivée change de signe en $2$ : l’aire est minimale pour $x = 2$ et $h = 2$. De même, dans la situation d’apprentissage, l’aire du rectangle $BPMQ$ inscrit dans le triangle est maximale pour $x = 5$, avec une aire de $12$.",
+      "conceptExplanation": "Soit $f$ une fonction dérivable sur un intervalle ouvert $K$ et $x_0$ un élément de $K$. Si $f^\\prime$ s’annule et change de signe en $x_0$, alors $f(x_0)$ est un extremum relatif de $f$ : un maximum relatif si $f^\\prime$ passe du plus au moins, un minimum relatif si $f^\\prime$ passe du moins au plus.\nApplication : pour une caisse de volume $8$ dont la base est un carré de côté $x$, la hauteur est $h = \\frac{8}{x^2}$ et l’aire totale est $f(x) = 2x^2 + \\frac{32}{x}$. La dérivée change de signe en $2$ : l’aire est minimale pour $x = 2$ et $h = 2$. De même, l’aire du rectangle $BPMQ$ inscrit dans un triangle $ABC$ rectangle en $B$ ($AB = 8$, $BC = 6$) est maximale pour $x = MC = 5$, avec une aire de $12$.",
       "keyRule": "Un extremum relatif se lit au changement de signe de la dérivée : moins puis plus donne un minimum, plus puis moins donne un maximum.",
       "formulas": [
         {
@@ -1493,11 +1493,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "stepTitle": "L’extremum lu dans un tableau de variation",
           "stepTheme": "L’extremum lu dans un tableau de variation",
           "stepBadge": "L’extremum lu dans un tableau de variation",
-          "paragraphText": "• Exercice de fixation : dans le tableau de la fonction $g$ des exercices, la dérivée s’annule en $\\frac{3}{2}$ en changeant de signe, du moins vers le plus.\n$g$ admet donc en $\\frac{3}{2}$ un minimum relatif égal à $\\frac{27}{4}$.",
+          "paragraphText": "• Exemple : pour la fonction $g(x) = \\frac{x^3}{x - 1}$, la dérivée s’annule en $\\frac{3}{2}$ en changeant de signe, du moins vers le plus.\n$g$ admet donc en $\\frac{3}{2}$ un minimum relatif égal à $\\frac{27}{4}$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p07_q3",
             "type": "mcq",
-            "prompt": "D’après l’exercice de fixation, le minimum relatif de $g$ vaut :",
+            "prompt": "La dérivée de $g(x) = \\frac{x^3}{x - 1}$ s’annule en $\\frac{3}{2}$ en passant du moins au plus. Le minimum relatif de $g$ vaut :",
             "options": [
               "$\\frac{27}{4}$",
               "$\\frac{3}{2}$",
@@ -1511,10 +1511,10 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "methode",
-          "stepTitle": "La démarche d’optimisation de la situation complexe",
-          "stepTheme": "La démarche d’optimisation de la situation complexe",
-          "stepBadge": "La démarche d’optimisation de la situation complexe",
-          "paragraphText": "• Situation complexe de la leçon : pour la caisse de volume $8$ à base carrée, on exprime l’aire totale en fonction du côté $x$.\nOn étudie ensuite la fonction obtenue pour trouver son extremum, puis on conclut sur les dimensions.",
+          "stepTitle": "La démarche d’optimisation",
+          "stepTheme": "La démarche d’optimisation",
+          "stepBadge": "La démarche d’optimisation",
+          "paragraphText": "• Exemple : pour une caisse de volume $8$ à base carrée, on exprime l’aire totale en fonction du côté $x$.\nOn étudie ensuite la fonction obtenue pour trouver son extremum, puis on conclut sur les dimensions.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p07_q4",
             "type": "mcq",
@@ -1526,7 +1526,7 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
               "Change de variable"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la démarche annoncée dans la solution de la situation complexe."
+            "explanation": "On exprime la quantité en fonction de $x$, on étudie la fonction, puis on conclut grâce à son extremum."
           }
         },
         {
@@ -1556,7 +1556,7 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "stepTitle": "Confondre l’abscisse et la valeur de l’extremum",
           "stepTheme": "Confondre l’abscisse et la valeur de l’extremum",
           "stepBadge": "Confondre l’abscisse et la valeur de l’extremum",
-          "paragraphText": "• Piège : l’extremum relatif est la valeur $f(x_0)$, pas l’abscisse $x_0$ où il est atteint.\nDans l’exercice sur $g$, l’abscisse est $\\frac{3}{2}$ et la valeur du minimum est $\\frac{27}{4}$.",
+          "paragraphText": "• Piège : l’extremum relatif est la valeur $f(x_0)$, pas l’abscisse $x_0$ où il est atteint.\nPour $g(x) = \\frac{x^3}{x - 1}$, l’abscisse est $\\frac{3}{2}$ et la valeur du minimum est $\\frac{27}{4}$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p07_q6",
             "type": "mcq",
@@ -1602,7 +1602,7 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p07_q3",
           "type": "mcq",
-          "prompt": "D’après l’exercice de fixation, le minimum relatif de $g$ vaut :",
+          "prompt": "La dérivée de $g(x) = \\frac{x^3}{x - 1}$ s’annule en $\\frac{3}{2}$ en passant du moins au plus. Le minimum relatif de $g$ vaut :",
           "options": [
             "$\\frac{27}{4}$",
             "$\\frac{3}{2}$",
@@ -1623,7 +1623,7 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
             "Change de variable"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la démarche annoncée dans la solution de la situation complexe."
+          "explanation": "On exprime la quantité en fonction de $x$, on étudie la fonction, puis on conclut grâce à son extremum."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p07_q5",

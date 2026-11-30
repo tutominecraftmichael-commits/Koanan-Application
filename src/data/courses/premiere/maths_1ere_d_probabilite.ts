@@ -148,7 +148,7 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
           "stepTitle": "Connaître les résultats possibles ne rend pas le résultat prévisible",
           "stepTheme": "Connaître les résultats possibles ne rend pas le résultat prévisible",
           "stepBadge": "Connaître les résultats possibles ne rend pas le résultat prévisible",
-          "paragraphText": "• Piège : dans une expérience aléatoire, on connaît les résultats possibles, mais pas le résultat qui va se produire.\nC’est exactement la situation de M. Konan dans la situation d’apprentissage : il connaît les quatre chiffres de son code, mais pas leur ordre pour son dernier essai.",
+          "paragraphText": "• Piège : dans une expérience aléatoire, on connaît les résultats possibles, mais pas le résultat qui va se produire.\nExemple : M. Konan connaît les quatre chiffres de son code secret, mais pas leur ordre ; il ne peut pas prévoir si son prochain essai sera le bon.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l05_probabilite_p01_q6",
             "type": "mcq",
@@ -739,7 +739,7 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le dé truqué (exercice de fixation)",
+        "title": "Un dé truqué",
         "statement": "On lance un dé truqué tel que les probabilités des faces $1$ à $6$ sont, dans l’ordre : un seizième, trois seizièmes, cinq seizièmes, deux seizièmes, trois seizièmes et deux seizièmes. Calcule la probabilité des événements $A$ : « le résultat est un nombre pair », $B$ : « le résultat est un nombre multiple de $3$ » et $C$ : « le résultat est un nombre différent de $6$ ».",
         "methodSteps": [
           "$A = \\{2 ; 4 ; 6\\}$ : on additionne les probabilités de $2$, $4$ et $6$, soit trois, deux et deux seizièmes ; on obtient sept seizièmes.",
@@ -818,7 +818,7 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
           "stepTitle": "La probabilité d’une réunion quelconque",
           "stepTheme": "La probabilité d’une réunion quelconque",
           "stepBadge": "La probabilité d’une réunion quelconque",
-          "paragraphText": "• Propriété : pour tous événements $A$ et $B$, $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$.\nExercice 2 de la leçon : avec des probabilités de $0{,}33$, $0{,}15$ et une intersection de probabilité $0{,}09$, la réunion a pour probabilité $0{,}39$.",
+          "paragraphText": "• Propriété : pour tous événements $A$ et $B$, $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$.\nExemple : avec des probabilités de $0{,}33$, $0{,}15$ et une intersection de probabilité $0{,}09$, la réunion a pour probabilité $0{,}39$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l05_probabilite_p04_q4",
             "type": "mcq",
@@ -830,7 +830,7 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
               "$0{,}09$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "On calcule $0{,}33 + 0{,}15 - 0{,}09 = 0{,}39$ : c’est la correction de l’exercice 2."
+            "explanation": "On calcule $0{,}33 + 0{,}15 - 0{,}09 = 0{,}39$."
           }
         },
         {
@@ -839,11 +839,11 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
           "stepTitle": "Le dé truqué : l’événement pair",
           "stepTheme": "Le dé truqué : l’événement pair",
           "stepBadge": "Le dé truqué : l’événement pair",
-          "paragraphText": "• Exercice de fixation : pour le dé truqué, les probabilités des faces $2$, $4$ et $6$ sont trois, deux et deux seizièmes.\nL’événement $A$ : « le résultat est un nombre pair » a donc pour probabilité la somme de ces trois nombres.",
+          "paragraphText": "• Exemple : un dé truqué a pour probabilités des faces $1$ à $6$ : un, trois, cinq, deux, trois et deux seizièmes. Les faces $2$, $4$ et $6$ ont donc pour probabilités trois, deux et deux seizièmes.\nL’événement $A$ : « le résultat est un nombre pair » a pour probabilité la somme de ces trois nombres.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l05_probabilite_p04_q5",
             "type": "mcq",
-            "prompt": "Pour ce dé truqué, que vaut la probabilité de l’événement « le résultat est un nombre pair » ?",
+            "prompt": "Un dé truqué a pour probabilités des faces $1$ à $6$ : un, trois, cinq, deux, trois et deux seizièmes. Que vaut la probabilité de l’événement « le résultat est un nombre pair » ?",
             "options": [
               "Sept seizièmes",
               "Un demi",
@@ -860,7 +860,7 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
           "stepTitle": "La réunion n’est pas toujours une simple somme",
           "stepTheme": "La réunion n’est pas toujours une simple somme",
           "stepBadge": "La réunion n’est pas toujours une simple somme",
-          "paragraphText": "• Exercice 1 de la leçon : l’affirmation « la probabilité de $A \\cup B$ est toujours la somme des probabilités de $A$ et de $B$ » est fausse.\nEn revanche, la probabilité de la réunion de $A$ et de son contraire vaut $1$, et la probabilité du contraire d’une intersection vaut $1$ moins la probabilité de cette intersection : ces deux affirmations sont vraies.",
+          "paragraphText": "• Piège : l’affirmation « la probabilité de $A \\cup B$ est toujours la somme des probabilités de $A$ et de $B$ » est fausse.\nEn revanche, la probabilité de la réunion de $A$ et de son contraire vaut $1$, et la probabilité du contraire d’une intersection vaut $1$ moins la probabilité de cette intersection : ces deux affirmations sont vraies.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l05_probabilite_p04_q6",
             "type": "mcq",
@@ -872,7 +872,7 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
               "Fausse, il faut ajouter la probabilité de l’intersection"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La correction de l’exercice 1 répond Faux : la formule générale retranche la probabilité de $A \\cap B$."
+            "explanation": "Faux : la formule générale retranche la probabilité de $A \\cap B$ ; la simple somme ne vaut que pour des événements incompatibles."
           }
         }
       ],
@@ -927,12 +927,12 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
             "$0{,}09$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "On calcule $0{,}33 + 0{,}15 - 0{,}09 = 0{,}39$ : c’est la correction de l’exercice 2."
+          "explanation": "On calcule $0{,}33 + 0{,}15 - 0{,}09 = 0{,}39$."
         },
         {
           "id": "premiere_d_maths_numerique_l05_probabilite_p04_q5",
           "type": "mcq",
-          "prompt": "Pour ce dé truqué, que vaut la probabilité de l’événement « le résultat est un nombre pair » ?",
+          "prompt": "Un dé truqué a pour probabilités des faces $1$ à $6$ : un, trois, cinq, deux, trois et deux seizièmes. Que vaut la probabilité de l’événement « le résultat est un nombre pair » ?",
           "options": [
             "Sept seizièmes",
             "Un demi",
@@ -953,7 +953,7 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
             "Fausse, il faut ajouter la probabilité de l’intersection"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La correction de l’exercice 1 répond Faux : la formule générale retranche la probabilité de $A \\cap B$."
+          "explanation": "Faux : la formule générale retranche la probabilité de $A \\cap B$ ; la simple somme ne vaut que pour des événements incompatibles."
         }
       ]
     },
@@ -976,7 +976,7 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Un multiple de $3$ au dé équilibré (exercice de fixation)",
+        "title": "Un multiple de $3$ au dé équilibré",
         "statement": "On lance un dé équilibré à $6$ faces. Détermine la probabilité de l’événement $E$ : « on obtient un multiple de $3$ ».",
         "methodSteps": [
           "Le dé est équilibré : toutes les faces ont la même probabilité d’apparaître, on est en situation d’équiprobabilité.",
@@ -1014,7 +1014,7 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
           "stepTitle": "La probabilité d’un événement élémentaire",
           "stepTheme": "La probabilité d’un événement élémentaire",
           "stepBadge": "La probabilité d’un événement élémentaire",
-          "paragraphText": "• Propriété 1 : si le cardinal de l’univers est $n$, alors, en équiprobabilité, la probabilité d’un événement élémentaire est l’inverse de $n$.\nExercice de fixation : pour un dé parfaitement équilibré, chaque face a donc pour probabilité un sixième.",
+          "paragraphText": "• Propriété 1 : si le cardinal de l’univers est $n$, alors, en équiprobabilité, la probabilité d’un événement élémentaire est l’inverse de $n$.\nExemple : pour un dé parfaitement équilibré, chaque face a donc pour probabilité un sixième.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l05_probabilite_p05_q2",
             "type": "mcq",
@@ -1056,11 +1056,11 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
           "stepTitle": "Un multiple de 3 au dé équilibré",
           "stepTheme": "Un multiple de 3 au dé équilibré",
           "stepBadge": "Un multiple de 3 au dé équilibré",
-          "paragraphText": "• Exercice de fixation : l’événement $E$ : « on obtient un multiple de $3$ » est formé de $3$ et $6$.\nSon cardinal est $2$ et celui de l’univers est $6$.",
+          "paragraphText": "• Exemple : pour un dé équilibré à $6$ faces, l’événement $E$ : « on obtient un multiple de $3$ » est formé de $3$ et $6$.\nSon cardinal est $2$ et celui de l’univers est $6$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l05_probabilite_p05_q4",
             "type": "mcq",
-            "prompt": "Que vaut la probabilité de l’événement $E$ : « on obtient un multiple de $3$ » ?",
+            "prompt": "On lance un dé équilibré à $6$ faces. Que vaut la probabilité de l’événement $E$ : « on obtient un multiple de $3$ » ?",
             "options": [
               "Un tiers",
               "Un sixième",
@@ -1077,7 +1077,7 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
           "stepTitle": "Justifier une situation d’équiprobabilité",
           "stepTheme": "Justifier une situation d’équiprobabilité",
           "stepBadge": "Justifier une situation d’équiprobabilité",
-          "paragraphText": "• Exercice de fixation : le fait que le dé soit équilibré implique que toutes les faces ont la même probabilité d’apparaître.\nOn peut alors conclure qu’on est dans une situation d’équiprobabilité et appliquer le rapport des cardinaux.",
+          "paragraphText": "• Exemple : le fait que le dé soit équilibré implique que toutes les faces ont la même probabilité d’apparaître.\nOn peut alors conclure qu’on est dans une situation d’équiprobabilité et appliquer le rapport des cardinaux.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l05_probabilite_p05_q5",
             "type": "mcq",
@@ -1089,7 +1089,7 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
               "Parce que le dé est cubique"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la justification de l’exercice de fixation : équilibré signifie chances égales pour toutes les faces."
+            "explanation": "Équilibré signifie chances égales pour toutes les faces : on est en équiprobabilité."
           }
         },
         {
@@ -1098,7 +1098,7 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
           "stepTitle": "Les mots clés de l’équiprobabilité",
           "stepTheme": "Les mots clés de l’équiprobabilité",
           "stepBadge": "Les mots clés de l’équiprobabilité",
-          "paragraphText": "• Remarque de la leçon : les mots « équitable », « équilibré », « parfait », « uniforme », « même chance » et « indiscernable au toucher » signalent une situation d’équiprobabilité.\nÀ l’inverse, un dé truqué, comme celui de l’exercice du point précédent, n’est pas en équiprobabilité : ses faces n’ont pas la même probabilité.",
+          "paragraphText": "• Remarque : les mots « équitable », « équilibré », « parfait », « uniforme », « même chance » et « indiscernable au toucher » signalent une situation d’équiprobabilité.\nÀ l’inverse, un dé truqué n’est pas en équiprobabilité : ses faces n’ont pas la même probabilité.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l05_probabilite_p05_q6",
             "type": "mcq",
@@ -1157,7 +1157,7 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l05_probabilite_p05_q4",
           "type": "mcq",
-          "prompt": "Que vaut la probabilité de l’événement $E$ : « on obtient un multiple de $3$ » ?",
+          "prompt": "On lance un dé équilibré à $6$ faces. Que vaut la probabilité de l’événement $E$ : « on obtient un multiple de $3$ » ?",
           "options": [
             "Un tiers",
             "Un sixième",
@@ -1178,7 +1178,7 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
             "Parce que le dé est cubique"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la justification de l’exercice de fixation : équilibré signifie chances égales pour toutes les faces."
+          "explanation": "Équilibré signifie chances égales pour toutes les faces : on est en équiprobabilité."
         },
         {
           "id": "premiere_d_maths_numerique_l05_probabilite_p05_q6",
@@ -1200,7 +1200,7 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
       "order": 6,
       "title": "Calculs de probabilités en équiprobabilité",
       "summary": "Appliquer le rapport des cardinaux et l’événement contraire à des situations concrètes : loterie, deux lancers de dé et choix d’une délégation.",
-      "conceptExplanation": "Situation complexe de la leçon : une loterie consiste à tourner une roue partagée en huit secteurs, chaque secteur ayant autant de chance d’être désigné. Le secteur blanc, au nombre de $4$, fait perdre $2\\,000$ francs CFA ; le secteur noir, au nombre de $3$, fait gagner $1\\,000$ francs CFA ; le secteur rouge, au nombre de $1$, fait gagner $2\\,000$ francs CFA. L’événement « gagner » est la réunion des événements « gagner $1\\,000$ francs » et « gagner $2\\,000$ francs », qui sont incompatibles.\nExercice 4 : on lance deux fois de suite un dé cubique parfaitement équilibré ; un résultat est un couple de nombres de $1$ à $6$, il y a donc $36$ résultats possibles, et les couples dont les deux composantes sont supérieures ou égales à $4$ sont au nombre de $9$.\nExercice 3 : une coopérative de sept hommes et trois femmes choisit au hasard une délégation de quatre membres parmi ses dix membres ; le nombre de délégations possibles est le nombre de combinaisons de $4$ parmi $10$. Le couple Zamblé fait partie de la coopérative.",
+      "conceptExplanation": "Exemple d’une loterie : on tourne une roue partagée en huit secteurs, chaque secteur ayant autant de chance d’être désigné. Le secteur blanc, au nombre de $4$, fait perdre $2\\,000$ francs CFA ; le secteur noir, au nombre de $3$, fait gagner $1\\,000$ francs CFA ; le secteur rouge, au nombre de $1$, fait gagner $2\\,000$ francs CFA. L’événement « gagner » est la réunion des événements « gagner $1\\,000$ francs » et « gagner $2\\,000$ francs », qui sont incompatibles.\nDeux lancers de dé : on lance deux fois de suite un dé cubique parfaitement équilibré ; un résultat est un couple de nombres de $1$ à $6$, il y a donc $36$ résultats possibles, et les couples dont les deux composantes sont supérieures ou égales à $4$ sont au nombre de $9$.\nUne délégation : une coopérative de sept hommes et trois femmes choisit au hasard une délégation de quatre membres parmi ses dix membres ; le nombre de délégations possibles est le nombre de combinaisons de $4$ parmi $10$. Le couple Zamblé fait partie de la coopérative.",
       "keyRule": "En équiprobabilité, compte les cas favorables et les cas possibles ; quand le comptage direct est lourd, passe par l’événement contraire.",
       "formulas": [
         {
@@ -1213,8 +1213,8 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Monsieur ou madame Zamblé dans la délégation (exercice 3)",
-        "statement": "La coopérative choisit au hasard une délégation de quatre membres parmi ses dix membres. Calcule la probabilité que monsieur ou madame Zamblé fasse partie de la délégation.",
+        "title": "Monsieur ou madame Zamblé dans la délégation",
+        "statement": "Une coopérative de dix membres, dont le couple Zamblé, choisit au hasard une délégation de quatre membres. Calcule la probabilité que monsieur ou madame Zamblé fasse partie de la délégation.",
         "methodSteps": [
           "Le nombre de délégations possibles est le nombre de combinaisons de $4$ parmi $10$, soit $210$ ; les choix se faisant au hasard, il y a équiprobabilité.",
           "On passe par l’événement contraire : ni monsieur ni madame Zamblé dans la délégation, ce qui revient à choisir les $4$ membres parmi les $8$ autres, soit $70$ délégations.",
@@ -1272,7 +1272,7 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
           "stepTitle": "Compter les résultats de deux lancers",
           "stepTheme": "Compter les résultats de deux lancers",
           "stepBadge": "Compter les résultats de deux lancers",
-          "paragraphText": "• Exercice 4 : un résultat du lancer de deux dés (deux fois de suite le même dé) est un couple de deux nombres entiers compris entre $1$ et $6$.\nChaque composante a $6$ valeurs possibles.",
+          "paragraphText": "• Exemple : un résultat du lancer de deux dés (deux fois de suite le même dé) est un couple de deux nombres entiers compris entre $1$ et $6$.\nChaque composante a $6$ valeurs possibles.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l05_probabilite_p06_q3",
             "type": "mcq",
@@ -1293,11 +1293,11 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
           "stepTitle": "Deux nombres supérieurs ou égaux à 4",
           "stepTheme": "Deux nombres supérieurs ou égaux à 4",
           "stepBadge": "Deux nombres supérieurs ou égaux à 4",
-          "paragraphText": "• Exercice 4 : les couples favorables sont $(4 ; 4)$, $(4 ; 5)$, $(4 ; 6)$, $(5 ; 4)$, $(5 ; 5)$, $(5 ; 6)$, $(6 ; 4)$, $(6 ; 5)$ et $(6 ; 6)$.\nIl y en a $9$ sur $36$ résultats possibles, en équiprobabilité.",
+          "paragraphText": "• Exemple : pour deux lancers d’un dé équilibré, les couples favorables à « deux nombres supérieurs ou égaux à $4$ » sont $(4 ; 4)$, $(4 ; 5)$, $(4 ; 6)$, $(5 ; 4)$, $(5 ; 5)$, $(5 ; 6)$, $(6 ; 4)$, $(6 ; 5)$ et $(6 ; 6)$.\nIl y en a $9$ sur $36$ résultats possibles, en équiprobabilité.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l05_probabilite_p06_q4",
             "type": "mcq",
-            "prompt": "Que vaut la probabilité que les deux nombres soient supérieurs ou égaux à $4$ ?",
+            "prompt": "On lance deux fois de suite un dé équilibré. Que vaut la probabilité que les deux nombres obtenus soient supérieurs ou égaux à $4$ ?",
             "options": [
               "Un demi",
               "Un tiers",
@@ -1305,7 +1305,7 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
               "Un quart, soit $0{,}25$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le quotient de $9$ par $36$ vaut un quart, soit $0{,}25$ : c’est la correction de l’exercice 4."
+            "explanation": "Le quotient de $9$ par $36$ vaut un quart, soit $0{,}25$."
           }
         },
         {
@@ -1314,7 +1314,7 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
           "stepTitle": "Compter les délégations possibles",
           "stepTheme": "Compter les délégations possibles",
           "stepBadge": "Compter les délégations possibles",
-          "paragraphText": "• Exercice 3 : une délégation est un sous-ensemble de quatre membres pris parmi les dix membres de la coopérative.\nLe nombre de délégations possibles est donc le nombre de combinaisons de $4$ éléments parmi $10$.",
+          "paragraphText": "• Exemple : une délégation est un sous-ensemble de quatre membres pris parmi les dix membres d’une coopérative.\nLe nombre de délégations possibles est donc le nombre de combinaisons de $4$ éléments parmi $10$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l05_probabilite_p06_q5",
             "type": "mcq",
@@ -1335,11 +1335,11 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
           "stepTitle": "Le couple Zamblé dans la délégation",
           "stepTheme": "Le couple Zamblé dans la délégation",
           "stepBadge": "Le couple Zamblé dans la délégation",
-          "paragraphText": "• Exercice 3 : si le couple Zamblé fait partie de la délégation, il reste à choisir deux membres parmi les huit restants.\nCela donne $28$ délégations favorables sur $210$ possibles.",
+          "paragraphText": "• Exemple : si le couple Zamblé fait partie de la délégation de quatre membres, il reste à choisir deux membres parmi les huit restants.\nCela donne $28$ délégations favorables sur $210$ possibles.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l05_probabilite_p06_q6",
             "type": "mcq",
-            "prompt": "Que vaut la probabilité que le couple Zamblé fasse partie de la délégation ?",
+            "prompt": "Une coopérative de dix membres, dont le couple Zamblé, choisit au hasard une délégation de quatre membres. Que vaut la probabilité que le couple Zamblé fasse partie de la délégation ?",
             "options": [
               "Deux quinzièmes",
               "Un tiers",
@@ -1394,7 +1394,7 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l05_probabilite_p06_q4",
           "type": "mcq",
-          "prompt": "Que vaut la probabilité que les deux nombres soient supérieurs ou égaux à $4$ ?",
+          "prompt": "On lance deux fois de suite un dé équilibré. Que vaut la probabilité que les deux nombres obtenus soient supérieurs ou égaux à $4$ ?",
           "options": [
             "Un demi",
             "Un tiers",
@@ -1402,7 +1402,7 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
             "Un quart, soit $0{,}25$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le quotient de $9$ par $36$ vaut un quart, soit $0{,}25$ : c’est la correction de l’exercice 4."
+          "explanation": "Le quotient de $9$ par $36$ vaut un quart, soit $0{,}25$."
         },
         {
           "id": "premiere_d_maths_numerique_l05_probabilite_p06_q5",
@@ -1420,7 +1420,7 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l05_probabilite_p06_q6",
           "type": "mcq",
-          "prompt": "Que vaut la probabilité que le couple Zamblé fasse partie de la délégation ?",
+          "prompt": "Une coopérative de dix membres, dont le couple Zamblé, choisit au hasard une délégation de quatre membres. Que vaut la probabilité que le couple Zamblé fasse partie de la délégation ?",
           "options": [
             "Deux quinzièmes",
             "Un tiers",

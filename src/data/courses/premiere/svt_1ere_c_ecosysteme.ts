@@ -29,7 +29,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           "La palmeraie, agrosystème, réunit beaucoup de palmiers, peu d’espèces végétales et des animaux rares.",
           "Le nombre d’espèces distingue les deux milieux."
         ],
-        "conclusion": "C’est le corrigé de l’activité d’application de la partie I."
+        "conclusion": "Forêt : arbres, arbustes, arbrisseaux, herbes, champignons et animaux présents. Palmeraie : beaucoup de palmiers, petit nombre d’espèces végétales et animaux rares."
       },
       "structuredSteps": [
         {
@@ -50,7 +50,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
               "Un cycle de la matière ouvert"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le document 1 et son analyse donnent ces caractéristiques à la forêt."
+            "explanation": "La forêt naturelle présente biodiversité, plusieurs strates et tous les niveaux trophiques."
           }
         },
         {
@@ -86,7 +86,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
             "type": "mcq",
             "prompt": "Le cycle de la matière est fermé dans :",
             "options": [
-              "Les deux également selon le résumé",
+              "Les deux également",
               "La forêt naturelle",
               "Le champ de maïs",
               "Aucun des deux"
@@ -113,7 +113,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
               "Rares, car éliminés"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le document 1 indique des consommateurs rares, éliminés, dans le champ."
+            "explanation": "Dans le champ, les consommateurs sont rares car l’agriculteur les élimine."
           }
         },
         {
@@ -122,7 +122,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           "stepTitle": "Le transfert d’énergie existe dans les deux",
           "stepTheme": "Le transfert d’énergie existe dans les deux",
           "stepBadge": "Le transfert d’énergie existe dans les deux",
-          "paragraphText": "Piège des associations corrigées : le transfert d’énergie n’est pas propre à la forêt.\nIl est associé aussi bien à l’écosystème naturel qu’à l’agrosystème dans l’exercice d’application.",
+          "paragraphText": "Piège : le transfert d’énergie n’est pas propre à la forêt.\nIl existe aussi bien dans l’écosystème naturel que dans l’agrosystème.",
           "exercise": {
             "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p01_q5",
             "type": "mcq",
@@ -134,7 +134,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
               "De la forêt seulement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé de l’exercice 1 associe le transfert d’énergie aux deux types d’écosystèmes."
+            "explanation": "Dans tout écosystème, naturel ou cultivé, l’énergie passe d’un niveau trophique à l’autre."
           }
         },
         {
@@ -143,7 +143,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           "stepTitle": "La palmeraie comparée à la forêt",
           "stepTheme": "La palmeraie comparée à la forêt",
           "stepBadge": "La palmeraie comparée à la forêt",
-          "paragraphText": "Exemple corrigé : la palmeraie présente beaucoup de palmiers, un petit nombre d’espèces végétales et des animaux rares.\nLa forêt présente arbres, arbustes, arbrisseaux, herbes, champignons et des animaux.",
+          "paragraphText": "Exemple : la palmeraie présente beaucoup de palmiers, un petit nombre d’espèces végétales et des animaux rares.\nLa forêt présente arbres, arbustes, arbrisseaux, herbes, champignons et des animaux.",
           "exercise": {
             "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p01_q6",
             "type": "mcq",
@@ -155,7 +155,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
               "Un cycle fermé sans exploitation"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est le tableau corrigé de l’activité d’application."
+            "explanation": "La palmeraie, cultivée, compte beaucoup de palmiers mais peu d’espèces végétales."
           }
         }
       ],
@@ -171,7 +171,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
             "Un cycle de la matière ouvert"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le document 1 et son analyse donnent ces caractéristiques à la forêt."
+          "explanation": "La forêt naturelle présente biodiversité, plusieurs strates et tous les niveaux trophiques."
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p01_q2",
@@ -191,7 +191,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           "type": "mcq",
           "prompt": "Le cycle de la matière est fermé dans :",
           "options": [
-            "Les deux également selon le résumé",
+            "Les deux également",
             "La forêt naturelle",
             "Le champ de maïs",
             "Aucun des deux"
@@ -210,7 +210,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
             "Rares, car éliminés"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le document 1 indique des consommateurs rares, éliminés, dans le champ."
+          "explanation": "Dans le champ, les consommateurs sont rares car l’agriculteur les élimine."
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p01_q5",
@@ -223,7 +223,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
             "De la forêt seulement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé de l’exercice 1 associe le transfert d’énergie aux deux types d’écosystèmes."
+          "explanation": "Dans tout écosystème, naturel ou cultivé, l’énergie passe d’un niveau trophique à l’autre."
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p01_q6",
@@ -236,7 +236,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
             "Un cycle fermé sans exploitation"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est le tableau corrigé de l’activité d’application."
+          "explanation": "La palmeraie, cultivée, compte beaucoup de palmiers mais peu d’espèces végétales."
         }
       ]
     },
@@ -286,7 +286,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           "stepTitle": "Le total supérieur de l’écosystème naturel",
           "stepTheme": "Le total supérieur de l’écosystème naturel",
           "stepBadge": "Le total supérieur de l’écosystème naturel",
-          "paragraphText": "Le tableau corrigé donne un total de biomasse supérieur pour l’écosystème naturel par rapport à l’agrosystème.\nSon énergie de biomasse est également supérieure.",
+          "paragraphText": "Le total de biomasse est supérieur pour l’écosystème naturel par rapport à l’agrosystème.\nSon énergie de biomasse est également supérieure.",
           "exercise": {
             "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p02_q2",
             "type": "mcq",
@@ -382,7 +382,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
               "Les plus courtes"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est la conclusion du corrigé de la situation d’évaluation 1 de consolidation."
+            "explanation": "D’un niveau à l’autre, l’énergie se perd : moins il y a de maillons, plus la chaîne est rentable."
           }
         }
       ],
@@ -463,7 +463,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
             "Les plus courtes"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est la conclusion du corrigé de la situation d’évaluation 1 de consolidation."
+          "explanation": "D’un niveau à l’autre, l’énergie se perd : moins il y a de maillons, plus la chaîne est rentable."
         }
       ]
     },
@@ -472,7 +472,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
       "order": 3,
       "title": "Productivités primaires brute et nette",
       "summary": "La productivité primaire brute de l’écosystème naturel est supérieure à celle de l’agrosystème, mais sa productivité primaire nette est inférieure, car une plus grande part est utilisée pour la respiration des végétaux.",
-      "conceptExplanation": "La production primaire est la quantité de matière organique produite par les végétaux ; lorsque cette production est ramenée à l’unité de temps et à l’unité de surface, on parle de productivité. Ainsi, la productivité est la vitesse de production de la biomasse végétale.\nLa productivité primaire brute est la quantité de matière produite par les végétaux chlorophylliens à l’issue de la photosynthèse. La production primaire nette est la quantité de matière mise à la disposition des consommateurs de premier ordre, les herbivores, après la part utilisée par les végétaux pour leur respiration.\nSur une même superficie, la productivité primaire brute de l’écosystème naturel est supérieure à celle de l’agrosystème, tandis que la productivité primaire nette de l’écosystème naturel est inférieure à celle de l’agrosystème, d’après le tableau des productivités du résumé.",
+      "conceptExplanation": "La production primaire est la quantité de matière organique produite par les végétaux ; lorsque cette production est ramenée à l’unité de temps et à l’unité de surface, on parle de productivité. Ainsi, la productivité est la vitesse de production de la biomasse végétale.\nLa productivité primaire brute est la quantité de matière produite par les végétaux chlorophylliens à l’issue de la photosynthèse. La production primaire nette est la quantité de matière mise à la disposition des consommateurs de premier ordre, les herbivores, après la part utilisée par les végétaux pour leur respiration.\nSur une même superficie, la productivité primaire brute de l’écosystème naturel est supérieure à celle de l’agrosystème, tandis que la productivité primaire nette de l’écosystème naturel est inférieure à celle de l’agrosystème.",
       "keyRule": "Brute égale production totale des végétaux ; nette égale ce qui reste pour les herbivores.",
       "formulas": [],
       "workedExample": {
@@ -546,7 +546,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
               "Consommateurs de premier ordre, les herbivores"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé la définit ainsi."
+            "explanation": "La production primaire nette est ce qui reste, après la respiration des végétaux, pour les herbivores."
           }
         },
         {
@@ -651,7 +651,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
             "Consommateurs de premier ordre, les herbivores"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé la définit ainsi."
+          "explanation": "La production primaire nette est ce qui reste, après la respiration des végétaux, pour les herbivores."
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p03_q4",
@@ -699,18 +699,18 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
       "order": 4,
       "title": "Les rendements énergétiques et les apports extérieurs de l’agrosystème",
       "summary": "Le rendement théorique du champ de maïs est supérieur à celui de la forêt, mais son rendement réel est inférieur, à cause des apports d’engrais, d’eau et de pesticides ; l’agrosystème reste un écosystème productif grâce à ces apports extérieurs.",
-      "conceptExplanation": "Le rendement théorique est le rapport, en pourcentage, entre l’énergie produite et l’énergie solaire reçue ; le rendement réel est le rapport, en pourcentage, entre l’énergie produite et l’énergie ingérée, selon les formules données dans le résumé.\nD’après le tableau des rendements, le rendement théorique du champ de maïs est supérieur à celui de la forêt, par contre son rendement réel est inférieur à celui de la forêt. Le rendement réel du champ de maïs est inférieur à cause des apports d’engrais, de l’eau et de l’utilisation de pesticides au niveau du champ de maïs.\nDans le tableau des apports extérieurs, l’agrosystème reçoit machinisme, carburant, semences, engrais, irrigation, insecticides, herbicides et séchage, alors que l’écosystème naturel ne reçoit aucun apport extérieur ; la biomasse produite de l’agrosystème est plus importante, mais sa récolte est exportée, tandis que la récolte de l’écosystème naturel est nulle car sa production est utilisée en interne, à travers le cycle de la matière fermé. L’intérêt de l’agrosystème est donc d’être un écosystème productif.",
+      "conceptExplanation": "Le rendement théorique est le rapport, en pourcentage, entre l’énergie produite et l’énergie solaire reçue ; le rendement réel est le rapport, en pourcentage, entre l’énergie produite et l’énergie ingérée.\nLe rendement théorique du champ de maïs est supérieur à celui de la forêt, par contre son rendement réel est inférieur à celui de la forêt. Le rendement réel du champ de maïs est inférieur à cause des apports d’engrais, de l’eau et de l’utilisation de pesticides au niveau du champ de maïs.\nL’agrosystème reçoit des apports extérieurs : machinisme, carburant, semences, engrais, irrigation, insecticides, herbicides et séchage, alors que l’écosystème naturel ne reçoit aucun apport extérieur ; la biomasse produite de l’agrosystème est plus importante, mais sa récolte est exportée, tandis que la récolte de l’écosystème naturel est nulle car sa production est utilisée en interne, à travers le cycle de la matière fermé. L’intérêt de l’agrosystème est donc d’être un écosystème productif.",
       "keyRule": "Rendement théorique rapporté au soleil ; rendement réel rapporté à l’énergie ingérée.",
       "formulas": [
         {
           "name": "Rendement théorique",
           "formula": "R_{th} = \\frac{E_{produite}}{E_{solaire}} \\times 100",
-          "note": "Formule donnée dans le résumé : énergie produite sur énergie solaire, en pourcentage."
+          "note": "Énergie produite sur énergie solaire reçue, en pourcentage."
         },
         {
           "name": "Rendement réel",
           "formula": "R_{r} = \\frac{E_{produite}}{E_{ingeree}} \\times 100",
-          "note": "Formule donnée dans le résumé : énergie produite sur énergie ingérée, en pourcentage."
+          "note": "Énergie produite sur énergie ingérée, en pourcentage."
         }
       ],
       "workedExample": {
@@ -742,7 +742,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
               "L’énergie des herbivores"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La formule du résumé place l’énergie solaire au dénominateur du rendement théorique."
+            "explanation": "Le rendement théorique a l’énergie solaire reçue au dénominateur."
           }
         },
         {
@@ -763,7 +763,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
               "L’énergie ingérée"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "La formule du résumé place l’énergie ingérée au dénominateur du rendement réel."
+            "explanation": "Le rendement réel a l’énergie ingérée au dénominateur."
           }
         },
         {
@@ -826,7 +826,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
               "Sa production est utilisée en interne, cycle de la matière fermé"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est l’explication du corrigé de la situation d’évaluation."
+            "explanation": "Rien n’est exporté : la production de l’écosystème naturel est utilisée sur place, le cycle de la matière est fermé."
           }
         },
         {
@@ -835,11 +835,11 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           "stepTitle": "L’intérêt de l’agrosystème",
           "stepTheme": "L’intérêt de l’agrosystème",
           "stepBadge": "L’intérêt de l’agrosystème",
-          "paragraphText": "Exemple de déduction : malgré ses apports coûteux, l’agrosystème produit une biomasse importante et exportable en récolte.\nLe corrigé conclut que c’est un écosystème productif.",
+          "paragraphText": "Exemple de déduction : malgré ses apports coûteux, l’agrosystème produit une biomasse importante et exportable en récolte.\nC’est donc un écosystème productif.",
           "exercise": {
             "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p04_q6",
             "type": "mcq",
-            "prompt": "L’intérêt de l’agrosystème déduit du document est que c’est un écosystème :",
+            "prompt": "Un agrosystème reçoit engrais, semences et irrigation, et produit une biomasse importante exportée en récolte. Son intérêt est d’être un écosystème :",
             "options": [
               "Sans aucun apport",
               "Productif",
@@ -847,7 +847,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
               "Naturel sans intervention"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La déduction du corrigé de la situation d’évaluation le qualifie de productif."
+            "explanation": "Grâce aux apports extérieurs, l’agrosystème fournit une récolte importante : il est productif."
           }
         }
       ],
@@ -863,7 +863,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
             "L’énergie des herbivores"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La formule du résumé place l’énergie solaire au dénominateur du rendement théorique."
+          "explanation": "Le rendement théorique a l’énergie solaire reçue au dénominateur."
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p04_q2",
@@ -876,7 +876,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
             "L’énergie ingérée"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "La formule du résumé place l’énergie ingérée au dénominateur du rendement réel."
+          "explanation": "Le rendement réel a l’énergie ingérée au dénominateur."
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p04_q3",
@@ -915,12 +915,12 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
             "Sa production est utilisée en interne, cycle de la matière fermé"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est l’explication du corrigé de la situation d’évaluation."
+          "explanation": "Rien n’est exporté : la production de l’écosystème naturel est utilisée sur place, le cycle de la matière est fermé."
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p04_q6",
           "type": "mcq",
-          "prompt": "L’intérêt de l’agrosystème déduit du document est que c’est un écosystème :",
+          "prompt": "Un agrosystème reçoit engrais, semences et irrigation, et produit une biomasse importante exportée en récolte. Son intérêt est d’être un écosystème :",
           "options": [
             "Sans aucun apport",
             "Productif",
@@ -928,7 +928,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
             "Naturel sans intervention"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La déduction du corrigé de la situation d’évaluation le qualifie de productif."
+          "explanation": "Grâce aux apports extérieurs, l’agrosystème fournit une récolte importante : il est productif."
         }
       ]
     }
