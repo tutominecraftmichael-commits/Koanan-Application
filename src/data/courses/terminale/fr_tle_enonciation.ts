@@ -22,7 +22,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
       "order": 1,
       "title": "Définir l'énonciation et repérer les indices de personne",
       "summary": "Définir l'énonciation et reconnaître les pronoms et le « on » comme marques de la présence du locuteur.",
-      "conceptExplanation": "L'énonciation, c'est l'acte par lequel un locuteur adresse un énoncé à un destinataire dans des circonstances précises. L'étude de l'énonciation consiste à identifier, dans un texte, l'implication de l'émetteur, autrement dit les indices qui manifestent sa présence dans le texte. Ces indices sont, en général, des marques grammaticales et lexicales.\nPremier groupe d'indices grammaticaux : les indices de personne. Leurs marques sont les pronoms personnels je et tu, leur pluriel et toutes les formes associées (adjectifs possessifs, pronoms possessifs), ainsi que le pronom indéfini « on » impliquant le locuteur.\nLeur valeur d'emploi : ces indices sont les marques de la présence du locuteur et donc de la subjectivité du texte. L'auteur du texte assume clairement ses propos, qu'il oppose à ceux tenus par d'autres personnes. Dans le texte support de Jean Giono, Les Vraies richesses (1937), cette opposition est visible : « On a dû te dire qu'il fallait réussir dans la vie ; moi je te dis qu'il faut vivre » et « Avec ce que tu sais, tu gagneras des joies ».",
+      "conceptExplanation": "L'énonciation, c'est l'acte par lequel un locuteur adresse un énoncé à un destinataire dans des circonstances précises. L'étude de l'énonciation consiste à identifier, dans un texte, l'implication de l'émetteur, autrement dit les indices qui manifestent sa présence dans le texte. Ces indices sont, en général, des marques grammaticales et lexicales.\nPremier groupe d'indices grammaticaux : les indices de personne. Leurs marques sont les pronoms personnels je et tu, leur pluriel et toutes les formes associées (adjectifs possessifs, pronoms possessifs), ainsi que le pronom indéfini « on » impliquant le locuteur.\nLeur valeur d'emploi : ces indices sont les marques de la présence du locuteur et donc de la subjectivité du texte. L'auteur du texte assume clairement ses propos, qu'il oppose à ceux tenus par d'autres personnes. Dans Les Vraies richesses de Jean Giono (1937), cette opposition est visible : « On a dû te dire qu'il fallait réussir dans la vie ; moi je te dis qu'il faut vivre » et « Avec ce que tu sais, tu gagneras des joies ».",
       "keyRule": "Énonciation = un locuteur adresse un énoncé à un destinataire ; je, tu, on et les possessifs sont les marques de sa présence et de la subjectivité du texte.",
       "formulas": [],
       "workedExample": {
@@ -106,7 +106,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "stepTitle": "« Moi je te dis » chez Giono",
           "stepTheme": "« Moi je te dis » chez Giono",
           "stepBadge": "« Moi je te dis » chez Giono",
-          "paragraphText": "Dans le texte support, Giono écrit : « On a dû te dire qu'il fallait réussir dans la vie ; moi je te dis qu'il faut vivre ».\nIl oppose ses propres propos, assumés à la première personne, à ceux que d'autres ont tenus au destinataire.",
+          "paragraphText": "Dans Les Vraies richesses, Giono écrit : « On a dû te dire qu'il fallait réussir dans la vie ; moi je te dis qu'il faut vivre ».\nIl oppose ses propres propos, assumés à la première personne, à ceux que d'autres ont tenus au destinataire.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p01_q4",
             "type": "mcq",
@@ -148,11 +148,11 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "stepTitle": "Commencer l'étude d'un texte",
           "stepTheme": "Commencer l'étude d'un texte",
           "stepBadge": "Commencer l'étude d'un texte",
-          "paragraphText": "Méthode de la séance 1 : identifier d'abord les indices grammaticaux de l'énonciation, puis dégager leur valeur d'emploi.\nOn commence par les indices de personne : pronoms personnels, formes possessives et « on » impliquant le locuteur.",
+          "paragraphText": "Méthode : identifier d'abord les indices grammaticaux de l'énonciation, puis dégager leur valeur d'emploi.\nOn commence par les indices de personne : pronoms personnels, formes possessives et « on » impliquant le locuteur.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p01_q6",
             "type": "mcq",
-            "prompt": "La première famille d'indices grammaticaux étudiée dans la séance 1 est :",
+            "prompt": "Parmi les indices grammaticaux de l'énonciation, on étudie en premier :",
             "options": [
               "Les indices de personne",
               "Les modalisateurs",
@@ -160,7 +160,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
               "Le vocabulaire affectif"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La séance 1 ouvre l'étude des indices par les indices de personne, avant les types de phrases et les indicateurs spatio-temporels."
+            "explanation": "On commence par les indices de personne, avant les types de phrases et les indicateurs spatio-temporels."
           }
         }
       ],
@@ -233,7 +233,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p01_q6",
           "type": "mcq",
-          "prompt": "La première famille d'indices grammaticaux étudiée dans la séance 1 est :",
+          "prompt": "Parmi les indices grammaticaux de l'énonciation, on étudie en premier :",
           "options": [
             "Les indices de personne",
             "Les modalisateurs",
@@ -241,7 +241,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
             "Le vocabulaire affectif"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La séance 1 ouvre l'étude des indices par les indices de personne, avant les types de phrases et les indicateurs spatio-temporels."
+          "explanation": "On commence par les indices de personne, avant les types de phrases et les indicateurs spatio-temporels."
         }
       ]
     },
@@ -250,7 +250,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
       "order": 2,
       "title": "Types de phrases et indicateurs spatio-temporels",
       "summary": "Reconnaître la valeur des phrases impératives, interrogatives et exclamatives, et celle des temps et adverbes du discours.",
-      "conceptExplanation": "Deuxième groupe d'indices grammaticaux : les types de phrases. La phrase impérative, la phrase interrogative et la phrase exclamative sont des marques grammaticales de la présence, dans le texte, du locuteur.\nLeur valeur d'emploi : les phrases impérative et interrogative expriment une adresse du locuteur à son interlocuteur. Avec l'impératif : un ordre, une défense, une supplication ; exemple de la leçon, « ne crois pas », exhortation du locuteur à son destinataire pour réviser sa conception des choses. Avec l'interrogation : une question attendant une réponse. La phrase exclamative traduit les sentiments du locuteur.\nTroisième groupe : les indicateurs spatio-temporels. Le système temporel est centré sur le présent de l'indicatif ; les temps utilisés sont ceux du discours : passé composé, imparfait, plus-que-parfait, futur, futur antérieur. Le moment et le lieu de l'énonciation sont exprimés par les adverbes « maintenant » et « ici » ou des équivalents ; la leçon note que le texte support n'en fournit pas d'exemple. Valeur d'emploi : le présent de l'indicatif, temps de base du discours, situe l'énoncé au moment de son énonciation (d'où le je, ici et maintenant) ; il actualise l'énoncé du locuteur. Les autres temps du discours situent l'énoncé par rapport au présent du locuteur. Exemple de la leçon : les conseils de Giono sur la réussite dans la vie relèvent du moment de l'énonciation, à l'opposé de la thèse contraire qui lui est antérieure.",
+      "conceptExplanation": "Deuxième groupe d'indices grammaticaux : les types de phrases. La phrase impérative, la phrase interrogative et la phrase exclamative sont des marques grammaticales de la présence, dans le texte, du locuteur.\nLeur valeur d'emploi : les phrases impérative et interrogative expriment une adresse du locuteur à son interlocuteur. Avec l'impératif : un ordre, une défense, une supplication ; exemple chez Giono, « ne crois pas », exhortation du locuteur à son destinataire pour réviser sa conception des choses. Avec l'interrogation : une question attendant une réponse. La phrase exclamative traduit les sentiments du locuteur.\nTroisième groupe : les indicateurs spatio-temporels. Le système temporel est centré sur le présent de l'indicatif ; les temps utilisés sont ceux du discours : passé composé, imparfait, plus-que-parfait, futur, futur antérieur. Le moment et le lieu de l'énonciation sont exprimés par les adverbes « maintenant » et « ici » ou des équivalents ; le texte de Giono n'en fournit pas d'exemple. Valeur d'emploi : le présent de l'indicatif, temps de base du discours, situe l'énoncé au moment de son énonciation (d'où le je, ici et maintenant) ; il actualise l'énoncé du locuteur. Les autres temps du discours situent l'énoncé par rapport au présent du locuteur. Exemple : les conseils de Giono sur la réussite dans la vie relèvent du moment de l'énonciation, à l'opposé de la thèse contraire qui lui est antérieure.",
       "keyRule": "Impératif et interrogation adressent le locuteur à son interlocuteur, l'exclamation traduit ses sentiments ; le présent du discours actualise l'énoncé (je, ici, maintenant).",
       "formulas": [],
       "workedExample": {
@@ -354,11 +354,11 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "stepTitle": "« Ici » et « maintenant »",
           "stepTheme": "« Ici » et « maintenant »",
           "stepBadge": "« Ici » et « maintenant »",
-          "paragraphText": "Le moment et le lieu de l'énonciation sont exprimés par les adverbes « maintenant » et « ici » ou des équivalents.\nLa leçon note toutefois que le texte support de Giono n'en fournit pas d'exemple.",
+          "paragraphText": "Le moment et le lieu de l'énonciation sont exprimés par les adverbes « maintenant » et « ici » ou des équivalents.\nUn texte n'en contient pas toujours : celui de Giono, par exemple, n'en fournit pas.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p02_q5",
             "type": "mcq",
-            "prompt": "Selon la leçon, le moment et le lieu de l'énonciation sont exprimés par :",
+            "prompt": "Le moment et le lieu de l'énonciation sont exprimés par :",
             "options": [
               "Les adverbes « maintenant » et « ici » ou des équivalents",
               "Les pronoms de troisième personne",
@@ -447,7 +447,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p02_q5",
           "type": "mcq",
-          "prompt": "Selon la leçon, le moment et le lieu de l'énonciation sont exprimés par :",
+          "prompt": "Le moment et le lieu de l'énonciation sont exprimés par :",
           "options": [
             "Les adverbes « maintenant » et « ici » ou des équivalents",
             "Les pronoms de troisième personne",
@@ -477,7 +477,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
       "order": 3,
       "title": "Le vocabulaire évaluatif",
       "summary": "Repérer les noms, adjectifs, verbes et expressions qui portent un jugement de valeur, mélioratif ou dépréciatif.",
-      "conceptExplanation": "La séance 2 étudie les indices lexicaux de l'énonciation, à partir d'un texte de Jean Cazeneuve sur la guerre. Premier indice lexical : le vocabulaire évaluatif. C'est le lexique qui permet au locuteur de porter un jugement de valeur, en termes de bon ou mauvais, sur le thème ou l'objet dont il parle.\nL'appréciation est inscrite dans : un nom ou un groupe nominal, par exemple « le meilleur aiguillon » ; un adjectif, par exemple « bellicistes » ; un verbe, par exemple « glorifier » ; une expression particulière ou une proposition, par exemple « elle tend à la destruction ».\nValeur d'emploi : le lexique évaluatif peut être mélioratif (jugement positif porté sur ce dont on parle : « la glorifier », « le meilleur aiguillon ») ou dépréciatif (jugement négatif : « les théories bellicistes », « elle tend à la destruction »). Le vocabulaire évaluatif permet, dans un texte, de dégager les positions sur un thème donné : dans le texte support, deux points de vue se dégagent sur la guerre, les théoriciens sont favorables à la guerre et l'auteur la désapprouve.",
+      "conceptExplanation": "On étudie ensuite les indices lexicaux de l'énonciation, par exemple dans un texte de Jean Cazeneuve sur la guerre. Premier indice lexical : le vocabulaire évaluatif. C'est le lexique qui permet au locuteur de porter un jugement de valeur, en termes de bon ou mauvais, sur le thème ou l'objet dont il parle.\nL'appréciation est inscrite dans : un nom ou un groupe nominal, par exemple « le meilleur aiguillon » ; un adjectif, par exemple « bellicistes » ; un verbe, par exemple « glorifier » ; une expression particulière ou une proposition, par exemple « elle tend à la destruction ».\nValeur d'emploi : le lexique évaluatif peut être mélioratif (jugement positif porté sur ce dont on parle : « la glorifier », « le meilleur aiguillon ») ou dépréciatif (jugement négatif : « les théories bellicistes », « elle tend à la destruction »). Le vocabulaire évaluatif permet, dans un texte, de dégager les positions sur un thème donné : dans le texte de Cazeneuve, deux points de vue se dégagent sur la guerre, les théoriciens sont favorables à la guerre et l'auteur la désapprouve.",
       "keyRule": "Vocabulaire évaluatif = jugement de valeur (bon ou mauvais) porté par un nom, un adjectif, un verbe ou une expression ; il est mélioratif ou dépréciatif.",
       "formulas": [],
       "workedExample": {
@@ -497,7 +497,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "stepTitle": "Le vocabulaire évaluatif",
           "stepTheme": "Le vocabulaire évaluatif",
           "stepBadge": "Le vocabulaire évaluatif",
-          "paragraphText": "• Vocabulaire évaluatif : lexique qui permet au locuteur de porter un jugement de valeur, en termes de bon ou mauvais, sur le thème ou l'objet dont il parle.\nC'est le premier indice lexical étudié dans la séance 2.",
+          "paragraphText": "• Vocabulaire évaluatif : lexique qui permet au locuteur de porter un jugement de valeur, en termes de bon ou mauvais, sur le thème ou l'objet dont il parle.\nC'est le premier indice lexical de l'énonciation.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p03_q1",
             "type": "mcq",
@@ -602,7 +602,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "stepTitle": "Évaluatif ne veut pas dire sentiment",
           "stepTheme": "Évaluatif ne veut pas dire sentiment",
           "stepBadge": "Évaluatif ne veut pas dire sentiment",
-          "paragraphText": "Piège : confondre le vocabulaire évaluatif avec le vocabulaire affectif.\nL'évaluatif porte un jugement de valeur, en termes de bon ou mauvais ; l'affectif exprime les sentiments du locuteur. Les deux sont des indices lexicaux distincts dans la séance 2.",
+          "paragraphText": "Piège : confondre le vocabulaire évaluatif avec le vocabulaire affectif.\nL'évaluatif porte un jugement de valeur, en termes de bon ou mauvais ; l'affectif exprime les sentiments du locuteur. Ce sont deux indices lexicaux distincts.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p03_q6",
             "type": "mcq",
@@ -704,12 +704,12 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
       "order": 4,
       "title": "Le vocabulaire affectif",
       "summary": "Repérer les mots et expressions qui expriment les sentiments du locuteur et révèlent son point de vue.",
-      "conceptExplanation": "Deuxième indice lexical de la séance 2 : le vocabulaire affectif. C'est l'ensemble des mots et expressions qui expriment les sentiments du locuteur par rapport à ce dont il parle.\nLe lexique affectif peut être : un nom ou un groupe nominal, un adjectif, un verbe, une expression particulière ou une proposition. Exemples de la leçon : « Joseph de Maistre va jusqu'à la glorifier » et « les sociologues ont parfois hasardé une comparaison ».\nValeur d'emploi : le vocabulaire affectif permet, dans un texte, d'identifier le sentiment du locuteur par rapport à des positions sur le thème dont il parle. Il révèle ainsi le point de vue de l'auteur. Exemple de la leçon : l'indignation de Jean Cazeneuve face aux théories favorables à la guerre révèle sa désapprobation de la force des armes et sa valorisation des théories pacifistes.",
+      "conceptExplanation": "Deuxième indice lexical : le vocabulaire affectif. C'est l'ensemble des mots et expressions qui expriment les sentiments du locuteur par rapport à ce dont il parle.\nLe lexique affectif peut être : un nom ou un groupe nominal, un adjectif, un verbe, une expression particulière ou une proposition. Exemples chez Jean Cazeneuve : « Joseph de Maistre va jusqu'à la glorifier » et « les sociologues ont parfois hasardé une comparaison ».\nValeur d'emploi : le vocabulaire affectif permet, dans un texte, d'identifier le sentiment du locuteur par rapport à des positions sur le thème dont il parle. Il révèle ainsi le point de vue de l'auteur. Exemple : l'indignation de Jean Cazeneuve face aux théories favorables à la guerre révèle sa désapprobation de la force des armes et sa valorisation des théories pacifistes.",
       "keyRule": "Vocabulaire affectif = sentiments du locuteur ; il permet d'identifier son point de vue sur le thème traité.",
       "formulas": [],
       "workedExample": {
         "title": "L'indignation de Jean Cazeneuve",
-        "statement": "Comment le vocabulaire affectif révèle-t-il le point de vue de Jean Cazeneuve dans le texte support de la séance 2 ?",
+        "statement": "Dans un texte sur la guerre, Jean Cazeneuve écrit : « Joseph de Maistre va jusqu'à la glorifier ». Comment le vocabulaire affectif révèle-t-il son point de vue face aux théories favorables à la guerre ?",
         "methodSteps": [
           "On repère le sentiment exprimé par l'auteur face aux théories favorables à la guerre : l'indignation.",
           "On le met en relation avec les positions du texte : d'un côté les théoriciens favorables à la guerre, de l'autre l'auteur.",
@@ -724,7 +724,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "stepTitle": "Le vocabulaire affectif",
           "stepTheme": "Le vocabulaire affectif",
           "stepBadge": "Le vocabulaire affectif",
-          "paragraphText": "• Vocabulaire affectif : ensemble des mots et expressions qui expriment les sentiments du locuteur par rapport à ce dont il parle.\nC'est le deuxième indice lexical de la séance 2, après le vocabulaire évaluatif.",
+          "paragraphText": "• Vocabulaire affectif : ensemble des mots et expressions qui expriment les sentiments du locuteur par rapport à ce dont il parle.\nC'est le deuxième indice lexical, après le vocabulaire évaluatif.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p04_q1",
             "type": "mcq",
@@ -820,7 +820,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
               "Les types de phrases"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'un des deux exemples de lexique affectif donnés dans la séance 2."
+            "explanation": "« Hasarder » traduit un sentiment de l'auteur sur l'audace des sociologues : c'est du lexique affectif."
           }
         },
         {
@@ -909,7 +909,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
             "Les types de phrases"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'un des deux exemples de lexique affectif donnés dans la séance 2."
+          "explanation": "« Hasarder » traduit un sentiment de l'auteur sur l'audace des sociologues : c'est du lexique affectif."
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p04_q6",
@@ -931,7 +931,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
       "order": 5,
       "title": "Les modalisateurs",
       "summary": "Repérer auxiliaires modaux, verbes d'opinion, adverbes, adjectifs, périphrases et marques qui expriment certitude ou doute.",
-      "conceptExplanation": "Troisième indice lexical de la séance 2 : les modalisateurs. Ce sont des mots, des expressions particulières, des marques grammaticales ou des ponctuations qui expriment les certitudes ou les doutes du locuteur sur son énoncé.\nIls peuvent être : des auxiliaires modaux, pouvoir et devoir (exemple : « peut avoir », « peut faire ») ; des verbes d'opinion, affirmer, soutenir, douter, prôner, suggérer, prétendre, croire (exemples : « prétend », « croient pouvoir ») ; des adverbes, évidemment, sans doute, peut-être, assurément (la leçon note qu'il n'y a pas d'exemple dans le texte) ; des adjectifs, possible, probable, certain (exemple : « certains ») ; des périphrases, il est certain que, il est possible que, il est vrai que (exemple : « il est vrai que ») ; des prétéritions, est-il utile de rappeler que, je ne m'étendrai pas sur, est-il utile d'alléguer (exemple : « est-il utile d'alléguer que »).\nD'autres modalisateurs relèvent de la ponctuation et des marques grammaticales : un mot entre guillemets (exemple : « les vertus »), les interrogations rhétoriques (exemple : la question sur les grandes civilisations disparues comme elles s'étaient répandues), et le conditionnel (la leçon note qu'il n'est pas dans le texte).\nValeur d'emploi : les modalisateurs portent sur la valeur de vérité de l'énoncé. Selon qu'ils expriment le doute ou la certitude, ils dévoilent l'attitude ou l'intention du locuteur par rapport à ce sur quoi porte son énoncé. Exemple de la leçon : l'intention de l'auteur du texte est de mettre en doute, réfuter les arguments des théoriciens favorables à la guerre en leur opposant des arguments contraires.",
+      "conceptExplanation": "Troisième indice lexical : les modalisateurs. Ce sont des mots, des expressions particulières, des marques grammaticales ou des ponctuations qui expriment les certitudes ou les doutes du locuteur sur son énoncé.\nIls peuvent être : des auxiliaires modaux, pouvoir et devoir (exemple : « peut avoir », « peut faire ») ; des verbes d'opinion, affirmer, soutenir, douter, prôner, suggérer, prétendre, croire (exemples : « prétend », « croient pouvoir ») ; des adverbes, évidemment, sans doute, peut-être, assurément (le texte de Cazeneuve n'en contient pas) ; des adjectifs, possible, probable, certain (exemple : « certains ») ; des périphrases, il est certain que, il est possible que, il est vrai que (exemple : « il est vrai que ») ; des prétéritions, est-il utile de rappeler que, je ne m'étendrai pas sur, est-il utile d'alléguer (exemple : « est-il utile d'alléguer que »).\nD'autres modalisateurs relèvent de la ponctuation et des marques grammaticales : un mot entre guillemets (exemple : « les vertus »), les interrogations rhétoriques (exemple : la question sur les grandes civilisations disparues comme elles s'étaient répandues), et le conditionnel (absent du texte de Cazeneuve).\nValeur d'emploi : les modalisateurs portent sur la valeur de vérité de l'énoncé. Selon qu'ils expriment le doute ou la certitude, ils dévoilent l'attitude ou l'intention du locuteur par rapport à ce sur quoi porte son énoncé. Exemple : l'intention de Cazeneuve est de mettre en doute, réfuter les arguments des théoriciens favorables à la guerre en leur opposant des arguments contraires.",
       "keyRule": "Modalisateurs = certitudes ou doutes du locuteur sur son énoncé ; ils portent sur la valeur de vérité et dévoilent son attitude.",
       "formulas": [],
       "workedExample": {
@@ -952,7 +952,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "stepTitle": "Les modalisateurs",
           "stepTheme": "Les modalisateurs",
           "stepBadge": "Les modalisateurs",
-          "paragraphText": "• Modalisateurs : mots, expressions particulières, marques grammaticales ou ponctuations qui expriment les certitudes ou les doutes du locuteur sur son énoncé.\nIls constituent le troisième indice lexical de la séance 2.",
+          "paragraphText": "• Modalisateurs : mots, expressions particulières, marques grammaticales ou ponctuations qui expriment les certitudes ou les doutes du locuteur sur son énoncé.\nIls constituent le troisième indice lexical de l'énonciation.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p05_q1",
             "type": "mcq",
@@ -1036,7 +1036,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "stepTitle": "Guillemets et interrogations rhétoriques",
           "stepTheme": "Guillemets et interrogations rhétoriques",
           "stepBadge": "Guillemets et interrogations rhétoriques",
-          "paragraphText": "Certains modalisateurs relèvent de la ponctuation et des marques grammaticales : un mot entre guillemets, comme « les vertus », et les interrogations rhétoriques.\nLe conditionnel est aussi un modalisateur possible, mais la leçon note qu'il n'est pas dans le texte support.",
+          "paragraphText": "Certains modalisateurs relèvent de la ponctuation et des marques grammaticales : un mot entre guillemets, comme « les vertus », et les interrogations rhétoriques.\nLe conditionnel est aussi un modalisateur possible.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p05_q5",
             "type": "mcq",
@@ -1048,7 +1048,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
               "Un numéro de page"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon cite le mot entre guillemets, avec l'exemple « les vertus », parmi les modalisateurs de ponctuation."
+            "explanation": "Les guillemets mettent un mot à distance, comme « les vertus » : c'est un modalisateur de ponctuation."
           }
         },
         {
@@ -1057,11 +1057,11 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "stepTitle": "Ne pas inventer les exemples absents",
           "stepTheme": "Ne pas inventer les exemples absents",
           "stepBadge": "Ne pas inventer les exemples absents",
-          "paragraphText": "Piège : citer un adverbe modalisateur ou un conditionnel comme s'ils venaient du texte support.\nLa leçon le dit elle-même : pour les adverbes comme « évidemment » ou « peut-être », il n'y a pas d'exemple dans le texte ; le conditionnel non plus n'est pas dans le texte.",
+          "paragraphText": "Piège : croire qu'un texte contient forcément toutes les familles d'indices.\nDans le texte de Jean Cazeneuve sur la guerre, il n'y a ni adverbe modalisateur comme « évidemment » ou « peut-être », ni conditionnel : on ne doit pas en inventer.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p05_q6",
             "type": "mcq",
-            "prompt": "À propos des adverbes modalisateurs, la leçon précise :",
+            "prompt": "Dans le texte de Jean Cazeneuve sur la guerre, que constate-t-on à propos des adverbes modalisateurs comme « évidemment » ou « peut-être » ?",
             "options": [
               "Qu'ils sont très nombreux dans le texte",
               "Qu'il n'y a pas d'exemple dans le texte",
@@ -1069,7 +1069,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
               "Qu'ils remplacent les verbes d'opinion"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon indique honnêtement l'absence d'exemple pour les adverbes, comme pour le conditionnel : on ne doit pas en inventer."
+            "explanation": "Le texte n'en contient aucun, pas plus que de conditionnel : on relève seulement les indices réellement présents."
           }
         }
       ],
@@ -1137,12 +1137,12 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
             "Un numéro de page"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon cite le mot entre guillemets, avec l'exemple « les vertus », parmi les modalisateurs de ponctuation."
+          "explanation": "Les guillemets mettent un mot à distance, comme « les vertus » : c'est un modalisateur de ponctuation."
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p05_q6",
           "type": "mcq",
-          "prompt": "À propos des adverbes modalisateurs, la leçon précise :",
+          "prompt": "Dans le texte de Jean Cazeneuve sur la guerre, que constate-t-on à propos des adverbes modalisateurs comme « évidemment » ou « peut-être » ?",
           "options": [
             "Qu'ils sont très nombreux dans le texte",
             "Qu'il n'y a pas d'exemple dans le texte",
@@ -1150,7 +1150,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
             "Qu'ils remplacent les verbes d'opinion"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon indique honnêtement l'absence d'exemple pour les adverbes, comme pour le conditionnel : on ne doit pas en inventer."
+          "explanation": "Le texte n'en contient aucun, pas plus que de conditionnel : on relève seulement les indices réellement présents."
         }
       ]
     },
@@ -1158,8 +1158,8 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
       "id": "terminale_a1_francais_pl_l14_enonciation_p06",
       "order": 6,
       "title": "Analyser les marques de l'énonciation dans un texte",
-      "summary": "Appliquer la démarche complète aux deux activités d'évaluation : indices grammaticaux chez Seydou Badian, indices lexicaux chez Vialatte.",
-      "conceptExplanation": "Les activités d'évaluation de la leçon demandent d'identifier les indices de l'énonciation et de dégager leur valeur d'emploi. Pour la séance 1, le texte est un extrait de Sous l'orage de Seydou Badian (1963) : Sibiri s'adresse à Birama (« Je te savais insolent, Birama, je viens de découvrir que tu es fou ») et défend l'usage selon lequel « c'est nous qui décidons », en opposant son camp (« nous », « notre milieu », « votre origine, à vous qui reniez votre milieu ») à celui des jeunes. Les indices grammaticaux (personnes, types de phrases) y manifestent la présence et la subjectivité du locuteur.\nPour la séance 2, le texte est un extrait de Vialatte, Les champignons du détroit de Behring (1988), et la leçon en donne le traitement. Vocabulaire affectif : pas de cas. Vocabulaire évaluatif : le groupe nominal « le défaut de la télévision » et la phrase « L'audiovisuel a des limites » sont dépréciatifs, « Quel progrès sur l'écran ! » est mélioratif ; valeur d'emploi : l'auteur cherche à dissuader les partisans de l'enseignement audiovisuel et dénonce leur fébrilité. Modalisateurs : l'adverbe « peut-être » et le conditionnel (« on pourrait », « aurait », « empêcherait », « voudrait ») ; valeur d'emploi : l'auteur met en doute avec subtilité les possibilités attribuées à l'enseignement audiovisuel.",
+      "summary": "Appliquer la démarche complète : indices grammaticaux chez Seydou Badian, indices lexicaux chez Vialatte.",
+      "conceptExplanation": "Pour analyser l'énonciation, on identifie les indices et on dégage leur valeur d'emploi. Indices grammaticaux : dans un extrait de Sous l'orage de Seydou Badian (1963), Sibiri s'adresse à Birama (« Je te savais insolent, Birama, je viens de découvrir que tu es fou ») et défend l'usage selon lequel « c'est nous qui décidons », en opposant son camp (« nous », « notre milieu », « votre origine, à vous qui reniez votre milieu ») à celui des jeunes. Les indices grammaticaux (personnes, types de phrases) y manifestent la présence et la subjectivité du locuteur.\nIndices lexicaux : dans un extrait de Vialatte, Les champignons du détroit de Behring (1988). Vocabulaire affectif : pas de cas. Vocabulaire évaluatif : le groupe nominal « le défaut de la télévision » et la phrase « L'audiovisuel a des limites » sont dépréciatifs, « Quel progrès sur l'écran ! » est mélioratif ; valeur d'emploi : l'auteur cherche à dissuader les partisans de l'enseignement audiovisuel et dénonce leur fébrilité. Modalisateurs : l'adverbe « peut-être » et le conditionnel (« on pourrait », « aurait », « empêcherait », « voudrait ») ; valeur d'emploi : l'auteur met en doute avec subtilité les possibilités attribuées à l'enseignement audiovisuel.",
       "keyRule": "La démarche complète : relever chaque famille d'indices présente dans le texte, puis dégager sa valeur d'emploi, sans inventer les indices absents.",
       "formulas": [],
       "workedExample": {
@@ -1214,7 +1214,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
               "Nous et ils uniquement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "« Je te savais insolent » et « je viens de découvrir que tu es fou » : je et te sont les indices de personne de la séance 1."
+            "explanation": "« Je te savais insolent » et « je viens de découvrir que tu es fou » : je et te sont les indices de personne."
           }
         },
         {
@@ -1327,7 +1327,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
             "Nous et ils uniquement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "« Je te savais insolent » et « je viens de découvrir que tu es fou » : je et te sont les indices de personne de la séance 1."
+          "explanation": "« Je te savais insolent » et « je viens de découvrir que tu es fou » : je et te sont les indices de personne."
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p06_q3",

@@ -27,7 +27,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Les élèves qui ne pratiquent aucun sport (situation d'apprentissage)",
+        "title": "Les élèves qui ne pratiquent aucun sport",
         "statement": "Dans une classe de $25$ élèves, $15$ jouent au handball, $10$ jouent au basketball et $5$ pratiquent les deux sports. Détermine le nombre d'élèves qui ne pratiquent aucun sport.",
         "methodSteps": [
           "Le nombre d'élèves pratiquant au moins un sport est le cardinal de la réunion : $15 + 10 - 5 = 20$.",
@@ -123,14 +123,14 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Le calcul de l'exercice de fixation",
-          "stepTheme": "Le calcul de l'exercice de fixation",
-          "stepBadge": "Le calcul de l'exercice de fixation",
-          "paragraphText": "• Exercice de fixation : $\\mathrm{Card}(E) = 30$, $\\mathrm{Card}(F) = 25$ et $\\mathrm{Card}(E \\cap F) = 15$.\nLa propriété donne le cardinal de la réunion.",
+          "stepTitle": "Le cardinal d'une réunion",
+          "stepTheme": "Le cardinal d'une réunion",
+          "stepBadge": "Le cardinal d'une réunion",
+          "paragraphText": "• Exemple : $\\mathrm{Card}(E) = 30$, $\\mathrm{Card}(F) = 25$ et $\\mathrm{Card}(E \\cap F) = 15$.\nLa propriété donne le cardinal de la réunion.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l04_denombrement_p01_q5",
             "type": "mcq",
-            "prompt": "Pour ces valeurs, $\\mathrm{Card}(E \\cup F)$ vaut :",
+            "prompt": "Si $\\mathrm{Card}(E) = 30$, $\\mathrm{Card}(F) = 25$ et $\\mathrm{Card}(E \\cap F) = 15$, alors $\\mathrm{Card}(E \\cup F)$ vaut :",
             "options": [
               "$55$",
               "$40$",
@@ -219,7 +219,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l04_denombrement_p01_q5",
           "type": "mcq",
-          "prompt": "Pour ces valeurs, $\\mathrm{Card}(E \\cup F)$ vaut :",
+          "prompt": "Si $\\mathrm{Card}(E) = 30$, $\\mathrm{Card}(F) = 25$ et $\\mathrm{Card}(E \\cap F) = 15$, alors $\\mathrm{Card}(E \\cup F)$ vaut :",
           "options": [
             "$55$",
             "$40$",
@@ -258,7 +258,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Retrouver un ensemble de référence (exercice de fixation)",
+        "title": "Retrouver un ensemble de référence",
         "statement": "On donne deux parties $A$ et $B$ d'un ensemble $E$ telles que $B$ est le complémentaire de $A$, avec $A = \\{2 ; 3 ; 6\\}$ et $B = \\{t ; 4 ; v ; y\\}$. Écris l'ensemble $E$.",
         "methodSteps": [
           "La réunion de $A$ et de son complémentaire est l'ensemble $E$ tout entier.",
@@ -327,7 +327,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
               "$36$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'exercice de fixation de la leçon : $12 - 3 = 9$."
+            "explanation": "On soustrait : $12 - 3 = 9$."
           }
         },
         {
@@ -336,11 +336,11 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Reconstituer l'ensemble de référence",
           "stepTheme": "Reconstituer l'ensemble de référence",
           "stepBadge": "Reconstituer l'ensemble de référence",
-          "paragraphText": "• Exercice de fixation : si $B$ est le complémentaire de $A = \\{2 ; 3 ; 6\\}$ et $B = \\{t ; 4 ; v ; y\\}$, alors $E$ est leur réunion.\n$E$ comporte donc sept éléments.",
+          "paragraphText": "• Exemple : si $B$ est le complémentaire de $A = \\{2 ; 3 ; 6\\}$ et $B = \\{t ; 4 ; v ; y\\}$, alors $E$ est leur réunion.\n$E$ comporte donc sept éléments.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l04_denombrement_p02_q4",
             "type": "mcq",
-            "prompt": "Dans cet exercice, le cardinal de $E$ est :",
+            "prompt": "$B = \\{t ; 4 ; v ; y\\}$ est le complémentaire de $A = \\{2 ; 3 ; 6\\}$ dans $E$. Le cardinal de $E$ est :",
             "options": [
               "$3$",
               "$4$",
@@ -357,11 +357,11 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Compter ce qui manque par le complémentaire",
           "stepTheme": "Compter ce qui manque par le complémentaire",
           "stepBadge": "Compter ce qui manque par le complémentaire",
-          "paragraphText": "• Méthode : pour compter les éléments hors d'une partie, on peut calculer le cardinal du complémentaire.\nC'est le raisonnement de la situation d'apprentissage : les élèves sans sport sont le complémentaire des sportifs dans la classe.",
+          "paragraphText": "• Méthode : pour compter les éléments hors d'une partie, on peut calculer le cardinal du complémentaire.\nExemple : dans une classe, les élèves sans sport sont le complémentaire des sportifs.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l04_denombrement_p02_q5",
             "type": "mcq",
-            "prompt": "Dans la situation de la classe de $25$ élèves dont $20$ pratiquent un sport, le nombre d'élèves sans sport s'obtient par :",
+            "prompt": "Dans une classe de $25$ élèves, $20$ pratiquent un sport. Le nombre d'élèves sans sport s'obtient par :",
             "options": [
               "$25 + 20$",
               "$25 - 20$",
@@ -432,12 +432,12 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
             "$36$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'exercice de fixation de la leçon : $12 - 3 = 9$."
+          "explanation": "On soustrait : $12 - 3 = 9$."
         },
         {
           "id": "premiere_c_maths_numerique_l04_denombrement_p02_q4",
           "type": "mcq",
-          "prompt": "Dans cet exercice, le cardinal de $E$ est :",
+          "prompt": "$B = \\{t ; 4 ; v ; y\\}$ est le complémentaire de $A = \\{2 ; 3 ; 6\\}$ dans $E$. Le cardinal de $E$ est :",
           "options": [
             "$3$",
             "$4$",
@@ -450,7 +450,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l04_denombrement_p02_q5",
           "type": "mcq",
-          "prompt": "Dans la situation de la classe de $25$ élèves dont $20$ pratiquent un sport, le nombre d'élèves sans sport s'obtient par :",
+          "prompt": "Dans une classe de $25$ élèves, $20$ pratiquent un sport. Le nombre d'élèves sans sport s'obtient par :",
           "options": [
             "$25 + 20$",
             "$25 - 20$",
@@ -493,7 +493,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Trois lancers d'un dé (exercice de fixation)",
+        "title": "Trois lancers d'un dé",
         "statement": "On lance au hasard trois fois de suite un dé parfait en notant à chaque lancer le numéro de la face supérieure. Détermine le nombre de résultats possibles.",
         "methodSteps": [
           "L'ensemble des faces est $E = \\{1 ; 2 ; 3 ; 4 ; 5 ; 6\\}$, de cardinal $6$.",
@@ -551,7 +551,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Le cardinal d'un produit cartésien",
           "stepTheme": "Le cardinal d'un produit cartésien",
           "stepBadge": "Le cardinal d'un produit cartésien",
-          "paragraphText": "• Propriété : $\\mathrm{Card}(A \\times B) = \\mathrm{Card}(A) \\times \\mathrm{Card}(B)$.\nDans l'exercice de fixation, deux ensembles de cardinaux $5$ et $8$ donnent un produit de cardinal $40$.",
+          "paragraphText": "• Propriété : $\\mathrm{Card}(A \\times B) = \\mathrm{Card}(A) \\times \\mathrm{Card}(B)$.\nExemple : deux ensembles de cardinaux $5$ et $8$ donnent un produit de cardinal $40$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l04_denombrement_p03_q3",
             "type": "mcq",
@@ -593,7 +593,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Les trois lancers de dé",
           "stepTheme": "Les trois lancers de dé",
           "stepBadge": "Les trois lancers de dé",
-          "paragraphText": "• Exercice de fixation : trois lancers successifs d'un dé à six faces donnent des triplets de l'ensemble des faces élevé à la puissance $3$.\nLe nombre de résultats est la puissance troisième de $6$, soit $216$.",
+          "paragraphText": "• Exemple : trois lancers successifs d'un dé à six faces donnent des triplets de l'ensemble des faces élevé à la puissance $3$.\nLe nombre de résultats est la puissance troisième de $6$, soit $216$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l04_denombrement_p03_q5",
             "type": "mcq",
@@ -725,14 +725,14 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Des numéros de téléphone (exercice de fixation)",
+        "title": "Des numéros de téléphone",
         "statement": "Détermine le nombre de numéros de téléphone de $8$ chiffres, puis de $10$ chiffres, que l'on peut former avec les chiffres du système décimal.",
         "methodSteps": [
           "Le système décimal comporte $10$ chiffres, de $0$ à $9$.",
           "Un numéro de $8$ chiffres est un $8$-uplet de cet ensemble de $10$ chiffres, avec répétitions possibles : il y en a $10^8$.",
           "Un numéro de $10$ chiffres est un $10$-uplet : il y en a $10^{10}$."
         ],
-        "conclusion": "Les nombres cherchés sont les puissances dixièmes correspondantes de $10$."
+        "conclusion": "Il y a $10^8$ numéros de $8$ chiffres et $10^{10}$ numéros de $10$ chiffres."
       },
       "structuredSteps": [
         {
@@ -804,7 +804,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Les numéros de téléphone à 8 chiffres",
           "stepTheme": "Les numéros de téléphone à 8 chiffres",
           "stepBadge": "Les numéros de téléphone à 8 chiffres",
-          "paragraphText": "• Exercice de fixation : un numéro de $8$ chiffres est un $8$-uplet des $10$ chiffres décimaux.\nSon nombre est donc la puissance huitième de $10$.",
+          "paragraphText": "• Exemple : un numéro de $8$ chiffres est un $8$-uplet des $10$ chiffres décimaux.\nSon nombre est donc la puissance huitième de $10$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l04_denombrement_p04_q4",
             "type": "mcq",
@@ -961,7 +961,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Les mots formés avec le nom KENDAL (exercice de fixation)",
+        "title": "Les mots formés avec le nom KENDAL",
         "statement": "Détermine le nombre de mots, ayant un sens ou non, que l'on peut former à partir des lettres du nom KENDAL.",
         "methodSteps": [
           "Le nom KENDAL comporte $6$ lettres toutes différentes.",
@@ -1019,7 +1019,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Un arrangement de 5 éléments dans 7",
           "stepTheme": "Un arrangement de 5 éléments dans 7",
           "stepBadge": "Un arrangement de 5 éléments dans 7",
-          "paragraphText": "• Exercice de fixation : $A_7^5$ est le produit de $5$ entiers consécutifs dont le plus grand est $7$.\nCe produit vaut $2520$.",
+          "paragraphText": "• Exemple : $A_7^5$ est le produit de $5$ entiers consécutifs dont le plus grand est $7$.\nCe produit vaut $2520$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l04_denombrement_p05_q3",
             "type": "mcq",
@@ -1073,7 +1073,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
               "$6$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "On calcule $6! = 720$, comme dans l'exercice de fixation."
+            "explanation": "On calcule $6! = 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 720$."
           }
         },
         {
@@ -1162,7 +1162,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
             "$6$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "On calcule $6! = 720$, comme dans l'exercice de fixation."
+          "explanation": "On calcule $6! = 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 720$."
         },
         {
           "id": "premiere_c_maths_numerique_l04_denombrement_p05_q6",
@@ -1197,7 +1197,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Les combinaisons de 5 dans 11 (exercice de fixation)",
+        "title": "Les combinaisons de 5 éléments parmi 11",
         "statement": "Calcule le nombre de combinaisons de $5$ éléments dans un ensemble à $11$ éléments.",
         "methodSteps": [
           "On applique la formule : $C_{11}^5$ est le quotient de $11!$ par le produit de $5!$ et de $6!$.",
@@ -1276,7 +1276,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Les combinaisons de 5 dans 11",
           "stepTheme": "Les combinaisons de 5 dans 11",
           "stepBadge": "Les combinaisons de 5 dans 11",
-          "paragraphText": "• Exercice de fixation : $C_{11}^5$ se calcule par la formule factorielle, puis par simplification.\nLe résultat exact est $462$.",
+          "paragraphText": "• Exemple : $C_{11}^5$ se calcule par la formule factorielle, puis par simplification.\nLe résultat exact est $462$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l04_denombrement_p06_q4",
             "type": "mcq",
@@ -1441,7 +1441,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le tirage le plus avantageux (situation d'évaluation)",
+        "title": "Le tirage le plus avantageux",
         "statement": "Une urne contient quatre cartons numérotés de $1$ à $4$. On tire deux cartons, soit simultanément, soit successivement sans remise, soit successivement avec remise. Quel tirage donne le plus de résultats possibles ?",
         "methodSteps": [
           "Le tirage simultané est une combinaison : $C_4^2 = 6$ résultats.",
@@ -1520,11 +1520,11 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Comparer les trois tirages de quatre cartons",
           "stepTheme": "Comparer les trois tirages de quatre cartons",
           "stepBadge": "Comparer les trois tirages de quatre cartons",
-          "paragraphText": "• Situation d'évaluation : pour deux cartons parmi quatre, les trois modèles donnent $6$, $12$ et $16$ résultats.\nLe plus grand nombre correspond au tirage avec remise.",
+          "paragraphText": "• Exemple : pour deux cartons tirés parmi quatre, le tirage simultané donne $6$ résultats, le tirage successif sans remise $12$ et le tirage successif avec remise $16$.\nLe plus grand nombre correspond au tirage avec remise.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l04_denombrement_p07_q4",
             "type": "mcq",
-            "prompt": "Pour deux cartons parmi quatre, le tirage successif avec remise donne :",
+            "prompt": "Une urne contient quatre cartons numérotés de $1$ à $4$. Pour un tirage de deux cartons successifs avec remise, le nombre de résultats possibles est :",
             "options": [
               "$6$ résultats",
               "$12$ résultats",
@@ -1621,7 +1621,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l04_denombrement_p07_q4",
           "type": "mcq",
-          "prompt": "Pour deux cartons parmi quatre, le tirage successif avec remise donne :",
+          "prompt": "Une urne contient quatre cartons numérotés de $1$ à $4$. Pour un tirage de deux cartons successifs avec remise, le nombre de résultats possibles est :",
           "options": [
             "$6$ résultats",
             "$12$ résultats",
