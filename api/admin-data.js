@@ -7,8 +7,7 @@
  *    d'un compte connecté par Google, portant l'autorisation « admin » (custom claim posé par
  *    scripts/set-admin-claim.mjs), connecté depuis moins de 12 h. La validation en deux étapes du compte
  *    Google sert de double authentification.
- *    Transition : tant que la variable ADMIN_PASSWORD existe, l'ancien mot de passe partagé reste accepté.
- *    Supprimer ADMIN_PASSWORD de Vercel le désactive définitivement. « ?verify=1 » vérifie seulement.
+ *    L'ancien mot de passe partagé (ADMIN_PASSWORD) n'est plus accepté depuis le 2026-11-30. « ?verify=1 » vérifie seulement.
  * 2. Invisible et inaccessible aux élèves.
  * 3. Lecture Firestore via Firebase Admin SDK pour agréger en direct les statistiques
  *    et la liste complète des utilisateurs (149+ comptes réels).
@@ -16,7 +15,7 @@
 
 import { initializeApp, getApps, cert } from 'firebase-admin/app';
 import { getFirestore } from 'firebase-admin/firestore';
-import { loadLocalEnvIfPresent, secretsMatch, providedSecret } from './_env.js';
+import { loadLocalEnvIfPresent, providedSecret } from './_env.js';
 import { verifyAdminIdToken } from './_firebaseToken.js';
 
 function getFirebaseAdmin() {
@@ -71,17 +70,14 @@ export default async function handler(req, res) {
       return sendJson(check.status, { success: false, error: check.error, message: check.message });
     }
   } else {
-    // b) Transition : ancien mot de passe partagé, accepté SEULEMENT si ADMIN_PASSWORD est encore défini
-    const expectedPassword = String(process.env.ADMIN_PASSWORD || '').trim();
-    if (!expectedPassword || !secretsMatch(credential, expectedPassword)) {
-      return sendJson(401, {
-        success: false,
-        error: 'UNAUTHORIZED',
-        message: expectedPassword
-          ? 'Mot de passe administrateur incorrect ou manquant.'
-          : 'Connectez-vous avec votre compte Google administrateur.',
-      });
-    }
+    // b) L'ancien mot de passe partagé est SUPPRIMÉ (audit sécurité 2026-11-30) : un mot de passe se devine ou
+    //    s'échange ; seul un compte Google marqué « admin » par le serveur ouvre la console, même si
+    //    ADMIN_PASSWORD traîne encore sur Vercel.
+    return sendJson(401, {
+      success: false,
+      error: 'UNAUTHORIZED',
+      message: 'Connectez-vous avec votre compte Google administrateur.',
+    });
   }
 
   // « ?verify=1 » : simple vérification du mot de passe (écran de connexion), sans charger les données

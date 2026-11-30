@@ -15,6 +15,7 @@
 import { loadLocalEnvIfPresent } from './_env.js';
 import { normalizeMime, stripDataUrlPrefix } from './_timetablePrompt.js';
 import { extractTimetable } from './_timetableExtract.js';
+import { realDocumentType } from './_fileCheck.js';
 
 // ~3 Mo de fichier (en base64). Au-delà, Vercel refuse de toute façon les corps de plus de 4,5 Mo.
 const MAX_BASE64_CHARS = 4_200_000;
@@ -117,7 +118,13 @@ export default async function handler(req, res) {
   if (data.length > MAX_BASE64_CHARS) {
     return sendJson(res, 413, { error: 'FILE_TOO_LARGE', message: 'Fichier trop lourd (3 Mo maximum).' });
   }
-  const mimeType = normalizeMime(fileBase64, typeof body?.mimeType === 'string' ? body.mimeType : '');
+  // Type RÉEL lu dans le contenu (PDF ou image) : un autre fichier renommé est refusé
+  const realType = realDocumentType(data);
+  if (!realType) {
+    return sendJson(res, 400, { error: 'BAD_FILE', message: 'Envoie une photo ou un PDF de ton emploi du temps.' });
+  }
+  const declared = normalizeMime(fileBase64, typeof body?.mimeType === 'string' ? body.mimeType : '');
+  const mimeType = declared === realType ? declared : realType;
 
   // Classe de l'élève (ex. « 2nde C ») : sert à choisir la bonne grille quand le document en contient plusieurs
   const classHint = typeof body?.classHint === 'string' ? body.classHint.slice(0, 40) : '';
