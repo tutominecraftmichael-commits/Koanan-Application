@@ -932,7 +932,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
       "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05",
       "order": 5,
       "title": "Rédiger le résumé au quart de sa longueur",
-      "summary": "Calculer le nombre de mots attendu, appliquer la marge de tolérance et respecter les contraintes de l'exercice.",
+      "summary": "Calculer le nombre de mots attendu, appliquer la marge de tolérance et respecter les contraintes du résumé.",
       "conceptExplanation": "Vient enfin la rédaction. Avant de rédiger, il faut calculer le nombre de mots que le texte final doit comporter.\n• Par exemple, un texte de 801 mots se réduit au quart en 200 mots.\n• La marge de tolérance est de plus ou moins 10 pour cent, soit 20 mots en moins ou en plus : la production doit être comprise entre 180 et 220 mots. Un modèle rédigé en classe compte 194 mots.\n• Les contraintes de l'exercice : respecter l'ordre des idées du texte ; rédiger dans une expression personnelle ; éviter le style télégraphique ; respecter le système énonciatif, c'est-à-dire utiliser les indices de personne du texte et respecter le système verbal ; se conformer à la consigne du nombre de mots à respecter ; présenter sa production en un bloc, c'est-à-dire sans faire des paragraphes.",
       "keyRule": "Avant d'écrire : calculer le quart du texte, appliquer la marge de plus ou moins 10 pour cent, puis rédiger en un seul bloc, dans l'ordre des idées et en expression personnelle.",
       "formulas": [],
@@ -996,7 +996,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "stepTitle": "Respecter l'ordre des idées et le système énonciatif",
           "stepTheme": "Respecter l'ordre des idées et le système énonciatif",
           "stepBadge": "Respecter l'ordre des idées et le système énonciatif",
-          "paragraphText": "Deux contraintes de l'exercice portent sur la fidélité au texte.\n• Respecter l'ordre des idées du texte.\n• Respecter le système énonciatif : utiliser les indices de personne du texte et respecter le système verbal.",
+          "paragraphText": "Deux contraintes du résumé portent sur la fidélité au texte.\n• Respecter l'ordre des idées du texte.\n• Respecter le système énonciatif : utiliser les indices de personne du texte et respecter le système verbal.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05_q3",
             "type": "mcq",
@@ -1017,7 +1017,7 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "stepTitle": "Le style télégraphique est à éviter",
           "stepTheme": "Le style télégraphique est à éviter",
           "stepBadge": "Le style télégraphique est à éviter",
-          "paragraphText": "Parmi les contraintes de l'exercice, il faut éviter le style télégraphique.\nOn rédige en phrases complètes et liées, dans une expression personnelle, et non en notes abrégées.",
+          "paragraphText": "Parmi les contraintes du résumé, il faut éviter le style télégraphique.\nOn rédige en phrases complètes et liées, dans une expression personnelle, et non en notes abrégées.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05_q4",
             "type": "mcq",

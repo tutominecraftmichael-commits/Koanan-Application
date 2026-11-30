@@ -22,7 +22,7 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
       "order": 1,
       "title": "Les villes anciennes : de l'Antiquité au Moyen Âge",
       "summary": "Présenter la première phase du processus : des villes antiques et médiévales marquées par l'activité commerciale.",
-      "conceptExplanation": "La France métropolitaine est un pays de l'extrémité occidentale de l'Europe, situé entre le 51e et le 41e degré de latitude nord. Elle couvre une superficie de 675 417 km² et abrite une population d'environ 67 millions d'habitants en 2021 (métropole et outre-mer), majoritairement urbaine. À l'instar des autres pays européens, le phénomène urbain en France est très ancien et s'est accentué avec la révolution industrielle au XVIIIe siècle. Aujourd'hui, la société française est presque entièrement urbanisée, avec un taux d'urbanisation qui se situe autour de 80 %.\nLe processus d'urbanisation de la France connaît trois grandes phases. La première va de l'Antiquité à l'étape de l'après-guerre. Les villes antiques et du Moyen Âge françaises se caractérisent par l'activité commerciale. Les premières villes françaises ont été créées pendant la période antique : Marseille, Aix-en-Provence, Toulouse, Narbonne, Lyon, Paris, Poitiers, Angers, Nîmes, Arras. Une deuxième vague de villes a vu le jour à l'époque médiévale et est aussi marquée par l'activité commerciale : Troyes, Vitré, Lisieux, Metz.\nLe document 3 de la leçon confirme cette ancienneté : une très grande majorité des villes de la France d'aujourd'hui existaient déjà à l'époque gallo-romaine, tout comme la plupart des capitales régionales actuelles, Nantes, Rouen, Limoges ; d'autres générations de villes se développent au Moyen Âge, notamment Lille dans le nord et Nancy dans le nord-est.",
+      "conceptExplanation": "La France métropolitaine est un pays de l'extrémité occidentale de l'Europe, situé entre le 51e et le 41e degré de latitude nord. Elle couvre une superficie de 675 417 km² et abrite une population d'environ 67 millions d'habitants en 2021 (métropole et outre-mer), majoritairement urbaine. À l'instar des autres pays européens, le phénomène urbain en France est très ancien et s'est accentué avec la révolution industrielle. Aujourd'hui, la société française est presque entièrement urbanisée, avec un taux d'urbanisation qui se situe autour de 80 %.\nLe processus d'urbanisation de la France connaît trois grandes phases. La première va de l'Antiquité à l'étape de l'après-guerre. Les villes antiques et du Moyen Âge françaises se caractérisent par l'activité commerciale. Les premières villes françaises ont été créées pendant la période antique : Marseille, Aix-en-Provence, Toulouse, Narbonne, Lyon, Paris, Poitiers, Angers, Nîmes, Arras. Une deuxième vague de villes a vu le jour à l'époque médiévale et est aussi marquée par l'activité commerciale : Troyes, Vitré, Lisieux, Metz.\nCette ancienneté est confirmée : une très grande majorité des villes de la France d'aujourd'hui existaient déjà à l'époque gallo-romaine, tout comme la plupart des capitales régionales actuelles, Nantes, Rouen, Limoges ; d'autres générations de villes se développent au Moyen Âge, notamment Lille dans le nord et Nancy dans le nord-est.",
       "keyRule": "En France, le fait urbain est ancien : dès l'Antiquité et le Moyen Âge, le commerce fonde les villes.",
       "formulas": [],
       "workedExample": {
@@ -127,7 +127,7 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "stepTitle": "Le commerce, trait commun",
           "stepTheme": "Le commerce, trait commun",
           "stepBadge": "Le commerce, trait commun",
-          "paragraphText": "Les villes antiques et du Moyen Âge françaises se caractérisent par l'activité commerciale.\nL'activité d'application n°1 de la leçon associe la première phase au grand commerce.",
+          "paragraphText": "Les villes antiques et du Moyen Âge françaises se caractérisent par l'activité commerciale.\nLa première phase de l'urbanisation est donc associée au grand commerce.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p01_q5",
             "type": "mcq",
@@ -148,11 +148,11 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "stepTitle": "Une urbanisation qui démarrerait au Moyen Âge seulement",
           "stepTheme": "Une urbanisation qui démarrerait au Moyen Âge seulement",
           "stepBadge": "Une urbanisation qui démarrerait au Moyen Âge seulement",
-          "paragraphText": "Piège : l'activité d'application n°1, dans son texte à compléter, fait dater les premières villes de l'époque gallo-romaine.\nLa leçon situe les premières créations dès la période antique, avant la vague médiévale.",
+          "paragraphText": "Piège : croire que l'urbanisation française démarre au Moyen Âge.\nLes premières villes datent de l'époque gallo-romaine, c'est-à-dire de la période antique, avant la vague médiévale.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p01_q6",
             "type": "mcq",
-            "prompt": "Les premières villes françaises datent, selon la leçon :",
+            "prompt": "Les premières villes françaises datent :",
             "options": [
               "Des Trente Glorieuses",
               "Uniquement du XIXe siècle",
@@ -160,7 +160,7 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
               "De l'après-indépendance"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Premières villes antiques, dites gallo-romaines dans l'exercice : l'ancienneté est le premier caractère du processus français."
+            "explanation": "Les premières villes sont antiques, dites gallo-romaines : l'ancienneté est le premier caractère du processus français."
           }
         }
       ],
@@ -233,7 +233,7 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p01_q6",
           "type": "mcq",
-          "prompt": "Les premières villes françaises datent, selon la leçon :",
+          "prompt": "Les premières villes françaises datent :",
           "options": [
             "Des Trente Glorieuses",
             "Uniquement du XIXe siècle",
@@ -241,7 +241,7 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
             "De l'après-indépendance"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Premières villes antiques, dites gallo-romaines dans l'exercice : l'ancienneté est le premier caractère du processus français."
+          "explanation": "Les premières villes sont antiques, dites gallo-romaines : l'ancienneté est le premier caractère du processus français."
         }
       ]
     },
@@ -250,7 +250,7 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
       "order": 2,
       "title": "Temps modernes et révolutions industrielles : l'accélération",
       "summary": "Expliquer l'accélération urbaine : villes portuaires, révolution industrielle, exode rural et services.",
-      "conceptExplanation": "Les villes des temps modernes sont des villes portuaires. Elles naissent au cours des temps modernes, avec la découverte de l'Amérique en 1492, période qui prend fin avec la révolution française de 1789. Avec la création des ports, les populations affluent dans ces localités pour avoir du travail : ces villes sont Toulon et le Havre.\nC'est à partir de la révolution industrielle que le phénomène urbain s'accélère en France, avec les ruraux qui quittent les campagnes pour les localités où sont implantées des unités industrielles, dans le but d'améliorer leur condition de vie et de travail. L'urbanisation en France a débuté avec la deuxième révolution industrielle, en 1850. Déjà en 1930, 50 % de la population française était urbaine ; ce taux est passé à 79 % en 1999. Elle est due à l'explosion du secteur secondaire dans les villes, à la croissance démographique, à l'exode rural et à la proximité des services (magasins, restaurants, cinémas, école).\nLe document 1 de la leçon précise que les Français ne sont devenus majoritairement des urbains que depuis le début des années 1930 : au recensement de 1931, l'effectif de la population urbaine dépasse pour la première fois celui de la population rurale, et le taux atteint 75,5 % en 1999.",
+      "conceptExplanation": "Les villes des temps modernes sont des villes portuaires. Elles naissent au cours des temps modernes, avec la découverte de l'Amérique en 1492, période qui prend fin avec la révolution française de 1789. Avec la création des ports, les populations affluent dans ces localités pour avoir du travail : ces villes sont Toulon et le Havre.\nC'est à partir de la révolution industrielle que le phénomène urbain s'accélère en France, avec les ruraux qui quittent les campagnes pour les localités où sont implantées des unités industrielles, dans le but d'améliorer leur condition de vie et de travail. L'accélération urbaine débute avec la deuxième révolution industrielle, vers 1850. Déjà en 1930, 50 % de la population française était urbaine ; ce taux dépasse 75 % en 1999. Elle est due à l'explosion du secteur secondaire dans les villes, à la croissance démographique, à l'exode rural et à la proximité des services (magasins, restaurants, cinémas, école).\nLes Français ne sont devenus majoritairement des urbains que depuis le début des années 1930 : au recensement de 1931, l'effectif de la population urbaine dépasse pour la première fois celui de la population rurale.",
       "keyRule": "Ports des temps modernes, puis révolution industrielle : l'exode rural fait passer la France urbaine de 50 % en 1930 à 79 % en 1999.",
       "formulas": [],
       "workedExample": {
@@ -313,7 +313,7 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "stepTitle": "50 % d'urbains en 1930",
           "stepTheme": "50 % d'urbains en 1930",
           "stepBadge": "50 % d'urbains en 1930",
-          "paragraphText": "Repère donné par la leçon : déjà en 1930, 50 % de la population française était urbaine.\nLe document 1 rattache ce basculement au recensement de 1931, premier où les urbains dépassent les ruraux.",
+          "paragraphText": "Repère : déjà en 1930, environ 50 % de la population française était urbaine.\nC'est au recensement de 1931 que les urbains dépassent pour la première fois les ruraux.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p02_q3",
             "type": "mcq",
@@ -355,7 +355,7 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "stepTitle": "Une première phase due aux révolutions industrielles",
           "stepTheme": "Une première phase due aux révolutions industrielles",
           "stepBadge": "Une première phase due aux révolutions industrielles",
-          "paragraphText": "Piège : l'exercice demande de juger l'affirmation « la première phase de l'urbanisation est le résultat des révolutions industrielles ».\nElle est trompeuse : la première phase, de l'Antiquité à l'après-guerre, commence par des villes commerciales antiques et médiévales ; la révolution industrielle n'intervient qu'à la fin de cette longue phase.",
+          "paragraphText": "Piège : croire que « la première phase de l'urbanisation est le résultat des révolutions industrielles ».\nC'est trompeur : la première phase, de l'Antiquité à l'après-guerre, commence par des villes commerciales antiques et médiévales ; la révolution industrielle n'intervient qu'à la fin de cette longue phase.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p02_q5",
             "type": "mcq",
@@ -376,7 +376,7 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "stepTitle": "Dater avec la deuxième révolution industrielle",
           "stepTheme": "Dater avec la deuxième révolution industrielle",
           "stepBadge": "Dater avec la deuxième révolution industrielle",
-          "paragraphText": "Méthode de repérage de la leçon : l'urbanisation en France a débuté, dans son accélération, avec la deuxième révolution industrielle, en 1850.\nL'activité d'application situe l'autre élan de l'urbanisation au XIXe siècle, avec l'amélioration des conditions de vie dans les villes.",
+          "paragraphText": "Repère : l'accélération de l'urbanisation en France débute avec la deuxième révolution industrielle, vers 1850.\nAu XIXe siècle, l'amélioration des conditions de vie dans les villes donne un autre élan à l'urbanisation.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p02_q6",
             "type": "mcq",
@@ -482,8 +482,8 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
       "keyRule": "Explosion urbaine des Trente Glorieuses, puis transition urbaine : les citadins partent vivre au périurbain tout en travaillant en ville.",
       "formulas": [],
       "workedExample": {
-        "title": "Compléter le texte de l'activité n°1 sur les phases",
-        "statement": "L'activité d'application n°1 fait compléter un texte avec : révolution industrielle, grand commerce, gallo-romaine, trente glorieuses, villes portuaires, Deuxième Guerre mondiale. Reconstitue l'enchaînement des idées de ce texte.",
+        "title": "Reconstituer les phases de l'urbanisation française",
+        "statement": "Avec les mots : révolution industrielle, grand commerce, gallo-romaine, Trente Glorieuses, villes portuaires, Deuxième Guerre mondiale, reconstitue l'enchaînement des phases de l'urbanisation française.",
         "methodSteps": [
           "Je commence par l'origine : les premières villes françaises datent de l'époque gallo-romaine.",
           "Je poursuis : le processus démarre véritablement au Moyen Âge avec le grand commerce, qui favorise la création des villes, puis les villes portuaires des temps modernes.",
@@ -710,15 +710,15 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
       "keyRule": "Paris écrase le réseau urbain français : aucune ville ne peut rivaliser avec la mégalopole capitale.",
       "formulas": [],
       "workedExample": {
-        "title": "Compléter le texte sur la macrocéphalie",
-        "statement": "L'activité d'application n°2 des exercices fait compléter un texte avec : aires métropolitaines, dissymétrie, Paris, macrocéphalie urbaine. Reconstitue ses deux premières phrases.",
+        "title": "Expliquer la macrocéphalie parisienne",
+        "statement": "Avec les mots : aires métropolitaines, dissymétrie, Paris, macrocéphalie urbaine, explique en deux phrases l'organisation du réseau urbain français.",
         "methodSteps": [
           "Je complète la première idée : la caractéristique majeure du réseau urbain français est la taille exceptionnellement forte de Paris par rapport aux autres villes.",
           "Je nomme le phénomène : pour évoquer cette suprématie parisienne, les géographes parlent de macrocéphalie urbaine.",
           "Je vérifie avec les chiffres : Paris et sa banlieue regroupent près d'un sixième de la population de la France.",
           "Je compare avec les suivantes : Lyon, 1,8 million d'habitants, et Marseille, 1,6 million, restent loin derrière."
         ],
-        "conclusion": "Taille exceptionnelle de Paris égale macrocéphalie urbaine : le texte à trous fait mémoriser le couple notion-exemple."
+        "conclusion": "La taille exceptionnelle de Paris crée une dissymétrie du réseau urbain : c'est la macrocéphalie urbaine."
       },
       "structuredSteps": [
         {
@@ -760,7 +760,7 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
               "Le déclin de Paris"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le terme que les géographes emploient pour la suprématie parisienne, d'après l'exercice de la leçon."
+            "explanation": "Les géographes appellent macrocéphalie urbaine la suprématie de Paris par sa taille exceptionnelle."
           }
         },
         {
@@ -873,7 +873,7 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
             "Le déclin de Paris"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le terme que les géographes emploient pour la suprématie parisienne, d'après l'exercice de la leçon."
+          "explanation": "Les géographes appellent macrocéphalie urbaine la suprématie de Paris par sa taille exceptionnelle."
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p04_q3",
@@ -1237,7 +1237,7 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
               "Les ZUS, les zones franches et les ANRU"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Ce trio est celui de l'exercice de la leçon, qui le fait compléter dans un texte à trous."
+            "explanation": "Aires métropolitaines, communes multipolarisées et couronnes périurbaines forment les espaces à dominante urbaine."
           }
         },
         {
@@ -1342,7 +1342,7 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
             "Les ZUS, les zones franches et les ANRU"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Ce trio est celui de l'exercice de la leçon, qui le fait compléter dans un texte à trous."
+          "explanation": "Aires métropolitaines, communes multipolarisées et couronnes périurbaines forment les espaces à dominante urbaine."
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p06_q4",
@@ -1395,7 +1395,7 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Classer les problèmes urbains français",
-        "statement": "L'activité d'application n°3 des exercices demande de classer en problèmes socio-économiques et problèmes environnementaux : la congestion de la circulation urbaine, les problèmes liés au vieillissement de la population, la montée de la criminalité, la pollution au sein de la ville, le trafic de drogue, la prostitution.",
+        "statement": "Classe en problèmes socio-économiques et problèmes environnementaux : la congestion de la circulation urbaine, les problèmes liés au vieillissement de la population, la montée de la criminalité, la pollution au sein de la ville, le trafic de drogue, la prostitution.",
         "methodSteps": [
           "Je range parmi les problèmes socio-économiques : la congestion de la circulation urbaine, les problèmes liés au vieillissement de la population et la montée de la criminalité.",
           "J'y ajoute le trafic de drogue et la prostitution, cités dans la liste socio-économique du cours.",
@@ -1623,14 +1623,14 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Relier problèmes urbains et solutions",
-        "statement": "L'activité d'application n°2 de la leçon demande de relier chaque problème urbain français à sa solution : risques d'attentats, embouteillages élevés, problèmes de logements, nombre élevé d'immigrés. Propose des associations cohérentes avec le cours.",
+        "statement": "Relie chaque problème urbain français à une solution adaptée : risques d'attentats, embouteillages élevés, problèmes de logements, nombre élevé d'immigrés.",
         "methodSteps": [
           "Je relie les embouteillages élevés au renforcement des lignes de métro, qui répond aussi à la congestion de la circulation urbaine citée parmi les problèmes.",
           "Je relie les problèmes de logements à la politique de construction, dans l'esprit des projets de l'ANRU d'amélioration des équipements et de construction de logements dans les ZUS.",
           "Je relie les risques d'attentats à la présence des forces de l'ordre dans les métros et à la surveillance, réponses sécuritaires aux problèmes de criminalité et de terrorisme.",
           "Je vérifie que chaque association répond à un problème effectivement listé dans le cours."
         ],
-        "conclusion": "Chaque solution proposée par l'activité répond à un problème nommé dans le cours : circulation, logement, sécurité."
+        "conclusion": "Chaque solution répond à un problème précis : sécurité renforcée, transports en commun, construction de logements, politiques d'intégration."
       },
       "structuredSteps": [
         {
