@@ -274,8 +274,8 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La moyenne des coopératives de cacao (exercice de fixation)",
-        "statement": "Calcule la moyenne de la série des productions des coopératives de cacao.",
+        "title": "La moyenne de production des coopératives de cacao",
+        "statement": "Les productions de $90$ coopératives de cacao sont regroupées en classes ; la somme des produits des effectifs par les centres de classe vaut $5037{,}5$. Calcule la production moyenne.",
         "methodSteps": [
           "On calcule les centres des classes : $15$, $37{,}5$, $57{,}5$, $75$ et $90$.",
           "On calcule les produits des effectifs par les centres et on les additionne : le total est $5037{,}5$.",
@@ -378,11 +378,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "stepTitle": "La moyenne des coopératives de cacao",
           "stepTheme": "La moyenne des coopératives de cacao",
           "stepBadge": "La moyenne des coopératives de cacao",
-          "paragraphText": "• Exercice de fixation : pour les coopératives, les produits des effectifs par les centres valent $195$, $750$, des produits intermédiaires, et la somme totale de ces produits vaut $5037{,}5$ pour un effectif total de $90$.\nLa moyenne de la série est donc environ $55{,}97$ tonnes.",
+          "paragraphText": "• Exemple : pour $90$ coopératives de cacao, les produits des effectifs par les centres de classe valent $195$, $750$, etc., et leur somme totale vaut $5037{,}5$.\nLa moyenne de la série est donc environ $55{,}97$ tonnes.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p02_q5",
             "type": "mcq",
-            "prompt": "La production moyenne des coopératives est environ :",
+            "prompt": "Pour $90$ coopératives, la somme des produits des effectifs par les centres vaut $5037{,}5$. La production moyenne est environ :",
             "options": [
               "$60{,}5$ tonnes",
               "$90$ tonnes",
@@ -471,7 +471,7 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p02_q5",
           "type": "mcq",
-          "prompt": "La production moyenne des coopératives est environ :",
+          "prompt": "Pour $90$ coopératives, la somme des produits des effectifs par les centres vaut $5037{,}5$. La production moyenne est environ :",
           "options": [
             "$60{,}5$ tonnes",
             "$90$ tonnes",
@@ -750,8 +750,8 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Compléter le tableau de l’exercice de fixation",
-        "statement": "Pour la série de l’exercice de fixation donnée en fréquences, complète les amplitudes, centres et densités des classes.",
+        "title": "Compléter un tableau de fréquences",
+        "statement": "Une série est donnée en fréquences par classes, de $[2 ; 3[$ jusqu’à $[6 ; 8]$. Explique comment compléter, pour chaque classe, l’amplitude, le centre et la densité.",
         "methodSteps": [
           "On calcule chaque amplitude comme différence des bornes et chaque centre comme milieu de la classe.",
           "On calcule chaque densité comme le quotient de la fréquence par l’amplitude."
@@ -804,14 +804,14 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         {
           "stepNumber": 3,
           "stepKind": "piege",
-          "stepTitle": "Compléter le tableau de l’exercice de fixation",
-          "stepTheme": "Compléter le tableau de l’exercice de fixation",
-          "stepBadge": "Compléter le tableau de l’exercice de fixation",
-          "paragraphText": "• Exercice de fixation : pour une série donnée en fréquences, on complète les amplitudes, les centres et les densités avant de construire l’histogramme des fréquences.\nLa première classe, allant de $2$ à $3$ avec une fréquence de $0{,}15$, a une amplitude de $1$, un centre de $2{,}5$ et une densité de $0{,}15$.",
+          "stepTitle": "Compléter un tableau de fréquences",
+          "stepTheme": "Compléter un tableau de fréquences",
+          "stepBadge": "Compléter un tableau de fréquences",
+          "paragraphText": "• Exemple : pour une série donnée en fréquences, on complète les amplitudes, les centres et les densités avant de construire l’histogramme des fréquences.\nLa première classe, allant de $2$ à $3$ avec une fréquence de $0{,}15$, a une amplitude de $1$, un centre de $2{,}5$ et une densité de $0{,}15$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p04_q3",
             "type": "mcq",
-            "prompt": "La densité de cette première classe est :",
+            "prompt": "Une classe va de $2$ à $3$ et a une fréquence de $0{,}15$. Sa densité est :",
             "options": [
               "$0{,}15$",
               "$0{,}35$",
@@ -828,11 +828,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "stepTitle": "Une densité avec une amplitude différente de 1",
           "stepTheme": "Une densité avec une amplitude différente de 1",
           "stepBadge": "Une densité avec une amplitude différente de 1",
-          "paragraphText": "• Exercice de fixation : la dernière classe, allant de $6$ à $8$ avec une fréquence de $0{,}15$, a une amplitude de $2$.\nSa densité est donc la moitié de sa fréquence, soit $0{,}075$ : c’est la hauteur de son rectangle dans l’histogramme des fréquences.",
+          "paragraphText": "• Exemple : une classe allant de $6$ à $8$ avec une fréquence de $0{,}15$ a une amplitude de $2$.\nSa densité est donc la moitié de sa fréquence, soit $0{,}075$ : c’est la hauteur de son rectangle dans l’histogramme des fréquences.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p04_q4",
             "type": "mcq",
-            "prompt": "La densité de cette dernière classe est :",
+            "prompt": "Une classe va de $6$ à $8$ et a une fréquence de $0{,}15$. Sa densité est :",
             "options": [
               "$0{,}15$",
               "$0{,}3$",
@@ -916,7 +916,7 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p04_q3",
           "type": "mcq",
-          "prompt": "La densité de cette première classe est :",
+          "prompt": "Une classe va de $2$ à $3$ et a une fréquence de $0{,}15$. Sa densité est :",
           "options": [
             "$0{,}15$",
             "$0{,}35$",
@@ -929,7 +929,7 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p04_q4",
           "type": "mcq",
-          "prompt": "La densité de cette dernière classe est :",
+          "prompt": "Une classe va de $6$ à $8$ et a une fréquence de $0{,}15$. Sa densité est :",
           "options": [
             "$0{,}15$",
             "$0{,}3$",
@@ -972,7 +972,7 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
       "order": 5,
       "title": "Variance et écart type d’une série en classes",
       "summary": "Calculer la variance et l’écart type d’une série regroupée en classes et interpréter la dispersion.",
-      "conceptExplanation": "La variance d’une série statistique regroupée en classes est la moyenne pondérée des carrés des écarts des centres à la moyenne ; elle vaut aussi la moyenne pondérée des carrés des centres moins le carré de la moyenne.\nL’écart type, noté $\\sigma$, est la racine carrée de la variance : plus il est élevé, plus la dispersion des valeurs autour de la moyenne est élevée.\nDans l’exercice de fixation de la leçon, le temps de sport de $125$ élèves a une moyenne de $39{,}84$ minutes, une variance d’environ $988{,}77$ et un écart type d’environ $31{,}44$ minutes, jugé élevé.",
+      "conceptExplanation": "La variance d’une série statistique regroupée en classes est la moyenne pondérée des carrés des écarts des centres à la moyenne ; elle vaut aussi la moyenne pondérée des carrés des centres moins le carré de la moyenne.\nL’écart type, noté $\\sigma$, est la racine carrée de la variance : plus il est élevé, plus la dispersion des valeurs autour de la moyenne est élevée.\nExemple : le temps de sport hebdomadaire de $125$ élèves a une moyenne de $39{,}84$ minutes, une variance d’environ $988{,}77$ et un écart type d’environ $31{,}44$ minutes, jugé élevé.",
       "keyRule": "Variance égale moyenne des carrés moins carré de la moyenne ; écart type égale racine de la variance.",
       "formulas": [
         {
@@ -985,8 +985,8 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La variance du temps de sport (exercice de fixation)",
-        "statement": "Justifie que la moyenne du temps de sport est $39{,}84$ minutes, puis calcule la variance de la série.",
+        "title": "La variance du temps de sport",
+        "statement": "Le temps de sport hebdomadaire de $125$ élèves est regroupé en classes ; la somme des produits des effectifs par les centres vaut $4980$, et celle des produits des effectifs par les carrés des centres vaut $322\\ 000$. Justifie que la moyenne est $39{,}84$ minutes, puis calcule la variance.",
         "methodSteps": [
           "La somme des produits des effectifs par les centres vaut $4980$ pour $125$ élèves : la moyenne vaut $39{,}84$.",
           "La somme des produits des effectifs par les carrés des centres vaut $322\\ 000$.",
@@ -1048,14 +1048,14 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "La moyenne du temps de sport (exercice de fixation)",
-          "stepTheme": "La moyenne du temps de sport (exercice de fixation)",
-          "stepBadge": "La moyenne du temps de sport (exercice de fixation)",
-          "paragraphText": "• Exercice de fixation : pour le temps de sport hebdomadaire de $125$ élèves, la somme des produits des effectifs par les centres vaut $4980$.\nLa moyenne est donc le quotient de cette somme par $125$, soit $39{,}84$ minutes.",
+          "stepTitle": "La moyenne du temps de sport",
+          "stepTheme": "La moyenne du temps de sport",
+          "stepBadge": "La moyenne du temps de sport",
+          "paragraphText": "• Exemple : pour le temps de sport hebdomadaire de $125$ élèves, la somme des produits des effectifs par les centres vaut $4980$.\nLa moyenne est donc le quotient de cette somme par $125$, soit $39{,}84$ minutes.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p05_q3",
             "type": "mcq",
-            "prompt": "La moyenne de cette série est :",
+            "prompt": "Pour $125$ élèves, la somme des produits des effectifs par les centres des classes de temps de sport vaut $4980$. La moyenne est :",
             "options": [
               "$31{,}44$ minutes",
               "$125$ minutes",
@@ -1072,11 +1072,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "stepTitle": "La variance du temps de sport",
           "stepTheme": "La variance du temps de sport",
           "stepBadge": "La variance du temps de sport",
-          "paragraphText": "• Exercice de fixation : la somme des produits des effectifs par les carrés des centres vaut $322\\ 000$ pour cette même série.\nL’application de l’autre formule donne une variance d’environ $988{,}77$.",
+          "paragraphText": "• Exemple : pour les $125$ élèves, la somme des produits des effectifs par les carrés des centres vaut $322\\ 000$.\nLa formule « moyenne des carrés moins carré de la moyenne » donne une variance d’environ $988{,}77$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p05_q4",
             "type": "mcq",
-            "prompt": "La variance de cette série vaut environ :",
+            "prompt": "Pour $125$ élèves de temps de sport moyen $39{,}84$ minutes, la somme des produits des effectifs par les carrés des centres vaut $322\\ 000$. La variance vaut environ :",
             "options": [
               "$2576$",
               "$31{,}44$",
@@ -1084,7 +1084,7 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
               "$988{,}77$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "On calcule la moyenne des carrés, puis on retranche le carré de la moyenne $39{,}84$ : on obtient environ $988{,}77$."
+            "explanation": "$\\frac{322\\ 000}{125} = 2576$, puis $2576 - 39{,}84^2 \\approx 2576 - 1587{,}23 = 988{,}77$."
           }
         },
         {
@@ -1118,11 +1118,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "stepTitle": "L’écart type du temps de sport et son interprétation",
           "stepTheme": "L’écart type du temps de sport et son interprétation",
           "stepBadge": "L’écart type du temps de sport et son interprétation",
-          "paragraphText": "• Exercice de fixation : avec une variance d’environ $988{,}77$, l’écart type du temps de sport vaut environ $31{,}44$ minutes.\nLa leçon l’interprète comme élevé : dans la majorité, le temps de sport des élèves n’est pas proche de la moyenne de $39{,}84$ minutes.",
+          "paragraphText": "• Exemple : avec une variance d’environ $988{,}77$, l’écart type du temps de sport vaut environ $31{,}44$ minutes.\nOn l’interprète comme élevé : dans la majorité, le temps de sport des élèves n’est pas proche de la moyenne de $39{,}84$ minutes.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p05_q6",
             "type": "mcq",
-            "prompt": "L’écart type de cette série vaut environ :",
+            "prompt": "Une série de temps de sport a une variance d’environ $988{,}77$. Son écart type vaut environ :",
             "options": [
               "$23{,}17$ minutes",
               "$31{,}44$ minutes",
@@ -1164,7 +1164,7 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p05_q3",
           "type": "mcq",
-          "prompt": "La moyenne de cette série est :",
+          "prompt": "Pour $125$ élèves, la somme des produits des effectifs par les centres des classes de temps de sport vaut $4980$. La moyenne est :",
           "options": [
             "$31{,}44$ minutes",
             "$125$ minutes",
@@ -1177,7 +1177,7 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p05_q4",
           "type": "mcq",
-          "prompt": "La variance de cette série vaut environ :",
+          "prompt": "Pour $125$ élèves de temps de sport moyen $39{,}84$ minutes, la somme des produits des effectifs par les carrés des centres vaut $322\\ 000$. La variance vaut environ :",
           "options": [
             "$2576$",
             "$31{,}44$",
@@ -1185,7 +1185,7 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
             "$988{,}77$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "On calcule la moyenne des carrés, puis on retranche le carré de la moyenne $39{,}84$ : on obtient environ $988{,}77$."
+          "explanation": "$\\frac{322\\ 000}{125} = 2576$, puis $2576 - 39{,}84^2 \\approx 2576 - 1587{,}23 = 988{,}77$."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p05_q5",
@@ -1203,7 +1203,7 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p05_q6",
           "type": "mcq",
-          "prompt": "L’écart type de cette série vaut environ :",
+          "prompt": "Une série de temps de sport a une variance d’environ $988{,}77$. Son écart type vaut environ :",
           "options": [
             "$23{,}17$ minutes",
             "$31{,}44$ minutes",
@@ -1220,7 +1220,7 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
       "order": 6,
       "title": "Écart absolu moyen et écart interquartile",
       "summary": "Calculer l’écart absolu moyen et l’écart interquartile d’une série en classes et les interpréter.",
-      "conceptExplanation": "L’écart absolu moyen, noté $e_m$, est la moyenne pondérée des valeurs absolues des écarts des centres à la moyenne ; il indique la distance moyenne entre la moyenne et les valeurs de la série.\nL’écart interquartile est la différence entre le troisième quartile et le premier quartile ; la moitié des valeurs sont comprises entre ces deux quartiles.\nDans l’exercice de fixation de la leçon sur le temps de sport, l’écart absolu moyen vaut environ $23{,}17$ minutes, le premier quartile environ $17{,}86$, le troisième environ $51{,}83$, et l’écart interquartile environ $33{,}97$ minutes.",
+      "conceptExplanation": "L’écart absolu moyen, noté $e_m$, est la moyenne pondérée des valeurs absolues des écarts des centres à la moyenne ; il indique la distance moyenne entre la moyenne et les valeurs de la série.\nL’écart interquartile est la différence entre le troisième quartile et le premier quartile ; la moitié des valeurs sont comprises entre ces deux quartiles.\nExemple, pour le temps de sport de $125$ élèves : l’écart absolu moyen vaut environ $23{,}17$ minutes, le premier quartile environ $17{,}86$, le troisième environ $51{,}83$, et l’écart interquartile environ $33{,}97$ minutes.",
       "keyRule": "Deux dispersions complémentaires : distance moyenne à la moyenne, et largeur de la moitié centrale des valeurs.",
       "formulas": [
         {
@@ -1233,7 +1233,7 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L’écart interquartile du temps de sport (exercice de fixation)",
+        "title": "L’écart interquartile du temps de sport",
         "statement": "Calcule l’écart interquartile de la série du temps de sport des $125$ élèves.",
         "methodSteps": [
           "Le rang du premier quartile est $31{,}25$ : l’interpolation dans la première classe donne environ $17{,}86$.",
@@ -1274,11 +1274,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "stepTitle": "L’écart absolu moyen du temps de sport",
           "stepTheme": "L’écart absolu moyen du temps de sport",
           "stepBadge": "L’écart absolu moyen du temps de sport",
-          "paragraphText": "• Exercice de fixation : pour le temps de sport, la somme des produits des effectifs par les valeurs absolues des écarts vaut $2895{,}68$ pour $125$ élèves.\nL’écart absolu moyen vaut donc environ $23{,}17$ minutes.",
+          "paragraphText": "• Exemple : pour le temps de sport, la somme des produits des effectifs par les valeurs absolues des écarts vaut $2895{,}68$ pour $125$ élèves.\nL’écart absolu moyen vaut donc environ $23{,}17$ minutes.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p06_q2",
             "type": "mcq",
-            "prompt": "L’écart absolu moyen de cette série vaut environ :",
+            "prompt": "Pour $125$ élèves, la somme des produits des effectifs par les valeurs absolues des écarts à la moyenne vaut $2895{,}68$. L’écart absolu moyen vaut environ :",
             "options": [
               "$39{,}84$ minutes",
               "$23{,}17$ minutes",
@@ -1320,11 +1320,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "stepTitle": "Les quartiles du temps de sport",
           "stepTheme": "Les quartiles du temps de sport",
           "stepBadge": "Les quartiles du temps de sport",
-          "paragraphText": "• Exercice de fixation : les effectifs cumulés croissants du temps de sport sont $35$, $76$, $106$, $118$, $123$ et $125$.\nLe rang du premier quartile est $31{,}25$, atteint dans la première classe ; celui du troisième quartile est $93{,}75$, atteint dans la classe allant de $40$ à $60$.",
+          "paragraphText": "• Exemple : pour le temps de sport, en classes $[0 ; 20[$, $[20 ; 40[$, $[40 ; 60[$…, les effectifs cumulés croissants sont $35$, $76$, $106$, $118$, $123$ et $125$.\nLe rang du premier quartile est $31{,}25$, atteint dans la première classe ; celui du troisième quartile est $93{,}75$, atteint dans la classe allant de $40$ à $60$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p06_q4",
             "type": "mcq",
-            "prompt": "Le premier quartile de cette série se trouve dans la classe :",
+            "prompt": "Une série de $125$ temps de sport, en classes $[0 ; 20[$, $[20 ; 40[$, $[40 ; 60[$…, a pour effectifs cumulés croissants $35$, $76$, $106$, $118$, $123$ et $125$. Le premier quartile, de rang $31{,}25$, se trouve dans la classe :",
             "options": [
               "De $40$ à $60$",
               "De $100$ à $140$",
@@ -1341,11 +1341,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "stepTitle": "Les valeurs des quartiles du temps de sport",
           "stepTheme": "Les valeurs des quartiles du temps de sport",
           "stepBadge": "Les valeurs des quartiles du temps de sport",
-          "paragraphText": "• Exercice de fixation : par interpolation linéaire, le premier quartile du temps de sport vaut environ $17{,}86$ minutes.\nLe troisième quartile vaut environ $51{,}83$ minutes.",
+          "paragraphText": "• Exemple : par interpolation linéaire, le premier quartile du temps de sport vaut environ $17{,}86$ minutes.\nLe troisième quartile vaut environ $51{,}83$ minutes.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p06_q5",
             "type": "mcq",
-            "prompt": "Le troisième quartile de cette série vaut environ :",
+            "prompt": "Dans la classe de $40$ à $60$, les effectifs cumulés passent de $76$ à $106$. Par interpolation, le troisième quartile, de rang $93{,}75$, vaut environ :",
             "options": [
               "$33{,}97$ minutes",
               "$51{,}83$ minutes",
@@ -1362,11 +1362,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "stepTitle": "L’écart interquartile du temps de sport",
           "stepTheme": "L’écart interquartile du temps de sport",
           "stepBadge": "L’écart interquartile du temps de sport",
-          "paragraphText": "• Exercice de fixation : l’écart interquartile est la différence entre les deux quartiles calculés.\nIl vaut environ $33{,}97$ minutes, alors que l’étendue de la série est de $200$ minutes.",
+          "paragraphText": "• Exemple : l’écart interquartile est la différence entre les deux quartiles calculés, $51{,}83$ et $17{,}86$.\nIl vaut environ $33{,}97$ minutes, alors que l’étendue de la série est de $200$ minutes.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p06_q6",
             "type": "mcq",
-            "prompt": "L’écart interquartile de cette série vaut environ :",
+            "prompt": "Une série a pour premier quartile environ $17{,}86$ minutes et pour troisième quartile environ $51{,}83$ minutes. Son écart interquartile vaut environ :",
             "options": [
               "$33{,}97$ minutes",
               "$17{,}86$ minutes",
@@ -1395,7 +1395,7 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p06_q2",
           "type": "mcq",
-          "prompt": "L’écart absolu moyen de cette série vaut environ :",
+          "prompt": "Pour $125$ élèves, la somme des produits des effectifs par les valeurs absolues des écarts à la moyenne vaut $2895{,}68$. L’écart absolu moyen vaut environ :",
           "options": [
             "$39{,}84$ minutes",
             "$23{,}17$ minutes",
@@ -1421,7 +1421,7 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p06_q4",
           "type": "mcq",
-          "prompt": "Le premier quartile de cette série se trouve dans la classe :",
+          "prompt": "Une série de $125$ temps de sport, en classes $[0 ; 20[$, $[20 ; 40[$, $[40 ; 60[$…, a pour effectifs cumulés croissants $35$, $76$, $106$, $118$, $123$ et $125$. Le premier quartile, de rang $31{,}25$, se trouve dans la classe :",
           "options": [
             "De $40$ à $60$",
             "De $100$ à $140$",
@@ -1434,7 +1434,7 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p06_q5",
           "type": "mcq",
-          "prompt": "Le troisième quartile de cette série vaut environ :",
+          "prompt": "Dans la classe de $40$ à $60$, les effectifs cumulés passent de $76$ à $106$. Par interpolation, le troisième quartile, de rang $93{,}75$, vaut environ :",
           "options": [
             "$33{,}97$ minutes",
             "$51{,}83$ minutes",
@@ -1447,7 +1447,7 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p06_q6",
           "type": "mcq",
-          "prompt": "L’écart interquartile de cette série vaut environ :",
+          "prompt": "Une série a pour premier quartile environ $17{,}86$ minutes et pour troisième quartile environ $51{,}83$ minutes. Son écart interquartile vaut environ :",
           "options": [
             "$33{,}97$ minutes",
             "$17{,}86$ minutes",
