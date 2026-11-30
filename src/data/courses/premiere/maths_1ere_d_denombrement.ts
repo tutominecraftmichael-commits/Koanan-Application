@@ -28,7 +28,7 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le cardinal d’une réunion (exercice de fixation)",
+        "title": "Le cardinal d’une réunion",
         "statement": "On considère les ensembles $E$ et $F$ tels que $Card(E) = 30$, $Card(F) = 25$ et $Card(E \\cap F) = 15$. Détermine $Card(E \\cup F)$.",
         "methodSteps": [
           "On applique la propriété du cardinal d’une réunion.",
@@ -261,7 +261,7 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le cardinal du complémentaire (exercice de fixation)",
+        "title": "Le cardinal du complémentaire",
         "statement": "On donne deux parties $A$ et $B$ d’un ensemble $E$ telles que $B$ est le complémentaire de $A$, avec $A = \\{2 ; 3 ; 6\\}$ et $Card(E) = 12$. Trouve le cardinal de $B$.",
         "methodSteps": [
           "On utilise la propriété : $Card(E) = Card(A) + Card(B)$.",
@@ -319,7 +319,7 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Reconstruire l’ensemble E",
           "stepTheme": "Reconstruire l’ensemble E",
           "stepBadge": "Reconstruire l’ensemble E",
-          "paragraphText": "• Exercice de fixation de la leçon : si $B$ est le complémentaire de $A$, avec $A = \\{2 ; 3 ; 6\\}$ et $B = \\{t ; 4 ; v ; y\\}$, alors $E = A \\cup B$.\nOn obtient $E = \\{2 ; 3 ; 4 ; 6 ; t ; v ; y\\}$.",
+          "paragraphText": "• Exemple : si $B$ est le complémentaire de $A$, avec $A = \\{2 ; 3 ; 6\\}$ et $B = \\{t ; 4 ; v ; y\\}$, alors $E = A \\cup B$.\nOn obtient $E = \\{2 ; 3 ; 4 ; 6 ; t ; v ; y\\}$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p02_q3",
             "type": "mcq",
@@ -361,7 +361,7 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Calculer sans lister les éléments",
           "stepTheme": "Calculer sans lister les éléments",
           "stepBadge": "Calculer sans lister les éléments",
-          "paragraphText": "• Méthode : pour obtenir le cardinal du complémentaire, inutile de lister ses éléments.\nOn soustrait simplement : $Card(\\bar{A}) = Card(E) - Card(A)$, comme dans l’exercice de fixation où $12 - 3 = 9$.",
+          "paragraphText": "• Méthode : pour obtenir le cardinal du complémentaire, inutile de lister ses éléments.\nOn soustrait simplement : $Card(\\bar{A}) = Card(E) - Card(A)$ ; par exemple, $12 - 3 = 9$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p02_q5",
             "type": "mcq",
@@ -499,7 +499,7 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Trois lancers d’un dé (exercice de fixation)",
+        "title": "Trois lancers d’un dé",
         "statement": "On lance au hasard trois fois de suite un dé parfait en notant à chaque lancer le numéro de la face supérieure. Détermine le nombre de résultats possibles.",
         "methodSteps": [
           "On pose $E = \\{1 ; 2 ; 3 ; 4 ; 5 ; 6\\}$, donc $Card(E) = 6$.",
@@ -599,7 +599,7 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Un calcul direct de cardinal",
           "stepTheme": "Un calcul direct de cardinal",
           "stepBadge": "Un calcul direct de cardinal",
-          "paragraphText": "• Exercice de fixation de la leçon : pour deux ensembles de cardinaux $5$ et $8$, le cardinal du produit cartésien se calcule directement.\nOn multiplie les deux cardinaux, sans lister les couples.",
+          "paragraphText": "• Exemple : pour deux ensembles de cardinaux $5$ et $8$, le cardinal du produit cartésien se calcule directement.\nOn multiplie les deux cardinaux, sans lister les couples.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p03_q5",
             "type": "mcq",
@@ -732,7 +732,7 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Des numéros de téléphone en 8 et 10 chiffres (exercice de fixation)",
+        "title": "Des numéros de téléphone de 8 et 10 chiffres",
         "statement": "Détermine le nombre de numéros de téléphone de $8$ chiffres, puis de $10$ chiffres, que l’on peut former avec les chiffres du système décimal.",
         "methodSteps": [
           "Le système décimal comporte $10$ chiffres, de $0$ à $9$.",
@@ -1044,7 +1044,7 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Calculer un nombre d’arrangements",
           "stepTheme": "Calculer un nombre d’arrangements",
           "stepBadge": "Calculer un nombre d’arrangements",
-          "paragraphText": "• Exercice de fixation de la leçon : $A_{10}^4$ est le produit de $4$ entiers consécutifs dont le plus grand est $10$.\nOn écrit donc $10 \\times 9 \\times 8 \\times 7$, ce qui donne $5040$.",
+          "paragraphText": "• Exemple : $A_{10}^4$ est le produit de $4$ entiers consécutifs dont le plus grand est $10$.\nOn écrit donc $10 \\times 9 \\times 8 \\times 7$, ce qui donne $5040$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p05_q4",
             "type": "mcq",
@@ -1203,7 +1203,7 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Les mots formés avec les lettres de KENDAL (exercice de fixation)",
+        "title": "Les mots formés avec les lettres de KENDAL",
         "statement": "Détermine le nombre de mots, ayant un sens ou non, que l’on peut former à partir des lettres du nom KENDAL.",
         "methodSteps": [
           "Il s’agit d’une permutation des $6$ lettres du nom KENDAL, toutes distinctes.",
@@ -1303,7 +1303,7 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Un arrangement par les factorielles",
           "stepTheme": "Un arrangement par les factorielles",
           "stepBadge": "Un arrangement par les factorielles",
-          "paragraphText": "• Exercice de fixation de la leçon : $A_{10}^4 = \\frac{10!}{6!}$, qui se simplifie en gardant les facteurs de $7$ à $10$.\nOn retrouve $10 \\times 9 \\times 8 \\times 7 = 5040$.",
+          "paragraphText": "• Exemple : $A_{10}^4 = \\frac{10!}{6!}$, qui se simplifie en gardant les facteurs de $7$ à $10$.\nOn retrouve $10 \\times 9 \\times 8 \\times 7 = 5040$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p06_q5",
             "type": "mcq",
@@ -1441,7 +1441,7 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le nombre de combinaisons de 5 dans 11 (exercice de fixation)",
+        "title": "Le nombre de combinaisons de 5 éléments parmi 11",
         "statement": "Calcule le nombre de combinaisons de $5$ éléments dans un ensemble à $11$ éléments.",
         "methodSteps": [
           "On applique la formule : $C_{11}^5 = \\frac{11!}{5! \\times 6!}$.",
@@ -1520,7 +1520,7 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Calculer $C_{11}^5$",
           "stepTheme": "Calculer $C_{11}^5$",
           "stepBadge": "Calculer $C_{11}^5$",
-          "paragraphText": "• Exercice de fixation de la leçon : $C_{11}^5 = \\frac{11!}{5! \\times 6!}$ se simplifie en un quotient de produits.\nLe calcul donne $462$ combinaisons.",
+          "paragraphText": "• Exemple : $C_{11}^5 = \\frac{11!}{5! \\times 6!}$ se simplifie en un quotient de produits.\nLe calcul donne $462$ combinaisons.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p07_q4",
             "type": "mcq",
@@ -1674,7 +1674,7 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Comparer trois tirages de deux cartons (situation d’évaluation)",
+        "title": "Comparer trois tirages de deux cartons",
         "statement": "Une urne contient quatre cartons numérotés de $1$ à $4$. On tire deux cartons successivement avec remise, successivement sans remise, ou simultanément. Quel tirage donne le plus de résultats possibles ?",
         "methodSteps": [
           "Le tirage simultané est une combinaison : $C_4^2 = 6$ résultats.",
@@ -1702,7 +1702,7 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
               "$20$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Tirage simultané : $C_5^3 = 10$, comme dans l’exercice de la leçon."
+            "explanation": "Tirage simultané : $C_5^3 = \\frac{5 \\times 4 \\times 3}{3 \\times 2 \\times 1} = 10$."
           }
         },
         {
@@ -1816,11 +1816,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Choisir le bon modèle de tirage",
           "stepTheme": "Choisir le bon modèle de tirage",
           "stepBadge": "Choisir le bon modèle de tirage",
-          "paragraphText": "• Piège : un même tirage peut cacher trois modèles différents selon qu’il est simultané, sans remise ou avec remise.\nDans la situation d’évaluation de la leçon, les trois nombres obtenus sont $6$, $12$ et $16$ : le tirage le plus avantageux n’est pas le même selon le modèle.",
+          "paragraphText": "• Piège : un même tirage peut cacher trois modèles différents selon qu’il est simultané, sans remise ou avec remise.\nPour deux cartons tirés parmi quatre, on obtient $6$, $12$ et $16$ résultats : le nombre de cas dépend du modèle.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p08_q7",
             "type": "mcq",
-            "prompt": "Dans la situation d’évaluation, quel tirage de deux cartons parmi quatre est le plus avantageux ?",
+            "prompt": "Une urne contient quatre cartons numérotés de $1$ à $4$ ; on en tire deux. Quel tirage donne le plus de résultats possibles ?",
             "options": [
               "Le tirage simultané",
               "Le tirage successif sans remise",
@@ -1844,7 +1844,7 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
             "$20$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Tirage simultané : $C_5^3 = 10$, comme dans l’exercice de la leçon."
+          "explanation": "Tirage simultané : $C_5^3 = \\frac{5 \\times 4 \\times 3}{3 \\times 2 \\times 1} = 10$."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p08_q2",
@@ -1914,7 +1914,7 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p08_q7",
           "type": "mcq",
-          "prompt": "Dans la situation d’évaluation, quel tirage de deux cartons parmi quatre est le plus avantageux ?",
+          "prompt": "Une urne contient quatre cartons numérotés de $1$ à $4$ ; on en tire deux. Quel tirage donne le plus de résultats possibles ?",
           "options": [
             "Le tirage simultané",
             "Le tirage successif sans remise",

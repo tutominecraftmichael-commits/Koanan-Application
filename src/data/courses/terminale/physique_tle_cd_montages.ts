@@ -79,7 +79,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "Elle est proportionnelle à la tension différentielle"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le régime « comparateur » du §I.2 ; les montages dérivateur et intégrateur travaillent eux en régime linéaire."
+            "explanation": "En régime de saturation (comparateur), la sortie vaut ±Vsat ; les montages dérivateur et intégrateur, eux, travaillent en régime linéaire."
           }
         },
         {
@@ -100,7 +100,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "i− = i+ = le courant de sortie"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la première propriété caractéristique du §I.2, notée i− = 0 et i+ = 0 sur les schémas de la situation."
+            "explanation": "Les courants d'entrée d'un AOP idéal sont nuls : i− = 0 et i+ = 0."
           }
         },
         {
@@ -192,7 +192,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "Elle est proportionnelle à la tension différentielle"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le régime « comparateur » du §I.2 ; les montages dérivateur et intégrateur travaillent eux en régime linéaire."
+          "explanation": "En régime de saturation (comparateur), la sortie vaut ±Vsat ; les montages dérivateur et intégrateur, eux, travaillent en régime linéaire."
         },
         {
           "id": "terminale_c_physique_l11_montages_p01_q3",
@@ -205,7 +205,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "i− = i+ = le courant de sortie"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la première propriété caractéristique du §I.2, notée i− = 0 et i+ = 0 sur les schémas de la situation."
+          "explanation": "Les courants d'entrée d'un AOP idéal sont nuls : i− = 0 et i+ = 0."
         },
         {
           "id": "terminale_c_physique_l11_montages_p01_q4",
@@ -296,7 +296,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "En parallèle de l'alimentation"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le schéma du §II.1 ; échanger C et R donne le montage intégrateur."
+            "explanation": "Dans le dérivateur, le condensateur est à l'entrée et le résistor en contre-réaction ; échanger C et R donne le montage intégrateur."
           }
         },
         {
@@ -317,7 +317,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "q = RC·ue"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la première étape de la démonstration du §II.2 : uC = ue car Ud = 0."
+            "explanation": "En régime linéaire, Ud = 0 : la tension aux bornes du condensateur est uC = ue."
           }
         },
         {
@@ -338,7 +338,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "i = 0 car l'AOP est idéal"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la dérivation de q = C·ue (§II.2) ; le courant i n'est pas nul, seuls les courants d'entrée de l'AOP le sont."
+            "explanation": "On dérive q = C·ue : i = C·due/dt. Ce courant n'est pas nul ; seuls les courants d'entrée de l'AOP le sont."
           }
         },
         {
@@ -359,7 +359,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "$u_S = -RC \\times du_e/dt$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la relation encadrée du §II.2 ; la deuxième expression est celle de l'intégrateur."
+            "explanation": "Pour le dérivateur, uS = −RC × due/dt ; l'expression avec une intégrale est celle de l'intégrateur."
           }
         },
         {
@@ -417,7 +417,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "En parallèle de l'alimentation"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le schéma du §II.1 ; échanger C et R donne le montage intégrateur."
+          "explanation": "Dans le dérivateur, le condensateur est à l'entrée et le résistor en contre-réaction ; échanger C et R donne le montage intégrateur."
         },
         {
           "id": "terminale_c_physique_l11_montages_p02_q2",
@@ -430,7 +430,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "q = RC·ue"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la première étape de la démonstration du §II.2 : uC = ue car Ud = 0."
+          "explanation": "En régime linéaire, Ud = 0 : la tension aux bornes du condensateur est uC = ue."
         },
         {
           "id": "terminale_c_physique_l11_montages_p02_q3",
@@ -443,7 +443,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "i = 0 car l'AOP est idéal"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la dérivation de q = C·ue (§II.2) ; le courant i n'est pas nul, seuls les courants d'entrée de l'AOP le sont."
+          "explanation": "On dérive q = C·ue : i = C·due/dt. Ce courant n'est pas nul ; seuls les courants d'entrée de l'AOP le sont."
         },
         {
           "id": "terminale_c_physique_l11_montages_p02_q4",
@@ -456,7 +456,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "$u_S = -RC \\times du_e/dt$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la relation encadrée du §II.2 ; la deuxième expression est celle de l'intégrateur."
+          "explanation": "Pour le dérivateur, uS = −RC × due/dt ; l'expression avec une intégrale est celle de l'intégrateur."
         },
         {
           "id": "terminale_c_physique_l11_montages_p02_q5",
@@ -529,7 +529,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "Constante nulle"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le cas pratique du §II.3 : la dérivée de rampes alternées est un créneau."
+            "explanation": "La dérivée de rampes alternées (montée puis descente linéaires) est une tension en créneaux."
           }
         },
         {
@@ -622,7 +622,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           "stepTitle": "L'intérêt du dérivateur",
           "stepTheme": "L'intérêt du dérivateur",
           "stepBadge": "L'intérêt du dérivateur",
-          "paragraphText": "Le §IV résume l'intérêt du montage : un dérivateur permet de transformer une tension d'entrée en sa dérivée.\nOn s'en sert par exemple pour détecter des variations rapides ou transformer des formes de signaux, comme dans les circuits intégrés des TIC évoqués en situation d'apprentissage.",
+          "paragraphText": "Intérêt du montage : un dérivateur permet de transformer une tension d'entrée en sa dérivée.\nIl sert par exemple à détecter les variations brusques d'un signal.",
           "exercise": {
             "id": "terminale_c_physique_l11_montages_p03_q6",
             "type": "mcq",
@@ -634,7 +634,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "Sa valeur absolue"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la première phrase du §IV « Intérêt des montages »."
+            "explanation": "Un montage dérivateur transforme une tension d'entrée en sa dérivée."
           }
         }
       ],
@@ -650,7 +650,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "Constante nulle"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le cas pratique du §II.3 : la dérivée de rampes alternées est un créneau."
+          "explanation": "La dérivée de rampes alternées (montée puis descente linéaires) est une tension en créneaux."
         },
         {
           "id": "terminale_c_physique_l11_montages_p03_q2",
@@ -715,7 +715,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "Sa valeur absolue"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la première phrase du §IV « Intérêt des montages »."
+          "explanation": "Un montage dérivateur transforme une tension d'entrée en sa dérivée."
         }
       ]
     },
@@ -809,7 +809,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "uS = −q/C"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la maille de sortie du §III.2 : le signe moins vient du montage inverseur."
+            "explanation": "La maille de sortie donne uS = −uC : le signe moins vient du montage inverseur."
           }
         },
         {
@@ -914,7 +914,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "uS = −q/C"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la maille de sortie du §III.2 : le signe moins vient du montage inverseur."
+          "explanation": "La maille de sortie donne uS = −uC : le signe moins vient du montage inverseur."
         },
         {
           "id": "terminale_c_physique_l11_montages_p04_q4",
@@ -1000,7 +1000,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "Constante"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le cas pratique du §III.3 : l'intégrale de paliers alternés forme un triangle."
+            "explanation": "L'intégrale de paliers alternés (créneaux) forme une tension triangulaire."
           }
         },
         {
@@ -1105,7 +1105,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "La sortie se bloque à ±Vsat et la relation d'intégration n'est plus valable"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la limite imposée par la propriété US < Vsat du régime linéaire (§I.2)."
+            "explanation": "En régime linéaire, il faut |uS| < Vsat : au-delà, la sortie se bloque et l'intégration n'est plus valable."
           }
         }
       ],
@@ -1121,7 +1121,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "Constante"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le cas pratique du §III.3 : l'intégrale de paliers alternés forme un triangle."
+          "explanation": "L'intégrale de paliers alternés (créneaux) forme une tension triangulaire."
         },
         {
           "id": "terminale_c_physique_l11_montages_p05_q2",
@@ -1186,7 +1186,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "La sortie se bloque à ±Vsat et la relation d'intégration n'est plus valable"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la limite imposée par la propriété US < Vsat du régime linéaire (§I.2)."
+          "explanation": "En régime linéaire, il faut |uS| < Vsat : au-delà, la sortie se bloque et l'intégration n'est plus valable."
         }
       ]
     },
@@ -1281,9 +1281,9 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "propriete",
-          "stepTitle": "L'intérêt des deux montages (§IV)",
-          "stepTheme": "L'intérêt des deux montages (§IV)",
-          "stepBadge": "L'intérêt des deux montages (§IV)",
+          "stepTitle": "L'intérêt des deux montages",
+          "stepTheme": "L'intérêt des deux montages",
+          "stepBadge": "L'intérêt des deux montages",
           "paragraphText": "Intérêt des montages : un montage dérivateur permet de transformer une tension d'entrée en sa dérivée.\nUn montage intégrateur permet de transformer une tension d'entrée en sa primitive : ce sont des calculateurs analogiques élémentaires.",
           "exercise": {
             "id": "terminale_c_physique_l11_montages_p06_q4",
@@ -1296,7 +1296,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "Sa primitive"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la seconde phrase du §IV « Intérêt des montages »."
+            "explanation": "Un montage intégrateur transforme une tension d'entrée en sa primitive."
           }
         },
         {
@@ -1326,7 +1326,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           "stepTitle": "Le lien avec les circuits intégrés des TIC",
           "stepTheme": "Le lien avec les circuits intégrés des TIC",
           "stepBadge": "Le lien avec les circuits intégrés des TIC",
-          "paragraphText": "La situation d'apprentissage rappelle que des circuits intégrés réalisent toutes sortes d'opérations, en particulier des dérivations et des intégrations.\nLes deux montages de la leçon sont les briques élémentaires de ce calcul analogique sur les signaux.",
+          "paragraphText": "Des circuits intégrés à amplificateurs opérationnels réalisent toutes sortes d'opérations, en particulier des dérivations et des intégrations.\nOn les trouve dans les appareils électroniques et les technologies de l'information et de la communication.",
           "exercise": {
             "id": "terminale_c_physique_l11_montages_p06_q6",
             "type": "mcq",
@@ -1338,7 +1338,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
               "Des mesures de température uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le cadre donné par la situation d'apprentissage (conférence sur les TIC)."
+            "explanation": "Grâce aux AOP, les circuits intégrés réalisent des opérations mathématiques comme la dérivation et l'intégration."
           }
         }
       ],
@@ -1393,7 +1393,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "Sa primitive"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la seconde phrase du §IV « Intérêt des montages »."
+          "explanation": "Un montage intégrateur transforme une tension d'entrée en sa primitive."
         },
         {
           "id": "terminale_c_physique_l11_montages_p06_q5",
@@ -1419,7 +1419,7 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "Des mesures de température uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le cadre donné par la situation d'apprentissage (conférence sur les TIC)."
+          "explanation": "Grâce aux AOP, les circuits intégrés réalisent des opérations mathématiques comme la dérivation et l'intégration."
         }
       ]
     }
