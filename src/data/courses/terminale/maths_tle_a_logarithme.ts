@@ -11,7 +11,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
   ],
   "order": 3,
   "title": "Leçon 3 : Logarithme népérien",
-  "summary": "Lors d'une campagne de dépistage de la fièvre typhoïde, la probabilité d'avoir au moins un élève non atteint après $n$ élèves examinés est $1 - (0{,}325)^n$ : pour savoir à partir de combien d'élèves cette probabilité dépasse $98\\%$, la classe découvre la fonction logarithme népérien, ses propriétés et la résolution d'équations et d'inéquations.",
+  "summary": "Lors d'une campagne de dépistage de la fièvre typhoïde, la probabilité d'avoir au moins un élève non atteint après $n$ élèves examinés est $1 - (0{,}325)^n$ : pour savoir à partir de combien d'élèves cette probabilité dépasse $98\\%$, on découvre la fonction logarithme népérien, ses propriétés et la façon de résoudre des équations et des inéquations.",
   "contentVersion": 2,
   "source": "https://lyc.ecole-ci.org/course/view.php?id=1617",
   "points": [
@@ -34,7 +34,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Vrai ou faux (exercice de fixation corrigé)",
+        "title": "Vrai ou faux sur la fonction ln",
         "statement": "Réponds par vrai ou par faux : l'ensemble de définition de $x \\mapsto \\ln(x)$ est $\\mathbb{R}$ ; $\\ln(1) = 0$ ; pour tout $x > 0$, $\\ln'(x) = \\frac{1}{x}$ ; $\\ln$ est la dérivée sur $]0 ; +\\infty[$ de $x \\mapsto \\frac{1}{x}$ ; l'image d'un nombre négatif par $\\ln$ existe.",
         "methodSteps": [
           "L'ensemble de définition est $]0 ; +\\infty[$, pas $\\mathbb{R}$ : première affirmation fausse.",
@@ -136,7 +136,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           "stepTitle": "Pas d'image pour un nombre négatif",
           "stepTheme": "Pas d'image pour un nombre négatif",
           "stepBadge": "Pas d'image pour un nombre négatif",
-          "paragraphText": "Piège : croire que l'image d'un nombre réel négatif par la fonction $\\ln$ existe.\nL'exercice de fixation corrigé répond faux : $\\ln$ n'est définie que sur $]0 ; +\\infty[$, donc un nombre négatif, comme $0$, n'a pas d'image par $\\ln$.",
+          "paragraphText": "Piège : croire que l'image d'un nombre réel négatif par la fonction $\\ln$ existe.\nC'est faux : $\\ln$ n'est définie que sur $]0 ; +\\infty[$, donc un nombre négatif, comme $0$, n'a pas d'image par $\\ln$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p01_q5",
             "type": "mcq",
@@ -157,11 +157,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           "stepTitle": "Qui est la dérivée de qui ?",
           "stepTheme": "Qui est la dérivée de qui ?",
           "stepBadge": "Qui est la dérivée de qui ?",
-          "paragraphText": "Dans l'exercice de fixation, l'affirmation « la fonction logarithme népérien est la dérivée sur $]0 ; +\\infty[$ de la fonction $x \\mapsto \\frac{1}{x}$ » est corrigée faux.\nC'est l'inverse : la fonction $x \\mapsto \\frac{1}{x}$ est la dérivée de $\\ln$.",
+          "paragraphText": "L'affirmation « la fonction logarithme népérien est la dérivée sur $]0 ; +\\infty[$ de la fonction $x \\mapsto \\frac{1}{x}$ » est fausse.\nC'est l'inverse : la fonction $x \\mapsto \\frac{1}{x}$ est la dérivée de $\\ln$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p01_q6",
             "type": "mcq",
-            "prompt": "D'après l'exercice de fixation corrigé, l'affirmation « $\\ln$ est la dérivée de $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ » est :",
+            "prompt": "L'affirmation « $\\ln$ est la dérivée de $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ » est :",
             "options": [
               "Vraie",
               "Fausse : c'est $x \\mapsto \\frac{1}{x}$ qui est la dérivée de $\\ln$",
@@ -169,7 +169,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
               "Fausse, car $\\ln$ n'est pas dérivable"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La correction de l'exercice répond faux : la dérivée de $\\ln$ est $x \\mapsto \\frac{1}{x}$, et non l'inverse."
+            "explanation": "Faux : la dérivée de $\\ln$ est $x \\mapsto \\frac{1}{x}$, et non l'inverse."
           }
         }
       ],
@@ -242,7 +242,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p01_q6",
           "type": "mcq",
-          "prompt": "D'après l'exercice de fixation corrigé, l'affirmation « $\\ln$ est la dérivée de $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ » est :",
+          "prompt": "L'affirmation « $\\ln$ est la dérivée de $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ » est :",
           "options": [
             "Vraie",
             "Fausse : c'est $x \\mapsto \\frac{1}{x}$ qui est la dérivée de $\\ln$",
@@ -250,7 +250,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
             "Fausse, car $\\ln$ n'est pas dérivable"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La correction de l'exercice répond faux : la dérivée de $\\ln$ est $x \\mapsto \\frac{1}{x}$, et non l'inverse."
+          "explanation": "Faux : la dérivée de $\\ln$ est $x \\mapsto \\frac{1}{x}$, et non l'inverse."
         }
       ]
     },
@@ -272,7 +272,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Exprimer en fonction de ln 2 et ln 3 (exercice 1 corrigé)",
+        "title": "Exprimer en fonction de ln 2 et ln 3",
         "statement": "Exprime en fonction de $\\ln 2$ et $\\ln 3$ chacun des nombres $A = \\ln(24)$, $B = \\ln\\left(\\frac{2}{3}\\right)$ et $C = \\ln(3^5) - \\ln(2^4)$.",
         "methodSteps": [
           "$A = \\ln(24) = \\ln(2^3 \\times 3) = \\ln(2^3) + \\ln 3 = 3 \\ln 2 + \\ln 3$.",
@@ -330,7 +330,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           "stepTitle": "Regrouper en un seul logarithme",
           "stepTheme": "Regrouper en un seul logarithme",
           "stepBadge": "Regrouper en un seul logarithme",
-          "paragraphText": "Exemple de la leçon (exercice 2) : $D = \\ln(5) + \\ln(3)$ se regroupe grâce à la propriété du produit.\nOn obtient un seul logarithme, sous la forme $\\ln(k)$ avec $k$ strictement positif.",
+          "paragraphText": "Exemple : $D = \\ln(5) + \\ln(3)$ se regroupe grâce à la propriété du produit.\nOn obtient un seul logarithme, sous la forme $\\ln(k)$ avec $k$ strictement positif.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p02_q3",
             "type": "mcq",
@@ -342,7 +342,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
               "$5 \\ln 3$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "$\\ln(5) + \\ln(3) = \\ln(5 \\times 3) = \\ln(15)$, d'après la solution de l'exercice 2."
+            "explanation": "$\\ln(5) + \\ln(3) = \\ln(5 \\times 3) = \\ln(15)$."
           }
         },
         {
@@ -351,7 +351,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           "stepTitle": "Un quotient déguisé en différence",
           "stepTheme": "Un quotient déguisé en différence",
           "stepBadge": "Un quotient déguisé en différence",
-          "paragraphText": "Exemple de la leçon (exercice 2) : $E = \\ln(2) - \\ln(0{,}1)$ se regroupe grâce à la propriété du quotient.\nAttention à la virgule décimale française dans $0{,}1$.",
+          "paragraphText": "Exemple : $E = \\ln(2) - \\ln(0{,}1)$ se regroupe grâce à la propriété du quotient.\nAttention à la virgule décimale dans $0{,}1$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p02_q4",
             "type": "mcq",
@@ -363,7 +363,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
               "$\\ln(20)$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "$\\ln(2) - \\ln(0{,}1) = \\ln\\left(\\frac{2}{0{,}1}\\right) = \\ln(20)$, d'après la solution de l'exercice 2."
+            "explanation": "$\\ln(2) - \\ln(0{,}1) = \\ln\\left(\\frac{2}{0{,}1}\\right) = \\ln(20)$."
           }
         },
         {
@@ -393,7 +393,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           "stepTitle": "Une puissance devant le logarithme",
           "stepTheme": "Une puissance devant le logarithme",
           "stepBadge": "Une puissance devant le logarithme",
-          "paragraphText": "Exemple de la leçon (exercice 2) : $F = 4 \\ln 5$ s'écrit sous la forme $\\ln(k)$ grâce à la propriété $\\ln(a^n) = n \\ln(a)$ utilisée dans l'autre sens.\nLe coefficient devant le logarithme devient un exposant.",
+          "paragraphText": "Exemple : $F = 4 \\ln 5$ s'écrit sous la forme $\\ln(k)$ grâce à la propriété $\\ln(a^n) = n \\ln(a)$ utilisée dans l'autre sens.\nLe coefficient devant le logarithme devient un exposant.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p02_q6",
             "type": "mcq",
@@ -405,7 +405,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
               "$\\ln 125$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "$4 \\ln 5 = \\ln(5^4) = \\ln(625)$, d'après la solution de l'exercice 2."
+            "explanation": "$4 \\ln 5 = \\ln(5^4) = \\ln(625)$."
           }
         }
       ],
@@ -447,7 +447,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
             "$5 \\ln 3$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "$\\ln(5) + \\ln(3) = \\ln(5 \\times 3) = \\ln(15)$, d'après la solution de l'exercice 2."
+          "explanation": "$\\ln(5) + \\ln(3) = \\ln(5 \\times 3) = \\ln(15)$."
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p02_q4",
@@ -460,7 +460,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
             "$\\ln(20)$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "$\\ln(2) - \\ln(0{,}1) = \\ln\\left(\\frac{2}{0{,}1}\\right) = \\ln(20)$, d'après la solution de l'exercice 2."
+          "explanation": "$\\ln(2) - \\ln(0{,}1) = \\ln\\left(\\frac{2}{0{,}1}\\right) = \\ln(20)$."
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p02_q5",
@@ -486,7 +486,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
             "$\\ln 125$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "$4 \\ln 5 = \\ln(5^4) = \\ln(625)$, d'après la solution de l'exercice 2."
+          "explanation": "$4 \\ln 5 = \\ln(5^4) = \\ln(625)$."
         }
       ]
     },
@@ -508,7 +508,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Étudier la fonction f définie par f(x) = 2x + ln x (exercice corrigé)",
+        "title": "Étudier la fonction f définie par f(x) = 2x + ln x",
         "statement": "Soit la fonction $f$ de $\\mathbb{R}$ vers $\\mathbb{R}$ définie par $f(x) = 2x + \\ln x$. Détermine son ensemble de définition $D_f$, calcule $f'(x)$ et étudie son sens de variation.",
         "methodSteps": [
           "$x \\in D_f$ équivaut à $x > 0$, donc $D_f = ]0 ; +\\infty[$.",
@@ -641,7 +641,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
               "$1$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "D'après la solution de la leçon : $x$ tend vers $+\\infty$ et $\\ln x$ tend vers $+\\infty$, donc la somme tend vers $+\\infty$."
+            "explanation": "$x$ tend vers $+\\infty$ et $\\ln x$ tend vers $+\\infty$, donc la somme tend vers $+\\infty$."
           }
         },
         {
@@ -743,7 +743,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
             "$1$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "D'après la solution de la leçon : $x$ tend vers $+\\infty$ et $\\ln x$ tend vers $+\\infty$, donc la somme tend vers $+\\infty$."
+          "explanation": "$x$ tend vers $+\\infty$ et $\\ln x$ tend vers $+\\infty$, donc la somme tend vers $+\\infty$."
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p03_q7",
@@ -778,7 +778,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Résoudre ln(2x − 1) = ln(x + 5) (exemple corrigé)",
+        "title": "Résoudre ln(2x − 1) = ln(x + 5)",
         "statement": "Résous dans $\\mathbb{R}$ l'équation $\\ln(2x - 1) = \\ln(x + 5)$.",
         "methodSteps": [
           "Ensemble de validité : $x$ est dans $V$ équivaut à $2x - 1 > 0$ et $x + 5 > 0$, c'est-à-dire $x > \\frac{1}{2}$ et $x > -5$, donc $V = ]\\frac{1}{2} ; +\\infty[$.",
@@ -1048,7 +1048,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Une primitive de la forme u' sur u (exercice corrigé)",
+        "title": "Une primitive de la forme u' sur u",
         "statement": "Détermine sur $I = ]0 ; +\\infty[$ les primitives de la fonction $f$ définie par $f(x) = \\frac{2x + 1}{x^2 + x + 3}$.",
         "methodSteps": [
           "On pose $u(x) = x^2 + x + 3$ ; alors $u'(x) = 2x + 1$.",
@@ -1097,7 +1097,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
               "$5 \\ln(5x + 2)$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $u(x) = 5x + 2$ et $u'(x) = 5$ : $f'(x) = \\frac{u'(x)}{u(x)} = \\frac{5}{5x + 2}$, d'après la solution de la leçon."
+            "explanation": "Avec $u(x) = 5x + 2$ et $u'(x) = 5$ : $f'(x) = \\frac{u'(x)}{u(x)} = \\frac{5}{5x + 2}$."
           }
         },
         {
@@ -1118,7 +1118,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
               "$4x - 1$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Avec $u'(x) = 4x - 1$ : $f'(x) = \\frac{4x - 1}{2x^2 - x - 1}$, d'après la solution de la leçon."
+            "explanation": "Avec $u'(x) = 4x - 1$ : $f'(x) = \\frac{4x - 1}{2x^2 - x - 1}$."
           }
         },
         {
@@ -1210,7 +1210,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
             "$5 \\ln(5x + 2)$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $u(x) = 5x + 2$ et $u'(x) = 5$ : $f'(x) = \\frac{u'(x)}{u(x)} = \\frac{5}{5x + 2}$, d'après la solution de la leçon."
+          "explanation": "Avec $u(x) = 5x + 2$ et $u'(x) = 5$ : $f'(x) = \\frac{u'(x)}{u(x)} = \\frac{5}{5x + 2}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p05_q3",
@@ -1223,7 +1223,7 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
             "$4x - 1$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Avec $u'(x) = 4x - 1$ : $f'(x) = \\frac{4x - 1}{2x^2 - x - 1}$, d'après la solution de la leçon."
+          "explanation": "Avec $u'(x) = 4x - 1$ : $f'(x) = \\frac{4x - 1}{2x^2 - x - 1}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p05_q4",
