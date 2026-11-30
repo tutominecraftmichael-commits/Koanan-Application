@@ -590,7 +590,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "stepTitle": "Lire les caractéristiques d'une équation horaire",
           "stepTheme": "Lire les caractéristiques d'une équation horaire",
           "stepBadge": "Lire les caractéristiques d'une équation horaire",
-          "paragraphText": "Pour x = 2 × 10⁻²·cos(40πt − π/6), l'identification donne une amplitude de 2 cm et une pulsation de 40π rad/s.\nLa solution en déduit T₀ = 0,05 s, N₀ = 20 Hz et φ = −π/6 rad.",
+          "paragraphText": "Pour x = 2 × 10⁻²·cos(40πt − π/6), l'identification donne une amplitude de 2 cm et une pulsation de 40π rad/s.\nOn en déduit T₀ = 0,05 s, N₀ = 20 Hz et φ = −π/6 rad.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p03_q4",
             "type": "mcq",
@@ -1209,7 +1209,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
       "id": "terminale_c_physique_l05_oscillations_p06",
       "order": 6,
       "title": "Amortissement et application : la suspension automobile",
-      "summary": "Avec des forces dissipatives, l'énergie et l'amplitude diminuent ; la documentation montre le rôle conjoint du ressort et de l'amortisseur dans une suspension.",
+      "summary": "Avec des forces dissipatives, l'énergie et l'amplitude diminuent ; dans une suspension automobile, le ressort et l'amortisseur jouent des rôles complémentaires.",
       "conceptExplanation": "Le cas amorti se résume ainsi : lorsque l'oscillateur mécanique n'est pas amorti, son énergie totale est constante ; si les oscillations sont amorties, cette énergie diminue.\nDans ce cas, l'amplitude des oscillations diminue à cause des pertes d'énergie, et pour compenser ces pertes, un apport extérieur d'énergie est nécessaire (oscillations entretenues).\nLa suspension automobile illustre le compromis réel : le ressort absorbe les irrégularités de la route pour maintenir les roues en contact avec le sol et filtrer les chocs, tandis que l'amortisseur, qui travaille de concert avec lui, limite ses oscillations en dissipant l'énergie.",
       "keyRule": "Amorti : Em et amplitude décroissent ; entretenu : un apport extérieur compense les pertes.",
       "formulas": [
@@ -1299,11 +1299,11 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "stepTitle": "Le rôle du ressort de suspension",
           "stepTheme": "Le rôle du ressort de suspension",
           "stepBadge": "Le rôle du ressort de suspension",
-          "paragraphText": "La documentation précise que le ressort de suspension absorbe les irrégularités de la route.\nIl maintient ainsi les roues en contact avec le sol, pour une bonne tenue de route, et filtre les chocs pour le confort des passagers.",
+          "paragraphText": "Le ressort de suspension absorbe les irrégularités de la route.\nIl maintient ainsi les roues en contact avec le sol, pour une bonne tenue de route, et filtre les chocs pour le confort des passagers.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p06_q4",
             "type": "mcq",
-            "prompt": "D'après la documentation, le ressort de suspension d'une automobile sert à :",
+            "prompt": "Le ressort de suspension d'une automobile sert à :",
             "options": [
               "Faire avancer le véhicule",
               "Freiner les roues",
@@ -1320,7 +1320,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "stepTitle": "Le rôle de l'amortisseur",
           "stepTheme": "Le rôle de l'amortisseur",
           "stepBadge": "Le rôle de l'amortisseur",
-          "paragraphText": "Le ressort seul oscillerait longuement après chaque choc ; la documentation indique qu'il travaille de concert avec l'amortisseur.\nL'énergie accumulée dans les roues est progressivement dissipée dans les oscillations : l'amortisseur limite les oscillations du ressort.",
+          "paragraphText": "Le ressort seul oscillerait longuement après chaque choc ; il travaille donc de concert avec l'amortisseur.\nL'énergie accumulée dans les roues est progressivement dissipée : l'amortisseur limite les oscillations du ressort.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p06_q5",
             "type": "mcq",
@@ -1332,7 +1332,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
               "Entretenir les oscillations sans perte"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la conclusion de la documentation : ressort et amortisseur travaillent de concert."
+            "explanation": "L'amortisseur dissipe l'énergie : il limite les oscillations du ressort, avec lequel il travaille de concert."
           }
         },
         {
@@ -1400,7 +1400,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l05_oscillations_p06_q4",
           "type": "mcq",
-          "prompt": "D'après la documentation, le ressort de suspension d'une automobile sert à :",
+          "prompt": "Le ressort de suspension d'une automobile sert à :",
           "options": [
             "Faire avancer le véhicule",
             "Freiner les roues",
@@ -1421,7 +1421,7 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "Entretenir les oscillations sans perte"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la conclusion de la documentation : ressort et amortisseur travaillent de concert."
+          "explanation": "L'amortisseur dissipe l'énergie : il limite les oscillations du ressort, avec lequel il travaille de concert."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p06_q6",

@@ -29,7 +29,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
       ],
       "workedExample": {
         "title": "Parité de $f(x) = 3x^4 - |x| + 1$",
-        "statement": "Étudie la parité de la fonction $f$ définie par $f(x) = 3x^4 - |x| + 1$ (exercice de la leçon).",
+        "statement": "Étudie la parité de la fonction $f$ définie par $f(x) = 3x^4 - |x| + 1$.",
         "methodSteps": [
           "$D_f = \\mathbb{R}$, qui est symétrique par rapport à $0$.",
           "On calcule $f(-x) = 3(-x)^4 - |-x| + 1$.",
@@ -107,7 +107,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "stepTitle": "L’interprétation graphique de la parité",
           "stepTheme": "L’interprétation graphique de la parité",
           "stepBadge": "L’interprétation graphique de la parité",
-          "paragraphText": "• Propriété : $f$ est paire si et seulement si la droite $(OJ)$ est un axe de symétrie de $(C_f)$ dans un repère orthogonal.\nC’est ce critère que l’exercice de fixation utilise en lisant la courbe.",
+          "paragraphText": "• Propriété : $f$ est paire si et seulement si la droite $(OJ)$ est un axe de symétrie de $(C_f)$ dans un repère orthogonal.\nOn peut donc reconnaître une fonction paire en lisant sa courbe.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p01_q4",
             "type": "mcq",
@@ -128,7 +128,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "stepTitle": "Étudier seulement sur la partie positive",
           "stepTheme": "Étudier seulement sur la partie positive",
           "stepBadge": "Étudier seulement sur la partie positive",
-          "paragraphText": "• Remarque de la leçon : lorsque $f$ est paire, il suffit de l’étudier sur $D_f \\cap [0 ; +\\infty[$.\nLa courbe obtenue est ensuite complétée par la symétrie par rapport à la droite $(OJ)$.",
+          "paragraphText": "• Remarque : lorsque $f$ est paire, il suffit de l’étudier sur $D_f \\cap [0 ; +\\infty[$.\nLa courbe obtenue est ensuite complétée par la symétrie par rapport à la droite $(OJ)$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p01_q5",
             "type": "mcq",
@@ -149,7 +149,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "stepTitle": "Un ensemble non symétrique exclut la parité",
           "stepTheme": "Un ensemble non symétrique exclut la parité",
           "stepBadge": "Un ensemble non symétrique exclut la parité",
-          "paragraphText": "• Remarque de la leçon : un ensemble $E$ est symétrique par rapport à zéro lorsque tout $x$ de $E$ y a aussi son opposé $-x$.\nSans cette condition sur $D_f$, la fonction ne peut être ni paire ni impaire, comme dans un exercice où $D_f$ est $\\mathbb{R}$ privé de $1$.",
+          "paragraphText": "• Remarque : un ensemble $E$ est symétrique par rapport à zéro lorsque tout $x$ de $E$ y a aussi son opposé $-x$.\nSans cette condition sur $D_f$, la fonction ne peut être ni paire ni impaire, comme dans un exercice où $D_f$ est $\\mathbb{R}$ privé de $1$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p01_q6",
             "type": "mcq",
@@ -262,7 +262,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
       ],
       "workedExample": {
         "title": "Imparité de $f(x) = \\frac{x^3}{x^2 - 1}$",
-        "statement": "Étudie la parité de la fonction définie par $f(x) = \\frac{x^3}{x^2 - 1}$ (exercice de la leçon).",
+        "statement": "Étudie la parité de la fonction définie par $f(x) = \\frac{x^3}{x^2 - 1}$.",
         "methodSteps": [
           "$D_f$ est $\\mathbb{R}$ privé de $-1$ et de $1$, ensemble symétrique par rapport à $0$.",
           "On calcule $f(-x) = \\frac{(-x)^3}{(-x)^2 - 1} = \\frac{-x^3}{x^2 - 1}$.",
@@ -340,7 +340,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "stepTitle": "L’interprétation graphique de l’imparité",
           "stepTheme": "L’interprétation graphique de l’imparité",
           "stepBadge": "L’interprétation graphique de l’imparité",
-          "paragraphText": "• Propriété : $f$ est impaire si et seulement si le point $O$ est un centre de symétrie de $(C_f)$.\nC’est le critère lu sur la courbe dans l’exercice de fixation.",
+          "paragraphText": "• Propriété : $f$ est impaire si et seulement si le point $O$ est un centre de symétrie de $(C_f)$.\nOn peut donc reconnaître une fonction impaire en lisant sa courbe.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p02_q4",
             "type": "mcq",
@@ -361,7 +361,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "stepTitle": "Compléter par la symétrie centrale",
           "stepTheme": "Compléter par la symétrie centrale",
           "stepBadge": "Compléter par la symétrie centrale",
-          "paragraphText": "• Remarque de la leçon : lorsque $f$ est impaire, il suffit de l’étudier sur $D_f \\cap [0 ; +\\infty[$.\nLa courbe est ensuite complétée par la symétrie par rapport au point $O$.",
+          "paragraphText": "• Remarque : lorsque $f$ est impaire, il suffit de l’étudier sur $D_f \\cap [0 ; +\\infty[$.\nLa courbe est ensuite complétée par la symétrie par rapport au point $O$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p02_q5",
             "type": "mcq",
@@ -382,7 +382,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "stepTitle": "Ni paire ni impaire",
           "stepTheme": "Ni paire ni impaire",
           "stepBadge": "Ni paire ni impaire",
-          "paragraphText": "• Exercice de la leçon : pour $f(x) = x^2 + 4x - 8$, on a $f(-x) = x^2 - 4x - 8$.\nCette image n’est ni $f(x)$ ni $-f(x)$ : la fonction n’est ni paire ni impaire, bien que $D_f = \\mathbb{R}$ soit symétrique.",
+          "paragraphText": "• Exemple : pour $f(x) = x^2 + 4x - 8$, on a $f(-x) = x^2 - 4x - 8$.\nCette image n’est ni $f(x)$ ni $-f(x)$ : la fonction n’est ni paire ni impaire, bien que $D_f = \\mathbb{R}$ soit symétrique.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p02_q6",
             "type": "mcq",
@@ -394,7 +394,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
               "Ni paire ni impaire"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "L’exercice conclut que $f(-x)$ diffère à la fois de $f(x)$ et de $-f(x)$."
+            "explanation": "$f(-x) = x^2 - 4x - 8$ diffère à la fois de $f(x)$ et de $-f(x)$."
           }
         }
       ],
@@ -475,7 +475,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
             "Ni paire ni impaire"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "L’exercice conclut que $f(-x)$ diffère à la fois de $f(x)$ et de $-f(x)$."
+          "explanation": "$f(-x) = x^2 - 4x - 8$ diffère à la fois de $f(x)$ et de $-f(x)$."
         }
       ]
     },
@@ -498,7 +498,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
       ],
       "workedExample": {
         "title": "Axe de symétrie de $f(x) = x^2 - 4x + 7$",
-        "statement": "Démontre que la droite d’équation $x = 2$ est un axe de symétrie de la courbe de $f(x) = x^2 - 4x + 7$ (exercice de la leçon).",
+        "statement": "Démontre que la droite d’équation $x = 2$ est un axe de symétrie de la courbe de $f(x) = x^2 - 4x + 7$.",
         "methodSteps": [
           "On pose $g(x) = f(x + 2)$ ; le calcul donne $g(x) = x^2 + 3$.",
           "$D_g = \\mathbb{R}$ est symétrique par rapport à $0$.",
@@ -534,7 +534,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "stepTitle": "L’axe $x = 3$ pour $f(x) = -2(x - 3)^2 + 5$",
           "stepTheme": "L’axe $x = 3$ pour $f(x) = -2(x - 3)^2 + 5$",
           "stepBadge": "L’axe $x = 3$ pour $f(x) = -2(x - 3)^2 + 5$",
-          "paragraphText": "• Exercice de fixation : avec $a = 3$, le symétrique de $x$ est $6 - x$, qui appartient à $\\mathbb{R}$.\nOn vérifie $f(6 - x) = -2(3 - x)^2 + 5 = -2(x - 3)^2 + 5 = f(x)$ : la droite est un axe de symétrie.",
+          "paragraphText": "• Exemple : pour $f(x) = -2(x - 3)^2 + 5$ et $a = 3$, le symétrique de $x$ est $6 - x$, qui appartient à $\\mathbb{R}$.\nOn vérifie $f(6 - x) = -2(3 - x)^2 + 5 = -2(x - 3)^2 + 5 = f(x)$ : la droite est un axe de symétrie.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p03_q2",
             "type": "mcq",
@@ -576,11 +576,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "stepTitle": "Le centre $A(2 ; 3)$ pour $g(x) = (x - 2)^3 + 3$",
           "stepTheme": "Le centre $A(2 ; 3)$ pour $g(x) = (x - 2)^3 + 3$",
           "stepBadge": "Le centre $A(2 ; 3)$ pour $g(x) = (x - 2)^3 + 3$",
-          "paragraphText": "• Exercice de fixation : avec $a = 2$, le symétrique de $x$ est $4 - x$.\nOn obtient $g(4 - x) + g(x) = 6$, car $(2 - x)^3 = -(x - 2)^3$ : la somme vaut $2b$ avec $b = 3$.",
+          "paragraphText": "• Exemple : pour $g(x) = (x - 2)^3 + 3$ et $a = 2$, le symétrique de $x$ est $4 - x$.\nOn obtient $g(4 - x) + g(x) = 6$, car $(2 - x)^3 = -(x - 2)^3$ : la somme vaut $2b$ avec $b = 3$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p03_q4",
             "type": "mcq",
-            "prompt": "Pour cet exercice, la somme $g(4 - x) + g(x)$ vaut :",
+            "prompt": "Pour $g(x) = (x - 2)^3 + 3$, la somme $g(4 - x) + g(x)$ vaut :",
             "options": [
               "$6$",
               "$0$",
@@ -677,7 +677,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p03_q4",
           "type": "mcq",
-          "prompt": "Pour cet exercice, la somme $g(4 - x) + g(x)$ vaut :",
+          "prompt": "Pour $g(x) = (x - 2)^3 + 3$, la somme $g(4 - x) + g(x)$ vaut :",
           "options": [
             "$6$",
             "$0$",
@@ -731,7 +731,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
       ],
       "workedExample": {
         "title": "Période de $f(x) = \\cos\\left(3x - \\frac{\\pi}{5}\\right)$",
-        "statement": "Démontre que la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = \\cos\\left(3x - \\frac{\\pi}{5}\\right)$ est périodique de période $\\frac{2\\pi}{3}$ (exercice de la leçon).",
+        "statement": "Démontre que la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = \\cos\\left(3x - \\frac{\\pi}{5}\\right)$ est périodique de période $\\frac{2\\pi}{3}$.",
         "methodSteps": [
           "$D_f = \\mathbb{R}$, donc $x + \\frac{2\\pi}{3}$ et $x - \\frac{2\\pi}{3}$ appartiennent à $D_f$.",
           "On calcule l’argument : $3\\left(x + \\frac{2\\pi}{3}\\right) - \\frac{\\pi}{5} = 3x - \\frac{\\pi}{5} + 2\\pi$.",
@@ -809,7 +809,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "stepTitle": "Les multiples d’une période",
           "stepTheme": "Les multiples d’une période",
           "stepBadge": "Les multiples d’une période",
-          "paragraphText": "• Remarque de la leçon : si $T$ est une période de $f$, alors $f(x + kT) = f(x)$ pour tout entier relatif $k$ non nul.\nOn peut donc translater par n’importe quel multiple entier de la période.",
+          "paragraphText": "• Remarque : si $T$ est une période de $f$, alors $f(x + kT) = f(x)$ pour tout entier relatif $k$ non nul.\nOn peut donc translater par n’importe quel multiple entier de la période.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p04_q4",
             "type": "mcq",
@@ -830,7 +830,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "stepTitle": "Restreindre l’étude à une période",
           "stepTheme": "Restreindre l’étude à une période",
           "stepBadge": "Restreindre l’étude à une période",
-          "paragraphText": "• Remarque de la leçon : si $f$ est périodique de période $T$, il suffit de l’étudier sur $D_f \\cap [a ; a + T[$.\nLa courbe est ensuite complétée par les translations de vecteurs associés à $T$ et à $-T$ le long de l’axe des abscisses.",
+          "paragraphText": "• Remarque : si $f$ est périodique de période $T$, il suffit de l’étudier sur $D_f \\cap [a ; a + T[$.\nLa courbe est ensuite complétée par les translations de vecteurs associés à $T$ et à $-T$ le long de l’axe des abscisses.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p04_q5",
             "type": "mcq",
@@ -953,7 +953,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
       "order": 5,
       "title": "Asymptote oblique",
       "summary": "Définir une asymptote oblique, la démontrer par la limite de l’écart et étudier la position de la courbe.",
-      "conceptExplanation": "Soit $a$ et $b$ des nombres réels avec $a \\neq 0$. Lorsque la limite en $+\\infty$ de $f(x) - (ax + b)$ est $0$, on dit que la droite d’équation $y = ax + b$ est une asymptote oblique à $(C_f)$ en $+\\infty$, et de même en $-\\infty$.\nExemple de la leçon : pour $f(x) = \\frac{2x^2 + 3x - 1}{x - 1}$, la division donne $f(x) = 2x + 5 + \\frac{4}{x - 1}$ ; l’écart $\\frac{4}{x - 1}$ tend vers $0$ aux deux infinis, donc la droite $y = 2x + 5$ est une asymptote en $+\\infty$ et en $-\\infty$. Le signe de l’écart donne en outre la position de la courbe par rapport à l’asymptote.",
+      "conceptExplanation": "Soit $a$ et $b$ des nombres réels avec $a \\neq 0$. Lorsque la limite en $+\\infty$ de $f(x) - (ax + b)$ est $0$, on dit que la droite d’équation $y = ax + b$ est une asymptote oblique à $(C_f)$ en $+\\infty$, et de même en $-\\infty$.\nExemple : pour $f(x) = \\frac{2x^2 + 3x - 1}{x - 1}$, la division donne $f(x) = 2x + 5 + \\frac{4}{x - 1}$ ; l’écart $\\frac{4}{x - 1}$ tend vers $0$ aux deux infinis, donc la droite $y = 2x + 5$ est une asymptote en $+\\infty$ et en $-\\infty$. Le signe de l’écart donne en outre la position de la courbe par rapport à l’asymptote.",
       "keyRule": "Une asymptote oblique se prouve par un écart qui tend vers zéro, et le signe de cet écart donne la position de la courbe.",
       "formulas": [
         {
@@ -964,7 +964,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
       ],
       "workedExample": {
         "title": "Asymptote de $f(x) = \\frac{x^2 - 3x + 3}{x - 2}$",
-        "statement": "Détermine les réels $a$, $b$ et $c$ tels que $f(x) = ax + b + \\frac{c}{x - 2}$, puis justifie l’asymptote oblique de la courbe (exercice de la leçon).",
+        "statement": "Détermine les réels $a$, $b$ et $c$ tels que $f(x) = ax + b + \\frac{c}{x - 2}$, puis justifie l’asymptote oblique de la courbe.",
         "methodSteps": [
           "La division euclidienne de $x^2 - 3x + 3$ par $x - 2$ donne $f(x) = x - 1 + \\frac{1}{x - 2}$.",
           "Donc $a = 1$, $b = -1$ et $c = 1$.",
@@ -1021,11 +1021,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "stepTitle": "Obtenir la forme réduite par division",
           "stepTheme": "Obtenir la forme réduite par division",
           "stepBadge": "Obtenir la forme réduite par division",
-          "paragraphText": "• Exercice de la leçon : pour $f(x) = \\frac{2x^2 + 3x - 1}{x - 1}$, la division euclidienne donne une partie affine et un reste divisé par $x - 1$.\nOn obtient $f(x) = 2x + 5 + \\frac{4}{x - 1}$ pour tout $x$ de $D_f$.",
+          "paragraphText": "• Exemple : pour $f(x) = \\frac{2x^2 + 3x - 1}{x - 1}$, la division euclidienne donne une partie affine et un reste divisé par $x - 1$.\nOn obtient $f(x) = 2x + 5 + \\frac{4}{x - 1}$ pour tout $x$ de $D_f$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p05_q3",
             "type": "mcq",
-            "prompt": "Pour cette fonction, la forme réduite est :",
+            "prompt": "Pour $f(x) = \\frac{2x^2 + 3x - 1}{x - 1}$, la forme réduite est :",
             "options": [
               "$f(x) = 2x + 5 + \\frac{4}{x - 1}$",
               "$f(x) = 2x - 5 + \\frac{4}{x - 1}$",
@@ -1039,14 +1039,14 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "L’asymptote de cette fonction rationnelle",
-          "stepTheme": "L’asymptote de cette fonction rationnelle",
-          "stepBadge": "L’asymptote de cette fonction rationnelle",
-          "paragraphText": "• Suite de l’exercice : l’écart entre $f(x)$ et $2x + 5$ est $\\frac{4}{x - 1}$, dont la limite en $+\\infty$ et en $-\\infty$ est $0$.\nLa droite d’équation $y = 2x + 5$ est donc une asymptote à $(C_f)$ aux deux infinis.",
+          "stepTitle": "L’asymptote d’une fonction rationnelle",
+          "stepTheme": "L’asymptote d’une fonction rationnelle",
+          "stepBadge": "L’asymptote d’une fonction rationnelle",
+          "paragraphText": "• Pour $f(x) = 2x + 5 + \\frac{4}{x - 1}$, l’écart entre $f(x)$ et $2x + 5$ est $\\frac{4}{x - 1}$, dont la limite en $+\\infty$ et en $-\\infty$ est $0$.\nLa droite d’équation $y = 2x + 5$ est donc une asymptote à $(C_f)$ aux deux infinis.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p05_q4",
             "type": "mcq",
-            "prompt": "La droite asymptote à cette courbe est d’équation :",
+            "prompt": "La courbe de $f(x) = \\frac{2x^2 + 3x - 1}{x - 1} = 2x + 5 + \\frac{4}{x - 1}$ admet une droite asymptote d’équation :",
             "options": [
               "$y = 2x - 5$",
               "$y = x + 5$",
@@ -1063,11 +1063,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "stepTitle": "La position par rapport à l’asymptote",
           "stepTheme": "La position par rapport à l’asymptote",
           "stepBadge": "La position par rapport à l’asymptote",
-          "paragraphText": "• Exercice de la leçon : pour $f(x) = \\frac{x^2 - 3x + 3}{x - 2} = x - 1 + \\frac{1}{x - 2}$, l’écart à l’asymptote $y = x - 1$ est $\\frac{1}{x - 2}$.\nSur $]2 ; +\\infty[$ cet écart est positif : la courbe est au-dessus de l’asymptote.",
+          "paragraphText": "• Exemple : pour $f(x) = \\frac{x^2 - 3x + 3}{x - 2} = x - 1 + \\frac{1}{x - 2}$, l’écart à l’asymptote $y = x - 1$ est $\\frac{1}{x - 2}$.\nSur $]2 ; +\\infty[$ cet écart est positif : la courbe est au-dessus de l’asymptote.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p05_q5",
             "type": "mcq",
-            "prompt": "Pour cette fonction, sur $]2 ; +\\infty[$, la courbe est par rapport à son asymptote oblique :",
+            "prompt": "Pour $f(x) = x - 1 + \\frac{1}{x - 2}$, sur $]2 ; +\\infty[$, la courbe est par rapport à son asymptote oblique $y = x - 1$ :",
             "options": [
               "Au-dessous",
               "Confondue",
@@ -1130,7 +1130,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p05_q3",
           "type": "mcq",
-          "prompt": "Pour cette fonction, la forme réduite est :",
+          "prompt": "Pour $f(x) = \\frac{2x^2 + 3x - 1}{x - 1}$, la forme réduite est :",
           "options": [
             "$f(x) = 2x + 5 + \\frac{4}{x - 1}$",
             "$f(x) = 2x - 5 + \\frac{4}{x - 1}$",
@@ -1143,7 +1143,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p05_q4",
           "type": "mcq",
-          "prompt": "La droite asymptote à cette courbe est d’équation :",
+          "prompt": "La courbe de $f(x) = \\frac{2x^2 + 3x - 1}{x - 1} = 2x + 5 + \\frac{4}{x - 1}$ admet une droite asymptote d’équation :",
           "options": [
             "$y = 2x - 5$",
             "$y = x + 5$",
@@ -1156,7 +1156,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p05_q5",
           "type": "mcq",
-          "prompt": "Pour cette fonction, sur $]2 ; +\\infty[$, la courbe est par rapport à son asymptote oblique :",
+          "prompt": "Pour $f(x) = x - 1 + \\frac{1}{x - 2}$, sur $]2 ; +\\infty[$, la courbe est par rapport à son asymptote oblique $y = x - 1$ :",
           "options": [
             "Au-dessous",
             "Confondue",
@@ -1185,8 +1185,8 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
       "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06",
       "order": 6,
       "title": "Étude complète d’une fonction et applications",
-      "summary": "Mener l’étude complète d’une fonction rationnelle des exercices (limites, asymptotes, dérivée, symétrie) et l’appliquer au coût de production.",
-      "conceptExplanation": "L’étude complète menée dans les exercices de la leçon suit un plan constant : ensemble de définition, limites aux bornes avec interprétation graphique des asymptotes, dérivée et sens de variation, tableau de variation, élément de symétrie éventuel, puis construction de la courbe.\nExemple traité : pour $f(x) = \\frac{2x - 1}{x + 1}$, la limite aux infinis est $2$ (asymptote horizontale $y = 2$), les limites en $-1$ sont infinies (asymptote verticale $x = -1$), la dérivée $\\frac{3}{(x + 1)^2}$ est positive donc $f$ est croissante sur chaque intervalle de son domaine, et le point $A(-1 ; 2)$ est un centre de symétrie. Application : l’étude de $U(x) = x - 10 + \\frac{900}{x}$ sur $[10 ; 100]$ donne un minimum de $50$ atteint en $30$ ampoules.",
+      "summary": "Mener l’étude complète d’une fonction rationnelle (limites, asymptotes, dérivée, symétrie) et l’appliquer au coût de production.",
+      "conceptExplanation": "L’étude complète d’une fonction suit un plan constant : ensemble de définition, limites aux bornes avec interprétation graphique des asymptotes, dérivée et sens de variation, tableau de variation, élément de symétrie éventuel, puis construction de la courbe.\nExemple traité : pour $f(x) = \\frac{2x - 1}{x + 1}$, la limite aux infinis est $2$ (asymptote horizontale $y = 2$), les limites en $-1$ sont infinies (asymptote verticale $x = -1$), la dérivée $\\frac{3}{(x + 1)^2}$ est positive donc $f$ est croissante sur chaque intervalle de son domaine, et le point $A(-1 ; 2)$ est un centre de symétrie. Application : l’étude de $U(x) = x - 10 + \\frac{900}{x}$ sur $[10 ; 100]$ donne un minimum de $50$ atteint en $30$ ampoules.",
       "keyRule": "Une étude complète enchaîne limites, asymptotes, dérivée, variations et symétries avant de conclure, y compris dans une application concrète.",
       "formulas": [
         {
@@ -1197,7 +1197,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
       ],
       "workedExample": {
         "title": "Étude de $f(x) = \\frac{2x - 1}{x + 1}$",
-        "statement": "Mène l’étude de la fonction $f$ définie sur $\\mathbb{R}$ privé de $-1$ par $f(x) = \\frac{2x - 1}{x + 1}$ (exercice de la leçon).",
+        "statement": "Mène l’étude de la fonction $f$ définie sur $\\mathbb{R}$ privé de $-1$ par $f(x) = \\frac{2x - 1}{x + 1}$.",
         "methodSteps": [
           "Les limites en $-\\infty$ et en $+\\infty$ valent $2$ : asymptote horizontale $y = 2$.",
           "En $-1$, les limites sont $+\\infty$ à gauche et $-\\infty$ à droite : asymptote verticale $x = -1$.",
@@ -1213,7 +1213,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "stepTitle": "Les limites aux infinis et l’asymptote horizontale",
           "stepTheme": "Les limites aux infinis et l’asymptote horizontale",
           "stepBadge": "Les limites aux infinis et l’asymptote horizontale",
-          "paragraphText": "• Exercice de la leçon : pour $f(x) = \\frac{2x - 1}{x + 1}$, les limites en $-\\infty$ et en $+\\infty$ valent $2$.\nLa droite d’équation $y = 2$ est donc une asymptote horizontale aux deux infinis.",
+          "paragraphText": "• Exemple : pour $f(x) = \\frac{2x - 1}{x + 1}$, les limites en $-\\infty$ et en $+\\infty$ valent $2$.\nLa droite d’équation $y = 2$ est donc une asymptote horizontale aux deux infinis.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06_q1",
             "type": "mcq",
@@ -1234,11 +1234,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "stepTitle": "Les limites en la valeur interdite",
           "stepTheme": "Les limites en la valeur interdite",
           "stepBadge": "Les limites en la valeur interdite",
-          "paragraphText": "• Suite de l’exercice : en $-1$ par valeurs inférieures, la limite est $+\\infty$ ; par valeurs supérieures, elle est $-\\infty$.\nLa droite d’équation $x = -1$ est donc une asymptote verticale à la courbe.",
+          "paragraphText": "• Pour $f(x) = \\frac{2x - 1}{x + 1}$ : en $-1$ par valeurs inférieures, la limite est $+\\infty$ ; par valeurs supérieures, elle est $-\\infty$.\nLa droite d’équation $x = -1$ est donc une asymptote verticale à la courbe.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06_q2",
             "type": "mcq",
-            "prompt": "Les limites de cette fonction en $-1$ entraînent :",
+            "prompt": "Pour $f(x) = \\frac{2x - 1}{x + 1}$, les limites infinies en $-1$ entraînent :",
             "options": [
               "Une asymptote horizontale $y = -1$",
               "Une asymptote verticale $x = -1$",
@@ -1255,11 +1255,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "stepTitle": "La dérivée et les variations",
           "stepTheme": "La dérivée et les variations",
           "stepBadge": "La dérivée et les variations",
-          "paragraphText": "• Suite de l’exercice : la dérivée est $f^\\prime(x) = \\frac{3}{(x + 1)^2}$, strictement positive sur $D_f$.\nLa fonction est donc croissante sur chacun des intervalles $]-\\infty ; -1[$ et $]-1 ; +\\infty[$.",
+          "paragraphText": "• Pour $f(x) = \\frac{2x - 1}{x + 1}$, la dérivée est $f^\\prime(x) = \\frac{3}{(x + 1)^2}$, strictement positive sur $D_f$.\nLa fonction est donc croissante sur chacun des intervalles $]-\\infty ; -1[$ et $]-1 ; +\\infty[$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06_q3",
             "type": "mcq",
-            "prompt": "Pour cette fonction, $f^\\prime(x)$ vaut :",
+            "prompt": "Pour $f(x) = \\frac{2x - 1}{x + 1}$, $f^\\prime(x)$ vaut :",
             "options": [
               "$\\frac{-3}{(x + 1)^2}$",
               "$\\frac{2}{(x + 1)^2}$",
@@ -1276,11 +1276,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "stepTitle": "Un centre de symétrie dans l’étude complète",
           "stepTheme": "Un centre de symétrie dans l’étude complète",
           "stepBadge": "Un centre de symétrie dans l’étude complète",
-          "paragraphText": "• Fin de l’exercice : en posant $g(x) = f(x - 1) - 2$, on obtient une fonction impaire.\nLe point $A(-1 ; 2)$ est donc un centre de symétrie de la courbe, au croisement des deux asymptotes.",
+          "paragraphText": "• Pour $f(x) = \\frac{2x - 1}{x + 1}$, en posant $g(x) = f(x - 1) - 2$, on obtient $g(x) = -\\frac{3}{x}$, une fonction impaire.\nLe point $A(-1 ; 2)$ est donc un centre de symétrie de la courbe, au croisement des deux asymptotes.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06_q4",
             "type": "mcq",
-            "prompt": "Le point centre de symétrie de cette courbe est :",
+            "prompt": "Le centre de symétrie de la courbe de $f(x) = \\frac{2x - 1}{x + 1}$ est :",
             "options": [
               "$A(0 ; 2)$",
               "$A(-1 ; 2)$",
@@ -1297,11 +1297,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "stepTitle": "L’application au coût de production",
           "stepTheme": "L’application au coût de production",
           "stepBadge": "L’application au coût de production",
-          "paragraphText": "• Situation complexe de la leçon : le coût est $U(x) = x - 10 + \\frac{900}{x}$ sur $[10 ; 100]$.\nSa dérivée est $U^\\prime(x) = 1 - \\frac{900}{x^2}$, du signe de $(x - 30)(x + 30)$ sur cet intervalle.",
+          "paragraphText": "• Application : le coût est $U(x) = x - 10 + \\frac{900}{x}$ sur $[10 ; 100]$.\nSa dérivée est $U^\\prime(x) = 1 - \\frac{900}{x^2}$, du signe de $(x - 30)(x + 30)$ sur cet intervalle.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06_q5",
             "type": "mcq",
-            "prompt": "Pour cette fonction de coût, $U^\\prime(x)$ vaut :",
+            "prompt": "Pour la fonction de coût $U(x) = x - 10 + \\frac{900}{x}$ sur $[10 ; 100]$, $U^\\prime(x)$ vaut :",
             "options": [
               "$1 + \\frac{900}{x^2}$",
               "$1 - \\frac{900}{x}$",
@@ -1318,11 +1318,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "stepTitle": "Conclure par le minimum de l’étude",
           "stepTheme": "Conclure par le minimum de l’étude",
           "stepBadge": "Conclure par le minimum de l’étude",
-          "paragraphText": "• Conclusion de la situation complexe : $U$ décroît puis croît sur $[10 ; 100]$, et son minimum est $50$, atteint en $30$.\nLe nombre d’ampoules à fabriquer pour minimiser le coût est donc $30$, pas la valeur qui annule seulement la dérivée sans contrôle du tableau.",
+          "paragraphText": "• Conclusion : $U$ décroît puis croît sur $[10 ; 100]$, et son minimum est $50$, atteint en $30$.\nLe nombre d’ampoules à fabriquer pour minimiser le coût est donc $30$, pas la valeur qui annule seulement la dérivée sans contrôle du tableau.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06_q6",
             "type": "mcq",
-            "prompt": "Le coût minimal de la situation complexe est atteint pour un nombre d’ampoules égal à :",
+            "prompt": "Le coût de fabrication de $x$ ampoules est $U(x) = x - 10 + \\frac{900}{x}$ sur $[10 ; 100]$. Le coût minimal est atteint pour un nombre d’ampoules égal à :",
             "options": [
               "$10$",
               "$30$",
@@ -1351,7 +1351,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06_q2",
           "type": "mcq",
-          "prompt": "Les limites de cette fonction en $-1$ entraînent :",
+          "prompt": "Pour $f(x) = \\frac{2x - 1}{x + 1}$, les limites infinies en $-1$ entraînent :",
           "options": [
             "Une asymptote horizontale $y = -1$",
             "Une asymptote verticale $x = -1$",
@@ -1364,7 +1364,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06_q3",
           "type": "mcq",
-          "prompt": "Pour cette fonction, $f^\\prime(x)$ vaut :",
+          "prompt": "Pour $f(x) = \\frac{2x - 1}{x + 1}$, $f^\\prime(x)$ vaut :",
           "options": [
             "$\\frac{-3}{(x + 1)^2}$",
             "$\\frac{2}{(x + 1)^2}$",
@@ -1377,7 +1377,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06_q4",
           "type": "mcq",
-          "prompt": "Le point centre de symétrie de cette courbe est :",
+          "prompt": "Le centre de symétrie de la courbe de $f(x) = \\frac{2x - 1}{x + 1}$ est :",
           "options": [
             "$A(0 ; 2)$",
             "$A(-1 ; 2)$",
@@ -1390,7 +1390,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06_q5",
           "type": "mcq",
-          "prompt": "Pour cette fonction de coût, $U^\\prime(x)$ vaut :",
+          "prompt": "Pour la fonction de coût $U(x) = x - 10 + \\frac{900}{x}$ sur $[10 ; 100]$, $U^\\prime(x)$ vaut :",
           "options": [
             "$1 + \\frac{900}{x^2}$",
             "$1 - \\frac{900}{x}$",
@@ -1403,7 +1403,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06_q6",
           "type": "mcq",
-          "prompt": "Le coût minimal de la situation complexe est atteint pour un nombre d’ampoules égal à :",
+          "prompt": "Le coût de fabrication de $x$ ampoules est $U(x) = x - 10 + \\frac{900}{x}$ sur $[10 ; 100]$. Le coût minimal est atteint pour un nombre d’ampoules égal à :",
           "options": [
             "$10$",
             "$30$",

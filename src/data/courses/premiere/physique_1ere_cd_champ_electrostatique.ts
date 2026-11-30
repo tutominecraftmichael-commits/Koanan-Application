@@ -40,7 +40,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "Des forces à distance",
           "stepTheme": "Des forces à distance",
           "stepBadge": "Des forces à distance",
-          "paragraphText": "• Forces électrostatiques : forces à distance que deux corps électrisés exercent l’un sur l’autre.\nElles n’exigent aucun contact matériel entre les corps chargés, comme le montre la décharge entre nuages de la situation d’apprentissage.",
+          "paragraphText": "• Forces électrostatiques : forces à distance que deux corps électrisés exercent l’un sur l’autre.\nElles n’exigent aucun contact matériel entre les corps chargés, comme le montre la décharge entre nuages lors d’un orage.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p01_q1",
             "type": "mcq",
@@ -100,14 +100,14 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "Les éclairs de la situation d’apprentissage",
-          "stepTheme": "Les éclairs de la situation d’apprentissage",
-          "stepBadge": "Les éclairs de la situation d’apprentissage",
-          "paragraphText": "Pendant la saison des pluies à Dabou, les éclairs qui illuminent le ciel sont attribués, dans la situation, à une décharge entre des nuages chargés.\nL’aîné d’Essoh explique qu’il existe des champs électrostatiques entre ces nuages : c’est la notion que la leçon va définir.",
+          "stepTitle": "Les éclairs d’un orage",
+          "stepTheme": "Les éclairs d’un orage",
+          "stepBadge": "Les éclairs d’un orage",
+          "paragraphText": "Pendant la saison des pluies, les éclairs qui illuminent le ciel sont dus à une décharge entre des nuages chargés.\nEntre ces nuages existent des champs électrostatiques : c’est la notion que l’on va définir.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p01_q4",
             "type": "mcq",
-            "prompt": "Dans la situation d’apprentissage, les éclairs sont dus, d’après l’aîné d’Essoh, à :",
+            "prompt": "Pendant un orage, les éclairs qui illuminent le ciel sont dus à :",
             "options": [
               "Une décharge entre des nuages chargés, entre lesquels existent des champs électrostatiques",
               "La rotation de la Terre",
@@ -115,7 +115,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "La chaleur du Soleil"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est l’explication rapportée dans la situation d’apprentissage, qui motive toute la leçon."
+            "explanation": "Les éclairs sont des décharges entre nuages chargés, entre lesquels existent des champs électrostatiques."
           }
         },
         {
@@ -204,7 +204,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p01_q4",
           "type": "mcq",
-          "prompt": "Dans la situation d’apprentissage, les éclairs sont dus, d’après l’aîné d’Essoh, à :",
+          "prompt": "Pendant un orage, les éclairs qui illuminent le ciel sont dus à :",
           "options": [
             "Une décharge entre des nuages chargés, entre lesquels existent des champs électrostatiques",
             "La rotation de la Terre",
@@ -212,7 +212,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "La chaleur du Soleil"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est l’explication rapportée dans la situation d’apprentissage, qui motive toute la leçon."
+          "explanation": "Les éclairs sont des décharges entre nuages chargés, entre lesquels existent des champs électrostatiques."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p01_q5",
@@ -374,7 +374,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "Toujours égale à la charge élémentaire"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $\\vec{F} = q \\times \\vec{E}$, une force opposée au champ impose un signe négatif à q : c’est le cas de la question 2 de l’activité."
+            "explanation": "Avec $\\vec{F} = q \\times \\vec{E}$, une force opposée au champ impose un signe négatif à q."
           }
         },
         {
@@ -463,7 +463,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "Toujours égale à la charge élémentaire"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $\\vec{F} = q \\times \\vec{E}$, une force opposée au champ impose un signe négatif à q : c’est le cas de la question 2 de l’activité."
+          "explanation": "Avec $\\vec{F} = q \\times \\vec{E}$, une force opposée au champ impose un signe négatif à q."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p02_q6",
@@ -1068,7 +1068,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "Change de direction selon sa position"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Ce sont les propositions 2 et 5, jugées vraies dans la résolution ; les propositions 1 et 4, sur la dépendance à la position, sont fausses car le champ est le même en tout point."
+            "explanation": "Le champ est le même en tout point : la force $F = q \\times E$ a une valeur constante et, pour une charge positive, elle est dirigée de la plaque positive vers la plaque négative ; elle ne dépend pas de la position."
           }
         },
         {
@@ -1157,7 +1157,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "Change de direction selon sa position"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Ce sont les propositions 2 et 5, jugées vraies dans la résolution ; les propositions 1 et 4, sur la dépendance à la position, sont fausses car le champ est le même en tout point."
+          "explanation": "Le champ est le même en tout point : la force $F = q \\times E$ a une valeur constante et, pour une charge positive, elle est dirigée de la plaque positive vers la plaque négative ; elle ne dépend pas de la position."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p05_q6",
@@ -1307,7 +1307,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "15°"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La force double, donc la tangente de l’angle double aussi : la résolution obtient 49,10°."
+            "explanation": "La force double, donc la tangente de l’angle double aussi : $\\tan \\alpha = 2 \\tan 30° \\approx 1{,}155$, soit $\\alpha \\approx 49{,}10°$."
           }
         },
         {
@@ -1396,7 +1396,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "15°"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La force double, donc la tangente de l’angle double aussi : la résolution obtient 49,10°."
+          "explanation": "La force double, donc la tangente de l’angle double aussi : $\\tan \\alpha = 2 \\tan 30° \\approx 1{,}155$, soit $\\alpha \\approx 49{,}10°$."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p06_q6",

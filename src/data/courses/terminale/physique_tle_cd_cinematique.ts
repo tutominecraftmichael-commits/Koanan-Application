@@ -24,14 +24,14 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
       "keyRule": "Trois outils pour décrire un mouvement : le référentiel, le repère d'espace (positions) et le repère de temps (dates).",
       "formulas": [],
       "workedExample": {
-        "title": "Le coureur de la situation d'apprentissage",
+        "title": "Décrire le mouvement d'un coureur",
         "statement": "Un élève parcourt une piste rectiligne puis une piste curviligne. Comment décrire son mouvement ?",
         "methodSteps": [
           "On choisit un référentiel, par exemple le sol (la piste).",
           "On y attache un repère d'espace pour repérer les positions successives du coureur.",
           "L'ensemble de ces positions forme sa trajectoire : d'abord une droite, puis une courbe."
         ],
-        "conclusion": "C'est la démarche d'enregistrement que la classe met en place pour déterminer les équations horaires des mouvements."
+        "conclusion": "Pour décrire ce mouvement, on enregistre les positions successives du coureur afin de déterminer les équations horaires."
       },
       "structuredSteps": [
         {
@@ -388,11 +388,11 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           "stepTitle": "Ne pas confondre équations horaires et trajectoire",
           "stepTheme": "Ne pas confondre équations horaires et trajectoire",
           "stepBadge": "Ne pas confondre équations horaires et trajectoire",
-          "paragraphText": "Piège : pour x = t et y = −t²/2 + 2 (activité 1), la trajectoire n'est pas une droite.\nEn éliminant t (t = x), on obtient y = −x²/2 + 2 : c'est une parabole.",
+          "paragraphText": "Piège : pour x = t et y = −t²/2 + 2, la trajectoire n'est pas une droite.\nEn éliminant t (t = x), on obtient y = −x²/2 + 2 : c'est une parabole.",
           "exercise": {
             "id": "terminale_c_physique_l01_cinematique_p02_q6",
             "type": "mcq",
-            "prompt": "Le mobile de l'activité 1 (x = t ; y = −t²/2 + 2) décrit une trajectoire :",
+            "prompt": "Un mobile a pour équations horaires x = t et y = −t²/2 + 2. Il décrit une trajectoire :",
             "options": [
               "Rectiligne",
               "Parabolique, d'équation y = −x²/2 + 2",
@@ -473,7 +473,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l01_cinematique_p02_q6",
           "type": "mcq",
-          "prompt": "Le mobile de l'activité 1 (x = t ; y = −t²/2 + 2) décrit une trajectoire :",
+          "prompt": "Un mobile a pour équations horaires x = t et y = −t²/2 + 2. Il décrit une trajectoire :",
           "options": [
             "Rectiligne",
             "Parabolique, d'équation y = −x²/2 + 2",
@@ -832,7 +832,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           "stepTitle": "Lire ax, v0x et x₀ dans une équation",
           "stepTheme": "Lire ax, v0x et x₀ dans une équation",
           "stepBadge": "Lire ax, v0x et x₀ dans une équation",
-          "paragraphText": "Pour x = 2t² − t + 1, on identifie à x = ½ax t² + v0x t + x₀.\nLe coefficient de t² vaut ½ax = 2, donc ax = 4 m/s² ; v0x = −1 m/s et x₀ = 1 m (activité 4).",
+          "paragraphText": "Pour x = 2t² − t + 1, on identifie à x = ½ax t² + v0x t + x₀.\nLe coefficient de t² vaut ½ax = 2, donc ax = 4 m/s² ; v0x = −1 m/s et x₀ = 1 m.",
           "exercise": {
             "id": "terminale_c_physique_l01_cinematique_p04_q4",
             "type": "mcq",
@@ -844,7 +844,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "4 m/s²"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "ax = 2 × (coefficient de t²) = 2 × 2 = 4 m/s² : identification faite dans l'activité 4."
+            "explanation": "ax = 2 × (coefficient de t²) = 2 × 2 = 4 m/s²."
           }
         },
         {
@@ -941,7 +941,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "4 m/s²"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "ax = 2 × (coefficient de t²) = 2 × 2 = 4 m/s² : identification faite dans l'activité 4."
+          "explanation": "ax = 2 × (coefficient de t²) = 2 × 2 = 4 m/s²."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p04_q5",
@@ -1223,13 +1223,13 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
       "keyRule": "Rattrapage : égaliser les deux équations horaires xA(t) = xB(t) et ne garder que la solution physiquement acceptable.",
       "formulas": [
         {
-          "name": "Équations horaires de la situation",
+          "name": "Équations horaires du rattrapage",
           "formula": "x_A(t) = 3t^2 \\quad ; \\quad x_B(t) = 25t",
           "note": "A en MRUV depuis l'arrêt ; B en MRU à 25 m/s."
         }
       ],
       "workedExample": {
-        "title": "Le tableau de l'activité 5 : reconnaître un mouvement",
+        "title": "Reconnaître un mouvement à ses vecteurs",
         "statement": "Associe chaque caractéristique au type de mouvement : (a) le vecteur-vitesse est constant ; (b) le vecteur-accélération est constant ; (c) le vecteur-accélération est centripète.",
         "methodSteps": [
           "(a) Vecteur-vitesse constant : mouvement rectiligne uniforme.",
@@ -1266,11 +1266,11 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           "stepTitle": "Les équations horaires de A",
           "stepTheme": "Les équations horaires de A",
           "stepBadge": "Les équations horaires de A",
-          "paragraphText": "Pour A : v0A = 0 et x0A = 0, avec aA = 6 m/s².\nLa résolution établit vA(t) = 6t et xA(t) = 3t² (car ½ × 6 = 3).",
+          "paragraphText": "Pour A : v0A = 0 et x0A = 0, avec aA = 6 m/s².\nOn établit vA(t) = 6t et xA(t) = 3t² (car ½ × 6 = 3).",
           "exercise": {
             "id": "terminale_c_physique_l01_cinematique_p06_q2",
             "type": "mcq",
-            "prompt": "L'équation horaire de l'automobile A est :",
+            "prompt": "Une automobile A part de l'arrêt depuis la borne O avec une accélération constante de 6 m/s². Son équation horaire est :",
             "options": [
               "xA(t) = 6t",
               "xA(t) = 3t²",
@@ -1291,7 +1291,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l01_cinematique_p06_q3",
             "type": "mcq",
-            "prompt": "L'automobile A rattrape le minibus B à la date :",
+            "prompt": "L'automobile A part de l'arrêt en O avec aA = 6 m/s², au moment où le minibus B passe en O à la vitesse constante de 25 m/s. A rattrape B à la date :",
             "options": [
               "tR = 25 s",
               "tR = 4,17 s",
@@ -1299,7 +1299,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "tR = 6 s"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La résolution donne tR ≈ 8,33 s, en écartant la solution t = 0 du départ."
+            "explanation": "3t² = 25t donne t = 0 (le départ) ou tR = 25/3 ≈ 8,33 s."
           }
         },
         {
@@ -1308,11 +1308,11 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           "stepTitle": "La distance de rattrapage",
           "stepTheme": "La distance de rattrapage",
           "stepBadge": "La distance de rattrapage",
-          "paragraphText": "À la date tR, les deux véhicules ont parcouru la même distance depuis la borne O.\nLa résolution calcule dR = 25 × tR = 208,25 m.",
+          "paragraphText": "À la date tR, les deux véhicules ont parcouru la même distance depuis la borne O.\nOn calcule dR = 25 × tR = 208,25 m.",
           "exercise": {
             "id": "terminale_c_physique_l01_cinematique_p06_q4",
             "type": "mcq",
-            "prompt": "La distance parcourue par chaque véhicule au moment du rattrapage vaut :",
+            "prompt": "Le minibus B roule à 25 m/s constants et l'automobile A le rattrape à tR = 8,33 s, les deux étant partis de la borne O. La distance parcourue par chaque véhicule au moment du rattrapage vaut :",
             "options": [
               "25 m",
               "120 m",
@@ -1320,7 +1320,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "208,25 m"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "dR = xB(tR) = 25 × 8,33 ≈ 208,25 m d'après la résolution."
+            "explanation": "dR = xB(tR) = 25 × 8,33 ≈ 208,25 m."
           }
         },
         {
@@ -1329,11 +1329,11 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           "stepTitle": "La vitesse de A au dépassement",
           "stepTheme": "La vitesse de A au dépassement",
           "stepBadge": "La vitesse de A au dépassement",
-          "paragraphText": "La vitesse de A à tR vaut vAR = 6 × tR ≈ 50 m/s.\nConvertie, cela donne 180 km/h, alors que la vitesse maximale autorisée sur les autoroutes ivoiriennes est de 120 km/h.",
+          "paragraphText": "La vitesse de A à tR vaut vAR = 6 × tR ≈ 50 m/s.\nConvertie, cela donne 180 km/h, alors que la vitesse est souvent limitée à 120 km/h sur autoroute.",
           "exercise": {
             "id": "terminale_c_physique_l01_cinematique_p06_q5",
             "type": "mcq",
-            "prompt": "La vitesse de l'automobile A au moment du dépassement vaut environ :",
+            "prompt": "L'automobile A, partie de l'arrêt avec aA = 6 m/s², dépasse le minibus à tR = 8,33 s. Sa vitesse à cet instant vaut environ :",
             "options": [
               "50 m/s, soit 180 km/h",
               "25 m/s, soit 90 km/h",
@@ -1341,7 +1341,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
               "12,5 m/s, soit 45 km/h"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "vAR = aA × tR ≈ 50 m/s = 180 km/h : c'est le calcul de la résolution."
+            "explanation": "vAR = aA × tR = 6 × 8,33 ≈ 50 m/s, soit 50 × 3,6 = 180 km/h."
           }
         },
         {
@@ -1383,7 +1383,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l01_cinematique_p06_q2",
           "type": "mcq",
-          "prompt": "L'équation horaire de l'automobile A est :",
+          "prompt": "Une automobile A part de l'arrêt depuis la borne O avec une accélération constante de 6 m/s². Son équation horaire est :",
           "options": [
             "xA(t) = 6t",
             "xA(t) = 3t²",
@@ -1396,7 +1396,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l01_cinematique_p06_q3",
           "type": "mcq",
-          "prompt": "L'automobile A rattrape le minibus B à la date :",
+          "prompt": "L'automobile A part de l'arrêt en O avec aA = 6 m/s², au moment où le minibus B passe en O à la vitesse constante de 25 m/s. A rattrape B à la date :",
           "options": [
             "tR = 25 s",
             "tR = 4,17 s",
@@ -1404,12 +1404,12 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "tR = 6 s"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La résolution donne tR ≈ 8,33 s, en écartant la solution t = 0 du départ."
+          "explanation": "3t² = 25t donne t = 0 (le départ) ou tR = 25/3 ≈ 8,33 s."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p06_q4",
           "type": "mcq",
-          "prompt": "La distance parcourue par chaque véhicule au moment du rattrapage vaut :",
+          "prompt": "Le minibus B roule à 25 m/s constants et l'automobile A le rattrape à tR = 8,33 s, les deux étant partis de la borne O. La distance parcourue par chaque véhicule au moment du rattrapage vaut :",
           "options": [
             "25 m",
             "120 m",
@@ -1417,12 +1417,12 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "208,25 m"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "dR = xB(tR) = 25 × 8,33 ≈ 208,25 m d'après la résolution."
+          "explanation": "dR = xB(tR) = 25 × 8,33 ≈ 208,25 m."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p06_q5",
           "type": "mcq",
-          "prompt": "La vitesse de l'automobile A au moment du dépassement vaut environ :",
+          "prompt": "L'automobile A, partie de l'arrêt avec aA = 6 m/s², dépasse le minibus à tR = 8,33 s. Sa vitesse à cet instant vaut environ :",
           "options": [
             "50 m/s, soit 180 km/h",
             "25 m/s, soit 90 km/h",
@@ -1430,7 +1430,7 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "12,5 m/s, soit 45 km/h"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "vAR = aA × tR ≈ 50 m/s = 180 km/h : c'est le calcul de la résolution."
+          "explanation": "vAR = aA × tR = 6 × 8,33 ≈ 50 m/s, soit 50 × 3,6 = 180 km/h."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p06_q6",

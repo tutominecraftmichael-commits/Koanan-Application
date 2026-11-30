@@ -352,11 +352,11 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "stepTitle": "150 J par rapport au fond du puits",
           "stepTheme": "150 J par rapport au fond du puits",
           "stepBadge": "150 J par rapport au fond du puits",
-          "paragraphText": "L’activité 1 place la référence au fond d’un puits de profondeur 10 m, donc à l’altitude $-10$ m par rapport au sol.\nL’objet de 500 g, à l’altitude 20 m, a alors une énergie potentielle de 150 J.",
+          "paragraphText": "Plaçons la référence au fond d’un puits de profondeur 10 m, donc à l’altitude $-10$ m par rapport au sol.\nUn objet de 500 g, à l’altitude 20 m, a alors une énergie potentielle de 150 J (avec $g = 10$ N/kg).",
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p02_q4",
             "type": "mcq",
-            "prompt": "Par rapport au fond d’un puits de profondeur 10 m, l’énergie potentielle de l’objet de 500 g à 20 m d’altitude vaut :",
+            "prompt": "Avec $g = 10$ N/kg, l’énergie potentielle d’un objet de 500 g situé à 20 m d’altitude, par rapport au fond d’un puits de profondeur 10 m, vaut :",
             "options": [
               "150 J",
               "100 J",
@@ -394,11 +394,11 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "stepTitle": "Zéro par rapport au point lui-même",
           "stepTheme": "Zéro par rapport au point lui-même",
           "stepBadge": "Zéro par rapport au point lui-même",
-          "paragraphText": "Si la référence est le point M lui-même, alors l’altitude du point égale celle de la référence.\nLa résolution de l’activité 1 donne donc $E_p = m g (z - z_0) = 0$ J, car la différence d’altitude est nulle.",
+          "paragraphText": "Si la référence est le point M lui-même, alors l’altitude du point égale celle de la référence.\nOn obtient donc $E_p = m g (z - z_0) = 0$ J, car la différence d’altitude est nulle.",
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p02_q6",
             "type": "mcq",
-            "prompt": "L’énergie potentielle de l’objet calculée par rapport au point M où il se trouve vaut :",
+            "prompt": "Un objet de 500 g se trouve en un point M à 20 m d’altitude. Son énergie potentielle de pesanteur, calculée en prenant M comme référence, vaut :",
             "options": [
               "100 J",
               "150 J",
@@ -406,7 +406,7 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
               "20 J"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Quand z égale $z_0$, la différence est nulle : $E_p = 0$ J, comme dans la résolution de l’activité 1."
+            "explanation": "Quand $z$ égale $z_0$, la différence est nulle : $E_p = 0$ J."
           }
         }
       ],
@@ -453,7 +453,7 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p02_q4",
           "type": "mcq",
-          "prompt": "Par rapport au fond d’un puits de profondeur 10 m, l’énergie potentielle de l’objet de 500 g à 20 m d’altitude vaut :",
+          "prompt": "Avec $g = 10$ N/kg, l’énergie potentielle d’un objet de 500 g situé à 20 m d’altitude, par rapport au fond d’un puits de profondeur 10 m, vaut :",
           "options": [
             "150 J",
             "100 J",
@@ -479,7 +479,7 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p02_q6",
           "type": "mcq",
-          "prompt": "L’énergie potentielle de l’objet calculée par rapport au point M où il se trouve vaut :",
+          "prompt": "Un objet de 500 g se trouve en un point M à 20 m d’altitude. Son énergie potentielle de pesanteur, calculée en prenant M comme référence, vaut :",
           "options": [
             "100 J",
             "150 J",
@@ -487,7 +487,7 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
             "20 J"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Quand z égale $z_0$, la différence est nulle : $E_p = 0$ J, comme dans la résolution de l’activité 1."
+          "explanation": "Quand $z$ égale $z_0$, la différence est nulle : $E_p = 0$ J."
         }
       ]
     },
@@ -851,11 +851,11 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "stepTitle": "Le ressort comprimé : 0,1 J",
           "stepTheme": "Le ressort comprimé : 0,1 J",
           "stepBadge": "Le ressort comprimé : 0,1 J",
-          "paragraphText": "L’activité 2 comprime à moitié un ressort de longueur à vide 20 cm et de raideur 20 N/m, soit une déformation de $0{,}1$ m.\nLa résolution obtient une énergie potentielle élastique de $0{,}1$ J.",
+          "paragraphText": "Un ressort de longueur à vide 20 cm et de raideur 20 N/m est comprimé à moitié, soit une déformation de $0{,}1$ m.\nSon énergie potentielle élastique vaut alors $0{,}1$ J.",
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p04_q5",
             "type": "mcq",
-            "prompt": "L’énergie potentielle élastique du ressort de l’activité 2 (k = 20 N/m, déformation $0{,}1$ m) vaut :",
+            "prompt": "L’énergie potentielle élastique d’un ressort de raideur k = 20 N/m comprimé de $0{,}1$ m vaut :",
             "options": [
               "$0{,}1$ J",
               "$0{,}2$ J",
@@ -863,7 +863,7 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
               "$2$ J"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$E_{pe} = \\frac{1}{2} \\times 20 \\times (0{,}1)^2 = 0{,}1$ J : c’est le résultat de la résolution."
+            "explanation": "$E_{pe} = \\frac{1}{2} \\times 20 \\times (0{,}1)^2 = 0{,}1$ J."
           }
         },
         {
@@ -872,7 +872,7 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "stepTitle": "Piège : la déformation n’est pas la longueur du ressort",
           "stepTheme": "Piège : la déformation n’est pas la longueur du ressort",
           "stepBadge": "Piège : la déformation n’est pas la longueur du ressort",
-          "paragraphText": "Dans l’activité 2, le ressort comprimé mesure 10 cm, mais la déformation x est l’écart avec la longueur à vide de 20 cm.\nElle vaut donc $0{,}1$ m : utiliser la longueur totale du ressort dans la formule donnerait un résultat faux.",
+          "paragraphText": "Un ressort de longueur à vide 20 cm, comprimé, mesure 10 cm : la déformation x est l’écart avec la longueur à vide.\nElle vaut donc $0{,}1$ m : utiliser la longueur totale du ressort dans la formule donnerait un résultat faux.",
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p04_q6",
             "type": "mcq",
@@ -944,7 +944,7 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p04_q5",
           "type": "mcq",
-          "prompt": "L’énergie potentielle élastique du ressort de l’activité 2 (k = 20 N/m, déformation $0{,}1$ m) vaut :",
+          "prompt": "L’énergie potentielle élastique d’un ressort de raideur k = 20 N/m comprimé de $0{,}1$ m vaut :",
           "options": [
             "$0{,}1$ J",
             "$0{,}2$ J",
@@ -952,7 +952,7 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
             "$2$ J"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$E_{pe} = \\frac{1}{2} \\times 20 \\times (0{,}1)^2 = 0{,}1$ J : c’est le résultat de la résolution."
+          "explanation": "$E_{pe} = \\frac{1}{2} \\times 20 \\times (0{,}1)^2 = 0{,}1$ J."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p04_q6",
@@ -1043,11 +1043,11 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "stepTitle": "Des valeurs négatives sous la nouvelle référence",
           "stepTheme": "Des valeurs négatives sous la nouvelle référence",
           "stepBadge": "Des valeurs négatives sous la nouvelle référence",
-          "paragraphText": "Avec la seconde station (850 m) comme référence, la première station, située en dessous, a une énergie potentielle négative.\nLa résolution donne $-2{,}8 \\times 10^{5}$ J à 500 m et 0 J à la station de référence elle-même.",
+          "paragraphText": "Avec la seconde station (850 m) comme référence, la première station, située en dessous, a une énergie potentielle négative.\nPour un touriste de 80 kg ($g = 10$ N/kg), on obtient $-2{,}8 \\times 10^{5}$ J à 500 m et 0 J à la station de référence elle-même.",
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p05_q3",
             "type": "mcq",
-            "prompt": "Avec la station de 850 m comme référence, l’énergie potentielle du touriste à la station de 500 m vaut :",
+            "prompt": "Un touriste de 80 kg ($g = 10$ N/kg) se trouve à la station de 500 m d’altitude. Avec la station de 850 m comme référence, son énergie potentielle vaut :",
             "options": [
               "$4 \\times 10^{5}$ J",
               "0 J",
@@ -1152,7 +1152,7 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p05_q3",
           "type": "mcq",
-          "prompt": "Avec la station de 850 m comme référence, l’énergie potentielle du touriste à la station de 500 m vaut :",
+          "prompt": "Un touriste de 80 kg ($g = 10$ N/kg) se trouve à la station de 500 m d’altitude. Avec la station de 850 m comme référence, son énergie potentielle vaut :",
           "options": [
             "$4 \\times 10^{5}$ J",
             "0 J",

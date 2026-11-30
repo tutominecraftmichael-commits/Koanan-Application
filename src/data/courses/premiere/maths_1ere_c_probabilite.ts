@@ -723,11 +723,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Probabilités avec le dé truqué de l’exercice de fixation",
+        "title": "Probabilités avec un dé truqué",
         "statement": "Un dé truqué donne, pour les faces $1$ à $6$, les probabilités de numérateurs $1$, $3$, $5$, $2$, $3$ et $2$ sur $16$. Calcule la probabilité de $B$ « le résultat est un nombre multiple de $3$ » et de $C$ « le résultat est différent de $6$ ».",
         "methodSteps": [
           "$B = \\{3 ; 6\\}$ : on additionne les probabilités de $3$ et de $6$, numérateurs $5$ et $2$ sur $16$.",
-          "Donc $P(B) = \\frac{7}{16}$, comme dans le corrigé de la leçon.",
+          "Donc $P(B) = \\frac{5 + 2}{16} = \\frac{7}{16}$.",
           "$C = \\{1 ; 2 ; 3 ; 4 ; 5\\}$ : la somme des cinq premiers numérateurs est $14$, donc $P(C) = \\frac{14}{16} = \\frac{7}{8}$."
         ],
         "conclusion": "$P(B) = \\frac{7}{16}$ et $P(C) = \\frac{7}{8}$."
@@ -820,14 +820,14 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Le dé truqué de l’exercice de fixation",
-          "stepTheme": "Le dé truqué de l’exercice de fixation",
-          "stepBadge": "Le dé truqué de l’exercice de fixation",
-          "paragraphText": "• Exercice de fixation : le dé truqué donne les probabilités élémentaires de numérateur $1$, $3$, $5$, $2$, $3$ et $2$, toutes sur $16$.\nPour $A = \\{2 ; 4 ; 6\\}$, on additionne les probabilités de $2$, $4$ et $6$, ce qui donne $\\frac{7}{16}$.",
+          "stepTitle": "Un dé truqué",
+          "stepTheme": "Un dé truqué",
+          "stepBadge": "Un dé truqué",
+          "paragraphText": "• Exemple : un dé truqué donne aux faces $1$ à $6$ les probabilités de numérateurs $1$, $3$, $5$, $2$, $3$ et $2$, toutes sur $16$.\nPour $A = \\{2 ; 4 ; 6\\}$, on additionne les probabilités de $2$, $4$ et $6$, ce qui donne $\\frac{7}{16}$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p04_q5",
             "type": "mcq",
-            "prompt": "Avec ce dé truqué, la probabilité de l’événement pair $A = \\{2 ; 4 ; 6\\}$ vaut :",
+            "prompt": "Un dé truqué donne aux faces $1$ à $6$ les probabilités $\\frac{1}{16}$, $\\frac{3}{16}$, $\\frac{5}{16}$, $\\frac{2}{16}$, $\\frac{3}{16}$ et $\\frac{2}{16}$. La probabilité de l’événement pair $A = \\{2 ; 4 ; 6\\}$ vaut :",
             "options": [
               "$\\frac{7}{16}$",
               "$\\frac{3}{16}$",
@@ -835,7 +835,7 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
               "$\\frac{9}{16}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "On additionne les numérateurs $3$, $2$ et $2$ sur $16$, soit $\\frac{7}{16}$, comme dans le corrigé."
+            "explanation": "On additionne les probabilités des faces $2$, $4$ et $6$ : $\\frac{3 + 2 + 2}{16} = \\frac{7}{16}$."
           }
         },
         {
@@ -844,7 +844,7 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "stepTitle": "La somme ne vaut $P(A) + P(B)$ que sans cas commun",
           "stepTheme": "La somme ne vaut $P(A) + P(B)$ que sans cas commun",
           "stepBadge": "La somme ne vaut $P(A) + P(B)$ que sans cas commun",
-          "paragraphText": "• Exercice de la leçon : l’égalité $P(A \\cup B) = P(A) + P(B)$ est fausse en général.\nElle devient vraie lorsque $A$ et $B$ sont incompatibles, car alors $P(A \\cap B) = 0$.",
+          "paragraphText": "• Attention : l’égalité $P(A \\cup B) = P(A) + P(B)$ est fausse en général.\nElle devient vraie lorsque $A$ et $B$ sont incompatibles, car alors $P(A \\cap B) = 0$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p04_q6",
             "type": "mcq",
@@ -916,7 +916,7 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p04_q5",
           "type": "mcq",
-          "prompt": "Avec ce dé truqué, la probabilité de l’événement pair $A = \\{2 ; 4 ; 6\\}$ vaut :",
+          "prompt": "Un dé truqué donne aux faces $1$ à $6$ les probabilités $\\frac{1}{16}$, $\\frac{3}{16}$, $\\frac{5}{16}$, $\\frac{2}{16}$, $\\frac{3}{16}$ et $\\frac{2}{16}$. La probabilité de l’événement pair $A = \\{2 ; 4 ; 6\\}$ vaut :",
           "options": [
             "$\\frac{7}{16}$",
             "$\\frac{3}{16}$",
@@ -924,7 +924,7 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
             "$\\frac{9}{16}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "On additionne les numérateurs $3$, $2$ et $2$ sur $16$, soit $\\frac{7}{16}$, comme dans le corrigé."
+          "explanation": "On additionne les probabilités des faces $2$, $4$ et $6$ : $\\frac{3 + 2 + 2}{16} = \\frac{7}{16}$."
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p04_q6",
@@ -1014,7 +1014,7 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "stepTitle": "Chaque face du dé équilibré",
           "stepTheme": "Chaque face du dé équilibré",
           "stepBadge": "Chaque face du dé équilibré",
-          "paragraphText": "• Exercice de fixation : pour un dé parfaitement équilibré, le cardinal de l’univers est $6$.\nChaque face a donc la même probabilité d’apparition, égale à $\\frac{1}{6}$.",
+          "paragraphText": "• Exemple : pour un dé parfaitement équilibré, le cardinal de l’univers est $6$.\nChaque face a donc la même probabilité d’apparition, égale à $\\frac{1}{6}$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p05_q3",
             "type": "mcq",
@@ -1056,7 +1056,7 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "stepTitle": "Le dé truqué n’est pas équiprobable",
           "stepTheme": "Le dé truqué n’est pas équiprobable",
           "stepBadge": "Le dé truqué n’est pas équiprobable",
-          "paragraphText": "• Piège : dans l’exercice du dé truqué, les faces ont des probabilités différentes, de numérateurs $1$ à $5$ sur $16$.\nOn ne peut donc pas appliquer la formule des cardinaux à ce dé.",
+          "paragraphText": "• Piège : pour un dé truqué, les faces ont des probabilités différentes, par exemple de numérateurs $1$ à $5$ sur $16$.\nOn ne peut donc pas appliquer la formule des cardinaux à ce dé.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p05_q5",
             "type": "mcq",
@@ -1225,7 +1225,7 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "stepTitle": "Un multiple de $3$ au dé équilibré",
           "stepTheme": "Un multiple de $3$ au dé équilibré",
           "stepBadge": "Un multiple de $3$ au dé équilibré",
-          "paragraphText": "• Exercice de fixation : l’événement $E$ « on obtient un multiple de $3$ » vaut $\\{3 ; 6\\}$, de cardinal $2$.\nL’univers a pour cardinal $6$, donc $P(E) = \\frac{1}{3}$.",
+          "paragraphText": "• Exemple : avec un dé équilibré, l’événement $E$ « on obtient un multiple de $3$ » vaut $\\{3 ; 6\\}$, de cardinal $2$.\nL’univers a pour cardinal $6$, donc $P(E) = \\frac{1}{3}$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p06_q2",
             "type": "mcq",
@@ -1264,14 +1264,14 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "La réunion chiffrée de l’exercice 2",
-          "stepTheme": "La réunion chiffrée de l’exercice 2",
-          "stepBadge": "La réunion chiffrée de l’exercice 2",
-          "paragraphText": "• Exercice de la leçon : avec $P(A) = 0{,}33$, $P(B) = 0{,}15$ et $P(A \\cap B) = 0{,}09$, la formule de la réunion donne un résultat précis.\nOn additionne les deux premières valeurs et on retire la troisième.",
+          "stepTitle": "Une réunion chiffrée",
+          "stepTheme": "Une réunion chiffrée",
+          "stepBadge": "Une réunion chiffrée",
+          "paragraphText": "• Exemple : avec $P(A) = 0{,}33$, $P(B) = 0{,}15$ et $P(A \\cap B) = 0{,}09$, la formule de la réunion donne un résultat précis.\nOn additionne les deux premières valeurs et on retire la troisième.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p06_q4",
             "type": "mcq",
-            "prompt": "Avec ces valeurs, $P(A \\cup B)$ vaut :",
+            "prompt": "Avec $P(A) = 0{,}33$, $P(B) = 0{,}15$ et $P(A \\cap B) = 0{,}09$, $P(A \\cup B)$ vaut :",
             "options": [
               "$0{,}48$",
               "$0{,}57$",
@@ -1279,16 +1279,16 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
               "$0{,}09$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "On calcule $0{,}33 + 0{,}15 - 0{,}09 = 0{,}39$, comme dans le corrigé."
+            "explanation": "On calcule $0{,}33 + 0{,}15 - 0{,}09 = 0{,}39$."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "La loterie de la situation complexe",
-          "stepTheme": "La loterie de la situation complexe",
-          "stepBadge": "La loterie de la situation complexe",
-          "paragraphText": "• Situation complexe : la roue a huit secteurs équiprobables ; perdre correspond à $4$ secteurs blancs, gagner à $3$ secteurs noirs et $1$ secteur rouge.\nLa probabilité de gagner, réunion de deux événements incompatibles, vaut donc $\\frac{1}{2}$, comme celle de perdre.",
+          "stepTitle": "Une roue de loterie",
+          "stepTheme": "Une roue de loterie",
+          "stepBadge": "Une roue de loterie",
+          "paragraphText": "• Exemple : une roue de loterie a huit secteurs équiprobables ; perdre correspond à $4$ secteurs blancs, gagner à $3$ secteurs noirs et $1$ secteur rouge.\nLa probabilité de gagner, réunion de deux événements incompatibles, vaut donc $\\frac{1}{2}$, comme celle de perdre.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p06_q5",
             "type": "mcq",
@@ -1309,7 +1309,7 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "stepTitle": "Deux lancers de dé : compter les couples",
           "stepTheme": "Deux lancers de dé : compter les couples",
           "stepBadge": "Deux lancers de dé : compter les couples",
-          "paragraphText": "• Exercice de la leçon : deux lancers successifs donnent $36$ couples possibles, et $9$ couples ont leurs deux nombres supérieurs ou égaux à $4$.\nLa probabilité cherchée est donc $\\frac{9}{36}$, soit $0{,}25$.",
+          "paragraphText": "• Exemple : deux lancers successifs donnent $36$ couples possibles, et $9$ couples ont leurs deux nombres supérieurs ou égaux à $4$.\nLa probabilité cherchée est donc $\\frac{9}{36}$, soit $0{,}25$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p06_q6",
             "type": "mcq",
@@ -1368,7 +1368,7 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p06_q4",
           "type": "mcq",
-          "prompt": "Avec ces valeurs, $P(A \\cup B)$ vaut :",
+          "prompt": "Avec $P(A) = 0{,}33$, $P(B) = 0{,}15$ et $P(A \\cap B) = 0{,}09$, $P(A \\cup B)$ vaut :",
           "options": [
             "$0{,}48$",
             "$0{,}57$",
@@ -1376,7 +1376,7 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
             "$0{,}09$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "On calcule $0{,}33 + 0{,}15 - 0{,}09 = 0{,}39$, comme dans le corrigé."
+          "explanation": "On calcule $0{,}33 + 0{,}15 - 0{,}09 = 0{,}39$."
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p06_q5",

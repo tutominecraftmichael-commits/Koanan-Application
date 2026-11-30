@@ -1056,11 +1056,11 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           "stepTitle": "L'élimination par le foie",
           "stepTheme": "L'élimination par le foie",
           "stepBadge": "L'élimination par le foie",
-          "paragraphText": "D'après la Documentation, l'alcool est éliminé essentiellement par le foie, à 95 pour cent.\nLes 5 pour cent restants sont éliminés par les reins, la peau, les poumons et la salive.",
+          "paragraphText": "L'alcool est éliminé essentiellement par le foie, à 95 pour cent.\nLes 5 pour cent restants sont éliminés par les reins, la peau, les poumons et la salive.",
           "exercise": {
             "id": "premiere_c_chimie_l06_ethanol_p05_q4",
             "type": "mcq",
-            "prompt": "D'après la Documentation, l'éthanol est éliminé essentiellement :",
+            "prompt": "L'éthanol consommé est éliminé essentiellement :",
             "options": [
               "Par les poumons, à 95 pour cent",
               "Par les reins, à 95 pour cent",
@@ -1068,7 +1068,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
               "Par le foie, à 95 pour cent"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "La Documentation indique une élimination essentiellement hépatique : 95 pour cent par le foie, 5 pour cent par les reins, la peau, les poumons et la salive."
+            "explanation": "L'élimination est essentiellement hépatique : 95 pour cent par le foie, 5 pour cent par les reins, la peau, les poumons et la salive."
           }
         },
         {
@@ -1077,7 +1077,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           "stepTitle": "Le verre standard",
           "stepTheme": "Le verre standard",
           "stepBadge": "Le verre standard",
-          "paragraphText": "Piège : croire qu'un verre de vin contient moins d'alcool pur qu'un verre d'alcool fort.\nLa Documentation précise qu'un verre standard contient approximativement 10 grammes d'alcool pur, quel que soit le type de boisson alcoolisée.",
+          "paragraphText": "Piège : croire qu'un verre de vin contient moins d'alcool pur qu'un verre d'alcool fort.\nUn verre standard contient approximativement 10 grammes d'alcool pur, quel que soit le type de boisson alcoolisée.",
           "exercise": {
             "id": "premiere_c_chimie_l06_ethanol_p05_q5",
             "type": "mcq",
@@ -1089,7 +1089,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
               "100 grammes d'alcool pur"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La Documentation donne environ 10 grammes d'alcool pur par verre standard, pour le vin, la bière, les apéritifs ou les alcools forts."
+            "explanation": "Environ 10 grammes d'alcool pur par verre standard, pour le vin, la bière, les apéritifs ou les alcools forts."
           }
         },
         {
@@ -1102,7 +1102,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l06_ethanol_p05_q6",
             "type": "mcq",
-            "prompt": "D'après la Documentation, l'éthanol franchit facilement la barrière placentaire, ce qui signifie que chez une femme enceinte :",
+            "prompt": "L'éthanol franchit facilement la barrière placentaire. Chez une femme enceinte, cela signifie que :",
             "options": [
               "L'éthanol ne peut pas atteindre le fœtus",
               "Les concentrations chez le fœtus sont proches de celles de la mère",
@@ -1110,7 +1110,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
               "L'éthanol reste uniquement dans l'estomac"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La Documentation précise que les concentrations dans le liquide amniotique et chez le fœtus sont proches des concentrations plasmatiques de la mère."
+            "explanation": "Les concentrations d'éthanol dans le liquide amniotique et chez le fœtus sont proches des concentrations plasmatiques de la mère."
           }
         }
       ],
@@ -1157,7 +1157,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l06_ethanol_p05_q4",
           "type": "mcq",
-          "prompt": "D'après la Documentation, l'éthanol est éliminé essentiellement :",
+          "prompt": "L'éthanol consommé est éliminé essentiellement :",
           "options": [
             "Par les poumons, à 95 pour cent",
             "Par les reins, à 95 pour cent",
@@ -1165,7 +1165,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "Par le foie, à 95 pour cent"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "La Documentation indique une élimination essentiellement hépatique : 95 pour cent par le foie, 5 pour cent par les reins, la peau, les poumons et la salive."
+          "explanation": "L'élimination est essentiellement hépatique : 95 pour cent par le foie, 5 pour cent par les reins, la peau, les poumons et la salive."
         },
         {
           "id": "premiere_c_chimie_l06_ethanol_p05_q5",
@@ -1178,12 +1178,12 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "100 grammes d'alcool pur"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La Documentation donne environ 10 grammes d'alcool pur par verre standard, pour le vin, la bière, les apéritifs ou les alcools forts."
+          "explanation": "Environ 10 grammes d'alcool pur par verre standard, pour le vin, la bière, les apéritifs ou les alcools forts."
         },
         {
           "id": "premiere_c_chimie_l06_ethanol_p05_q6",
           "type": "mcq",
-          "prompt": "D'après la Documentation, l'éthanol franchit facilement la barrière placentaire, ce qui signifie que chez une femme enceinte :",
+          "prompt": "L'éthanol franchit facilement la barrière placentaire. Chez une femme enceinte, cela signifie que :",
           "options": [
             "L'éthanol ne peut pas atteindre le fœtus",
             "Les concentrations chez le fœtus sont proches de celles de la mère",
@@ -1191,7 +1191,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "L'éthanol reste uniquement dans l'estomac"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La Documentation précise que les concentrations dans le liquide amniotique et chez le fœtus sont proches des concentrations plasmatiques de la mère."
+          "explanation": "Les concentrations d'éthanol dans le liquide amniotique et chez le fœtus sont proches des concentrations plasmatiques de la mère."
         }
       ]
     }

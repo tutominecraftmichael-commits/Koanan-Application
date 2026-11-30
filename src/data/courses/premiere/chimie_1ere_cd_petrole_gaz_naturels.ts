@@ -801,7 +801,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           "stepTitle": "Les matières plastiques au quotidien",
           "stepTheme": "Les matières plastiques au quotidien",
           "stepBadge": "Les matières plastiques au quotidien",
-          "paragraphText": "Les matières plastiques sont largement utilisées comme mobilier domestique, emballages et tuyauteries.\nLa documentation ajoute que le plastique est omniprésent, par exemple dans les emballages, le numérique et les jouets.",
+          "paragraphText": "Les matières plastiques sont largement utilisées comme mobilier domestique, emballages et tuyauteries.\nLe plastique est omniprésent, par exemple dans les emballages, le numérique et les jouets.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p04_q4",
             "type": "mcq",
@@ -843,11 +843,11 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           "stepTitle": "Les gaz de pétrole liquéfiés",
           "stepTheme": "Les gaz de pétrole liquéfiés",
           "stepBadge": "Les gaz de pétrole liquéfiés",
-          "paragraphText": "La documentation explique que les GPL, gaz de pétrole liquéfiés comme le butane et le propane, sont issus du raffinage.\nIls sont utilisés en bouteilles pour la cuisson des aliments et le chauffage domestique.",
+          "paragraphText": "Les GPL, gaz de pétrole liquéfiés comme le butane et le propane, sont issus du raffinage.\nIls sont utilisés en bouteilles pour la cuisson des aliments et le chauffage domestique.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p04_q6",
             "type": "mcq",
-            "prompt": "Les gaz de pétrole liquéfiés, butane et propane, sont utilisés d'après la documentation pour :",
+            "prompt": "Les gaz de pétrole liquéfiés, butane et propane, sont utilisés en bouteilles pour :",
             "options": [
               "La cuisson des aliments et le chauffage domestique",
               "La fabrication du verre",
@@ -928,7 +928,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p04_q6",
           "type": "mcq",
-          "prompt": "Les gaz de pétrole liquéfiés, butane et propane, sont utilisés d'après la documentation pour :",
+          "prompt": "Les gaz de pétrole liquéfiés, butane et propane, sont utilisés en bouteilles pour :",
           "options": [
             "La cuisson des aliments et le chauffage domestique",
             "La fabrication du verre",
@@ -1007,11 +1007,11 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           "stepTitle": "Une ressource non renouvelable",
           "stepTheme": "Une ressource non renouvelable",
           "stepBadge": "Une ressource non renouvelable",
-          "paragraphText": "La documentation rappelle que le pétrole met plusieurs millions d'années à se former.\nC'est pour cela qu'elle le présente comme une ressource non renouvelable.",
+          "paragraphText": "Le pétrole met plusieurs millions d'années à se former.\nC'est pour cela qu'on le présente comme une ressource non renouvelable.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p05_q3",
             "type": "mcq",
-            "prompt": "Le pétrole est qualifié de ressource non renouvelable dans la documentation parce que :",
+            "prompt": "Le pétrole est qualifié de ressource non renouvelable parce que :",
             "options": [
               "Il ne peut pas être transporté",
               "Il met plusieurs millions d'années à se former",
@@ -1028,11 +1028,11 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           "stepTitle": "Consommation et réserves",
           "stepTheme": "Consommation et réserves",
           "stepBadge": "Consommation et réserves",
-          "paragraphText": "Toujours d'après la documentation, la consommation de pétrole est aujourd'hui supérieure à la production.\nLes hommes puisent dans les réserves mondiales, qui ne sont pas illimitées et se vident progressivement.",
+          "paragraphText": "La consommation de pétrole est aujourd'hui supérieure à la production.\nLes hommes puisent dans les réserves mondiales, qui ne sont pas illimitées et se vident progressivement.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p05_q4",
             "type": "mcq",
-            "prompt": "D'après la documentation, les réserves mondiales de pétrole :",
+            "prompt": "Comme la consommation de pétrole dépasse la production, les réserves mondiales de pétrole :",
             "options": [
               "Sont illimitées",
               "Augmentent chaque année",
@@ -1070,11 +1070,11 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           "stepTitle": "Le pétrole omniprésent au quotidien",
           "stepTheme": "Le pétrole omniprésent au quotidien",
           "stepBadge": "Le pétrole omniprésent au quotidien",
-          "paragraphText": "La documentation conclut que le pétrole est omniprésent dans nos vies, souvent sous forme transformée.\nElle cite les transports, les plastiques, le chauffage, l'électricité au fioul et la construction routière au bitume.",
+          "paragraphText": "Le pétrole est omniprésent dans nos vies, souvent sous forme transformée.\nOn le retrouve dans les transports, les plastiques, le chauffage, l'électricité au fioul et la construction routière au bitume.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p05_q6",
             "type": "mcq",
-            "prompt": "D'après la documentation, quel secteur utilise le bitume issu du pétrole ?",
+            "prompt": "Quel secteur utilise le bitume issu du pétrole ?",
             "options": [
               "La construction routière",
               "La médecine uniquement",
@@ -1082,7 +1082,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
               "L'alimentation humaine"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La documentation précise que le secteur de la construction routière utilise l'essentiel de la production mondiale de bitume."
+            "explanation": "Le secteur de la construction routière utilise l'essentiel de la production mondiale de bitume."
           }
         }
       ],
@@ -1116,7 +1116,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p05_q3",
           "type": "mcq",
-          "prompt": "Le pétrole est qualifié de ressource non renouvelable dans la documentation parce que :",
+          "prompt": "Le pétrole est qualifié de ressource non renouvelable parce que :",
           "options": [
             "Il ne peut pas être transporté",
             "Il met plusieurs millions d'années à se former",
@@ -1129,7 +1129,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p05_q4",
           "type": "mcq",
-          "prompt": "D'après la documentation, les réserves mondiales de pétrole :",
+          "prompt": "Comme la consommation de pétrole dépasse la production, les réserves mondiales de pétrole :",
           "options": [
             "Sont illimitées",
             "Augmentent chaque année",
@@ -1155,7 +1155,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p05_q6",
           "type": "mcq",
-          "prompt": "D'après la documentation, quel secteur utilise le bitume issu du pétrole ?",
+          "prompt": "Quel secteur utilise le bitume issu du pétrole ?",
           "options": [
             "La construction routière",
             "La médecine uniquement",
@@ -1163,7 +1163,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "L'alimentation humaine"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La documentation précise que le secteur de la construction routière utilise l'essentiel de la production mondiale de bitume."
+          "explanation": "Le secteur de la construction routière utilise l'essentiel de la production mondiale de bitume."
         }
       ]
     }

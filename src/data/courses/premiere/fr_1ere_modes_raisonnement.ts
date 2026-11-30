@@ -26,8 +26,8 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
       "keyRule": "Repère toujours le mode de raisonnement : il révèle la stratégie argumentative du locuteur.",
       "formulas": [],
       "workedExample": {
-        "title": "Repérer la logique d’un texte support",
-        "statement": "Dans le texte 3 des supports, la thèse « Les hommes sont supérieurs aux animaux » est placée au début du texte. Quelle est la logique du locuteur, selon la correction de la leçon ?",
+        "title": "Repérer la logique d’un texte",
+        "statement": "Un texte s’ouvre sur la thèse « Les hommes sont supérieurs aux animaux », puis la justifie par des arguments. Quelle est la logique du locuteur ?",
         "methodSteps": [
           "Thèse identifiée : les hommes sont supérieurs aux animaux.",
           "Logique relevée : le locuteur oppose les hommes aux animaux.",
@@ -126,11 +126,11 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "stepTitle": "La thèse en début ou en fin de texte",
           "stepTheme": "La thèse en début ou en fin de texte",
           "stepBadge": "La thèse en début ou en fin de texte",
-          "paragraphText": "Exemple : dans le texte 1 des supports, la thèse « Tous les artisans sont des personnes manuelles » se trouve à la fin du texte.\nDans le texte 3, la thèse « Les hommes sont supérieurs aux animaux » est au début du texte.",
+          "paragraphText": "Exemple : un texte qui présente d’abord des cas d’artisans travaillant de leurs mains place à la fin la thèse « Tous les artisans sont des personnes manuelles ».\nUn autre texte pose d’emblée la thèse « Les hommes sont supérieurs aux animaux » : elle est au début du texte.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p01_q5",
             "type": "mcq",
-            "prompt": "Dans le texte 1 des supports, la thèse se trouve :",
+            "prompt": "Un texte présente d’abord plusieurs artisans qui travaillent de leurs mains, puis conclut : « Tous les artisans sont des personnes manuelles ». La thèse se trouve :",
             "options": [
               "Au début du texte",
               "Au milieu du texte",
@@ -138,7 +138,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
               "Hors du texte"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La correction de la leçon situe la thèse du texte 1 à la fin."
+            "explanation": "La thèse vient après les cas particuliers qui la préparent : elle est à la fin du texte."
           }
         }
       ],
@@ -198,7 +198,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p01_q5",
           "type": "mcq",
-          "prompt": "Dans le texte 1 des supports, la thèse se trouve :",
+          "prompt": "Un texte présente d’abord plusieurs artisans qui travaillent de leurs mains, puis conclut : « Tous les artisans sont des personnes manuelles ». La thèse se trouve :",
           "options": [
             "Au début du texte",
             "Au milieu du texte",
@@ -206,7 +206,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
             "Hors du texte"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La correction de la leçon situe la thèse du texte 1 à la fin."
+          "explanation": "La thèse vient après les cas particuliers qui la préparent : elle est à la fin du texte."
         }
       ]
     },
@@ -220,7 +220,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "L’induction des baigneurs",
-        "statement": "Texte support : Akissi, Gnagne et Wassia se sont jetés à la mer et en sont sortis mouillés. Quelle conclusion générale le raisonnement tire-t-il ?",
+        "statement": "Akissi, Gnagne et Wassia se sont jetés à la mer et en sont sortis mouillés. Quelle conclusion générale le raisonnement tire-t-il ?",
         "methodSteps": [
           "Cas particuliers : trois personnes se jettent à la mer.",
           "Point commun observé : chacune en sort mouillée.",
@@ -798,7 +798,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
       "keyRule": "Pour identifier un mode : cherche le point de départ (particulier, général ou comparaison), puis la conclusion.",
       "formulas": [],
       "workedExample": {
-        "title": "Identifier le raisonnement de l’évaluation",
+        "title": "Identifier un raisonnement",
         "statement": "Évaluation : « Toutes les fois où l’on a découvert l’existence d’une source d’eau, on a découvert une existence humaine. Les hommes aiment s’installer au bord des cours d’eau. » Détermine le mode de raisonnement et justifie.",
         "methodSteps": [
           "Point de départ : un constat répété sur des cas observés, chaque découverte d’eau accompagne une présence humaine.",

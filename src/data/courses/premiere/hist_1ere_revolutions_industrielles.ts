@@ -27,7 +27,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Expliquer le rôle des capitaux atlantiques",
-        "statement": "Dans la situation d'évaluation, un tuteur affirme que les révolutions industrielles ont été possibles grâce à un ensemble de conditions économiques et scientifiques que réunissait l'Angleterre. Retrouve la condition financière.",
+        "statement": "On affirme que les révolutions industrielles ont été possibles grâce à un ensemble de conditions économiques et scientifiques que réunissait l'Angleterre. Retrouve la condition financière.",
         "methodSteps": [
           "L'Europe a accumulé d'énormes capitaux tirés du grand commerce atlantique.",
           "Ces capitaux sont placés dans les banques.",
@@ -254,14 +254,14 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Relier les inventions à leurs inventeurs",
-        "statement": "L'activité d'application demande de relier : caméra, dynamite, vaccin contre la rage, moteur à explosion et machine à vapeur à Diesel, Louis Pasteur, James Watt, Alfred Nobel et les frères Lumière.",
+        "statement": "Relie chaque invention à son inventeur : caméra, dynamite, vaccin contre la rage, moteur à explosion et machine à vapeur ; Diesel, Louis Pasteur, James Watt, Alfred Nobel et les frères Lumière.",
         "methodSteps": [
           "La machine à vapeur revient à James Watt.",
           "Le vaccin contre la rage revient à Louis Pasteur.",
           "La dynamite revient à Alfred Nobel.",
           "Le moteur à explosion est associé à Diesel dans l'activité, et la caméra aux frères Lumière."
         ],
-        "conclusion": "Relier correctement chaque invention à son inventeur vérifie la maîtrise des progrès techniques de la leçon."
+        "conclusion": "Caméra : frères Lumière ; dynamite : Alfred Nobel ; vaccin contre la rage : Louis Pasteur ; moteur à explosion : Diesel ; machine à vapeur : James Watt."
       },
       "structuredSteps": [
         {
@@ -282,7 +282,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
               "Louis Pasteur"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'activité d'application le confirme : l'affirmation attribuant la machine à vapeur à John Kay est fausse ; elle est de James Watt, en 1769."
+            "explanation": "La machine à vapeur est de James Watt, en 1769 ; John Kay est l'inventeur de la navette volante."
           }
         },
         {
@@ -403,7 +403,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
             "Louis Pasteur"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'activité d'application le confirme : l'affirmation attribuant la machine à vapeur à John Kay est fausse ; elle est de James Watt, en 1769."
+          "explanation": "La machine à vapeur est de James Watt, en 1769 ; John Kay est l'inventeur de la navette volante."
         },
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p02_q2",
@@ -509,7 +509,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
               "En France au Moyen Âge"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon et son activité d'application le confirment : la première révolution industrielle a vu le jour en Angleterre."
+            "explanation": "La première révolution industrielle a vu le jour en Angleterre, dans le dernier tiers du XVIIIe siècle."
           }
         },
         {
@@ -530,7 +530,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
               "La seule force humaine"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "L'exercice de la leçon le valide : la première révolution est soutenue par la houille."
+            "explanation": "La première révolution industrielle est soutenue par la houille, qui alimente la machine à vapeur."
           }
         },
         {
@@ -630,7 +630,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
             "En France au Moyen Âge"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon et son activité d'application le confirment : la première révolution industrielle a vu le jour en Angleterre."
+          "explanation": "La première révolution industrielle a vu le jour en Angleterre, dans le dernier tiers du XVIIIe siècle."
         },
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p03_q2",
@@ -643,7 +643,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
             "La seule force humaine"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "L'exercice de la leçon le valide : la première révolution est soutenue par la houille."
+          "explanation": "La première révolution industrielle est soutenue par la houille, qui alimente la machine à vapeur."
         },
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p03_q3",
@@ -935,14 +935,14 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
       "keyRule": "Taylorisme égale spécialisation des tâches pour un rendement maximum ; standardisation égale objets identiques en grand nombre.",
       "formulas": [],
       "workedExample": {
-        "title": "Compléter le texte de l'activité d'application",
-        "statement": "L'activité d'application demande de compléter un texte avec : concentration verticale, explosion urbaine, révolution des transports, exode rural et taylorisation. Une forme d'organisation permet de spécialiser les tâches : laquelle ?",
+        "title": "Compléter un texte sur les transformations industrielles",
+        "statement": "Un texte est à compléter avec : concentration verticale, explosion urbaine, révolution des transports, exode rural et taylorisation. Une forme d'organisation permet de spécialiser les tâches : laquelle ?",
         "methodSteps": [
           "Spécialiser les tâches relève de l'organisation scientifique du travail.",
           "Cette organisation est la taylorisation, inventée par Frederick Taylor.",
           "La concentration verticale, elle, regroupe des entreprises complémentaires dans la fabrication d'un produit."
         ],
-        "conclusion": "Dans le texte à compléter, la spécialisation des tâches correspond à la taylorisation."
+        "conclusion": "La spécialisation des tâches correspond à la taylorisation."
       },
       "structuredSteps": [
         {
@@ -984,7 +984,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
               "Le regroupement des entreprises complémentaires"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la définition de la leçon ; l'exercice précise d'ailleurs que définir la standardisation comme l'organisation scientifique du travail est une confusion."
+            "explanation": "La standardisation est la production d'objets identiques en grand nombre ; la confondre avec l'organisation scientifique du travail est une erreur."
           }
         },
         {
@@ -1097,7 +1097,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
             "Le regroupement des entreprises complémentaires"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la définition de la leçon ; l'exercice précise d'ailleurs que définir la standardisation comme l'organisation scientifique du travail est une confusion."
+          "explanation": "La standardisation est la production d'objets identiques en grand nombre ; la confondre avec l'organisation scientifique du travail est une erreur."
         },
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p05_q3",
@@ -1169,7 +1169,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "Le développement des industries attire les populations des campagnes : c'est l'exode rural.",
           "Les villes se développent sous cet afflux : c'est l'explosion urbaine."
         ],
-        "conclusion": "L'explosion urbaine est consécutive à l'explosion démographique et à l'exode rural, comme le demande l'activité d'application."
+        "conclusion": "L'explosion urbaine est consécutive à l'explosion démographique et à l'exode rural."
       },
       "structuredSteps": [
         {

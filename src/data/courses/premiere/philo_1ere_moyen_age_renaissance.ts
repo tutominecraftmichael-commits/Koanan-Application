@@ -26,14 +26,14 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
       "keyRule": "Deux rapports structurent la période : philosophie et religion au Moyen Âge, philosophie et politique à la Renaissance.",
       "formulas": [],
       "workedExample": {
-        "title": "Partir du débat télévisé sur le machiavélisme (situation d'apprentissage)",
-        "statement": "Lors de l'émission « Grands Débats » de mars 2020, un intervenant a soutenu que l'exercice du pouvoir politique est inséparable du machiavélisme ; des élèves reconnaissent que ce mot est lié au philosophe Machiavel. Quelles recherches doivent-elles entreprendre selon la situation ?",
+        "title": "Partir d'un débat télévisé sur le machiavélisme",
+        "statement": "Lors d'un débat télévisé, un intervenant a soutenu que l'exercice du pouvoir politique est inséparable du machiavélisme ; des élèves reconnaissent que ce mot est lié au philosophe Machiavel. Quelles recherches doivent-ils entreprendre pour comprendre ce lien ?",
         "methodSteps": [
           "Identifier l'auteur lié au mot machiavélisme : Nicolas Machiavel.",
           "Déterminer les conceptions philosophiques dominantes du Moyen Âge et de la Renaissance.",
           "Apprécier ces conceptions, notamment le rapport entre philosophie et politique chez Machiavel."
         ],
-        "conclusion": "La situation d'apprentissage conduit à étudier les deux préoccupations de la période : la religion au Moyen Âge et la politique à la Renaissance."
+        "conclusion": "Ces recherches conduisent à étudier les deux préoccupations de la période : la religion au Moyen Âge et la politique à la Renaissance."
       },
       "structuredSteps": [
         {
@@ -84,11 +84,11 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "stepTitle": "Le machiavélisme comme porte d'entrée",
           "stepTheme": "Le machiavélisme comme porte d'entrée",
           "stepBadge": "Le machiavélisme comme porte d'entrée",
-          "paragraphText": "Exemple : le mot « machiavélisme », entendu dans une émission télévisée sur le pouvoir politique, renvoie au nom du philosophe Machiavel.\nC'est ce lien qui motive les recherches des élèves de Première du Lycée Moderne des Jeunes Filles de Bouaké.",
+          "paragraphText": "Exemple : le mot « machiavélisme », entendu dans une émission télévisée sur le pouvoir politique, renvoie au nom du philosophe Machiavel.\nC'est ce lien qui motive les recherches d'élèves de Première sur la philosophie du Moyen Âge et de la Renaissance.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p01_q3",
             "type": "mcq",
-            "prompt": "Dans la situation d'apprentissage, le mot « machiavélisme » est lié au nom de :",
+            "prompt": "Le mot « machiavélisme », employé à propos du pouvoir politique, est lié au nom de :",
             "options": [
               "Saint Augustin",
               "Saint Thomas d'Aquin",
@@ -193,7 +193,7 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p01_q3",
           "type": "mcq",
-          "prompt": "Dans la situation d'apprentissage, le mot « machiavélisme » est lié au nom de :",
+          "prompt": "Le mot « machiavélisme », employé à propos du pouvoir politique, est lié au nom de :",
           "options": [
             "Saint Augustin",
             "Saint Thomas d'Aquin",
@@ -476,11 +476,11 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
       "order": 3,
       "title": "Complémentarité entre philosophie et religion",
       "summary": "Montrer que, pour Saint Augustin et Saint Thomas d'Aquin, foi et raison, philosophie et religion, ne se contredisent pas.",
-      "conceptExplanation": "Pour Saint Augustin, la philosophie est l'amour de la sagesse. Or la vraie sagesse est l'amour de Dieu. Donc la philosophie est l'amour de Dieu. Au total, pour Saint Augustin, foi et raison sont complémentaires.\nCette complémentarité est confirmée par le texte de Saint Thomas d'Aquin proposé en situation d'évaluation. Les dons des grâces s'ajoutent à la nature de telle sorte qu'ils ne la suppriment pas, mais la mènent à sa perfection : la lumière de la foi, répandue en nous gratuitement, ne détruit pas la lumière de la raison naturelle mise en nous par Dieu. Il est impossible que ce qui est manifesté divinement par la foi soit en contradiction avec ce qui est mis en nous par la raison, car Dieu serait alors pour nous source d'erreur, ce qui est impossible.\nLa religion est fondée sur la lumière de la foi, la philosophie sur la lumière de la raison ; de là découle l'impossibilité que ce qui est philosophique soit contradictoire avec ce qui est religieux. Il y a dans la philosophie des images des vérités de foi et comme des préambules à ces vérités ; si un propos philosophique contredit la religion, ce n'est pas de la philosophie, mais une perversion de la philosophie venant de la défiance de la raison.",
+      "conceptExplanation": "Pour Saint Augustin, la philosophie est l'amour de la sagesse. Or la vraie sagesse est l'amour de Dieu. Donc la philosophie est l'amour de Dieu. Au total, pour Saint Augustin, foi et raison sont complémentaires.\nCette complémentarité est confirmée par un texte de Saint Thomas d'Aquin. Les dons des grâces s'ajoutent à la nature de telle sorte qu'ils ne la suppriment pas, mais la mènent à sa perfection : la lumière de la foi, répandue en nous gratuitement, ne détruit pas la lumière de la raison naturelle mise en nous par Dieu. Il est impossible que ce qui est manifesté divinement par la foi soit en contradiction avec ce qui est mis en nous par la raison, car Dieu serait alors pour nous source d'erreur, ce qui est impossible.\nLa religion est fondée sur la lumière de la foi, la philosophie sur la lumière de la raison ; de là découle l'impossibilité que ce qui est philosophique soit contradictoire avec ce qui est religieux. Il y a dans la philosophie des images des vérités de foi et comme des préambules à ces vérités ; si un propos philosophique contredit la religion, ce n'est pas de la philosophie, mais une perversion de la philosophie venant de la défiance de la raison.",
       "keyRule": "Foi et raison sont complémentaires : la lumière de la foi ne détruit pas la lumière de la raison, elle la perfectionne.",
       "formulas": [],
       "workedExample": {
-        "title": "Apprécier la thèse de Saint Thomas d'Aquin (situation d'évaluation)",
+        "title": "Apprécier la thèse de Saint Thomas d'Aquin",
         "statement": "Un élève soutient que depuis toujours les philosophes sont tous des athées. À l'aide du texte de Saint Thomas d'Aquin, montre que philosophie et religion ne se contredisent pas.",
         "methodSteps": [
           "Les dons des grâces s'ajoutent à la nature sans la supprimer : ils la mènent à sa perfection.",
@@ -593,7 +593,7 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
               "L'expérience et l'induction"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la formule du texte de Saint Thomas citée dans la situation d'évaluation."
+            "explanation": "Pour Saint Thomas d'Aquin, la philosophie repose sur la lumière de la raison et la religion sur la lumière de la foi."
           }
         },
         {
@@ -682,7 +682,7 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
             "L'expérience et l'induction"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la formule du texte de Saint Thomas citée dans la situation d'évaluation."
+          "explanation": "Pour Saint Thomas d'Aquin, la philosophie repose sur la lumière de la raison et la religion sur la lumière de la foi."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p03_q6",
@@ -931,19 +931,19 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
       "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p05",
       "order": 5,
       "title": "Complémentarité entre philosophie et politique",
-      "summary": "Dégager la conclusion de la partie Renaissance : la philosophie doit contribuer à l'acquisition, à l'exercice et à la conservation du pouvoir politique.",
-      "conceptExplanation": "La seconde partie de la leçon conclut sur la complémentarité entre la philosophie et la politique.\nLa philosophie doit contribuer efficacement à la gestion du pouvoir politique, c'est-à-dire à l'acquisition, à l'exercice et à la conservation de celui-ci.\nCette conclusion prolonge la position de Machiavel : la conservation du pouvoir politique et le maintien de l'ordre social placent le souverain au-dessus de toutes considérations sentimentales et valeurs morales. Réfléchir philosophiquement sur le pouvoir, comme le fait Le Prince, ouvrage de philosophie politique, sert donc directement la pratique du gouvernement des États.",
+      "summary": "Dégager la conclusion sur la Renaissance : la philosophie doit contribuer à l'acquisition, à l'exercice et à la conservation du pouvoir politique.",
+      "conceptExplanation": "L'étude de la Renaissance conclut sur la complémentarité entre la philosophie et la politique.\nLa philosophie doit contribuer efficacement à la gestion du pouvoir politique, c'est-à-dire à l'acquisition, à l'exercice et à la conservation de celui-ci.\nCette conclusion prolonge la position de Machiavel : la conservation du pouvoir politique et le maintien de l'ordre social placent le souverain au-dessus de toutes considérations sentimentales et valeurs morales. Réfléchir philosophiquement sur le pouvoir, comme le fait Le Prince, ouvrage de philosophie politique, sert donc directement la pratique du gouvernement des États.",
       "keyRule": "Philosophie et politique sont complémentaires : la philosophie contribue à acquérir, exercer et conserver le pouvoir.",
       "formulas": [],
       "workedExample": {
-        "title": "Relier chaque auteur à sa position (activité d'application)",
-        "statement": "L'activité d'application demande de relier les auteurs aux positions qu'ils défendent. Associe Saint Augustin et Machiavel à leur position dans la leçon.",
+        "title": "Relier chaque auteur à sa position",
+        "statement": "Associe Saint Augustin et Machiavel à la position que chacun défend : le rapport entre philosophie et religion, ou le rapport entre philosophie et politique.",
         "methodSteps": [
           "Saint Augustin défend la complémentarité de la foi et de la raison : la vraie sagesse est l'amour de Dieu et la cité céleste est fondée sur cet amour.",
           "Machiavel défend l'idée qu'il n'est pas bien nécessaire qu'un prince possède toutes les bonnes qualités : il doit surtout les sembler et savoir entrer dans le mal si nécessaire.",
           "Chaque position correspond à un rapport : philosophie et religion pour Augustin, philosophie et politique pour Machiavel."
         ],
-        "conclusion": "L'exercice confirme la structure de la période : Augustin pour la religion au Moyen Âge, Machiavel pour la politique à la Renaissance."
+        "conclusion": "Augustin relève de la religion au Moyen Âge, Machiavel de la politique à la Renaissance : c'est la structure de la période."
       },
       "structuredSteps": [
         {
@@ -1036,7 +1036,7 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "stepTitle": "Vérifier un appariement auteur et période",
           "stepTheme": "Vérifier un appariement auteur et période",
           "stepBadge": "Vérifier un appariement auteur et période",
-          "paragraphText": "Méthode de l'activité d'application : classer chaque auteur dans la colonne Moyen Âge ou Renaissance du tableau proposé.\nLa leçon y range notamment Saint Augustin et Saint Thomas d'Aquin du côté étudié pour la religion, et Machiavel du côté de la Renaissance politique.",
+          "paragraphText": "Méthode : classer chaque auteur dans la période Moyen Âge ou Renaissance.\nSaint Augustin et Saint Thomas d'Aquin sont étudiés pour la religion au Moyen Âge, et Machiavel pour la politique à la Renaissance.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p05_q5",
             "type": "mcq",

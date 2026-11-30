@@ -23,13 +23,13 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Relever les conséquences d’un séisme dans une liste",
-        "statement": "L’exercice donne des phrases relatives aux conséquences du séisme et du volcanisme : fissuration du sol, effondrement des immeubles, mais aussi assèchement des cours d’eau, réchauffement du climat et appauvrissement des sols. Relève les intrus, selon la leçon.",
+        "statement": "Voici des phrases sur les conséquences du séisme et du volcanisme : fissuration du sol, effondrement des immeubles, mais aussi assèchement des cours d’eau, réchauffement du climat et appauvrissement des sols. Relève les intrus.",
         "methodSteps": [
           "La fissuration du sol et l’effondrement des immeubles figurent parmi les effets des séismes décrits dans la leçon.",
           "L’assèchement des cours d’eau, le réchauffement du climat et l’appauvrissement des sols cultivables ne figurent pas dans la liste des effets de la leçon.",
           "Ce sont donc les intrus à relever."
         ],
-        "conclusion": "Seuls les effets effectivement décrits dans la leçon doivent être retenus."
+        "conclusion": "Seuls les effets directs du séisme, comme la fissuration du sol et l’effondrement des immeubles, doivent être retenus."
       },
       "structuredSteps": [
         {
@@ -38,7 +38,7 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           "stepTitle": "Le tsunami, conséquence d’un séisme sous-marin",
           "stepTheme": "Le tsunami, conséquence d’un séisme sous-marin",
           "stepBadge": "Le tsunami, conséquence d’un séisme sous-marin",
-          "paragraphText": "Le document de la leçon montre les dégâts engendrés après le passage du tsunami formé au large des côtes, à la suite d’un tremblement de terre.\nLorsque le séisme se déroule dans les terres sous-marines, il provoque un raz de marée ou tsunami.",
+          "paragraphText": "Après le passage d’un tsunami formé au large des côtes à la suite d’un tremblement de terre, les dégâts sont considérables.\nLorsque le séisme se déroule dans les terres sous-marines, il provoque un raz de marée ou tsunami.",
           "exercise": {
             "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p01_q1",
             "type": "mcq",
@@ -211,12 +211,12 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
       "order": 2,
       "title": "L’enregistrement des ondes sismiques : sismographe et sismogramme",
       "summary": "Décrire l’enregistrement d’un séisme et identifier les trois parties d’un sismogramme.",
-      "conceptExplanation": "La plupart des appareils enregistreurs, ou sismographes, sont de type pendulaire, constitués d’une masse rigide suspendue à un fil ou à un ressort ; lorsqu’une secousse ébranle le support et le cylindre enregistreur, la masse tend à rester immobile en vertu de son inertie.\nPour connaître les mouvements du sol en grandeur et en direction, il faut trois sismographes : un sismographe horizontal orienté nord-sud, un sismographe horizontal orienté est-ouest et un sismographe vertical.\nL’enregistrement observé est un sismogramme, série d’oscillations d’amplitudes différentes, constitué de trois parties.\nLa première partie, d’oscillations de petites amplitudes, représente les premières ondes enregistrées après un séisme : ce sont les ondes primaires ou ondes P.\nLa deuxième partie, d’oscillations d’amplitude moyenne, est enregistrée secondairement : ce sont les ondes secondaires ou ondes S ; la troisième partie, d’oscillations de grandes amplitudes, représente des ondes lentes qui apparaissent en dernière position : ce sont les ondes L.",
+      "conceptExplanation": "La plupart des appareils enregistreurs, ou sismographes, sont de type pendulaire, constitués d’une masse rigide suspendue à un fil ou à un ressort ; lorsqu’une secousse ébranle le support et le cylindre enregistreur, la masse tend à rester immobile en vertu de son inertie.\nPour connaître les mouvements du sol en grandeur et en direction, il faut trois sismographes : un sismographe horizontal orienté nord-sud, un sismographe horizontal orienté est-ouest et un sismographe vertical.\nL’enregistrement observé est un sismogramme, série d’oscillations d’amplitudes différentes, constitué de trois parties.\nLa première partie, d’oscillations de petites amplitudes, représente les premières ondes enregistrées après un séisme : ce sont les ondes primaires ou ondes P.\nLa deuxième partie, d’oscillations d’amplitude moyenne, est enregistrée ensuite : ce sont les ondes secondaires ou ondes S ; la troisième partie, d’oscillations de grandes amplitudes, représente des ondes lentes qui apparaissent en dernière position : ce sont les ondes L.",
       "keyRule": "Sismogramme : petites amplitudes d’abord pour les ondes P, amplitudes moyennes ensuite pour les ondes S, grandes amplitudes à la fin pour les ondes L.",
       "formulas": [],
       "workedExample": {
         "title": "Répondre vrai ou faux sur la propagation des ondes",
-        "statement": "L’activité d’application affirme notamment que les ondes L sont lentes, que l’épicentre est la zone de surface où l’intensité est la plus élevée et que l’hypocentre est le lieu d’où partent les ondes sismiques. Vérifie ces affirmations avec le contenu de la leçon.",
+        "statement": "Vrai ou faux : 1) les ondes L sont lentes ; 2) l’épicentre est la zone de surface où l’intensité est la plus élevée ; 3) l’hypocentre est le lieu d’où partent les ondes sismiques ; 4) la magnitude mesure l’activité d’un volcan ; 5) les ondes P sont les plus destructrices.",
         "methodSteps": [
           "Les ondes L apparaissent en dernière position sur le sismogramme : elles sont lentes — affirmation vraie.",
           "L’épicentre est la zone à la verticale du foyer où les effets sont les plus ressentis — affirmation vraie.",
@@ -243,7 +243,7 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
               "Amplifie elle-même le séisme"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le texte de la leçon explique le rôle de l’inertie de la masse du sismographe."
+            "explanation": "Par inertie, la masse reste presque immobile pendant que le support bouge : le stylet trace ainsi le mouvement du sol."
           }
         },
         {
@@ -343,7 +343,7 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
             "Amplifie elle-même le séisme"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le texte de la leçon explique le rôle de l’inertie de la masse du sismographe."
+          "explanation": "Par inertie, la masse reste presque immobile pendant que le support bouge : le stylet trace ainsi le mouvement du sol."
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p02_q2",
@@ -409,13 +409,13 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Associer chaque affirmation à son onde",
-        "statement": "L’exercice associe des affirmations aux ondes : premières inscrites et plus rapides ; compression-décompression dans solides et fluides ; grondement sourd au début ; transversales transmises par les solides seuls ; guidées par les couches superficielles ; plus destructrices. Classe-les.",
+        "statement": "Associe chaque affirmation à l’onde P, S ou L : premières inscrites et plus rapides ; compression-décompression dans les solides et les fluides ; grondement sourd au début ; transversales transmises par les solides seuls ; guidées par les couches superficielles ; plus destructrices.",
         "methodSteps": [
           "Les ondes P sont les premières inscrites, les plus rapides, de compression-décompression, et responsables du grondement sourd.",
           "Les ondes S sont transversales, de cisaillement, transmises par les solides seuls.",
           "Les ondes L sont guidées par les couches superficielles et figurent, avec les ondes S, parmi les plus destructrices."
         ],
-        "conclusion": "Chaque affirmation de l’exercice renvoie à l’une des trois ondes selon ses caractéristiques."
+        "conclusion": "Ondes P : premières inscrites, compression-décompression, grondement sourd ; ondes S : transversales, solides seuls ; ondes L : guidées par les couches superficielles, plus destructrices."
       },
       "structuredSteps": [
         {
@@ -597,7 +597,7 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
       "order": 4,
       "title": "Foyer, épicentre, magnitude : définir un séisme",
       "summary": "Définir le séisme, son foyer ou hypocentre, son épicentre et sa magnitude sur l’échelle de Richter.",
-      "conceptExplanation": "Le lieu où le séisme prend naissance, par rupture brutale des roches, à l’intérieur de la Terre, est appelé le foyer ou hypocentre.\nLa zone située à la surface du globe, à la verticale du foyer et où les effets d’un séisme sont les plus ressentis, est appelée l’épicentre.\nL’intensité ou quantité d’énergie dégagée au foyer d’un séisme est la magnitude ; elle est exprimée sur l’échelle de Richter, et plus la magnitude du séisme est élevée, plus le séisme est destructeur.\nLe séisme est une rupture brutale des roches en profondeur, soumises à des tensions, qui occasionne la propagation des ondes.\nSelon la documentation de la leçon, cette rupture se produit le plus souvent au niveau d’une faille, dans les premiers kilomètres de la couche externe, quand les roches déformées par les contraintes libèrent brutalement leur énergie sous forme de chaleur et de vibrations, les ondes sismiques.",
+      "conceptExplanation": "Le lieu où le séisme prend naissance, par rupture brutale des roches, à l’intérieur de la Terre, est appelé le foyer ou hypocentre.\nLa zone située à la surface du globe, à la verticale du foyer et où les effets d’un séisme sont les plus ressentis, est appelée l’épicentre.\nL’intensité ou quantité d’énergie dégagée au foyer d’un séisme est la magnitude ; elle est exprimée sur l’échelle de Richter, et plus la magnitude du séisme est élevée, plus le séisme est destructeur.\nLe séisme est une rupture brutale des roches en profondeur, soumises à des tensions, qui occasionne la propagation des ondes.\nCette rupture se produit le plus souvent au niveau d’une faille, dans les premiers kilomètres de la couche externe, quand les roches déformées par les contraintes libèrent brutalement leur énergie sous forme de chaleur et de vibrations, les ondes sismiques.",
       "keyRule": "Foyer en profondeur, épicentre à la verticale en surface, magnitude pour l’énergie : le séisme est une rupture brutale des roches.",
       "formulas": [],
       "workedExample": {
@@ -608,7 +608,7 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           "Leur analyse montre que les ondes P sont les plus rapides et les ondes L les plus lentes.",
           "On peut alors déterminer le retard des ondes S sur les ondes P pour une distance donnée."
         ],
-        "conclusion": "Les hodographes servent à comparer les vitesses et les retards des ondes, comme dans l’exercice de la leçon."
+        "conclusion": "Les hodographes, courbes de la distance parcourue en fonction du temps, servent à comparer les vitesses et les retards des ondes P, S et L."
       },
       "structuredSteps": [
         {
@@ -795,7 +795,7 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Exploiter un document sur la vitesse des ondes en profondeur",
-        "statement": "Un document montre la vitesse des ondes P et S selon la profondeur, avec des chutes brusques. Indique la démarche pour nommer les structures mises en évidence, selon la situation d’évaluation de la leçon.",
+        "statement": "Un document montre la vitesse des ondes P et S selon la profondeur, avec des chutes brusques. Indique la démarche pour nommer les structures mises en évidence.",
         "methodSteps": [
           "Repérer les profondeurs où la vitesse des ondes chute brusquement : ce sont des discontinuités.",
           "Expliquer ces variations par le changement de propriétés entre deux couches, notamment le passage à un milieu liquide où les ondes S disparaissent.",
