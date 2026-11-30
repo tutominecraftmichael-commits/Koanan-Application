@@ -257,6 +257,8 @@ export interface NavbarProps {
   isDemoMode?: boolean;
   onEnterDemoMode?: () => void;
   onViewPricing?: () => void;
+  /** Ouvre la page « Abonnements » (badge PRO / PLUS de l'accueil) */
+  onOpenPlans?: () => void;
   onUpgradeToPro?: () => void;
   pendingInvitations?: PlusInvitationNotification[];
   acceptedNotifications?: { id: string; name: string; konanId?: string; timestamp?: string }[];
@@ -328,6 +330,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   isDemoMode = false,
   onEnterDemoMode,
   onViewPricing,
+  onOpenPlans,
   onUpgradeToPro: _onUpgradeToPro,
   pendingInvitations = [],
   acceptedNotifications = [],
@@ -1094,28 +1097,37 @@ export const Navbar: React.FC<NavbarProps> = ({
                       </div>
                     </div>
 
-                    {/* Badge de version : Gratuit (statique), Pro ou Plus (cliquable vers tarifs) */}
+                    {/* Badge de version : Pro ou Plus, cliquable → page « Abonnements » (refonte 2026-11-30) */}
                     {effectivePlan === 'plus' ? (
-                      <button 
+                      <button
                         type="button"
                         onClick={(e) => {
                           e.stopPropagation();
-                          if (onViewPricing) onViewPricing();
+                          if (onOpenPlans) onOpenPlans();
+                          else if (onViewPricing) onViewPricing();
                           else onNavigate('landing');
                         }}
                         className="inline-flex items-center gap-1 px-1.5 sm:px-2.5 py-0.5 rounded-full text-[9px] sm:text-[10px] font-black uppercase tracking-wider shrink-0 shadow-xs border bg-gradient-to-r from-amber-500/20 via-sky-400/20 to-cyan-500/20 text-amber-700 dark:text-amber-300 border-amber-500/40 hover:scale-105 active:scale-95 transition-transform cursor-pointer"
-                        title="Modèle KONAN PLUS Actif - Cliquez pour voir les formules"
+                        title="KONAN Plus actif : voir les abonnements"
+                        aria-label="KONAN Plus actif : voir les abonnements"
                       >
                         <Crown className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-amber-500 dark:text-amber-400 shrink-0" />
                         <span>PLUS</span>
                       </button>
                     ) : effectivePlan === 'pro' ? (
-                      <span 
-                        className="inline-flex items-center gap-1 px-1.5 sm:px-2.5 py-0.5 rounded-full text-[9px] sm:text-[10px] font-black uppercase tracking-wider shrink-0 shadow-sm border bg-gradient-to-r from-amber-400 via-amber-300 to-yellow-400 text-slate-950 border-amber-300/80 cursor-default select-none"
-                        title="KONAN Pro actif"
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          if (onOpenPlans) onOpenPlans();
+                          else if (onViewPricing) onViewPricing();
+                        }}
+                        className="inline-flex items-center gap-1 px-1.5 sm:px-2.5 py-0.5 rounded-full text-[9px] sm:text-[10px] font-black uppercase tracking-wider shrink-0 shadow-sm border bg-gradient-to-r from-amber-400 via-amber-300 to-yellow-400 text-slate-950 border-amber-300/80 hover:scale-105 active:scale-95 transition-transform cursor-pointer"
+                        title="KONAN Pro actif : voir les abonnements"
+                        aria-label="KONAN Pro actif : voir les abonnements"
                       >
                         <span>PRO</span>
-                      </span>
+                      </button>
                     ) : (
                       <div className="flex items-center gap-1 shrink-0">
                         {(isDemoMode || userAccount?.isDemo) && (
