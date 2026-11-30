@@ -35,7 +35,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Trois limites en un point (exercice de fixation 2)",
+        "title": "Trois limites en un point",
         "statement": "Détermine $\\lim_{x \\to 4} (2x + 1)$, $\\lim_{x \\to 3} (x - 3)(3x + 8)$ et $\\lim_{x \\to -1} (-13)$.",
         "methodSteps": [
           "Pour un polynôme, on remplace $x$ par le point : en $4$, on obtient $2 \\times 4 + 1 = 9$.",
@@ -156,7 +156,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Un polynôme de degré 3 en 4",
           "stepTheme": "Un polynôme de degré 3 en 4",
           "stepBadge": "Un polynôme de degré 3 en 4",
-          "paragraphText": "• Exemple de l'exercice de maison : on cherche la limite en $4$ du polynôme $-2x + 10x^3$.\nOn remplace $x$ par $4$ dans l'expression, comme pour tout polynôme en un point.",
+          "paragraphText": "• Exemple : on cherche la limite en $4$ du polynôme $-2x + 10x^3$.\nOn remplace $x$ par $4$ dans l'expression, comme pour tout polynôme en un point.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p01_q6",
             "type": "mcq",
@@ -273,7 +273,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Limite en moins l'infini (exercice de fixation 2)",
+        "title": "Limites d'un polynôme à l'infini",
         "statement": "Détermine $\\lim_{x \\to -\\infty} (-3x^3 + 2x)$ et $\\lim_{x \\to +\\infty} (-3x^2 + 10)$.",
         "methodSteps": [
           "On ne garde que le monôme de plus haut degré : $-3x^3$ pour la première, $-3x^2$ pour la seconde.",
@@ -310,7 +310,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Le cas du degré pair",
           "stepTheme": "Le cas du degré pair",
           "stepBadge": "Le cas du degré pair",
-          "paragraphText": "• Quand $n$ est pair, $ax^n$ a la même limite en $+\\infty$ et en $-\\infty$.\nAinsi $-4x^2$ tend vers $-\\infty$ en $+\\infty$ : affirmer qu'il tend vers $+\\infty$ est faux, comme dans l'exercice de fixation 1.",
+          "paragraphText": "• Quand $n$ est pair, $ax^n$ a la même limite en $+\\infty$ et en $-\\infty$.\nAinsi $-4x^2$ tend vers $-\\infty$ en $+\\infty$ : affirmer qu'il tend vers $+\\infty$ est faux.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p02_q2",
             "type": "mcq",
@@ -373,7 +373,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Le piège du monôme de degré 1",
           "stepTheme": "Le piège du monôme de degré 1",
           "stepBadge": "Le piège du monôme de degré 1",
-          "paragraphText": "• Piège de l'exercice de fixation 1 : affirmer que $\\lim_{x \\to -\\infty} (-x) = -\\infty$ est faux.\nQuand $x$ tend vers $-\\infty$, son opposé $-x$ tend vers $+\\infty$.",
+          "paragraphText": "• Piège : affirmer que $\\lim_{x \\to -\\infty} (-x) = -\\infty$ est faux.\nQuand $x$ tend vers $-\\infty$, son opposé $-x$ tend vers $+\\infty$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p02_q5",
             "type": "mcq",
@@ -394,7 +394,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Un polynôme de degré 2 en plus l'infini",
           "stepTheme": "Un polynôme de degré 2 en plus l'infini",
           "stepBadge": "Un polynôme de degré 2 en plus l'infini",
-          "paragraphText": "• Exemple de l'exercice de fixation 2 : $-3x^2 + 10$ en $+\\infty$.\nSon monôme de plus haut degré est $-3x^2$, qui décide seul de la limite.",
+          "paragraphText": "• Exemple : $-3x^2 + 10$ en $+\\infty$.\nSon monôme de plus haut degré est $-3x^2$, qui décide seul de la limite.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p02_q6",
             "type": "mcq",
@@ -516,7 +516,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Une rationnelle en moins l'infini (exercice de fixation)",
+        "title": "Une fonction rationnelle en moins l'infini",
         "statement": "Détermine $\\lim_{x \\to -\\infty} \\frac{7x^3 - x^2 + 5}{4x^2 - 2x + 3}$.",
         "methodSteps": [
           "On garde le quotient des monômes de plus hauts degrés : $\\frac{7x^3}{4x^2}$.",
@@ -616,7 +616,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Ne pas confondre gauche et droite",
           "stepTheme": "Ne pas confondre gauche et droite",
           "stepBadge": "Ne pas confondre gauche et droite",
-          "paragraphText": "• Piège de l'exercice de fixation 1 : affirmer que $\\lim_{x \\to 5, x > 5} \\frac{1}{x - 5} = -\\infty$ est faux.\nÀ droite, le dénominateur est positif : la limite est $+\\infty$, pas $-\\infty$.",
+          "paragraphText": "• Piège : affirmer que $\\lim_{x \\to 5, x > 5} \\frac{1}{x - 5} = -\\infty$ est faux.\nÀ droite, le dénominateur est positif : la limite est $+\\infty$, pas $-\\infty$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p03_q5",
             "type": "mcq",
@@ -637,7 +637,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Une rationnelle définie en moins 1",
           "stepTheme": "Une rationnelle définie en moins 1",
           "stepBadge": "Une rationnelle définie en moins 1",
-          "paragraphText": "• Exemple de l'exercice de fixation : $\\frac{x^2}{x - 2}$ en $-1$.\nLa fonction est définie en $-1$ car le dénominateur vaut $-3$, qui n'est pas nul : on remplace.",
+          "paragraphText": "• Exemple : $\\frac{x^2}{x - 2}$ en $-1$.\nLa fonction est définie en $-1$ car le dénominateur vaut $-3$, qui n'est pas nul : on remplace.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p03_q6",
             "type": "mcq",
@@ -759,7 +759,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Un quotient en 6 à droite (exercice de fixation 2)",
+        "title": "Un quotient en 6 à droite",
         "statement": "Détermine $\\lim_{x \\to 6, x > 6} \\frac{x - 8}{x - 6}$.",
         "methodSteps": [
           "On écrit le quotient comme un produit : $(x - 8) \\times \\frac{1}{x - 6}$.",
@@ -776,7 +776,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "stepTitle": "La forme indéterminée d'une somme",
           "stepTheme": "La forme indéterminée d'une somme",
           "stepBadge": "La forme indéterminée d'une somme",
-          "paragraphText": "• Pour une somme, le cas où une fonction tend vers $+\\infty$ et l'autre vers $-\\infty$ est un cas où on ne peut pas conclure directement.\nL'exercice de fixation 1 le rappelle : affirmer que cette somme vaut $0$ est faux.",
+          "paragraphText": "• Pour une somme, le cas où une fonction tend vers $+\\infty$ et l'autre vers $-\\infty$ est un cas où on ne peut pas conclure directement.\nAffirmer que cette somme vaut $0$ est donc faux.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p04_q1",
             "type": "mcq",
@@ -797,7 +797,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Un réel plus moins l'infini",
           "stepTheme": "Un réel plus moins l'infini",
           "stepBadge": "Un réel plus moins l'infini",
-          "paragraphText": "• Propriété du tableau des sommes : un réel $l$ ajouté à $-\\infty$ donne $-\\infty$.\nC'est l'affirmation vraie de l'exercice de fixation 1 sur les sommes.",
+          "paragraphText": "• Propriété du tableau des sommes : un réel $l$ ajouté à $-\\infty$ donne $-\\infty$.\nLa limite finie ne peut pas compenser une limite infinie.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p04_q2",
             "type": "mcq",
@@ -860,7 +860,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Un produit avec l'infini n'est pas toujours plus l'infini",
           "stepTheme": "Un produit avec l'infini n'est pas toujours plus l'infini",
           "stepBadge": "Un produit avec l'infini n'est pas toujours plus l'infini",
-          "paragraphText": "• Piège de l'exercice de fixation 1 sur les produits : affirmer que $g \\times h$ vaut toujours $+\\infty$ quand $g$ tend vers $+\\infty$ et $h$ vers un réel $l$ est faux.\nLe résultat dépend du signe de $l$ : si $l$ est négatif, le produit tend vers $-\\infty$.",
+          "paragraphText": "• Piège : affirmer que $g \\times h$ vaut toujours $+\\infty$ quand $g$ tend vers $+\\infty$ et $h$ vers un réel $l$ est faux.\nLe résultat dépend du signe de $l$ : si $l$ est négatif, le produit tend vers $-\\infty$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p04_q5",
             "type": "mcq",
@@ -881,7 +881,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Un produit qui tend vers moins l'infini",
           "stepTheme": "Un produit qui tend vers moins l'infini",
           "stepBadge": "Un produit qui tend vers moins l'infini",
-          "paragraphText": "• Exemple de l'exercice de fixation 2 : le produit de $\\frac{x + 6}{x - 4}$ par $6 - x$ en $+\\infty$.\nLe premier facteur tend vers $1$ et le second vers $-\\infty$.",
+          "paragraphText": "• Exemple : le produit de $\\frac{x + 6}{x - 4}$ par $6 - x$ en $+\\infty$.\nLe premier facteur tend vers $1$ et le second vers $-\\infty$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p04_q6",
             "type": "mcq",
@@ -1003,7 +1003,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'asymptote oblique de la leçon (exercice de fixation)",
+        "title": "Une asymptote oblique",
         "statement": "Pour $f(x) = \\frac{2x^2 + 3x - 1}{x + 2}$, justifie que la droite d'équation $y = 2x - 1$ est asymptote oblique à la courbe de $f$ en $+\\infty$ et en $-\\infty$.",
         "methodSteps": [
           "On écrit $f$ sous la forme $f(x) = 2x - 1 + \\frac{1}{x + 2}$ pour $x \\neq -2$.",
@@ -1082,7 +1082,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Reconnaître une asymptote à partir de ses limites",
           "stepTheme": "Reconnaître une asymptote à partir de ses limites",
           "stepBadge": "Reconnaître une asymptote à partir de ses limites",
-          "paragraphText": "• Méthode de l'exercice 1 de la leçon : on associe chaque limite à son interprétation graphique.\nUne limite égale à $+\\infty$ en $-3$ donne une asymptote verticale ; une limite finie donne une asymptote horizontale ; un écart qui tend vers $0$ donne une asymptote oblique.",
+          "paragraphText": "• Méthode : on associe chaque limite à son interprétation graphique.\nUne limite égale à $+\\infty$ en $-3$ donne une asymptote verticale ; une limite finie à l'infini donne une asymptote horizontale ; un écart qui tend vers $0$ donne une asymptote oblique.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p05_q4",
             "type": "mcq",
@@ -1103,7 +1103,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Confondre les équations des asymptotes",
           "stepTheme": "Confondre les équations des asymptotes",
           "stepBadge": "Confondre les équations des asymptotes",
-          "paragraphText": "• Piège de l'exercice de fixation sur les horizontales : pour $f(x) = \\frac{3x - 2}{x - 1}$ de limite $3$ en $+\\infty$, dire que l'asymptote horizontale est $x = 1$ est faux.\nL'asymptote horizontale s'écrit $y = 3$ ; l'équation $x = 1$ correspondrait à une asymptote verticale.",
+          "paragraphText": "• Piège : pour $f(x) = \\frac{3x - 2}{x - 1}$ de limite $3$ en $+\\infty$, dire que l'asymptote horizontale est $x = 1$ est faux.\nL'asymptote horizontale s'écrit $y = 3$ ; l'équation $x = 1$ correspondrait à une asymptote verticale.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p05_q5",
             "type": "mcq",
@@ -1124,7 +1124,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Une asymptote verticale en 5",
           "stepTheme": "Une asymptote verticale en 5",
           "stepBadge": "Une asymptote verticale en 5",
-          "paragraphText": "• Exemple de l'exercice de fixation : $f$ est définie sur $\\mathbb{R} \\setminus \\{1\\}$ par une expression de dénominateur $x - 5$, et ses limites à gauche et à droite en $5$ valent $-\\infty$.\nLa courbe admet donc une asymptote verticale en $5$.",
+          "paragraphText": "• Exemple : $f$ est définie sur $\\mathbb{R} \\setminus \\{5\\}$ par une expression de dénominateur $x - 5$, et ses limites à gauche et à droite en $5$ valent $-\\infty$.\nLa courbe admet donc une asymptote verticale d'équation $x = 5$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p05_q6",
             "type": "mcq",
@@ -1251,7 +1251,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Dériver un polynôme (exercice de fixation)",
+        "title": "Dériver un polynôme",
         "statement": "Calcule la dérivée sur $[1 ; +\\infty[$ de $f(x) = -5x^3 + 7x^2 - 8$.",
         "methodSteps": [
           "On dérive terme à terme : la dérivée d'une somme est la somme des dérivées.",
@@ -1372,7 +1372,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Dériver plusieurs fonctions usuelles",
           "stepTheme": "Dériver plusieurs fonctions usuelles",
           "stepBadge": "Dériver plusieurs fonctions usuelles",
-          "paragraphText": "• Exemple de l'exercice de fixation : $g(x) = 8x$ a pour dérivée $8$, et $h(x) = x^2$ a pour dérivée $2x$.\nCe sont les lignes du tableau des dérivées élémentaires pour $ax$ et pour $x^2$.",
+          "paragraphText": "• Exemple : $g(x) = 8x$ a pour dérivée $8$, et $h(x) = x^2$ a pour dérivée $2x$.\nCe sont les lignes du tableau des dérivées élémentaires pour $ax$ et pour $x^2$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p06_q6",
             "type": "mcq",
@@ -1474,7 +1474,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
       "order": 7,
       "title": "Dérivée et sens de variation, extremum relatif",
       "summary": "Le signe de la dérivée donne le sens de variation, et un extremum correspond à un changement de signe de la dérivée.",
-      "conceptExplanation": "Propriété admise : $f$ est dérivable sur un intervalle ouvert $K$. La dérivée $f'$ est positive sur $K$ si et seulement si $f$ est croissante sur $K$ ; $f'$ est négative sur $K$ si et seulement si $f$ est décroissante sur $K$ ; $f'$ est nulle sur $K$ si et seulement si $f$ est constante sur $K$.\nPropriété admise : $f(x_0)$ est un extremum relatif de $f$ si et seulement si $f'$ s'annule en $x_0$ en changeant de signe.\nDans l'exercice de fixation, pour $f(x) = x - 2 + \\frac{1}{x}$, on a $f'(x) = \\frac{(x - 1)(x + 1)}{x^2}$, positive sur $]-\\infty ; -1[$ et sur $]1 ; +\\infty[$, négative sur $]-1 ; 0[$ et sur $]0 ; 1[$.",
+      "conceptExplanation": "Propriété admise : $f$ est dérivable sur un intervalle ouvert $K$. La dérivée $f'$ est positive sur $K$ si et seulement si $f$ est croissante sur $K$ ; $f'$ est négative sur $K$ si et seulement si $f$ est décroissante sur $K$ ; $f'$ est nulle sur $K$ si et seulement si $f$ est constante sur $K$.\nPropriété admise : $f(x_0)$ est un extremum relatif de $f$ si et seulement si $f'$ s'annule en $x_0$ en changeant de signe.\nExemple : pour $f(x) = x - 2 + \\frac{1}{x}$, on a $f'(x) = \\frac{(x - 1)(x + 1)}{x^2}$, positive sur $]-\\infty ; -1[$ et sur $]1 ; +\\infty[$, négative sur $]-1 ; 0[$ et sur $]0 ; 1[$.",
       "keyRule": "Signe de la dérivée d'abord, variations ensuite : positif, ça monte ; négatif, ça descend ; zéro avec changement de signe, extremum.",
       "formulas": [
         {
@@ -1489,7 +1489,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Les variations de la fonction de l'exercice de fixation",
+        "title": "Les extremums de $x - 2 + \\frac{1}{x}$",
         "statement": "Pour $f(x) = x - 2 + \\frac{1}{x}$, détermine ses extremums relatifs à partir de $f'(x) = \\frac{(x - 1)(x + 1)}{x^2}$.",
         "methodSteps": [
           "La dérivée s'annule en $-1$ et en $1$, et elle change de signe en chacun de ces points.",
@@ -1610,7 +1610,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Le maximum relatif de l'exemple",
           "stepTheme": "Le maximum relatif de l'exemple",
           "stepBadge": "Le maximum relatif de l'exemple",
-          "paragraphText": "• Exemple de l'exercice de fixation : $f$ est croissante sur $]-\\infty ; -1[$ puis décroissante sur $]-1 ; 0[$.\nDonc $f(-1) = -4$ est un maximum relatif de $f$.",
+          "paragraphText": "• Exemple : $f(x) = x - 2 + \\frac{1}{x}$ est croissante sur $]-\\infty ; -1[$ puis décroissante sur $]-1 ; 0[$.\nDonc $f(-1) = -4$ est un maximum relatif de $f$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p07_q6",
             "type": "mcq",
@@ -1622,7 +1622,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
               "$-4$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "En $-1$ : $-1 - 2 - 1 = -4$. C'est le maximum relatif donné par la correction de la leçon."
+            "explanation": "En $-1$ : $-1 - 2 - 1 = -4$. La dérivée passe du positif au négatif : c'est un maximum relatif."
           }
         }
       ],
@@ -1703,7 +1703,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
             "$-4$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "En $-1$ : $-1 - 2 - 1 = -4$. C'est le maximum relatif donné par la correction de la leçon."
+          "explanation": "En $-1$ : $-1 - 2 - 1 = -4$. La dérivée passe du positif au négatif : c'est un maximum relatif."
         }
       ]
     },
@@ -1727,7 +1727,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Encadrer la solution par le théorème (exercice de fixation)",
+        "title": "Encadrer la solution d'une équation",
         "statement": "Pour $f(x) = x^3 - 12x + 10$, strictement décroissante sur $[0 ; 1]$, montre que $f(x) = 0$ admet une solution unique $\\alpha$ sur $[0 ; 1]$ et que $0{,}8 < \\alpha < 0{,}9$.",
         "methodSteps": [
           "La fonction est continue et strictement décroissante sur $[0 ; 1]$, avec $f(0) = 10$ et $f(1) = -1$ de signes contraires : il existe une solution unique $\\alpha$.",
@@ -1848,11 +1848,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Un encadrement au dixième",
           "stepTheme": "Un encadrement au dixième",
           "stepBadge": "Un encadrement au dixième",
-          "paragraphText": "• Exemple de l'exercice de fixation : pour $f(x) = x^3 - 12x + 10$ sur $[0 ; 1]$, les images en $0{,}8$ et $0{,}9$ valent $0{,}912$ et $-0{,}071$.\nLeur produit est négatif, ce qui précise l'encadrement de la solution.",
+          "paragraphText": "• Exemple : pour $f(x) = x^3 - 12x + 10$ sur $[0 ; 1]$, les images en $0{,}8$ et $0{,}9$ valent $0{,}912$ et $-0{,}071$.\nLeur produit est négatif, ce qui précise l'encadrement de la solution.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p08_q6",
             "type": "mcq",
-            "prompt": "Quel encadrement de $\\alpha$ donnent les valeurs en $0{,}8$ et en $0{,}9$ ?",
+            "prompt": "Pour $f(x) = x^3 - 12x + 10$, strictement décroissante sur $[0 ; 1]$, on a $f(0{,}8) = 0{,}912$ et $f(0{,}9) = -0{,}071$. Quel encadrement de la solution $\\alpha$ de $f(x) = 0$ en déduit-on ?",
             "options": [
               "$0{,}7 < \\alpha < 0{,}8$",
               "$0{,}9 < \\alpha < 1$",
@@ -1933,7 +1933,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p08_q6",
           "type": "mcq",
-          "prompt": "Quel encadrement de $\\alpha$ donnent les valeurs en $0{,}8$ et en $0{,}9$ ?",
+          "prompt": "Pour $f(x) = x^3 - 12x + 10$, strictement décroissante sur $[0 ; 1]$, on a $f(0{,}8) = 0{,}912$ et $f(0{,}9) = -0{,}071$. Quel encadrement de la solution $\\alpha$ de $f(x) = 0$ en déduit-on ?",
           "options": [
             "$0{,}7 < \\alpha < 0{,}8$",
             "$0{,}9 < \\alpha < 1$",
