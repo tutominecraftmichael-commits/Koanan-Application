@@ -165,6 +165,8 @@ export interface TutorChatProps {
   koneBatteryUpdatedAt?: string;
   /** Redirige immédiatement vers les mini-leçons / mini-jeux pour remonter la batterie */
   onCalmKone?: () => void;
+  /** Le serveur (qui tient la batterie) a répondu « KONÉ en grève » : l'appli affiche aussitôt 0 % */
+  onServerStrike?: () => void;
   onSubscribe?: () => void;
   onClose: () => void;
 }
@@ -199,7 +201,7 @@ function recentMistakes(uid: string): TutorContext['erreurs'] {
 export const TutorChat: React.FC<TutorChatProps> = ({
   uid, classe, prenom, context, paid, remaining, limit, voiceRemaining = null, goalLabel,
   plus = false, photoRemaining = null, onPhotoRemainingChange, onRemainingChange, onVoiceRemainingChange,
-  koneBattery = KONE_BATTERY_DEFAULT, koneBatteryUpdatedAt, onCalmKone, onSubscribe, onClose,
+  koneBattery = KONE_BATTERY_DEFAULT, koneBatteryUpdatedAt, onCalmKone, onServerStrike, onSubscribe, onClose,
 }) => {
   const batteryPct = clampKoneBattery(koneBattery, KONE_BATTERY_DEFAULT);
   const moodInfo = getKoneMoodInfo(batteryPct, prenom);
@@ -452,6 +454,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
     if (!res.ok) {
       setSending(false);
       setError(ERRORS[res.error] || ERRORS.UNKNOWN);
+      if (res.error === 'KONE_ON_STRIKE') onServerStrike?.();
       if (typeof res.remaining === 'number') onRemainingChange(res.remaining);
       // Le message n'a pas été traité : on le rend à l'élève pour qu'il puisse le renvoyer (photo comprise)
       setState((s) => ({ ...s, messages: s.messages.filter((m) => m.id !== mine.id) }));

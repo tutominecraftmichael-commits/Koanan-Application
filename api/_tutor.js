@@ -90,7 +90,10 @@ export function cleanTutorContext(raw) {
   };
 }
 
-/** Résout le niveau de batterie (0..100, défaut 100) entre Firestore et l'état envoyé par l'appli. */
+/**
+ * Ancien calcul (profil Firestore ou chiffre envoyé par l'appli). Ne sert plus que de secours si la valeur
+ * serveur (`_koneBattery.js`) est illisible : appelé avec `ctx = null`, il ne croit jamais l'appli.
+ */
 export function resolveKoneBattery(userData, ctx = null) {
   const clamp = (v) => Math.max(0, Math.min(100, Math.round(v)));
   const rawCloud = typeof userData?.koneBattery === 'number'
@@ -486,10 +489,9 @@ export async function handleTutorAction({ body, uid, getDb, env = process.env, n
     return { status: 503, data: { success: false, error: 'SERVER_UNAVAILABLE' } };
   }
   const userData = userSnap?.exists ? userSnap.data() : null;
-  // Initialisation automatique à 100 % sur le profil Firestore si absent
-  if (userSnap?.exists && typeof userData?.koneBattery !== 'number') {
-    userRef.set({ koneBattery: 100, koneBatteryUpdatedAt: new Date(nowMs).toISOString() }, { merge: true }).catch(() => {});
-  }
+  // Batterie de KONÉ : valeur tenue par le serveur (kone_battery/<uid>), jamais le chiffre envoyé par l'appli
+  const { readKoneBattery } = await import('./_koneBattery.js');
+  const serverKoneBattery = () => readKoneBattery(db, uid, { userData, nowMs }).catch(() => resolveKoneBattery(userData, null));
   // Compte administrateur : pas de limite du jour (les compteurs restent tenus, rien n'est bloqué)
   if (admin) { mine.count = 0; mine.voice = 0; mine.photo = 0; }
   const left = (field, used) => (admin ? limits[field] : Math.max(0, limits[field] - used));
@@ -498,7 +500,7 @@ export async function handleTutorAction({ body, uid, getDb, env = process.env, n
   const photoRemainingOf = (used) => left('photo', used);
 
   if (body.action === 'tutor_status') {
-    const koneBattery = resolveKoneBattery(userData, null);
+    const koneBattery = await serverKoneBattery();
     return {
       status: 200,
       data: {
@@ -576,10 +578,10 @@ export async function handleTutorAction({ body, uid, getDb, env = process.env, n
   const contents = cleanTutorHistory(body.messages);
   if (!contents.length) return { status: 400, data: { success: false, error: 'EMPTY_MESSAGE' } };
   const ctx = cleanTutorContext(body.context);
-  const koneBattery = resolveKoneBattery(userData, ctx);
+  const koneBattery = await serverKoneBattery();
   ctx.koneBattery = koneBattery;
 
-  // Garde stricte : si KONÉ est à 0 % (En grève), AUCUN appel à l'API Gemini n'est effectué
+  // Garde stricte : si KONÉ est à 0 % (En grève), AUCUN appel à l'API Gemini n'est effectué (Pro et Plus compris)
   if (koneBattery <= 0) {
     return { status: 403, data: { success: false, error: 'KONE_ON_STRIKE', koneBattery: 0 } };
   }
