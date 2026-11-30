@@ -54,7 +54,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
               "L’histoire des Jeux olympiques"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le traitement de la situation donne pour thème : les entraves du football en Afrique."
+            "explanation": "Le thème du texte est : les entraves du football en Afrique."
           }
         },
         {
@@ -175,7 +175,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "L’histoire des Jeux olympiques"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le traitement de la situation donne pour thème : les entraves du football en Afrique."
+          "explanation": "Le thème du texte est : les entraves du football en Afrique."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p01_q2",

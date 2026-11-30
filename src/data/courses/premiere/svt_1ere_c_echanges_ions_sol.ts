@@ -252,7 +252,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
         "title": "L’expérience de Way",
         "statement": "Après ajout d’une solution, le sol argileux libère des ions potassium et fixe des ions calcium, sans échanger les ions chlorure. Qu’en déduit-on ?",
         "methodSteps": [
-          "Le sol argileux échange plus d’ions que le sol sableux dans le corrigé.",
+          "Le sol argileux échange plus d’ions que le sol sableux.",
           "Seuls les cations sont échangés, les anions chlorure ne changent pas.",
           "Le complexe, électronégatif, fixe les cations."
         ],

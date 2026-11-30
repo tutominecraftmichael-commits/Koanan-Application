@@ -712,7 +712,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
         "methodSteps": [
           "L'ARSO, créée le 22 décembre 1969, aménage la région du Sud-ouest.",
           "Son volet d'exécution réalise opérations immobilières, équipements, plantations agro-industrielles et voirie.",
-          "Le port de San-Pedro, cité dans la situation d'apprentissage, est au cœur de cet aménagement urbain et portuaire.",
+          "Le port de San-Pedro est au cœur de cet aménagement urbain et portuaire.",
           "Ces réalisations attirent activités et populations, d'où la dynamique démographique et urbaine."
         ],
         "conclusion": "L'ARSO illustre l'aménagement régional intégré : concevoir un plan, puis exécuter les équipements qui transforment la région."

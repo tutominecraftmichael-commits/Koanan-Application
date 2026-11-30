@@ -39,7 +39,7 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           "stepTitle": "Le cœur isolé continue de battre",
           "stepTheme": "Le cœur isolé continue de battre",
           "stepBadge": "Le cœur isolé continue de battre",
-          "paragraphText": "Un cœur de grenouille isolé par section des vaisseaux sanguins et plongé dans un liquide physiologique, la solution de Ringer, continue de battre.\nC’est aussi le point de départ de la situation d’apprentissage, avec le cœur isolé de batracien en milieu de culture.",
+          "paragraphText": "Un cœur de grenouille isolé par section des vaisseaux sanguins et plongé dans un liquide physiologique, la solution de Ringer, continue de battre.\nUn cœur isolé de batracien placé en milieu de culture se comporte de la même façon.",
           "exercise": {
             "id": "terminale_d_svt_l04_fonctionnement_coeur_p01_q1",
             "type": "mcq",

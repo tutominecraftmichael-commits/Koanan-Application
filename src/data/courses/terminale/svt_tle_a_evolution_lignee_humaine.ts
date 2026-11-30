@@ -483,7 +483,7 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
         "methodSteps": [
           "Membre supérieur : paume large chez le chimpanzé, paume mince chez l'Homme.",
           "Membre inférieur : voûte plantaire moins développée chez le chimpanzé, voûte plantaire plus développée chez l'Homme.",
-          "Le corrigé retient ces deux paires pour l'exercice, les autres traits étant déjà donnés dans le tableau."
+          "On retient ces deux paires ; les autres traits sont déjà connus."
         ],
         "conclusion": "Membre supérieur : bras court, paume large, doigts courts chez le chimpanzé ; bras long, paume mince, doigts longs et pouce dégagé chez l'Homme. Membre inférieur : large et court, voûte plantaire moins développée chez le chimpanzé ; mince et long, voûte plus développée chez l'Homme."
       },

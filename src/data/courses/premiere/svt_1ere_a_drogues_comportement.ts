@@ -254,8 +254,8 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
         "title": "Vérifier trois affirmations sur les drogues",
         "statement": "Dis si ces affirmations sont vraies : les drogues perturbent le traitement des informations au niveau du cortex ; le système limbique est la cible des tranquillisants comme l'opium ; le cannabis et l'alcool rompent la coordination motrice.",
         "methodSteps": [
-          "Les trois affirmations sont celles de l'exercice 2.",
-          "Le corrigé les déclare toutes vraies."
+          "On examine chaque affirmation à la lumière du rôle du cortex et du système limbique.",
+          "Les trois affirmations sont vraies."
         ],
         "conclusion": "Les trois affirmations sont vraies."
       },

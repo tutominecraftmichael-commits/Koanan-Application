@@ -1163,7 +1163,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
       "keyRule": "La démarche complète : relever chaque famille d'indices présente dans le texte, puis dégager sa valeur d'emploi, sans inventer les indices absents.",
       "formulas": [],
       "workedExample": {
-        "title": "Le traitement du texte de Vialatte",
+        "title": "L'analyse du texte de Vialatte",
         "statement": "Reproduis la démarche de la leçon sur le texte de Vialatte : quelles familles d'indices sont présentes, avec quels exemples et quelles valeurs ?",
         "methodSteps": [
           "Vocabulaire affectif : pas de cas dans ce texte, la leçon le dit explicitement.",
@@ -1244,11 +1244,11 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "stepTitle": "L'évaluatif chez Vialatte",
           "stepTheme": "L'évaluatif chez Vialatte",
           "stepBadge": "L'évaluatif chez Vialatte",
-          "paragraphText": "Dans le traitement donné par la leçon, le vocabulaire évaluatif du texte de Vialatte comprend un groupe nominal et des phrases.\n« Le défaut de la télévision » et « L'audiovisuel a des limites » sont dépréciatifs ; « Quel progrès sur l'écran ! » est mélioratif.",
+          "paragraphText": "Dans le texte de Vialatte sur la télévision, le vocabulaire évaluatif du texte de Vialatte comprend un groupe nominal et des phrases.\n« Le défaut de la télévision » et « L'audiovisuel a des limites » sont dépréciatifs ; « Quel progrès sur l'écran ! » est mélioratif.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p06_q4",
             "type": "mcq",
-            "prompt": "Selon le traitement de la leçon, « L'audiovisuel a des limites » est :",
+            "prompt": "Dans un texte de Vialatte sur la télévision, la phrase « L'audiovisuel a des limites » est :",
             "options": [
               "Dépréciatif",
               "Mélioratif",
@@ -1286,7 +1286,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "stepTitle": "Dire « pas de cas » quand il n'y en a pas",
           "stepTheme": "Dire « pas de cas » quand il n'y en a pas",
           "stepBadge": "Dire « pas de cas » quand il n'y en a pas",
-          "paragraphText": "Piège : forcer l'analyse en inventant du vocabulaire affectif chez Vialatte.\nLe traitement de la leçon est explicite : vocabulaire affectif, pas de cas. Une bonne analyse signale les familles absentes au lieu de les fabriquer.",
+          "paragraphText": "Piège : forcer l'analyse en inventant du vocabulaire affectif chez Vialatte.\nLe constat est net : ce texte ne contient aucun vocabulaire affectif. Une bonne analyse signale les familles absentes au lieu de les fabriquer.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p06_q6",
             "type": "mcq",
@@ -1345,7 +1345,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p06_q4",
           "type": "mcq",
-          "prompt": "Selon le traitement de la leçon, « L'audiovisuel a des limites » est :",
+          "prompt": "Dans un texte de Vialatte sur la télévision, la phrase « L'audiovisuel a des limites » est :",
           "options": [
             "Dépréciatif",
             "Mélioratif",

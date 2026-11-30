@@ -53,7 +53,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "stepTitle": "Une oxydoréduction par voie sèche",
           "stepTheme": "Une oxydoréduction par voie sèche",
           "stepBadge": "Une oxydoréduction par voie sèche",
-          "paragraphText": "• Oxydoréduction par voie sèche : réaction d'oxydoréduction qui se déroule en dehors du milieu aqueux.\nLa combustion du magnésium en est l'exemple de la leçon, comme les feux d'artifice de la situation d'apprentissage.",
+          "paragraphText": "• Oxydoréduction par voie sèche : réaction d'oxydoréduction qui se déroule en dehors du milieu aqueux.\nLa combustion du magnésium en est un exemple, comme celle des feux d'artifice.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p01_q1",
             "type": "mcq",

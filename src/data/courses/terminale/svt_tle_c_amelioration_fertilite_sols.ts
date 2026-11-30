@@ -1278,7 +1278,7 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "stepTitle": "La synthèse des trois voies d'amélioration",
           "stepTheme": "La synthèse des trois voies d'amélioration",
           "stepBadge": "La synthèse des trois voies d'amélioration",
-          "paragraphText": "La conclusion générale rassemble les trois moyens d'améliorer la fertilité : apport d'engrais, amendements calcaire ou humifère, techniques culturales et de régulation.\nPour le jardin de la coopérative de la situation d'apprentissage, le choix combine ces voies selon l'état du sol.",
+          "paragraphText": "La conclusion générale rassemble les trois moyens d'améliorer la fertilité : apport d'engrais, amendements calcaire ou humifère, techniques culturales et de régulation.\nPour un jardin au sol appauvri, le choix combine ces voies selon l'état du sol.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p06_q6",
             "type": "mcq",

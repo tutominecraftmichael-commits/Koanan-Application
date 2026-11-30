@@ -25,7 +25,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
         "title": "Nommer les grandes plaques lithosphériques",
         "statement": "La surface de la Terre est découpée en grandes plaques lithosphériques. Cite huit de ces plaques.",
         "methodSteps": [
-          "Le corrigé donne : 1 égale plaque pacifique et 2 égale plaque nord-américaine.",
+          "On peut commencer par les deux plus vastes autour du Pacifique : la plaque pacifique et la plaque nord-américaine.",
           "3 égale plaque africaine et 4 égale plaque Nazca.",
           "5 égale plaque australo-indienne, 6 égale plaque sud-américaine, 7 égale plaque antarctique et 8 égale plaque eurasiatique."
         ],

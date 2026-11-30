@@ -1165,7 +1165,7 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "Les lymphocytes B eux-mêmes ne sécrètent pas directement les anticorps dans la formulation retenue : ce sont les plasmocytes qui les produisent.",
           "Les plasmocytes produisent bien des anticorps, qui sont des immunoglobulines.",
           "La réponse humorale part des lymphocytes B et ses effecteurs sont les anticorps circulants ; la réponse cellulaire repose sur les lymphocytes T8 cytotoxiques et mémoires.",
-          "Le corrigé retient donc les affirmations 1, 3, 4, 5 et 7, la présence de l’antigène étant détectée par les lymphocytes B selon l’affirmation 1."
+          "Les affirmations exactes sont donc 1, 3, 4, 5 et 7, la présence de l’antigène étant détectée par les lymphocytes B selon l’affirmation 1."
         ],
         "conclusion": "Ces affirmations sont justes : les plasmocytes, issus des lymphocytes B, sécrètent les anticorps (immunoglobulines) qui circulent dans le sang ; la réponse cellulaire repose sur les lymphocytes T8 cytotoxiques et mémoires."
       },

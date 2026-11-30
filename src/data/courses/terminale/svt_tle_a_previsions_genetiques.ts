@@ -940,7 +940,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
         "statement": "Le père et la mère font des examens portant sur l'hémoglobine, et la mère suit pendant sa grossesse des examens de dépistage sur l'enfant à naître. Comment qualifier ces deux groupes d'examens ?",
         "methodSteps": [
           "L'examen portant sur les types d'hémoglobine recherche la drépanocytose.",
-          "Les examens faits par les parents relèvent de la consultation prénuptiale (le corrigé écrit consolidation prénuptiale).",
+          "Les examens faits par les parents relèvent de la consultation prénuptiale.",
           "Les examens faits sur l'enfant à naître relèvent de l'examen prénatal.",
           "Leur bien-fondé : éviter les maladies héréditaires graves."
         ],

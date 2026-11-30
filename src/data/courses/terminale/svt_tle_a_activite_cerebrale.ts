@@ -30,7 +30,7 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "Le lobe frontal porte l'aire motrice et l'aire psychomotrice.",
           "Le lobe occipital porte l'aire visuelle.",
           "Le lobe pariétal porte l'aire de la sensibilité générale.",
-          "Le lobe temporal est associé dans le corrigé à l'aire du langage parlé proposée dans l'exercice."
+          "Le lobe temporal est associé à l'aire du langage parlé."
         ],
         "conclusion": "Frontal : aires motrice et psychomotrice ; occipital : aire visuelle ; pariétal : sensibilité générale ; temporal : langage parlé."
       },
@@ -257,7 +257,7 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
         "methodSteps": [
           "Ne plus reconnaître les visages et voir des éclairs renvoient à l'aire psycho-visuelle, qui permet de reconnaître les objets et les personnes.",
           "Entendre un mot sans pouvoir l'articuler, sans paralysie de la langue, renvoie à l'aire d'articulation du langage verbal.",
-          "Le corrigé nomme donc deux aires impliquées : l'aire d'articulation du langage verbal et l'aire psycho-visuelle."
+          "Deux aires sont donc impliquées : l'aire d'articulation du langage verbal et l'aire psycho-visuelle."
         ],
         "conclusion": "Il voit des éclairs mais ne reconnaît plus ses proches et n'articule plus : lésions de l'aire psycho-visuelle et de l'aire d'articulation du langage verbal."
       },
@@ -710,7 +710,7 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
         "statement": "Associe chaque phase à sa description : préparation, programmation, exécution ; descriptions : localisation de l'objet, déplacement du message de l'aire d'association vers noyau gris et cervelet, déplacement du message du cortex moteur vers l'effecteur.",
         "methodSteps": [
           "La phase de préparation correspond à la localisation de l'objet à prendre dans l'espace à partir d'informations sensorielles.",
-          "La phase de programmation correspond au déplacement du message depuis l'aire d'association jusqu'au noyau gris et au cervelet, selon le corrigé.",
+          "La phase de programmation correspond au déplacement du message depuis l'aire d'association jusqu'au noyau gris et au cervelet.",
           "La phase d'exécution correspond au déplacement du message depuis le cortex moteur jusqu'à l'effecteur."
         ],
         "conclusion": "Préparation : localisation de l'objet ; programmation : message de l'aire d'association vers noyau gris et cervelet ; exécution : message du cortex moteur vers l'effecteur."

@@ -40,7 +40,7 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "stepTitle": "Un circuit intégré linéaire",
           "stepTheme": "Un circuit intégré linéaire",
           "stepBadge": "Un circuit intégré linéaire",
-          "paragraphText": "• Amplificateur opérationnel (AO) : composant de la famille des circuits intégrés linéaires.\nLa situation d'apprentissage rappelle son rôle : réaliser des opérations mathématiques comme l'addition, la soustraction, l'intégration et la dérivation.",
+          "paragraphText": "• Amplificateur opérationnel (AO) : composant de la famille des circuits intégrés linéaires.\nSon rôle : réaliser des opérations mathématiques comme l'addition, la soustraction, l'intégration et la dérivation.",
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p01_q1",
             "type": "mcq",
@@ -265,8 +265,8 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
         "title": "Vrai ou faux sur la caractéristique",
         "statement": "Juge les propositions : (a) en régime linéaire, la tension différentielle est différente de zéro pour un AO réel ; (b) en régime de saturation, $U_s = \\pm V_{sat}$ ; (c) en régime linéaire, $U_s > V_{sat}$.",
         "methodSteps": [
-          "(a) Pour l'exercice 1, la proposition « en fonctionnement linéaire la tension différentielle est différente de zéro » est jugée fausse dans le cadre de l'AO idéal étudié ensuite : en linéaire idéal, $U_d = 0$.",
-          "(b) Vrai : c'est la définition du régime saturé, proposition 5 de l'exercice 1.",
+          "(a) La proposition est jugée fausse dans le cadre de l'AO idéal étudié ensuite : en linéaire idéal, $U_d = 0$.",
+          "(b) Vrai : c'est la définition du régime saturé.",
           "(c) Faux : en régime linéaire, la tension de sortie reste toujours inférieure à la tension de saturation."
         ],
         "conclusion": "(a) Vrai : pour un AO réel en linéaire, Ud est très petite mais non nulle (elle n'est nulle que pour l'AO idéal). (b) Vrai : en saturation, Us = ±Vsat. (c) Faux : en régime linéaire, |Us| < Vsat."

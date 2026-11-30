@@ -29,9 +29,9 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
         "title": "Associer trois extraits à leur focalisation",
         "statement": "Voici trois extraits : Flaubert, Bouvard et Pécuchet (on ne sait ni qui sont les personnages ni ce qu’ils ont fait) ; Flaubert, L’Éducation sentimentale (« Frédéric, en face, distinguait l’ombre de ses cils… ») ; Balzac, incipit de Modeste Mignon (le narrateur explique pourquoi le notaire baisse la voix). Associe chacun à son type de focalisation.",
         "methodSteps": [
-          "Texte 1 : le narrateur décrit le boulevard, la chaleur et l’arrivée de deux hommes sans entrer dans leurs pensées — il en sait moins qu’eux : focalisation externe.",
-          "Texte 2 : la scène est vue par Frédéric, qui « distinguait l’ombre de ses cils » — le narrateur en sait autant que le personnage : focalisation interne.",
-          "Texte 3 : le narrateur de Balzac connaît les personnages et leurs précautions (« par excès de précaution ») — il en sait plus qu’eux : focalisation zéro.",
+          "Bouvard et Pécuchet : le narrateur décrit le boulevard, la chaleur et l’arrivée de deux hommes sans entrer dans leurs pensées — il en sait moins qu’eux : focalisation externe.",
+          "L’Éducation sentimentale : la scène est vue par Frédéric, qui « distinguait l’ombre de ses cils » — le narrateur en sait autant que le personnage : focalisation interne.",
+          "Modeste Mignon : le narrateur de Balzac connaît les personnages et leurs précautions (« par excès de précaution ») — il en sait plus qu’eux : focalisation zéro.",
           "Chaque texte illustre donc l’un des trois types, dans l’ordre de présentation de la leçon."
         ],
         "conclusion": "Externe pour Bouvard et Pécuchet, interne pour L’Éducation sentimentale, zéro pour Modeste Mignon : les trois comparaisons entre narrateur et personnages."

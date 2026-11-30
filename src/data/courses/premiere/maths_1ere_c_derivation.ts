@@ -1440,7 +1440,7 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "La hauteur est $h = \\frac{8}{x^2}$, car le volume vaut $x^2 h$.",
           "L’aire totale vaut $f(x) = 2x^2 + \\frac{32}{x}$ : deux faces carrées et quatre faces rectangulaires.",
           "$f^\\prime$ est négative sur $]0 ; 2[$ et positive sur $]2 ; +\\infty[$ : $f$ décroît puis croît.",
-          "La valeur exacte du minimum est $f(2) = 24$ ; le corrigé du document source annonce $16$, ce qui est une erreur de la source."
+          "La valeur exacte du minimum est $f(2) = 24$."
         ],
         "conclusion": "Le bois est minimisé pour un côté de base de $2$ m et une hauteur de $2$ m, avec une aire totale minimale de $24$."
       },

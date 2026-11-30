@@ -941,7 +941,7 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         "title": "Mesurer le gigantisme d'Abidjan",
         "statement": "À partir de la leçon et de ses documents, rassemble les mesures du gigantisme d'Abidjan, puis compare la ville à Paris et à Lagos.",
         "methodSteps": [
-          "Je relève la population : 6 millions d'habitants aujourd'hui, contre environ trois millions en 1998 selon le document 9.",
+          "Je relève la population : 6 millions d'habitants aujourd'hui, contre environ trois millions en 1998.",
           "Je relève l'étendue : un district de 2119 km², cinq fois plus grand que Paris.",
           "Je relève la composition : 10 communes urbaines et trois sous-préfectures, Bingerville, Anyama et Songon.",
           "Je situe le rang : ville la plus peuplée de la sous-région après Lagos au Nigéria."

@@ -25,7 +25,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
         "title": "Vrai ou faux sur les acteurs",
         "statement": "Juge les affirmations : l’ADN porte l’information ; l’ARNt porte l’acide aminé correspondant à un codon ; le ribosome assure la lecture de l’ARNm ; l’ADN est un acide ribonucléique.",
         "methodSteps": [
-          "Les trois premières affirmations sont vraies d’après le corrigé.",
+          "Les trois premières affirmations sont vraies.",
           "La dernière est fausse : l’ADN n’est pas l’ARN.",
           "L’ARNt porte bien l’acide aminé correspondant à un codon précis."
         ],

@@ -573,7 +573,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
               "Les adjuvants"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le traitement de la situation indique que ses frères, qui l'aident dans sa quête, sont les adjuvants."
+            "explanation": "Ses frères, qui l'aident dans sa quête, sont les adjuvants."
           }
         },
         {
@@ -594,7 +594,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
               "L'émetteur"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Selon le traitement de la situation, l'adversaire qui s'oppose au projet est l'opposant."
+            "explanation": "L'adversaire qui s'oppose au projet est l'opposant."
           }
         },
         {
@@ -670,7 +670,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
             "Les adjuvants"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le traitement de la situation indique que ses frères, qui l'aident dans sa quête, sont les adjuvants."
+          "explanation": "Ses frères, qui l'aident dans sa quête, sont les adjuvants."
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p03_q5",
@@ -683,7 +683,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
             "L'émetteur"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Selon le traitement de la situation, l'adversaire qui s'oppose au projet est l'opposant."
+          "explanation": "L'adversaire qui s'oppose au projet est l'opposant."
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p03_q6",

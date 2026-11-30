@@ -480,7 +480,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
         "statement": "On isole par centrifugation des éléments de cellules hépatiques de souris qui consomment l’oxygène d’un bioréacteur. Nomme ces éléments et leur rôle.",
         "methodSteps": [
           "L’observation au microscope du culot montre des mitochondries.",
-          "Placées avec des nutriments carbonés, elles font baisser la teneur en oxygène d’environ 9,5 mg par litre à environ 4 mg par litre en 9 minutes selon le corrigé.",
+          "Placées avec des nutriments carbonés, elles font baisser la teneur en oxygène d’environ 9,5 mg par litre à environ 4 mg par litre en 9 minutes.",
           "Cette consommation d’oxygène sert à produire de l’énergie sous forme d’ATP."
         ],
         "conclusion": "Les éléments isolés sont les mitochondries, organites de la production d’énergie par respiration."

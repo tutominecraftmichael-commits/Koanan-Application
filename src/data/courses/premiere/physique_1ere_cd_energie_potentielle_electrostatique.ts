@@ -39,8 +39,8 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
         "statement": "Écris l'expression du travail de la force électrostatique dans un champ uniforme, puis complète la phrase : le travail de la force électrostatique appliquée à une particule chargée entre deux points est égal à la diminution de quoi ?",
         "methodSteps": [
           "Le travail s'écrit W = qE · AB, et aussi W = q(VA − VB) avec les potentiels des deux points.",
-          "L'exercice 2 donne la phrase exacte : ce travail est égal à la diminution de l'énergie potentielle électrostatique.",
-          "L'exercice 1 rappelle aussi l'énergie potentielle au point M : Ep = q × VM."
+          "Phrase exacte à retenir : ce travail est égal à la diminution de l'énergie potentielle électrostatique.",
+          "On rappelle aussi l'énergie potentielle au point M : Ep = q × VM."
         ],
         "conclusion": "Dans un champ uniforme, W(A→B) = q·E⃗·AB⃗. Le travail de la force électrostatique appliquée à une particule chargée entre deux points est égal à la diminution de son énergie potentielle électrostatique."
       },

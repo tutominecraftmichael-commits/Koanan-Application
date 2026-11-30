@@ -481,7 +481,7 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
         "methodSteps": [
           "On fait la somme des augmentations de biomasse des arbres, arbustes, herbes, litières et racines.",
           "On rapporte le résultat à la surface et à l’année.",
-          "Le corrigé obtient ainsi la productivité de la parcelle pour un an."
+          "On obtient ainsi la productivité de la parcelle pour un an."
         ],
         "conclusion": "La productivité est une augmentation de biomasse par surface et par temps."
       },

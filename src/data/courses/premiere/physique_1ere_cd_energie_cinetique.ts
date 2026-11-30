@@ -130,7 +130,7 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           "stepTitle": "Piège : la vitesse intervient au carré",
           "stepTheme": "Piège : la vitesse intervient au carré",
           "stepBadge": "Piège : la vitesse intervient au carré",
-          "paragraphText": "Parce que la vitesse est au carré dans l’expression, doubler la vitesse ne double pas l’énergie cinétique.\nElle la multiplie par quatre, ce qui explique la gravité des chocs à vive allure évoquée dans la situation d’apprentissage.",
+          "paragraphText": "Parce que la vitesse est au carré dans l’expression, doubler la vitesse ne double pas l’énergie cinétique.\nElle la multiplie par quatre, ce qui explique la gravité des chocs à vive allure sur la route.",
           "exercise": {
             "id": "premiere_c_physique_l07_energie_cinetique_p01_q5",
             "type": "mcq",

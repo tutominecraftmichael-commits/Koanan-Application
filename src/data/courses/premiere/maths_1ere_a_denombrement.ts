@@ -1422,7 +1422,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
       "order": 7,
       "title": "Modélisation : choisir le bon outil",
       "summary": "Associer chaque type de tirage à son outil de dénombrement : combinaison, $p$-uplet ou arrangement.",
-      "conceptExplanation": "Pour choisir entre $p$-uplet, arrangement, permutation ou combinaison, on peut ramener le problème au modèle du tirage de boules : une urne contient $n$ boules et on tire $p$ boules, avec $p \\leq n$.\nPour un tirage simultané de $p$ boules, l'outil est la combinaison et le nombre de tirages est $C_n^p$. Pour un tirage successif avec remise, l'outil est le $p$-uplet et le nombre de tirages est $n^p$. Pour un tirage successif sans remise, l'outil est l'arrangement et le nombre de tirages est $A_n^p$.\nApplication : faire asseoir $4$ personnalités sur $4$ fauteuils donne $4! = 24$ manières, ce qui tranche la discussion de la situation d'apprentissage.",
+      "conceptExplanation": "Pour choisir entre $p$-uplet, arrangement, permutation ou combinaison, on peut ramener le problème au modèle du tirage de boules : une urne contient $n$ boules et on tire $p$ boules, avec $p \\leq n$.\nPour un tirage simultané de $p$ boules, l'outil est la combinaison et le nombre de tirages est $C_n^p$. Pour un tirage successif avec remise, l'outil est le $p$-uplet et le nombre de tirages est $n^p$. Pour un tirage successif sans remise, l'outil est l'arrangement et le nombre de tirages est $A_n^p$.\nApplication : faire asseoir $4$ personnalités sur $4$ fauteuils donne $4! = 24$ manières.",
       "keyRule": "Trois questions pour choisir : l'ordre compte-t-il ? Les répétitions sont-elles possibles ? Tire-t-on tout d'un coup ?",
       "formulas": [
         {

@@ -32,7 +32,7 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
           "Le narrateur présente les quatre personnages et leur habitude : deux au moins faisaient ce chemin tous les soirs.",
           "Il sait pourquoi le notaire examine si personne ne peut l'écouter : il agit par excès de précaution.",
           "Il connaît donc les intentions et les habitudes des personnages, au-delà de ce qui se voit.",
-          "Le narrateur est omniscient : c'est la focalisation zéro, comme l'indique le résumé pour le texte 1."
+          "Le narrateur est omniscient : c'est la focalisation zéro."
         ],
         "conclusion": "Le narrateur sait tout des personnages et de leurs motifs : focalisation zéro."
       },

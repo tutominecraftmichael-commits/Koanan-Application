@@ -479,7 +479,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
         "title": "Relier fonctions et parties du néphron",
         "statement": "Associe chaque fonction — excrétion, filtration, réabsorption et sécrétion — à l’une de ces parties du néphron : tube contourné proximal, anse de Henlé, capsule de Bowman et tube collecteur.",
         "methodSteps": [
-          "Le corrigé associe l’excrétion au tube collecteur, numéro 4.",
+          "L’excrétion est associée au tube collecteur, numéro 4 du schéma.",
           "Il associe la filtration à la capsule de Bowman, numéro 3.",
           "Il associe la réabsorption au tube contourné proximal, numéro 1.",
           "Il associe la sécrétion à l’anse de Henlé, numéro 2."

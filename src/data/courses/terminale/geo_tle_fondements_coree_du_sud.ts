@@ -743,7 +743,7 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
         "statement": "« Ses indicateurs sociaux témoignent d'une qualité de vie très élevée ; cependant sa croissance démographique connaît un recul inexorable. »",
         "methodSteps": [
           "Qualité de vie élevée : espérance de vie de 82 ans, alphabétisation de 100 %, chômage de 4,9 %.",
-          "Recul démographique : natalité (0,59 %) à peine supérieure à la mortalité (0,57 %), croissance négative selon le document 5 (−0,24 % par an)."
+          "Recul démographique : natalité (0,59 %) à peine supérieure à la mortalité (0,57 %), croissance négative (−0,24 % par an)."
         ],
         "conclusion": "Le pays vit bien, mais sa population vieillit et ne se renouvelle presque plus."
       },

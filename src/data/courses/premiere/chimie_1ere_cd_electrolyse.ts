@@ -486,7 +486,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
       "order": 3,
       "title": "Électrolyse de la solution de chlorure d'étain",
       "summary": "L'électrolyse du chlorure d'étain dépose de l'étain à la cathode et dégage du dichlore à l'anode.",
-      "conceptExplanation": "Dans un électrolyseur à électrodes de graphite contenant une solution acidifiée de chlorure d'étain, on observe des bulles gazeuses à l'anode et un dépôt métallique arborescent à la cathode. Une goutte d'indigo versée près de l'anode se décolore, ce qui révèle le dichlore.\nÀ l'anode, les ions chlorure sont oxydés en dichlore en cédant des électrons. À la cathode, l'arborescence métallique est l'étain : les ions étain $Sn^{2+}$ sont réduits en captant des électrons.\nC'est le principe de l'étamage des couverts présenté dans la situation d'apprentissage.",
+      "conceptExplanation": "Dans un électrolyseur à électrodes de graphite contenant une solution acidifiée de chlorure d'étain, on observe des bulles gazeuses à l'anode et un dépôt métallique arborescent à la cathode. Une goutte d'indigo versée près de l'anode se décolore, ce qui révèle le dichlore.\nÀ l'anode, les ions chlorure sont oxydés en dichlore en cédant des électrons. À la cathode, l'arborescence métallique est l'étain : les ions étain $Sn^{2+}$ sont réduits en captant des électrons.\nC'est le principe de l'étamage des couverts de table.",
       "keyRule": "À retenir : le métal se dépose toujours à la cathode, où ses cations sont réduits.",
       "formulas": [
         {

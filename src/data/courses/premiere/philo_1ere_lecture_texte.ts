@@ -261,7 +261,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "Débiter : réciter mécaniquement.",
           "Maximes : principes, règles morales.",
           "Disciple : celui qui épouse les idées de son maître.",
-          "Autres exemples du corrigé : mis décemment signifie habillé convenablement ; beauté intérieure signifie qualité morale, vertu."
+          "Autres exemples : mis décemment signifie habillé convenablement ; beauté intérieure signifie qualité morale, vertu."
         ],
         "conclusion": "Chaque définition est donnée selon le contexte du texte d’Epictète."
       },

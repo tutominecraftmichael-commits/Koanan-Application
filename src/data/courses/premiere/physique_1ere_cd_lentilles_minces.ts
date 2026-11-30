@@ -20,7 +20,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
       "order": 1,
       "title": "Définitions et les deux types de lentilles",
       "summary": "Une lentille mince est un milieu transparent d'épaisseur négligeable ; elle est convergente si ses bords sont minces, divergente si ses bords sont épais.",
-      "conceptExplanation": "Une lentille est un milieu transparent limité par deux calottes sphériques, ou par une calotte sphérique et un plan.\nUne lentille est dite mince si son épaisseur est négligeable devant les rayons des calottes sphériques qui la limitent.\nLes lentilles convergentes sont les lentilles minces à bords minces : leur épaisseur est plus grande au centre que sur les bords.\nLes lentilles divergentes sont les lentilles minces à bords épais : leur épaisseur est plus grande à leurs bords qu'à leur centre.\nLa situation d'apprentissage le rappelle : les lunettes (verres correcteurs) sont des lentilles minces.",
+      "conceptExplanation": "Une lentille est un milieu transparent limité par deux calottes sphériques, ou par une calotte sphérique et un plan.\nUne lentille est dite mince si son épaisseur est négligeable devant les rayons des calottes sphériques qui la limitent.\nLes lentilles convergentes sont les lentilles minces à bords minces : leur épaisseur est plus grande au centre que sur les bords.\nLes lentilles divergentes sont les lentilles minces à bords épais : leur épaisseur est plus grande à leurs bords qu'à leur centre.\nExemple : les lunettes (verres correcteurs) sont des lentilles minces.",
       "keyRule": "Épaisseur maximale au centre : lentille convergente ; épaisseur maximale aux bords : lentille divergente.",
       "formulas": [],
       "workedExample": {

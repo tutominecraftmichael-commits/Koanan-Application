@@ -222,8 +222,8 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
         "title": "Classer deux textes : discours ou récit",
         "statement": "Dans un texte de Bernard Dadié, un locuteur dit « je » et s’adresse à un « tu ». Dans un extrait de Maïmouna d’Abdoulaye Sadji, une jeune fille est désignée par « elle » : « La jeune fille ne sut que répondre. » Lequel est un discours, lequel est un récit ?",
         "methodSteps": [
-          "Texte 1 : première personne et destinataire présent, le locuteur est dans son texte : discours.",
-          "Texte 2 : troisième personne, le narrateur semble s’effacer : récit.",
+          "Texte de Dadié : première personne et destinataire présent, le locuteur est dans son texte : discours.",
+          "Extrait de Maïmouna : troisième personne, le narrateur semble s’effacer : récit.",
           "Chaque texte relèvera donc d’un système de temps différent."
         ],
         "conclusion": "Les pronoms personnels permettent de classer les textes avant même d’étudier leurs temps."
@@ -608,7 +608,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
         "title": "Les temps du récit chez Sadji",
         "statement": "Dans le texte de Sadji, relève les temps du récit et donne la valeur de « Elle comprit ».",
         "methodSteps": [
-          "Passés simples relevés par le corrigé : sut, eut, comprit.",
+          "Passés simples relevés : sut, eut, comprit.",
           "Plus-que-parfaits relevés : avait consulté, s’était détachée.",
           "« Elle comprit » : action soudaine et achevée, valeur accomplie du passé simple, temps de base du récit."
         ],

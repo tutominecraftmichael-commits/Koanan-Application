@@ -289,7 +289,7 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "stepTitle": "La somme des deux énergies",
           "stepTheme": "La somme des deux énergies",
           "stepBadge": "La somme des deux énergies",
-          "paragraphText": "• Énergie mécanique : somme de l’énergie cinétique et de l’énergie potentielle d’un système, $E_m = E_c + E_p$.\nLa situation d’apprentissage la décrit comme le capital énergétique du corps en mouvement.",
+          "paragraphText": "• Énergie mécanique : somme de l’énergie cinétique et de l’énergie potentielle d’un système, $E_m = E_c + E_p$.\nOn peut la voir comme le capital énergétique du corps en mouvement.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p02_q1",
             "type": "mcq",

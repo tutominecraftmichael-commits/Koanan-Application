@@ -1109,7 +1109,7 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "stepTitle": "Un caractère des spermaphytes",
           "stepTheme": "Un caractère des spermaphytes",
           "stepBadge": "Un caractère des spermaphytes",
-          "paragraphText": "Conclusion : la double fécondation est caractéristique de la reproduction chez les spermaphytes.\nL’expérience de la situation d’apprentissage le montre : seule la fleur dont le pistil a été saupoudré de pollen devient un fruit contenant des graines.",
+          "paragraphText": "Conclusion : la double fécondation est caractéristique de la reproduction chez les spermaphytes.\nUne expérience le montre : seule la fleur dont le pistil a été saupoudré de pollen devient un fruit contenant des graines.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p05_q7",
             "type": "mcq",

@@ -708,7 +708,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         "title": "Vrai ou faux sur les conditions du réflexe conditionnel",
         "statement": "Vérifie ces trois affirmations : un stimulus neutre n'apporte pas naturellement la réponse attendue ; le réflexe conditionnel est toujours obtenu à la suite d'un apprentissage ; la mise en place du réflexe conditionnel nécessite obligatoirement le cerveau.",
         "methodSteps": [
-          "Un stimulus neutre n’apporte pas naturellement la réponse que l’on attend : proposition retenue dans le corrigé.",
+          "Un stimulus neutre n’apporte pas naturellement la réponse que l’on attend .",
           "Le réflexe conditionnel est toujours obtenu à la suite d’un apprentissage : proposition retenue.",
           "La mise en place du réflexe conditionnel nécessite obligatoirement le cerveau et ses aires sont dans les hémisphères cérébraux : propositions retenues."
         ],
