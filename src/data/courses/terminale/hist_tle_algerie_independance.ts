@@ -23,7 +23,7 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
       "order": 1,
       "title": "Le statut de l'Algérie coloniale",
       "summary": "La conquête de 1830, les trois départements, le code de l'indigénat et la colonie de peuplement.",
-      "conceptExplanation": "L'Algérie est conquise par la France en 1830. Le 9 décembre 1848, elle devient partie intégrante de la France : elle est divisée en trois départements — Alger, Oran et Constantine. Les Algériens vivent sous le régime du code de l'indigénat, un statut discriminatoire qui les prive de leurs droits.\nL'Algérie est une colonie de peuplement : environ un million de Français s'y installent, les « Pieds-noirs », selon le résumé du cours. Les Algériens sont la majorité de la population mais sont exclus de la vie politique : les autochtones sont mal représentés au Conseil de Gouvernement.\nLe code de l'indigénat est abrogé en 1944, selon le livre d'exercices 2025-2026. Le 8 mai 1945, les manifestations de Sétif sont violemment réprimées.",
+      "conceptExplanation": "L'Algérie est conquise par la France en 1830. Le 9 décembre 1848, elle devient partie intégrante de la France : elle est divisée en trois départements — Alger, Oran et Constantine. Les Algériens vivent sous le régime du code de l'indigénat, un statut discriminatoire qui les prive de leurs droits.\nL'Algérie est une colonie de peuplement : environ un million de Français s'y installent, les « Pieds-noirs ». Les Algériens sont la majorité de la population mais sont exclus de la vie politique : les autochtones sont mal représentés au Conseil de Gouvernement.\nLe code de l'indigénat est abrogé en 1944. Le 8 mai 1945, les manifestations de Sétif sont violemment réprimées.",
       "keyRule": "1830 : conquête ; 1848 : trois départements, partie intégrante de la France ; code de l'indigénat ; colonie de peuplement.",
       "formulas": [],
       "workedExample": {
@@ -86,11 +86,11 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "stepTitle": "Le code de l'indigénat",
           "stepTheme": "Le code de l'indigénat",
           "stepBadge": "Le code de l'indigénat",
-          "paragraphText": "• Le code de l'indigénat est un statut discriminatoire qui prive les Algériens de leurs droits.\n• Il est abrogé en 1944, selon le livre d'exercices 2025-2026.\n• Les Algériens restent mal représentés au Conseil de Gouvernement.",
+          "paragraphText": "• Le code de l'indigénat est un statut discriminatoire qui prive les Algériens de leurs droits.\n• Il est abrogé en 1944.\n• Les Algériens restent mal représentés au Conseil de Gouvernement.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p01_q3",
             "type": "mcq",
-            "prompt": "En quelle année le code de l'indigénat est-il abrogé, selon le livre d'exercices 2025-2026 ?",
+            "prompt": "En quelle année le code de l'indigénat, statut discriminatoire des Algériens, est-il abrogé ?",
             "options": [
               "1944",
               "1946",
@@ -98,7 +98,7 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
               "1962"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le livre d'exercices 2025-2026 donne 1944 pour l'abrogation du code de l'indigénat."
+            "explanation": "Le code de l'indigénat est abrogé en 1944, peu avant les massacres de Sétif du 8 mai 1945."
           }
         },
         {
@@ -107,7 +107,7 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "stepTitle": "La colonie de peuplement",
           "stepTheme": "La colonie de peuplement",
           "stepBadge": "La colonie de peuplement",
-          "paragraphText": "• L'Algérie est une colonie de peuplement : des Français s'y installent en nombre, les « Pieds-noirs ».\n• Le résumé du cours donne environ un million de Pieds-noirs.\n• Piège d'examen : l'affirmation « L'Algérie était une colonie d'exploitation » est fausse — c'est une colonie de peuplement.",
+          "paragraphText": "• L'Algérie est une colonie de peuplement : des Français s'y installent en nombre, les « Pieds-noirs ».\n• On compte environ un million de Pieds-noirs.\n• Piège d'examen : l'affirmation « L'Algérie était une colonie d'exploitation » est fausse — c'est une colonie de peuplement.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p01_q4",
             "type": "mcq",
@@ -128,11 +128,11 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "stepTitle": "Combien de Pieds-noirs ?",
           "stepTheme": "Combien de Pieds-noirs ?",
           "stepBadge": "Combien de Pieds-noirs ?",
-          "paragraphText": "• Le résumé du cours donne environ un million de Pieds-noirs installés en Algérie.\n• Le livre d'exercices 2025-2026 donne 1,5 million de Français d'Algérie.\n• Les deux chiffres sont reproduits tels quels dans le cours ; le chiffre retenu ici est celui du résumé du cours, environ un million.",
+          "paragraphText": "• Environ un million de Pieds-noirs sont installés en Algérie.\n• Certaines sources donnent un chiffre plus élevé, jusqu'à 1,5 million de Français d'Algérie.\n• Le chiffre à retenir est environ un million.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p01_q5",
             "type": "mcq",
-            "prompt": "Combien de Pieds-noirs le résumé du cours compte-t-il en Algérie ?",
+            "prompt": "Combien de Pieds-noirs (Français installés en Algérie) compte-t-on environ à l'époque coloniale ?",
             "options": [
               "Environ un million",
               "Environ 500 000",
@@ -140,7 +140,7 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
               "Environ 3 millions"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé du cours donne environ un million de Pieds-noirs ; le livre d'exercices 2025-2026 en donne 1,5 million."
+            "explanation": "On compte environ un million de Pieds-noirs en Algérie ; certaines sources vont jusqu'à 1,5 million de Français d'Algérie."
           }
         },
         {
@@ -195,7 +195,7 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p01_q3",
           "type": "mcq",
-          "prompt": "En quelle année le code de l'indigénat est-il abrogé, selon le livre d'exercices 2025-2026 ?",
+          "prompt": "En quelle année le code de l'indigénat, statut discriminatoire des Algériens, est-il abrogé ?",
           "options": [
             "1944",
             "1946",
@@ -203,7 +203,7 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
             "1962"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le livre d'exercices 2025-2026 donne 1944 pour l'abrogation du code de l'indigénat."
+          "explanation": "Le code de l'indigénat est abrogé en 1944, peu avant les massacres de Sétif du 8 mai 1945."
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p01_q4",
@@ -221,7 +221,7 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p01_q5",
           "type": "mcq",
-          "prompt": "Combien de Pieds-noirs le résumé du cours compte-t-il en Algérie ?",
+          "prompt": "Combien de Pieds-noirs (Français installés en Algérie) compte-t-on environ à l'époque coloniale ?",
           "options": [
             "Environ un million",
             "Environ 500 000",
@@ -229,7 +229,7 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
             "Environ 3 millions"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé du cours donne environ un million de Pieds-noirs ; le livre d'exercices 2025-2026 en donne 1,5 million."
+          "explanation": "On compte environ un million de Pieds-noirs en Algérie ; certaines sources vont jusqu'à 1,5 million de Français d'Algérie."
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p01_q6",
@@ -748,11 +748,11 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "stepTitle": "Le bilan de Sétif",
           "stepTheme": "Le bilan de Sétif",
           "stepBadge": "Le bilan de Sétif",
-          "paragraphText": "• Plus de 8 000 Algériens sont massacrés selon l'administration coloniale.\n• Les nationalistes donnent le chiffre de 15 000 Algériens massacrés.\n• Le livre d'exercices 2025-2026 donne environ 1 500 Arabes massacrés : le chiffre retenu ici est celui du résumé du cours (8 000 selon l'administration, 15 000 selon les nationalistes).",
+          "paragraphText": "• Plus de 8 000 Algériens sont massacrés selon l'administration coloniale.\n• Les nationalistes donnent le chiffre de 15 000 Algériens massacrés.\n• Les estimations varient selon les sources : retiens les deux chiffres, 8 000 selon l'administration et 15 000 selon les nationalistes.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p04_q2",
             "type": "mcq",
-            "prompt": "Quel bilan le résumé du cours donne-t-il pour les massacres de Sétif ?",
+            "prompt": "Quel bilan retient-on pour les massacres de Sétif de mai 1945 ?",
             "options": [
               "Plus de 8 000 Algériens massacrés selon l'administration coloniale, 15 000 selon les nationalistes",
               "Environ 1 500 Algériens massacrés",
@@ -760,7 +760,7 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
               "Aucun Algérien massacré"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé du cours donne plus de 8 000 Algériens massacrés selon l'administration coloniale et 15 000 selon les nationalistes (le livre 2025-2026 donne environ 1 500)."
+            "explanation": "On retient plus de 8 000 Algériens massacrés selon l'administration coloniale et 15 000 selon les nationalistes : les chiffres varient selon qui les donne."
           }
         },
         {
@@ -865,7 +865,7 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p04_q2",
           "type": "mcq",
-          "prompt": "Quel bilan le résumé du cours donne-t-il pour les massacres de Sétif ?",
+          "prompt": "Quel bilan retient-on pour les massacres de Sétif de mai 1945 ?",
           "options": [
             "Plus de 8 000 Algériens massacrés selon l'administration coloniale, 15 000 selon les nationalistes",
             "Environ 1 500 Algériens massacrés",
@@ -873,7 +873,7 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
             "Aucun Algérien massacré"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé du cours donne plus de 8 000 Algériens massacrés selon l'administration coloniale et 15 000 selon les nationalistes (le livre 2025-2026 donne environ 1 500)."
+          "explanation": "On retient plus de 8 000 Algériens massacrés selon l'administration coloniale et 15 000 selon les nationalistes : les chiffres varient selon qui les donne."
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p04_q3",

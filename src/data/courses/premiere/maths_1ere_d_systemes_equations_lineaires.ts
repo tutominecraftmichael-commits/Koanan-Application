@@ -109,7 +109,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "stepTitle": "Un déterminant non nul",
           "stepTheme": "Un déterminant non nul",
           "stepBadge": "Un déterminant non nul",
-          "paragraphText": "• Exercice de fixation : pour le système formé de $x + 2y - 5 = 0$ et de $3x - y + 2 = 0$, le déterminant vaut $1 \\times (-1) - 3 \\times 2 = -7$.\nComme $-7 \\neq 0$, ce système admet exactement un couple solution.",
+          "paragraphText": "• Exemple : pour le système formé de $x + 2y - 5 = 0$ et de $3x - y + 2 = 0$, le déterminant vaut $1 \\times (-1) - 3 \\times 2 = -7$.\nComme $-7 \\neq 0$, ce système admet exactement un couple solution.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p01_q4",
             "type": "mcq",
@@ -121,7 +121,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
               "Exactement deux couples solutions"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Son déterminant vaut $-7$, donc il est non nul : le système admet exactement un couple solution (solution de la leçon)."
+            "explanation": "Son déterminant vaut $-7$, donc il est non nul : le système admet exactement un couple solution."
           }
         },
         {
@@ -130,7 +130,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "stepTitle": "Un déterminant nul",
           "stepTheme": "Un déterminant nul",
           "stepBadge": "Un déterminant nul",
-          "paragraphText": "• Exercice de fixation : pour le système formé de $3x + 15y + 2 = 0$ et de $2x + 10y - 6 = 0$, le déterminant vaut $3 \\times 10 - 2 \\times 15 = 0$.\nOn ne peut donc pas conclure à une solution unique : soit le système n’admet aucun couple solution, soit il en admet une infinité.",
+          "paragraphText": "• Exemple : pour le système formé de $3x + 15y + 2 = 0$ et de $2x + 10y - 6 = 0$, le déterminant vaut $3 \\times 10 - 2 \\times 15 = 0$.\nOn ne peut donc pas conclure à une solution unique : soit le système n’admet aucun couple solution, soit il en admet une infinité.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p01_q5",
             "type": "mcq",
@@ -142,7 +142,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
               "Admet toujours une infinité de solutions"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Un déterminant nul exclut la solution unique : il reste deux cas possibles, aucune solution ou une infinité (remarque de la leçon)."
+            "explanation": "Un déterminant nul exclut la solution unique : il reste deux cas possibles, aucune solution ou une infinité."
           }
         },
         {
@@ -218,7 +218,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
             "Exactement deux couples solutions"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Son déterminant vaut $-7$, donc il est non nul : le système admet exactement un couple solution (solution de la leçon)."
+          "explanation": "Son déterminant vaut $-7$, donc il est non nul : le système admet exactement un couple solution."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p01_q5",
@@ -231,7 +231,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
             "Admet toujours une infinité de solutions"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Un déterminant nul exclut la solution unique : il reste deux cas possibles, aucune solution ou une infinité (remarque de la leçon)."
+          "explanation": "Un déterminant nul exclut la solution unique : il reste deux cas possibles, aucune solution ou une infinité."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p01_q6",
@@ -295,7 +295,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
               "Ajouter les deux équations"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La substitution commence par isoler une inconnue ; par exemple, de $x + 2y = -3$, on tire $x = -3 - 2y$ (corrigé de la leçon)."
+            "explanation": "La substitution commence par isoler une inconnue ; par exemple, de $x + 2y = -3$, on tire $x = -3 - 2y$."
           }
         },
         {
@@ -304,7 +304,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "stepTitle": "Résoudre par substitution",
           "stepTheme": "Résoudre par substitution",
           "stepBadge": "Résoudre par substitution",
-          "paragraphText": "• Exercice corrigé de la leçon : pour le système formé de $2x + 3y = 2$ et de $x + 2y = -3$, on tire de la deuxième équation $x = -3 - 2y$.\nEn remplaçant dans la première équation, on obtient $y = -8$, puis $x = 13$ en reportant dans l’expression de $x$.",
+          "paragraphText": "• Exemple : pour le système formé de $2x + 3y = 2$ et de $x + 2y = -3$, on tire de la deuxième équation $x = -3 - 2y$.\nEn remplaçant dans la première équation, on obtient $y = -8$, puis $x = 13$ en reportant dans l’expression de $x$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p02_q2",
             "type": "mcq",
@@ -316,7 +316,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
               "$(-13 ; 8)$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La résolution par substitution donne $y = -8$ puis $x = 13$ : le couple solution est $(13 ; -8)$, et l’ordre compte (corrigé de la leçon)."
+            "explanation": "La substitution donne $y = -8$ puis $x = 13$ : le couple solution est $(13 ; -8)$, et l’ordre compte."
           }
         },
         {
@@ -325,7 +325,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "stepTitle": "Résoudre par combinaison",
           "stepTheme": "Résoudre par combinaison",
           "stepBadge": "Résoudre par combinaison",
-          "paragraphText": "• Méthode : dans la combinaison, on remplace une équation par une combinaison des deux équations pour éliminer une inconnue.\nExemple corrigé de la leçon : pour le même système, l’opération consistant à retrancher le double de la deuxième équation à la première donne $-y = 8$, soit $y = -8$, puis on remplace $y$ dans une équation pour trouver $x = 13$.",
+          "paragraphText": "• Méthode : dans la combinaison, on remplace une équation par une combinaison des deux équations pour éliminer une inconnue.\nExemple : pour le système formé de $2x + 3y = 2$ et de $x + 2y = -3$, retrancher le double de la deuxième équation à la première donne $-y = 8$, soit $y = -8$, puis on remplace $y$ dans une équation pour trouver $x = 13$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p02_q3",
             "type": "mcq",
@@ -337,7 +337,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
               "Retrancher le double de la deuxième équation à la première"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le coefficient de $x$ dans la deuxième équation est $1$ : en retranchant son double, $x$ disparaît et il reste $-y = 8$ (corrigé de la leçon)."
+            "explanation": "Le coefficient de $x$ dans la deuxième équation est $1$ : en retranchant son double, $x$ disparaît et il reste $-y = 8$."
           }
         },
         {
@@ -379,7 +379,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
               "$7$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé de la leçon donne $D_x = -1$, avec $D = -7$ et $D_y = -17$."
+            "explanation": "On écrit le système $x + 2y = 5$ et $3x - y = -2$ : $D_x = 5 \\times (-1) - 2 \\times (-2) = -1$, avec $D = -7$ et $D_y = -17$."
           }
         },
         {
@@ -409,7 +409,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "stepTitle": "Déterminant nul et infinité de solutions",
           "stepTheme": "Déterminant nul et infinité de solutions",
           "stepBadge": "Déterminant nul et infinité de solutions",
-          "paragraphText": "• Piège : un déterminant nul n’entraîne pas toujours l’absence de solution.\nExemple corrigé de la leçon : le système formé de $-\\sqrt{2}x + y = \\sqrt{3}$ et de $2x - \\sqrt{2}y = -\\sqrt{6}$ a un déterminant nul, et le couple $(0 ; \\sqrt{3})$ vérifie ses deux équations, qui sont proportionnelles : le système a une infinité de solutions.",
+          "paragraphText": "• Piège : un déterminant nul n’entraîne pas toujours l’absence de solution.\nExemple : le système formé de $-\\sqrt{2}x + y = \\sqrt{3}$ et de $2x - \\sqrt{2}y = -\\sqrt{6}$ a un déterminant nul, et le couple $(0 ; \\sqrt{3})$ vérifie ses deux équations, qui sont proportionnelles : le système a une infinité de solutions.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p02_q7",
             "type": "mcq",
@@ -421,7 +421,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
               "Exactement deux"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Les deux équations sont proportionnelles : tout couple vérifiant l’une vérifie l’autre, il y a une infinité de solutions (corrigé de la leçon)."
+            "explanation": "Les deux équations sont proportionnelles : tout couple vérifiant l’une vérifie l’autre, il y a une infinité de solutions."
           }
         }
       ],
@@ -437,7 +437,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
             "Ajouter les deux équations"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La substitution commence par isoler une inconnue ; par exemple, de $x + 2y = -3$, on tire $x = -3 - 2y$ (corrigé de la leçon)."
+          "explanation": "La substitution commence par isoler une inconnue ; par exemple, de $x + 2y = -3$, on tire $x = -3 - 2y$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p02_q2",
@@ -450,7 +450,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
             "$(-13 ; 8)$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La résolution par substitution donne $y = -8$ puis $x = 13$ : le couple solution est $(13 ; -8)$, et l’ordre compte (corrigé de la leçon)."
+          "explanation": "La substitution donne $y = -8$ puis $x = 13$ : le couple solution est $(13 ; -8)$, et l’ordre compte."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p02_q3",
@@ -463,7 +463,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
             "Retrancher le double de la deuxième équation à la première"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le coefficient de $x$ dans la deuxième équation est $1$ : en retranchant son double, $x$ disparaît et il reste $-y = 8$ (corrigé de la leçon)."
+          "explanation": "Le coefficient de $x$ dans la deuxième équation est $1$ : en retranchant son double, $x$ disparaît et il reste $-y = 8$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p02_q4",
@@ -489,7 +489,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
             "$7$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé de la leçon donne $D_x = -1$, avec $D = -7$ et $D_y = -17$."
+          "explanation": "On écrit le système $x + 2y = 5$ et $3x - y = -2$ : $D_x = 5 \\times (-1) - 2 \\times (-2) = -1$, avec $D = -7$ et $D_y = -17$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p02_q6",
@@ -515,7 +515,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
             "Exactement deux"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Les deux équations sont proportionnelles : tout couple vérifiant l’une vérifie l’autre, il y a une infinité de solutions (corrigé de la leçon)."
+          "explanation": "Les deux équations sont proportionnelles : tout couple vérifiant l’une vérifie l’autre, il y a une infinité de solutions."
         }
       ]
     },
@@ -544,7 +544,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "stepTitle": "Chaque équation est une droite",
           "stepTheme": "Chaque équation est une droite",
           "stepBadge": "Chaque équation est une droite",
-          "paragraphText": "• Principe de la résolution graphique : dans un repère, chaque équation du premier degré à deux inconnues représente une droite.\nUn couple est solution du système si et seulement si le point de coordonnées ce couple appartient aux deux droites à la fois.",
+          "paragraphText": "• Principe de la méthode graphique : dans un repère, chaque équation du premier degré à deux inconnues représente une droite.\nUn couple est solution du système si et seulement si le point de coordonnées ce couple appartient aux deux droites à la fois.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p03_q1",
             "type": "mcq",
@@ -1045,7 +1045,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q3",
             "type": "mcq",
-            "prompt": "Dans l’exemple de la leçon, les valeurs de $y$ et de $z$ sont :",
+            "prompt": "On a obtenu le système réduit $3y + z = 6$ et $3y + 5z = 18$. Les valeurs de $y$ et de $z$ sont :",
             "options": [
               "$y = 3$ et $z = 1$",
               "$y = 1$ et $z = 3$",
@@ -1053,7 +1053,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
               "$y = 1$ et $z = -3$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La résolution du système réduit donne $y = 1$, puis $z = 6 - 3 \\times 1 = 3$ (exemple de la leçon)."
+            "explanation": "De $z = 6 - 3y$, on obtient $3y + 30 - 15y = 18$, soit $y = 1$, puis $z = 6 - 3 \\times 1 = 3$."
           }
         },
         {
@@ -1150,7 +1150,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q3",
           "type": "mcq",
-          "prompt": "Dans l’exemple de la leçon, les valeurs de $y$ et de $z$ sont :",
+          "prompt": "On a obtenu le système réduit $3y + z = 6$ et $3y + 5z = 18$. Les valeurs de $y$ et de $z$ sont :",
           "options": [
             "$y = 3$ et $z = 1$",
             "$y = 1$ et $z = 3$",
@@ -1158,7 +1158,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
             "$y = 1$ et $z = -3$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La résolution du système réduit donne $y = 1$, puis $z = 6 - 3 \\times 1 = 3$ (exemple de la leçon)."
+          "explanation": "De $z = 6 - 3y$, on obtient $3y + 30 - 15y = 18$, soit $y = 1$, puis $z = 6 - 3 \\times 1 = 3$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q4",
@@ -1533,7 +1533,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p07_q3",
             "type": "mcq",
-            "prompt": "D’après la résolution de la situation complexe, le fermier possède :",
+            "prompt": "Un fermier possède $x$ canards, $y$ lapins et $z$ dromadaires, avec au moins $16$ lapins. La résolution du système de trois équations donne $x = 27$, $y = 19$ et $z = 0$. Le fermier possède :",
             "options": [
               "$27$ canards, $19$ lapins et $0$ dromadaire",
               "$19$ canards, $27$ lapins et $0$ dromadaire",
@@ -1541,7 +1541,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
               "$26$ canards, $19$ lapins et $1$ dromadaire"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le système donne $x = 27$, $y = 19$ et $z = 0$, avec $19 \\geq 16$ : la condition sur les lapins est bien remplie (corrigé de la leçon, revérifié dans les trois comptages)."
+            "explanation": "$x = 27$ canards, $y = 19$ lapins et $z = 0$ dromadaire, avec $19 \\geq 16$ : la condition sur les lapins est remplie."
           }
         },
         {
@@ -1592,7 +1592,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "stepTitle": "Les coefficients de la parabole",
           "stepTheme": "Les coefficients de la parabole",
           "stepBadge": "Les coefficients de la parabole",
-          "paragraphText": "• Suite de l’exercice : la résolution du système, par substitution ou par pivot de Gauss, donne $a = -1$, $b = -2$ et $c = 3$.\nL’équation de la parabole est donc $y = -x^2 - 2x + 3$, que l’on peut vérifier aux trois points.",
+          "paragraphText": "• Exemple : pour la parabole $y = ax^2 + bx + c$ passant par $A(1 ; 0)$, $B(2 ; -5)$ et $C(3 ; -12)$, la résolution du système, par substitution ou par pivot de Gauss, donne $a = -1$, $b = -2$ et $c = 3$.\nL’équation de la parabole est donc $y = -x^2 - 2x + 3$, que l’on peut vérifier aux trois points.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p07_q6",
             "type": "mcq",
@@ -1604,7 +1604,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
               "$a = 3$, $b = -2$ et $c = -1$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La résolution du système donne $a = -1$, $b = -2$ et $c = 3$ (corrigé de la leçon, revérifié : en $x = 2$, $-4 - 4 + 3 = -5$)."
+            "explanation": "On obtient $a = -1$, $b = -2$ et $c = 3$ ; vérification en $x = 2$ : $-4 - 4 + 3 = -5$."
           }
         },
         {
@@ -1613,11 +1613,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "stepTitle": "Un nombre à trois chiffres",
           "stepTheme": "Un nombre à trois chiffres",
           "stepBadge": "Un nombre à trois chiffres",
-          "paragraphText": "• Exercice de la leçon : on cherche un nombre de trois chiffres dont la somme des chiffres est $14$, qui augmente de $180$ quand on permute les chiffres des dizaines et des centaines, et qui diminue de $297$ quand on permute les chiffres des unités et des centaines.\nEn notant $x$ le chiffre des unités, $y$ celui des dizaines et $z$ celui des centaines, la résolution du système donne $x = 2$, $y = 7$ et $z = 5$.",
+          "paragraphText": "• Exemple : on cherche un nombre de trois chiffres dont la somme des chiffres est $14$, qui augmente de $180$ quand on permute les chiffres des dizaines et des centaines, et qui diminue de $297$ quand on permute les chiffres des unités et des centaines.\nEn notant $x$ le chiffre des unités, $y$ celui des dizaines et $z$ celui des centaines, la résolution du système donne $x = 2$, $y = 7$ et $z = 5$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p07_q7",
             "type": "mcq",
-            "prompt": "Le nombre de trois chiffres cherché dans l’exercice de la leçon est :",
+            "prompt": "Un nombre de trois chiffres a une somme de chiffres égale à $14$ ; il augmente de $180$ quand on permute ses chiffres des dizaines et des centaines, et diminue de $297$ quand on permute ses chiffres des unités et des centaines. Ce nombre est :",
             "options": [
               "$275$",
               "$527$",
@@ -1625,7 +1625,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
               "$752$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Les chiffres sont $z = 5$ centaines, $y = 7$ dizaines et $x = 2$ unités : le nombre est $572$, dont la somme des chiffres vaut bien $14$ (corrigé de la leçon)."
+            "explanation": "Les chiffres sont $5$ centaines, $7$ dizaines et $2$ unités : $572$ ; en effet $752 - 572 = 180$ et $572 - 275 = 297$."
           }
         }
       ],
@@ -1659,7 +1659,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p07_q3",
           "type": "mcq",
-          "prompt": "D’après la résolution de la situation complexe, le fermier possède :",
+          "prompt": "Un fermier possède $x$ canards, $y$ lapins et $z$ dromadaires, avec au moins $16$ lapins. La résolution du système de trois équations donne $x = 27$, $y = 19$ et $z = 0$. Le fermier possède :",
           "options": [
             "$27$ canards, $19$ lapins et $0$ dromadaire",
             "$19$ canards, $27$ lapins et $0$ dromadaire",
@@ -1667,7 +1667,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
             "$26$ canards, $19$ lapins et $1$ dromadaire"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le système donne $x = 27$, $y = 19$ et $z = 0$, avec $19 \\geq 16$ : la condition sur les lapins est bien remplie (corrigé de la leçon, revérifié dans les trois comptages)."
+          "explanation": "$x = 27$ canards, $y = 19$ lapins et $z = 0$ dromadaire, avec $19 \\geq 16$ : la condition sur les lapins est remplie."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p07_q4",
@@ -1706,12 +1706,12 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
             "$a = 3$, $b = -2$ et $c = -1$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La résolution du système donne $a = -1$, $b = -2$ et $c = 3$ (corrigé de la leçon, revérifié : en $x = 2$, $-4 - 4 + 3 = -5$)."
+          "explanation": "On obtient $a = -1$, $b = -2$ et $c = 3$ ; vérification en $x = 2$ : $-4 - 4 + 3 = -5$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p07_q7",
           "type": "mcq",
-          "prompt": "Le nombre de trois chiffres cherché dans l’exercice de la leçon est :",
+          "prompt": "Un nombre de trois chiffres a une somme de chiffres égale à $14$ ; il augmente de $180$ quand on permute ses chiffres des dizaines et des centaines, et diminue de $297$ quand on permute ses chiffres des unités et des centaines. Ce nombre est :",
           "options": [
             "$275$",
             "$527$",
@@ -1719,7 +1719,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
             "$752$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Les chiffres sont $z = 5$ centaines, $y = 7$ dizaines et $x = 2$ unités : le nombre est $572$, dont la somme des chiffres vaut bien $14$ (corrigé de la leçon)."
+          "explanation": "Les chiffres sont $5$ centaines, $7$ dizaines et $2$ unités : $572$ ; en effet $752 - 572 = 180$ et $572 - 275 = 297$."
         }
       ]
     }

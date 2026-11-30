@@ -22,7 +22,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
       "order": 1,
       "title": "Analyser le libellé et identifier les centres d'intérêt",
       "summary": "Distinguer l'information et la consigne du libellé, puis en tirer et expliquer les centres d'intérêt.",
-      "conceptExplanation": "Un libellé de commentaire composé comporte deux parties : l'information et la consigne. La consigne indique l'exercice à faire ; l'information donne l'orientation de l'étude.\nLes centres d'intérêt sont à chercher dans l'information. Il faut ensuite les expliquer avant de les traiter.\nPour le texte support « Le palais hanté », poème extrait de La Chute de la maison Usher d'Edgar Allan Poe, le libellé demande : « Faites un commentaire composé de ce poème. Étudiez d'abord la gloire ambiante du palais et ensuite, les déboires qu'il subit. » L'information est donc « la gloire ambiante du palais et les déboires qu'il subit », et la consigne est « faites un commentaire composé de ce poème ». Les centres d'intérêt sont : centre d'intérêt 1, la gloire ambiante du palais — le rayonnement qui se dégageait du palais, son rayonnement passé ; centre d'intérêt 2, les déboires du palais — les difficultés, la décadence, le déclin du palais.",
+      "conceptExplanation": "Un libellé de commentaire composé comporte deux parties : l'information et la consigne. La consigne indique l'exercice à faire ; l'information donne l'orientation de l'étude.\nLes centres d'intérêt sont à chercher dans l'information. Il faut ensuite les expliquer avant de les traiter.\nPour « Le palais hanté », poème extrait de La Chute de la maison Usher d'Edgar Allan Poe, le libellé demande : « Faites un commentaire composé de ce poème. Étudiez d'abord la gloire ambiante du palais et ensuite, les déboires qu'il subit. » L'information est donc « la gloire ambiante du palais et les déboires qu'il subit », et la consigne est « faites un commentaire composé de ce poème ». Les centres d'intérêt sont : centre d'intérêt 1, la gloire ambiante du palais — le rayonnement qui se dégageait du palais, son rayonnement passé ; centre d'intérêt 2, les déboires du palais — les difficultés, la décadence, le déclin du palais.",
       "keyRule": "Les centres d'intérêt se cherchent dans l'information du libellé, jamais ailleurs : identifie-la, puis explique chaque centre avant de le traiter.",
       "formulas": [],
       "workedExample": {
@@ -65,7 +65,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "stepTitle": "La consigne du commentaire",
           "stepTheme": "La consigne du commentaire",
           "stepBadge": "La consigne du commentaire",
-          "paragraphText": "• Consigne : partie du libellé qui indique l'exercice à accomplir.\nIci : « Faites un commentaire composé de ce poème. »",
+          "paragraphText": "• Consigne : partie du libellé qui indique l'exercice à accomplir.\nPour « Le palais hanté » : « Faites un commentaire composé de ce poème. »",
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p01_q2",
             "type": "mcq",
@@ -146,14 +146,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Les centres de « Ma Bohème » (évaluation)",
-          "stepTheme": "Les centres de « Ma Bohème » (évaluation)",
-          "stepBadge": "Les centres de « Ma Bohème » (évaluation)",
+          "stepTitle": "Les centres de « Ma Bohème »",
+          "stepTheme": "Les centres de « Ma Bohème »",
+          "stepBadge": "Les centres de « Ma Bohème »",
           "paragraphText": "Exemple d'application : pour « Ma Bohème » d'Arthur Rimbaud, le libellé demande de montrer d'une part la misère du poète et, d'autre part, les étonnants pouvoirs de la poésie.\nLes centres identifiés sont donc : centre 1, la misère du poète ; centre 2, les étonnants pouvoirs de la poésie.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p01_q6",
             "type": "mcq",
-            "prompt": "Dans l'évaluation sur « Ma Bohème », le premier centre d'intérêt est :",
+            "prompt": "Pour « Ma Bohème » d'Arthur Rimbaud, le libellé demande de montrer d'une part la misère du poète et, d'autre part, les étonnants pouvoirs de la poésie. Le premier centre d'intérêt est :",
             "options": [
               "Les étonnants pouvoirs de la poésie",
               "La misère du poète",
@@ -161,7 +161,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
               "La vie de Rimbaud à Paris"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le traitement de l'évaluation identifie : centre 1, la misère du poète ; centre 2, les étonnants pouvoirs de la poésie."
+            "explanation": "Le libellé donne l'ordre : centre 1, la misère du poète ; centre 2, les étonnants pouvoirs de la poésie."
           }
         }
       ],
@@ -234,7 +234,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p01_q6",
           "type": "mcq",
-          "prompt": "Dans l'évaluation sur « Ma Bohème », le premier centre d'intérêt est :",
+          "prompt": "Pour « Ma Bohème » d'Arthur Rimbaud, le libellé demande de montrer d'une part la misère du poète et, d'autre part, les étonnants pouvoirs de la poésie. Le premier centre d'intérêt est :",
           "options": [
             "Les étonnants pouvoirs de la poésie",
             "La misère du poète",
@@ -242,7 +242,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "La vie de Rimbaud à Paris"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le traitement de l'évaluation identifie : centre 1, la misère du poète ; centre 2, les étonnants pouvoirs de la poésie."
+          "explanation": "Le libellé donne l'ordre : centre 1, la misère du poète ; centre 2, les étonnants pouvoirs de la poésie."
         }
       ]
     },
@@ -255,8 +255,8 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
       "keyRule": "Pour chaque centre, remplis le tableau en trois colonnes — indices, procédés, interprétations — puis regroupe les indices en thèmes directeurs.",
       "formulas": [],
       "workedExample": {
-        "title": "Construire le sens du texte « Le démocrate africain » (évaluation)",
-        "statement": "Dans l'évaluation, le texte de Comi M. Toulabour, paru dans Le Monde diplomatique d'octobre 2001, demande de déterminer la thèse développée. Construis le sens global de ce texte argumentatif.",
+        "title": "Construire le sens du texte « Le démocrate africain »",
+        "statement": "Un texte argumentatif de Comi M. Toulabour, « Le démocrate africain », paru dans Le Monde diplomatique d'octobre 2001, fait l'objet d'une étude : il faut déterminer la thèse développée. Explique comment construire le sens global de ce texte.",
         "methodSteps": [
           "Thème du texte : la démocratie en Afrique et l'émergence d'une nouvelle culture politique sur le continent.",
           "Premier constat du texte : la démocratie progresse tant bien que mal en Afrique, malgré la lenteur des résultats concrets.",
@@ -594,7 +594,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
               "L'ouverture de la conclusion",
               "Les déboires subis par le palais, objet du centre 2",
               "La biographie de Baudelaire",
-              "Un nouveau texte support"
+              "Un nouveau texte à étudier"
             ],
             "correctAnswerIndex": 1,
             "explanation": "Le bilan (« en somme ») puis la transition (« cependant ») conduisent du centre 1 au centre 2 : les déboires du palais."
@@ -683,7 +683,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "L'ouverture de la conclusion",
             "Les déboires subis par le palais, objet du centre 2",
             "La biographie de Baudelaire",
-            "Un nouveau texte support"
+            "Un nouveau texte à étudier"
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le bilan (« en somme ») puis la transition (« cependant ») conduisent du centre 1 au centre 2 : les déboires du palais."
@@ -937,7 +937,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
       "order": 5,
       "title": "Rédiger un commentaire composé complet",
       "summary": "Assembler introduction, centres d'intérêt reliés par une transition et conclusion, sans dissocier le fond de la forme.",
-      "conceptExplanation": "Rédiger un commentaire composé complet, c'est assembler les pièces apprises : une introduction (généralité, présentation du texte, idée générale, annonce des centres), le développement des centres d'intérêt, chacun construit sur des indices, des procédés et des interprétations et subdivisé en sous-thèmes, une transition entre les centres, et une conclusion (bilan, jugement, ouverture).\nLe support de la séance 4 est le poème d'Alphonse de Lamartine extrait de l'Épître à Guillemardet (1837), avec le libellé : « Montrez comment le poète, par son lyrisme, se fait l'interprète de la souffrance humaine. » Son idée générale : le refus du poète de se lamenter sur son sort pour s'ouvrir aux peines du monde. Le plan détaillé retient : centre 1, l'épanchement de ses peines dans un lyrisme personnel — rappel du temps passé tourné sur la vie intérieure, aveu de sa faiblesse, mauvaise conscience du poète ; centre 2, l'interprétation de la souffrance humaine par le poète — nouvel élan d'humanisme, héroïsme du poète, vocation sociale du poète. La conclusion retient le dépassement de soi du poète, un langage imagé qui touche la sensibilité du lecteur, et une ouverture sur Aimé Césaire : « Ma bouche sera la bouche des malheurs qui n'ont point de bouche ».",
+      "conceptExplanation": "Rédiger un commentaire composé complet, c'est assembler les pièces apprises : une introduction (généralité, présentation du texte, idée générale, annonce des centres), le développement des centres d'intérêt, chacun construit sur des indices, des procédés et des interprétations et subdivisé en sous-thèmes, une transition entre les centres, et une conclusion (bilan, jugement, ouverture).\nExemple : un poème d'Alphonse de Lamartine extrait de l'Épître à Guillemardet (1837), avec le libellé : « Montrez comment le poète, par son lyrisme, se fait l'interprète de la souffrance humaine. » Son idée générale : le refus du poète de se lamenter sur son sort pour s'ouvrir aux peines du monde. Le plan détaillé retient : centre 1, l'épanchement de ses peines dans un lyrisme personnel — rappel du temps passé tourné sur la vie intérieure, aveu de sa faiblesse, mauvaise conscience du poète ; centre 2, l'interprétation de la souffrance humaine par le poète — nouvel élan d'humanisme, héroïsme du poète, vocation sociale du poète. La conclusion retient le dépassement de soi du poète, un langage imagé qui touche la sensibilité du lecteur, et une ouverture sur Aimé Césaire : « Ma bouche sera la bouche des malheurs qui n'ont point de bouche ».",
       "keyRule": "Un commentaire complet enchaîne introduction, centres analysés (jamais d'étude linéaire, jamais le fond séparé de la forme), transition et conclusion.",
       "formulas": [],
       "workedExample": {
@@ -972,7 +972,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
               "Résumé du texte, puis opinion libre"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'architecture assemblée dans la séance 4 : introduction, centres, conclusion."
+            "explanation": "Un commentaire complet suit toujours cet ordre : introduction, centres d'intérêt, conclusion."
           }
         },
         {
@@ -981,7 +981,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "stepTitle": "L'introduction complète de Lamartine",
           "stepTheme": "L'introduction complète de Lamartine",
           "stepBadge": "L'introduction complète de Lamartine",
-          "paragraphText": "Méthode : l'introduction du support de Lamartine combine généralité, présentation, idée générale et annonce.\nGénéralité sur l'amour dans l'œuvre de Lamartine (Méditations poétiques) ; présentation d'un poème de trois sixains extrait de l'Épître à Guillemardet ; idée générale : le refus de se lamenter sur son sort pour s'ouvrir aux peines du monde ; annonce : l'expression du lyrisme et l'interprétation de la souffrance humaine.",
+          "paragraphText": "Méthode : l'introduction du commentaire du poème de Lamartine combine généralité, présentation, idée générale et annonce.\nGénéralité sur l'amour dans l'œuvre de Lamartine (Méditations poétiques) ; présentation d'un poème de trois sixains extrait de l'Épître à Guillemardet ; idée générale : le refus de se lamenter sur son sort pour s'ouvrir aux peines du monde ; annonce : l'expression du lyrisme et l'interprétation de la souffrance humaine.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_q2",
             "type": "mcq",
@@ -1065,11 +1065,11 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "stepTitle": "Étude linéaire et fond séparé de la forme",
           "stepTheme": "Étude linéaire et fond séparé de la forme",
           "stepBadge": "Étude linéaire et fond séparé de la forme",
-          "paragraphText": "Piège majeur, signalé dans le corrigé de la séance 4 : dissocier le fond de la forme, ou faire une étude linéaire du texte.\nLe correcteur sanctionne ces copies : le commentaire composé étudie des centres d'intérêt, en liant toujours le sens (le fond) et les procédés (la forme).",
+          "paragraphText": "Piège majeur : dissocier le fond de la forme, ou faire une étude linéaire du texte.\nLe correcteur sanctionne ces copies : le commentaire composé étudie des centres d'intérêt, en liant toujours le sens (le fond) et les procédés (la forme).",
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_q6",
             "type": "mcq",
-            "prompt": "Quelle pratique le correcteur sanctionne-t-il, selon les remarques de la séance 4 ?",
+            "prompt": "Quelle pratique le correcteur sanctionne-t-il dans un commentaire composé ?",
             "options": [
               "Identifier la nature du texte dans l'introduction",
               "Dissocier le fond de la forme ou faire une étude linéaire du texte",
@@ -1077,7 +1077,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
               "Rapprocher le texte d'un autre auteur en ouverture"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les remarques générales du corrigé sont explicites : toute copie qui dissocie le fond de la forme ou fait une étude linéaire est sanctionnée."
+            "explanation": "Toute copie qui dissocie le fond de la forme ou fait une étude linéaire est sanctionnée : le commentaire composé lie toujours le sens et les procédés."
           }
         }
       ],
@@ -1093,7 +1093,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "Résumé du texte, puis opinion libre"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'architecture assemblée dans la séance 4 : introduction, centres, conclusion."
+          "explanation": "Un commentaire complet suit toujours cet ordre : introduction, centres d'intérêt, conclusion."
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_q2",
@@ -1150,7 +1150,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_q6",
           "type": "mcq",
-          "prompt": "Quelle pratique le correcteur sanctionne-t-il, selon les remarques de la séance 4 ?",
+          "prompt": "Quelle pratique le correcteur sanctionne-t-il dans un commentaire composé ?",
           "options": [
             "Identifier la nature du texte dans l'introduction",
             "Dissocier le fond de la forme ou faire une étude linéaire du texte",
@@ -1158,7 +1158,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "Rapprocher le texte d'un autre auteur en ouverture"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les remarques générales du corrigé sont explicites : toute copie qui dissocie le fond de la forme ou fait une étude linéaire est sanctionnée."
+          "explanation": "Toute copie qui dissocie le fond de la forme ou fait une étude linéaire est sanctionnée : le commentaire composé lie toujours le sens et les procédés."
         }
       ]
     }

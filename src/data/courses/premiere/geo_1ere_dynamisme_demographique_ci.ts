@@ -22,12 +22,12 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
       "order": 1,
       "title": "L'évolution de la population ivoirienne : deux phases",
       "summary": "Décrire l'évolution de la population ivoirienne, lente de 1920 à 1960 puis rapide de 1960 à 2014.",
-      "conceptExplanation": "La Côte d'Ivoire est située en Afrique occidentale humide, sur une superficie de 322 462 km². Depuis 1960, sa population n'a cessé de croître : elle est passée de 2 millions d'habitants en 1920 à plus de 23 millions aujourd'hui.\nD'une façon générale, l'allure de la courbe de la population ivoirienne est ascendante, ce qui veut dire que la population croît. On observe deux phases dans cette croissance démographique : de 1920 à 1960, une croissance lente, la population évolue lentement ; de 1960 à 2014, une croissance rapide, la population croît rapidement.\nLe tableau de la documentation (INS, RGPH 2014) donne : 2 000 000 d'habitants en 1920, 2 200 000 en 1940, 3 780 000 en 1960, 5 240 000 en 1970, 8 060 000 en 1980, 13 000 000 en 1990, 15 366 000 en 2000 et 23 000 000 en 2014.",
+      "conceptExplanation": "La Côte d'Ivoire est située en Afrique occidentale humide, sur une superficie de 322 462 km². Depuis 1960, sa population n'a cessé de croître : elle est passée de 2 millions d'habitants en 1920 à plus de 23 millions aujourd'hui.\nD'une façon générale, l'allure de la courbe de la population ivoirienne est ascendante, ce qui veut dire que la population croît. On observe deux phases dans cette croissance démographique : de 1920 à 1960, une croissance lente, la population évolue lentement ; de 1960 à 2014, une croissance rapide, la population croît rapidement.\nLes chiffres de l'Institut national de la statistique (INS, RGPH 2014) sont : 2 000 000 d'habitants en 1920, 2 200 000 en 1940, 3 780 000 en 1960, 5 240 000 en 1970, 8 060 000 en 1980, 13 000 000 en 1990, 15 366 000 en 2000 et 23 000 000 en 2014.",
       "keyRule": "Deux phases : croissance lente de 1920 à 1960, puis croissance rapide de 1960 à 2014.",
       "formulas": [],
       "workedExample": {
         "title": "Lire la courbe d'évolution de la population ivoirienne",
-        "statement": "À partir du tableau INS (RGPH 2014) reproduit dans la documentation de la leçon, décris l'évolution de la population ivoirienne de 1920 à 2014 et dégage ses deux phases.",
+        "statement": "La population ivoirienne compte 2 000 000 d'habitants en 1920, 2 200 000 en 1940, 3 780 000 en 1960, 5 240 000 en 1970, 8 060 000 en 1980, 13 000 000 en 1990, 15 366 000 en 2000 et 23 000 000 en 2014 (INS, RGPH 2014). Décris cette évolution et dégage ses deux phases.",
         "methodSteps": [
           "Je relève les repères : 2 millions d'habitants en 1920, 3 780 000 en 1960, 23 millions en 2014.",
           "Je constate que l'allure générale de la courbe est ascendante : la population croît.",
@@ -148,11 +148,11 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "stepTitle": "Les repères du RGPH 2014",
           "stepTheme": "Les repères du RGPH 2014",
           "stepBadge": "Les repères du RGPH 2014",
-          "paragraphText": "Exemple de repères chiffrés donnés dans la documentation de la leçon (INS, RGPH 2014) : 5 240 000 habitants en 1970, 8 060 000 en 1980, 13 000 000 en 1990.\nL'accélération entre 1970 et 1990 illustre la phase de croissance rapide.",
+          "paragraphText": "Exemple de repères chiffrés (INS, RGPH 2014) : 5 240 000 habitants en 1970, 8 060 000 en 1980, 13 000 000 en 1990.\nL'accélération entre 1970 et 1990 illustre la phase de croissance rapide.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p01_q6",
             "type": "mcq",
-            "prompt": "Selon le tableau INS (RGPH 2014), la population ivoirienne en 1990 est de :",
+            "prompt": "Selon le recensement (INS, RGPH 2014), la population ivoirienne en 1990 était de :",
             "options": [
               "8 060 000 habitants",
               "5 240 000 habitants",
@@ -233,7 +233,7 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p01_q6",
           "type": "mcq",
-          "prompt": "Selon le tableau INS (RGPH 2014), la population ivoirienne en 1990 est de :",
+          "prompt": "Selon le recensement (INS, RGPH 2014), la population ivoirienne en 1990 était de :",
           "options": [
             "8 060 000 habitants",
             "5 240 000 habitants",
@@ -255,7 +255,7 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Expliquer les facteurs de la croissance démographique",
-        "statement": "La situation d'évaluation n°1 de la leçon demande : explique les facteurs de la croissance démographique en Côte d'Ivoire.",
+        "statement": "Explique les facteurs de la croissance démographique en Côte d'Ivoire.",
         "methodSteps": [
           "Je pars de l'accroissement naturel : le taux d'accroissement naturel est la différence entre le taux de natalité et le taux de mortalité ; il est estimé à 2,6 % en Côte d'Ivoire.",
           "J'explique la baisse de la mortalité : progrès de la médecine, amélioration des conditions d'hygiène et de vie, progrès agricole contre la famine.",
@@ -352,10 +352,10 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "piege",
-          "stepTitle": "Le taux de 5,6 % de l'activité",
-          "stepTheme": "Le taux de 5,6 % de l'activité",
-          "stepBadge": "Le taux de 5,6 % de l'activité",
-          "paragraphText": "Piège : l'activité d'application n°1 propose l'affirmation « le taux d'accroissement naturel en Côte d'Ivoire est estimé à 5,6 % ».\nCette affirmation est fausse : le taux donné par la leçon est de 2,6 %.",
+          "stepTitle": "Un taux à ne pas confondre",
+          "stepTheme": "Un taux à ne pas confondre",
+          "stepBadge": "Un taux à ne pas confondre",
+          "paragraphText": "Piège : croire que « le taux d'accroissement naturel en Côte d'Ivoire est estimé à 5,6 % ».\nCette affirmation est fausse : le taux est de 2,6 %.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p02_q5",
             "type": "mcq",
@@ -367,7 +367,7 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
               "12,6 %"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon donne 2,6 %, soit 26 pour mille ; le chiffre de 5,6 % de l'activité est un distracteur faux."
+            "explanation": "Le taux d'accroissement naturel est de 2,6 %, soit 26 pour mille ; 5,6 % est un chiffre faux."
           }
         },
         {
@@ -456,7 +456,7 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
             "12,6 %"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon donne 2,6 %, soit 26 pour mille ; le chiffre de 5,6 % de l'activité est un distracteur faux."
+          "explanation": "Le taux d'accroissement naturel est de 2,6 %, soit 26 pour mille ; 5,6 % est un chiffre faux."
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p02_q6",
@@ -483,7 +483,7 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Décrire la pyramide des âges de la Côte d'Ivoire",
-        "statement": "La documentation de la leçon fournit la répartition de la population ivoirienne par sexe et par tranche d'âge. Décris la forme de la pyramide des âges et interprète chacune de ses parties.",
+        "statement": "La pyramide des âges de la Côte d'Ivoire a une base très large, des flancs qui se rétrécissent vite et un sommet très étroit. Décris sa forme et interprète chacune de ses parties.",
         "methodSteps": [
           "Je nomme la forme générale : une forme triangulaire.",
           "J'interprète la base large : extrême jeunesse, les 0 à 25 ans forment 61,3 % de la population, du fait de la forte natalité et des migrations.",
@@ -939,7 +939,7 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Appliquer la notion de qualité de la vie",
-        "statement": "L'activité d'application n°3 de la leçon fait compléter un texte à trous sur la qualité de la vie. Reconstitue l'idée centrale de ce texte.",
+        "statement": "Explique ce qu'est la qualité de la vie et à quoi on peut la juger dans une zone de résidence.",
         "methodSteps": [
           "Je rappelle la définition : la qualité de la vie est l'ensemble des conditions élémentaires nécessaires pour mener une vie convenable.",
           "Je cite les équipements attendus : marchés, banques, écoles, centres de santé, centres de loisir.",
@@ -1167,7 +1167,7 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Relier problèmes socio-économiques et problèmes environnementaux",
-        "statement": "L'activité d'application n°2 des exercices demande de relier chaque fait à sa catégorie : accentuation de la pauvreté, pollution de l'air, propagation du VIH SIDA, augmentation du chômage, insuffisance des prestations de santé, taux élevé d'analphabétisme.",
+        "statement": "Relie chaque fait à sa catégorie, problème socio-économique ou problème environnemental : accentuation de la pauvreté, pollution de l'air, propagation du VIH SIDA, augmentation du chômage, insuffisance des prestations de santé, taux élevé d'analphabétisme.",
         "methodSteps": [
           "Je classe l'accentuation de la pauvreté parmi les problèmes socio-économiques.",
           "Je classe la propagation du VIH SIDA, l'augmentation du chômage, l'insuffisance des prestations de santé et le taux élevé d'analphabétisme parmi les problèmes socio-économiques.",
@@ -1390,12 +1390,12 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
       "order": 7,
       "title": "Un environnement de plus en plus menacé",
       "summary": "Lister les atteintes à l'environnement liées à la forte croissance démographique.",
-      "conceptExplanation": "L'explosion démographique dégrade aussi l'environnement. La leçon énumère : la destruction des espaces verts ; la destruction du milieu naturel (la faune et la flore) ; la savanisation ; la pollution de l'environnement ; la prolifération des maladies (typhoïde, choléra, paludisme…) ; le non-traitement des eaux usées.\nLe document 3 de la leçon (Ministère du Plan et du Développement, REPCI 2006) précise que les actions des hommes sur l'environnement sont d'autant plus intenses que la croissance démographique est forte : déforestation préoccupante, dégradation des sols et savanisation des régions forestières, surexploitation des ressources halieutiques, braconnage et dégradation de l'environnement urbain. Le manque de moyens financiers de l'État et des communes ne permet pas d'améliorer les conditions de vie d'une population en forte croissance.",
+      "conceptExplanation": "L'explosion démographique dégrade aussi l'environnement : la destruction des espaces verts ; la destruction du milieu naturel (la faune et la flore) ; la savanisation ; la pollution de l'environnement ; la prolifération des maladies (typhoïde, choléra, paludisme…) ; le non-traitement des eaux usées.\nUn rapport du Ministère du Plan et du Développement (REPCI 2006) précise que les actions des hommes sur l'environnement sont d'autant plus intenses que la croissance démographique est forte : déforestation préoccupante, dégradation des sols et savanisation des régions forestières, surexploitation des ressources halieutiques, braconnage et dégradation de l'environnement urbain. Le manque de moyens financiers de l'État et des communes ne permet pas d'améliorer les conditions de vie d'une population en forte croissance.",
       "keyRule": "Plus la croissance démographique est forte, plus les atteintes à l'environnement sont intenses.",
       "formulas": [],
       "workedExample": {
         "title": "Classer facteurs et conséquences de la croissance",
-        "statement": "L'activité d'application n°3 des exercices donne une liste mêlée : progrès de la médecine, déforestation, exode rural, poids de la religion, immigration, chômage, forte natalité, pollution des eaux, polygamie, insalubrité, grossesses précoces, cherté de la vie. Classe ces éléments en facteurs et en conséquences.",
+        "statement": "Classe ces éléments en facteurs et en conséquences de la croissance démographique : progrès de la médecine, déforestation, exode rural, poids de la religion, immigration, chômage, forte natalité, pollution des eaux, polygamie, insalubrité, grossesses précoces, cherté de la vie.",
         "methodSteps": [
           "Je range parmi les facteurs : le progrès de la médecine, l'exode rural, le poids de la religion, l'immigration, la forte natalité, la polygamie et les grossesses précoces.",
           "Je range parmi les conséquences : la déforestation, le chômage, la pollution des eaux, l'insalubrité et la cherté de la vie.",
@@ -1411,7 +1411,7 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "stepTitle": "La savanisation",
           "stepTheme": "La savanisation",
           "stepBadge": "La savanisation",
-          "paragraphText": "• Savanisation : transformation de régions forestières en savane, citée par le document 3 parmi les atteintes à l'environnement.\nElle accompagne la déforestation et la dégradation des sols.",
+          "paragraphText": "• Savanisation : transformation de régions forestières en savane, sous l'effet des activités humaines.\nElle accompagne la déforestation et la dégradation des sols.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p07_q1",
             "type": "mcq",
@@ -1423,7 +1423,7 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
               "Un type de migration"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le document 3 la range parmi les graves atteintes à l'environnement, avec la déforestation."
+            "explanation": "La savanisation fait partie des graves atteintes à l'environnement, avec la déforestation."
           }
         },
         {
@@ -1432,11 +1432,11 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "stepTitle": "Des atteintes proportionnelles à la croissance",
           "stepTheme": "Des atteintes proportionnelles à la croissance",
           "stepBadge": "Des atteintes proportionnelles à la croissance",
-          "paragraphText": "Selon le document 3 de la leçon, les actions des hommes sur l'environnement sont d'autant plus intenses que la croissance démographique est forte.\nLes contraintes que le développement fait subir à l'environnement peuvent à leur tour contrarier l'amélioration du bien-être des populations.",
+          "paragraphText": "Les actions des hommes sur l'environnement sont d'autant plus intenses que la croissance démographique est forte.\nLes contraintes que le développement fait subir à l'environnement peuvent à leur tour contrarier l'amélioration du bien-être des populations.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p07_q2",
             "type": "mcq",
-            "prompt": "D'après le document 3, les atteintes à l'environnement sont d'autant plus intenses que :",
+            "prompt": "Les atteintes à l'environnement sont d'autant plus intenses que :",
             "options": [
               "La population diminue",
               "La croissance démographique est forte",
@@ -1444,7 +1444,7 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
               "L'agriculture recule"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le lien direct établi par le document : forte croissance, fortes pressions sur l'environnement."
+            "explanation": "Forte croissance démographique, fortes pressions sur l'environnement."
           }
         },
         {
@@ -1474,11 +1474,11 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "stepTitle": "Déforestation et braconnage",
           "stepTheme": "Déforestation et braconnage",
           "stepBadge": "Déforestation et braconnage",
-          "paragraphText": "Exemples du document 3 : déforestation préoccupante, dégradation des sols, surexploitation des ressources halieutiques et braconnage.\nCes atteintes touchent le milieu rural, orienté vers l'agriculture et l'exploitation des ressources naturelles.",
+          "paragraphText": "Exemples d'atteintes : déforestation préoccupante, dégradation des sols, surexploitation des ressources halieutiques et braconnage.\nCes atteintes touchent le milieu rural, orienté vers l'agriculture et l'exploitation des ressources naturelles.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p07_q4",
             "type": "mcq",
-            "prompt": "Lequel de ces faits est cité dans le document 3 ?",
+            "prompt": "Lequel de ces faits est une atteinte à l'environnement liée à la forte croissance démographique ?",
             "options": [
               "La construction de parcs et réserves",
               "Le reboisement massif",
@@ -1486,7 +1486,7 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
               "Le braconnage et la surexploitation des ressources halieutiques"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Braconnage et surexploitation halieutique figurent dans la liste des atteintes du document 3."
+            "explanation": "Braconnage et surexploitation des ressources halieutiques dégradent le milieu naturel."
           }
         },
         {
@@ -1544,12 +1544,12 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
             "Un type de migration"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le document 3 la range parmi les graves atteintes à l'environnement, avec la déforestation."
+          "explanation": "La savanisation fait partie des graves atteintes à l'environnement, avec la déforestation."
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p07_q2",
           "type": "mcq",
-          "prompt": "D'après le document 3, les atteintes à l'environnement sont d'autant plus intenses que :",
+          "prompt": "Les atteintes à l'environnement sont d'autant plus intenses que :",
           "options": [
             "La population diminue",
             "La croissance démographique est forte",
@@ -1557,7 +1557,7 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
             "L'agriculture recule"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le lien direct établi par le document : forte croissance, fortes pressions sur l'environnement."
+          "explanation": "Forte croissance démographique, fortes pressions sur l'environnement."
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p07_q3",
@@ -1575,7 +1575,7 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p07_q4",
           "type": "mcq",
-          "prompt": "Lequel de ces faits est cité dans le document 3 ?",
+          "prompt": "Lequel de ces faits est une atteinte à l'environnement liée à la forte croissance démographique ?",
           "options": [
             "La construction de parcs et réserves",
             "Le reboisement massif",
@@ -1583,7 +1583,7 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
             "Le braconnage et la surexploitation des ressources halieutiques"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Braconnage et surexploitation halieutique figurent dans la liste des atteintes du document 3."
+          "explanation": "Braconnage et surexploitation des ressources halieutiques dégradent le milieu naturel."
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p07_q5",
@@ -1622,7 +1622,7 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
       "keyRule": "Deux volets de solutions : freiner les naissances et faire correspondre la croissance aux ressources disponibles.",
       "formulas": [],
       "workedExample": {
-        "title": "Répondre à l'expert de la situation d'évaluation n°2",
+        "title": "Expliquer la solution d'un expert en démographie",
         "statement": "Un expert en démographie cité dans la leçon affirme : pour préserver la qualité de la vie, le rythme de la croissance démographique doit être proportionnel aux ressources financières et naturelles disponibles, en rentabilisant le capital humain et en améliorant l'offre des services sociaux de base. Explique ce passage.",
         "methodSteps": [
           "Je définis l'exigence : la croissance de la population ne doit pas dépasser les ressources financières et naturelles disponibles.",
@@ -1681,7 +1681,7 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "stepTitle": "Préserver : croissance et ressources proportionnelles",
           "stepTheme": "Préserver : croissance et ressources proportionnelles",
           "stepBadge": "Préserver : croissance et ressources proportionnelles",
-          "paragraphText": "Pour préserver la qualité de la vie, le rythme de la croissance démographique doit être proportionnel aux ressources financières et naturelles disponibles.\nC'est le principe posé par la leçon et repris par l'expert de la situation d'évaluation n°2.",
+          "paragraphText": "Pour préserver la qualité de la vie, le rythme de la croissance démographique doit être proportionnel aux ressources financières et naturelles disponibles.\nC'est le principe que défendent les experts en démographie.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p08_q3",
             "type": "mcq",
@@ -1744,7 +1744,7 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "stepTitle": "Rentabiliser le capital humain",
           "stepTheme": "Rentabiliser le capital humain",
           "stepBadge": "Rentabiliser le capital humain",
-          "paragraphText": "Exemple de mesure citée deux fois dans la leçon, dans le cours et dans la situation d'évaluation n°2 : rentabiliser le capital humain.\nElle accompagne l'amélioration de l'offre des services sociaux de base : électricité, eau potable, centres de santé, éducation.",
+          "paragraphText": "Exemple de mesure : rentabiliser le capital humain.\nElle accompagne l'amélioration de l'offre des services sociaux de base : électricité, eau potable, centres de santé, éducation.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p08_q6",
             "type": "mcq",

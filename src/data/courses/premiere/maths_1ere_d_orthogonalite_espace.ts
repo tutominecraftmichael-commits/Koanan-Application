@@ -28,7 +28,7 @@ export const MATHS_1ERE_D_L13_ORTHOGONALITE_ESPACE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Démontrer que (IJ) et (AC) sont orthogonales (exercice de fixation)",
+        "title": "Démontrer que (IJ) et (AC) sont orthogonales",
         "statement": "Dans le cube $ABCDEFGH$, $I$ est le milieu de $[DG]$ et $J$ le milieu de $[BG]$. Démontre que les droites $(IJ)$ et $(AC)$ sont orthogonales.",
         "methodSteps": [
           "Dans le triangle $BDG$, $I$ et $J$ sont les milieux de $[DG]$ et $[BG]$ : d’après le théorème des milieux, $(IJ)$ et $(DB)$ sont parallèles.",
@@ -310,7 +310,7 @@ export const MATHS_1ERE_D_L13_ORTHOGONALITE_ESPACE: CurriculumChapter = {
               "$(EA)$ et $(EH)$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé de la leçon utilise $(HE)$ et $(HG)$, deux droites du plan $(EGH)$ sécantes en $H$."
+            "explanation": "On utilise $(HE)$ et $(HG)$, deux droites du plan $(EGH)$ sécantes en $H$."
           }
         },
         {
@@ -361,7 +361,7 @@ export const MATHS_1ERE_D_L13_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "stepTitle": "Unicité du plan perpendiculaire en un point",
           "stepTheme": "Unicité du plan perpendiculaire en un point",
           "stepBadge": "Unicité du plan perpendiculaire en un point",
-          "paragraphText": "• Propriété : il existe un unique plan passant par un point donné et perpendiculaire à une droite donnée.\nExemple de la leçon : il existe un seul plan passant par le point $A$ et perpendiculaire à la droite $(AD)$, c’est le plan $(ABE)$.",
+          "paragraphText": "• Propriété : il existe un unique plan passant par un point donné et perpendiculaire à une droite donnée.\nExemple : dans le cube $ABCDEFGH$, il existe un seul plan passant par le point $A$ et perpendiculaire à la droite $(AD)$, c’est le plan $(ABE)$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l13_orthogonalite_espace_p02_q5",
             "type": "mcq",
@@ -373,7 +373,7 @@ export const MATHS_1ERE_D_L13_ORTHOGONALITE_ESPACE: CurriculumChapter = {
               "Le plan $(ACD)$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la réponse de l’exercice de fixation : le plan $(ABE)$, unique d’après la propriété."
+            "explanation": "C’est le plan $(ABE)$, car $(AD)$ est orthogonale à $(AB)$ et à $(AE)$ ; il est unique d’après la propriété."
           }
         },
         {
@@ -423,7 +423,7 @@ export const MATHS_1ERE_D_L13_ORTHOGONALITE_ESPACE: CurriculumChapter = {
             "$(EA)$ et $(EH)$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé de la leçon utilise $(HE)$ et $(HG)$, deux droites du plan $(EGH)$ sécantes en $H$."
+          "explanation": "On utilise $(HE)$ et $(HG)$, deux droites du plan $(EGH)$ sécantes en $H$."
         },
         {
           "id": "premiere_d_maths_geometrie_l13_orthogonalite_espace_p02_q3",
@@ -462,7 +462,7 @@ export const MATHS_1ERE_D_L13_ORTHOGONALITE_ESPACE: CurriculumChapter = {
             "Le plan $(ACD)$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la réponse de l’exercice de fixation : le plan $(ABE)$, unique d’après la propriété."
+          "explanation": "C’est le plan $(ABE)$, car $(AD)$ est orthogonale à $(AB)$ et à $(AE)$ ; il est unique d’après la propriété."
         },
         {
           "id": "premiere_d_maths_geometrie_l13_orthogonalite_espace_p02_q6",
@@ -484,11 +484,11 @@ export const MATHS_1ERE_D_L13_ORTHOGONALITE_ESPACE: CurriculumChapter = {
       "order": 3,
       "title": "Propriétés : parallélisme et perpendicularité au plan",
       "summary": "Utiliser les propriétés 4 à 7 : transmission par parallélisme et conclusions de parallélisme.",
-      "conceptExplanation": "Propriété 4 de la leçon : si deux droites sont parallèles, alors tout plan perpendiculaire à l’une est perpendiculaire à l’autre ; l’exercice de fixation l’applique sous la forme : $(AE)$ parallèle à $(DH)$ et $(DH)$ perpendiculaire au plan $(FGH)$ donnent $(AE)$ perpendiculaire au plan $(FGH)$.\nPropriété 5 : si deux droites sont perpendiculaires à un même plan, alors elles sont parallèles ; ainsi $(DH)$ et $(BF)$, perpendiculaires au plan $(FGH)$, sont parallèles.\nPropriété 6 : si deux plans sont parallèles, alors toute droite perpendiculaire à l’un est perpendiculaire à l’autre ; une droite perpendiculaire au plan $(FGH)$ est donc perpendiculaire au plan $(ABD)$.\nPropriété 7 : si deux plans sont perpendiculaires à une même droite, alors ils sont parallèles.",
+      "conceptExplanation": "Propriété 4 : si deux droites sont parallèles, alors tout plan perpendiculaire à l’une est perpendiculaire à l’autre ; par exemple, dans le cube $ABCDEFGH$, $(AE)$ parallèle à $(DH)$ et $(DH)$ perpendiculaire au plan $(FGH)$ donnent $(AE)$ perpendiculaire au plan $(FGH)$.\nPropriété 5 : si deux droites sont perpendiculaires à un même plan, alors elles sont parallèles ; ainsi $(DH)$ et $(BF)$, perpendiculaires au plan $(FGH)$, sont parallèles.\nPropriété 6 : si deux plans sont parallèles, alors toute droite perpendiculaire à l’un est perpendiculaire à l’autre ; une droite perpendiculaire au plan $(FGH)$ est donc perpendiculaire au plan $(ABD)$.\nPropriété 7 : si deux plans sont perpendiculaires à une même droite, alors ils sont parallèles.",
       "keyRule": "Quand deux objets partagent la même relation de perpendicularité avec un troisième, attends-toi à une conclusion de parallélisme.",
       "formulas": [],
       "workedExample": {
-        "title": "Justifier que (D) est perpendiculaire au plan (ABD) (exercice de fixation)",
+        "title": "Justifier que (D) est perpendiculaire au plan (ABD)",
         "statement": "Dans le cube $ABCDEFGH$, la droite $(D)$ est perpendiculaire aux droites $(FH)$ et $(EG)$ en $I$. Justifie que $(D)$ est perpendiculaire au plan $(ABD)$.",
         "methodSteps": [
           "La droite $(D)$, perpendiculaire aux droites $(FH)$ et $(EG)$, est perpendiculaire au plan $(FGH)$.",
@@ -630,11 +630,11 @@ export const MATHS_1ERE_D_L13_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "stepTitle": "Enchaîner les propriétés dans le cube",
           "stepTheme": "Enchaîner les propriétés dans le cube",
           "stepBadge": "Enchaîner les propriétés dans le cube",
-          "paragraphText": "• Méthode de l’exercice de fixation : une droite $(D)$ perpendiculaire aux droites $(FH)$ et $(EG)$ en $I$ est d’abord perpendiculaire au plan $(FGH)$.\nEnsuite, les plans $(ABD)$ et $(FGH)$ étant parallèles, on conclut que $(D)$ est perpendiculaire au plan $(ABD)$ grâce à la propriété 6.",
+          "paragraphText": "• Méthode : dans le cube $ABCDEFGH$, une droite $(D)$ perpendiculaire aux droites $(FH)$ et $(EG)$ en $I$ est d’abord perpendiculaire au plan $(FGH)$.\nEnsuite, les plans $(ABD)$ et $(FGH)$ étant parallèles, on conclut que $(D)$ est perpendiculaire au plan $(ABD)$ grâce à la propriété 6.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l13_orthogonalite_espace_p03_q7",
             "type": "mcq",
-            "prompt": "Pour justifier que $(D)$ est perpendiculaire au plan $(ABD)$, quelle est la première étape de la solution de la leçon ?",
+            "prompt": "Dans le cube $ABCDEFGH$, une droite $(D)$ est perpendiculaire aux droites $(FH)$ et $(EG)$ en $I$. Pour justifier que $(D)$ est perpendiculaire au plan $(ABD)$, quelle est la première étape ?",
             "options": [
               "Montrer que $(D)$ est parallèle au plan $(FGH)$",
               "Montrer que $(D)$ coupe le plan $(ABD)$",
@@ -728,7 +728,7 @@ export const MATHS_1ERE_D_L13_ORTHOGONALITE_ESPACE: CurriculumChapter = {
         {
           "id": "premiere_d_maths_geometrie_l13_orthogonalite_espace_p03_q7",
           "type": "mcq",
-          "prompt": "Pour justifier que $(D)$ est perpendiculaire au plan $(ABD)$, quelle est la première étape de la solution de la leçon ?",
+          "prompt": "Dans le cube $ABCDEFGH$, une droite $(D)$ est perpendiculaire aux droites $(FH)$ et $(EG)$ en $I$. Pour justifier que $(D)$ est perpendiculaire au plan $(ABD)$, quelle est la première étape ?",
           "options": [
             "Montrer que $(D)$ est parallèle au plan $(FGH)$",
             "Montrer que $(D)$ coupe le plan $(ABD)$",
@@ -755,7 +755,7 @@ export const MATHS_1ERE_D_L13_ORTHOGONALITE_ESPACE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Démontrer que (ACE) et (DEH) sont perpendiculaires au plan (ABC) (exercice de fixation)",
+        "title": "Démontrer que (ACE) et (DEH) sont perpendiculaires au plan (ABC)",
         "statement": "Dans le cube $ABCDEFGH$, démontre que les plans $(ACE)$ et $(DEH)$ sont perpendiculaires au plan $(ABC)$.",
         "methodSteps": [
           "Les plans $(ACE)$ et $(DEH)$ sont sécants et leur droite d’intersection est la droite $(AE)$.",
@@ -876,7 +876,7 @@ export const MATHS_1ERE_D_L13_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "stepTitle": "Démontrer avec la droite d’intersection",
           "stepTheme": "Démontrer avec la droite d’intersection",
           "stepBadge": "Démontrer avec la droite d’intersection",
-          "paragraphText": "• Exercice de fixation : les plans $(ACE)$ et $(DEH)$ sont sécants et leur droite d’intersection est la droite $(AE)$.\nComme $(AE) \\perp (AD)$ et $(AE) \\perp (AB)$, avec $(AD)$ et $(AB)$ incluses dans $(ABC)$, on obtient $(AE) \\perp (ABC)$, donc les plans $(ACE)$ et $(DEH)$ sont perpendiculaires au plan $(ABC)$.",
+          "paragraphText": "• Exemple : dans le cube $ABCDEFGH$, les plans $(ACE)$ et $(DEH)$ sont sécants et leur droite d’intersection est la droite $(AE)$.\nComme $(AE) \\perp (AD)$ et $(AE) \\perp (AB)$, avec $(AD)$ et $(AB)$ incluses dans $(ABC)$, on obtient $(AE) \\perp (ABC)$, donc les plans $(ACE)$ et $(DEH)$ sont perpendiculaires au plan $(ABC)$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l13_orthogonalite_espace_p04_q6",
             "type": "mcq",
@@ -1209,7 +1209,7 @@ export const MATHS_1ERE_D_L13_ORTHOGONALITE_ESPACE: CurriculumChapter = {
       "keyRule": "Avant d’appliquer la conservation du milieu, vérifie que la droite du segment n’est pas perpendiculaire au plan de projection.",
       "formulas": [],
       "workedExample": {
-        "title": "Déterminer le projeté orthogonal du point I (exercice de fixation)",
+        "title": "Déterminer le projeté orthogonal du point I",
         "statement": "Dans le cube $ABCDEFGH$, $J$ est le centre du carré $ABCD$ et $I$ le centre du carré $EFGH$. Détermine le projeté orthogonal du point $I$ sur le plan $(ABC)$.",
         "methodSteps": [
           "$I$ est le milieu du segment $[HF]$.",
@@ -1330,11 +1330,11 @@ export const MATHS_1ERE_D_L13_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "stepTitle": "Utiliser le milieu pour projeter un point",
           "stepTheme": "Utiliser le milieu pour projeter un point",
           "stepBadge": "Utiliser le milieu pour projeter un point",
-          "paragraphText": "• Méthode de l’exercice de fixation : pour projeter un point qui est le milieu d’un segment, on projette d’abord le segment entier.\nIci, le projeté de $[HF]$ sur $(ABC)$ est $[DB]$, puis on prend le milieu de ce segment image pour obtenir le projeté cherché.",
+          "paragraphText": "• Méthode : pour projeter un point qui est le milieu d’un segment, on projette d’abord le segment entier.\nPar exemple, dans le cube $ABCDEFGH$, le projeté de $[HF]$ sur $(ABC)$ est $[DB]$, puis on prend le milieu de ce segment image pour obtenir le projeté du centre $I$ de $EFGH$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l13_orthogonalite_espace_p06_q6",
             "type": "mcq",
-            "prompt": "Dans l’exercice, quel est le projeté orthogonal du segment $[HF]$ sur le plan $(ABC)$ ?",
+            "prompt": "Dans le cube $ABCDEFGH$, quel est le projeté orthogonal du segment $[HF]$ sur le plan $(ABC)$ ?",
             "options": [
               "Le segment $[AC]$",
               "Le segment $[DB]$",
@@ -1415,7 +1415,7 @@ export const MATHS_1ERE_D_L13_ORTHOGONALITE_ESPACE: CurriculumChapter = {
         {
           "id": "premiere_d_maths_geometrie_l13_orthogonalite_espace_p06_q6",
           "type": "mcq",
-          "prompt": "Dans l’exercice, quel est le projeté orthogonal du segment $[HF]$ sur le plan $(ABC)$ ?",
+          "prompt": "Dans le cube $ABCDEFGH$, quel est le projeté orthogonal du segment $[HF]$ sur le plan $(ABC)$ ?",
           "options": [
             "Le segment $[AC]$",
             "Le segment $[DB]$",

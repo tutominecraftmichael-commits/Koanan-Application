@@ -38,7 +38,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           "stepTitle": "Séismes et volcans, manifestations internes",
           "stepTheme": "Séismes et volcans, manifestations internes",
           "stepBadge": "Séismes et volcans, manifestations internes",
-          "paragraphText": "• Séisme et volcan : manifestations des activités internes du globe terrestre.\nLeurs conséquences s’observent à l’œil nu sur les images du résumé.",
+          "paragraphText": "• Séisme et volcan : manifestations des activités internes du globe terrestre.\nLeurs conséquences s’observent à l’œil nu : bâtiments détruits, fissures, coulées de laves.",
           "exercise": {
             "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p01_q1",
             "type": "mcq",
@@ -50,7 +50,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "La rotation de la Lune"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé part de l’observation des conséquences des séismes et des volcans."
+            "explanation": "Les séismes et les volcans sont les manifestations visibles de l’activité interne de la Terre."
           }
         },
         {
@@ -92,7 +92,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "Liquides"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé classe les fumerolles parmi les produits gazeux, avec les cendres et bombes en solides et les coulées de laves en liquides."
+            "explanation": "Les fumerolles sont des produits gazeux ; les cendres et bombes sont solides, les coulées de laves liquides."
           }
         },
         {
@@ -113,7 +113,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "Liquides"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "L’analyse du résumé dit : produits liquides (coulée de laves)."
+            "explanation": "La coulée de laves est un produit liquide de l’éruption."
           }
         },
         {
@@ -134,7 +134,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "La fonte des neiges uniquement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé cite, pour l’environnement, raz de marée et pollution de l’air."
+            "explanation": "Pour l’environnement, on cite le raz de marée et la pollution de l’air."
           }
         },
         {
@@ -171,7 +171,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "La rotation de la Lune"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé part de l’observation des conséquences des séismes et des volcans."
+          "explanation": "Les séismes et les volcans sont les manifestations visibles de l’activité interne de la Terre."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p01_q2",
@@ -197,7 +197,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "Liquides"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé classe les fumerolles parmi les produits gazeux, avec les cendres et bombes en solides et les coulées de laves en liquides."
+          "explanation": "Les fumerolles sont des produits gazeux ; les cendres et bombes sont solides, les coulées de laves liquides."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p01_q4",
@@ -210,7 +210,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "Liquides"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "L’analyse du résumé dit : produits liquides (coulée de laves)."
+          "explanation": "La coulée de laves est un produit liquide de l’éruption."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p01_q5",
@@ -223,7 +223,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "La fonte des neiges uniquement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé cite, pour l’environnement, raz de marée et pollution de l’air."
+          "explanation": "Pour l’environnement, on cite le raz de marée et la pollution de l’air."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p01_q6",
@@ -277,7 +277,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "L’enregistrement des ondes émises par un séisme"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "L’activité d’application associe sismogramme à enregistrement des ondes émises par un séisme."
+            "explanation": "Le sismogramme est l’enregistrement des ondes émises par un séisme."
           }
         },
         {
@@ -298,7 +298,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "Uniquement dans les solides"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’interprétation du résumé précise que les ondes P se propagent dans les milieux solides et liquides."
+            "explanation": "Les ondes P, ondes de compression, se propagent dans les milieux solides et liquides."
           }
         },
         {
@@ -319,7 +319,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "Uniquement vers le haut"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé définit les ondes S comme des ondes de cisaillement, perpendiculaires au sens de propagation."
+            "explanation": "Les ondes S sont des ondes de cisaillement : elles déplacent les particules perpendiculairement à leur propagation."
           }
         },
         {
@@ -340,7 +340,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "Plus vite que les ondes P"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé indique que les ondes L, très lentes et dernières enregistrées, se propagent dans les couches superficielles."
+            "explanation": "Les ondes L, très lentes et dernières enregistrées, se propagent dans les couches superficielles."
           }
         },
         {
@@ -361,7 +361,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "Le lieu profond où naissent les ondes"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé définit l’épicentre comme le lieu en surface le plus proche de l’hypocentre, où l’intensité est plus élevée."
+            "explanation": "L’épicentre est le lieu en surface, à la verticale du foyer, où l’intensité est la plus élevée."
           }
         },
         {
@@ -382,7 +382,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "L’échelle de Richter"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé dit que la magnitude peut être mesurée à partir de l’échelle de Richter."
+            "explanation": "La magnitude se mesure à partir de l’échelle de Richter."
           }
         }
       ],
@@ -398,7 +398,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "L’enregistrement des ondes émises par un séisme"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "L’activité d’application associe sismogramme à enregistrement des ondes émises par un séisme."
+          "explanation": "Le sismogramme est l’enregistrement des ondes émises par un séisme."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p02_q2",
@@ -411,7 +411,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "Uniquement dans les solides"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’interprétation du résumé précise que les ondes P se propagent dans les milieux solides et liquides."
+          "explanation": "Les ondes P, ondes de compression, se propagent dans les milieux solides et liquides."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p02_q3",
@@ -424,7 +424,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "Uniquement vers le haut"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé définit les ondes S comme des ondes de cisaillement, perpendiculaires au sens de propagation."
+          "explanation": "Les ondes S sont des ondes de cisaillement : elles déplacent les particules perpendiculairement à leur propagation."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p02_q4",
@@ -437,7 +437,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "Plus vite que les ondes P"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé indique que les ondes L, très lentes et dernières enregistrées, se propagent dans les couches superficielles."
+          "explanation": "Les ondes L, très lentes et dernières enregistrées, se propagent dans les couches superficielles."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p02_q5",
@@ -450,7 +450,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "Le lieu profond où naissent les ondes"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé définit l’épicentre comme le lieu en surface le plus proche de l’hypocentre, où l’intensité est plus élevée."
+          "explanation": "L’épicentre est le lieu en surface, à la verticale du foyer, où l’intensité est la plus élevée."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p02_q6",
@@ -463,7 +463,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "L’échelle de Richter"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé dit que la magnitude peut être mesurée à partir de l’échelle de Richter."
+          "explanation": "La magnitude se mesure à partir de l’échelle de Richter."
         }
       ]
     },
@@ -546,7 +546,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "Augmente lorsque la distance épicentrale augmente"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est l’analyse exacte de l’expérience 1 dans le résumé."
+            "explanation": "Les hodographes des ondes P et S sont curvilignes : leur vitesse augmente avec la distance épicentrale."
           }
         },
         {
@@ -609,7 +609,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "Liquides"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé déduit l’homogénéité des couches superficielles de la constance de la vitesse des ondes L."
+            "explanation": "La vitesse constante des ondes L révèle des couches superficielles homogènes."
           }
         }
       ],
@@ -651,7 +651,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "Augmente lorsque la distance épicentrale augmente"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est l’analyse exacte de l’expérience 1 dans le résumé."
+          "explanation": "Les hodographes des ondes P et S sont curvilignes : leur vitesse augmente avec la distance épicentrale."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p03_q4",
@@ -690,7 +690,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "Liquides"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé déduit l’homogénéité des couches superficielles de la constance de la vitesse des ondes L."
+          "explanation": "La vitesse constante des ondes L révèle des couches superficielles homogènes."
         }
       ]
     },
@@ -752,7 +752,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "Chute brutalement"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est le résultat de l’expérience 2 relevé dans le résumé."
+            "explanation": "À 70 km de profondeur, la vitesse des ondes P et S chute brutalement : on change de couche."
           }
         },
         {
@@ -773,7 +773,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "Les deux hémisphères"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé nomme Mohorovicic la limite entre la croûte et la couche suivante, le manteau."
+            "explanation": "La discontinuité de Mohorovicic sépare la croûte du manteau."
           }
         },
         {
@@ -794,7 +794,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "Uniquement l’asthénosphère"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé définit la lithosphère comme l’ensemble croûte plus petite partie supérieure du manteau supérieur."
+            "explanation": "La lithosphère réunit la croûte et une petite partie supérieure du manteau supérieur."
           }
         },
         {
@@ -815,7 +815,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "La partie inférieure visqueuse du manteau supérieur"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé décrit l’asthénosphère comme la partie inférieure visqueuse du manteau supérieur."
+            "explanation": "L’asthénosphère est la partie inférieure visqueuse du manteau supérieur."
           }
         },
         {
@@ -824,7 +824,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           "stepTitle": "Le manteau inférieur ou mésosphère",
           "stepTheme": "Le manteau inférieur ou mésosphère",
           "stepBadge": "Le manteau inférieur ou mésosphère",
-          "paragraphText": "Exemple de sous-couche profonde : le manteau inférieur, ou mésosphère, va de 750 km à 2900 km.\nLe résumé précise qu’il est solide.",
+          "paragraphText": "Exemple de sous-couche profonde : le manteau inférieur, ou mésosphère, va de 750 km à 2900 km.\nIl est solide.",
           "exercise": {
             "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p04_q6",
             "type": "mcq",
@@ -836,7 +836,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "2900 km à 5100 km"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les bornes 750 km et 2900 km sont celles du manteau inférieur dans le résumé."
+            "explanation": "Le manteau inférieur s’étend de 750 km à 2900 km de profondeur."
           }
         }
       ],
@@ -865,7 +865,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "Chute brutalement"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est le résultat de l’expérience 2 relevé dans le résumé."
+          "explanation": "À 70 km de profondeur, la vitesse des ondes P et S chute brutalement : on change de couche."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p04_q3",
@@ -878,7 +878,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "Les deux hémisphères"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé nomme Mohorovicic la limite entre la croûte et la couche suivante, le manteau."
+          "explanation": "La discontinuité de Mohorovicic sépare la croûte du manteau."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p04_q4",
@@ -891,7 +891,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "Uniquement l’asthénosphère"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé définit la lithosphère comme l’ensemble croûte plus petite partie supérieure du manteau supérieur."
+          "explanation": "La lithosphère réunit la croûte et une petite partie supérieure du manteau supérieur."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p04_q5",
@@ -904,7 +904,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "La partie inférieure visqueuse du manteau supérieur"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé décrit l’asthénosphère comme la partie inférieure visqueuse du manteau supérieur."
+          "explanation": "L’asthénosphère est la partie inférieure visqueuse du manteau supérieur."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p04_q6",
@@ -917,7 +917,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "2900 km à 5100 km"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les bornes 750 km et 2900 km sont celles du manteau inférieur dans le résumé."
+          "explanation": "Le manteau inférieur s’étend de 750 km à 2900 km de profondeur."
         }
       ]
     },
@@ -958,7 +958,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "5100 km"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé place Gutenberg à 2900 km, au passage du manteau à la couche suivante."
+            "explanation": "La discontinuité de Gutenberg se situe à 2900 km, au passage du manteau au noyau."
           }
         },
         {
@@ -1000,7 +1000,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "Gazeux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé déduit l’état liquide du noyau externe de la non-transmission des ondes S."
+            "explanation": "Les ondes S ne traversent pas les liquides : leur disparition montre que le noyau externe est liquide."
           }
         },
         {
@@ -1021,7 +1021,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "Le noyau externe et le noyau interne"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé place Lehmann à 5100 km, entre noyau externe et noyau interne."
+            "explanation": "À 5100 km, la discontinuité de Lehmann sépare le noyau externe du noyau interne."
           }
         },
         {
@@ -1042,7 +1042,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "Liquide"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé conclut que le noyau interne ou graine est solide car les ondes S y réapparaissent."
+            "explanation": "Les ondes S réapparaissent dans le noyau interne, ou graine : il est solide."
           }
         },
         {
@@ -1055,7 +1055,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p05_q6",
             "type": "mcq",
-            "prompt": "Dans le corrigé du schéma, le numéro de la graine correspond au :",
+            "prompt": "Sur le schéma de la structure interne du globe, la graine correspond au :",
             "options": [
               "Noyau interne",
               "Discontinuité de Gutenberg",
@@ -1063,7 +1063,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
               "Noyau externe"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L’activité d’application nomme le noyau interne ou graine comme couche distincte du noyau externe."
+            "explanation": "La graine est l’autre nom du noyau interne, solide, distinct du noyau externe liquide."
           }
         }
       ],
@@ -1079,7 +1079,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "5100 km"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé place Gutenberg à 2900 km, au passage du manteau à la couche suivante."
+          "explanation": "La discontinuité de Gutenberg se situe à 2900 km, au passage du manteau au noyau."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p05_q2",
@@ -1105,7 +1105,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "Gazeux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé déduit l’état liquide du noyau externe de la non-transmission des ondes S."
+          "explanation": "Les ondes S ne traversent pas les liquides : leur disparition montre que le noyau externe est liquide."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p05_q4",
@@ -1118,7 +1118,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "Le noyau externe et le noyau interne"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé place Lehmann à 5100 km, entre noyau externe et noyau interne."
+          "explanation": "À 5100 km, la discontinuité de Lehmann sépare le noyau externe du noyau interne."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p05_q5",
@@ -1131,12 +1131,12 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "Liquide"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé conclut que le noyau interne ou graine est solide car les ondes S y réapparaissent."
+          "explanation": "Les ondes S réapparaissent dans le noyau interne, ou graine : il est solide."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p05_q6",
           "type": "mcq",
-          "prompt": "Dans le corrigé du schéma, le numéro de la graine correspond au :",
+          "prompt": "Sur le schéma de la structure interne du globe, la graine correspond au :",
           "options": [
             "Noyau interne",
             "Discontinuité de Gutenberg",
@@ -1144,7 +1144,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "Noyau externe"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L’activité d’application nomme le noyau interne ou graine comme couche distincte du noyau externe."
+          "explanation": "La graine est l’autre nom du noyau interne, solide, distinct du noyau externe liquide."
         }
       ]
     }

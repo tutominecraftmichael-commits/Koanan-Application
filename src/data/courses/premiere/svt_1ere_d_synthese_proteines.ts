@@ -23,7 +23,7 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Associer les notions du code génétique à leurs définitions",
-        "statement": "L’activité d’application associe codon, codon initiateur, codon stop, anti-codon et code redondant à leurs définitions. Avant cela, rappelle les acteurs matériels de la synthèse.",
+        "statement": "Avant d’associer codon, codon initiateur, codon stop, anti-codon et code redondant à leurs définitions, rappelle les acteurs matériels de la synthèse des protéines.",
         "methodSteps": [
           "L’ADN fournit l’information, dans le noyau, sous forme de deux brins complémentaires.",
           "L’ARN messager transporte l’information, l’ARN de transfert apporte les acides aminés, l’ARN ribosomial compose le ribosome.",
@@ -216,13 +216,13 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Compléter le texte sur le tableau du code génétique",
-        "statement": "Complète le texte de l’exercice : le tableau contient des codons et des bases azotées ; chaque codon est un triplet de bases ; trois codons sont des codons non-sens ; plusieurs codons pour un même acide aminé signifient que le code est redondant ; toutes les synthèses commencent par le codon initiateur. Retrouve chaque notion.",
+        "statement": "Complète : le tableau du code génétique contient des … et des bases azotées ; chaque codon est un … de bases ; trois codons sont des codons … ; plusieurs codons pour un même acide aminé signifient que le code est … ; toutes les synthèses commencent par le codon … . Retrouve chaque notion.",
         "methodSteps": [
           "Les codons stop sont UAA, UAG et UGA : ils ne sont associés à aucun acide aminé.",
           "Vingt acides aminés correspondent aux soixante et un codons restants : le code est dégénéré ou redondant.",
           "Un codon ne correspond qu’à un seul acide aminé : le code est non ambigu, et il est universel."
         ],
-        "conclusion": "Ce sont les réponses attendues dans le texte lacunaire de l’exercice de la leçon."
+        "conclusion": "Codons, triplet, non-sens (codons stop), redondant, initiateur."
       },
       "structuredSteps": [
         {
@@ -409,7 +409,7 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Reconstituer les brins et les chaînes de deux hormones proches",
-        "statement": "La situation d’évaluation donne des portions du brin non codant de l’ADN de l’ocytocine et de la vasopressine et demande d’élaborer le brin codant de chaque ADN, puis de déterminer les deux chaînes polypeptidiques à l’aide du code génétique. Quelle démarche suivre ?",
+        "statement": "On dispose de portions du brin non codant de l’ADN de deux hormones proches, l’ocytocine et la vasopressine. Il faut élaborer le brin codant de chaque ADN, puis déterminer les deux chaînes polypeptidiques à l’aide du code génétique. Quelle démarche suivre ?",
         "methodSteps": [
           "Élaborer d’abord le brin codant, complémentaire du brin non codant donné.",
           "Transcrire ce brin en ARN messager, en remplaçant la thymine par l’uracile.",
@@ -521,7 +521,7 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
               "Transcription au ribosome directement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’exercice de la leçon retient que la transcription précède la traduction."
+            "explanation": "La transcription précède la traduction : l’ARN messager est formé dans le noyau avant d’être traduit dans le cytoplasme."
           }
         }
       ],
@@ -589,7 +589,7 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
             "Transcription au ribosome directement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’exercice de la leçon retient que la transcription précède la traduction."
+          "explanation": "La transcription précède la traduction : l’ARN messager est formé dans le noyau avant d’être traduit dans le cytoplasme."
         }
       ]
     },
@@ -603,7 +603,7 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Traduire une séquence d’ADN en protéine",
-        "statement": "La situation d’évaluation donne la séquence d’un brin codant d’ADN et demande la séquence complémentaire, la séquence transcrite en ARN messager, puis la séquence des acides aminés de la protéine traduite. Dans quel ordre procéder ?",
+        "statement": "On dispose de la séquence d’un brin codant d’ADN. Il faut trouver la séquence complémentaire, la séquence transcrite en ARN messager, puis la séquence des acides aminés de la protéine traduite. Dans quel ordre procéder ?",
         "methodSteps": [
           "Représenter d’abord la séquence du brin d’ADN complémentaire, par complémentarité des bases.",
           "Transcrire ensuite en ARN messager, avec l’uracile à la place de la thymine.",
@@ -672,7 +672,7 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
               "Le brin transcrit de l’ADN"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "L’exercice de la leçon attribue l’anticodon à l’ARN de transfert."
+            "explanation": "L’anticodon est porté par l’ARN de transfert ; il s’apparie au codon de l’ARN messager."
           }
         },
         {
@@ -756,7 +756,7 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
             "Le brin transcrit de l’ADN"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "L’exercice de la leçon attribue l’anticodon à l’ARN de transfert."
+          "explanation": "L’anticodon est porté par l’ARN de transfert ; il s’apparie au codon de l’ARN messager."
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p04_q4",
@@ -845,7 +845,7 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
               "Des nucléotides"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "L’exercice de la leçon retient les acides aminés comme sous-unités des protéines."
+            "explanation": "Les protéines sont des chaînes d’acides aminés ; les nucléotides sont les sous-unités des acides nucléiques."
           }
         },
         {
@@ -866,7 +866,7 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
               "Un codon code plusieurs acides aminés à la fois"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’exercice de la leçon distingue : un codon, un seul acide aminé ; plusieurs codons possibles pour un acide aminé."
+            "explanation": "Un codon désigne un seul acide aminé, mais un acide aminé peut être désigné par plusieurs codons : le code est redondant."
           }
         },
         {
@@ -887,7 +887,7 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
               "Guanine"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "L’ARN contient l’uracile et non la thymine, d’après l’exercice de la leçon."
+            "explanation": "L’ARN contient l’uracile à la place de la thymine."
           }
         },
         {
@@ -937,7 +937,7 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
             "Des nucléotides"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "L’exercice de la leçon retient les acides aminés comme sous-unités des protéines."
+          "explanation": "Les protéines sont des chaînes d’acides aminés ; les nucléotides sont les sous-unités des acides nucléiques."
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p05_q3",
@@ -950,7 +950,7 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
             "Un codon code plusieurs acides aminés à la fois"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’exercice de la leçon distingue : un codon, un seul acide aminé ; plusieurs codons possibles pour un acide aminé."
+          "explanation": "Un codon désigne un seul acide aminé, mais un acide aminé peut être désigné par plusieurs codons : le code est redondant."
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p05_q4",
@@ -963,7 +963,7 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
             "Guanine"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "L’ARN contient l’uracile et non la thymine, d’après l’exercice de la leçon."
+          "explanation": "L’ARN contient l’uracile à la place de la thymine."
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p05_q5",

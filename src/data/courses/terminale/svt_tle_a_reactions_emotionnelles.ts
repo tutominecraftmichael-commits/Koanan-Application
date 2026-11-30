@@ -24,7 +24,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
       "keyRule": "Une réaction émotionnelle se reconnaît à des manifestations visibles (comportement, visage, rythme cardiaque) et invisibles (hausse d'hormones dans le sang).",
       "formulas": [],
       "workedExample": {
-        "title": "La candidate de la finale de miss district (situation d'apprentissage)",
+        "title": "La candidate d'une finale de concours de beauté",
         "statement": "Pendant l'attente des résultats, une candidate est toute pâle, silencieuse et transpire à grosses gouttes. À l'appel de son nom, elle court, pousse des cris et pleure de joie. Identifie ses manifestations.",
         "methodSteps": [
           "Avant les résultats : pâleur, silence et transpiration abondante sont des manifestations visibles de son émotion.",
@@ -61,7 +61,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "stepTitle": "Une manifestation invisible",
           "stepTheme": "Une manifestation invisible",
           "stepBadge": "Une manifestation invisible",
-          "paragraphText": "• Manifestation invisible : manifestation imperceptible d'une réaction émotionnelle, comme l'augmentation du taux de certaines hormones dans le sang.\nLe texte cite l'adrénaline et les glucocorticoïdes, dosés dans le sang en situation de stress.",
+          "paragraphText": "• Manifestation invisible : manifestation imperceptible d'une réaction émotionnelle, comme l'augmentation du taux de certaines hormones dans le sang.\nC'est le cas de l'adrénaline et des glucocorticoïdes, dosés dans le sang en situation de stress.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p01_q2",
             "type": "mcq",
@@ -124,11 +124,11 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "stepTitle": "Le rire n'est pas invisible",
           "stepTheme": "Le rire n'est pas invisible",
           "stepBadge": "Le rire n'est pas invisible",
-          "paragraphText": "Piège de l'exercice 1 de consolidation : affirmer que le rire est une manifestation imperceptible est faux.\nLe rire, comme les pleurs, se voit et s'entend : ce sont des manifestations perceptibles, au même titre que l'accélération du rythme cardiaque provoquée par la production d'hormones.",
+          "paragraphText": "Piège classique : affirmer que le rire est une manifestation imperceptible est faux.\nLe rire, comme les pleurs, se voit et s'entend : ce sont des manifestations perceptibles, au même titre que l'accélération du rythme cardiaque provoquée par la production d'hormones.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p01_q5",
             "type": "mcq",
-            "prompt": "Dans l'exercice 1 de la leçon, l'affirmation « le rire est une manifestation imperceptible » est :",
+            "prompt": "On affirme : « le rire est une manifestation imperceptible ». Cette affirmation est :",
             "options": [
               "Vraie, car le rire ne se voit pas",
               "Vraie, car le rire est une hormone",
@@ -145,11 +145,11 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "stepTitle": "La candidate pâle et en sueur",
           "stepTheme": "La candidate pâle et en sueur",
           "stepBadge": "La candidate pâle et en sueur",
-          "paragraphText": "Dans la situation d'apprentissage, la candidate en attente des résultats est toute pâle, silencieuse et transpire à grosses gouttes.\nÀ l'appel de son nom, elle court, pousse des cris et pleure de joie : autant de manifestations visibles successives.",
+          "paragraphText": "Exemple : une candidate, en attente des résultats d'une finale de concours de beauté, est toute pâle, silencieuse et transpire à grosses gouttes.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p01_q6",
             "type": "mcq",
-            "prompt": "Dans la situation d'apprentissage, avant les résultats, la candidate présente :",
+            "prompt": "En attendant les résultats d'une finale de concours, une candidate stressée présente :",
             "options": [
               "Des cris et des pleurs de joie",
               "Une pâleur, un silence et une transpiration à grosses gouttes",
@@ -157,7 +157,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
               "Aucune manifestation"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la description de la situation d'apprentissage : pâle, silencieuse, transpirant à grosses gouttes pendant l'attente."
+            "explanation": "Pendant l'attente, la candidate est pâle, silencieuse et transpire à grosses gouttes : ce sont des manifestations de l'émotion."
           }
         }
       ],
@@ -217,7 +217,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p01_q5",
           "type": "mcq",
-          "prompt": "Dans l'exercice 1 de la leçon, l'affirmation « le rire est une manifestation imperceptible » est :",
+          "prompt": "On affirme : « le rire est une manifestation imperceptible ». Cette affirmation est :",
           "options": [
             "Vraie, car le rire ne se voit pas",
             "Vraie, car le rire est une hormone",
@@ -230,7 +230,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p01_q6",
           "type": "mcq",
-          "prompt": "Dans la situation d'apprentissage, avant les résultats, la candidate présente :",
+          "prompt": "En attendant les résultats d'une finale de concours, une candidate stressée présente :",
           "options": [
             "Des cris et des pleurs de joie",
             "Une pâleur, un silence et une transpiration à grosses gouttes",
@@ -238,7 +238,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
             "Aucune manifestation"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la description de la situation d'apprentissage : pâle, silencieuse, transpirant à grosses gouttes pendant l'attente."
+          "explanation": "Pendant l'attente, la candidate est pâle, silencieuse et transpire à grosses gouttes : ce sont des manifestations de l'émotion."
         }
       ]
     },
@@ -251,7 +251,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
       "keyRule": "Trois familles de causes : contraintes d'ordre émotionnel, agressions physiques et modifications brutales de l'environnement.",
       "formulas": [],
       "workedExample": {
-        "title": "Classer trois causes (exercice 2 de consolidation)",
+        "title": "Classer trois causes de réactions émotionnelles",
         "statement": "Classe les causes suivantes : déshydratation, accident, joie.",
         "methodSteps": [
           "La déshydratation est un changement brutal subi par l'organisme dans son milieu : c'est une modification brutale de l'environnement.",
@@ -478,7 +478,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
       "keyRule": "Trajet nerveux de l'émotion : aires corticales sensorielles, puis système limbique, puis hypothalamus, puis zones bulbo-médullaires orthosympathiques, puis réponse somatique.",
       "formulas": [],
       "workedExample": {
-        "title": "Expliquer la régulation nerveuse (situation d'évaluation)",
+        "title": "Expliquer la régulation nerveuse",
         "statement": "Explique le mécanisme de la régulation nerveuse des réactions émotionnelles.",
         "methodSteps": [
           "Le système nerveux reçoit, comme récepteur, les informations provenant de l'environnement.",
@@ -508,7 +508,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
               "Le thalamus seul"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "D'après le document de la leçon, le système limbique associe le cortex (cingulum, hippocampe) et des noyaux sous-corticaux (amygdale, septum)."
+            "explanation": "Le système limbique associe une partie de cortex (cingulum, hippocampe) et des noyaux sous-corticaux (amygdale, septum) : c'est le cerveau émotionnel."
           }
         },
         {
@@ -629,7 +629,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
             "Le thalamus seul"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "D'après le document de la leçon, le système limbique associe le cortex (cingulum, hippocampe) et des noyaux sous-corticaux (amygdale, septum)."
+          "explanation": "Le système limbique associe une partie de cortex (cingulum, hippocampe) et des noyaux sous-corticaux (amygdale, septum) : c'est le cerveau émotionnel."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p03_q2",
@@ -934,7 +934,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
       "keyRule": "Chaîne hormonale du stress : hypothalamus (CRH), hypophyse antérieure (ACTH), corticosurrénale (glucocorticoïdes), avec rétrocontrôle sur le complexe hypothalamo-hypophysaire.",
       "formulas": [],
       "workedExample": {
-        "title": "Réaliser la chaîne de régulation hormonale (situation d'évaluation)",
+        "title": "Réaliser la chaîne de régulation hormonale",
         "statement": "Reconstitue, dans l'ordre, la chaîne qui conduit de l'hypothalamus aux glucocorticoïdes.",
         "methodSteps": [
           "Le stimulus stressant augmente les potentiels d'action au niveau de l'hypothalamus et du système limbique.",

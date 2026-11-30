@@ -30,13 +30,13 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Repérer les amines (activité d'application 1)",
+        "title": "Repérer les amines",
         "statement": "Parmi les formules CH₃–NH₂, CH₃–CH₃, CH₃–NH–CH₃, CH₃–CH₂–CH₃, CH₃–CH₂–OH et CH₃–CO–CH₃, lesquelles sont celles d'amines ?",
         "methodSteps": [
           "On cherche les formules qui contiennent un atome d'azote lié à des groupements alkyles : CH₃–NH₂ et CH₃–NH–CH₃.",
           "CH₃–CH₃ et CH₃–CH₂–CH₃ sont des alcanes, CH₃–CH₂–OH est un alcool et CH₃–CO–CH₃ une cétone."
         ],
-        "conclusion": "Les amines sont CH₃–NH₂ et CH₃–NH–CH₃, comme dans la solution de l'activité du résumé."
+        "conclusion": "Une amine contient un atome d'azote lié à des groupements carbonés : CH₃–NH₂ et CH₃–NH–CH₃ sont des amines ; les autres composés ne contiennent pas d'azote."
       },
       "structuredSteps": [
         {
@@ -57,7 +57,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "Des atomes de chlore"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du résumé : les amines sont les dérivés de l'ammoniac par substitution d'hydrogènes par des groupements alkyles ou aryles."
+            "explanation": "Une amine dérive de l'ammoniac NH₃ : un ou plusieurs H sont remplacés par des groupements alkyles ou aryles."
           }
         },
         {
@@ -78,7 +78,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "$\\mathrm{C_nH_{2n+1}N}$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé donne $\\mathrm{C_nH_{2n+3}N}$ pour les amines saturées."
+            "explanation": "Une amine saturée à n carbones a pour formule brute CnH₂ₙ₊₃N."
           }
         },
         {
@@ -108,7 +108,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
           "stepTitle": "Ne pas confondre amine et amide ou alcool",
           "stepTheme": "Ne pas confondre amine et amide ou alcool",
           "stepBadge": "Ne pas confondre amine et amide ou alcool",
-          "paragraphText": "Piège de l'activité 1 : CH₃–CH₂–OH contient de l'oxygène et un –OH, c'est un alcool, pas une amine.\nSans atome d'azote dans la formule, il ne peut pas s'agir d'une amine.",
+          "paragraphText": "Piège : CH₃–CH₂–OH contient de l'oxygène et un –OH, c'est un alcool, pas une amine.\nSans atome d'azote dans la formule, il ne peut pas s'agir d'une amine.",
           "exercise": {
             "id": "terminale_c_chimie_l03_amines_p01_q4",
             "type": "mcq",
@@ -129,7 +129,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
           "stepTitle": "L'azote, atome clé des amines",
           "stepTheme": "L'azote, atome clé des amines",
           "stepBadge": "L'azote, atome clé des amines",
-          "paragraphText": "La situation d'apprentissage rappelle que les engrais sont essentiellement composés d'azote, de phosphore et de potassium.\nC'est la structure électronique de l'azote, avec son doublet non liant, qui confère aux amines leurs propriétés particulières.",
+          "paragraphText": "Les engrais sont essentiellement composés d'azote, de phosphore et de potassium.\nC'est la structure électronique de l'azote, avec son doublet non liant, qui confère aux amines leurs propriétés particulières.",
           "exercise": {
             "id": "terminale_c_chimie_l03_amines_p01_q5",
             "type": "mcq",
@@ -141,7 +141,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "L'atome d'hydrogène"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé attribue les propriétés des amines au doublet non liant de l'atome d'azote."
+            "explanation": "Le doublet non liant de l'atome d'azote explique les propriétés des amines."
           }
         },
         {
@@ -162,7 +162,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "$\\mathrm{C_4H_{12}N}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Pour n = 4, la formule générale $\\mathrm{C_nH_{2n+3}N}$ donne $\\mathrm{C_4H_{11}N}$, qui est d'ailleurs la formule étudiée dans l'exercice 2 du résumé."
+            "explanation": "Pour n = 4, la formule générale CnH₂ₙ₊₃N donne C₄H₁₁N (2 × 4 + 3 = 11 hydrogènes)."
           }
         }
       ],
@@ -178,7 +178,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "Des atomes de chlore"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du résumé : les amines sont les dérivés de l'ammoniac par substitution d'hydrogènes par des groupements alkyles ou aryles."
+          "explanation": "Une amine dérive de l'ammoniac NH₃ : un ou plusieurs H sont remplacés par des groupements alkyles ou aryles."
         },
         {
           "id": "terminale_c_chimie_l03_amines_p01_q2",
@@ -191,7 +191,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "$\\mathrm{C_nH_{2n+1}N}$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé donne $\\mathrm{C_nH_{2n+3}N}$ pour les amines saturées."
+          "explanation": "Une amine saturée à n carbones a pour formule brute CnH₂ₙ₊₃N."
         },
         {
           "id": "terminale_c_chimie_l03_amines_p01_q3",
@@ -230,7 +230,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "L'atome d'hydrogène"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé attribue les propriétés des amines au doublet non liant de l'atome d'azote."
+          "explanation": "Le doublet non liant de l'atome d'azote explique les propriétés des amines."
         },
         {
           "id": "terminale_c_chimie_l03_amines_p01_q6",
@@ -243,7 +243,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "$\\mathrm{C_4H_{12}N}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Pour n = 4, la formule générale $\\mathrm{C_nH_{2n+3}N}$ donne $\\mathrm{C_4H_{11}N}$, qui est d'ailleurs la formule étudiée dans l'exercice 2 du résumé."
+          "explanation": "Pour n = 4, la formule générale CnH₂ₙ₊₃N donne C₄H₁₁N (2 × 4 + 3 = 11 hydrogènes)."
         }
       ]
     },
@@ -272,7 +272,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Classer les amines de l'activité d'application 2",
+        "title": "Classer des amines",
         "statement": "Indique la classe de : a) CH₃–NH–CH₃ ; b) CH₃–N(CH₃)–CH₂–CH₃ ; c) CH₃–NH–CH₂–CH₃ ; d) CH₃–NH₂.",
         "methodSteps": [
           "a) L'azote porte deux groupements méthyle : amine secondaire.",
@@ -280,7 +280,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
           "c) L'azote porte un méthyle et un éthyle : amine secondaire.",
           "d) L'azote porte un seul groupement méthyle : amine primaire."
         ],
-        "conclusion": "On retrouve les réponses de la solution du résumé : secondaire, tertiaire, secondaire, primaire."
+        "conclusion": "a) L'azote porte deux groupes carbonés : secondaire. b) Trois groupes : tertiaire. c) Deux groupes : secondaire. d) Un seul groupe : primaire."
       },
       "structuredSteps": [
         {
@@ -322,7 +322,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "Ce n'est pas une amine"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'azote porte deux groupements (un méthyle et un éthyle) : c'est une amine secondaire, comme dans l'activité 2 du résumé."
+            "explanation": "L'azote porte deux groupements (un méthyle et un éthyle) et un hydrogène : c'est une amine secondaire."
           }
         },
         {
@@ -391,14 +391,14 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Les classes des isomères de C₄H₁₁N (exercice 2)",
-          "stepTheme": "Les classes des isomères de C₄H₁₁N (exercice 2)",
-          "stepBadge": "Les classes des isomères de C₄H₁₁N (exercice 2)",
-          "paragraphText": "L'exercice 2 du résumé écrit les amines isomères de $\\mathrm{C_4H_{11}N}$ puis les classe.\nSa solution donne quatre amines primaires, deux secondaires (dont la diéthylamine) et une tertiaire (la N,N-diméthyléthylamine).",
+          "stepTitle": "Les classes des isomères de C₄H₁₁N",
+          "stepTheme": "Les classes des isomères de C₄H₁₁N",
+          "stepBadge": "Les classes des isomères de C₄H₁₁N",
+          "paragraphText": "La formule C₄H₁₁N correspond à plusieurs amines isomères, que l'on peut classer.\nOn trouve quatre amines primaires, deux secondaires (dont la diéthylamine) et une tertiaire (la N,N-diméthyléthylamine).",
           "exercise": {
             "id": "terminale_c_chimie_l03_amines_p02_q6",
             "type": "mcq",
-            "prompt": "D'après l'exercice 2, la diéthylamine (C₂H₅)₂NH est une amine :",
+            "prompt": "La diéthylamine (C₂H₅)₂NH, isomère de formule C₄H₁₁N, est une amine :",
             "options": [
               "Secondaire",
               "Primaire",
@@ -435,7 +435,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "Ce n'est pas une amine"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'azote porte deux groupements (un méthyle et un éthyle) : c'est une amine secondaire, comme dans l'activité 2 du résumé."
+          "explanation": "L'azote porte deux groupements (un méthyle et un éthyle) et un hydrogène : c'est une amine secondaire."
         },
         {
           "id": "terminale_c_chimie_l03_amines_p02_q3",
@@ -479,7 +479,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l03_amines_p02_q6",
           "type": "mcq",
-          "prompt": "D'après l'exercice 2, la diéthylamine (C₂H₅)₂NH est une amine :",
+          "prompt": "La diéthylamine (C₂H₅)₂NH, isomère de formule C₄H₁₁N, est une amine :",
           "options": [
             "Secondaire",
             "Primaire",
@@ -507,7 +507,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
           "Première méthode : l'alcane de base est l'éthane ; le groupe supplémentaire (méthyle) est énoncé avec N- : N-méthyléthanamine.",
           "Deuxième méthode : on énonce les deux groupements comme alkylamine : N-méthyléthylamine."
         ],
-        "conclusion": "Les deux noms du résumé sont N-méthyléthanamine et N-méthyléthylamine."
+        "conclusion": "Première méthode, avec la chaîne la plus longue comme base : N-méthyléthanamine. Deuxième méthode, avec le suffixe -amine ajouté au nom des groupes : N-méthyléthylamine."
       },
       "structuredSteps": [
         {
@@ -528,7 +528,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "La méthanone"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé nomme CH₃–NH₂ « méthanamine » par la première méthode (et « méthylamine » par la seconde)."
+            "explanation": "Par la première méthode, on remplace le « e » final du méthane par « amine » : méthanamine (par la seconde : méthylamine)."
           }
         },
         {
@@ -570,7 +570,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "Le mot « ter »"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé indique que les autres groupes sont énoncés devant, précédés de la lettre N ou des lettres N,N selon la classe."
+            "explanation": "Les groupes portés par l'azote autres que la chaîne de base sont précédés de N- (amine secondaire) ou N,N- (amine tertiaire)."
           }
         },
         {
@@ -579,7 +579,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
           "stepTitle": "La N,N-diméthyléthanamine",
           "stepTheme": "La N,N-diméthyléthanamine",
           "stepBadge": "La N,N-diméthyléthanamine",
-          "paragraphText": "Le composé CH₃–N(CH₃)–CH₂–CH₃ porte sur son azote deux méthyles en plus de l'éthyle.\nLe résumé le nomme N,N-diméthyléthanamine (première méthode) ou N,N-diméthyléthylamine (deuxième méthode).",
+          "paragraphText": "Le composé CH₃–N(CH₃)–CH₂–CH₃ porte sur son azote deux méthyles en plus de l'éthyle.\nIl se nomme N,N-diméthyléthanamine (première méthode) ou N,N-diméthyléthylamine (deuxième méthode).",
           "exercise": {
             "id": "terminale_c_chimie_l03_amines_p03_q4",
             "type": "mcq",
@@ -600,7 +600,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
           "stepTitle": "Le carbone lié à l'azote porte le numéro 1",
           "stepTheme": "Le carbone lié à l'azote porte le numéro 1",
           "stepBadge": "Le carbone lié à l'azote porte le numéro 1",
-          "paragraphText": "Piège : numéroter la chaîne d'une amine primaire à partir du mauvais bout.\nLa règle du résumé : l'atome de carbone lié à l'atome d'azote porte le numéro 1 ; c'est ainsi que CH₃–CH(NH₂)–CH₃ est la propan-2-amine.",
+          "paragraphText": "Piège : numéroter la chaîne d'une amine primaire à partir du mauvais bout.\nRègle : l'atome de carbone lié à l'atome d'azote porte le numéro 1 ; c'est ainsi que CH₃–CH(NH₂)–CH₃ est la propan-2-amine.",
           "exercise": {
             "id": "terminale_c_chimie_l03_amines_p03_q5",
             "type": "mcq",
@@ -612,16 +612,16 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "Le carbone le plus éloigné de l'azote"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé l'énonce : l'atome de carbone lié à l'atome d'azote porte le numéro 1."
+            "explanation": "Règle de nomenclature : l'atome de carbone lié à l'atome d'azote porte le numéro 1."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Nommer une amine secondaire (exercice 1)",
-          "stepTheme": "Nommer une amine secondaire (exercice 1)",
-          "stepBadge": "Nommer une amine secondaire (exercice 1)",
-          "paragraphText": "L'exercice 1 du résumé demande le nom de CH₃–NH–CH₂–C₂H₅.\nSa solution donne : N-méthylpropanamine (la plus longue chaîne liée à l'azote sert de base).",
+          "stepTitle": "Nommer une amine secondaire",
+          "stepTheme": "Nommer une amine secondaire",
+          "stepBadge": "Nommer une amine secondaire",
+          "paragraphText": "Exemple : on cherche le nom de CH₃–NH–CH₂–C₂H₅.\nLa plus longue chaîne liée à l'azote (3 carbones) sert de base : c'est la N-méthylpropanamine.",
           "exercise": {
             "id": "terminale_c_chimie_l03_amines_p03_q6",
             "type": "mcq",
@@ -633,7 +633,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "La butanamine"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Chaîne principale propanamine, avec un méthyle sur l'azote énoncé par N- : N-méthylpropanamine, comme dans la solution de l'exercice 1."
+            "explanation": "Chaîne principale propanamine, avec un méthyle sur l'azote énoncé par N- : N-méthylpropanamine."
           }
         }
       ],
@@ -649,7 +649,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "La méthanone"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé nomme CH₃–NH₂ « méthanamine » par la première méthode (et « méthylamine » par la seconde)."
+          "explanation": "Par la première méthode, on remplace le « e » final du méthane par « amine » : méthanamine (par la seconde : méthylamine)."
         },
         {
           "id": "terminale_c_chimie_l03_amines_p03_q2",
@@ -675,7 +675,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "Le mot « ter »"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé indique que les autres groupes sont énoncés devant, précédés de la lettre N ou des lettres N,N selon la classe."
+          "explanation": "Les groupes portés par l'azote autres que la chaîne de base sont précédés de N- (amine secondaire) ou N,N- (amine tertiaire)."
         },
         {
           "id": "terminale_c_chimie_l03_amines_p03_q4",
@@ -701,7 +701,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "Le carbone le plus éloigné de l'azote"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé l'énonce : l'atome de carbone lié à l'atome d'azote porte le numéro 1."
+          "explanation": "Règle de nomenclature : l'atome de carbone lié à l'atome d'azote porte le numéro 1."
         },
         {
           "id": "terminale_c_chimie_l03_amines_p03_q6",
@@ -714,7 +714,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "La butanamine"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Chaîne principale propanamine, avec un méthyle sur l'azote énoncé par N- : N-méthylpropanamine, comme dans la solution de l'exercice 1."
+          "explanation": "Chaîne principale propanamine, avec un méthyle sur l'azote énoncé par N- : N-méthylpropanamine."
         }
       ]
     },
@@ -734,18 +734,18 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
         {
           "name": "Réaction de la méthylamine avec l'eau",
           "formula": "\\mathrm{CH_3-NH_2 + H_2O \\rightleftharpoons CH_3-NH_3^+ + OH^-}",
-          "note": "Équation de l'activité d'application 3."
+          "note": "Équation de la réaction de la méthylamine avec l'eau."
         }
       ],
       "workedExample": {
-        "title": "Équation de la méthylamine avec l'eau (activité d'application 3)",
+        "title": "Équation de la méthylamine avec l'eau",
         "statement": "Écris l'équation-bilan de la réaction de la méthylamine avec l'eau.",
         "methodSteps": [
           "La méthylamine capte un proton de l'eau grâce au doublet non liant de son azote.",
           "Elle se transforme en ion méthylammonium CH₃–NH₃⁺.",
           "L'eau, qui a cédé un proton, devient un ion hydroxyde OH⁻ ; la réaction est un équilibre."
         ],
-        "conclusion": "CH₃–NH₂ + H₂O ⇌ CH₃–NH₃⁺ + OH⁻, comme dans la solution de l'activité 3."
+        "conclusion": "L'azote capte un proton de l'eau : CH₃–NH₂ + H₂O ⇌ CH₃–NH₃⁺ + OH⁻ (équilibre, car c'est une base faible)."
       },
       "structuredSteps": [
         {
@@ -766,7 +766,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "À la présence de l'oxygène"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé l'affirme : les amines sont des bases faibles du fait du doublet non liant sur l'atome d'azote."
+            "explanation": "Les amines sont des bases faibles grâce au doublet non liant de l'atome d'azote, qui capte un proton."
           }
         },
         {
@@ -787,7 +787,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "Elles sont acides"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé qualifie les amines de bases faibles, ce que traduit la double flèche d'équilibre dans leur réaction avec l'eau."
+            "explanation": "Les amines sont des bases faibles : leur réaction avec l'eau est un équilibre (double flèche)."
           }
         },
         {
@@ -808,7 +808,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "Du dihydrogène"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "L'équation du résumé montre la formation d'ions OH⁻ : c'est la marque du caractère basique."
+            "explanation": "R–NH₂ + H₂O ⇌ R–NH₃⁺ + OH⁻ : la formation d'ions OH⁻ est la marque du caractère basique."
           }
         },
         {
@@ -817,7 +817,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
           "stepTitle": "Basique ne veut pas dire base forte",
           "stepTheme": "Basique ne veut pas dire base forte",
           "stepBadge": "Basique ne veut pas dire base forte",
-          "paragraphText": "Piège : écrire la réaction d'une amine avec l'eau avec une flèche simple, comme si elle était totale.\nLe résumé utilise la double flèche d'équilibre : la réaction est limitée, les amines sont des bases faibles.",
+          "paragraphText": "Piège : écrire la réaction d'une amine avec l'eau avec une flèche simple, comme si elle était totale.\nOn utilise la double flèche d'équilibre : la réaction est limitée, les amines sont des bases faibles.",
           "exercise": {
             "id": "terminale_c_chimie_l03_amines_p04_q4",
             "type": "mcq",
@@ -835,10 +835,10 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "La N-méthyléthylamine dans l'eau (exercice 5)",
-          "stepTheme": "La N-méthyléthylamine dans l'eau (exercice 5)",
-          "stepBadge": "La N-méthyléthylamine dans l'eau (exercice 5)",
-          "paragraphText": "Dans l'exercice 5 du résumé, l'amine secondaire C₂H₅–NH–CH₃ réagit avec l'eau.\nLa solution écrit l'équilibre qui donne l'ion correspondant et des ions OH⁻, et nomme la propriété mise en évidence : la propriété basique.",
+          "stepTitle": "La N-méthyléthylamine dans l'eau",
+          "stepTheme": "La N-méthyléthylamine dans l'eau",
+          "stepBadge": "La N-méthyléthylamine dans l'eau",
+          "paragraphText": "Exemple : l'amine secondaire C₂H₅–NH–CH₃ réagit avec l'eau.\nOn écrit l'équilibre C₂H₅–NH–CH₃ + H₂O ⇌ C₂H₅–NH₂⁺–CH₃ + OH⁻ : la propriété mise en évidence est la propriété basique.",
           "exercise": {
             "id": "terminale_c_chimie_l03_amines_p04_q5",
             "type": "mcq",
@@ -850,7 +850,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "Son caractère d'oxydant"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la réponse de l'exercice 5 : l'action sur l'eau révèle la propriété basique des amines."
+            "explanation": "L'action d'une amine sur l'eau produit des ions OH⁻ : elle révèle sa propriété basique."
           }
         },
         {
@@ -871,7 +871,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "Méthane CH₄"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'azote capte un proton : CH₃–NH₂ devient l'ion méthylammonium CH₃–NH₃⁺ (activité 3 du résumé)."
+            "explanation": "L'azote capte un proton : CH₃–NH₂ devient l'ion méthylammonium CH₃–NH₃⁺."
           }
         }
       ],
@@ -887,7 +887,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "À la présence de l'oxygène"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé l'affirme : les amines sont des bases faibles du fait du doublet non liant sur l'atome d'azote."
+          "explanation": "Les amines sont des bases faibles grâce au doublet non liant de l'atome d'azote, qui capte un proton."
         },
         {
           "id": "terminale_c_chimie_l03_amines_p04_q2",
@@ -900,7 +900,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "Elles sont acides"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé qualifie les amines de bases faibles, ce que traduit la double flèche d'équilibre dans leur réaction avec l'eau."
+          "explanation": "Les amines sont des bases faibles : leur réaction avec l'eau est un équilibre (double flèche)."
         },
         {
           "id": "terminale_c_chimie_l03_amines_p04_q3",
@@ -913,7 +913,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "Du dihydrogène"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "L'équation du résumé montre la formation d'ions OH⁻ : c'est la marque du caractère basique."
+          "explanation": "R–NH₂ + H₂O ⇌ R–NH₃⁺ + OH⁻ : la formation d'ions OH⁻ est la marque du caractère basique."
         },
         {
           "id": "terminale_c_chimie_l03_amines_p04_q4",
@@ -939,7 +939,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "Son caractère d'oxydant"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la réponse de l'exercice 5 : l'action sur l'eau révèle la propriété basique des amines."
+          "explanation": "L'action d'une amine sur l'eau produit des ions OH⁻ : elle révèle sa propriété basique."
         },
         {
           "id": "terminale_c_chimie_l03_amines_p04_q6",
@@ -952,7 +952,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "Méthane CH₄"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'azote capte un proton : CH₃–NH₂ devient l'ion méthylammonium CH₃–NH₃⁺ (activité 3 du résumé)."
+          "explanation": "L'azote capte un proton : CH₃–NH₂ devient l'ion méthylammonium CH₃–NH₃⁺."
         }
       ]
     },
@@ -967,16 +967,16 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
         {
           "name": "Alkylation de la méthylamine (1re étape)",
           "formula": "\\mathrm{CH_3-NH_2 + CH_3-Cl \\longrightarrow CH_3-NH-CH_3 + HCl}",
-          "note": "La méthylamine donne la diméthylamine (activité d'application 4)."
+          "note": "La méthylamine donne la diméthylamine."
         },
         {
           "name": "Formation d'un ammonium quaternaire",
           "formula": "\\mathrm{(C_2H_5)_3N + C_2H_5-I \\longrightarrow [(C_2H_5)_4N]^+ + I^-}",
-          "note": "La triéthylamine donne l'iodure de tétraéthylammonium (exercice 4)."
+          "note": "La triéthylamine donne l'iodure de tétraéthylammonium."
         }
       ],
       "workedExample": {
-        "title": "Alkylations successives de la méthylamine (activité d'application 4)",
+        "title": "Alkylations successives de la méthylamine",
         "statement": "Écris les étapes de la réaction de la méthylamine avec le chlorométhane, en excès.",
         "methodSteps": [
           "Première alkylation : CH₃–NH₂ + CH₃–Cl → CH₃–NH–CH₃ + HCl ; on obtient la diméthylamine, amine secondaire.",
@@ -1004,7 +1004,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "De l'atome d'halogène"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé l'énonce : le doublet non liant de l'azote confère aux amines un caractère nucléophile."
+            "explanation": "Le doublet non liant de l'azote peut attaquer un atome de carbone : c'est le caractère nucléophile."
           }
         },
         {
@@ -1025,7 +1025,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "L'hydratation d'une amine"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé définit la réaction d'Hofmann comme l'alkylation des amines."
+            "explanation": "La réaction d'Hofmann est l'alkylation d'une amine par un dérivé halogéné R–X."
           }
         },
         {
@@ -1046,7 +1046,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "L'atome d'hydrogène"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé précise : l'azote, centre nucléophile, attaque le carbone, centre électrophile, de la molécule halogénée."
+            "explanation": "L'azote, centre nucléophile, attaque le carbone, centre électrophile, de la molécule halogénée."
           }
         },
         {
@@ -1055,7 +1055,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
           "stepTitle": "L'alkylation ne s'arrête pas tout seule",
           "stepTheme": "L'alkylation ne s'arrête pas tout seule",
           "stepBadge": "L'alkylation ne s'arrête pas tout seule",
-          "paragraphText": "Piège : croire que la réaction de la méthylamine avec le chlorométhane donne uniquement la diméthylamine.\nL'activité 4 montre que la diméthylamine formée réagit encore, puis la triméthylamine aussi, jusqu'au sel d'ammonium quaternaire.",
+          "paragraphText": "Piège : croire que la réaction de la méthylamine avec le chlorométhane donne uniquement la diméthylamine.\nEn réalité, la diméthylamine formée réagit encore, puis la triméthylamine aussi, jusqu'au sel d'ammonium quaternaire.",
           "exercise": {
             "id": "terminale_c_chimie_l03_amines_p05_q4",
             "type": "mcq",
@@ -1073,10 +1073,10 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "L'iodure de tétraéthylammonium (exercice 4)",
-          "stepTheme": "L'iodure de tétraéthylammonium (exercice 4)",
-          "stepBadge": "L'iodure de tétraéthylammonium (exercice 4)",
-          "paragraphText": "Dans l'exercice 4 du résumé, la triéthylamine (C₆H₁₅N), amine tertiaire, réagit avec l'iodoéthane.\nOn obtient l'iodure de tétraéthylammonium, un sel d'ammonium quaternaire.",
+          "stepTitle": "L'iodure de tétraéthylammonium",
+          "stepTheme": "L'iodure de tétraéthylammonium",
+          "stepBadge": "L'iodure de tétraéthylammonium",
+          "paragraphText": "Exemple : la triéthylamine (C₆H₁₅N), amine tertiaire, réagit avec l'iodoéthane.\nOn obtient l'iodure de tétraéthylammonium, un sel d'ammonium quaternaire.",
           "exercise": {
             "id": "terminale_c_chimie_l03_amines_p05_q5",
             "type": "mcq",
@@ -1088,7 +1088,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "L'éthane"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'objectif de l'exercice 4 : préparer l'iodure de tétraéthylammonium par alkylation de la triéthylamine."
+            "explanation": "(C₂H₅)₃N + C₂H₅–I → [(C₂H₅)₄N]⁺ + I⁻ : on obtient l'iodure de tétraéthylammonium."
           }
         },
         {
@@ -1109,7 +1109,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "Son pouvoir oxydant"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'action d'un dérivé halogéné révèle le caractère nucléophile (exercice 5 du résumé) ; l'action de l'eau révèle le caractère basique."
+            "explanation": "L'action d'un dérivé halogéné révèle le caractère nucléophile ; l'action de l'eau révèle le caractère basique."
           }
         }
       ],
@@ -1125,7 +1125,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "De l'atome d'halogène"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé l'énonce : le doublet non liant de l'azote confère aux amines un caractère nucléophile."
+          "explanation": "Le doublet non liant de l'azote peut attaquer un atome de carbone : c'est le caractère nucléophile."
         },
         {
           "id": "terminale_c_chimie_l03_amines_p05_q2",
@@ -1138,7 +1138,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "L'hydratation d'une amine"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé définit la réaction d'Hofmann comme l'alkylation des amines."
+          "explanation": "La réaction d'Hofmann est l'alkylation d'une amine par un dérivé halogéné R–X."
         },
         {
           "id": "terminale_c_chimie_l03_amines_p05_q3",
@@ -1151,7 +1151,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "L'atome d'hydrogène"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé précise : l'azote, centre nucléophile, attaque le carbone, centre électrophile, de la molécule halogénée."
+          "explanation": "L'azote, centre nucléophile, attaque le carbone, centre électrophile, de la molécule halogénée."
         },
         {
           "id": "terminale_c_chimie_l03_amines_p05_q4",
@@ -1177,7 +1177,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "L'éthane"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'objectif de l'exercice 4 : préparer l'iodure de tétraéthylammonium par alkylation de la triéthylamine."
+          "explanation": "(C₂H₅)₃N + C₂H₅–I → [(C₂H₅)₄N]⁺ + I⁻ : on obtient l'iodure de tétraéthylammonium."
         },
         {
           "id": "terminale_c_chimie_l03_amines_p05_q6",
@@ -1190,7 +1190,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "Son pouvoir oxydant"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'action d'un dérivé halogéné révèle le caractère nucléophile (exercice 5 du résumé) ; l'action de l'eau révèle le caractère basique."
+          "explanation": "L'action d'un dérivé halogéné révèle le caractère nucléophile ; l'action de l'eau révèle le caractère basique."
         }
       ]
     },
@@ -1209,7 +1209,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'amine B de la situation d'évaluation",
+        "title": "Identifier une amine par son pourcentage d'azote",
         "statement": "Une amine primaire saturée B contient 23,7 % d'azote en masse, et sa chaîne carbonée est ramifiée. Identifie B.",
         "methodSteps": [
           "Le pourcentage d'azote donne la masse molaire : $M = 14 / 0{,}237 \\approx 59\\ \\mathrm{g/mol}$.",
@@ -1217,7 +1217,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
           "Les amines primaires possibles sont la propan-1-amine (chaîne linéaire) et la propan-2-amine (chaîne ramifiée).",
           "La chaîne de B est ramifiée : B est la propan-2-amine, CH₃–CH(NH₂)–CH₃."
         ],
-        "conclusion": "B est la propan-2-amine, comme dans la solution de la situation d'évaluation."
+        "conclusion": "M = 14/0,237 ≈ 59 g/mol, donc 14x + 17 = 59 et x = 3 : B est C₃H₉N. Amine primaire à chaîne ramifiée : CH₃–CH(NH₂)–CH₃, la propan-2-amine."
       },
       "structuredSteps": [
         {
@@ -1226,7 +1226,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
           "stepTitle": "Du pourcentage d'azote à la masse molaire",
           "stepTheme": "Du pourcentage d'azote à la masse molaire",
           "stepBadge": "Du pourcentage d'azote à la masse molaire",
-          "paragraphText": "La molécule ne contient qu'un seul atome d'azote, de masse 14 g/mol.\nSi l'azote représente 23,7 % de la masse, la masse molaire vaut $M = 59\\ \\mathrm{g/mol}$ (situation d'évaluation).",
+          "paragraphText": "La molécule ne contient qu'un seul atome d'azote, de masse 14 g/mol.\nSi l'azote représente 23,7 % de la masse, la masse molaire vaut M = 14/0,237 ≈ 59 g/mol.",
           "exercise": {
             "id": "terminale_c_chimie_l03_amines_p06_q1",
             "type": "mcq",
@@ -1238,7 +1238,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "$31\\ \\mathrm{g/mol}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La solution de la situation d'évaluation donne M = 59 g/mol à partir du pourcentage d'azote."
+            "explanation": "M = M(N)/%N = 14/0,237 ≈ 59 g/mol."
           }
         },
         {
@@ -1280,7 +1280,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "y = 2x + 2"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le résultat de l'exercice 3 du résumé : y = 2x + 3, en comptant les deux hydrogènes du groupe –NH₂."
+            "explanation": "CxH₂ₓ₊₁–NH₂ contient 2x + 1 + 2 = 2x + 3 hydrogènes."
           }
         },
         {
@@ -1328,14 +1328,14 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "L'amine secondaire de l'exercice 5",
-          "stepTheme": "L'amine secondaire de l'exercice 5",
-          "stepBadge": "L'amine secondaire de l'exercice 5",
-          "paragraphText": "Dans l'exercice 5 du résumé, une amine secondaire contient 61,02 % de carbone et 15,25 % d'hydrogène.\nLa solution trouve la formule $\\mathrm{C_3H_9N}$ et identifie la N-méthyléthylamine, CH₃–CH₂–NH–CH₃.",
+          "stepTitle": "Identifier une amine secondaire par sa composition",
+          "stepTheme": "Identifier une amine secondaire par sa composition",
+          "stepBadge": "Identifier une amine secondaire par sa composition",
+          "paragraphText": "Exemple : une amine secondaire contient 61,02 % de carbone et 15,25 % d'hydrogène.\nOn trouve la formule C₃H₉N (M = 59 g/mol) et, comme elle est secondaire, la N-méthyléthylamine, CH₃–CH₂–NH–CH₃.",
           "exercise": {
             "id": "terminale_c_chimie_l03_amines_p06_q6",
             "type": "mcq",
-            "prompt": "L'amine secondaire de formule $\\mathrm{C_3H_9N}$ identifiée dans l'exercice 5 est :",
+            "prompt": "Une amine secondaire a pour formule brute C₃H₉N. C'est :",
             "options": [
               "La propan-1-amine",
               "La N-méthyléthylamine",
@@ -1343,7 +1343,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
               "La propan-2-amine"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la solution de l'exercice 5 : CH₃–CH₂–NH–CH₃, la N-méthyléthylamine, amine secondaire."
+            "explanation": "Parmi les isomères C₃H₉N, la seule amine secondaire est CH₃–CH₂–NH–CH₃, la N-méthyléthylamine."
           }
         }
       ],
@@ -1359,7 +1359,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "$31\\ \\mathrm{g/mol}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La solution de la situation d'évaluation donne M = 59 g/mol à partir du pourcentage d'azote."
+          "explanation": "M = M(N)/%N = 14/0,237 ≈ 59 g/mol."
         },
         {
           "id": "terminale_c_chimie_l03_amines_p06_q2",
@@ -1385,7 +1385,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "y = 2x + 2"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le résultat de l'exercice 3 du résumé : y = 2x + 3, en comptant les deux hydrogènes du groupe –NH₂."
+          "explanation": "CxH₂ₓ₊₁–NH₂ contient 2x + 1 + 2 = 2x + 3 hydrogènes."
         },
         {
           "id": "terminale_c_chimie_l03_amines_p06_q4",
@@ -1416,7 +1416,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l03_amines_p06_q6",
           "type": "mcq",
-          "prompt": "L'amine secondaire de formule $\\mathrm{C_3H_9N}$ identifiée dans l'exercice 5 est :",
+          "prompt": "Une amine secondaire a pour formule brute C₃H₉N. C'est :",
           "options": [
             "La propan-1-amine",
             "La N-méthyléthylamine",
@@ -1424,7 +1424,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "La propan-2-amine"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la solution de l'exercice 5 : CH₃–CH₂–NH–CH₃, la N-méthyléthylamine, amine secondaire."
+          "explanation": "Parmi les isomères C₃H₉N, la seule amine secondaire est CH₃–CH₂–NH–CH₃, la N-méthyléthylamine."
         }
       ]
     }

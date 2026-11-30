@@ -114,7 +114,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "stepTitle": "Nommer un alcool",
           "stepTheme": "Nommer un alcool",
           "stepBadge": "Nommer un alcool",
-          "paragraphText": "Pour nommer un alcool : on part du nom de l'alcane correspondant, on remplace son « e » final par le suffixe « ol », précédé de l'indice de position du groupe –OH.\nExemple du résumé : CH₃–CH₂–OH est l'éthanol.",
+          "paragraphText": "Pour nommer un alcool : on part du nom de l'alcane correspondant, on remplace son « e » final par le suffixe « ol », précédé de l'indice de position du groupe –OH.\nExemple : CH₃–CH₂–OH est l'éthanol.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p01_q4",
             "type": "mcq",
@@ -156,7 +156,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "stepTitle": "Les polyols",
           "stepTheme": "Les polyols",
           "stepBadge": "Les polyols",
-          "paragraphText": "• Polyols (ou polyalcools) : alcools présentant plusieurs groupes hydroxyle dans leur structure.\nExemples du résumé : le glycol et le glycérol.",
+          "paragraphText": "• Polyols (ou polyalcools) : alcools présentant plusieurs groupes hydroxyle dans leur structure.\nExemples : le glycol (éthane-1,2-diol) et le glycérol (propane-1,2,3-triol).",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p01_q6",
             "type": "mcq",
@@ -278,14 +278,14 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Classe du 2-méthylbutan-2-ol (exercice d'application 1)",
-        "statement": "Précise la classe de l'alcool (E) du résumé : le 2-méthylbutan-2-ol, de formule CH₃–C(CH₃)(OH)–CH₂–CH₃.",
+        "title": "Classe du 2-méthylbutan-2-ol",
+        "statement": "Précise la classe de l'alcool (E), le 2-méthylbutan-2-ol, de formule CH₃–C(CH₃)(OH)–CH₂–CH₃.",
         "methodSteps": [
           "On repère le carbone fonctionnel : c'est le carbone n°2, celui qui porte le groupe –OH.",
           "Ce carbone est lié à trois groupements alkyles : deux méthyles et un éthyle.",
           "Trois groupements alkyles sur le carbone fonctionnel donnent un alcool tertiaire."
         ],
-        "conclusion": "Le 2-méthylbutan-2-ol est un alcool tertiaire, comme l'indique la solution du résumé."
+        "conclusion": "Le carbone qui porte le –OH est lié à trois autres atomes de carbone (deux CH₃ et un CH₂) : le 2-méthylbutan-2-ol est un alcool tertiaire."
       },
       "structuredSteps": [
         {
@@ -396,10 +396,10 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Nommer et classer (exercice d'application 1)",
-          "stepTheme": "Nommer et classer (exercice d'application 1)",
-          "stepBadge": "Nommer et classer (exercice d'application 1)",
-          "paragraphText": "Dans l'exercice d'application 1 du résumé, le composé (C), de formule (CH₃)₂CH–CH₂–CH₂–OH, est nommé et classé dans la solution.\nSa chaîne principale compte 4 carbones, avec un méthyle sur le carbone n°3 et le –OH sur le carbone n°1.",
+          "stepTitle": "Nommer et classer un alcool ramifié",
+          "stepTheme": "Nommer et classer un alcool ramifié",
+          "stepBadge": "Nommer et classer un alcool ramifié",
+          "paragraphText": "Exemple : le composé (C), de formule (CH₃)₂CH–CH₂–CH₂–OH, est à nommer et à classer.\nSa chaîne principale compte 4 carbones, avec un méthyle sur le carbone n°3 et le –OH sur le carbone n°1.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p02_q6",
             "type": "mcq",
@@ -411,7 +411,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
               "Le pentan-1-ol, alcool primaire"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la solution de l'exercice d'application 1 : le 3-méthylbutan-1-ol, alcool primaire car le –OH est porté par un carbone en bout de chaîne."
+            "explanation": "La chaîne principale a 4 carbones (butan-), un méthyle en position 3 et le –OH en position 1 : c'est le 3-méthylbutan-1-ol. C'est un alcool primaire car le –OH est porté par un carbone en bout de chaîne."
           }
         }
       ],
@@ -492,7 +492,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
             "Le pentan-1-ol, alcool primaire"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la solution de l'exercice d'application 1 : le 3-méthylbutan-1-ol, alcool primaire car le –OH est porté par un carbone en bout de chaîne."
+          "explanation": "La chaîne principale a 4 carbones (butan-), un méthyle en position 3 et le –OH en position 1 : c'est le 3-méthylbutan-1-ol. C'est un alcool primaire car le –OH est porté par un carbone en bout de chaîne."
         }
       ]
     },
@@ -505,9 +505,9 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
       "keyRule": "Règle de Markovnikov : lors de l'addition d'un composé H–X sur une double liaison C=C, l'hydrogène se fixe sur le carbone de la double liaison le plus hydrogéné.",
       "formulas": [
         {
-          "name": "Fermentation du glucose (équation du résumé)",
+          "name": "Fermentation du glucose",
           "formula": "\\mathrm{C_6H_{12}O_6 \\longrightarrow C_2H_5OH + CO_2}",
-          "note": "Équation reproduite telle qu'écrite dans le résumé officiel ; elle se fait en présence d'enzymes."
+          "note": "Équation simplifiée (non équilibrée), telle qu'on l'écrit souvent ; la réaction se fait en présence d'enzymes. Équilibrée : C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂."
         },
         {
           "name": "Hydratation de l'éthylène",
@@ -516,14 +516,14 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Produit majoritaire de l'hydratation du propène (exercice d'application 2)",
+        "title": "Produit majoritaire de l'hydratation du propène",
         "statement": "Nomme le produit majoritaire obtenu par hydratation du propène.",
         "methodSteps": [
           "Le propène est CH₂=CH–CH₃ : sa double liaison relie un carbone très hydrogéné (CH₂) et un carbone moins hydrogéné (CH).",
           "D'après la règle de Markovnikov, l'hydrogène de l'eau se fixe sur le carbone le plus hydrogéné, donc sur CH₂.",
           "Le groupe –OH se fixe alors sur le carbone central, le carbone n°2."
         ],
-        "conclusion": "Le produit majoritaire est le propan-2-ol, comme l'indique la solution du résumé."
+        "conclusion": "Le produit majoritaire est le propan-2-ol : d'après la règle de Markovnikov, l'hydrogène se fixe sur le carbone le plus hydrogéné (le CH₂) et le groupe –OH sur le carbone central."
       },
       "structuredSteps": [
         {
@@ -544,7 +544,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
               "De l'acide éthanoïque"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé indique que la fermentation du glucose donne l'éthanol (et du dioxyde de carbone)."
+            "explanation": "La fermentation du glucose, en présence d'enzymes, donne l'éthanol et du dioxyde de carbone."
           }
         },
         {
@@ -565,7 +565,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
               "Le sorbitol"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le glucose, le saccharose et le fructose sont fermentescibles ; le lactose, l'amidon et le sorbitol sont cités comme non fermentescibles dans le résumé."
+            "explanation": "Le glucose, le saccharose et le fructose sont fermentescibles ; le lactose, l'amidon et le sorbitol ne fermentent pas sous l'action des levures."
           }
         },
         {
@@ -649,7 +649,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
               "L'oxyde de diéthyle"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé nomme le glycol : c'est l'éthane-1,2-diol, obtenu par hydratation de l'oxyde d'éthylène."
+            "explanation": "Le glycol est l'éthane-1,2-diol (deux groupes –OH), obtenu par hydratation de l'oxyde d'éthylène."
           }
         }
       ],
@@ -665,7 +665,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
             "De l'acide éthanoïque"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé indique que la fermentation du glucose donne l'éthanol (et du dioxyde de carbone)."
+          "explanation": "La fermentation du glucose, en présence d'enzymes, donne l'éthanol et du dioxyde de carbone."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p03_q2",
@@ -678,7 +678,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
             "Le sorbitol"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le glucose, le saccharose et le fructose sont fermentescibles ; le lactose, l'amidon et le sorbitol sont cités comme non fermentescibles dans le résumé."
+          "explanation": "Le glucose, le saccharose et le fructose sont fermentescibles ; le lactose, l'amidon et le sorbitol ne fermentent pas sous l'action des levures."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p03_q3",
@@ -730,7 +730,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
             "L'oxyde de diéthyle"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé nomme le glycol : c'est l'éthane-1,2-diol, obtenu par hydratation de l'oxyde d'éthylène."
+          "explanation": "Le glycol est l'éthane-1,2-diol (deux groupes –OH), obtenu par hydratation de l'oxyde d'éthylène."
         }
       ]
     },
@@ -759,14 +759,14 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Déshydratation intramoléculaire de l'éthanol (exercice 2)",
+        "title": "Déshydratation intramoléculaire de l'éthanol",
         "statement": "Nomme le produit de la déshydratation intramoléculaire de l'éthanol en présence d'alumine.",
         "methodSteps": [
           "« Intramoléculaire » signifie qu'une molécule d'eau est éliminée au sein d'une même molécule d'alcool.",
           "La réaction se fait en milieu acide, en présence d'alumine (Al₂O₃).",
           "L'élimination de l'eau crée une double liaison carbone-carbone."
         ],
-        "conclusion": "Le produit est l'éthylène (éthène), comme l'indique la solution de l'exercice 2 du résumé."
+        "conclusion": "Le produit est l'éthylène (éthène) : une molécule d'eau est éliminée à l'intérieur d'une même molécule d'éthanol, CH₃–CH₂–OH → CH₂=CH₂ + H₂O."
       },
       "structuredSteps": [
         {
@@ -787,7 +787,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
               "Un acide carboxylique"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "D'après le résumé, l'alcool réagit avec le sodium pour donner l'ion alcoolate ; l'équation montre aussi le dégagement de dihydrogène."
+            "explanation": "L'alcool réagit avec le sodium pour donner l'ion alcoolate RO⁻ et l'ion Na⁺, avec un dégagement de dihydrogène : 2 R–OH + 2 Na → 2 (RO⁻ + Na⁺) + H₂."
           }
         },
         {
@@ -829,7 +829,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
               "L'éthanolate de sodium"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Entre deux molécules d'éthanol, l'élimination d'eau donne l'oxyde de diéthyle, un éther-oxyde (solution de l'exercice 2 du résumé)."
+            "explanation": "Entre deux molécules d'éthanol, l'élimination d'une molécule d'eau donne l'oxyde de diéthyle CH₃–CH₂–O–CH₂–CH₃, un éther-oxyde."
           }
         },
         {
@@ -871,16 +871,16 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
               "Du carbone et de la vapeur d'eau uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "D'après l'équation-bilan générale du résumé, les produits de la combustion complète sont CO₂ et H₂O."
+            "explanation": "D'après l'équation-bilan générale de la combustion complète, les produits sont CO₂ et H₂O."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "L'action du sodium sur l'éthanol (exercice 2)",
-          "stepTheme": "L'action du sodium sur l'éthanol (exercice 2)",
-          "stepBadge": "L'action du sodium sur l'éthanol (exercice 2)",
-          "paragraphText": "L'exercice 2 du résumé demande les produits de l'action du sodium solide sur l'éthanol.\nLa solution donne : éthanolate de sodium et dihydrogène.",
+          "stepTitle": "L'action du sodium sur l'éthanol",
+          "stepTheme": "L'action du sodium sur l'éthanol",
+          "stepBadge": "L'action du sodium sur l'éthanol",
+          "paragraphText": "Exemple : on fait agir du sodium solide sur l'éthanol.\nOn obtient de l'éthanolate de sodium et un dégagement de dihydrogène.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p04_q6",
             "type": "mcq",
@@ -908,7 +908,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
             "Un acide carboxylique"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "D'après le résumé, l'alcool réagit avec le sodium pour donner l'ion alcoolate ; l'équation montre aussi le dégagement de dihydrogène."
+          "explanation": "L'alcool réagit avec le sodium pour donner l'ion alcoolate RO⁻ et l'ion Na⁺, avec un dégagement de dihydrogène : 2 R–OH + 2 Na → 2 (RO⁻ + Na⁺) + H₂."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p04_q2",
@@ -934,7 +934,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
             "L'éthanolate de sodium"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Entre deux molécules d'éthanol, l'élimination d'eau donne l'oxyde de diéthyle, un éther-oxyde (solution de l'exercice 2 du résumé)."
+          "explanation": "Entre deux molécules d'éthanol, l'élimination d'une molécule d'eau donne l'oxyde de diéthyle CH₃–CH₂–O–CH₂–CH₃, un éther-oxyde."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p04_q4",
@@ -960,7 +960,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
             "Du carbone et de la vapeur d'eau uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "D'après l'équation-bilan générale du résumé, les produits de la combustion complète sont CO₂ et H₂O."
+          "explanation": "D'après l'équation-bilan générale de la combustion complète, les produits sont CO₂ et H₂O."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p04_q6",
@@ -997,14 +997,14 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Oxydation ménagée du propan-1-ol, oxydant en défaut (exercice 2)",
+        "title": "Oxydation ménagée du propan-1-ol, oxydant en défaut",
         "statement": "Donne le nom et la formule du produit de l'oxydation ménagée du propan-1-ol par le permanganate de potassium acidifié en défaut.",
         "methodSteps": [
           "Le propan-1-ol est un alcool primaire.",
           "L'oxydant est en défaut : l'oxydation s'arrête au premier produit, un aldéhyde.",
           "La chaîne garde ses 3 carbones : l'aldéhyde obtenu est le propanal, CH₃–CH₂–CHO."
         ],
-        "conclusion": "Le produit est le propanal, comme l'indique la solution de l'exercice 2 du résumé."
+        "conclusion": "Le propan-1-ol est un alcool primaire : avec l'oxydant en défaut, il s'arrête à l'aldéhyde. Le produit est le propanal, CH₃–CH₂–CHO."
       },
       "structuredSteps": [
         {
@@ -1034,7 +1034,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "stepTitle": "Alcool primaire, oxydant en excès",
           "stepTheme": "Alcool primaire, oxydant en excès",
           "stepBadge": "Alcool primaire, oxydant en excès",
-          "paragraphText": "Si l'oxydant est en excès, l'oxydation de l'alcool primaire se poursuit jusqu'à l'acide carboxylique.\nC'est le cas de la situation d'évaluation du résumé : le composé B obtenu fait virer le bleu de bromothymol au jaune, signe d'un acide.",
+          "paragraphText": "Si l'oxydant est en excès, l'oxydation de l'alcool primaire se poursuit jusqu'à l'acide carboxylique.\nOn le reconnaît au test du bleu de bromothymol : le produit obtenu le fait virer au jaune, signe d'un acide.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p05_q2",
             "type": "mcq",
@@ -1055,7 +1055,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "stepTitle": "Alcool secondaire : une cétone",
           "stepTheme": "Alcool secondaire : une cétone",
           "stepBadge": "Alcool secondaire : une cétone",
-          "paragraphText": "Les alcools secondaires sont oxydables en cétone.\nExemple du résumé : le propan-2-ol donne la propanone par oxydation au dichromate de potassium.",
+          "paragraphText": "Les alcools secondaires sont oxydables en cétone.\nExemple : le propan-2-ol donne la propanone par oxydation au dichromate de potassium.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p05_q3",
             "type": "mcq",
@@ -1088,7 +1088,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
               "Aucun produit : il n'est pas oxydable"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé est net : les alcools tertiaires ne sont pas oxydables."
+            "explanation": "Les alcools tertiaires ne sont pas oxydables : leur carbone fonctionnel ne porte aucun atome d'hydrogène."
           }
         },
         {
@@ -1109,20 +1109,20 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
               "Les levures"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé utilise le dichromate de potassium (et le permanganate) en milieu acide comme oxydants ; le sodium est un réducteur, l'alumine un catalyseur de déshydratation et les levures servent à la fermentation."
+            "explanation": "Le dichromate de potassium (et le permanganate) en milieu acide sont les oxydants de l'oxydation ménagée ; le sodium est un réducteur, l'alumine un catalyseur de déshydratation et les levures servent à la fermentation."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Reconnaître l'acide formé (situation d'évaluation)",
-          "stepTheme": "Reconnaître l'acide formé (situation d'évaluation)",
-          "stepBadge": "Reconnaître l'acide formé (situation d'évaluation)",
-          "paragraphText": "Dans la situation d'évaluation du résumé, l'oxydation en excès de l'alcool A donne un composé B qui fait virer le bleu de bromothymol au jaune.\nLa solution conclut que B est un acide carboxylique, et donc que A est un alcool primaire.",
+          "stepTitle": "Reconnaître l'acide formé",
+          "stepTheme": "Reconnaître l'acide formé",
+          "stepBadge": "Reconnaître l'acide formé",
+          "paragraphText": "Exemple : l'oxydation par un oxydant en excès d'un alcool A donne un composé B qui fait virer le bleu de bromothymol au jaune.\nOn en conclut que B est un acide carboxylique, et donc que A est un alcool primaire.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p05_q6",
             "type": "mcq",
-            "prompt": "Dans la situation d'évaluation, le composé B fait virer le bleu de bromothymol au jaune. B est donc :",
+            "prompt": "L'oxydation par un oxydant en excès d'un alcool A donne un composé B qui fait virer le bleu de bromothymol au jaune. B est donc :",
             "options": [
               "Un aldéhyde",
               "Un acide carboxylique",
@@ -1185,7 +1185,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
             "Aucun produit : il n'est pas oxydable"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé est net : les alcools tertiaires ne sont pas oxydables."
+          "explanation": "Les alcools tertiaires ne sont pas oxydables : leur carbone fonctionnel ne porte aucun atome d'hydrogène."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p05_q5",
@@ -1198,12 +1198,12 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
             "Les levures"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé utilise le dichromate de potassium (et le permanganate) en milieu acide comme oxydants ; le sodium est un réducteur, l'alumine un catalyseur de déshydratation et les levures servent à la fermentation."
+          "explanation": "Le dichromate de potassium (et le permanganate) en milieu acide sont les oxydants de l'oxydation ménagée ; le sodium est un réducteur, l'alumine un catalyseur de déshydratation et les levures servent à la fermentation."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p05_q6",
           "type": "mcq",
-          "prompt": "Dans la situation d'évaluation, le composé B fait virer le bleu de bromothymol au jaune. B est donc :",
+          "prompt": "L'oxydation par un oxydant en excès d'un alcool A donne un composé B qui fait virer le bleu de bromothymol au jaune. B est donc :",
           "options": [
             "Un aldéhyde",
             "Un acide carboxylique",
@@ -1230,7 +1230,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'alcool A de masse molaire 74 g/mol (situation d'évaluation)",
+        "title": "L'alcool A de masse molaire 74 g/mol",
         "statement": "Un alcool A a une masse molaire de 74 g/mol. Son oxydation ménagée par le permanganate en excès donne un composé B, acide carboxylique à chaîne ramifiée. Détermine le nom de A.",
         "methodSteps": [
           "On résout $14n + 18 = 74$, ce qui donne $n = 4$ : la formule brute de A est $\\mathrm{C_4H_{10}O}$.",
@@ -1238,7 +1238,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "L'acide B est ramifié, donc A est ramifié aussi : parmi les alcools primaires en C₄, c'est le 2-méthylpropan-1-ol.",
           "B est alors l'acide 2-méthylpropanoïque."
         ],
-        "conclusion": "A est le 2-méthylpropan-1-ol, conformément à la solution de la situation d'évaluation du résumé."
+        "conclusion": "M = 74 g/mol donne C₄H₁₀O ; comme B est un acide, A est primaire, et comme la chaîne de B est ramifiée, A est le 2-méthylpropan-1-ol, (CH₃)₂CH–CH₂–OH."
       },
       "structuredSteps": [
         {
@@ -1268,7 +1268,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "stepTitle": "Utiliser le pourcentage d'oxygène",
           "stepTheme": "Utiliser le pourcentage d'oxygène",
           "stepBadge": "Utiliser le pourcentage d'oxygène",
-          "paragraphText": "Dans l'exercice 3 du résumé, un alcool saturé X contient 21,62 % d'oxygène en masse.\nComme l'alcool ne contient qu'un seul atome d'oxygène, ce pourcentage permet de calculer sa masse molaire.",
+          "paragraphText": "Exemple : un alcool saturé X contient 21,62 % d'oxygène en masse.\nComme l'alcool ne contient qu'un seul atome d'oxygène, ce pourcentage permet de calculer sa masse molaire.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p06_q2",
             "type": "mcq",
@@ -1280,7 +1280,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
               "$88\\ \\mathrm{g/mol}$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La solution de l'exercice 3 donne $M = 74\\ \\mathrm{g/mol}$, ce qui conduit ensuite à la formule brute $\\mathrm{C_4H_{10}O}$."
+            "explanation": "Un seul atome d'oxygène (16 g/mol) représente 21,62 % de la masse : $M = \\frac{16 \\times 100}{21{,}62} \\approx 74\\ \\mathrm{g/mol}$, ce qui conduit ensuite à la formule brute $\\mathrm{C_4H_{10}O}$."
           }
         },
         {
@@ -1289,7 +1289,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "stepTitle": "Les isomères alcools de C₄H₁₀O",
           "stepTheme": "Les isomères alcools de C₄H₁₀O",
           "stepBadge": "Les isomères alcools de C₄H₁₀O",
-          "paragraphText": "D'après la situation d'évaluation, les alcools isomères de formule $\\mathrm{C_4H_{10}O}$ sont : le butan-1-ol, le butan-2-ol, le 2-méthylpropan-1-ol et le 2-méthylpropan-2-ol.",
+          "paragraphText": "Les alcools isomères de formule $\\mathrm{C_4H_{10}O}$ sont : le butan-1-ol, le butan-2-ol, le 2-méthylpropan-1-ol et le 2-méthylpropan-2-ol.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p06_q3",
             "type": "mcq",
@@ -1322,7 +1322,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
               "Un polyol"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Seul un alcool primaire peut être oxydé jusqu'à l'acide carboxylique ; c'est le raisonnement de la situation d'évaluation."
+            "explanation": "Seul un alcool primaire peut être oxydé jusqu'à l'acide carboxylique : un alcool secondaire donne une cétone, et un alcool tertiaire n'est pas oxydable."
           }
         },
         {
@@ -1352,7 +1352,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "stepTitle": "L'équation-bilan avec le permanganate",
           "stepTheme": "L'équation-bilan avec le permanganate",
           "stepBadge": "L'équation-bilan avec le permanganate",
-          "paragraphText": "La solution de la situation d'évaluation écrit l'équation-bilan de l'oxydation de A par l'ion permanganate : $\\mathrm{5\\,CH_3-CH(CH_3)-CH_2-OH + 4\\,MnO_4^- + 12\\,H_3O^+ \\longrightarrow 5\\,CH_3-CH(CH_3)-COOH + 4\\,Mn^{2+} + 23\\,H_2O}$.\nL'ion permanganate y est réduit en ion manganèse Mn²⁺.",
+          "paragraphText": "Exemple : l'oxydation du 2-méthylpropan-1-ol par l'ion permanganate en milieu acide a pour équation-bilan $\\mathrm{5\\,CH_3-CH(CH_3)-CH_2-OH + 4\\,MnO_4^- + 12\\,H_3O^+ \\longrightarrow 5\\,CH_3-CH(CH_3)-COOH + 4\\,Mn^{2+} + 23\\,H_2O}$.\nL'ion permanganate y est réduit en ion manganèse Mn²⁺.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p06_q6",
             "type": "mcq",
@@ -1364,7 +1364,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
               "Mn métallique"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le couple donné dans la situation d'évaluation est MnO₄⁻/Mn²⁺ : en milieu acide, le permanganate est réduit en ion manganèse Mn²⁺."
+            "explanation": "Le couple mis en jeu est MnO₄⁻/Mn²⁺ : en milieu acide, le permanganate est réduit en ion manganèse Mn²⁺."
           }
         }
       ],
@@ -1393,7 +1393,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
             "$88\\ \\mathrm{g/mol}$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La solution de l'exercice 3 donne $M = 74\\ \\mathrm{g/mol}$, ce qui conduit ensuite à la formule brute $\\mathrm{C_4H_{10}O}$."
+          "explanation": "Un seul atome d'oxygène (16 g/mol) représente 21,62 % de la masse : $M = \\frac{16 \\times 100}{21{,}62} \\approx 74\\ \\mathrm{g/mol}$, ce qui conduit ensuite à la formule brute $\\mathrm{C_4H_{10}O}$."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p06_q3",
@@ -1419,7 +1419,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
             "Un polyol"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Seul un alcool primaire peut être oxydé jusqu'à l'acide carboxylique ; c'est le raisonnement de la situation d'évaluation."
+          "explanation": "Seul un alcool primaire peut être oxydé jusqu'à l'acide carboxylique : un alcool secondaire donne une cétone, et un alcool tertiaire n'est pas oxydable."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p06_q5",
@@ -1445,7 +1445,7 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
             "Mn métallique"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le couple donné dans la situation d'évaluation est MnO₄⁻/Mn²⁺ : en milieu acide, le permanganate est réduit en ion manganèse Mn²⁺."
+          "explanation": "Le couple mis en jeu est MnO₄⁻/Mn²⁺ : en milieu acide, le permanganate est réduit en ion manganèse Mn²⁺."
         }
       ]
     }

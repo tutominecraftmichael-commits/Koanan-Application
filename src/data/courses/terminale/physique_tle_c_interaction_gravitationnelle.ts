@@ -33,14 +33,14 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
         }
       ],
       "workedExample": {
-        "title": "Uranus et son satellite Ariel (activité d'application)",
+        "title": "Uranus et son satellite Ariel",
         "statement": "Calcule la valeur de la force d'interaction entre Uranus (mU = 8,84 × 10²⁵ kg) et Ariel (mA = 1,26 × 10²¹ kg), distants de r = 192 000 km.",
         "methodSteps": [
           "On applique F = G·mU·mA/r², en convertissant r en mètres.",
-          "Le corrigé obtient F = 2,015 × 10²⁰ N.",
+          "Avec r = 1,92 × 10⁸ m, on obtient F = 2,015 × 10²⁰ N.",
           "Sur le schéma, les deux forces sont portées par la droite des centres, de même intensité, de sens opposés et dirigées l'une vers l'autre."
         ],
-        "conclusion": "Ce sont le résultat et la représentation du corrigé de l'activité d'application du résumé."
+        "conclusion": "Les deux forces ont la même intensité F ≈ 2,0 × 10²⁰ N. Elles sont portées par la droite des centres, de sens opposés, et dirigées l'une vers l'autre."
       },
       "structuredSteps": [
         {
@@ -61,7 +61,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "Indépendante de la distance"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'énoncé du §1.1 du résumé."
+            "explanation": "C'est la loi d'attraction universelle de Newton : F est proportionnelle au produit des masses et inversement proportionnelle au carré de la distance."
           }
         },
         {
@@ -70,7 +70,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           "stepTitle": "La constante gravitationnelle G",
           "stepTheme": "La constante gravitationnelle G",
           "stepBadge": "La constante gravitationnelle G",
-          "paragraphText": "La constante de proportionnalité est la constante gravitationnelle G.\nLe résumé donne G = 6,67 × 10⁻¹¹ N·m²·kg⁻², ou encore en m³·kg⁻¹·s⁻².",
+          "paragraphText": "La constante de proportionnalité est la constante gravitationnelle G.\nElle vaut G = 6,67 × 10⁻¹¹ N·m²·kg⁻², ou encore en m³·kg⁻¹·s⁻².",
           "exercise": {
             "id": "terminale_c_physique_l03_interaction_gravitationnelle_p01_q2",
             "type": "mcq",
@@ -82,7 +82,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "G = 1,6 × 10⁻¹⁹ C"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la valeur universelle donnée au §1.2 du résumé."
+            "explanation": "G = 6,67 × 10⁻¹¹ N·m²·kg⁻² est une constante universelle, la même pour tous les corps. 9,8 N/kg est le champ de pesanteur, 1,6 × 10⁻¹⁹ C la charge élémentaire."
           }
         },
         {
@@ -124,7 +124,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "Deux points matériels aux pôles"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est l'adaptation indiquée au §1.2 du résumé pour les corps à répartition sphérique."
+            "explanation": "Un corps à répartition sphérique de masse se comporte comme un point matériel placé en son centre et portant toute sa masse."
           }
         },
         {
@@ -133,7 +133,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           "stepTitle": "Des forces toujours attractives",
           "stepTheme": "Des forces toujours attractives",
           "stepBadge": "Des forces toujours attractives",
-          "paragraphText": "Le résumé insiste en remarque : les forces gravitationnelles sont toujours attractives.\nContrairement aux forces électriques, il n'existe pas de « répulsion gravitationnelle » entre deux masses.",
+          "paragraphText": "Retiens bien : les forces gravitationnelles sont toujours attractives.\nContrairement aux forces électriques, il n'existe pas de « répulsion gravitationnelle » entre deux masses.",
           "exercise": {
             "id": "terminale_c_physique_l03_interaction_gravitationnelle_p01_q5",
             "type": "mcq",
@@ -145,7 +145,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "Nulles si les corps sont sphériques"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le NB du §1.2 : la gravitation attire toujours les masses l'une vers l'autre."
+            "explanation": "Les masses sont toujours positives : la gravitation attire toujours les masses l'une vers l'autre."
           }
         },
         {
@@ -154,7 +154,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           "stepTitle": "La force Uranus–Ariel",
           "stepTheme": "La force Uranus–Ariel",
           "stepBadge": "La force Uranus–Ariel",
-          "paragraphText": "Dans l'activité d'application, Uranus et Ariel sont distants de 192 000 km.\nLe corrigé calcule l'intensité commune de leurs forces d'interaction : F = 2,015 × 10²⁰ N.",
+          "paragraphText": "Exemple : Uranus (mU = 8,84 × 10²⁵ kg) et son satellite Ariel (mA = 1,26 × 10²¹ kg) sont distants de r = 192 000 km = 1,92 × 10⁸ m.\nLa loi de Newton donne l'intensité commune de leurs forces d'interaction : F = G·mU·mA/r² ≈ 2,015 × 10²⁰ N.",
           "exercise": {
             "id": "terminale_c_physique_l03_interaction_gravitationnelle_p01_q6",
             "type": "mcq",
@@ -166,7 +166,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "1,26 × 10²¹ N"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la valeur numérique du corrigé, obtenue par F = G·mU·mA/r²."
+            "explanation": "F = G·mU·mA/r² = 6,67 × 10⁻¹¹ × 8,84 × 10²⁵ × 1,26 × 10²¹ / (1,92 × 10⁸)² ≈ 2,015 × 10²⁰ N (r converti en mètres)."
           }
         }
       ],
@@ -182,7 +182,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "Indépendante de la distance"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'énoncé du §1.1 du résumé."
+          "explanation": "C'est la loi d'attraction universelle de Newton : F est proportionnelle au produit des masses et inversement proportionnelle au carré de la distance."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p01_q2",
@@ -195,7 +195,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "G = 1,6 × 10⁻¹⁹ C"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la valeur universelle donnée au §1.2 du résumé."
+          "explanation": "G = 6,67 × 10⁻¹¹ N·m²·kg⁻² est une constante universelle, la même pour tous les corps. 9,8 N/kg est le champ de pesanteur, 1,6 × 10⁻¹⁹ C la charge élémentaire."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p01_q3",
@@ -221,7 +221,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "Deux points matériels aux pôles"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est l'adaptation indiquée au §1.2 du résumé pour les corps à répartition sphérique."
+          "explanation": "Un corps à répartition sphérique de masse se comporte comme un point matériel placé en son centre et portant toute sa masse."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p01_q5",
@@ -234,7 +234,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "Nulles si les corps sont sphériques"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le NB du §1.2 : la gravitation attire toujours les masses l'une vers l'autre."
+          "explanation": "Les masses sont toujours positives : la gravitation attire toujours les masses l'une vers l'autre."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p01_q6",
@@ -247,7 +247,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "1,26 × 10²¹ N"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la valeur numérique du corrigé, obtenue par F = G·mU·mA/r²."
+          "explanation": "F = G·mU·mA/r² = 6,67 × 10⁻¹¹ × 8,84 × 10²⁵ × 1,26 × 10²¹ / (1,92 × 10⁸)² ≈ 2,015 × 10²⁰ N (r converti en mètres)."
         }
       ]
     },
@@ -271,14 +271,14 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
         }
       ],
       "workedExample": {
-        "title": "Le champ terrestre au sol et sur la Lune (activité d'application)",
-        "statement": "Avec MT = 6 × 10²⁴ kg et RT = 6,3 × 10³ km, calcule le champ de gravitation terrestre au niveau du sol, puis à la distance de la Lune (h = 3,85 × 10⁵ km).",
+        "title": "Le champ terrestre au sol et à la distance de la Lune",
+        "statement": "Avec MT = 6 × 10²⁴ kg et RT = 6,4 × 10³ km, calcule le champ de gravitation terrestre au niveau du sol, puis à la distance de la Lune (h = 3,85 × 10⁵ km).",
         "methodSteps": [
           "Au sol : g₀ = G·MT/RT² = 9,77 m/s².",
           "À l'altitude h : gh = G·MT/(RT + h)², soit g₀·RT²/(RT + h)².",
-          "Le corrigé obtient gh = 2,6 × 10⁻³ m/s²."
+          "Avec RT + h = 3,914 × 10⁸ m, on obtient gh = 2,6 × 10⁻³ m/s²."
         ],
-        "conclusion": "Le champ terrestre est devenu environ 3 800 fois plus faible à la distance de la Lune : c'est le résultat du corrigé."
+        "conclusion": "À la distance de la Lune, le champ terrestre ne vaut plus que 2,6 × 10⁻³ m/s² : il est environ 3 800 fois plus faible qu'au sol (9,77 m/s²)."
       },
       "structuredSteps": [
         {
@@ -299,7 +299,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "Dans le sens du mouvement du corps"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le champ est attractif : son vecteur pointe vers le centre de symétrie du corps (§2.2.1)."
+            "explanation": "Le champ est attractif : son vecteur pointe vers le centre de symétrie du corps qui le crée."
           }
         },
         {
@@ -320,7 +320,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "$\\mathcal{G} = G \\times m \\times (R+z)^2$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'expression du §2.2.2 : la distance au centre est R + z, élevée au carré."
+            "explanation": "La distance au centre du corps est r = R + z, et le champ varie comme l'inverse du carré de cette distance : G = G·m/(R+z)²."
           }
         },
         {
@@ -341,20 +341,20 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "0"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "On pose z = 0 dans l'expression générale : G₀ = G·m/R² (§2.2.2)."
+            "explanation": "On pose z = 0 dans l'expression générale G·m/(R+z)² : G₀ = G·m/R²."
           }
         },
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "Le champ terrestre à 100 km d'altitude (exercice 1)",
-          "stepTheme": "Le champ terrestre à 100 km d'altitude (exercice 1)",
-          "stepBadge": "Le champ terrestre à 100 km d'altitude (exercice 1)",
-          "paragraphText": "Avec mT = 5,98 × 10²⁴ kg et RT = 6370 km, la solution de l'exercice 1 trouve le champ à la surface g₀ = 9,83 N/kg.\nÀ l'altitude Z = 100 km, il ne vaut plus que gz = 9,53 N/kg.",
+          "stepTitle": "Le champ terrestre à 100 km d'altitude",
+          "stepTheme": "Le champ terrestre à 100 km d'altitude",
+          "stepBadge": "Le champ terrestre à 100 km d'altitude",
+          "paragraphText": "Exemple : avec mT = 5,98 × 10²⁴ kg et RT = 6370 km, le champ à la surface vaut g₀ = G·mT/RT² ≈ 9,83 N/kg.\nÀ l'altitude Z = 100 km, il ne vaut plus que gz = G·mT/(RT + Z)² ≈ 9,53 N/kg.",
           "exercise": {
             "id": "terminale_c_physique_l03_interaction_gravitationnelle_p02_q4",
             "type": "mcq",
-            "prompt": "Le champ gravitationnel terrestre à 100 km d'altitude vaut environ (exercice 1) :",
+            "prompt": "La Terre a pour masse mT = 5,98 × 10²⁴ kg et pour rayon RT = 6370 km (G = 6,67 × 10⁻¹¹ SI). Le champ gravitationnel terrestre à 100 km d'altitude vaut environ :",
             "options": [
               "9,83 N/kg",
               "0,224 N/kg",
@@ -383,20 +383,20 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "Le champ de pesanteur n'existe pas"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Ce sont les deux écarts chiffrés du §2.3 du résumé."
+            "explanation": "L'écart relatif entre les normes est inférieur à 0,3 % et l'écart entre les directions n'excède pas 0,1° : on peut donc confondre les deux champs."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "piege",
-          "stepTitle": "Le champ au sol de l'activité : 9,77 m/s²",
-          "stepTheme": "Le champ au sol de l'activité : 9,77 m/s²",
-          "stepBadge": "Le champ au sol de l'activité : 9,77 m/s²",
-          "paragraphText": "Piège : la valeur du champ dépend des données utilisées ; avec MT = 6 × 10²⁴ kg et RT = 6,3 × 10³ km, l'activité trouve g₀ = 9,77 m/s².\nCe n'est pas une contradiction avec 9,83 N/kg : ce sont les arrondis des données qui changent.",
+          "stepTitle": "Le champ au sol avec d'autres données : 9,77 m/s²",
+          "stepTheme": "Le champ au sol avec d'autres données : 9,77 m/s²",
+          "stepBadge": "Le champ au sol avec d'autres données : 9,77 m/s²",
+          "paragraphText": "Piège : la valeur du champ dépend des données utilisées ; avec MT = 6 × 10²⁴ kg et RT = 6,4 × 10³ km, on trouve g₀ = 9,77 m/s².\nCe n'est pas une contradiction avec 9,83 N/kg : ce sont les arrondis des données qui changent.",
           "exercise": {
             "id": "terminale_c_physique_l03_interaction_gravitationnelle_p02_q6",
             "type": "mcq",
-            "prompt": "Avec les données de l'activité (MT = 6 × 10²⁴ kg, RT = 6,3 × 10³ km), le champ terrestre au sol vaut :",
+            "prompt": "On prend MT = 6 × 10²⁴ kg et RT = 6,4 × 10³ km (G = 6,67 × 10⁻¹¹ SI). Le champ terrestre au sol vaut :",
             "options": [
               "9,83 m/s²",
               "9,77 m/s²",
@@ -404,7 +404,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "2,6 × 10⁻³ m/s²"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "g₀ = G·MT/RT² = 9,77 m/s² dans le corrigé de la seconde activité d'application."
+            "explanation": "g₀ = G·MT/RT² = 6,67 × 10⁻¹¹ × 6 × 10²⁴ / (6,4 × 10⁶)² ≈ 9,77 m/s²."
           }
         }
       ],
@@ -420,7 +420,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "Dans le sens du mouvement du corps"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le champ est attractif : son vecteur pointe vers le centre de symétrie du corps (§2.2.1)."
+          "explanation": "Le champ est attractif : son vecteur pointe vers le centre de symétrie du corps qui le crée."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p02_q2",
@@ -433,7 +433,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "$\\mathcal{G} = G \\times m \\times (R+z)^2$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'expression du §2.2.2 : la distance au centre est R + z, élevée au carré."
+          "explanation": "La distance au centre du corps est r = R + z, et le champ varie comme l'inverse du carré de cette distance : G = G·m/(R+z)²."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p02_q3",
@@ -446,12 +446,12 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "0"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "On pose z = 0 dans l'expression générale : G₀ = G·m/R² (§2.2.2)."
+          "explanation": "On pose z = 0 dans l'expression générale G·m/(R+z)² : G₀ = G·m/R²."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p02_q4",
           "type": "mcq",
-          "prompt": "Le champ gravitationnel terrestre à 100 km d'altitude vaut environ (exercice 1) :",
+          "prompt": "La Terre a pour masse mT = 5,98 × 10²⁴ kg et pour rayon RT = 6370 km (G = 6,67 × 10⁻¹¹ SI). Le champ gravitationnel terrestre à 100 km d'altitude vaut environ :",
           "options": [
             "9,83 N/kg",
             "0,224 N/kg",
@@ -472,12 +472,12 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "Le champ de pesanteur n'existe pas"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Ce sont les deux écarts chiffrés du §2.3 du résumé."
+          "explanation": "L'écart relatif entre les normes est inférieur à 0,3 % et l'écart entre les directions n'excède pas 0,1° : on peut donc confondre les deux champs."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p02_q6",
           "type": "mcq",
-          "prompt": "Avec les données de l'activité (MT = 6 × 10²⁴ kg, RT = 6,3 × 10³ km), le champ terrestre au sol vaut :",
+          "prompt": "On prend MT = 6 × 10²⁴ kg et RT = 6,4 × 10³ km (G = 6,67 × 10⁻¹¹ SI). Le champ terrestre au sol vaut :",
           "options": [
             "9,83 m/s²",
             "9,77 m/s²",
@@ -485,7 +485,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "2,6 × 10⁻³ m/s²"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "g₀ = G·MT/RT² = 9,77 m/s² dans le corrigé de la seconde activité d'application."
+          "explanation": "g₀ = G·MT/RT² = 6,67 × 10⁻¹¹ × 6 × 10²⁴ / (6,4 × 10⁶)² ≈ 9,77 m/s²."
         }
       ]
     },
@@ -494,7 +494,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
       "order": 3,
       "title": "Le mouvement circulaire uniforme des satellites",
       "summary": "Soumis à la seule gravitation dans le référentiel géocentrique, le satellite a une accélération égale au champ : son mouvement circulaire est uniforme.",
-      "conceptExplanation": "Pour étudier le mouvement d'un satellite de la Terre, on utilise le référentiel géocentrique, supposé galiléen.\nEn « vol balistique » (moteur coupé), le satellite n'est soumis qu'à la force gravitationnelle terrestre F = m·G ; il décrit une courbe plane dont le plan contient le centre O de la Terre, souvent une ellipse ou un cercle de centre O.\nLe théorème du centre d'inertie donne aG = G : l'accélération du satellite est égale au vecteur champ gravitationnel au point où il se trouve.\nDans la base de Frenet, la composante tangentielle de cette accélération est dv/dt = 0 : la valeur de la vitesse est constante, le mouvement circulaire est donc uniforme.\nRemarque du résumé : le mouvement de tout corps soumis à la seule action du champ gravitationnel est indépendant de la masse de ce corps.",
+      "conceptExplanation": "Pour étudier le mouvement d'un satellite de la Terre, on utilise le référentiel géocentrique, supposé galiléen.\nEn « vol balistique » (moteur coupé), le satellite n'est soumis qu'à la force gravitationnelle terrestre F = m·G ; il décrit une courbe plane dont le plan contient le centre O de la Terre, souvent une ellipse ou un cercle de centre O.\nLe théorème du centre d'inertie donne aG = G : l'accélération du satellite est égale au vecteur champ gravitationnel au point où il se trouve.\nDans la base de Frenet, la composante tangentielle de cette accélération est dv/dt = 0 : la valeur de la vitesse est constante, le mouvement circulaire est donc uniforme.\nRemarque : le mouvement de tout corps soumis à la seule action du champ gravitationnel est indépendant de la masse de ce corps.",
       "keyRule": "Pour un satellite : aG = champ gravitationnel ; sur un cercle, dv/dt = 0 donc v constante (MCU).",
       "formulas": [
         {
@@ -511,7 +511,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           "Théorème du centre d'inertie : m·aG = m·G, donc aG = G.",
           "Dans Frenet, G est dirigé selon −n (vers le centre) : la composante tangentielle dv/dt est nulle, donc v = constante."
         ],
-        "conclusion": "Le mouvement du satellite est circulaire uniforme : c'est la démonstration du §3.1 du résumé."
+        "conclusion": "Le champ gravitationnel est centripète, donc sans composante tangentielle : dv/dt = 0, la vitesse est constante et le mouvement du satellite est circulaire uniforme."
       },
       "structuredSteps": [
         {
@@ -520,7 +520,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           "stepTitle": "Le référentiel d'étude : le géocentrique",
           "stepTheme": "Le référentiel d'étude : le géocentrique",
           "stepBadge": "Le référentiel d'étude : le géocentrique",
-          "paragraphText": "Pour étudier le mouvement d'un satellite de la Terre, on utilise le repère géocentrique.\nDans la démonstration du résumé, ce référentiel est supposé galiléen.",
+          "paragraphText": "Pour étudier le mouvement d'un satellite de la Terre, on utilise le repère géocentrique.\nPour appliquer le théorème du centre d'inertie, ce référentiel est supposé galiléen.",
           "exercise": {
             "id": "terminale_c_physique_l03_interaction_gravitationnelle_p03_q1",
             "type": "mcq",
@@ -532,7 +532,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "De Copernic uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le choix fait au §3 du résumé : le centre de la Terre y est fixe."
+            "explanation": "Le référentiel géocentrique a pour origine le centre de la Terre, qui y est fixe ; on le suppose galiléen pour appliquer le théorème du centre d'inertie."
           }
         },
         {
@@ -553,7 +553,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "Il est immobile par rapport au sol"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la situation décrite au §3 : le satellite est livré à la seule attraction terrestre."
+            "explanation": "Moteur coupé, le satellite est livré à la seule attraction terrestre : c'est le vol balistique."
           }
         },
         {
@@ -574,7 +574,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "Égale au vecteur champ gravitationnel au point où il se trouve"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "m·aG = m·G donne aG = G (§3.1) : c'est le cœur de la démonstration."
+            "explanation": "Le théorème du centre d'inertie donne m·aG = m·G, donc aG = G : c'est le cœur de la démonstration."
           }
         },
         {
@@ -604,7 +604,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           "stepTitle": "Un mouvement indépendant de la masse",
           "stepTheme": "Un mouvement indépendant de la masse",
           "stepBadge": "Un mouvement indépendant de la masse",
-          "paragraphText": "Remarque du résumé : le mouvement de tout corps soumis à la seule action du champ gravitationnel est indépendant de la masse de ce corps.\nLa masse m se simplifie en effet dans m·aG = m·G.",
+          "paragraphText": "Retiens : le mouvement de tout corps soumis à la seule action du champ gravitationnel est indépendant de la masse de ce corps.\nLa masse m se simplifie en effet dans m·aG = m·G.",
           "exercise": {
             "id": "terminale_c_physique_l03_interaction_gravitationnelle_p03_q5",
             "type": "mcq",
@@ -637,7 +637,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "Toujours un cercle de centre quelconque"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la propriété énoncée au début du §3 : le plan de l'orbite passe par le centre attracteur."
+            "explanation": "Le satellite n'est soumis qu'à une force dirigée vers le centre de la Terre : sa trajectoire est plane et son plan passe par ce centre attracteur."
           }
         }
       ],
@@ -653,7 +653,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "De Copernic uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le choix fait au §3 du résumé : le centre de la Terre y est fixe."
+          "explanation": "Le référentiel géocentrique a pour origine le centre de la Terre, qui y est fixe ; on le suppose galiléen pour appliquer le théorème du centre d'inertie."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p03_q2",
@@ -666,7 +666,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "Il est immobile par rapport au sol"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la situation décrite au §3 : le satellite est livré à la seule attraction terrestre."
+          "explanation": "Moteur coupé, le satellite est livré à la seule attraction terrestre : c'est le vol balistique."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p03_q3",
@@ -679,7 +679,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "Égale au vecteur champ gravitationnel au point où il se trouve"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "m·aG = m·G donne aG = G (§3.1) : c'est le cœur de la démonstration."
+          "explanation": "Le théorème du centre d'inertie donne m·aG = m·G, donc aG = G : c'est le cœur de la démonstration."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p03_q4",
@@ -718,7 +718,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "Toujours un cercle de centre quelconque"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la propriété énoncée au début du §3 : le plan de l'orbite passe par le centre attracteur."
+          "explanation": "Le satellite n'est soumis qu'à une force dirigée vers le centre de la Terre : sa trajectoire est plane et son plan passe par ce centre attracteur."
         }
       ]
     },
@@ -742,14 +742,14 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
         }
       ],
       "workedExample": {
-        "title": "Le satellite de l'exercice 2 (altitude 10 000 km)",
+        "title": "Un satellite à 10 000 km d'altitude",
         "statement": "Un satellite tourne à l'altitude de 10 000 km (RT = 6370 km, mT = 5,98 × 10²⁴ kg). Calcule sa vitesse, sa vitesse angulaire et sa période.",
         "methodSteps": [
           "Le rayon de l'orbite est r = RT + Z = 16 370 km.",
-          "v = √(G·mT/r) : la solution obtient v = 4936,16 m/s.",
+          "v = √(G·mT/r) : on obtient v = 4936,16 m/s.",
           "ω = v/r = 3,015 × 10⁻⁴ rad/s, puis T = 2π/ω = 20 839,75 s (environ 5,8 h)."
         ],
-        "conclusion": "Ce sont les valeurs de la solution de l'exercice 2 du résumé."
+        "conclusion": "Le satellite a une vitesse v ≈ 4 936 m/s, une vitesse angulaire ω ≈ 3,015 × 10⁻⁴ rad/s et une période T ≈ 20 840 s (environ 5,8 h)."
       },
       "structuredSteps": [
         {
@@ -770,7 +770,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "De sa forme"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "v = √(G·MT/r) : ni la masse ni les caractéristiques du satellite n'y figurent (§3.2.1)."
+            "explanation": "v = √(G·MT/r) : ni la masse ni les caractéristiques du satellite n'y figurent, seulement MT et le rayon r de l'orbite."
           }
         },
         {
@@ -779,7 +779,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           "stepTitle": "Plus l'orbite est haute, plus le satellite est lent",
           "stepTheme": "Plus l'orbite est haute, plus le satellite est lent",
           "stepBadge": "Plus l'orbite est haute, plus le satellite est lent",
-          "paragraphText": "Comme v varie en 1/√r, la vitesse diminue quand le rayon de l'orbite augmente.\nC'est cohérent avec les exercices : 4936 m/s à 10 000 km d'altitude, contre environ 3080 m/s pour un géostationnaire à 36 000 km.",
+          "paragraphText": "Comme v varie en 1/√r, la vitesse diminue quand le rayon de l'orbite augmente.\nExemple : 4936 m/s à 10 000 km d'altitude, contre environ 3080 m/s pour un géostationnaire à 36 000 km.",
           "exercise": {
             "id": "terminale_c_physique_l03_interaction_gravitationnelle_p04_q2",
             "type": "mcq",
@@ -818,14 +818,14 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 4 : retrouver l'altitude par ω",
-          "stepTheme": "L'exercice 4 : retrouver l'altitude par ω",
-          "stepBadge": "L'exercice 4 : retrouver l'altitude par ω",
-          "paragraphText": "Un satellite a une vitesse angulaire ω = 8,055 × 10⁻⁴ rad/s (RT = 6370 km, g₀ = 9,8 m/s²).\nLa solution en déduit le rayon d'orbite, puis l'altitude h = 2,12 × 10⁶ m, une vitesse v = 6,84 × 10³ m/s et un champ à cette altitude gh = 5,52 m/s².",
+          "stepTitle": "Retrouver l'altitude à partir de ω",
+          "stepTheme": "Retrouver l'altitude à partir de ω",
+          "stepBadge": "Retrouver l'altitude à partir de ω",
+          "paragraphText": "Exemple : un satellite a une vitesse angulaire ω = 8,055 × 10⁻⁴ rad/s (RT = 6370 km, g₀ = 9,8 m/s²).\nDe r³ = g₀·RT²/ω², on déduit le rayon d'orbite, puis l'altitude h = 2,12 × 10⁶ m, une vitesse v = 6,84 × 10³ m/s et un champ à cette altitude gh = 5,52 m/s².",
           "exercise": {
             "id": "terminale_c_physique_l03_interaction_gravitationnelle_p04_q4",
             "type": "mcq",
-            "prompt": "L'altitude du satellite de l'exercice 4 (ω = 8,055 × 10⁻⁴ rad/s) vaut environ :",
+            "prompt": "Un satellite terrestre a une vitesse angulaire ω = 8,055 × 10⁻⁴ rad/s (RT = 6370 km, g₀ = 9,8 m/s²). Son altitude vaut environ :",
             "options": [
               "36 000 km",
               "10 000 km",
@@ -833,16 +833,16 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "2 120 km (2,12 × 10⁶ m)"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "h = (g₀RT²/ω²)^(1/3) − RT donne 2,12 × 10⁶ m dans la solution de l'exercice 4."
+            "explanation": "r³ = g₀·RT²/ω² donne r ≈ 8,49 × 10⁶ m, d'où h = r − RT ≈ 2,12 × 10⁶ m, soit environ 2 120 km."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "propriete",
-          "stepTitle": "Les caractéristiques de la force responsable (exercice 4)",
-          "stepTheme": "Les caractéristiques de la force responsable (exercice 4)",
-          "stepBadge": "Les caractéristiques de la force responsable (exercice 4)",
-          "paragraphText": "La question 1 de l'exercice 4 demande la nature et les caractéristiques de la force responsable du mouvement.\nC'est une force d'attraction gravitationnelle : point d'application au centre d'inertie du satellite, direction la droite reliant les centres d'inertie, sens vers le centre de la Terre.",
+          "stepTitle": "Les caractéristiques de la force responsable du mouvement",
+          "stepTheme": "Les caractéristiques de la force responsable du mouvement",
+          "stepBadge": "Les caractéristiques de la force responsable du mouvement",
+          "paragraphText": "Quelle force fait tourner un satellite autour de la Terre ?\nC'est une force d'attraction gravitationnelle : point d'application au centre d'inertie du satellite, direction la droite reliant les centres d'inertie, sens vers le centre de la Terre.",
           "exercise": {
             "id": "terminale_c_physique_l03_interaction_gravitationnelle_p04_q5",
             "type": "mcq",
@@ -854,7 +854,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "Perpendiculairement au plan de l'orbite"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le sens de la force d'attraction dans la solution de l'exercice 4."
+            "explanation": "C'est une force d'attraction gravitationnelle : elle est dirigée du satellite vers le centre d'inertie de la Terre."
           }
         },
         {
@@ -863,7 +863,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           "stepTitle": "Ne pas confondre altitude et rayon d'orbite",
           "stepTheme": "Ne pas confondre altitude et rayon d'orbite",
           "stepBadge": "Ne pas confondre altitude et rayon d'orbite",
-          "paragraphText": "Piège classique : les formules utilisent le rayon de l'orbite r, mesuré depuis le centre de la Terre.\nIl faut toujours ajouter le rayon terrestre à l'altitude : r = RT + h, comme dans tous les exercices du résumé.",
+          "paragraphText": "Piège classique : les formules utilisent le rayon de l'orbite r, mesuré depuis le centre de la Terre.\nIl faut toujours ajouter le rayon terrestre à l'altitude : r = RT + h.",
           "exercise": {
             "id": "terminale_c_physique_l03_interaction_gravitationnelle_p04_q6",
             "type": "mcq",
@@ -875,7 +875,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "r = RT seulement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La distance se mesure depuis le centre de la Terre : r = RT + h (§3.2.1 du résumé)."
+            "explanation": "La distance se mesure depuis le centre de la Terre : r = RT + h."
           }
         }
       ],
@@ -891,7 +891,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "De sa forme"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "v = √(G·MT/r) : ni la masse ni les caractéristiques du satellite n'y figurent (§3.2.1)."
+          "explanation": "v = √(G·MT/r) : ni la masse ni les caractéristiques du satellite n'y figurent, seulement MT et le rayon r de l'orbite."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p04_q2",
@@ -922,7 +922,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p04_q4",
           "type": "mcq",
-          "prompt": "L'altitude du satellite de l'exercice 4 (ω = 8,055 × 10⁻⁴ rad/s) vaut environ :",
+          "prompt": "Un satellite terrestre a une vitesse angulaire ω = 8,055 × 10⁻⁴ rad/s (RT = 6370 km, g₀ = 9,8 m/s²). Son altitude vaut environ :",
           "options": [
             "36 000 km",
             "10 000 km",
@@ -930,7 +930,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "2 120 km (2,12 × 10⁶ m)"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "h = (g₀RT²/ω²)^(1/3) − RT donne 2,12 × 10⁶ m dans la solution de l'exercice 4."
+          "explanation": "r³ = g₀·RT²/ω² donne r ≈ 8,49 × 10⁶ m, d'où h = r − RT ≈ 2,12 × 10⁶ m, soit environ 2 120 km."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p04_q5",
@@ -943,7 +943,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "Perpendiculairement au plan de l'orbite"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le sens de la force d'attraction dans la solution de l'exercice 4."
+          "explanation": "C'est une force d'attraction gravitationnelle : elle est dirigée du satellite vers le centre d'inertie de la Terre."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p04_q6",
@@ -956,7 +956,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "r = RT seulement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La distance se mesure depuis le centre de la Terre : r = RT + h (§3.2.1 du résumé)."
+          "explanation": "La distance se mesure depuis le centre de la Terre : r = RT + h."
         }
       ]
     },
@@ -975,7 +975,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
         }
       ],
       "workedExample": {
-        "title": "La situation d'évaluation : les satellites Meteosat",
+        "title": "Les satellites météorologiques Meteosat",
         "statement": "Les Meteosat sont géostationnaires à Z = 36 000 km d'altitude (RT = 6370 km, période de rotation de la Terre prise égale à 24 h). Calcule leur vitesse angulaire, leur vitesse linéaire, puis estime la masse de la Terre et le champ à cette altitude.",
         "methodSteps": [
           "ω = 2π/T avec T = 86 400 s : ω = 7,27 × 10⁻⁵ rad/s (celle de la Terre).",
@@ -983,7 +983,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           "Kepler donne mT = 4π²(RT + Z)³/(G·T²) = 6,03 × 10²⁴ kg.",
           "Le champ à l'altitude du satellite vaut gz = G·mT/(RT + Z)² = 0,224 N/kg."
         ],
-        "conclusion": "Ce sont les résultats de la solution de la situation d'évaluation du résumé."
+        "conclusion": "Les Meteosat ont ω ≈ 7,27 × 10⁻⁵ rad/s et v ≈ 3 080 m/s ; on estime mT ≈ 6,03 × 10²⁴ kg et un champ de 0,224 N/kg à leur altitude."
       },
       "structuredSteps": [
         {
@@ -1004,7 +1004,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "A une période de 1 heure"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition du §4.1 : même sens et même vitesse angulaire que la Terre, d'où l'immobilité apparente."
+            "explanation": "Il tourne dans le même sens et à la même vitesse angulaire que la Terre, sur un cercle du plan équatorial : il paraît immobile pour un observateur terrien."
           }
         },
         {
@@ -1013,7 +1013,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           "stepTitle": "La période : 23 h 56 min 4 s",
           "stepTheme": "La période : 23 h 56 min 4 s",
           "stepBadge": "La période : 23 h 56 min 4 s",
-          "paragraphText": "La période du satellite géostationnaire est identique à la période de rotation de la Terre.\nLe résumé donne T = 23 h 56 min 4 s, soit 86 164 s.",
+          "paragraphText": "La période du satellite géostationnaire est identique à la période de rotation de la Terre.\nElle vaut T = 23 h 56 min 4 s, soit 86 164 s.",
           "exercise": {
             "id": "terminale_c_physique_l03_interaction_gravitationnelle_p05_q2",
             "type": "mcq",
@@ -1025,7 +1025,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "12 h"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la période sidérale de rotation de la Terre, valeur du §4.2 (la situation d'évaluation utilise l'approximation 24 h)."
+            "explanation": "C'est la période sidérale de rotation de la Terre : 23 h 56 min 4 s = 86 164 s. Dans certains calculs, on prend l'approximation 24 h."
           }
         },
         {
@@ -1046,7 +1046,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "36 000 km"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "z = r − RT ≈ 3,6 × 10⁴ km : résultat du §4.2 du résumé."
+            "explanation": "La loi de Kepler impose r³ ≈ 7,5 × 10²² m³, donc r ≈ 4,2 × 10⁷ m, et z = r − RT ≈ 3,6 × 10⁴ km."
           }
         },
         {
@@ -1067,7 +1067,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "1,24 × 10⁻³ rad/s"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "ω = 2π/86 164 ≈ 7,29 × 10⁻⁵ rad/s (§4.2) ; les autres valeurs sont celles des exercices 2 et 4, pour des orbites plus basses."
+            "explanation": "ω = 2π/86 164 ≈ 7,29 × 10⁻⁵ rad/s ; les valeurs 3,015 × 10⁻⁴ et 8,055 × 10⁻⁴ rad/s correspondent à des orbites plus basses, qui tournent plus vite."
           }
         },
         {
@@ -1088,7 +1088,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "Non, car sa période devrait être de 24 h pile"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La définition du §4.1 impose les trois conditions : période, plan équatorial et même sens de rotation."
+            "explanation": "Un satellite géostationnaire doit remplir trois conditions : même période que la Terre, orbite circulaire dans le plan équatorial et même sens de rotation."
           }
         },
         {
@@ -1097,7 +1097,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           "stepTitle": "L'intérêt des satellites géostationnaires",
           "stepTheme": "L'intérêt des satellites géostationnaires",
           "stepBadge": "L'intérêt des satellites géostationnaires",
-          "paragraphText": "Grâce à leur immobilité apparente, les satellites géostationnaires assurent des communications intercontinentales permanentes.\nLe résumé cite leur utilisation dans plusieurs domaines, comme la météorologie (les Meteosat de la situation d'évaluation).",
+          "paragraphText": "Grâce à leur immobilité apparente, les satellites géostationnaires assurent des communications intercontinentales permanentes.\nIls servent dans plusieurs domaines, comme la météorologie (par exemple les satellites Meteosat).",
           "exercise": {
             "id": "terminale_c_physique_l03_interaction_gravitationnelle_p05_q6",
             "type": "mcq",
@@ -1109,7 +1109,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "Mesurer le champ magnétique"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'intérêt donné au §4.3 : leur immobilité apparente permet une couverture permanente d'une même zone."
+            "explanation": "Leur immobilité apparente permet une couverture permanente d'une même zone : télécommunications et météorologie."
           }
         }
       ],
@@ -1125,7 +1125,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "A une période de 1 heure"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition du §4.1 : même sens et même vitesse angulaire que la Terre, d'où l'immobilité apparente."
+          "explanation": "Il tourne dans le même sens et à la même vitesse angulaire que la Terre, sur un cercle du plan équatorial : il paraît immobile pour un observateur terrien."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p05_q2",
@@ -1138,7 +1138,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "12 h"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la période sidérale de rotation de la Terre, valeur du §4.2 (la situation d'évaluation utilise l'approximation 24 h)."
+          "explanation": "C'est la période sidérale de rotation de la Terre : 23 h 56 min 4 s = 86 164 s. Dans certains calculs, on prend l'approximation 24 h."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p05_q3",
@@ -1151,7 +1151,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "36 000 km"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "z = r − RT ≈ 3,6 × 10⁴ km : résultat du §4.2 du résumé."
+          "explanation": "La loi de Kepler impose r³ ≈ 7,5 × 10²² m³, donc r ≈ 4,2 × 10⁷ m, et z = r − RT ≈ 3,6 × 10⁴ km."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p05_q4",
@@ -1164,7 +1164,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "1,24 × 10⁻³ rad/s"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "ω = 2π/86 164 ≈ 7,29 × 10⁻⁵ rad/s (§4.2) ; les autres valeurs sont celles des exercices 2 et 4, pour des orbites plus basses."
+          "explanation": "ω = 2π/86 164 ≈ 7,29 × 10⁻⁵ rad/s ; les valeurs 3,015 × 10⁻⁴ et 8,055 × 10⁻⁴ rad/s correspondent à des orbites plus basses, qui tournent plus vite."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p05_q5",
@@ -1177,7 +1177,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "Non, car sa période devrait être de 24 h pile"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La définition du §4.1 impose les trois conditions : période, plan équatorial et même sens de rotation."
+          "explanation": "Un satellite géostationnaire doit remplir trois conditions : même période que la Terre, orbite circulaire dans le plan équatorial et même sens de rotation."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p05_q6",
@@ -1190,7 +1190,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "Mesurer le champ magnétique"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'intérêt donné au §4.3 : leur immobilité apparente permet une couverture permanente d'une même zone."
+          "explanation": "Leur immobilité apparente permet une couverture permanente d'une même zone : télécommunications et météorologie."
         }
       ]
     },
@@ -1199,7 +1199,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
       "order": 6,
       "title": "Lois de Kepler, planètes et impesanteur",
       "summary": "Les trois lois de Kepler décrivent les orbites planétaires ; l'impesanteur vient de l'indépendance du mouvement vis-à-vis de la masse.",
-      "conceptExplanation": "Première loi de Kepler : dans un repère de Copernic, la trajectoire d'une planète est une ellipse dont le Soleil occupe un des foyers.\nDeuxième loi : le segment de droite reliant le Soleil à la planète balaie des aires égales pendant des durées égales.\nTroisième loi : pour toutes les planètes, le rapport a³/T² entre le cube du demi-grand axe a de la trajectoire et le carré de la période de révolution est le même ; cette constante est indépendante de la masse des planètes.\nLa troisième loi est la base de l'élaboration par Newton de la théorie de l'attraction gravitationnelle, et elle permet de déterminer le rapport de la masse d'une planète à celle du Soleil ; l'exercice 3 la vérifie pour les satellites d'Uranus (T²/r³ = 6,66 × 10⁻¹⁵ s²/m²) et en déduit la masse d'Uranus, 8,88 × 10²⁵ kg.\nEnfin, l'impesanteur découle du fait que, localement dans un champ gravitationnel, les objets ont presque la même accélération, indépendante de leur masse : exemples de l'ascenseur en chute libre et du cosmonaute dans un satellite.",
+      "conceptExplanation": "Première loi de Kepler : dans un repère de Copernic, la trajectoire d'une planète est une ellipse dont le Soleil occupe un des foyers.\nDeuxième loi : le segment de droite reliant le Soleil à la planète balaie des aires égales pendant des durées égales.\nTroisième loi : pour toutes les planètes, le rapport a³/T² entre le cube du demi-grand axe a de la trajectoire et le carré de la période de révolution est le même ; cette constante est indépendante de la masse des planètes.\nLa troisième loi est la base de l'élaboration par Newton de la théorie de l'attraction gravitationnelle, et elle permet de déterminer le rapport de la masse d'une planète à celle du Soleil. Exemple : pour les satellites d'Uranus, on mesure le même rapport T²/r³ = 6,66 × 10⁻¹⁵ s²/m², ce qui vérifie la loi et donne la masse d'Uranus, 8,88 × 10²⁵ kg.\nEnfin, l'impesanteur découle du fait que, localement dans un champ gravitationnel, les objets ont presque la même accélération, indépendante de leur masse : exemples de l'ascenseur en chute libre et du cosmonaute dans un satellite.",
       "keyRule": "Kepler : ellipse à foyer solaire, aires égales, a³/T² constant. Impesanteur = chute libre permanente.",
       "formulas": [
         {
@@ -1214,14 +1214,14 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
         }
       ],
       "workedExample": {
-        "title": "La Lune autour de la Terre (exercice 5)",
+        "title": "La Lune autour de la Terre",
         "statement": "La Lune décrit une trajectoire quasi circulaire de rayon 384 000 km autour de la Terre (RT = 6370 km, g₀ = 9,8 m/s²). Calcule le champ terrestre en son centre, sa vitesse et sa période, puis compare au mois lunaire (29,5 jours).",
         "methodSteps": [
           "Champ au centre de la Lune : g = g₀·RT²/r² = 2,69 × 10⁻³ m/s².",
-          "Vitesse : v = √(g₀·RT²/r) = 1,1 × 10³ m/s.",
+          "Vitesse : v = √(g₀·RT²/r) ≈ 1,02 × 10³ m/s.",
           "Période calculée : TL = 2 370 960 s, inférieure au mois lunaire TM = 2 548 800 s."
         ],
-        "conclusion": "Ce sont les résultats et la comparaison (TM > TL) de la solution de l'exercice 5."
+        "conclusion": "Le champ terrestre au centre de la Lune vaut 2,69 × 10⁻³ m/s². La période calculée TL ≈ 2 371 000 s est inférieure au mois lunaire TM = 2 548 800 s : TM > TL."
       },
       "structuredSteps": [
         {
@@ -1242,7 +1242,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "Une ellipse dont le Soleil occupe le centre"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le Soleil est à un foyer de l'ellipse, pas en son centre (§5.1 du résumé)."
+            "explanation": "Le Soleil est à un foyer de l'ellipse, pas en son centre."
           }
         },
         {
@@ -1263,7 +1263,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "Des aires proportionnelles à la masse"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est l'énoncé du §5.1 : conséquence, la vitesse de la planète varie le long de l'ellipse."
+            "explanation": "C'est la loi des aires : conséquence, la vitesse de la planète varie le long de l'ellipse, plus grande près du Soleil."
           }
         },
         {
@@ -1272,7 +1272,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           "stepTitle": "Troisième loi : a³/T² constant",
           "stepTheme": "Troisième loi : a³/T² constant",
           "stepBadge": "Troisième loi : a³/T² constant",
-          "paragraphText": "• Troisième loi de Kepler : pour toutes les planètes, le rapport entre le cube du demi-grand axe a et le carré de la période de révolution est le même.\nLe résumé précise que cette constante est indépendante de la masse des planètes.",
+          "paragraphText": "• Troisième loi de Kepler : pour toutes les planètes, le rapport entre le cube du demi-grand axe a et le carré de la période de révolution est le même.\nCette constante est indépendante de la masse des planètes.",
           "exercise": {
             "id": "terminale_c_physique_l03_interaction_gravitationnelle_p06_q3",
             "type": "mcq",
@@ -1284,20 +1284,20 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "a³/T² = constante, indépendante de la masse des planètes"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est l'énoncé du §5.1 ; la constante ne dépend que de la masse du corps central."
+            "explanation": "C'est la troisième loi de Kepler : a³/T² est constant, et la constante ne dépend que de la masse du corps central."
           }
         },
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "Vérification pour les satellites d'Uranus (exercice 3)",
-          "stepTheme": "Vérification pour les satellites d'Uranus (exercice 3)",
-          "stepBadge": "Vérification pour les satellites d'Uranus (exercice 3)",
-          "paragraphText": "Pour les cinq satellites d'Uranus (Miranda, Ariel, Umbriel, Titania, Oberon), le tableau de l'exercice 3 donne le même rapport pour tous.\nT²/r³ = 6,66 × 10⁻¹⁵ s²/m² : la troisième loi est vérifiée, et on en déduit MU = 8,88 × 10²⁵ kg.",
+          "stepTitle": "Vérification pour les satellites d'Uranus",
+          "stepTheme": "Vérification pour les satellites d'Uranus",
+          "stepBadge": "Vérification pour les satellites d'Uranus",
+          "paragraphText": "Exemple : pour les cinq satellites d'Uranus (Miranda, Ariel, Umbriel, Titania, Oberon), on mesure la période T et le rayon r de l'orbite : le rapport est le même pour tous.\nT²/r³ = 6,66 × 10⁻¹⁵ s²/m² : la troisième loi est vérifiée, et on en déduit MU = 8,88 × 10²⁵ kg.",
           "exercise": {
             "id": "terminale_c_physique_l03_interaction_gravitationnelle_p06_q4",
             "type": "mcq",
-            "prompt": "La masse d'Uranus déduite de la troisième loi de Kepler (exercice 3) vaut environ :",
+            "prompt": "Pour les satellites d'Uranus, le rapport T²/r³ vaut 6,66 × 10⁻¹⁵ s²/m² (G = 6,67 × 10⁻¹¹ SI). La masse d'Uranus déduite de la troisième loi de Kepler vaut environ :",
             "options": [
               "8,88 × 10²⁵ kg",
               "6,03 × 10²⁴ kg",
@@ -1314,7 +1314,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           "stepTitle": "La troisième loi, base de la théorie de Newton",
           "stepTheme": "La troisième loi, base de la théorie de Newton",
           "stepBadge": "La troisième loi, base de la théorie de Newton",
-          "paragraphText": "Le résumé indique que la troisième loi de Kepler est la base de l'élaboration par Newton de la théorie de l'attraction gravitationnelle.\nElle permet aussi de déterminer le rapport de la masse d'une planète à celle du Soleil.",
+          "paragraphText": "La troisième loi de Kepler est la base de l'élaboration par Newton de la théorie de l'attraction gravitationnelle.\nElle permet aussi de déterminer le rapport de la masse d'une planète à celle du Soleil.",
           "exercise": {
             "id": "terminale_c_physique_l03_interaction_gravitationnelle_p06_q5",
             "type": "mcq",
@@ -1326,7 +1326,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
               "La vitesse de la lumière"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la conséquence indiquée au §5.2 : on « pèse » les astres par les orbites de leurs satellites."
+            "explanation": "La constante de Kepler dépend de la masse du corps central : on « pèse » les astres par les orbites de leurs satellites."
           }
         },
         {
@@ -1335,7 +1335,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           "stepTitle": "La notion d'impesanteur",
           "stepTheme": "La notion d'impesanteur",
           "stepBadge": "La notion d'impesanteur",
-          "paragraphText": "• Impesanteur : état découlant du fait que, localement dans un champ gravitationnel, les objets ont presque la même accélération, indépendante de leur masse.\nExemples du résumé : un ascenseur en chute libre et un cosmonaute dans un satellite.",
+          "paragraphText": "• Impesanteur : état découlant du fait que, localement dans un champ gravitationnel, les objets ont presque la même accélération, indépendante de leur masse.\nExemples : un ascenseur en chute libre et un cosmonaute dans un satellite.",
           "exercise": {
             "id": "terminale_c_physique_l03_interaction_gravitationnelle_p06_q6",
             "type": "mcq",
@@ -1363,7 +1363,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "Une ellipse dont le Soleil occupe le centre"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le Soleil est à un foyer de l'ellipse, pas en son centre (§5.1 du résumé)."
+          "explanation": "Le Soleil est à un foyer de l'ellipse, pas en son centre."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p06_q2",
@@ -1376,7 +1376,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "Des aires proportionnelles à la masse"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est l'énoncé du §5.1 : conséquence, la vitesse de la planète varie le long de l'ellipse."
+          "explanation": "C'est la loi des aires : conséquence, la vitesse de la planète varie le long de l'ellipse, plus grande près du Soleil."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p06_q3",
@@ -1389,12 +1389,12 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "a³/T² = constante, indépendante de la masse des planètes"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est l'énoncé du §5.1 ; la constante ne dépend que de la masse du corps central."
+          "explanation": "C'est la troisième loi de Kepler : a³/T² est constant, et la constante ne dépend que de la masse du corps central."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p06_q4",
           "type": "mcq",
-          "prompt": "La masse d'Uranus déduite de la troisième loi de Kepler (exercice 3) vaut environ :",
+          "prompt": "Pour les satellites d'Uranus, le rapport T²/r³ vaut 6,66 × 10⁻¹⁵ s²/m² (G = 6,67 × 10⁻¹¹ SI). La masse d'Uranus déduite de la troisième loi de Kepler vaut environ :",
           "options": [
             "8,88 × 10²⁵ kg",
             "6,03 × 10²⁴ kg",
@@ -1415,7 +1415,7 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "La vitesse de la lumière"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la conséquence indiquée au §5.2 : on « pèse » les astres par les orbites de leurs satellites."
+          "explanation": "La constante de Kepler dépend de la masse du corps central : on « pèse » les astres par les orbites de leurs satellites."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p06_q6",

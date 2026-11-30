@@ -743,7 +743,7 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
         "statement": "« Ses indicateurs sociaux témoignent d'une qualité de vie très élevée ; cependant sa croissance démographique connaît un recul inexorable. »",
         "methodSteps": [
           "Qualité de vie élevée : espérance de vie de 82 ans, alphabétisation de 100 %, chômage de 4,9 %.",
-          "Recul démographique : natalité (0,59 %) à peine supérieure à la mortalité (0,57 %), croissance négative selon le document 5 (−0,24 % par an)."
+          "Recul démographique : natalité (0,59 %) à peine supérieure à la mortalité (0,57 %), croissance négative (−0,24 % par an)."
         ],
         "conclusion": "Le pays vit bien, mais sa population vieillit et ne se renouvelle presque plus."
       },
@@ -1514,8 +1514,8 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
       "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p07",
       "order": 7,
       "title": "Entraînement type BAC",
-      "summary": "S'entraîner aux consignes des situations d'évaluation sur la Corée du Sud.",
-      "conceptExplanation": "Une situation d'évaluation se traite en trois consignes.\n« Dégage l'idée générale » ou « Dis de quoi il s'agit » : une phrase qui nomme le sujet.\n« Explique » : des faits précis tirés du cours.\n« Que penses-tu… ? » ou « Partages-tu l'avis… ? » : une position nuancée, justifiée par des arguments.",
+      "summary": "S'entraîner aux consignes des sujets type BAC sur la Corée du Sud.",
+      "conceptExplanation": "Un sujet type BAC se traite en trois consignes.\n« Dégage l'idée générale » ou « Dis de quoi il s'agit » : une phrase qui nomme le sujet.\n« Explique » : des faits précis tirés du cours.\n« Que penses-tu… ? » ou « Partages-tu l'avis… ? » : une position nuancée, justifiée par des arguments.",
       "keyRule": "Nommer le sujet, expliquer avec des faits, puis prendre position de façon nuancée.",
       "formulas": [],
       "workedExample": {
@@ -1559,7 +1559,7 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p07_q2",
             "type": "mcq",
-            "prompt": "Quel chiffre du document 5 montre le recul démographique sud-coréen ?",
+            "prompt": "Des données sur la Corée du Sud indiquent : espérance de vie de 82 ans, alphabétisation de 100 %, chômage de 4,9 % et croissance démographique de −0,24 % par an. Quel chiffre montre le recul démographique ?",
             "options": [
               "Une espérance de vie de 82 ans",
               "Un taux d'alphabétisation de 100 %",
@@ -1576,11 +1576,11 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "stepTitle": "Deux chiffres différents",
           "stepTheme": "Deux chiffres différents",
           "stepBadge": "Deux chiffres différents",
-          "paragraphText": "Le document 4 donne +0,2 % de croissance en 2019 ; le document 5 donne −0,24 % par an.\nLes deux ne datent pas de la même année : la croissance est passée de faiblement positive à négative.\nDans les deux cas, l'idée est la même : la population ne croît presque plus.",
+          "paragraphText": "Une source donne +0,2 % de croissance démographique en 2019 ; une autre, plus récente, donne −0,24 % par an.\nLes deux chiffres ne datent pas de la même année : la croissance est passée de faiblement positive à négative.\nDans les deux cas, l'idée est la même : la population ne croît presque plus.",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p07_q3",
             "type": "mcq",
-            "prompt": "Que montrent ensemble les documents 4 et 5 sur la population sud-coréenne ?",
+            "prompt": "La croissance démographique sud-coréenne est de +0,2 % en 2019, puis de −0,24 % par an quelques années plus tard. Que montrent ensemble ces deux chiffres ?",
             "options": [
               "Une croissance très faible, devenue négative",
               "Une croissance très rapide",
@@ -1693,7 +1693,7 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p07_q2",
           "type": "mcq",
-          "prompt": "Quel chiffre du document 5 montre le recul démographique sud-coréen ?",
+          "prompt": "Des données sur la Corée du Sud indiquent : espérance de vie de 82 ans, alphabétisation de 100 %, chômage de 4,9 % et croissance démographique de −0,24 % par an. Quel chiffre montre le recul démographique ?",
           "options": [
             "Une espérance de vie de 82 ans",
             "Un taux d'alphabétisation de 100 %",
@@ -1706,7 +1706,7 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p07_q3",
           "type": "mcq",
-          "prompt": "Que montrent ensemble les documents 4 et 5 sur la population sud-coréenne ?",
+          "prompt": "La croissance démographique sud-coréenne est de +0,2 % en 2019, puis de −0,24 % par an quelques années plus tard. Que montrent ensemble ces deux chiffres ?",
           "options": [
             "Une croissance très faible, devenue négative",
             "Une croissance très rapide",

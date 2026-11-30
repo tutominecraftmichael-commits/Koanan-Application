@@ -9,7 +9,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
   "alsoForGrades": [],
   "order": 6,
   "title": "Leçon 6 : Angles orientés et trigonométrie",
-  "summary": "La leçon définit les mesures d’un angle orienté et la mesure principale, les propriétés des angles orientés (relation de Chasles, double, angles inscrits), puis les lignes trigonométriques, les formules d’addition et de duplication, et la résolution d’équations et d’inéquations trigonométriques.",
+  "summary": "La leçon définit les mesures d’un angle orienté et la mesure principale, les propriétés des angles orientés (relation de Chasles, double, angles inscrits), puis les lignes trigonométriques, les formules d’addition et de duplication, et montre comment résoudre des équations et des inéquations trigonométriques.",
   "contentVersion": 2,
   "source": "ecole-ci.org — « Angles orientés et trigonométrie » (document PDF officiel, Mathématiques 1ère C, lot P10)",
   "points": [
@@ -31,7 +31,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La mesure principale de $-\\frac{119\\pi}{4}$ (exercice de fixation)",
+        "title": "La mesure principale de $-\\frac{119\\pi}{4}$",
         "statement": "Détermine la mesure principale $\\alpha$ de l’angle orienté dont une mesure est $-\\frac{119\\pi}{4}$.",
         "methodSteps": [
           "On cherche $k \\in \\mathbb{Z}$ tel que $-\\pi < -\\frac{119\\pi}{4} + 2k\\pi \\leq \\pi$.",
@@ -122,7 +122,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
               "$-15$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’encadrement donne $k = 15$ dans la solution de l’exercice de fixation."
+            "explanation": "L’encadrement $-\\pi < -\\frac{119\\pi}{4} + 2k\\pi \\leq \\pi$ donne $k = 15$."
           }
         },
         {
@@ -131,7 +131,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "La mesure principale de $-\\frac{119\\pi}{4}$",
           "stepTheme": "La mesure principale de $-\\frac{119\\pi}{4}$",
           "stepBadge": "La mesure principale de $-\\frac{119\\pi}{4}$",
-          "paragraphText": "• Exercice de fixation : avec $k = 15$, on obtient $\\alpha = -\\frac{119\\pi}{4} + 15 \\times 2\\pi$.\nLe calcul donne la mesure principale cherchée.",
+          "paragraphText": "• Exemple : pour la mesure $-\\frac{119\\pi}{4}$, l’encadrement donne $k = 15$ ; on obtient $\\alpha = -\\frac{119\\pi}{4} + 15 \\times 2\\pi$.\nLe calcul donne la mesure principale cherchée.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p01_q5",
             "type": "mcq",
@@ -219,7 +219,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "$-15$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’encadrement donne $k = 15$ dans la solution de l’exercice de fixation."
+          "explanation": "L’encadrement $-\\pi < -\\frac{119\\pi}{4} + 2k\\pi \\leq \\pi$ donne $k = 15$."
         },
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p01_q5",
@@ -366,7 +366,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Quand le double est l’angle nul",
           "stepTheme": "Quand le double est l’angle nul",
           "stepBadge": "Quand le double est l’angle nul",
-          "paragraphText": "• Propriété : le double d’un angle est l’angle nul si et seulement si cet angle est l’angle nul ou l’angle plat.\nExercice de fixation : si le double de l’angle formé par les vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{AC}$ est l’angle nul, alors ces vecteurs sont colinéaires.",
+          "paragraphText": "• Propriété : le double d’un angle est l’angle nul si et seulement si cet angle est l’angle nul ou l’angle plat.\nExemple : si le double de l’angle formé par les vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{AC}$ est l’angle nul, alors ces vecteurs sont colinéaires.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p02_q5",
             "type": "mcq",
@@ -378,7 +378,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
               "Alignés"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le corrigé conclut que les vecteurs sont colinéaires, donc que les points sont alignés."
+            "explanation": "L’angle est alors nul ou plat : les vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{AC}$ sont colinéaires, donc les points sont alignés."
           }
         },
         {
@@ -467,7 +467,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "Alignés"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le corrigé conclut que les vecteurs sont colinéaires, donc que les points sont alignés."
+          "explanation": "L’angle est alors nul ou plat : les vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{AC}$ sont colinéaires, donc les points sont alignés."
         },
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p02_q6",
@@ -489,7 +489,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
       "order": 3,
       "title": "Relation de Chasles et conséquences",
       "summary": "Utiliser la relation de Chasles et l’effet d’une multiplication des vecteurs par un réel sur un angle orienté.",
-      "conceptExplanation": "Relation de Chasles : pour tous vecteurs non nuls $\\vec{u}$, $\\vec{v}$ et $\\vec{w}$, on a $(\\vec{u}, \\vec{v}) + (\\vec{v}, \\vec{w}) = (\\vec{u}, \\vec{w})$.\nConséquences : l’angle de $\\vec{v}$ vers $\\vec{u}$ est l’opposé de l’angle de $\\vec{u}$ vers $\\vec{v}$ ; si $k > 0$, multiplier un vecteur par $k$ ne change pas l’angle ; si $k < 0$, multiplier un vecteur par $k$ ajoute l’angle plat à l’angle ; multiplier les deux vecteurs par le même réel $k$ non nul laisse l’angle inchangé.\nExercice de fixation : parmi les égalités testées, $(-2\\vec{u}, \\vec{v}) = (\\vec{u}, \\vec{v})$ est fausse, tandis que $(-\\vec{u}, \\vec{v}) = (\\vec{u}, \\vec{v}) + \\hat{\\pi}$, $(7\\vec{u}, \\vec{v}) = (\\vec{u}, 7\\vec{v})$ et $(-5\\vec{u}, -5\\vec{v}) = (\\vec{u}, \\vec{v})$ sont vraies.",
+      "conceptExplanation": "Relation de Chasles : pour tous vecteurs non nuls $\\vec{u}$, $\\vec{v}$ et $\\vec{w}$, on a $(\\vec{u}, \\vec{v}) + (\\vec{v}, \\vec{w}) = (\\vec{u}, \\vec{w})$.\nConséquences : l’angle de $\\vec{v}$ vers $\\vec{u}$ est l’opposé de l’angle de $\\vec{u}$ vers $\\vec{v}$ ; si $k > 0$, multiplier un vecteur par $k$ ne change pas l’angle ; si $k < 0$, multiplier un vecteur par $k$ ajoute l’angle plat à l’angle ; multiplier les deux vecteurs par le même réel $k$ non nul laisse l’angle inchangé.\nExemples : $(-2\\vec{u}, \\vec{v}) = (\\vec{u}, \\vec{v})$ est fausse, tandis que $(-\\vec{u}, \\vec{v}) = (\\vec{u}, \\vec{v}) + \\hat{\\pi}$, $(7\\vec{u}, \\vec{v}) = (\\vec{u}, 7\\vec{v})$ et $(-5\\vec{u}, -5\\vec{v}) = (\\vec{u}, \\vec{v})$ sont vraies.",
       "keyRule": "Chasles fait disparaître le vecteur du milieu ; un facteur positif ne change rien, un facteur négatif sur un seul vecteur ajoute l’angle plat.",
       "formulas": [
         {
@@ -498,7 +498,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Décomposer un angle par Chasles (exercice de fixation)",
+        "title": "Décomposer un angle par Chasles",
         "statement": "$A$, $B$, $C$ et $D$ sont quatre points distincts. Parmi trois égalités proposées, choisis celle qui décompose correctement l’angle de $\\overrightarrow{AB}$ vers $\\overrightarrow{AC}$ en passant par $\\overrightarrow{DC}$.",
         "methodSteps": [
           "On applique la relation de Chasles avec le vecteur intermédiaire $\\overrightarrow{DC}$.",
@@ -531,10 +531,10 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
         {
           "stepNumber": 2,
           "stepKind": "exemple",
-          "stepTitle": "L’égalité correcte de l’exercice de fixation",
-          "stepTheme": "L’égalité correcte de l’exercice de fixation",
-          "stepBadge": "L’égalité correcte de l’exercice de fixation",
-          "paragraphText": "• Exercice de fixation : $A$, $B$, $C$ et $D$ sont quatre points distincts.\nPar la relation de Chasles avec le vecteur intermédiaire $\\overrightarrow{DC}$, l’angle de $\\overrightarrow{AB}$ vers $\\overrightarrow{AC}$ se décompose en passant par $\\overrightarrow{DC}$.",
+          "stepTitle": "L’égalité de Chasles correcte",
+          "stepTheme": "L’égalité de Chasles correcte",
+          "stepBadge": "L’égalité de Chasles correcte",
+          "paragraphText": "• Exemple : $A$, $B$, $C$ et $D$ sont quatre points distincts.\nPar la relation de Chasles avec le vecteur intermédiaire $\\overrightarrow{DC}$, l’angle de $\\overrightarrow{AB}$ vers $\\overrightarrow{AC}$ se décompose en passant par $\\overrightarrow{DC}$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p03_q2",
             "type": "mcq",
@@ -546,7 +546,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
               "$(\\overrightarrow{AB}, \\overrightarrow{AC}) = (\\overrightarrow{AB}, \\overrightarrow{DC}) + (\\overrightarrow{DC}, \\overrightarrow{AC})$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est la réponse b) du corrigé : le second angle commence par le vecteur qui termine le premier."
+            "explanation": "Le second angle commence par le vecteur $\\overrightarrow{DC}$ qui termine le premier : c’est la relation de Chasles."
           }
         },
         {
@@ -588,7 +588,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
               "$-(\\vec{u}, \\vec{v})$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le facteur $7$ est strictement positif : l’angle est inchangé, comme dans le corrigé (égalité 3 vraie)."
+            "explanation": "Le facteur $7$ est strictement positif : l’angle est inchangé."
           }
         },
         {
@@ -609,7 +609,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
               "$2(\\vec{u}, \\vec{v})$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le facteur $-1$ est strictement négatif : on ajoute l’angle plat (égalité 2 vraie du corrigé)."
+            "explanation": "Le facteur $-1$ est strictement négatif : on ajoute l’angle plat."
           }
         },
         {
@@ -618,7 +618,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Repérer une égalité fausse",
           "stepTheme": "Repérer une égalité fausse",
           "stepBadge": "Repérer une égalité fausse",
-          "paragraphText": "• Piège de l’exercice de fixation : multiplier par $4$, qui est positif, ne change pas l’angle.\nL’égalité qui ajoute l’angle plat pour le facteur $4$ est donc fausse, alors que les égalités avec les facteurs $7$ et $-5$ des deux côtés sont vraies.",
+          "paragraphText": "• Piège : multiplier par $4$, qui est positif, ne change pas l’angle.\nL’égalité qui ajoute l’angle plat pour le facteur $4$ est donc fausse, alors que les égalités avec les facteurs $7$ et $-5$ des deux côtés sont vraies.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p03_q6",
             "type": "mcq",
@@ -630,7 +630,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
               "$(-\\vec{u}, \\vec{v}) = (\\vec{u}, \\vec{v}) + \\hat{\\pi}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le facteur $4$ est positif : l’angle est inchangé, sans ajout de l’angle plat (égalité 5 fausse du corrigé)."
+            "explanation": "Le facteur $4$ est positif : l’angle est inchangé, sans ajout de l’angle plat. L’égalité $(\\vec{u}, 4\\vec{v}) = (\\vec{u}, \\vec{v}) + \\hat{\\pi}$ est donc fausse."
           }
         }
       ],
@@ -659,7 +659,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "$(\\overrightarrow{AB}, \\overrightarrow{AC}) = (\\overrightarrow{AB}, \\overrightarrow{DC}) + (\\overrightarrow{DC}, \\overrightarrow{AC})$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est la réponse b) du corrigé : le second angle commence par le vecteur qui termine le premier."
+          "explanation": "Le second angle commence par le vecteur $\\overrightarrow{DC}$ qui termine le premier : c’est la relation de Chasles."
         },
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p03_q3",
@@ -685,7 +685,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "$-(\\vec{u}, \\vec{v})$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le facteur $7$ est strictement positif : l’angle est inchangé, comme dans le corrigé (égalité 3 vraie)."
+          "explanation": "Le facteur $7$ est strictement positif : l’angle est inchangé."
         },
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p03_q5",
@@ -698,7 +698,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "$2(\\vec{u}, \\vec{v})$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le facteur $-1$ est strictement négatif : on ajoute l’angle plat (égalité 2 vraie du corrigé)."
+          "explanation": "Le facteur $-1$ est strictement négatif : on ajoute l’angle plat."
         },
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p03_q6",
@@ -711,7 +711,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "$(-\\vec{u}, \\vec{v}) = (\\vec{u}, \\vec{v}) + \\hat{\\pi}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le facteur $4$ est positif : l’angle est inchangé, sans ajout de l’angle plat (égalité 5 fausse du corrigé)."
+          "explanation": "Le facteur $4$ est positif : l’angle est inchangé, sans ajout de l’angle plat. L’égalité $(\\vec{u}, 4\\vec{v}) = (\\vec{u}, \\vec{v}) + \\hat{\\pi}$ est donc fausse."
         }
       ]
     },
@@ -720,7 +720,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
       "order": 4,
       "title": "Angles orientés et cercle",
       "summary": "Relier angle inscrit et angle au centre, caractériser un cercle et reconnaître quatre points cocycliques.",
-      "conceptExplanation": "Angle inscrit : soit un cercle de centre $O$, $A$ et $B$ deux points distincts de ce cercle et $M$ un point du cercle distinct de $A$ et $B$. L’angle de $\\overrightarrow{MA}$ vers $\\overrightarrow{MB}$ vaut la moitié de l’angle de $\\overrightarrow{OA}$ vers $\\overrightarrow{OB}$, ou cette moitié plus l’angle plat, selon la position de $M$ sur le cercle.\nCaractérisation d’un cercle : pour tout point $M$ du plan distinct de $A$ et $B$, $M$ appartient au cercle si et seulement si $2(\\overrightarrow{MA}, \\overrightarrow{MB}) = (\\overrightarrow{OA}, \\overrightarrow{OB})$ ; dans l’exercice de fixation sur les figures, c’est la figure b) qui vérifie cette égalité.\nPoints cocycliques : $A$, $B$, $C$ et $D$ distincts, trois quelconques non alignés, sont cocycliques si et seulement si $2(\\overrightarrow{CA}, \\overrightarrow{CB}) = 2(\\overrightarrow{DA}, \\overrightarrow{DB})$.",
+      "conceptExplanation": "Angle inscrit : soit un cercle de centre $O$, $A$ et $B$ deux points distincts de ce cercle et $M$ un point du cercle distinct de $A$ et $B$. L’angle de $\\overrightarrow{MA}$ vers $\\overrightarrow{MB}$ vaut la moitié de l’angle de $\\overrightarrow{OA}$ vers $\\overrightarrow{OB}$, ou cette moitié plus l’angle plat, selon la position de $M$ sur le cercle.\nCaractérisation d’un cercle : pour tout point $M$ du plan distinct de $A$ et $B$, $M$ appartient au cercle si et seulement si $2(\\overrightarrow{MA}, \\overrightarrow{MB}) = (\\overrightarrow{OA}, \\overrightarrow{OB})$.\nPoints cocycliques : $A$, $B$, $C$ et $D$ distincts, trois quelconques non alignés, sont cocycliques si et seulement si $2(\\overrightarrow{CA}, \\overrightarrow{CB}) = 2(\\overrightarrow{DA}, \\overrightarrow{DB})$.",
       "keyRule": "Angle inscrit égale moitié de l’angle au centre ; le double de l’angle inscrit sert à tester l’appartenance au cercle et la cocyclicité.",
       "formulas": [
         {
@@ -733,7 +733,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "De l’angle au centre à l’angle inscrit (exercice de fixation)",
+        "title": "De l’angle au centre à l’angle inscrit",
         "statement": "On donne une mesure de l’angle au centre $(\\overrightarrow{OA}, \\overrightarrow{OB})$ égale à $\\frac{2\\pi}{3}$. Calcule une mesure puis la mesure principale de l’angle inscrit $(\\overrightarrow{MA}, \\overrightarrow{MB})$.",
         "methodSteps": [
           "On applique la forme avec l’angle plat : la mesure est la moitié de $\\frac{2\\pi}{3}$ plus $\\pi$, soit $\\frac{4\\pi}{3}$.",
@@ -769,11 +769,11 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Calculer un angle inscrit",
           "stepTheme": "Calculer un angle inscrit",
           "stepBadge": "Calculer un angle inscrit",
-          "paragraphText": "• Exercice de fixation : on donne une mesure de l’angle au centre égale à $\\frac{2\\pi}{3}$.\nOn applique la forme avec l’angle plat ajouté : la mesure obtenue pour l’angle inscrit est la moitié de $\\frac{2\\pi}{3}$ plus $\\pi$.",
+          "paragraphText": "• Exemple : on donne une mesure de l’angle au centre $(\\overrightarrow{OA}, \\overrightarrow{OB})$ égale à $\\frac{2\\pi}{3}$.\nOn applique la forme avec l’angle plat ajouté : la mesure obtenue pour l’angle inscrit est la moitié de $\\frac{2\\pi}{3}$ plus $\\pi$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p04_q2",
             "type": "mcq",
-            "prompt": "Avec cette formule, quelle mesure obtient-on pour l’angle inscrit ?",
+            "prompt": "L’angle au centre mesure $\\frac{2\\pi}{3}$. Avec la formule $(\\overrightarrow{MA}, \\overrightarrow{MB}) = \\frac{1}{2}(\\overrightarrow{OA}, \\overrightarrow{OB}) + \\hat{\\pi}$, quelle mesure obtient-on pour l’angle inscrit ?",
             "options": [
               "$\\frac{\\pi}{3}$",
               "$\\frac{4\\pi}{3}$",
@@ -794,7 +794,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p04_q3",
             "type": "mcq",
-            "prompt": "Quelle est la mesure principale de cet angle inscrit ?",
+            "prompt": "Un angle inscrit a pour mesure $\\frac{4\\pi}{3}$. Quelle est sa mesure principale ?",
             "options": [
               "$\\frac{4\\pi}{3}$",
               "$-\\frac{\\pi}{3}$",
@@ -802,7 +802,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
               "$-\\frac{2\\pi}{3}$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "On calcule $\\frac{4\\pi}{3} - 2\\pi = -\\frac{2\\pi}{3}$, qui est la réponse du corrigé."
+            "explanation": "On calcule $\\frac{4\\pi}{3} - 2\\pi = -\\frac{2\\pi}{3}$, qui appartient bien à $]-\\pi ; \\pi]$."
           }
         },
         {
@@ -811,11 +811,11 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Retrouver l’angle au centre",
           "stepTheme": "Retrouver l’angle au centre",
           "stepBadge": "Retrouver l’angle au centre",
-          "paragraphText": "• Exercice de fixation : on donne cette fois une mesure de l’angle inscrit égale à $\\frac{\\pi}{4}$, avec la forme sans angle plat ajouté.\nL’angle inscrit étant la moitié de l’angle au centre, on double la mesure pour retrouver l’angle au centre.",
+          "paragraphText": "• Exemple : on donne cette fois une mesure de l’angle inscrit égale à $\\frac{\\pi}{4}$, avec la forme sans angle plat ajouté.\nL’angle inscrit étant la moitié de l’angle au centre, on double la mesure pour retrouver l’angle au centre.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p04_q4",
             "type": "mcq",
-            "prompt": "Quelle est alors la mesure de l’angle au centre $(\\overrightarrow{OA}, \\overrightarrow{OB})$ ?",
+            "prompt": "Un angle inscrit $(\\overrightarrow{MA}, \\overrightarrow{MB})$ mesure $\\frac{\\pi}{4}$ et vaut la moitié de l’angle au centre (sans angle plat ajouté). Quelle est la mesure de l’angle au centre $(\\overrightarrow{OA}, \\overrightarrow{OB})$ ?",
             "options": [
               "$\\frac{\\pi}{8}$",
               "$\\frac{\\pi}{4}$",
@@ -823,7 +823,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
               "$\\pi$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "On calcule $2 \\times \\frac{\\pi}{4} = \\frac{\\pi}{2}$ : c’est la réponse du corrigé."
+            "explanation": "On calcule $2 \\times \\frac{\\pi}{4} = \\frac{\\pi}{2}$."
           }
         },
         {
@@ -853,7 +853,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Points cocycliques",
           "stepTheme": "Points cocycliques",
           "stepBadge": "Points cocycliques",
-          "paragraphText": "• Propriété : quatre points distincts $A$, $B$, $C$ et $D$, dont trois quelconques ne sont pas alignés, sont cocycliques si et seulement si les doubles des angles de $C$ et de $D$ vers $A$ et $B$ sont égaux.\nExercice de fixation : pour un triangle $ABC$ rectangle en $C$ et $D$ symétrique de $C$ par rapport à $(AB)$, ces deux doubles valent l’angle plat, donc les points sont cocycliques.",
+          "paragraphText": "• Propriété : quatre points distincts $A$, $B$, $C$ et $D$, dont trois quelconques ne sont pas alignés, sont cocycliques si et seulement si les doubles des angles de $C$ et de $D$ vers $A$ et $B$ sont égaux.\nExemple : pour un triangle $ABC$ rectangle en $C$ et $D$ symétrique de $C$ par rapport à $(AB)$, ces deux doubles valent l’angle plat, donc les points sont cocycliques.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p04_q6",
             "type": "mcq",
@@ -886,7 +886,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p04_q2",
           "type": "mcq",
-          "prompt": "Avec cette formule, quelle mesure obtient-on pour l’angle inscrit ?",
+          "prompt": "L’angle au centre mesure $\\frac{2\\pi}{3}$. Avec la formule $(\\overrightarrow{MA}, \\overrightarrow{MB}) = \\frac{1}{2}(\\overrightarrow{OA}, \\overrightarrow{OB}) + \\hat{\\pi}$, quelle mesure obtient-on pour l’angle inscrit ?",
           "options": [
             "$\\frac{\\pi}{3}$",
             "$\\frac{4\\pi}{3}$",
@@ -899,7 +899,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p04_q3",
           "type": "mcq",
-          "prompt": "Quelle est la mesure principale de cet angle inscrit ?",
+          "prompt": "Un angle inscrit a pour mesure $\\frac{4\\pi}{3}$. Quelle est sa mesure principale ?",
           "options": [
             "$\\frac{4\\pi}{3}$",
             "$-\\frac{\\pi}{3}$",
@@ -907,12 +907,12 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "$-\\frac{2\\pi}{3}$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "On calcule $\\frac{4\\pi}{3} - 2\\pi = -\\frac{2\\pi}{3}$, qui est la réponse du corrigé."
+          "explanation": "On calcule $\\frac{4\\pi}{3} - 2\\pi = -\\frac{2\\pi}{3}$, qui appartient bien à $]-\\pi ; \\pi]$."
         },
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p04_q4",
           "type": "mcq",
-          "prompt": "Quelle est alors la mesure de l’angle au centre $(\\overrightarrow{OA}, \\overrightarrow{OB})$ ?",
+          "prompt": "Un angle inscrit $(\\overrightarrow{MA}, \\overrightarrow{MB})$ mesure $\\frac{\\pi}{4}$ et vaut la moitié de l’angle au centre (sans angle plat ajouté). Quelle est la mesure de l’angle au centre $(\\overrightarrow{OA}, \\overrightarrow{OB})$ ?",
           "options": [
             "$\\frac{\\pi}{8}$",
             "$\\frac{\\pi}{4}$",
@@ -920,7 +920,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "$\\pi$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "On calcule $2 \\times \\frac{\\pi}{4} = \\frac{\\pi}{2}$ : c’est la réponse du corrigé."
+          "explanation": "On calcule $2 \\times \\frac{\\pi}{4} = \\frac{\\pi}{2}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p04_q5",
@@ -968,7 +968,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La tangente de $\\frac{\\pi}{6}$ (exercice des exercices de fixation)",
+        "title": "La tangente de $\\frac{\\pi}{6}$",
         "statement": "Calcule la tangente de l’angle de mesure $\\frac{\\pi}{6}$, sachant que son sinus vaut $\\frac{1}{2}$ et son cosinus $\\frac{\\sqrt{3}}{2}$.",
         "methodSteps": [
           "On applique la définition : la tangente est le quotient du sinus par le cosinus.",
@@ -1224,7 +1224,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
       "order": 6,
       "title": "Lignes trigonométriques d’angles associés",
       "summary": "Calculer les cosinus et sinus des angles associés $-\\alpha$, $\\pi - \\alpha$, $\\pi + \\alpha$, $\\frac{\\pi}{2} - \\alpha$ et $\\frac{\\pi}{2} + \\alpha$.",
-      "conceptExplanation": "Les angles de mesures $-\\alpha$, $\\pi - \\alpha$, $\\pi + \\alpha$, $\\frac{\\pi}{2} - \\alpha$ et $\\frac{\\pi}{2} + \\alpha$ sont dits associés à l’angle de mesure $\\alpha$.\nPropriétés : $\\cos(-\\alpha) = \\cos\\alpha$ et $\\sin(-\\alpha) = -\\sin\\alpha$ ; $\\cos(\\pi - \\alpha) = -\\cos\\alpha$ et $\\sin(\\pi - \\alpha) = \\sin\\alpha$ ; $\\cos(\\pi + \\alpha) = -\\cos\\alpha$ et $\\sin(\\pi + \\alpha) = -\\sin\\alpha$ ; $\\cos(\\frac{\\pi}{2} - \\alpha) = \\sin\\alpha$ et $\\sin(\\frac{\\pi}{2} - \\alpha) = \\cos\\alpha$ ; $\\cos(\\frac{\\pi}{2} + \\alpha) = -\\sin\\alpha$ et $\\sin(\\frac{\\pi}{2} + \\alpha) = \\cos\\alpha$.\nExemples de l’exercice de fixation : $\\cos\\frac{5\\pi}{6} = -\\frac{\\sqrt{3}}{2}$ et $\\sin\\frac{5\\pi}{6} = \\frac{1}{2}$ ; $\\cos(-\\frac{\\pi}{3}) = \\frac{1}{2}$ et $\\sin(-\\frac{\\pi}{3}) = -\\frac{\\sqrt{3}}{2}$ ; $\\cos\\frac{4\\pi}{3} = -\\frac{1}{2}$ et $\\sin\\frac{4\\pi}{3} = -\\frac{\\sqrt{3}}{2}$ ; $\\cos\\frac{3\\pi}{4} = -\\frac{\\sqrt{2}}{2}$ et $\\sin\\frac{3\\pi}{4} = \\frac{\\sqrt{2}}{2}$.",
+      "conceptExplanation": "Les angles de mesures $-\\alpha$, $\\pi - \\alpha$, $\\pi + \\alpha$, $\\frac{\\pi}{2} - \\alpha$ et $\\frac{\\pi}{2} + \\alpha$ sont dits associés à l’angle de mesure $\\alpha$.\nPropriétés : $\\cos(-\\alpha) = \\cos\\alpha$ et $\\sin(-\\alpha) = -\\sin\\alpha$ ; $\\cos(\\pi - \\alpha) = -\\cos\\alpha$ et $\\sin(\\pi - \\alpha) = \\sin\\alpha$ ; $\\cos(\\pi + \\alpha) = -\\cos\\alpha$ et $\\sin(\\pi + \\alpha) = -\\sin\\alpha$ ; $\\cos(\\frac{\\pi}{2} - \\alpha) = \\sin\\alpha$ et $\\sin(\\frac{\\pi}{2} - \\alpha) = \\cos\\alpha$ ; $\\cos(\\frac{\\pi}{2} + \\alpha) = -\\sin\\alpha$ et $\\sin(\\frac{\\pi}{2} + \\alpha) = \\cos\\alpha$.\nExemples : $\\cos\\frac{5\\pi}{6} = -\\frac{\\sqrt{3}}{2}$ et $\\sin\\frac{5\\pi}{6} = \\frac{1}{2}$ ; $\\cos(-\\frac{\\pi}{3}) = \\frac{1}{2}$ et $\\sin(-\\frac{\\pi}{3}) = -\\frac{\\sqrt{3}}{2}$ ; $\\cos\\frac{4\\pi}{3} = -\\frac{1}{2}$ et $\\sin\\frac{4\\pi}{3} = -\\frac{\\sqrt{3}}{2}$ ; $\\cos\\frac{3\\pi}{4} = -\\frac{\\sqrt{2}}{2}$ et $\\sin\\frac{3\\pi}{4} = \\frac{\\sqrt{2}}{2}$.",
       "keyRule": "Ramène toujours l’angle à un angle remarquable associé, puis applique le signe donné par la formule.",
       "formulas": [
         {
@@ -1241,7 +1241,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Les lignes de $\\frac{5\\pi}{6}$ (exercice de fixation)",
+        "title": "Les lignes trigonométriques de $\\frac{5\\pi}{6}$",
         "statement": "Détermine le cosinus et le sinus de $\\frac{5\\pi}{6}$.",
         "methodSteps": [
           "On écrit $\\frac{5\\pi}{6} = \\pi - \\frac{\\pi}{6}$.",
@@ -1269,7 +1269,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
               "$-\\frac{\\sqrt{3}}{2}$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le cosinus de l’opposé égale le cosinus : on retrouve $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$, comme dans la solution de l’exercice."
+            "explanation": "Le cosinus de l’opposé égale le cosinus : on retrouve $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$."
           }
         },
         {
@@ -1278,7 +1278,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Le sinus de l’angle opposé",
           "stepTheme": "Le sinus de l’angle opposé",
           "stepBadge": "Le sinus de l’angle opposé",
-          "paragraphText": "• Exercice de fixation : pour $\\alpha = -\\frac{\\pi}{3}$, on écrit $-\\frac{\\pi}{3}$ comme l’opposé de $\\frac{\\pi}{3}$.\nLe sinus change donc de signe par rapport à celui de $\\frac{\\pi}{3}$.",
+          "paragraphText": "• Exemple : pour $\\alpha = -\\frac{\\pi}{3}$, on écrit $-\\frac{\\pi}{3}$ comme l’opposé de $\\frac{\\pi}{3}$.\nLe sinus change donc de signe par rapport à celui de $\\frac{\\pi}{3}$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p06_q2",
             "type": "mcq",
@@ -1299,7 +1299,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Les lignes de l’angle supplémentaire",
           "stepTheme": "Les lignes de l’angle supplémentaire",
           "stepBadge": "Les lignes de l’angle supplémentaire",
-          "paragraphText": "• Propriété : le cosinus de $\\pi - \\alpha$ est l’opposé du cosinus de $\\alpha$, et le sinus de $\\pi - \\alpha$ égale le sinus de $\\alpha$.\nApplication de l’exercice : $\\frac{5\\pi}{6}$ s’écrit $\\pi - \\frac{\\pi}{6}$.",
+          "paragraphText": "• Propriété : le cosinus de $\\pi - \\alpha$ est l’opposé du cosinus de $\\alpha$, et le sinus de $\\pi - \\alpha$ égale le sinus de $\\alpha$.\nExemple : $\\frac{5\\pi}{6}$ s’écrit $\\pi - \\frac{\\pi}{6}$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p06_q3",
             "type": "mcq",
@@ -1320,7 +1320,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Les lignes de $\\pi + \\alpha$",
           "stepTheme": "Les lignes de $\\pi + \\alpha$",
           "stepBadge": "Les lignes de $\\pi + \\alpha$",
-          "paragraphText": "• Propriété : le cosinus de $\\pi + \\alpha$ et le sinus de $\\pi + \\alpha$ sont les opposés du cosinus et du sinus de $\\alpha$.\nApplication de l’exercice : $\\frac{4\\pi}{3}$ s’écrit $\\pi + \\frac{\\pi}{3}$.",
+          "paragraphText": "• Propriété : le cosinus de $\\pi + \\alpha$ et le sinus de $\\pi + \\alpha$ sont les opposés du cosinus et du sinus de $\\alpha$.\nExemple : $\\frac{4\\pi}{3}$ s’écrit $\\pi + \\frac{\\pi}{3}$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p06_q4",
             "type": "mcq",
@@ -1332,7 +1332,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
               "$\\frac{\\sqrt{3}}{2}$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "On utilise $\\cos(\\pi + \\frac{\\pi}{3}) = -\\cos\\frac{\\pi}{3} = -\\frac{1}{2}$, comme dans la solution."
+            "explanation": "On utilise $\\cos(\\pi + \\frac{\\pi}{3}) = -\\cos\\frac{\\pi}{3} = -\\frac{1}{2}$."
           }
         },
         {
@@ -1341,7 +1341,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Les lignes de $\\frac{\\pi}{2} + \\alpha$",
           "stepTheme": "Les lignes de $\\frac{\\pi}{2} + \\alpha$",
           "stepBadge": "Les lignes de $\\frac{\\pi}{2} + \\alpha$",
-          "paragraphText": "• Propriété : le cosinus de $\\frac{\\pi}{2} + \\alpha$ égale l’opposé du sinus de $\\alpha$, et le sinus de $\\frac{\\pi}{2} + \\alpha$ égale le cosinus de $\\alpha$.\nApplication de l’exercice : $\\frac{3\\pi}{4}$ s’écrit $\\frac{\\pi}{2} + \\frac{\\pi}{4}$ ; de même, le cosinus de $\\frac{\\pi}{2} - \\alpha$ égale le sinus de $\\alpha$ et le sinus de $\\frac{\\pi}{2} - \\alpha$ égale le cosinus de $\\alpha$.",
+          "paragraphText": "• Propriété : le cosinus de $\\frac{\\pi}{2} + \\alpha$ égale l’opposé du sinus de $\\alpha$, et le sinus de $\\frac{\\pi}{2} + \\alpha$ égale le cosinus de $\\alpha$.\nExemple : $\\frac{3\\pi}{4}$ s’écrit $\\frac{\\pi}{2} + \\frac{\\pi}{4}$ ; de même, le cosinus de $\\frac{\\pi}{2} - \\alpha$ égale le sinus de $\\alpha$ et le sinus de $\\frac{\\pi}{2} - \\alpha$ égale le cosinus de $\\alpha$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p06_q5",
             "type": "mcq",
@@ -1353,7 +1353,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
               "$1$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "On utilise $\\sin(\\frac{\\pi}{2} + \\frac{\\pi}{4}) = \\cos\\frac{\\pi}{4} = \\frac{\\sqrt{2}}{2}$, comme dans la solution."
+            "explanation": "On utilise $\\sin(\\frac{\\pi}{2} + \\frac{\\pi}{4}) = \\cos\\frac{\\pi}{4} = \\frac{\\sqrt{2}}{2}$."
           }
         },
         {
@@ -1390,7 +1390,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "$-\\frac{\\sqrt{3}}{2}$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le cosinus de l’opposé égale le cosinus : on retrouve $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$, comme dans la solution de l’exercice."
+          "explanation": "Le cosinus de l’opposé égale le cosinus : on retrouve $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p06_q2",
@@ -1429,7 +1429,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "$\\frac{\\sqrt{3}}{2}$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "On utilise $\\cos(\\pi + \\frac{\\pi}{3}) = -\\cos\\frac{\\pi}{3} = -\\frac{1}{2}$, comme dans la solution."
+          "explanation": "On utilise $\\cos(\\pi + \\frac{\\pi}{3}) = -\\cos\\frac{\\pi}{3} = -\\frac{1}{2}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p06_q5",
@@ -1442,7 +1442,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "$1$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "On utilise $\\sin(\\frac{\\pi}{2} + \\frac{\\pi}{4}) = \\cos\\frac{\\pi}{4} = \\frac{\\sqrt{2}}{2}$, comme dans la solution."
+          "explanation": "On utilise $\\sin(\\frac{\\pi}{2} + \\frac{\\pi}{4}) = \\cos\\frac{\\pi}{4} = \\frac{\\sqrt{2}}{2}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p06_q6",
@@ -1481,7 +1481,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Les lignes de $\\frac{7\\pi}{12}$ (exercice de fixation)",
+        "title": "Les lignes trigonométriques de $\\frac{7\\pi}{12}$",
         "statement": "En remarquant que $\\frac{7\\pi}{12} = \\frac{\\pi}{4} + \\frac{\\pi}{3}$, détermine le cosinus et le sinus de $\\frac{7\\pi}{12}$.",
         "methodSteps": [
           "Cosinus : on applique la formule d’addition avec les valeurs en $\\frac{\\pi}{4}$ et en $\\frac{\\pi}{3}$, ce qui donne $\\frac{\\sqrt{2} - \\sqrt{6}}{4}$.",
@@ -1538,7 +1538,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Le cosinus de $\\frac{7\\pi}{12}$",
           "stepTheme": "Le cosinus de $\\frac{7\\pi}{12}$",
           "stepBadge": "Le cosinus de $\\frac{7\\pi}{12}$",
-          "paragraphText": "• Exercice de fixation : on remarque que $\\frac{7\\pi}{12} = \\frac{\\pi}{4} + \\frac{\\pi}{3}$.\nOn applique la formule d’addition du cosinus avec les valeurs remarquables en $\\frac{\\pi}{4}$ et en $\\frac{\\pi}{3}$.",
+          "paragraphText": "• Exemple : on remarque que $\\frac{7\\pi}{12} = \\frac{\\pi}{4} + \\frac{\\pi}{3}$.\nOn applique la formule d’addition du cosinus avec les valeurs remarquables en $\\frac{\\pi}{4}$ et en $\\frac{\\pi}{3}$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p07_q3",
             "type": "mcq",
@@ -1550,7 +1550,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
               "$\\frac{\\sqrt{2} - \\sqrt{6}}{4}$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le produit donne la différence de $\\sqrt{2}$ et de $\\sqrt{6}$ sur $4$ : c’est la solution de l’exercice."
+            "explanation": "$\\cos\\frac{\\pi}{4}\\cos\\frac{\\pi}{3} - \\sin\\frac{\\pi}{4}\\sin\\frac{\\pi}{3} = \\frac{\\sqrt{2}}{4} - \\frac{\\sqrt{6}}{4} = \\frac{\\sqrt{2} - \\sqrt{6}}{4}$."
           }
         },
         {
@@ -1559,7 +1559,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Le sinus de $\\frac{7\\pi}{12}$",
           "stepTheme": "Le sinus de $\\frac{7\\pi}{12}$",
           "stepBadge": "Le sinus de $\\frac{7\\pi}{12}$",
-          "paragraphText": "• Exercice de fixation : avec la même décomposition, on applique la formule d’addition du sinus.\nLes deux produits s’ajoutent cette fois.",
+          "paragraphText": "• Exemple : avec la même décomposition $\\frac{7\\pi}{12} = \\frac{\\pi}{4} + \\frac{\\pi}{3}$, on applique la formule d’addition du sinus.\nLes deux produits s’ajoutent cette fois.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p07_q4",
             "type": "mcq",
@@ -1571,7 +1571,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
               "$\\frac{1}{4}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le produit donne la somme de $\\sqrt{2}$ et de $\\sqrt{6}$ sur $4$ : c’est la solution de l’exercice."
+            "explanation": "$\\sin\\frac{\\pi}{4}\\cos\\frac{\\pi}{3} + \\cos\\frac{\\pi}{4}\\sin\\frac{\\pi}{3} = \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4} = \\frac{\\sqrt{2} + \\sqrt{6}}{4}$."
           }
         },
         {
@@ -1580,7 +1580,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Les formules de duplication",
           "stepTheme": "Les formules de duplication",
           "stepBadge": "Les formules de duplication",
-          "paragraphText": "• Propriétés : le cosinus du double s’écrit de trois façons à partir du cosinus et du sinus, et le sinus du double est le double du produit du sinus par le cosinus.\nExercice de fixation : la différence des carrés du cosinus et du sinus est le cosinus du double.",
+          "paragraphText": "• Propriétés : le cosinus du double s’écrit de trois façons à partir du cosinus et du sinus, et le sinus du double est le double du produit du sinus par le cosinus.\nEn particulier, la différence des carrés du cosinus et du sinus est le cosinus du double.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p07_q5",
             "type": "mcq",
@@ -1592,7 +1592,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
               "$2\\cos^2 a$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la réponse B de la première affirmation du corrigé."
+            "explanation": "C’est une des trois écritures du cosinus du double : $\\cos 2a = \\cos^2 a - \\sin^2 a$."
           }
         },
         {
@@ -1601,7 +1601,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Les formules de linéarisation",
           "stepTheme": "Les formules de linéarisation",
           "stepBadge": "Les formules de linéarisation",
-          "paragraphText": "• Propriétés : le carré du cosinus et le carré du sinus s’expriment avec le cosinus du double.\nExercice de fixation : le double du carré du sinus vaut la différence de $1$ et du cosinus du double, et la somme de $1$ et du cosinus du double vaut le double du carré du cosinus.",
+          "paragraphText": "• Propriétés : le carré du cosinus et le carré du sinus s’expriment avec le cosinus du double.\nAinsi, le double du carré du sinus vaut la différence de $1$ et du cosinus du double, et la somme de $1$ et du cosinus du double vaut le double du carré du cosinus.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p07_q6",
             "type": "mcq",
@@ -1613,7 +1613,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
               "$1 - \\cos 2a$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est la réponse A de la troisième affirmation du corrigé, tirée de la formule de linéarisation du sinus."
+            "explanation": "Par la formule de linéarisation du sinus : $2\\sin^2 a = 1 - \\cos 2a$."
           }
         }
       ],
@@ -1655,7 +1655,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "$\\frac{\\sqrt{2} - \\sqrt{6}}{4}$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le produit donne la différence de $\\sqrt{2}$ et de $\\sqrt{6}$ sur $4$ : c’est la solution de l’exercice."
+          "explanation": "$\\cos\\frac{\\pi}{4}\\cos\\frac{\\pi}{3} - \\sin\\frac{\\pi}{4}\\sin\\frac{\\pi}{3} = \\frac{\\sqrt{2}}{4} - \\frac{\\sqrt{6}}{4} = \\frac{\\sqrt{2} - \\sqrt{6}}{4}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p07_q4",
@@ -1668,7 +1668,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "$\\frac{1}{4}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le produit donne la somme de $\\sqrt{2}$ et de $\\sqrt{6}$ sur $4$ : c’est la solution de l’exercice."
+          "explanation": "$\\sin\\frac{\\pi}{4}\\cos\\frac{\\pi}{3} + \\cos\\frac{\\pi}{4}\\sin\\frac{\\pi}{3} = \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4} = \\frac{\\sqrt{2} + \\sqrt{6}}{4}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p07_q5",
@@ -1681,7 +1681,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "$2\\cos^2 a$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la réponse B de la première affirmation du corrigé."
+          "explanation": "C’est une des trois écritures du cosinus du double : $\\cos 2a = \\cos^2 a - \\sin^2 a$."
         },
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p07_q6",
@@ -1694,7 +1694,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "$1 - \\cos 2a$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est la réponse A de la troisième affirmation du corrigé, tirée de la formule de linéarisation du sinus."
+          "explanation": "Par la formule de linéarisation du sinus : $2\\sin^2 a = 1 - \\cos 2a$."
         }
       ]
     },
@@ -1718,7 +1718,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Résoudre $\\sqrt{3}\\cos x + \\sin x = \\sqrt{2}$ (exercice de fixation)",
+        "title": "Résoudre $\\sqrt{3}\\cos x + \\sin x = \\sqrt{2}$",
         "statement": "Résous dans $\\mathbb{R}$ l’équation $\\sqrt{3}\\cos x + \\sin x = \\sqrt{2}$.",
         "methodSteps": [
           "On factorise le membre de gauche par $2$ : il devient le produit de $2$ par la somme de $\\frac{\\sqrt{3}}{2}\\cos x$ et de $\\frac{1}{2}\\sin x$.",
@@ -1755,7 +1755,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Résoudre $\\cos x = \\frac{1}{2}$",
           "stepTheme": "Résoudre $\\cos x = \\frac{1}{2}$",
           "stepBadge": "Résoudre $\\cos x = \\frac{1}{2}$",
-          "paragraphText": "• Exercice de fixation : on reconnaît la valeur remarquable du cosinus en $\\frac{\\pi}{3}$.\nL’équation devient donc une égalité de cosinus avec $a = \\frac{\\pi}{3}$.",
+          "paragraphText": "• Exemple : pour $\\cos x = \\frac{1}{2}$, on reconnaît la valeur remarquable du cosinus en $\\frac{\\pi}{3}$.\nL’équation devient donc une égalité de cosinus avec $a = \\frac{\\pi}{3}$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p08_q2",
             "type": "mcq",
@@ -1767,7 +1767,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
               "$x = \\frac{\\pi}{3} + k\\pi$ seulement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est la solution a) du corrigé, obtenue avec $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$."
+            "explanation": "Comme $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$, on obtient $x = \\frac{\\pi}{3} + 2k\\pi$ ou $x = -\\frac{\\pi}{3} + 2k\\pi$."
           }
         },
         {
@@ -1776,7 +1776,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Résoudre $\\sin x = \\sin a$",
           "stepTheme": "Résoudre $\\sin x = \\sin a$",
           "stepBadge": "Résoudre $\\sin x = \\sin a$",
-          "paragraphText": "• Propriété : l’équation du sinus a deux familles de solutions : $a$ et son supplémentaire $\\pi - a$, espacées de $2k\\pi$.\nExercice de fixation : pour le sinus égal à $-\\frac{\\sqrt{3}}{2}$, on utilise l’angle $-\\frac{2\\pi}{3}$ dont le sinus vaut cette valeur ; les solutions sont alors $-\\frac{2\\pi}{3} + 2k\\pi$ et $\\frac{5\\pi}{3} + 2k\\pi$.",
+          "paragraphText": "• Propriété : l’équation du sinus a deux familles de solutions : $a$ et son supplémentaire $\\pi - a$, espacées de $2k\\pi$.\nExemple : pour le sinus égal à $-\\frac{\\sqrt{3}}{2}$, on utilise l’angle $-\\frac{2\\pi}{3}$ dont le sinus vaut cette valeur ; les solutions sont alors $-\\frac{2\\pi}{3} + 2k\\pi$ et $\\frac{5\\pi}{3} + 2k\\pi$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p08_q3",
             "type": "mcq",
@@ -1788,7 +1788,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
               "$-\\frac{\\sqrt{3}}{2}$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le sinus de $-\\frac{2\\pi}{3}$ est l’opposé de celui de $\\frac{2\\pi}{3}$, soit $-\\frac{\\sqrt{3}}{2}$ : c’est l’angle utilisé dans la solution b)."
+            "explanation": "Le sinus de $-\\frac{2\\pi}{3}$ est l’opposé de celui de $\\frac{2\\pi}{3}$, soit $-\\frac{\\sqrt{3}}{2}$ : c’est l’angle qui sert à résoudre $\\sin x = -\\frac{\\sqrt{3}}{2}$."
           }
         },
         {
@@ -1797,7 +1797,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Résoudre $\\tan x = \\tan a$",
           "stepTheme": "Résoudre $\\tan x = \\tan a$",
           "stepBadge": "Résoudre $\\tan x = \\tan a$",
-          "paragraphText": "• Propriété : pour $x$ et $a$ différents de $\\frac{\\pi}{2} + k\\pi$, l’équation de la tangente a une seule famille de solutions, espacées de $k\\pi$.\nExercice de fixation : la tangente vaut $1$ en $\\frac{\\pi}{4}$, donc l’équation de tangente égale à $1$ se résout avec $a = \\frac{\\pi}{4}$.",
+          "paragraphText": "• Propriété : pour $x$ et $a$ différents de $\\frac{\\pi}{2} + k\\pi$, l’équation de la tangente a une seule famille de solutions, espacées de $k\\pi$.\nExemple : la tangente vaut $1$ en $\\frac{\\pi}{4}$, donc l’équation de tangente égale à $1$ se résout avec $a = \\frac{\\pi}{4}$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p08_q4",
             "type": "mcq",
@@ -1809,7 +1809,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
               "$x = \\frac{3\\pi}{4} + k\\pi$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la solution c) du corrigé : la période de la tangente donne des solutions espacées de $k\\pi$."
+            "explanation": "Comme $\\tan\\frac{\\pi}{4} = 1$, la période $\\pi$ de la tangente donne $x = \\frac{\\pi}{4} + k\\pi$."
           }
         },
         {
@@ -1860,11 +1860,11 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Une inéquation avec le sinus",
           "stepTheme": "Une inéquation avec le sinus",
           "stepBadge": "Une inéquation avec le sinus",
-          "paragraphText": "• Exercice de fixation : on résout dans $]-\\pi ; \\pi]$ l’inéquation du sinus strictement supérieur à $-\\frac{1}{2}$ en regardant les points du cercle dont l’ordonnée dépasse cette valeur.\nLes points frontières correspondent aux angles $-\\frac{5\\pi}{6}$ et $-\\frac{\\pi}{6}$, qui sont exclus car l’inégalité est stricte.",
+          "paragraphText": "• Exemple : on résout dans $]-\\pi ; \\pi]$ l’inéquation $\\sin x > -\\frac{1}{2}$ en regardant les points du cercle dont l’ordonnée dépasse cette valeur.\nLes points frontières correspondent aux angles $-\\frac{5\\pi}{6}$ et $-\\frac{\\pi}{6}$, qui sont exclus car l’inégalité est stricte.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p08_q7",
             "type": "mcq",
-            "prompt": "L’ensemble des solutions de cette inéquation dans $]-\\pi ; \\pi]$ est :",
+            "prompt": "L’ensemble des solutions de l’inéquation $\\sin x > -\\frac{1}{2}$ dans $]-\\pi ; \\pi]$ est :",
             "options": [
               "$]-\\pi ; -\\frac{5\\pi}{6}[ \\cup ]-\\frac{\\pi}{6} ; \\pi]$",
               "$]-\\frac{5\\pi}{6} ; -\\frac{\\pi}{6}[$",
@@ -1872,7 +1872,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
               "$]-\\frac{\\pi}{6} ; \\frac{\\pi}{6}[$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la solution donnée pour la première inéquation : le grand arc au-dessus de l’ordonnée $-\\frac{1}{2}$."
+            "explanation": "On garde le grand arc du cercle situé au-dessus de l’ordonnée $-\\frac{1}{2}$, bornes $-\\frac{5\\pi}{6}$ et $-\\frac{\\pi}{6}$ exclues."
           }
         },
         {
@@ -1881,11 +1881,11 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "Une inéquation avec le cosinus",
           "stepTheme": "Une inéquation avec le cosinus",
           "stepBadge": "Une inéquation avec le cosinus",
-          "paragraphText": "• Exercice de fixation : on résout dans $[0 ; 2\\pi]$ l’inéquation du cosinus inférieur ou égal à $-\\frac{\\sqrt{3}}{2}$ en regardant les points du cercle dont l’abscisse ne dépasse pas cette valeur.\nLes points frontières correspondent aux angles $\\frac{5\\pi}{6}$ et $\\frac{7\\pi}{6}$, qui sont inclus car l’inégalité est large. Pour la tangente, la leçon donne aussi, dans $]-\\pi ; \\pi]$, l’ensemble des solutions de l’inéquation de tangente inférieure à $1$.",
+          "paragraphText": "• Exemple : on résout dans $[0 ; 2\\pi]$ l’inéquation $\\cos x \\leq -\\frac{\\sqrt{3}}{2}$ en regardant les points du cercle dont l’abscisse ne dépasse pas cette valeur.\nLes points frontières correspondent aux angles $\\frac{5\\pi}{6}$ et $\\frac{7\\pi}{6}$, qui sont inclus car l’inégalité est large.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p08_q8",
             "type": "mcq",
-            "prompt": "L’ensemble des solutions de cette inéquation dans $[0 ; 2\\pi]$ est :",
+            "prompt": "L’ensemble des solutions de l’inéquation $\\cos x \\leq -\\frac{\\sqrt{3}}{2}$ dans $[0 ; 2\\pi]$ est :",
             "options": [
               "$[0 ; \\frac{5\\pi}{6}]$",
               "$[\\frac{7\\pi}{6} ; 2\\pi]$",
@@ -1893,7 +1893,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
               "$]-\\pi ; \\pi]$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est la solution donnée pour la deuxième inéquation : le petit arc à gauche de l’abscisse $-\\frac{\\sqrt{3}}{2}$, bornes incluses."
+            "explanation": "On garde le petit arc du cercle à gauche de l’abscisse $-\\frac{\\sqrt{3}}{2}$, bornes $\\frac{5\\pi}{6}$ et $\\frac{7\\pi}{6}$ incluses."
           }
         }
       ],
@@ -1922,7 +1922,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "$x = \\frac{\\pi}{3} + k\\pi$ seulement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est la solution a) du corrigé, obtenue avec $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$."
+          "explanation": "Comme $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$, on obtient $x = \\frac{\\pi}{3} + 2k\\pi$ ou $x = -\\frac{\\pi}{3} + 2k\\pi$."
         },
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p08_q3",
@@ -1935,7 +1935,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "$-\\frac{\\sqrt{3}}{2}$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le sinus de $-\\frac{2\\pi}{3}$ est l’opposé de celui de $\\frac{2\\pi}{3}$, soit $-\\frac{\\sqrt{3}}{2}$ : c’est l’angle utilisé dans la solution b)."
+          "explanation": "Le sinus de $-\\frac{2\\pi}{3}$ est l’opposé de celui de $\\frac{2\\pi}{3}$, soit $-\\frac{\\sqrt{3}}{2}$ : c’est l’angle qui sert à résoudre $\\sin x = -\\frac{\\sqrt{3}}{2}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p08_q4",
@@ -1948,7 +1948,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "$x = \\frac{3\\pi}{4} + k\\pi$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la solution c) du corrigé : la période de la tangente donne des solutions espacées de $k\\pi$."
+          "explanation": "Comme $\\tan\\frac{\\pi}{4} = 1$, la période $\\pi$ de la tangente donne $x = \\frac{\\pi}{4} + k\\pi$."
         },
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p08_q5",
@@ -1979,7 +1979,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p08_q7",
           "type": "mcq",
-          "prompt": "L’ensemble des solutions de cette inéquation dans $]-\\pi ; \\pi]$ est :",
+          "prompt": "L’ensemble des solutions de l’inéquation $\\sin x > -\\frac{1}{2}$ dans $]-\\pi ; \\pi]$ est :",
           "options": [
             "$]-\\pi ; -\\frac{5\\pi}{6}[ \\cup ]-\\frac{\\pi}{6} ; \\pi]$",
             "$]-\\frac{5\\pi}{6} ; -\\frac{\\pi}{6}[$",
@@ -1987,12 +1987,12 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "$]-\\frac{\\pi}{6} ; \\frac{\\pi}{6}[$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la solution donnée pour la première inéquation : le grand arc au-dessus de l’ordonnée $-\\frac{1}{2}$."
+          "explanation": "On garde le grand arc du cercle situé au-dessus de l’ordonnée $-\\frac{1}{2}$, bornes $-\\frac{5\\pi}{6}$ et $-\\frac{\\pi}{6}$ exclues."
         },
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p08_q8",
           "type": "mcq",
-          "prompt": "L’ensemble des solutions de cette inéquation dans $[0 ; 2\\pi]$ est :",
+          "prompt": "L’ensemble des solutions de l’inéquation $\\cos x \\leq -\\frac{\\sqrt{3}}{2}$ dans $[0 ; 2\\pi]$ est :",
           "options": [
             "$[0 ; \\frac{5\\pi}{6}]$",
             "$[\\frac{7\\pi}{6} ; 2\\pi]$",
@@ -2000,7 +2000,7 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "$]-\\pi ; \\pi]$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est la solution donnée pour la deuxième inéquation : le petit arc à gauche de l’abscisse $-\\frac{\\sqrt{3}}{2}$, bornes incluses."
+          "explanation": "On garde le petit arc du cercle à gauche de l’abscisse $-\\frac{\\sqrt{3}}{2}$, bornes $\\frac{5\\pi}{6}$ et $\\frac{7\\pi}{6}$ incluses."
         }
       ]
     }

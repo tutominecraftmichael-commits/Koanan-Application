@@ -268,7 +268,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La moyenne de la série (exercice de fixation)",
+        "title": "La moyenne de la série",
         "statement": "Pour les classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$ et $[14 ; 21[$, d'effectifs $12$, $28$, $32$, $24$ et $8$, calcule la moyenne de la série.",
         "methodSteps": [
           "On écrit les centres : $3$, $6{,}5$, $10{,}5$, $13{,}5$ et $17{,}5$, et l'effectif total $N = 104$.",
@@ -347,7 +347,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "stepTitle": "Préparer le calcul de la moyenne",
           "stepTheme": "Préparer le calcul de la moyenne",
           "stepBadge": "Préparer le calcul de la moyenne",
-          "paragraphText": "• Méthode de l'exercice de fixation : on complète le tableau avec les centres des classes et l'effectif total $N = 104$.\nOn calcule ensuite les produits des effectifs par les centres, classe par classe.",
+          "paragraphText": "• Exemple : pour les classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$ et $[14 ; 21[$, d'effectifs $12$, $28$, $32$, $24$ et $8$, on complète le tableau avec les centres des classes et l'effectif total $N = 104$.\nOn calcule ensuite les produits des effectifs par les centres, classe par classe.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p02_q4",
             "type": "mcq",
@@ -368,11 +368,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "stepTitle": "La moyenne de la série de l'exemple",
           "stepTheme": "La moyenne de la série de l'exemple",
           "stepBadge": "La moyenne de la série de l'exemple",
-          "paragraphText": "• Exercice de fixation : la somme des produits effectifs par centres vaut $1018$ pour un effectif total de $104$.\nLa moyenne de la série s'en déduit par une division.",
+          "paragraphText": "• Exemple : pour les classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$ et $[14 ; 21[$, d'effectifs $12$, $28$, $32$, $24$ et $8$, la somme des produits effectifs par centres vaut $1018$ pour un effectif total de $104$.\nLa moyenne de la série s'en déduit par une division.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p02_q5",
             "type": "mcq",
-            "prompt": "Que vaut la moyenne de la série de l'exemple, d'effectif total $104$ ?",
+            "prompt": "Dans une série regroupée en classes, d'effectif total $104$, la somme des produits des effectifs par les centres vaut $1018$. Que vaut la moyenne de la série ?",
             "options": [
               "$10{,}5$",
               "$13{,}5$",
@@ -380,7 +380,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
               "$9{,}79$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "La moyenne vaut environ $9{,}79$, résultat donné par l'exercice de fixation de la leçon."
+            "explanation": "On divise la somme des produits par l'effectif total : $\\frac{1018}{104} \\approx 9{,}79$."
           }
         },
         {
@@ -461,7 +461,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p02_q5",
           "type": "mcq",
-          "prompt": "Que vaut la moyenne de la série de l'exemple, d'effectif total $104$ ?",
+          "prompt": "Dans une série regroupée en classes, d'effectif total $104$, la somme des produits des effectifs par les centres vaut $1018$. Que vaut la moyenne de la série ?",
           "options": [
             "$10{,}5$",
             "$13{,}5$",
@@ -469,7 +469,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
             "$9{,}79$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "La moyenne vaut environ $9{,}79$, résultat donné par l'exercice de fixation de la leçon."
+          "explanation": "On divise la somme des produits par l'effectif total : $\\frac{1018}{104} \\approx 9{,}79$."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p02_q6",
@@ -955,7 +955,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
       "keyRule": "Histogramme égale rectangles d'aire proportionnelle ; polygone égale milieux des sommets joints ; courbe cumulative égale cumuls reliés.",
       "formulas": [],
       "workedExample": {
-        "title": "Compléter le tableau d'un histogramme (exercice de fixation)",
+        "title": "Compléter le tableau d'un histogramme",
         "statement": "On donne les classes $[2 ; 3[$, $[3 ; 4{,}5[$, $[4{,}5 ; 5{,}5[$, $[5{,}5 ; 6[$ et $[6 ; 8[$, de fréquences $0{,}15$, $0{,}35$, $0{,}25$, $0{,}1$ et $0{,}15$. Complète le tableau avec les amplitudes, les centres et les densités, en vue de construire l'histogramme des fréquences.",
         "methodSteps": [
           "Les amplitudes sont $1$, $1{,}5$, $1$, $0{,}5$ et $2$.",
@@ -1013,7 +1013,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "stepTitle": "Compléter un tableau avant l'histogramme",
           "stepTheme": "Compléter un tableau avant l'histogramme",
           "stepBadge": "Compléter un tableau avant l'histogramme",
-          "paragraphText": "• Exercice de fixation : pour les classes $[2 ; 3[$, $[3 ; 4{,}5[$, $[4{,}5 ; 5{,}5[$, $[5{,}5 ; 6[$ et $[6 ; 8[$, de fréquences $0{,}15$, $0{,}35$, $0{,}25$, $0{,}1$ et $0{,}15$, on calcule d'abord les amplitudes, les centres et les densités.\nLes amplitudes sont $1$, $1{,}5$, $1$, $0{,}5$ et $2$.",
+          "paragraphText": "• Exemple : pour les classes $[2 ; 3[$, $[3 ; 4{,}5[$, $[4{,}5 ; 5{,}5[$, $[5{,}5 ; 6[$ et $[6 ; 8[$, de fréquences $0{,}15$, $0{,}35$, $0{,}25$, $0{,}1$ et $0{,}15$, on calcule d'abord les amplitudes, les centres et les densités.\nLes amplitudes sont $1$, $1{,}5$, $1$, $0{,}5$ et $2$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p05_q3",
             "type": "mcq",
@@ -1025,7 +1025,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
               "Environ $0{,}23$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "La densité est le quotient de la fréquence par l'amplitude : elle vaut environ $0{,}23$ d'après la correction de la leçon."
+            "explanation": "La densité est le quotient de la fréquence par l'amplitude : $\\frac{0{,}35}{1{,}5} \\approx 0{,}23$."
           }
         },
         {
@@ -1076,7 +1076,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "stepTitle": "Les fréquences cumulées croissantes",
           "stepTheme": "Les fréquences cumulées croissantes",
           "stepBadge": "Les fréquences cumulées croissantes",
-          "paragraphText": "• Exercice de fixation : pour les classes $[2 ; 3[$, $[3 ; 4{,}5[$, $[4{,}5 ; 5{,}5[$, $[5{,}5 ; 6[$ et $[6 ; 8[$, les fréquences sont $0{,}15$, $0{,}35$, $0{,}25$, $0{,}1$ et $0{,}15$.\nLes fréquences cumulées croissantes sont donc $0{,}15$, $0{,}5$, $0{,}75$, $0{,}85$ et $1$.",
+          "paragraphText": "• Exemple : pour les classes $[2 ; 3[$, $[3 ; 4{,}5[$, $[4{,}5 ; 5{,}5[$, $[5{,}5 ; 6[$ et $[6 ; 8[$, les fréquences sont $0{,}15$, $0{,}35$, $0{,}25$, $0{,}1$ et $0{,}15$.\nLes fréquences cumulées croissantes sont donc $0{,}15$, $0{,}5$, $0{,}75$, $0{,}85$ et $1$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p05_q6",
             "type": "mcq",
@@ -1130,7 +1130,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
             "Environ $0{,}23$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "La densité est le quotient de la fréquence par l'amplitude : elle vaut environ $0{,}23$ d'après la correction de la leçon."
+          "explanation": "La densité est le quotient de la fréquence par l'amplitude : $\\frac{0{,}35}{1{,}5} \\approx 0{,}23$."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p05_q4",
@@ -1193,7 +1193,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Variance et écart type du temps de sport (exercice de fixation)",
+        "title": "Variance et écart type du temps de sport",
         "statement": "Pour $125$ élèves, le temps de sport hebdomadaire est regroupé dans les classes $[0 ; 20[$, $[20 ; 40[$, $[40 ; 60[$, $[60 ; 100[$, $[100 ; 140[$ et $[140 ; 200[$, d'effectifs $35$, $41$, $30$, $12$, $5$ et $2$. Calcule la variance puis l'écart type de cette série.",
         "methodSteps": [
           "Les centres sont $10$, $30$, $50$, $80$, $120$ et $170$ et la moyenne vaut $39{,}84$.",
@@ -1251,11 +1251,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "stepTitle": "Préparer le calcul avec les centres",
           "stepTheme": "Préparer le calcul avec les centres",
           "stepBadge": "Préparer le calcul avec les centres",
-          "paragraphText": "• Exercice de fixation : pour le temps de sport de $125$ élèves, les classes sont $[0 ; 20[$, $[20 ; 40[$, $[40 ; 60[$, $[60 ; 100[$, $[100 ; 140[$ et $[140 ; 200[$, d'effectifs $35$, $41$, $30$, $12$, $5$ et $2$.\nLes centres correspondants sont $10$, $30$, $50$, $80$, $120$ et $170$, et la moyenne vaut $39{,}84$.",
+          "paragraphText": "• Exemple : pour le temps de sport hebdomadaire de $125$ élèves, les classes sont $[0 ; 20[$, $[20 ; 40[$, $[40 ; 60[$, $[60 ; 100[$, $[100 ; 140[$ et $[140 ; 200[$, d'effectifs $35$, $41$, $30$, $12$, $5$ et $2$.\nLes centres correspondants sont $10$, $30$, $50$, $80$, $120$ et $170$, et la moyenne vaut $39{,}84$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p06_q3",
             "type": "mcq",
-            "prompt": "Quel est le centre de la classe $[60 ; 100[$ dans l'exercice sur le temps de sport ?",
+            "prompt": "Le temps de sport de $125$ élèves est regroupé en classes ; l'une d'elles est $[60 ; 100[$. Quel est le centre de cette classe ?",
             "options": [
               "$60$",
               "$100$",
@@ -1272,11 +1272,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "stepTitle": "La variance du temps de sport",
           "stepTheme": "La variance du temps de sport",
           "stepBadge": "La variance du temps de sport",
-          "paragraphText": "• Suite de l'exercice : en appliquant l'autre formule avec la moyenne $39{,}84$, on obtient la variance de la série du temps de sport.\nElle vaut environ $988{,}77$.",
+          "paragraphText": "• Suite de l'exemple : la somme des produits des effectifs par les carrés des centres vaut $322\\,000$ pour $125$ élèves. Avec la formule $V = \\frac{1}{N}\\sum n_i x_i^2 - \\bar{x}^2$ et la moyenne $39{,}84$, on obtient la variance.\nElle vaut environ $988{,}77$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p06_q4",
             "type": "mcq",
-            "prompt": "Que vaut la variance de la série du temps de sport, de moyenne $39{,}84$ ?",
+            "prompt": "Pour le temps de sport de $125$ élèves, la somme des produits des effectifs par les carrés des centres vaut $322\\,000$ et la moyenne vaut $39{,}84$. Que vaut la variance de la série ?",
             "options": [
               "Environ $988{,}77$",
               "Environ $31{,}44$",
@@ -1284,7 +1284,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
               "Environ $23{,}17$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le calcul de l'exercice de fixation donne une variance d'environ $988{,}77$ ; $31{,}44$ est l'écart type."
+            "explanation": "On calcule $V = \\frac{322\\,000}{125} - 39{,}84^2 = 2576 - 1587{,}23 \\approx 988{,}77$ ; $31{,}44$ est l'écart type, racine carrée de la variance."
           }
         },
         {
@@ -1360,7 +1360,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p06_q3",
           "type": "mcq",
-          "prompt": "Quel est le centre de la classe $[60 ; 100[$ dans l'exercice sur le temps de sport ?",
+          "prompt": "Le temps de sport de $125$ élèves est regroupé en classes ; l'une d'elles est $[60 ; 100[$. Quel est le centre de cette classe ?",
           "options": [
             "$60$",
             "$100$",
@@ -1373,7 +1373,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p06_q4",
           "type": "mcq",
-          "prompt": "Que vaut la variance de la série du temps de sport, de moyenne $39{,}84$ ?",
+          "prompt": "Pour le temps de sport de $125$ élèves, la somme des produits des effectifs par les carrés des centres vaut $322\\,000$ et la moyenne vaut $39{,}84$. Que vaut la variance de la série ?",
           "options": [
             "Environ $988{,}77$",
             "Environ $31{,}44$",
@@ -1381,7 +1381,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
             "Environ $23{,}17$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le calcul de l'exercice de fixation donne une variance d'environ $988{,}77$ ; $31{,}44$ est l'écart type."
+          "explanation": "On calcule $V = \\frac{322\\,000}{125} - 39{,}84^2 = 2576 - 1587{,}23 \\approx 988{,}77$ ; $31{,}44$ est l'écart type, racine carrée de la variance."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p06_q5",
@@ -1431,8 +1431,8 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'écart interquartile du temps de sport (exercice de fixation)",
-        "statement": "Pour la série du temps de sport de $125$ élèves, calcule l'écart interquartile.",
+        "title": "L'écart interquartile du temps de sport",
+        "statement": "Pour $125$ élèves, le temps de sport hebdomadaire est regroupé dans les classes $[0 ; 20[$, $[20 ; 40[$, $[40 ; 60[$, $[60 ; 100[$, $[100 ; 140[$ et $[140 ; 200[$, d'effectifs $35$, $41$, $30$, $12$, $5$ et $2$. Calcule l'écart interquartile.",
         "methodSteps": [
           "Les effectifs cumulés croissants sont $35$, $76$, $106$, $118$, $123$ et $125$.",
           "Le rang de $Q_1$ est $31{,}25$ : $Q_1$ est dans $[0 ; 20[$ et vaut environ $17{,}86$ par interpolation.",
@@ -1468,11 +1468,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "stepTitle": "L'écart absolu moyen du temps de sport",
           "stepTheme": "L'écart absolu moyen du temps de sport",
           "stepBadge": "L'écart absolu moyen du temps de sport",
-          "paragraphText": "• Exercice de fixation : pour la série du temps de sport, de moyenne $39{,}84$, la somme des produits des effectifs par les écarts absolus vaut $2895{,}68$ pour $125$ élèves.\nL'écart absolu moyen s'en déduit par une division.",
+          "paragraphText": "• Exemple : pour le temps de sport de $125$ élèves, de moyenne $39{,}84$, la somme des produits des effectifs par les écarts absolus à la moyenne vaut $2895{,}68$.\nL'écart absolu moyen s'en déduit par une division.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p07_q2",
             "type": "mcq",
-            "prompt": "Que vaut l'écart absolu moyen de la série du temps de sport ?",
+            "prompt": "Pour le temps de sport de $125$ élèves, la somme des produits des effectifs par les écarts absolus à la moyenne vaut $2895{,}68$. Que vaut l'écart absolu moyen ?",
             "options": [
               "Environ $31{,}44$",
               "Environ $988{,}77$",
@@ -1510,11 +1510,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "stepTitle": "Les quartiles du temps de sport",
           "stepTheme": "Les quartiles du temps de sport",
           "stepBadge": "Les quartiles du temps de sport",
-          "paragraphText": "• Exercice de fixation : pour la série du temps de sport, les effectifs cumulés croissants sont $35$, $76$, $106$, $118$, $123$ et $125$.\nLe rang du premier quartile est $31{,}25$ et celui du troisième quartile est $93{,}75$.",
+          "paragraphText": "• Exemple : pour le temps de sport de $125$ élèves, de classes $[0 ; 20[$, $[20 ; 40[$, $[40 ; 60[$, $[60 ; 100[$, $[100 ; 140[$ et $[140 ; 200[$, les effectifs cumulés croissants sont $35$, $76$, $106$, $118$, $123$ et $125$.\nLe rang du premier quartile est $31{,}25$ et celui du troisième quartile est $93{,}75$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p07_q4",
             "type": "mcq",
-            "prompt": "Dans quelle classe le premier quartile de la série du temps de sport se situe-t-il ?",
+            "prompt": "Le temps de sport de $125$ élèves est regroupé dans les classes $[0 ; 20[$, $[20 ; 40[$, $[40 ; 60[$, … d'effectifs cumulés croissants $35$, $76$, $106$, … Le rang du premier quartile est $31{,}25$. Dans quelle classe le premier quartile se situe-t-il ?",
             "options": [
               "$[20 ; 40[$",
               "$[40 ; 60[$",
@@ -1585,7 +1585,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p07_q2",
           "type": "mcq",
-          "prompt": "Que vaut l'écart absolu moyen de la série du temps de sport ?",
+          "prompt": "Pour le temps de sport de $125$ élèves, la somme des produits des effectifs par les écarts absolus à la moyenne vaut $2895{,}68$. Que vaut l'écart absolu moyen ?",
           "options": [
             "Environ $31{,}44$",
             "Environ $988{,}77$",
@@ -1611,7 +1611,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p07_q4",
           "type": "mcq",
-          "prompt": "Dans quelle classe le premier quartile de la série du temps de sport se situe-t-il ?",
+          "prompt": "Le temps de sport de $125$ élèves est regroupé dans les classes $[0 ; 20[$, $[20 ; 40[$, $[40 ; 60[$, … d'effectifs cumulés croissants $35$, $76$, $106$, … Le rang du premier quartile est $31{,}25$. Dans quelle classe le premier quartile se situe-t-il ?",
           "options": [
             "$[20 ; 40[$",
             "$[40 ; 60[$",

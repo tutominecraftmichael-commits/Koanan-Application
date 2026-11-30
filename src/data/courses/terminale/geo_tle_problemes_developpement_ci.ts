@@ -628,7 +628,7 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "stepTitle": "Population jeune : atout ou frein ?",
           "stepTheme": "Population jeune : atout ou frein ?",
           "stepBadge": "Population jeune : atout ou frein ?",
-          "paragraphText": "Dans la leçon 1, la population jeune est un atout (main-d'œuvre abondante).\nIci, sa croissance trop rapide devient un frein quand elle n'est pas formée, soignée et employée.\nAu BAC, nuance : c'est un atout si on l'éduque et lui donne du travail.",
+          "paragraphText": "Dans l'étude des atouts du pays, la population jeune est un atout (main-d'œuvre abondante).\nIci, sa croissance trop rapide devient un frein quand elle n'est pas formée, soignée et employée.\nAu BAC, nuance : c'est un atout si on l'éduque et lui donne du travail.",
           "konanTip": "Une population nombreuse n'est un atout que si elle est formée et employée.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p03_q4",
@@ -1587,7 +1587,7 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
       "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p07",
       "order": 7,
       "title": "Les solutions aux problèmes",
-      "summary": "Les solutions aux problèmes généraux et sectoriels, et l'entraînement à la situation d'évaluation.",
+      "summary": "Les solutions aux problèmes généraux et sectoriels, et l'entraînement au sujet type BAC.",
       "conceptExplanation": "Problèmes généraux : civisme fiscal et épargne (DGI, microfinance), transformation locale des matières premières, maîtrise des naissances et de l'immigration, lutte contre la dégradation de l'environnement.\nSecteur primaire : agriculture moderne et respectueuse de l'environnement, jeunes agriculteurs, riziculture (ADERIZ).\nSecteur secondaire : compétitivité, diversification et déconcentration industrielle, entrepreneurs nationaux.\nSecteur tertiaire : routes et sécurité, tourisme (« Sublime Côte d'Ivoire »), promotion des produits nationaux, lutte contre la fraude.",
       "keyRule": "À chaque problème sa solution : relier précisément l'un à l'autre.",
       "formulas": [],
@@ -1731,9 +1731,9 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
         {
           "stepNumber": 7,
           "stepKind": "methode",
-          "stepTitle": "Situation d'évaluation : proposer des solutions",
-          "stepTheme": "Situation d'évaluation : proposer des solutions",
-          "stepBadge": "Situation d'évaluation : proposer des solutions",
+          "stepTitle": "Sujet type BAC : proposer des solutions",
+          "stepTheme": "Sujet type BAC : proposer des solutions",
+          "stepBadge": "Sujet type BAC : proposer des solutions",
           "paragraphText": "Situation : un conférencier cite l'endettement, la destruction de l'environnement, la faible industrialisation et la démographie galopante.\n1. Problème : les difficultés du développement économique ivoirien.\n2. Commentaire : expliquer chaque difficulté avec un fait chiffré.\n3. Solutions : une solution précise par problème.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p07_q7",

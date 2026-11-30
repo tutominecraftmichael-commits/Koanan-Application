@@ -22,8 +22,8 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
       "keyRule": "Sarcomère = entre deux stries Z ; bande I = actine seule ; bande A = actine et myosine.",
       "formulas": [],
       "workedExample": {
-        "title": "Annoter la fibre musculaire (situation d’évaluation 2 corrigée)",
-        "statement": "Dans le corrigé, annote la portion de fibre : myofibrille, sarcomère, bande claire, bande sombre, zone H, strie Z, actine, myosine, mitochondrie et réticulum sarcoplasmique.",
+        "title": "Annoter la fibre musculaire",
+        "statement": "Une portion de fibre musculaire striée observée au microscope électronique montre plusieurs structures. Cite et situe : myofibrille, sarcomère, bande claire, bande sombre, zone H, strie Z, actine, myosine, mitochondrie et réticulum sarcoplasmique.",
         "methodSteps": [
           "On repère d’abord la myofibrille et le sarcomère délimité par les stries Z.",
           "On distingue ensuite la bande claire I, la bande sombre A et la zone H.",
@@ -71,7 +71,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "Myéline"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé oppose filaments fins d’actine et filaments épais de myosine."
+            "explanation": "Les filaments fins sont l’actine, les filaments épais sont la myosine."
           }
         },
         {
@@ -92,7 +92,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "Aucun filament"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est la composition donnée dans l’analyse du résumé."
+            "explanation": "La bande claire I ne renferme que des filaments d’actine ; la bande sombre A contient actine et myosine."
           }
         },
         {
@@ -113,7 +113,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "Une bande sombre"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la description de l’ultrastructure dans le résumé."
+            "explanation": "La fibre musculaire est une cellule géante allongée et polynucléée, remplie de myofibrilles."
           }
         },
         {
@@ -134,7 +134,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "Le faisceau de fibres"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé associe strie Z à la bande claire et zone H à la bande sombre."
+            "explanation": "La strie Z coupe la bande claire en deux ; la zone H coupe la bande sombre en deux parties égales."
           }
         },
         {
@@ -184,7 +184,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "Myéline"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé oppose filaments fins d’actine et filaments épais de myosine."
+          "explanation": "Les filaments fins sont l’actine, les filaments épais sont la myosine."
         },
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p01_q3",
@@ -197,7 +197,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "Aucun filament"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est la composition donnée dans l’analyse du résumé."
+          "explanation": "La bande claire I ne renferme que des filaments d’actine ; la bande sombre A contient actine et myosine."
         },
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p01_q4",
@@ -210,7 +210,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "Une bande sombre"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la description de l’ultrastructure dans le résumé."
+          "explanation": "La fibre musculaire est une cellule géante allongée et polynucléée, remplie de myofibrilles."
         },
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p01_q5",
@@ -223,7 +223,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "Le faisceau de fibres"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé associe strie Z à la bande claire et zone H à la bande sombre."
+          "explanation": "La strie Z coupe la bande claire en deux ; la zone H coupe la bande sombre en deux parties égales."
         },
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p01_q6",
@@ -249,7 +249,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
       "keyRule": "Contraction = glissement de l’actine sans raccourcissement des filaments ; ATP et Ca2+ commandent attachement, pivotement et détachement.",
       "formulas": [],
       "workedExample": {
-        "title": "Le rôle du calcium (situation d’évaluation 2 corrigée)",
+        "title": "Le rôle du calcium dans la contraction",
         "statement": "On injecte du Ca2+ dans la fibre : le sarcomère, les bandes claires et la zone H diminuent et la bande sombre reste constante. Explique le mécanisme et déduis le rôle du Ca2+.",
         "methodSteps": [
           "Avant injection, la myosine chargée d’ATP ne se fixe pas sur l’actine et le muscle est au repos.",
@@ -298,7 +298,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "La phosphocréatine seule"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé écrit que l’ATP s’hydrolyse en ADP plus Pi plus énergie."
+            "explanation": "L’ATP fixé sur la tête de myosine s’hydrolyse en ADP, Pi et énergie : c’est cette énergie qui fait pivoter la tête."
           }
         },
         {
@@ -319,7 +319,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "L’accumulation d’acide lactique"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la phase de relâchement décrite dans le résumé."
+            "explanation": "Une nouvelle molécule d’ATP se fixe sur la tête de myosine et rompt le pont actomyosine : c’est le relâchement."
           }
         },
         {
@@ -361,16 +361,16 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "La fusion actine-myosine"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé parle d’un glissement de l’actine vers le centre du sarcomère."
+            "explanation": "Les filaments ne raccourcissent pas : l’actine glisse vers le centre du sarcomère."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Le rôle du Ca2+ selon le corrigé",
-          "stepTheme": "Le rôle du Ca2+ selon le corrigé",
-          "stepBadge": "Le rôle du Ca2+ selon le corrigé",
-          "paragraphText": "Exemple du corrigé : en présence de calcium, la troponine change de configuration et libère l’actine qui va interagir avec la myosine.\nSans Ca2+, la myosine chargée d’ATP ne se fixe pas sur l’actine.",
+          "stepTitle": "Le rôle du Ca2+",
+          "stepTheme": "Le rôle du Ca2+",
+          "stepBadge": "Le rôle du Ca2+",
+          "paragraphText": "Exemple : en présence de calcium, la troponine change de configuration et libère l’actine qui va interagir avec la myosine.\nSans Ca2+, la myosine chargée d’ATP ne se fixe pas sur l’actine.",
           "exercise": {
             "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p02_q6",
             "type": "mcq",
@@ -382,7 +382,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "Remplacer la myosine"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la déduction du corrigé de la situation 2."
+            "explanation": "Le Ca2+ libère les sites de l’actine : il permet l’interaction entre actine et myosine, donc la contraction."
           }
         }
       ],
@@ -411,7 +411,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "La phosphocréatine seule"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé écrit que l’ATP s’hydrolyse en ADP plus Pi plus énergie."
+          "explanation": "L’ATP fixé sur la tête de myosine s’hydrolyse en ADP, Pi et énergie : c’est cette énergie qui fait pivoter la tête."
         },
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p02_q3",
@@ -424,7 +424,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "L’accumulation d’acide lactique"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la phase de relâchement décrite dans le résumé."
+          "explanation": "Une nouvelle molécule d’ATP se fixe sur la tête de myosine et rompt le pont actomyosine : c’est le relâchement."
         },
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p02_q4",
@@ -450,7 +450,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "La fusion actine-myosine"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé parle d’un glissement de l’actine vers le centre du sarcomère."
+          "explanation": "Les filaments ne raccourcissent pas : l’actine glisse vers le centre du sarcomère."
         },
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p02_q6",
@@ -463,7 +463,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "Remplacer la myosine"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la déduction du corrigé de la situation 2."
+          "explanation": "Le Ca2+ libère les sites de l’actine : il permet l’interaction entre actine et myosine, donc la contraction."
         }
       ]
     },
@@ -477,7 +477,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
       "formulas": [],
       "workedExample": {
         "title": "Exploiter le tableau des constituants chimiques",
-        "statement": "À partir du tableau du document 1, analyse les variations du repos à l’activité et explique la constance de l’ATP.",
+        "statement": "Dans un muscle, on mesure du repos à l’activité : oxygène utilisé de 0,307 à 5,207 litres, glucose utilisé de 2,042 à 8,432 grammes, acide lactique produit de 0,5 à 1,5 gramme ; le glycogène baisse et l’ATP reste à 2 grammes. Analyse ces variations et explique la constance de l’ATP.",
         "methodSteps": [
           "On compare d’abord les valeurs au repos et en activité pour l’oxygène, le dioxyde de carbone, le glucose, l’acide lactique, le glycogène et l’ATP.",
           "On constate des augmentations, une baisse du glycogène et une constance de l’ATP.",
@@ -496,7 +496,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
           "exercise": {
             "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p03_q1",
             "type": "mcq",
-            "prompt": "Dans le tableau du document 1, la quantité d’ATP du repos à l’activité :",
+            "prompt": "Dans un muscle, la quantité d’ATP vaut 2 grammes au repos et 2 grammes en activité. Du repos à l’activité, elle :",
             "options": [
               "Augmente",
               "Diminue",
@@ -525,7 +525,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "Devient du glycogène"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est l’analyse du tableau du document 1."
+            "explanation": "Le glucose utilisé passe de 2,042 grammes au repos à 8,432 grammes en activité : il augmente."
           }
         },
         {
@@ -546,7 +546,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "ATP direct sans intermédiaire"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé nomme glycogénolyse cette dégradation."
+            "explanation": "Cette dégradation du glycogène en glucose s’appelle la glycogénolyse."
           }
         },
         {
@@ -555,7 +555,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
           "stepTitle": "Lire un tableau de variation",
           "stepTheme": "Lire un tableau de variation",
           "stepBadge": "Lire un tableau de variation",
-          "paragraphText": "Méthode : pour chaque constituant, on compare repos et activité, puis on regroupe augmentations, baisse et constance avant d’interpréter.\nC’est la démarche d’analyse du document 1.",
+          "paragraphText": "Méthode : pour chaque constituant, on compare repos et activité, puis on regroupe augmentations, baisse et constance avant d’interpréter.\nCette démarche s’applique à tout tableau de mesures.",
           "exercise": {
             "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p03_q4",
             "type": "mcq",
@@ -588,15 +588,15 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "Aucun phénomène chimique n’a lieu"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est l’interprétation exacte du résumé."
+            "explanation": "L’ATP est consommé puis régénéré au même rythme : son taux reste constant."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Les valeurs du tableau du document 1",
-          "stepTheme": "Les valeurs du tableau du document 1",
-          "stepBadge": "Les valeurs du tableau du document 1",
+          "stepTitle": "Les mesures du repos à l’activité",
+          "stepTheme": "Les mesures du repos à l’activité",
+          "stepBadge": "Les mesures du repos à l’activité",
           "paragraphText": "Exemple : l’oxygène utilisé passe de 0,307 litre au repos à 5,207 litres en activité et le glucose utilisé de 2,042 grammes à 8,432 grammes.\nL’acide lactique produit passe de 0,5 gramme à 1,5 gramme, tandis que l’ATP reste à 2 grammes.",
           "exercise": {
             "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p03_q6",
@@ -609,7 +609,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "2 grammes"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les valeurs lues dans le document 1."
+            "explanation": "L’acide lactique produit passe de 0,5 gramme au repos à 1,5 gramme en activité."
           }
         }
       ],
@@ -617,7 +617,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p03_q1",
           "type": "mcq",
-          "prompt": "Dans le tableau du document 1, la quantité d’ATP du repos à l’activité :",
+          "prompt": "Dans un muscle, la quantité d’ATP vaut 2 grammes au repos et 2 grammes en activité. Du repos à l’activité, elle :",
           "options": [
             "Augmente",
             "Diminue",
@@ -638,7 +638,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "Devient du glycogène"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est l’analyse du tableau du document 1."
+          "explanation": "Le glucose utilisé passe de 2,042 grammes au repos à 8,432 grammes en activité : il augmente."
         },
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p03_q3",
@@ -651,7 +651,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "ATP direct sans intermédiaire"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé nomme glycogénolyse cette dégradation."
+          "explanation": "Cette dégradation du glycogène en glucose s’appelle la glycogénolyse."
         },
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p03_q4",
@@ -677,7 +677,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "Aucun phénomène chimique n’a lieu"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est l’interprétation exacte du résumé."
+          "explanation": "L’ATP est consommé puis régénéré au même rythme : son taux reste constant."
         },
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p03_q6",
@@ -690,7 +690,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "2 grammes"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les valeurs lues dans le document 1."
+          "explanation": "L’acide lactique produit passe de 0,5 gramme au repos à 1,5 gramme en activité."
         }
       ]
     },
@@ -703,7 +703,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
       "keyRule": "Voies rapides : 2 ADP donnent ATP plus AMP par la myokinase ; ADP plus phosphocréatine donnent ATP plus créatine.",
       "formulas": [],
       "workedExample": {
-        "title": "Associer les voies de régénération (activité d’application 1)",
+        "title": "Associer les voies de régénération",
         "statement": "Associe voies lentes et voies rapides aux mécanismes proposés : myokinase, respiration, phosphocréatine et fermentation, en suivant la logique du cours.",
         "methodSteps": [
           "Les voies rapides utilisent des réactions immédiates : myokinase et phosphocréatine.",
@@ -719,7 +719,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
           "stepTitle": "La voie de la myokinase",
           "stepTheme": "La voie de la myokinase",
           "stepBadge": "La voie de la myokinase",
-          "paragraphText": "• Voie de la myokinase : deux molécules d’ADP donnent, en présence de l’enzyme myokinase, une molécule d’ATP et une molécule d’AMP.\nC’est la première voie rapide citée dans le résumé.",
+          "paragraphText": "• Voie de la myokinase : deux molécules d’ADP donnent, en présence de l’enzyme myokinase, une molécule d’ATP et une molécule d’AMP.\nC’est la première voie rapide de régénération de l’ATP.",
           "exercise": {
             "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p04_q1",
             "type": "mcq",
@@ -731,7 +731,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "Le glucose en glycogène"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est l’équation écrite dans le résumé."
+            "explanation": "En présence de myokinase : 2 ADP donnent 1 ATP et 1 AMP."
           }
         },
         {
@@ -773,7 +773,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "Passent par la mitochondrie"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est le contraste construit par le résumé entre voies rapides et lentes."
+            "explanation": "Les voies rapides utilisent ADP et phosphocréatine déjà présents ; les voies lentes doivent dégrader le glucose."
           }
         },
         {
@@ -794,16 +794,16 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "Fermentaire"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’activité d’application associe la phosphocréatine aux mécanismes rapides dans la logique du cours."
+            "explanation": "La phosphocréatine est déjà présente dans le muscle : elle régénère l’ATP immédiatement, c’est une voie rapide."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "piege",
-          "stepTitle": "Le corrigé imprimé de l’activité 1 est à signaler",
-          "stepTheme": "Le corrigé imprimé de l’activité 1 est à signaler",
-          "stepBadge": "Le corrigé imprimé de l’activité 1 est à signaler",
-          "paragraphText": "Piège relevé dans la source : le corrigé imprimé de l’activité d’application 1 écrit 1-A et C et 2-B et D, alors que la question numérote 1 pour les voies lentes et 2 pour les voies rapides.\nLu littéralement, ce corrigé inverse donc les associations attendues d’après le cours.",
+          "stepTitle": "Ne pas inverser voies lentes et voies rapides",
+          "stepTheme": "Ne pas inverser voies lentes et voies rapides",
+          "stepBadge": "Ne pas inverser voies lentes et voies rapides",
+          "paragraphText": "Piège : on inverse facilement les deux groupes de voies.\nVoies rapides : myokinase et phosphocréatine ; voies lentes : respiration et fermentation, qui dégradent le glucose.",
           "exercise": {
             "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p04_q5",
             "type": "mcq",
@@ -824,7 +824,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
           "stepTitle": "Reconstituer la phosphocréatine",
           "stepTheme": "Reconstituer la phosphocréatine",
           "stepBadge": "Reconstituer la phosphocréatine",
-          "paragraphText": "Exemple de l’activité 2 corrigée : l’énergie libérée par les dégradations sert à fabriquer l’ATP et à reconstituer la phosphocréatine.\nLa réserve de phosphocréatine, utilisée par la voie rapide, est donc rechargeable par les voies lentes.",
+          "paragraphText": "Exemple : l’énergie libérée par les dégradations de la voie respiratoire sert à fabriquer l’ATP et à reconstituer la phosphocréatine.\nLa réserve de phosphocréatine, utilisée par la voie rapide, est donc rechargeable par les voies lentes.",
           "exercise": {
             "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p04_q6",
             "type": "mcq",
@@ -836,7 +836,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "Synapses"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est le texte complété de l’activité d’application 2."
+            "explanation": "L’énergie des dégradations respiratoires recharge la réserve de phosphocréatine."
           }
         }
       ],
@@ -852,7 +852,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "Le glucose en glycogène"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est l’équation écrite dans le résumé."
+          "explanation": "En présence de myokinase : 2 ADP donnent 1 ATP et 1 AMP."
         },
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p04_q2",
@@ -878,7 +878,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "Passent par la mitochondrie"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est le contraste construit par le résumé entre voies rapides et lentes."
+          "explanation": "Les voies rapides utilisent ADP et phosphocréatine déjà présents ; les voies lentes doivent dégrader le glucose."
         },
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p04_q4",
@@ -891,7 +891,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "Fermentaire"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’activité d’application associe la phosphocréatine aux mécanismes rapides dans la logique du cours."
+          "explanation": "La phosphocréatine est déjà présente dans le muscle : elle régénère l’ATP immédiatement, c’est une voie rapide."
         },
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p04_q5",
@@ -917,7 +917,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "Synapses"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est le texte complété de l’activité d’application 2."
+          "explanation": "L’énergie des dégradations respiratoires recharge la réserve de phosphocréatine."
         }
       ]
     },
@@ -926,18 +926,18 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
       "order": 5,
       "title": "Les voies lentes : fermentation lactique et respiration",
       "summary": "Le glucose issu du glycogène est dégradé par glycolyse, puis par fermentation lactique sans oxygène ou par respiration avec oxygène.",
-      "conceptExplanation": "Lors de la contraction, le glycogène se dégrade pour donner du glucose : c’est la glycogénolyse. Le glucose se dégrade à son tour pour donner de l’acide pyruvique : c’est la glycolyse.\nEn absence ou insuffisance d’oxygène, en anaérobiose, l’acide pyruvique subit la fermentation lactique et donne l’acide lactique avec une faible quantité d’ATP, car la dégradation du glucose est partielle. L’accumulation de l’acide lactique baisse le pH musculaire, ce qui entraîne la fatigue musculaire.\nEn présence d’une quantité suffisante d’oxygène, l’acide pyruvique est oxydé au niveau des mitochondries en dioxyde de carbone et en eau, avec une grande quantité d’ATP car la dégradation du glucose est totale : c’est la voie de la respiration ou des oxydations respiratoires.\nLe résumé donne pour la voie respiratoire l’équation du glucose avec 6 oxygènes donnant 6 dioxydes de carbone, 6 eaux et 38 ATP.",
+      "conceptExplanation": "Lors de la contraction, le glycogène se dégrade pour donner du glucose : c’est la glycogénolyse. Le glucose se dégrade à son tour pour donner de l’acide pyruvique : c’est la glycolyse.\nEn absence ou insuffisance d’oxygène, en anaérobiose, l’acide pyruvique subit la fermentation lactique et donne l’acide lactique avec une faible quantité d’ATP, car la dégradation du glucose est partielle. L’accumulation de l’acide lactique baisse le pH musculaire, ce qui entraîne la fatigue musculaire.\nEn présence d’une quantité suffisante d’oxygène, l’acide pyruvique est oxydé au niveau des mitochondries en dioxyde de carbone et en eau, avec une grande quantité d’ATP car la dégradation du glucose est totale : c’est la voie de la respiration ou des oxydations respiratoires.\nBilan de la voie respiratoire : une molécule de glucose et 6 dioxygènes donnent 6 dioxydes de carbone, 6 eaux et 38 ATP.",
       "keyRule": "Sans oxygène suffisant : acide lactique, peu d’ATP et fatigue ; avec oxygène : dégradation totale et beaucoup d’ATP.",
       "formulas": [],
       "workedExample": {
-        "title": "Le lactate chez le sujet entraîné et non entraîné (situation d’évaluation)",
+        "title": "Le lactate chez le sujet entraîné et non entraîné",
         "statement": "Compare la production de lactate selon la vitesse de course chez un sujet entraîné et un sujet non entraîné, puis explique les variations.",
         "methodSteps": [
           "Chez le sujet entraîné, le lactate augmente progressivement avec la vitesse ; chez le non entraîné, il augmente rapidement jusqu’à l’arrêt.",
           "L’activité intense consomme le dioxygène disponible et provoque la fermentation de l’acide pyruvique en acide lactique.",
           "L’acide lactique entraîne la fatigue, et le manque d’entraînement favorise l’arrêt."
         ],
-        "conclusion": "Le manque d’entraînement a pour conséquences courbatures, crampes et claquage selon le corrigé."
+        "conclusion": "Le manque d’entraînement a pour conséquences courbatures, crampes et claquage."
       },
       "structuredSteps": [
         {
@@ -979,7 +979,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "Repos complet uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé la situe en anaérobiose."
+            "explanation": "La fermentation lactique se produit en anaérobiose, c’est-à-dire sans oxygène suffisant."
           }
         },
         {
@@ -988,11 +988,11 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
           "stepTitle": "Acide lactique, pH et fatigue",
           "stepTheme": "Acide lactique, pH et fatigue",
           "stepBadge": "Acide lactique, pH et fatigue",
-          "paragraphText": "L’accumulation de l’acide lactique baisse le pH musculaire.\nCette baisse de pH entraîne la fatigue musculaire, comme le confirme la situation d’évaluation sur le lactate.",
+          "paragraphText": "L’accumulation de l’acide lactique baisse le pH musculaire.\nCette baisse de pH entraîne la fatigue musculaire : un sujet non entraîné, qui produit plus de lactate, se fatigue plus vite.",
           "exercise": {
             "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p05_q3",
             "type": "mcq",
-            "prompt": "La fatigue musculaire dans le résumé est liée à :",
+            "prompt": "La fatigue musculaire est liée à :",
             "options": [
               "La hausse du pH",
               "L’accumulation d’acide lactique qui baisse le pH",
@@ -1021,7 +1021,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "Vaisseaux sanguins"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’activité 2 corrigée place cette oxydation dans les mitochondries."
+            "explanation": "L’oxydation de l’acide pyruvique a lieu dans les mitochondries."
           }
         },
         {
@@ -1051,11 +1051,11 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
           "stepTitle": "Entraîné contre non entraîné",
           "stepTheme": "Entraîné contre non entraîné",
           "stepBadge": "Entraîné contre non entraîné",
-          "paragraphText": "Exemple du tableau corrigé : à 18 kilomètres par heure, le sujet entraîné produit 5 unités de lactate contre 16 pour le non entraîné, qui s’arrête aux vitesses élevées.\nLe corrigé propose comme conséquences du manque d’entraînement les courbatures, les crampes et le claquage musculaire.",
+          "paragraphText": "Exemple : à 18 kilomètres par heure, le sujet entraîné produit 5 unités de lactate contre 16 pour le non entraîné, qui s’arrête aux vitesses élevées.\nLe manque d’entraînement a pour conséquences les courbatures, les crampes et le claquage musculaire.",
           "exercise": {
             "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p05_q6",
             "type": "mcq",
-            "prompt": "Une conséquence du manque d’entraînement citée par le corrigé est :",
+            "prompt": "Une conséquence du manque d’entraînement, liée à l’accumulation de lactate, est :",
             "options": [
               "La dégénérescence des neurones",
               "Le claquage musculaire",
@@ -1092,12 +1092,12 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "Repos complet uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé la situe en anaérobiose."
+          "explanation": "La fermentation lactique se produit en anaérobiose, c’est-à-dire sans oxygène suffisant."
         },
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p05_q3",
           "type": "mcq",
-          "prompt": "La fatigue musculaire dans le résumé est liée à :",
+          "prompt": "La fatigue musculaire est liée à :",
           "options": [
             "La hausse du pH",
             "L’accumulation d’acide lactique qui baisse le pH",
@@ -1118,7 +1118,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "Vaisseaux sanguins"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’activité 2 corrigée place cette oxydation dans les mitochondries."
+          "explanation": "L’oxydation de l’acide pyruvique a lieu dans les mitochondries."
         },
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p05_q5",
@@ -1136,7 +1136,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p05_q6",
           "type": "mcq",
-          "prompt": "Une conséquence du manque d’entraînement citée par le corrigé est :",
+          "prompt": "Une conséquence du manque d’entraînement, liée à l’accumulation de lactate, est :",
           "options": [
             "La dégénérescence des neurones",
             "Le claquage musculaire",
@@ -1157,7 +1157,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
       "keyRule": "Chaleur initiale = hydrolyse de l’ATP pendant le travail ; chaleur retardée = régénération de l’ATP après le relâchement.",
       "formulas": [],
       "workedExample": {
-        "title": "Exploiter le document 2 sur la production de chaleur",
+        "title": "La production de chaleur au cours de la contraction",
         "statement": "Observe la production de chaleur au cours de la contraction, distingue les deux types de chaleur et interprète leur origine.",
         "methodSteps": [
           "On repère d’abord la chaleur initiale, produite pendant contraction et relâchement.",
@@ -1185,7 +1185,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "Sans hydrolyse d’ATP"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la définition de l’analyse du document 2."
+            "explanation": "La chaleur initiale est produite pendant la contraction et le relâchement."
           }
         },
         {
@@ -1206,7 +1206,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "Égale à la chaleur de relâchement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est le contraste donné dans le résumé."
+            "explanation": "La chaleur retardée dure longtemps mais avec une faible amplitude."
           }
         },
         {
@@ -1227,7 +1227,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "La fermentation lactique seule"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est l’interprétation du document 2."
+            "explanation": "La chaleur initiale vient de l’hydrolyse de l’ATP qui fait glisser les filaments."
           }
         },
         {
@@ -1248,7 +1248,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
               "La rupture du pont actomyosine seule"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est l’interprétation du résumé."
+            "explanation": "La chaleur retardée vient de la régénération de l’ATP utilisé pendant la contraction."
           }
         },
         {
@@ -1257,7 +1257,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
           "stepTitle": "Ne pas inverser durées et amplitudes",
           "stepTheme": "Ne pas inverser durées et amplitudes",
           "stepBadge": "Ne pas inverser durées et amplitudes",
-          "paragraphText": "Piège : la chaleur de relâchement est de courte durée mais de grande amplitude, alors que la chaleur retardée est de longue durée mais de faible amplitude.\nInverser ces couples est l’erreur classique sur ce document.",
+          "paragraphText": "Piège : la chaleur de relâchement est de courte durée mais de grande amplitude, alors que la chaleur retardée est de longue durée mais de faible amplitude.\nInverser ces couples est l’erreur classique.",
           "exercise": {
             "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p06_q5",
             "type": "mcq",
@@ -1306,7 +1306,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "Sans hydrolyse d’ATP"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la définition de l’analyse du document 2."
+          "explanation": "La chaleur initiale est produite pendant la contraction et le relâchement."
         },
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p06_q2",
@@ -1319,7 +1319,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "Égale à la chaleur de relâchement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est le contraste donné dans le résumé."
+          "explanation": "La chaleur retardée dure longtemps mais avec une faible amplitude."
         },
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p06_q3",
@@ -1332,7 +1332,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "La fermentation lactique seule"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est l’interprétation du document 2."
+          "explanation": "La chaleur initiale vient de l’hydrolyse de l’ATP qui fait glisser les filaments."
         },
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p06_q4",
@@ -1345,7 +1345,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "La rupture du pont actomyosine seule"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est l’interprétation du résumé."
+          "explanation": "La chaleur retardée vient de la régénération de l’ATP utilisé pendant la contraction."
         },
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p06_q5",

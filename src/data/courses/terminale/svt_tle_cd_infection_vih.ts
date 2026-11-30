@@ -248,11 +248,11 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
       "order": 2,
       "title": "Les étapes de l'infection du lymphocyte T4",
       "summary": "Ordonner les étapes de l'infection d'un LT4, de l'adsorption au bourgeonnement de nouveaux virus.",
-      "conceptExplanation": "Le document de la leçon montre les étapes de l'infection du lymphocyte T4 par le VIH : 1 : adsorption ; 2 : injection de l'ARN viral et de la transcriptase inverse ; 3 : transcription de l'ARN en ADN proviral ; 4 : intégration de l'ADN proviral dans l'ADN du LT4 ; 5 : transcription de l'ADN viral en ARN messager ; 6 : synthèse de protéines virales ; 7 : modification des protéines synthétisées ; 8 : assemblage des différentes protéines ; 9 : bourgeonnement des virions ; 10 : apparition de nouveaux virus.\nLe processus commence donc par la fixation du virus sur la cellule et se termine par la libération de nouveaux virus.",
+      "conceptExplanation": "L'infection du lymphocyte T4 par le VIH suit dix étapes : 1 : adsorption ; 2 : injection de l'ARN viral et de la transcriptase inverse ; 3 : transcription de l'ARN en ADN proviral ; 4 : intégration de l'ADN proviral dans l'ADN du LT4 ; 5 : transcription de l'ADN viral en ARN messager ; 6 : synthèse de protéines virales ; 7 : modification des protéines synthétisées ; 8 : assemblage des différentes protéines ; 9 : bourgeonnement des virions ; 10 : apparition de nouveaux virus.\nLe processus commence donc par la fixation du virus sur la cellule et se termine par la libération de nouveaux virus.",
       "keyRule": "De l'adsorption au bourgeonnement, l'infection suit un ordre fixe : fixation, injection, transcription inverse, intégration, expression, assemblage, libération.",
       "formulas": [],
       "workedExample": {
-        "title": "Remettre les étapes dans l'ordre (exercice 1)",
+        "title": "Remettre les étapes de l'infection dans l'ordre",
         "statement": "Les étapes suivantes de l'infection du lymphocyte T4 sont dans le désordre : multiplication du VIH dans le lymphocyte T4 ; adsorption du VIH au lymphocyte T4 ; transformation de l'ARN viral en ADN proviral ; injection de l'ARN viral et de la transcriptase inverse ; intégration de l'ADN proviral à l'ADN du lymphocyte T4. Range-les dans l'ordre chronologique.",
         "methodSteps": [
           "L'adsorption du VIH au lymphocyte T4 vient en premier : le virus se fixe sur la cellule.",
@@ -281,7 +281,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
               "La synthèse des protéines virales"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "L'étape 1 du document est l'adsorption, c'est-à-dire la fixation du VIH sur le lymphocyte T4."
+            "explanation": "La première étape est l'adsorption, c'est-à-dire la fixation du VIH sur le lymphocyte T4."
           }
         },
         {
@@ -290,7 +290,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "stepTitle": "L'injection du matériel viral",
           "stepTheme": "L'injection du matériel viral",
           "stepBadge": "L'injection du matériel viral",
-          "paragraphText": "Après l'adsorption, le VIH injecte son ARN et sa transcriptase inverse dans le cytoplasme lymphocytaire.\nC'est l'étape 2 du document présenté dans la leçon.",
+          "paragraphText": "Après l'adsorption, le VIH injecte son ARN et sa transcriptase inverse dans le cytoplasme lymphocytaire.\nC'est la deuxième étape de l'infection.",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p02_q2",
             "type": "mcq",
@@ -311,7 +311,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "stepTitle": "De l'ARN viral à l'ADN proviral",
           "stepTheme": "De l'ARN viral à l'ADN proviral",
           "stepBadge": "De l'ARN viral à l'ADN proviral",
-          "paragraphText": "Il se produit ensuite la transcription de l'ARN viral en ADN : on obtient l'ADN proviral.\nLe document de la leçon intitule cette étape 3 « transcription de l'ARN proviral en ADN proviral » (formulation de la source).",
+          "paragraphText": "Il se produit ensuite la transcription inverse de l'ARN viral en ADN : on obtient l'ADN proviral.\nC'est la troisième étape, grâce à la transcriptase inverse.",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p02_q3",
             "type": "mcq",
@@ -344,7 +344,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
               "La destruction immédiate du virus"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "L'ordre du document est : intégration (étape 4), puis transcription de l'ADN viral en ARN messager (étape 5)."
+            "explanation": "L'ordre est : intégration (étape 4), puis transcription de l'ADN viral en ARN messager (étape 5)."
           }
         },
         {
@@ -365,20 +365,20 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
               "Assemblage, apparition de nouveaux virus, bourgeonnement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document numérote : 8 assemblage, 9 bourgeonnement des virions, 10 apparition de nouveaux virus."
+            "explanation": "L'ordre est : 8 assemblage, 9 bourgeonnement des virions, 10 apparition de nouveaux virus."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Réordonner les étapes (exercice 1)",
-          "stepTheme": "Réordonner les étapes (exercice 1)",
-          "stepBadge": "Réordonner les étapes (exercice 1)",
-          "paragraphText": "L'exercice 1 de la leçon donne cinq étapes dans le désordre et demande de les ranger chronologiquement.\nEn appliquant la séquence du document, on obtient : adsorption, injection, transformation de l'ARN viral en ADN proviral, intégration, multiplication.",
+          "stepTitle": "Réordonner cinq étapes",
+          "stepTheme": "Réordonner cinq étapes",
+          "stepBadge": "Réordonner cinq étapes",
+          "paragraphText": "On donne cinq étapes dans le désordre et on les range chronologiquement.\nEn appliquant la séquence de l'infection, on obtient : adsorption, injection, transformation de l'ARN viral en ADN proviral, intégration, multiplication.",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p02_q6",
             "type": "mcq",
-            "prompt": "Dans l'exercice 1, quelle étape vient juste après l'adsorption du VIH au lymphocyte T4 ?",
+            "prompt": "Parmi ces étapes de l'infection du LT4, laquelle vient juste après l'adsorption du VIH au lymphocyte T4 ?",
             "options": [
               "La multiplication du VIH dans le lymphocyte T4",
               "L'intégration de l'ADN proviral",
@@ -402,7 +402,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
             "La synthèse des protéines virales"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "L'étape 1 du document est l'adsorption, c'est-à-dire la fixation du VIH sur le lymphocyte T4."
+          "explanation": "La première étape est l'adsorption, c'est-à-dire la fixation du VIH sur le lymphocyte T4."
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p02_q2",
@@ -441,7 +441,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
             "La destruction immédiate du virus"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "L'ordre du document est : intégration (étape 4), puis transcription de l'ADN viral en ARN messager (étape 5)."
+          "explanation": "L'ordre est : intégration (étape 4), puis transcription de l'ADN viral en ARN messager (étape 5)."
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p02_q5",
@@ -454,12 +454,12 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
             "Assemblage, apparition de nouveaux virus, bourgeonnement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document numérote : 8 assemblage, 9 bourgeonnement des virions, 10 apparition de nouveaux virus."
+          "explanation": "L'ordre est : 8 assemblage, 9 bourgeonnement des virions, 10 apparition de nouveaux virus."
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p02_q6",
           "type": "mcq",
-          "prompt": "Dans l'exercice 1, quelle étape vient juste après l'adsorption du VIH au lymphocyte T4 ?",
+          "prompt": "Parmi ces étapes de l'infection du LT4, laquelle vient juste après l'adsorption du VIH au lymphocyte T4 ?",
           "options": [
             "La multiplication du VIH dans le lymphocyte T4",
             "L'intégration de l'ADN proviral",
@@ -480,15 +480,15 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
       "keyRule": "Gp120 accroche le CD4, Gp41 perfore la membrane, l'intégrase insère l'ADN proviral : le LT4 finit détruit.",
       "formulas": [],
       "workedExample": {
-        "title": "Compléter le texte du mécanisme (exercice 2)",
-        "statement": "Complète le texte de la leçon : le virus se fixe sur les cellules possédant la protéine CD4 ; la fixation induit la fusion des membranes ; l'ADN proviral, produit grâce à la transcriptase reverse, s'incorpore à l'ADN de la cellule hôte ; le sujet sans symptôme est dit séropositif ; après la latence, le provirus produit de nouveaux virus qui bourgeonnent à la surface du lymphocyte T4 infecté.",
+        "title": "Compléter le texte du mécanisme de l'infection",
+        "statement": "Complète le texte : le virus se fixe sur les cellules possédant la protéine … ; la fixation induit la … des membranes ; l'ADN proviral, produit grâce à la transcriptase …, s'incorpore à l'ADN de la cellule hôte ; le sujet sans symptôme est dit … ; après la latence, le provirus produit de nouveaux virus qui bourgeonnent à la surface du lymphocyte T4 … Mots à placer : protéine CD4, fusion, cellule-cible, transcriptase reverse, l'ADN, séropositif, provirus, nouveaux virus, infecté.",
         "methodSteps": [
           "On repère les molécules de la fixation : la protéine CD4 de la cellule-cible et la fusion des membranes virale et plasmique.",
           "On repère l'enzyme de la transcription inverse : la transcriptase reverse, qui produit l'ADN proviral intégré à l'ADN de la cellule hôte.",
           "On repère l'état du sujet sans symptôme : il est séropositif, et le virus en latence est le provirus.",
           "On termine par la sortie des nouveaux virus, qui bourgeonnent à la surface du lymphocyte T4 infecté."
         ],
-        "conclusion": "Chaque mot de la liste de l'exercice trouve sa place : protéine CD4, fusion, cellule-cible, transcriptase reverse, l'ADN, séropositif, provirus, nouveaux virus, infecté."
+        "conclusion": "Chaque mot de la liste trouve sa place : protéine CD4, fusion, cellule-cible, transcriptase reverse, l'ADN, séropositif, provirus, nouveaux virus, infecté."
       },
       "structuredSteps": [
         {
@@ -599,14 +599,14 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Le texte à compléter (exercice 2)",
-          "stepTheme": "Le texte à compléter (exercice 2)",
-          "stepBadge": "Le texte à compléter (exercice 2)",
-          "paragraphText": "Dans l'exercice 2, le sujet infecté qui ne présente aucun symptôme est dit séropositif.\nIl reste susceptible de transmettre le virus, par le sang ou par les sécrétions sexuelles, pendant la période de latence.",
+          "stepTitle": "Le sujet séropositif",
+          "stepTheme": "Le sujet séropositif",
+          "stepBadge": "Le sujet séropositif",
+          "paragraphText": "Un sujet infecté qui ne présente aucun symptôme est dit séropositif.\nIl reste susceptible de transmettre le virus, par le sang ou par les sécrétions sexuelles, pendant la période de latence.",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p03_q6",
             "type": "mcq",
-            "prompt": "Dans l'exercice 2, un sujet infecté sans aucun symptôme est dit :",
+            "prompt": "Un sujet infecté par le VIH qui ne présente aucun symptôme est dit :",
             "options": [
               "Séropositif",
               "Immunisé",
@@ -687,7 +687,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l06_infection_vih_p03_q6",
           "type": "mcq",
-          "prompt": "Dans l'exercice 2, un sujet infecté sans aucun symptôme est dit :",
+          "prompt": "Un sujet infecté par le VIH qui ne présente aucun symptôme est dit :",
           "options": [
             "Séropositif",
             "Immunisé",
@@ -708,8 +708,8 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
       "keyRule": "Trois phases : primo-infection (0 à 6 mois), phase asymptomatique (6 à 56 mois), puis SIDA déclaré, avec effondrement des LT4 et des anticorps.",
       "formulas": [],
       "workedExample": {
-        "title": "Lire les courbes d'évolution (document 3)",
-        "statement": "Le document 3 donne les courbes d'évolution de la quantité de VIH, de LT4 et d'anticorps anti-VIH chez un patient, de la contamination à la mort. Décris la phase III.",
+        "title": "Lire les courbes d'évolution de l'infection",
+        "statement": "Chez un patient infecté, on suit de la contamination à la mort la quantité de VIH, de LT4 et d'anticorps anti-VIH. Décris l'évolution de ces trois quantités pendant la phase III, la phase sida.",
         "methodSteps": [
           "On repère la durée : la phase III commence au-delà de 56 mois, c'est la phase symptomatique ou SIDA déclaré.",
           "On lit la courbe du VIH : son taux continue d'augmenter.",
@@ -935,8 +935,8 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
       "keyRule": "Sans LT4, le système immunitaire dysfonctionne : les maladies opportunistes apparaissent, d'où l'importance des mesures de protection.",
       "formulas": [],
       "workedExample": {
-        "title": "Exploiter les tests de séropositivité (exercice 3)",
-        "statement": "Dans l'exercice 3, le test ELISA est positif chez le témoin infecté I2 et négatif chez le témoin non contaminé I1 ; la charge virale est de 0 chez I1. Que révèlent ces résultats ?",
+        "title": "Exploiter des tests de séropositivité",
+        "statement": "Le test ELISA est positif chez un témoin infecté I2 et négatif chez un témoin non contaminé I1 ; la charge virale est de 0 chez I1. Que révèlent ces résultats ?",
         "methodSteps": [
           "Le test ELISA révèle la présence d'anticorps anti-VIH : positif, il signale une infection par le VIH.",
           "Chez le témoin non contaminé I1, le test est négatif et la charge virale est de 0 : aucun virus n'est détecté.",
@@ -1014,11 +1014,11 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "stepTitle": "Prévenir l'infection par les mesures de protection",
           "stepTheme": "Prévenir l'infection par les mesures de protection",
           "stepBadge": "Prévenir l'infection par les mesures de protection",
-          "paragraphText": "La situation d'apprentissage fixe l'objectif final : appliquer les mesures de protection contre le VIH.\nLa conclusion générale précise qu'il faut mener une vie saine et responsable face au VIH, en adoptant des mesures de protection.",
+          "paragraphText": "L'objectif final est d'appliquer les mesures de protection contre le VIH.\nIl faut mener une vie saine et responsable face au VIH, en adoptant des mesures de protection.",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p05_q4",
             "type": "mcq",
-            "prompt": "Selon la conclusion générale de la leçon, prévenir l'infection suppose :",
+            "prompt": "Prévenir l'infection par le VIH suppose :",
             "options": [
               "D'attendre la disparition du virus",
               "De mener une vie saine et responsable en adoptant des mesures de protection",
@@ -1035,7 +1035,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "stepTitle": "Un séropositif sans symptôme peut transmettre le virus",
           "stepTheme": "Un séropositif sans symptôme peut transmettre le virus",
           "stepBadge": "Un séropositif sans symptôme peut transmettre le virus",
-          "paragraphText": "Piège : croire qu'une personne sans symptôme ne transmet pas le VIH.\nLe texte de l'exercice 2 précise qu'un sujet séropositif sans symptôme est susceptible de transmettre le virus, par le sang ou par les sécrétions sexuelles.",
+          "paragraphText": "Piège : croire qu'une personne sans symptôme ne transmet pas le VIH.\nUn sujet séropositif sans symptôme est susceptible de transmettre le virus, par le sang ou par les sécrétions sexuelles.",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p05_q5",
             "type": "mcq",
@@ -1047,20 +1047,20 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
               "N'a plus de virus dans le sang"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le texte à compléter de l'exercice 2 le dit explicitement : le séropositif sans symptôme peut transmettre le virus."
+            "explanation": "Même sans symptôme, le séropositif porte le virus et peut le transmettre par le sang ou les sécrétions sexuelles."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Le test ELISA et la charge virale (exercice 3)",
-          "stepTheme": "Le test ELISA et la charge virale (exercice 3)",
-          "stepBadge": "Le test ELISA et la charge virale (exercice 3)",
-          "paragraphText": "L'exercice 3 utilise le test ELISA, qui révèle la présence d'anticorps anti-VIH, et la charge virale, nombre de virus par millilitre de plasma.\nChez le témoin infecté I2, le test est positif ; chez le témoin non contaminé I1, il est négatif avec une charge virale de 0.",
+          "stepTitle": "Le test ELISA et la charge virale",
+          "stepTheme": "Le test ELISA et la charge virale",
+          "stepBadge": "Le test ELISA et la charge virale",
+          "paragraphText": "Le test ELISA révèle la présence d'anticorps anti-VIH ; la charge virale est le nombre de virus par millilitre de plasma.\nChez un témoin infecté, le test est positif ; chez un témoin non contaminé, il est négatif avec une charge virale de 0.",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p05_q6",
             "type": "mcq",
-            "prompt": "Que révèle le test ELISA utilisé dans l'exercice 3 ?",
+            "prompt": "Que révèle le test ELISA utilisé pour dépister l'infection par le VIH ?",
             "options": [
               "Le nombre de LT4",
               "La présence d'anticorps anti-VIH",
@@ -1068,7 +1068,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
               "Le taux de progestérone"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La note de l'exercice précise que le test ELISA révèle la présence d'anticorps anti-VIH."
+            "explanation": "Le test ELISA révèle la présence d'anticorps anti-VIH dans le sang."
           }
         }
       ],
@@ -1115,7 +1115,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l06_infection_vih_p05_q4",
           "type": "mcq",
-          "prompt": "Selon la conclusion générale de la leçon, prévenir l'infection suppose :",
+          "prompt": "Prévenir l'infection par le VIH suppose :",
           "options": [
             "D'attendre la disparition du virus",
             "De mener une vie saine et responsable en adoptant des mesures de protection",
@@ -1136,12 +1136,12 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
             "N'a plus de virus dans le sang"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le texte à compléter de l'exercice 2 le dit explicitement : le séropositif sans symptôme peut transmettre le virus."
+          "explanation": "Même sans symptôme, le séropositif porte le virus et peut le transmettre par le sang ou les sécrétions sexuelles."
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p05_q6",
           "type": "mcq",
-          "prompt": "Que révèle le test ELISA utilisé dans l'exercice 3 ?",
+          "prompt": "Que révèle le test ELISA utilisé pour dépister l'infection par le VIH ?",
           "options": [
             "Le nombre de LT4",
             "La présence d'anticorps anti-VIH",
@@ -1149,7 +1149,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
             "Le taux de progestérone"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La note de l'exercice précise que le test ELISA révèle la présence d'anticorps anti-VIH."
+          "explanation": "Le test ELISA révèle la présence d'anticorps anti-VIH dans le sang."
         }
       ]
     }

@@ -1647,7 +1647,7 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "stepTitle": "« De l'expérience » : c'est Locke",
           "stepTheme": "« De l'expérience » : c'est Locke",
           "stepBadge": "« De l'expérience » : c'est Locke",
-          "paragraphText": "Le corrigé du PDF attribue à Hume la phrase : « D'où viennent nos connaissances ? Je réponds en un mot : de l'expérience ».\nElle est de Locke (Essai sur l'entendement humain, livre II, chapitre 1). Hume est bien empiriste, mais la formule est de Locke.",
+          "paragraphText": "On attribue parfois à Hume la phrase : « D'où viennent nos connaissances ? Je réponds en un mot : de l'expérience ».\nElle est de Locke (Essai sur l'entendement humain, livre II, chapitre 1). Hume est bien empiriste, mais la formule est de Locke.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p08_q2",
             "type": "mcq",
@@ -1659,7 +1659,7 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
               "Kant"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Essai sur l'entendement humain, II, 1, § 2."
+            "explanation": "La phrase est de Locke : Essai sur l'entendement humain, livre II, chapitre 1, paragraphe 2."
           }
         },
         {
@@ -1668,7 +1668,7 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "stepTitle": "Hegel hors sujet",
           "stepTheme": "Hegel hors sujet",
           "stepBadge": "Hegel hors sujet",
-          "paragraphText": "Le corrigé cite Hegel (« Tout ce qui est réel est rationnel, tout ce qui est rationnel est réel ») pour dire que la connaissance vient de la seule raison.\nC'est un contresens : dans les Principes de la philosophie du droit, Hegel parle de la rationalité de la réalité et de l'histoire, pas de la source de nos connaissances. Pour l'axe rationaliste, citez plutôt Descartes.",
+          "paragraphText": "On cite parfois Hegel (« Tout ce qui est réel est rationnel, tout ce qui est rationnel est réel ») pour dire que la connaissance vient de la seule raison.\nC'est un contresens : dans les Principes de la philosophie du droit, Hegel parle de la rationalité de la réalité et de l'histoire, pas de la source de nos connaissances. Pour l'axe rationaliste, citez plutôt Descartes.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p08_q3",
             "type": "mcq",
@@ -1710,7 +1710,7 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "stepTitle": "La vraie thèse du texte de Pascal",
           "stepTheme": "La vraie thèse du texte de Pascal",
           "stepBadge": "La vraie thèse du texte de Pascal",
-          "paragraphText": "Le corrigé résume la thèse ainsi : « en dehors de la méthode géométrique, les hommes ne peuvent parvenir à la vérité ». C'est trop fort.\nPascal dit : la méthode parfaite (tout définir, tout prouver) est impossible, car on remonterait à l'infini ; aucune science ne peut être traitée dans un ordre absolument accompli. La géométrie, qui s'arrête à des mots primitifs et à des principes clairs, est l'ordre le plus parfait accessible à l'homme.",
+          "paragraphText": "On résume parfois la thèse de ce texte de Pascal (De l'esprit géométrique) ainsi : « en dehors de la méthode géométrique, les hommes ne peuvent parvenir à la vérité ». C'est trop fort.\nPascal dit : la méthode parfaite (tout définir, tout prouver) est impossible, car on remonterait à l'infini ; aucune science ne peut être traitée dans un ordre absolument accompli. La géométrie, qui s'arrête à des mots primitifs et à des principes clairs, est l'ordre le plus parfait accessible à l'homme.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p08_q5",
             "type": "mcq",
@@ -1731,7 +1731,7 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "stepTitle": "« Nul n'entre ici s'il n'est géomètre »",
           "stepTheme": "« Nul n'entre ici s'il n'est géomètre »",
           "stepBadge": "« Nul n'entre ici s'il n'est géomètre »",
-          "paragraphText": "Le corrigé cite cette formule comme tirée de La République de Platon.\nC'est en réalité, selon la tradition, l'inscription placée à l'entrée de l'Académie de Platon ; elle ne figure pas dans La République.",
+          "paragraphText": "On présente parfois cette formule comme tirée de La République de Platon.\nC'est en réalité, selon la tradition, l'inscription placée à l'entrée de l'Académie de Platon ; elle ne figure pas dans La République.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p08_q6",
             "type": "mcq",
@@ -1772,7 +1772,7 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
             "Kant"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Essai sur l'entendement humain, II, 1, § 2."
+          "explanation": "La phrase est de Locke : Essai sur l'entendement humain, livre II, chapitre 1, paragraphe 2."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p08_q3",

@@ -126,7 +126,7 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           "stepTitle": "Croire que la mondialisation date d'hier",
           "stepTheme": "Croire que la mondialisation date d'hier",
           "stepBadge": "Croire que la mondialisation date d'hier",
-          "paragraphText": "Piège : présenter la mondialisation comme un phénomène entièrement nouveau.\nL'exercice de consolidation le rappelle : elle ne date pas d'aujourd'hui, mais elle est entrée dans une nouvelle étape.",
+          "paragraphText": "Piège : présenter la mondialisation comme un phénomène entièrement nouveau.\nElle ne date pas d'aujourd'hui, mais elle est entrée dans une nouvelle étape.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p01_q5",
             "type": "mcq",
@@ -138,7 +138,7 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
               "La mondialisation n'a aucun lien avec le capitalisme"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la formule de l'exercice de consolidation, cohérente avec l'historique depuis le XVIe siècle."
+            "explanation": "La mondialisation commence dès le XVIe siècle avec les grandes découvertes ; elle est seulement entrée dans une nouvelle étape."
           }
         },
         {
@@ -227,7 +227,7 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
             "La mondialisation n'a aucun lien avec le capitalisme"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la formule de l'exercice de consolidation, cohérente avec l'historique depuis le XVIe siècle."
+          "explanation": "La mondialisation commence dès le XVIe siècle avec les grandes découvertes ; elle est seulement entrée dans une nouvelle étape."
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p01_q6",
@@ -249,11 +249,11 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
       "order": 2,
       "title": "Les caractères de la mondialisation et son vocabulaire",
       "summary": "Caractériser l'économie mondialisée par la répercussion immédiate des faits et la puissance du marché, et maîtriser flux, délocalisation et firmes internationales.",
-      "conceptExplanation": "La caractéristique essentielle d'une économie mondialisée, c'est la répercussion immédiate des décisions ou des faits se produisant dans une région donnée. Ainsi, le paysan africain subit depuis sa campagne les effets des fluctuations des cours du café sur les marchés boursiers européens.\nDe plus, la mondialisation de l'économie consacre le marché, dont elle accroît les pouvoirs. Elle suscite l'ouverture totale des frontières et la quête perpétuelle de marché.\nL'activité d'application définit le vocabulaire de base : un flux est un transfert de biens, de services, d'argent ou de personnes ; la délocalisation est l'action de déplacer une entreprise ou une partie de ses activités ; les firmes internationales sont de grosses entreprises commerciales qui possèdent des filiales ou des succursales. L'activité précise aussi qu'une multinationale est une entreprise qui a des filiales dans plus d'un pays.",
+      "conceptExplanation": "La caractéristique essentielle d'une économie mondialisée, c'est la répercussion immédiate des décisions ou des faits se produisant dans une région donnée. Ainsi, le paysan africain subit depuis sa campagne les effets des fluctuations des cours du café sur les marchés boursiers européens.\nDe plus, la mondialisation de l'économie consacre le marché, dont elle accroît les pouvoirs. Elle suscite l'ouverture totale des frontières et la quête perpétuelle de marché.\nVocabulaire de base : un flux est un transfert de biens, de services, d'argent ou de personnes ; la délocalisation est l'action de déplacer une entreprise ou une partie de ses activités ; les firmes internationales sont de grosses entreprises commerciales qui possèdent des filiales ou des succursales. Une multinationale est une entreprise qui a des filiales dans plus d'un pays.",
       "keyRule": "Dans une économie mondialisée, tout fait local a des effets immédiats ailleurs, et le marché voit ses pouvoirs accrus.",
       "formulas": [],
       "workedExample": {
-        "title": "Relier chaque mot à sa définition (activité 1)",
+        "title": "Relier chaque mot à sa définition",
         "statement": "Relie flux, délocalisation et firmes internationales à : action de déplacer une entreprise ou une partie de ses activités ; grosse entreprise commerciale qui possède des filiales ou des succursales ; transfert de biens, de services, d'argent ou de personnes.",
         "methodSteps": [
           "Flux : transfert de biens, de services, d'argent ou de personnes.",
@@ -344,7 +344,7 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
               "Un accord douanier"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la définition c de l'activité d'application 1."
+            "explanation": "Un flux est un transfert de biens, de services, d'argent ou de personnes."
           }
         },
         {
@@ -365,7 +365,7 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
               "Une organisation des Nations unies"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la bonne réponse de l'activité d'application 2."
+            "explanation": "Une multinationale a des filiales dans plus d'un pays."
           }
         },
         {
@@ -441,7 +441,7 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
             "Un accord douanier"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la définition c de l'activité d'application 1."
+          "explanation": "Un flux est un transfert de biens, de services, d'argent ou de personnes."
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p02_q5",
@@ -454,7 +454,7 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
             "Une organisation des Nations unies"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la bonne réponse de l'activité d'application 2."
+          "explanation": "Une multinationale a des filiales dans plus d'un pays."
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p02_q6",
@@ -481,7 +481,7 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Expliquer le rôle de la colonisation parmi les facteurs",
-        "statement": "Cite et explique en quelques mots ce premier grand facteur de la mondialisation, comme le demande la situation d'évaluation.",
+        "statement": "La colonisation est le premier grand facteur de la mondialisation. Cite-le et explique en quelques mots son rôle.",
         "methodSteps": [
           "La colonisation met en place des structures administratives dans les territoires d'Afrique, d'Asie et d'Amérique.",
           "Elle y installe des moyens de communication : route, port, aéroport, chemin de fer.",
@@ -931,13 +931,13 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
       "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p05",
       "order": 5,
       "title": "La libéralisation des échanges : du GATT à l'OMC",
-      "summary": "Présenter le troisième facteur : la libéralisation du commerce mondial, du GATT créé en 1947 à l'OMC qui lui succède en 1994 selon la leçon.",
-      "conceptExplanation": "La croissance du commerce mondial résulte d'abord de l'expansion des formes de production et des besoins des consommateurs : chaque pays spécialise de plus en plus ses productions, exporte certains biens et devient importateur pour d'autres. Pour mieux s'organiser, les États se sont concertés pour un libre-échange.\nOn crée alors en 1947 le GATT (General Agreement on Tariffs and Trade), l'accord général sur les tarifs douaniers et le commerce. Il a pour objectif la réduction progressive des barrières douanières et l'élimination des restrictions aux échanges. De grandes négociations ont libéré le commerce international : le Kennedy Round (1964-1967), le Tokyo Round (1973-1979) et l'Uruguay Round (1986-1994). Chacune de ces négociations a permis des réductions douanières de l'ordre de 30 % selon la leçon.\nEn 1994, le GATT disparaissait pour faire place à l'Organisation mondiale du commerce (OMC), avec les mêmes objectifs. Le document de la leçon ajoute que le FMI, la Banque mondiale et les organisations régionales ont aussi joué un rôle dans l'internationalisation de l'économie, avec l'abolition des barrières douanières entre États membres.",
+      "summary": "Présenter le troisième facteur : la libéralisation du commerce mondial, du GATT créé en 1947 à l'OMC qui lui succède.",
+      "conceptExplanation": "La croissance du commerce mondial résulte d'abord de l'expansion des formes de production et des besoins des consommateurs : chaque pays spécialise de plus en plus ses productions, exporte certains biens et devient importateur pour d'autres. Pour mieux s'organiser, les États se sont concertés pour un libre-échange.\nOn crée alors en 1947 le GATT (General Agreement on Tariffs and Trade), l'accord général sur les tarifs douaniers et le commerce. Il a pour objectif la réduction progressive des barrières douanières et l'élimination des restrictions aux échanges. De grandes négociations ont libéré le commerce international : le Kennedy Round (1964-1967), le Tokyo Round (1973-1979) et l'Uruguay Round (1986-1994). Chacune de ces négociations a permis des réductions douanières de l'ordre de 30 %.\nEn 1994, les accords de Marrakech remplacent le GATT par l'Organisation mondiale du commerce (OMC), en fonction depuis 1995, avec les mêmes objectifs. Le FMI, la Banque mondiale et les organisations régionales ont aussi joué un rôle dans l'internationalisation de l'économie, avec l'abolition des barrières douanières entre États membres.",
       "keyRule": "Libéraliser, c'est réduire progressivement les barrières douanières : le GATT organise ce mouvement, l'OMC le poursuit.",
       "formulas": [],
       "workedExample": {
         "title": "Définir le libre-échange et situer le GATT et l'OMC",
-        "statement": "Réponds aux questions de l'activité 2 : qu'est-ce que le libre-échange ? Que signifient GATT et OMC, et quel est leur objectif commun ?",
+        "statement": "Qu'est-ce que le libre-échange ? Que signifient GATT et OMC, et quel est leur objectif commun ?",
         "methodSteps": [
           "Le libre-échange est l'absence de barrières à l'entrée des produits sur les marchés étrangers.",
           "Le GATT, créé en 1947, est l'accord général sur les tarifs douaniers et le commerce.",
@@ -953,7 +953,7 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           "stepTitle": "Le libre-échange",
           "stepTheme": "Le libre-échange",
           "stepBadge": "Le libre-échange",
-          "paragraphText": "• Libre-échange : absence de barrières à l'entrée des produits sur les marchés étrangers, selon l'activité d'application.\nLes États se sont concertés pour l'organiser au niveau mondial.",
+          "paragraphText": "• Libre-échange : absence de barrières à l'entrée des produits sur les marchés étrangers.\nLes États se sont concertés pour l'organiser au niveau mondial.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p05_q1",
             "type": "mcq",
@@ -965,7 +965,7 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
               "La division du monde en blocs"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la bonne réponse proposée par l'activité d'application 2."
+            "explanation": "Le libre-échange, c'est l'absence de barrières à l'entrée des produits sur les marchés étrangers."
           }
         },
         {
@@ -1049,7 +1049,7 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
               "Organisation mondiale du commerce"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la signification correcte donnée dans l'activité d'application."
+            "explanation": "OMC signifie Organisation mondiale du commerce."
           }
         },
         {
@@ -1058,11 +1058,11 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           "stepTitle": "FMI, Banque mondiale et organisations régionales",
           "stepTheme": "FMI, Banque mondiale et organisations régionales",
           "stepBadge": "FMI, Banque mondiale et organisations régionales",
-          "paragraphText": "Exemple du document : les accords d'après la Deuxième Guerre mondiale et la création du FMI, de la Banque mondiale et du GATT ont joué un rôle clé dans l'internationalisation progressive de l'économie mondiale.\nLes organisations régionales jouent aussi un rôle croissant, avec l'abolition des barrières douanières entre États membres.",
+          "paragraphText": "Exemple : les accords d'après la Deuxième Guerre mondiale et la création du FMI, de la Banque mondiale et du GATT ont joué un rôle clé dans l'internationalisation progressive de l'économie mondiale.\nLes organisations régionales jouent aussi un rôle croissant, avec l'abolition des barrières douanières entre États membres.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p05_q6",
             "type": "mcq",
-            "prompt": "D'après le document, les organisations régionales contribuent aux échanges par :",
+            "prompt": "Les organisations régionales, comme l'Union européenne, contribuent aux échanges par :",
             "options": [
               "L'abolition des barrières douanières entre les États membres",
               "La création de comptoirs coloniaux",
@@ -1086,7 +1086,7 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
             "La division du monde en blocs"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la bonne réponse proposée par l'activité d'application 2."
+          "explanation": "Le libre-échange, c'est l'absence de barrières à l'entrée des produits sur les marchés étrangers."
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p05_q2",
@@ -1138,12 +1138,12 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
             "Organisation mondiale du commerce"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la signification correcte donnée dans l'activité d'application."
+          "explanation": "OMC signifie Organisation mondiale du commerce."
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p05_q6",
           "type": "mcq",
-          "prompt": "D'après le document, les organisations régionales contribuent aux échanges par :",
+          "prompt": "Les organisations régionales, comme l'Union européenne, contribuent aux échanges par :",
           "options": [
             "L'abolition des barrières douanières entre les États membres",
             "La création de comptoirs coloniaux",

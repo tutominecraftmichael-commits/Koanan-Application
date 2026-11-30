@@ -24,15 +24,15 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
       "keyRule": "Toutes les méthodes naturelles repèrent la période féconde : Ogino par le calcul (ovulation 14 jours avant la fin du cycle), Billings par la glaire, la température par le thermomètre.",
       "formulas": [],
       "workedExample": {
-        "title": "Appliquer Ogino-Knaus (situation d'évaluation)",
-        "statement": "Une fille utilise la méthode fondée sur la durée du cycle et la période de fécondité. Son cycle est de 29 jours et ses dernières menstrues ont commencé le 10 janvier. Détermine la date probable de l'ovulation et celle des prochaines menstrues.",
+        "title": "Appliquer la méthode d'Ogino-Knaus",
+        "statement": "Une fille utilise la méthode fondée sur la durée du cycle et la période de fécondité. Son cycle est de 29 jours et ses dernières menstrues ont commencé le 10 janvier. Détermine la date probable de l'ovulation et celle des prochaines menstrues, puis dis si un rapport sexuel le 24 janvier présente un risque de grossesse.",
         "methodSteps": [
           "La méthode utilisée est la méthode d'Ogino-Knaus.",
-          "L'ovulation a lieu 14 jours avant la fin du cycle : pour un cycle de 29 jours, c'est le 15e jour du cycle, donc le 25 janvier.",
-          "Les prochaines menstrues arrivent 29 jours après le 10 janvier, soit le 7 février.",
-          "Un rapport sexuel le 25 janvier tombe donc le jour même de l'ovulation."
+          "L'ovulation a lieu 14 jours avant la fin du cycle : pour un cycle de 29 jours, c'est le 15e jour du cycle ; le 1er jour étant le 10 janvier, l'ovulation probable a lieu le 24 janvier.",
+          "Les prochaines menstrues arrivent 29 jours après le 10 janvier, soit le 8 février.",
+          "Un rapport sexuel le 24 janvier tombe donc le jour même de l'ovulation probable."
         ],
-        "conclusion": "Corrigé de la situation d'évaluation : la jeune fille est considérée enceinte, le rapport ayant eu lieu le jour de l'ovulation."
+        "conclusion": "L'ovulation probable tombe le 24 janvier et les prochaines menstrues le 8 février ; un rapport le 24 janvier, jour probable de l'ovulation, expose au risque maximal de grossesse."
       },
       "structuredSteps": [
         {
@@ -95,7 +95,7 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
               "Après les prochaines menstrues"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Analyse de la méthode d'Ogino-Knaus ; affirmation 2 de l'activité jugée vraie."
+            "explanation": "Pour Ogino-Knaus, l'ovulation a lieu 14 jours avant la fin du cycle, quelle que soit la durée de celui-ci."
           }
         },
         {
@@ -200,7 +200,7 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
             "Après les prochaines menstrues"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Analyse de la méthode d'Ogino-Knaus ; affirmation 2 de l'activité jugée vraie."
+          "explanation": "Pour Ogino-Knaus, l'ovulation a lieu 14 jours avant la fin du cycle, quelle que soit la durée de celui-ci."
         },
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p01_q4",
@@ -321,7 +321,7 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
               "La sécrétion de progestérone"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Analyse des méthodes mécaniques et affirmation 6 de l'activité jugée vraie."
+            "explanation": "Le diaphragme recouvre le col de l'utérus : c'est une barrière mécanique qui empêche les spermatozoïdes d'atteindre l'ovule."
           }
         },
         {
@@ -384,7 +384,7 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
               "Le traitement de la stérilité"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Conclusion partielle de la partie I ; affirmation 3 de l'activité jugée vraie."
+            "explanation": "La contraception regroupe les méthodes qui empêchent la conception tout en permettant d'avoir des rapports sexuels."
           }
         }
       ],
@@ -426,7 +426,7 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
             "La sécrétion de progestérone"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Analyse des méthodes mécaniques et affirmation 6 de l'activité jugée vraie."
+          "explanation": "Le diaphragme recouvre le col de l'utérus : c'est une barrière mécanique qui empêche les spermatozoïdes d'atteindre l'ovule."
         },
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p02_q4",
@@ -465,7 +465,7 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
             "Le traitement de la stérilité"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Conclusion partielle de la partie I ; affirmation 3 de l'activité jugée vraie."
+          "explanation": "La contraception regroupe les méthodes qui empêchent la conception tout en permettant d'avoir des rapports sexuels."
         }
       ]
     },
@@ -705,13 +705,13 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
       "keyRule": "Planifier, c'est espacer et choisir : santé de la mère et de l'enfant préservée, équilibre familial, ressources mieux gérées et enfants mieux éduqués.",
       "formulas": [],
       "workedExample": {
-        "title": "Relever les avantages (activité d'application)",
+        "title": "Relever les avantages de la contraception",
         "statement": "Parmi neuf propositions mêlant avantages et inconvénients, relève les avantages de la contraception sur la vie familiale.",
         "methodSteps": [
           "Les propositions retenues sont la préservation de la santé de la mère et de l'enfant, l'équilibre familial, la gestion rationnelle des ressources familiales, la meilleure éducation des enfants et le bien-être familial.",
           "La détérioration de la santé, l'épuisement des ressources et le divorce ne sont pas des avantages."
         ],
-        "conclusion": "Corrigé de l'activité de la partie II : propositions 1, 3, 5, 7 et 8."
+        "conclusion": "Avantages retenus : santé de la mère et de l'enfant préservée, équilibre familial, gestion rationnelle des ressources, meilleure éducation des enfants et bien-être familial."
       },
       "structuredSteps": [
         {
@@ -804,11 +804,11 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
           "stepTitle": "Ne pas confondre avantage et inconvénient",
           "stepTheme": "Ne pas confondre avantage et inconvénient",
           "stepBadge": "Ne pas confondre avantage et inconvénient",
-          "paragraphText": "L'activité d'application mélange avantages et propositions négatives.\nLa détérioration de la santé de la mère ou de l'enfant, l'épuisement des ressources familiales et le divorce ne font pas partie des avantages retenus au corrigé.",
+          "paragraphText": "Avantages et inconvénients se mélangent souvent dans les propositions.\nLa détérioration de la santé de la mère ou de l'enfant, l'épuisement des ressources familiales et le divorce ne sont pas des avantages de la contraception.",
           "exercise": {
             "id": "premiere_a1_svt_l05_regulation_naissances_p04_q5",
             "type": "mcq",
-            "prompt": "Laquelle de ces propositions n'est PAS un avantage de la contraception selon le corrigé ?",
+            "prompt": "Laquelle de ces propositions n'est PAS un avantage de la contraception sur la vie familiale ?",
             "options": [
               "La préservation de la santé de la mère et de l'enfant",
               "L'épuisement des ressources familiales",
@@ -816,7 +816,7 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
               "Le bien-être familial"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Corrigé de l'activité de la partie II : propositions 1, 3, 5, 7 et 8 seulement."
+            "explanation": "L'épuisement des ressources familiales est un inconvénient ; la contraception permet au contraire une gestion rationnelle des ressources."
           }
         },
         {
@@ -897,7 +897,7 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p04_q5",
           "type": "mcq",
-          "prompt": "Laquelle de ces propositions n'est PAS un avantage de la contraception selon le corrigé ?",
+          "prompt": "Laquelle de ces propositions n'est PAS un avantage de la contraception sur la vie familiale ?",
           "options": [
             "La préservation de la santé de la mère et de l'enfant",
             "L'épuisement des ressources familiales",
@@ -905,7 +905,7 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
             "Le bien-être familial"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Corrigé de l'activité de la partie II : propositions 1, 3, 5, 7 et 8 seulement."
+          "explanation": "L'épuisement des ressources familiales est un inconvénient ; la contraception permet au contraire une gestion rationnelle des ressources."
         },
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p04_q6",

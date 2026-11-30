@@ -24,14 +24,14 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
       "keyRule": "Trois groupes à retenir avec un exemple chacun : cocaïne pour les psychostimulants, opium pour les psychodépresseurs, cannabis pour les perturbateurs.",
       "formulas": [],
       "workedExample": {
-        "title": "Classer les drogues de l'exercice 1 de consolidation",
+        "title": "Classer des drogues selon leur effet",
         "statement": "Range la cocaïne, le crack, la caféine, les amphétamines, l'opium, la morphine, l'héroïne, la benzodiazépine, le cannabis et la mescaline LSD dans les trois groupes.",
         "methodSteps": [
           "Psychostimulants : cocaïne, crack, caféine et amphétamines.",
           "Psychodépresseurs : opium, morphine, héroïne et benzodiazépine.",
           "Perturbateurs : cannabis et mescaline LSD."
         ],
-        "conclusion": "Corrigé de l'exercice 1 : chaque drogue rejoint le groupe de son effet dominant sur le système nerveux."
+        "conclusion": "Excitants (psychostimulants) : cocaïne, crack, caféine, amphétamines. Sédatifs (psychodépresseurs) : opium, morphine, héroïne, benzodiazépine. Perturbateurs (hallucinogènes) : cannabis, mescaline, LSD."
       },
       "structuredSteps": [
         {
@@ -145,11 +145,11 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
           "stepTitle": "Toutes les boissons ne sont pas des drogues",
           "stepTheme": "Toutes les boissons ne sont pas des drogues",
           "stepBadge": "Toutes les boissons ne sont pas des drogues",
-          "paragraphText": "L'activité d'application demande de relever les drogues parmi des substances consommées régulièrement.\nLe lait, le thé, le jus de citron, le café au sens de la boisson listée et le jus d'ananas ne sont pas retenus ; les drogues relevées sont la cocaïne, le cannabis, le LSD et l'amphétamine.",
+          "paragraphText": "Parmi des substances consommées régulièrement, il faut repérer les drogues.\nLe lait, le thé, le jus de citron, le café et le jus d'ananas ne sont pas retenus ; les drogues sont la cocaïne, le cannabis, le LSD et l'amphétamine.",
           "exercise": {
             "id": "premiere_a1_svt_l02_effets_drogues_comportement_p01_q6",
             "type": "mcq",
-            "prompt": "Selon le corrigé de l'activité d'application, les substances considérées comme des drogues sont :",
+            "prompt": "Parmi le lait, le thé, le jus de citron, le café, le jus d'ananas, la cocaïne, le cannabis, le LSD et l'amphétamine, les substances considérées comme des drogues sont :",
             "options": [
               "Le lait, le thé et le jus d'ananas",
               "Le café et le jus de citron uniquement",
@@ -157,7 +157,7 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
               "Toutes les substances listées"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Corrigé de l'activité d'application de la partie I."
+            "explanation": "La cocaïne, le cannabis, le LSD et l'amphétamine agissent sur le système nerveux et créent une dépendance : ce sont des drogues."
           }
         }
       ],
@@ -230,7 +230,7 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p01_q6",
           "type": "mcq",
-          "prompt": "Selon le corrigé de l'activité d'application, les substances considérées comme des drogues sont :",
+          "prompt": "Parmi le lait, le thé, le jus de citron, le café, le jus d'ananas, la cocaïne, le cannabis, le LSD et l'amphétamine, les substances considérées comme des drogues sont :",
           "options": [
             "Le lait, le thé et le jus d'ananas",
             "Le café et le jus de citron uniquement",
@@ -238,7 +238,7 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
             "Toutes les substances listées"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Corrigé de l'activité d'application de la partie I."
+          "explanation": "La cocaïne, le cannabis, le LSD et l'amphétamine agissent sur le système nerveux et créent une dépendance : ce sont des drogues."
         }
       ]
     },
@@ -251,13 +251,13 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
       "keyRule": "Chaque zone a sa cible : cortex pour les sédatifs, système limbique pour les tranquillisants, mésencéphale pour les antidépresseurs, cervelet pour le cannabis et l'alcool.",
       "formulas": [],
       "workedExample": {
-        "title": "Vérifier les affirmations de l'exercice 2 de consolidation",
+        "title": "Vérifier trois affirmations sur les drogues",
         "statement": "Dis si ces affirmations sont vraies : les drogues perturbent le traitement des informations au niveau du cortex ; le système limbique est la cible des tranquillisants comme l'opium ; le cannabis et l'alcool rompent la coordination motrice.",
         "methodSteps": [
-          "Les trois affirmations sont celles de l'exercice 2.",
-          "Le corrigé les déclare toutes vraies."
+          "On examine chaque affirmation à la lumière du rôle du cortex et du système limbique.",
+          "Les trois affirmations sont vraies."
         ],
-        "conclusion": "Corrigé de l'exercice 2 : a vrai, b vrai, c vrai."
+        "conclusion": "Les trois affirmations sont vraies."
       },
       "structuredSteps": [
         {
@@ -278,7 +278,7 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
               "De la production d'hormones uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Interprétation du document 1 de la partie II."
+            "explanation": "Le cortex cérébral est le siège de la réflexion, du raisonnement, de la mémoire et du langage."
           }
         },
         {
@@ -299,7 +299,7 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
               "Du système limbique"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Résultats et interprétation du document 1."
+            "explanation": "Le système limbique, centre du plaisir et des émotions, est la cible des tranquillisants comme les opiacées."
           }
         },
         {
@@ -320,7 +320,7 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
               "Des synapses neuromusculaires uniquement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Interprétation du document 1 de la partie II."
+            "explanation": "Le cortex cérébral est le siège de la réflexion, du raisonnement, de la mémoire et du langage."
           }
         },
         {
@@ -341,7 +341,7 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
               "Uniquement à l'alcool"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Interprétation du document 1 de la partie II."
+            "explanation": "Le cortex cérébral est le siège de la réflexion, du raisonnement, de la mémoire et du langage."
           }
         },
         {
@@ -362,7 +362,7 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
               "Le cervelet, siège de l'équilibre et de la coordination"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Interprétation du document 1 de la partie II."
+            "explanation": "Le cortex cérébral est le siège de la réflexion, du raisonnement, de la mémoire et du langage."
           }
         },
         {
@@ -371,11 +371,11 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
           "stepTitle": "Les zones d'action sont les synapses, pas les os ni le foie",
           "stepTheme": "Les zones d'action sont les synapses, pas les os ni le foie",
           "stepBadge": "Les zones d'action sont les synapses, pas les os ni le foie",
-          "paragraphText": "L'activité d'application distingue les vraies zones d'action des distracteurs.\nLes cases cochées dans le corrigé sont les synapses neuro-neuroniques et les synapses neuro-musculaires ; les os, les muscles en tant que tels, le foie et les aires pyramidales ne sont pas cochés.",
+          "paragraphText": "Il faut distinguer les vraies zones d'action des drogues des distracteurs.\nLes drogues agissent sur les synapses neuro-neuroniques et les synapses neuro-musculaires ; ni les os, ni les muscles en tant que tels, ni le foie, ni les aires pyramidales ne sont leurs zones d'action.",
           "exercise": {
             "id": "premiere_a1_svt_l02_effets_drogues_comportement_p02_q6",
             "type": "mcq",
-            "prompt": "Selon le corrigé de l'activité de la partie II, les zones d'action retenues sont :",
+            "prompt": "Parmi les os, le foie, les muscles, les aires pyramidales et les synapses, les zones d'action des drogues sont :",
             "options": [
               "Les os et le foie",
               "Les synapses neuro-neuroniques et les synapses neuro-musculaires",
@@ -383,7 +383,7 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
               "Les aires pyramidales et les os"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Corrigé de l'activité d'application de la partie II."
+            "explanation": "Les drogues agissent sur la transmission entre cellules : aux synapses neuro-neuroniques et neuro-musculaires."
           }
         }
       ],
@@ -399,7 +399,7 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
             "De la production d'hormones uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Interprétation du document 1 de la partie II."
+          "explanation": "Le cortex cérébral est le siège de la réflexion, du raisonnement, de la mémoire et du langage."
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p02_q2",
@@ -412,7 +412,7 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
             "Du système limbique"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Résultats et interprétation du document 1."
+          "explanation": "Le système limbique, centre du plaisir et des émotions, est la cible des tranquillisants comme les opiacées."
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p02_q3",
@@ -425,7 +425,7 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
             "Des synapses neuromusculaires uniquement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Interprétation du document 1 de la partie II."
+          "explanation": "Le cortex cérébral est le siège de la réflexion, du raisonnement, de la mémoire et du langage."
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p02_q4",
@@ -438,7 +438,7 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
             "Uniquement à l'alcool"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Interprétation du document 1 de la partie II."
+          "explanation": "Le cortex cérébral est le siège de la réflexion, du raisonnement, de la mémoire et du langage."
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p02_q5",
@@ -451,12 +451,12 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
             "Le cervelet, siège de l'équilibre et de la coordination"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Interprétation du document 1 de la partie II."
+          "explanation": "Le cortex cérébral est le siège de la réflexion, du raisonnement, de la mémoire et du langage."
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p02_q6",
           "type": "mcq",
-          "prompt": "Selon le corrigé de l'activité de la partie II, les zones d'action retenues sont :",
+          "prompt": "Parmi les os, le foie, les muscles, les aires pyramidales et les synapses, les zones d'action des drogues sont :",
           "options": [
             "Les os et le foie",
             "Les synapses neuro-neuroniques et les synapses neuro-musculaires",
@@ -464,7 +464,7 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
             "Les aires pyramidales et les os"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Corrigé de l'activité d'application de la partie II."
+          "explanation": "Les drogues agissent sur la transmission entre cellules : aux synapses neuro-neuroniques et neuro-musculaires."
         }
       ]
     },
@@ -477,14 +477,14 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
       "keyRule": "Deux leviers excitateurs à la synapse : libérer plus de neuromédiateur (amphétamine) ou empêcher sa recapture (cocaïne).",
       "formulas": [],
       "workedExample": {
-        "title": "Expliquer l'agitation de l'élève (situation d'évaluation)",
+        "title": "Expliquer l'agitation d'un élève",
         "statement": "Un élève d'habitude calme devient agité, se dispute et se bagarre après avoir consommé une drogue. Relève les effets et explique le mode d'action.",
         "methodSteps": [
           "Effets relevés : agitations, disputes et bagarres.",
           "Mode d'action : libération de neuromédiateurs dans la fente synaptique avec excitation intense post-synaptique, et blocage de la recapture qui entretient l'excitation.",
           "La drogue appartient donc aux psychostimulants."
         ],
-        "conclusion": "Corrigé de la situation d'évaluation : il s'agit d'une drogue à effets excitateurs ou psychostimulants."
+        "conclusion": "Agitation, disputes et bagarres traduisent une drogue à effets excitateurs ou psychostimulants, qui renforce la transmission synaptique."
       },
       "structuredSteps": [
         {
@@ -493,7 +493,7 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
           "stepTitle": "La synapse, lieu d'action des drogues",
           "stepTheme": "La synapse, lieu d'action des drogues",
           "stepBadge": "La synapse, lieu d'action des drogues",
-          "paragraphText": "• Synapse : zone de contact (jonction) entre deux neurones.\nC'est à ce niveau que les drogues agissent, selon l'analyse du document de la partie III.",
+          "paragraphText": "• Synapse : zone de contact (jonction) entre deux neurones.\nC'est à ce niveau que les drogues agissent.",
           "exercise": {
             "id": "premiere_a1_svt_l02_effets_drogues_comportement_p03_q1",
             "type": "mcq",
@@ -526,7 +526,7 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
               "L'accélération de la libération de dopamine dans la fente synaptique"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Premier résultat du document de la partie III."
+            "explanation": "L'amphétamine accélère la libération de dopamine dans la fente synaptique."
           }
         },
         {
@@ -547,7 +547,7 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
               "Détruisant la fente synaptique"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Deuxième résultat du document de la partie III."
+            "explanation": "La cocaïne se fixe sur la membrane pré-synaptique et empêche la recapture du neuromédiateur."
           }
         },
         {
@@ -639,7 +639,7 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
             "L'accélération de la libération de dopamine dans la fente synaptique"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Premier résultat du document de la partie III."
+          "explanation": "L'amphétamine accélère la libération de dopamine dans la fente synaptique."
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p03_q3",
@@ -652,7 +652,7 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
             "Détruisant la fente synaptique"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Deuxième résultat du document de la partie III."
+          "explanation": "La cocaïne se fixe sur la membrane pré-synaptique et empêche la recapture du neuromédiateur."
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p03_q4",
@@ -704,13 +704,13 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
       "keyRule": "Inhiber, c'est bloquer la libération (substance P, effet analgésique) ou occuper les récepteurs post-synaptiques ; la toxicomanie est la dépendance qui s'installe.",
       "formulas": [],
       "workedExample": {
-        "title": "Compléter le texte sur les psychodépressives (activité d'application)",
-        "statement": "Complète le texte lacunaire sur le mécanisme des drogues psychodépressives avec les mots proposés par la leçon.",
+        "title": "Compléter le texte sur les drogues psychodépressives",
+        "statement": "Complète le texte avec les mots : activité, libération, neurone pré-synaptique, ralentissent, fixation du neuromédiateur, récepteur, non-transmission. « Les drogues psychodépressives diminuent l'… nerveuse : certaines bloquent la … du neuromédiateur par le … ; d'autres … la transmission en empêchant la … sur son … ; il en résulte la … du message nerveux. »",
         "methodSteps": [
           "Elles bloquent l'activité du système nerveux central : elles inhibent la libération du neuromédiateur au niveau du neurone pré-synaptique et ralentissent la transmission, d'où l'effet analgésique.",
           "Ou bien elles empêchent la fixation du neuromédiateur en se liant au récepteur du neurone post-synaptique, entraînant la non-transmission du message nerveux."
         ],
-        "conclusion": "Corrigé de l'activité : activité, libération, neurone pré-synaptique, ralentissent, fixation du neuromédiateur, récepteur, non-transmission."
+        "conclusion": "Activité, libération, neurone pré-synaptique, ralentissent, fixation du neuromédiateur, récepteur, non-transmission."
       },
       "structuredSteps": [
         {

@@ -26,7 +26,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
       "keyRule": "Aménager, c'est transformer le territoire au bénéfice de la population, avec des objectifs économiques, politiques et sociaux distincts.",
       "formulas": [],
       "workedExample": {
-        "title": "Classer des actions par type d'objectif (activité 1)",
+        "title": "Classer des actions par type d'objectif",
         "statement": "Relie : la création des richesses, la lutte contre l'instabilité politique, la lutte contre la pauvreté, à objectif social, objectif économique et objectif politique.",
         "methodSteps": [
           "La création des richesses est un objectif économique.",
@@ -126,7 +126,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "stepTitle": "Confondre aménagement et découpage administratif",
           "stepTheme": "Confondre aménagement et découpage administratif",
           "stepBadge": "Confondre aménagement et découpage administratif",
-          "paragraphText": "Piège : l'aménagement du territoire n'est pas le découpage administratif.\nL'activité d'application le souligne : dire que l'aménagement est le découpage administratif est faux ; aménager, c'est transformer et équiper le territoire.",
+          "paragraphText": "Piège : l'aménagement du territoire n'est pas le découpage administratif.\nAménager, c'est transformer et équiper le territoire au bénéfice de la population.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p01_q5",
             "type": "mcq",
@@ -138,7 +138,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
               "L'aménagement réalise des infrastructures économiques et sociales"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Cette identification au découpage est l'affirmation fausse de l'activité d'application 3."
+            "explanation": "L'aménagement transforme et équipe le territoire ; le découpage administratif est autre chose."
           }
         },
         {
@@ -147,7 +147,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "stepTitle": "Le port de San-Pedro et le projet ARSO",
           "stepTheme": "Le port de San-Pedro et le projet ARSO",
           "stepBadge": "Le port de San-Pedro et le projet ARSO",
-          "paragraphText": "Exemple de la situation d'apprentissage : le port de San-Pedro a été créé dans le cadre du projet ARSO, aménagement de la région du sud-ouest.\nC'est une réalisation concrète d'aménagement, qui a motivé les recherches des élèves sur cette politique.",
+          "paragraphText": "Exemple : le port de San-Pedro a été créé dans le cadre du projet ARSO, aménagement de la région du sud-ouest.\nC'est une réalisation concrète d'aménagement du territoire.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p01_q6",
             "type": "mcq",
@@ -159,7 +159,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
               "Des fêtes tournantes"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le point de départ de la situation d'apprentissage de la leçon."
+            "explanation": "Le port de San-Pedro est une réalisation du projet ARSO, l'aménagement de la région du sud-ouest."
           }
         }
       ],
@@ -227,7 +227,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
             "L'aménagement réalise des infrastructures économiques et sociales"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Cette identification au découpage est l'affirmation fausse de l'activité d'application 3."
+          "explanation": "L'aménagement transforme et équipe le territoire ; le découpage administratif est autre chose."
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p01_q6",
@@ -240,7 +240,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
             "Des fêtes tournantes"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le point de départ de la situation d'apprentissage de la leçon."
+          "explanation": "Le port de San-Pedro est une réalisation du projet ARSO, l'aménagement de la région du sud-ouest."
         }
       ]
     },
@@ -481,7 +481,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
       "formulas": [],
       "workedExample": {
         "title": "Résumer les deux phases agro-industrielles",
-        "statement": "Cite les grandes phases de l'aménagement ivoirien de l'indépendance aux années 80, comme le demande la situation d'évaluation.",
+        "statement": "Cite les grandes phases de l'aménagement ivoirien de l'indépendance aux années 80.",
         "methodSteps": [
           "Première phase, de l'indépendance à 1970 : plantations géantes et usines dans le Sud forestier et à Abidjan, café et cacao paysans aidés.",
           "Deuxième phase, de 1970 à la fin des années 80 : aménagement des savanes.",
@@ -712,7 +712,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
         "methodSteps": [
           "L'ARSO, créée le 22 décembre 1969, aménage la région du Sud-ouest.",
           "Son volet d'exécution réalise opérations immobilières, équipements, plantations agro-industrielles et voirie.",
-          "Le port de San-Pedro, cité dans la situation d'apprentissage, est au cœur de cet aménagement urbain et portuaire.",
+          "Le port de San-Pedro est au cœur de cet aménagement urbain et portuaire.",
           "Ces réalisations attirent activités et populations, d'où la dynamique démographique et urbaine."
         ],
         "conclusion": "L'ARSO illustre l'aménagement régional intégré : concevoir un plan, puis exécuter les équipements qui transforment la région."
@@ -931,12 +931,12 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
       "order": 5,
       "title": "L'aménagement du Centre : l'AVB",
       "summary": "Présenter l'AVB, société d'État créée le 8 juillet 1969 pour aménager la vallée du Bandama, et son double objectif.",
-      "conceptExplanation": "L'aménagement du Centre est assuré par l'AVB, Aménagement de la Vallée du Bandama, société d'État créée le 8 juillet 1969 et dissoute au début des années 80.\nElle avait un double objectif. D'abord, aménager les eaux de la vallée du Bandama par la construction d'habitats et d'ouvrages hydroélectriques ; cela a nécessité le déplacement des populations vers de nouveaux sites de recasement. Ensuite, élaborer une stratégie de développement de la région couvrant le développement agricole, l'élevage, la pêche et l'urbanisation.\nLa documentation cite aussi un barrage de pêche réalisé par l'État à Sakassou pour aider les populations, et le document du ministère du Plan retient que l'opération AVB a permis d'amorcer le développement du centre du pays.",
+      "conceptExplanation": "L'aménagement du Centre est assuré par l'AVB, Aménagement de la Vallée du Bandama, société d'État créée le 8 juillet 1969 et dissoute au début des années 80.\nElle avait un double objectif. D'abord, aménager les eaux de la vallée du Bandama par la construction d'habitats et d'ouvrages hydroélectriques ; cela a nécessité le déplacement des populations vers de nouveaux sites de recasement. Ensuite, élaborer une stratégie de développement de la région couvrant le développement agricole, l'élevage, la pêche et l'urbanisation.\nOn peut citer aussi un barrage de pêche réalisé par l'État à Sakassou pour aider les populations ; selon le ministère du Plan, l'opération AVB a permis d'amorcer le développement du centre du pays.",
       "keyRule": "AVB égale Centre : eaux du Bandama, ouvrages hydroélectriques et stratégie agricole, d'élevage, de pêche et d'urbanisation.",
       "formulas": [],
       "workedExample": {
         "title": "Classer l'AVB dans le tableau des opérations régionales",
-        "statement": "Complète la ligne AVB du tableau de l'activité 2 : projet, région concernée et principales réalisations.",
+        "statement": "Pour l'opération AVB, indique le projet, la région concernée et les principales réalisations.",
         "methodSteps": [
           "Projet : AVB, Aménagement de la Vallée du Bandama, créée le 8 juillet 1969.",
           "Région concernée : le Centre, vallée du Bandama.",
@@ -963,7 +963,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
               "En 1981"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La date du 8 juillet 1969 est confirmée par l'exercice d'application de la leçon."
+            "explanation": "L'AVB a été créée le 8 juillet 1969."
           }
         },
         {
@@ -1026,7 +1026,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
               "La CIDT"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Dans le tableau de l'activité 2, les barrages hydroélectriques se rattachent à l'AVB et à la vallée du Bandama."
+            "explanation": "Les barrages hydroélectriques se rattachent à l'AVB et à la vallée du Bandama."
           }
         },
         {
@@ -1056,7 +1056,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "stepTitle": "Le barrage de pêche de Sakassou",
           "stepTheme": "Le barrage de pêche de Sakassou",
           "stepBadge": "Le barrage de pêche de Sakassou",
-          "paragraphText": "Exemple de la documentation et de la situation d'évaluation : un barrage de pêche à Sakassou, réalisé par l'État pour aider les populations.\nIl illustre, dans le Centre, le volet pêche de la stratégie de l'AVB.",
+          "paragraphText": "Exemple : un barrage de pêche à Sakassou, réalisé par l'État pour aider les populations.\nIl illustre, dans le Centre, le volet pêche de la stratégie de l'AVB.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p05_q6",
             "type": "mcq",
@@ -1068,7 +1068,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
               "Sakassou"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Sakassou est la localité citée dans la situation d'évaluation n° 1."
+            "explanation": "Le barrage de pêche réalisé par l'État se trouve à Sakassou, dans le Centre."
           }
         }
       ],
@@ -1084,7 +1084,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
             "En 1981"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La date du 8 juillet 1969 est confirmée par l'exercice d'application de la leçon."
+          "explanation": "L'AVB a été créée le 8 juillet 1969."
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p05_q2",
@@ -1123,7 +1123,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
             "La CIDT"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Dans le tableau de l'activité 2, les barrages hydroélectriques se rattachent à l'AVB et à la vallée du Bandama."
+          "explanation": "Les barrages hydroélectriques se rattachent à l'AVB et à la vallée du Bandama."
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p05_q5",
@@ -1149,7 +1149,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
             "Sakassou"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Sakassou est la localité citée dans la situation d'évaluation n° 1."
+          "explanation": "Le barrage de pêche réalisé par l'État se trouve à Sakassou, dans le Centre."
         }
       ]
     },
@@ -1163,7 +1163,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
       "formulas": [],
       "workedExample": {
         "title": "Montrer comment l'État finance les projets d'aménagement",
-        "statement": "Montre, avec des détails, la manière dont l'État procède au financement des projets d'aménagement du territoire ivoirien (consigne de la situation d'évaluation).",
+        "statement": "Montre, avec des détails, la manière dont l'État procède au financement des projets d'aménagement du territoire ivoirien.",
         "methodSteps": [
           "Source principale : l'impôt, avec la TVA à 12 % des impôts.",
           "Autres parts citées : impôts sur revenus et salaires 15,2 %, impôts sur les entreprises 10,2 %.",
@@ -1242,7 +1242,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "stepTitle": "Répondre sur le rôle de l'impôt",
           "stepTheme": "Répondre sur le rôle de l'impôt",
           "stepBadge": "Répondre sur le rôle de l'impôt",
-          "paragraphText": "Méthode : pour montrer le rôle de l'impôt, citer ses formes et ses parts, puis rappeler qu'il finance les projets d'aménagement sur tout le territoire.\nLe texte à trous des exercices conclut que le financement de tous ces projets provient principalement de l'impôt et des capitaux étrangers.",
+          "paragraphText": "Méthode : pour montrer le rôle de l'impôt, citer ses formes et ses parts, puis rappeler qu'il finance les projets d'aménagement sur tout le territoire.\nLe financement de tous ces projets provient principalement de l'impôt et des capitaux étrangers.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p06_q4",
             "type": "mcq",
@@ -1254,7 +1254,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
               "Des contraventions routières"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la conclusion du texte à trous de l'activité d'application n° 2 des exercices."
+            "explanation": "Le financement repose principalement sur l'impôt et sur des capitaux étrangers qui accompagnent l'État."
           }
         },
         {
@@ -1263,7 +1263,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "stepTitle": "Nier le rôle de l'impôt",
           "stepTheme": "Nier le rôle de l'impôt",
           "stepBadge": "Nier le rôle de l'impôt",
-          "paragraphText": "Piège : affirmer que l'impôt n'intervient pas dans l'aménagement du territoire.\nL'activité d'application classe cette affirmation comme fausse : la fiscalité est la source principale du financement.",
+          "paragraphText": "Piège : affirmer que l'impôt n'intervient pas dans l'aménagement du territoire.\nC'est faux : la fiscalité est la source principale du financement.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p06_q5",
             "type": "mcq",
@@ -1351,7 +1351,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
             "Des contraventions routières"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la conclusion du texte à trous de l'activité d'application n° 2 des exercices."
+          "explanation": "Le financement repose principalement sur l'impôt et sur des capitaux étrangers qui accompagnent l'État."
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p06_q5",

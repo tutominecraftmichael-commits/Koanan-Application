@@ -20,17 +20,17 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
       "order": 1,
       "title": "Les lieux et les formes de stockage des nutriments",
       "summary": "Citer les trois organes de stockage et la forme de réserve propre à chacun : glycogène dans le foie et les muscles, triglycérides dans les tissus adipeux.",
-      "conceptExplanation": "Lors de la digestion, les aliments sont transformés en nutriments qui sont absorbés dans les intestins et déversés dans le sang ; le sang les transporte aux organes de stockage.\nLe document 1 donne les lieux et les formes de stockage des nutriments dans l'organisme : dans le foie, le glycogène ; dans les muscles, le glycogène ; dans les tissus adipeux, les triglycérides.\nLes organes de stockage sont donc le foie, les muscles et les tissus adipeux, et les nutriments y sont mis en réserve sous différentes formes.",
+      "conceptExplanation": "Lors de la digestion, les aliments sont transformés en nutriments qui sont absorbés dans les intestins et déversés dans le sang ; le sang les transporte aux organes de stockage.\nLes lieux et les formes de stockage des nutriments dans l'organisme sont : dans le foie, le glycogène ; dans les muscles, le glycogène ; dans les tissus adipeux, les triglycérides.\nLes organes de stockage sont donc le foie, les muscles et les tissus adipeux, et les nutriments y sont mis en réserve sous différentes formes.",
       "keyRule": "Trois adresses à retenir : foie et muscles stockent du glycogène, tissus adipeux stockent des triglycérides (graisses).",
       "formulas": [],
       "workedExample": {
-        "title": "Relier chaque forme de réserve à ses lieux de stockage (exercice 1)",
+        "title": "Relier chaque forme de réserve à ses lieux de stockage",
         "statement": "Relie le glycogène et les triglycérides à leurs lieux de stockage parmi : muscles, foie, tissu adipeux.",
         "methodSteps": [
           "Le glycogène est stocké dans les muscles et dans le foie.",
           "Les triglycérides sont stockés dans le tissu adipeux."
         ],
-        "conclusion": "Corrigé de l'exercice 1 de consolidation : glycogène, muscles et foie ; triglycérides, tissu adipeux."
+        "conclusion": "Glycogène : muscles et foie ; triglycérides : tissu adipeux."
       },
       "structuredSteps": [
         {
@@ -39,7 +39,7 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
           "stepTitle": "Le stockage dans le foie",
           "stepTheme": "Le stockage dans le foie",
           "stepBadge": "Le stockage dans le foie",
-          "paragraphText": "Dans le foie, les nutriments sont stockés sous forme de glycogène.\nLe foie est le premier organe de stockage cité par le document 1.",
+          "paragraphText": "Dans le foie, les nutriments sont stockés sous forme de glycogène.\nLe foie est le premier organe de stockage.",
           "exercise": {
             "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p01_q1",
             "type": "mcq",
@@ -51,7 +51,7 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
               "D'acides aminés libres uniquement"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Résultats du document 1, partie I."
+            "explanation": "Le foie et les muscles stockent les nutriments sous forme de glycogène."
           }
         },
         {
@@ -60,7 +60,7 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
           "stepTitle": "Le stockage dans les muscles",
           "stepTheme": "Le stockage dans les muscles",
           "stepBadge": "Le stockage dans les muscles",
-          "paragraphText": "Dans les muscles, la forme de stockage est la même que dans le foie.\nC'est le glycogène, réserve directement mobilisable pour l'effort, comme celui de l'élève de la situation d'apprentissage.",
+          "paragraphText": "Dans les muscles, la forme de stockage est la même que dans le foie.\nC'est le glycogène, réserve directement mobilisable pour l'effort.",
           "exercise": {
             "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p01_q2",
             "type": "mcq",
@@ -72,7 +72,7 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
               "De glucagon"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Résultats du document 1, partie I."
+            "explanation": "Le foie et les muscles stockent les nutriments sous forme de glycogène."
           }
         },
         {
@@ -93,7 +93,7 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
               "De protéines musculaires"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Résultats du document 1, partie I."
+            "explanation": "Le foie et les muscles stockent les nutriments sous forme de glycogène."
           }
         },
         {
@@ -123,11 +123,11 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
           "stepTitle": "Ne pas intervertir glycogène et triglycérides",
           "stepTheme": "Ne pas intervertir glycogène et triglycérides",
           "stepBadge": "Ne pas intervertir glycogène et triglycérides",
-          "paragraphText": "Piège : chaque organe a sa forme de réserve.\nLe glycogène va au foie et aux muscles ; les triglycérides vont aux tissus adipeux, comme le confirme l'exercice 1 de consolidation.",
+          "paragraphText": "Piège : chaque organe a sa forme de réserve.\nLe glycogène va au foie et aux muscles ; les triglycérides vont aux tissus adipeux.",
           "exercise": {
             "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p01_q5",
             "type": "mcq",
-            "prompt": "L'association correcte, selon l'exercice 1, est :",
+            "prompt": "L'association correcte entre formes de réserve et lieux de stockage est :",
             "options": [
               "Glycogène dans le tissu adipeux, triglycérides dans le foie",
               "Glycogène partout, triglycérides nulle part",
@@ -135,7 +135,7 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
               "Triglycérides dans les muscles uniquement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Corrigé de l'exercice 1 de consolidation."
+            "explanation": "Glycogène dans les muscles et le foie, triglycérides dans le tissu adipeux."
           }
         },
         {
@@ -156,7 +156,7 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
               "Uniquement l'entraînement"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Situation d'apprentissage de la leçon."
+            "explanation": "Même sans repas, l'organisme puise dans ses réserves (glycogène, graisses) l'énergie de l'effort."
           }
         }
       ],
@@ -172,7 +172,7 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
             "D'acides aminés libres uniquement"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Résultats du document 1, partie I."
+          "explanation": "Le foie et les muscles stockent les nutriments sous forme de glycogène."
         },
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p01_q2",
@@ -185,7 +185,7 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
             "De glucagon"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Résultats du document 1, partie I."
+          "explanation": "Le foie et les muscles stockent les nutriments sous forme de glycogène."
         },
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p01_q3",
@@ -198,7 +198,7 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
             "De protéines musculaires"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Résultats du document 1, partie I."
+          "explanation": "Le foie et les muscles stockent les nutriments sous forme de glycogène."
         },
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p01_q4",
@@ -216,7 +216,7 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p01_q5",
           "type": "mcq",
-          "prompt": "L'association correcte, selon l'exercice 1, est :",
+          "prompt": "L'association correcte entre formes de réserve et lieux de stockage est :",
           "options": [
             "Glycogène dans le tissu adipeux, triglycérides dans le foie",
             "Glycogène partout, triglycérides nulle part",
@@ -224,7 +224,7 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
             "Triglycérides dans les muscles uniquement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Corrigé de l'exercice 1 de consolidation."
+          "explanation": "Glycogène dans les muscles et le foie, triglycérides dans le tissu adipeux."
         },
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p01_q6",
@@ -237,7 +237,7 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
             "Uniquement l'entraînement"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Situation d'apprentissage de la leçon."
+          "explanation": "Même sans repas, l'organisme puise dans ses réserves (glycogène, graisses) l'énergie de l'effort."
         }
       ]
     },
@@ -476,14 +476,14 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
       "keyRule": "Ablation : la glycémie monte ; greffe ou extraits : elle redevient normale ; le pancréas agit donc par des hormones déversées dans le sang.",
       "formulas": [],
       "workedExample": {
-        "title": "La greffe au cou de l'exercice 2 de consolidation",
+        "title": "La greffe de pancréas chez un chien",
         "statement": "Chez un chien pancréatectomisé, la glycémie reste élevée à 3,8 grammes par litre avant la greffe ; après la greffe de pancréas, elle diminue jusqu'à la valeur normale puis remonte quand on supprime le greffon. Interprète.",
         "methodSteps": [
           "Avant la greffe, la glycémie reste élevée à cause de l'absence d'insuline.",
           "Après la greffe, la baisse de la glycémie est due à l'insuline libérée par le greffon dans le sang.",
           "Après suppression du greffon, la glycémie augmente car il n'y a plus d'insuline chez le chien."
         ],
-        "conclusion": "Corrigé de l'exercice 2 de consolidation, interprétation de la courbe 2."
+        "conclusion": "La greffe ramène la glycémie à la normale, et la suppression du greffon la fait remonter : le pancréas régule la glycémie par voie sanguine, grâce à une hormone."
       },
       "structuredSteps": [
         {
@@ -703,14 +703,14 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
       "keyRule": "En dessous de la normale : glucagon des cellules alpha, libération du glucose ; au-dessus : insuline des cellules bêta, stockage du glucose ; sans insuline : diabète.",
       "formulas": [],
       "workedExample": {
-        "title": "L'ingestion de 50 grammes de glucose (situation d'évaluation)",
+        "title": "L'ingestion de 50 grammes de glucose",
         "statement": "Un homme à jeun absorbe 50 grammes de glucose ; sa glycémie monte de 0,95 à 1,55 gramme par litre en 30 minutes, puis redescend vers 0,95 à 90 minutes et se stabilise autour de 0,90. Déduis le comportement du pancréas.",
         "methodSteps": [
           "L'absorption du glucose provoque une hyperglycémie passagère, avec un pic à 30 minutes.",
           "Le pancréas réagit en produisant de l'insuline, qui stimule le stockage du glucose dans le foie, les muscles et les tissus adipeux.",
           "La glycémie revient ainsi à sa valeur normale, autour de 1 gramme par litre."
         ],
-        "conclusion": "Exploitation des résultats de la situation d'évaluation, exercice 2."
+        "conclusion": "La glycémie monte puis revient à sa valeur normale : le pancréas sécrète de l'insuline, qui fait baisser la glycémie et la stabilise."
       },
       "structuredSteps": [
         {
@@ -782,7 +782,7 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
           "stepTitle": "Ne pas intervertir alpha-insuline et bêta-glucagon",
           "stepTheme": "Ne pas intervertir alpha-insuline et bêta-glucagon",
           "stepBadge": "Ne pas intervertir alpha-insuline et bêta-glucagon",
-          "paragraphText": "Piège de l'activité d'application : affirmer que les cellules alpha produisent l'insuline est faux.\nLes cellules alpha produisent le glucagon et les cellules bêta produisent l'insuline.",
+          "paragraphText": "Piège : affirmer que les cellules alpha produisent l'insuline est faux.\nLes cellules alpha produisent le glucagon et les cellules bêta produisent l'insuline.",
           "exercise": {
             "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p04_q4",
             "type": "mcq",
@@ -794,7 +794,7 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
               "Aucune hormone"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Corrigé de l'activité de la partie II : dernière affirmation fausse."
+            "explanation": "Les cellules alpha produisent le glucagon ; ce sont les cellules bêta qui produisent l'insuline."
           }
         },
         {
@@ -821,14 +821,14 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "La substance S de l'exercice 2 est l'insuline",
-          "stepTheme": "La substance S de l'exercice 2 est l'insuline",
-          "stepBadge": "La substance S de l'exercice 2 est l'insuline",
-          "paragraphText": "Dans l'exercice 2, on injecte à un chien normal une substance S extraite du tissu pancréatique : la glycémie baisse de 0,9 à 0,6 gramme par litre, puis revient à la normale.\nLe corrigé identifie la substance S : c'est l'insuline, l'hormone hypoglycémiante du pancréas.",
+          "stepTitle": "Une substance pancréatique hypoglycémiante",
+          "stepTheme": "Une substance pancréatique hypoglycémiante",
+          "stepBadge": "Une substance pancréatique hypoglycémiante",
+          "paragraphText": "Exemple : on injecte à un chien normal une substance S extraite du tissu pancréatique : la glycémie baisse de 0,9 à 0,6 gramme par litre, puis revient à la normale.\nLa substance S est l'insuline, l'hormone hypoglycémiante du pancréas.",
           "exercise": {
             "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p04_q6",
             "type": "mcq",
-            "prompt": "La substance S, qui fait baisser la glycémie du chien, est :",
+            "prompt": "Une substance S extraite du pancréas, injectée à un chien normal, fait baisser sa glycémie de 0,9 à 0,6 gramme par litre. Cette substance S est :",
             "options": [
               "Le glucagon",
               "L'insuline",
@@ -836,7 +836,7 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
               "Une enzyme digestive uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Corrigé de l'exercice 2 de consolidation, question 3."
+            "explanation": "Une substance du pancréas qui fait baisser la glycémie est l'insuline, hormone hypoglycémiante."
           }
         }
       ],
@@ -891,7 +891,7 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
             "Aucune hormone"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Corrigé de l'activité de la partie II : dernière affirmation fausse."
+          "explanation": "Les cellules alpha produisent le glucagon ; ce sont les cellules bêta qui produisent l'insuline."
         },
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p04_q5",
@@ -909,7 +909,7 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p04_q6",
           "type": "mcq",
-          "prompt": "La substance S, qui fait baisser la glycémie du chien, est :",
+          "prompt": "Une substance S extraite du pancréas, injectée à un chien normal, fait baisser sa glycémie de 0,9 à 0,6 gramme par litre. Cette substance S est :",
           "options": [
             "Le glucagon",
             "L'insuline",
@@ -917,7 +917,7 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
             "Une enzyme digestive uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Corrigé de l'exercice 2 de consolidation, question 3."
+          "explanation": "Une substance du pancréas qui fait baisser la glycémie est l'insuline, hormone hypoglycémiante."
         }
       ]
     }

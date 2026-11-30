@@ -27,7 +27,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Introduire Les soleils des indépendances",
-        "statement": "Construis l'introduction à l'étude de l'œuvre en suivant la démarche de la séance 1.",
+        "statement": "Construis l'introduction à l'étude du roman Les soleils des indépendances d'Ahmadou Kourouma : situe l'auteur, la date de parution et le propos de l'œuvre.",
         "methodSteps": [
           "Présenter l'auteur : Ahmadou Kourouma, né en 1927 à Boundiali, enrôlé en Indochine à cause de ses activités politiques, opposé au régime du parti unique après les indépendances.",
           "Présenter l'œuvre : Les soleils des indépendances, roman publié en 1968, particulier et original, au caractère révolutionnaire.",
@@ -55,7 +55,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
               "Les bouts de bois de Dieu de Sembène Ousmane"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La situation d'apprentissage désigne le roman Les soleils des indépendances d'Ahmadou Kourouma."
+            "explanation": "Le roman étudié est Les soleils des indépendances d'Ahmadou Kourouma ; les autres œuvres citées sont des recueils poétiques ou un autre roman."
           }
         },
         {
@@ -176,7 +176,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
             "Les bouts de bois de Dieu de Sembène Ousmane"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La situation d'apprentissage désigne le roman Les soleils des indépendances d'Ahmadou Kourouma."
+          "explanation": "Le roman étudié est Les soleils des indépendances d'Ahmadou Kourouma ; les autres œuvres citées sont des recueils poétiques ou un autre roman."
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p01_q2",
@@ -933,11 +933,11 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
       "order": 5,
       "title": "Lecture méthodique des Soleils : un récit satirique et la déchéance de Fama",
       "summary": "Lire méthodiquement le passage des pages 11-12 selon l'hypothèse d'un récit satirique présentant la déchéance de Fama.",
-      "conceptExplanation": "Le passage à étudier est extrait du roman Les soleils des indépendances d'Ahmadou Kourouma ; il se situe au chapitre 1 de la première partie, pages 11 à 12, et sera étudié selon l'axe de la satire des indépendances en Afrique. Fama se rend aux funérailles de Koné Ibrahima. Hypothèse générale : récit satirique présentant la déchéance de Fama.\nPremier axe, un récit satirique : par les temps verbaux, le présent de narration (« comprend », « rapporte », « vendent ») actualise le récit, et l'imparfait (« faisait », « était », « se dépêchait », « marchait », « récriait ») a une valeur descriptive ; le présent et l'imparfait permettent au narrateur de relater l'histoire des mendiants de l'indépendance. Par le lexique, « ruinés » est un participe passé pris comme adjectif qualificatif, et « les vautours », « bande d'hyènes », « un charognard » sont des groupes nominaux à valeur péjorative, dépréciative : l'auteur critique cette nouvelle race de mendiants occasionnée par l'avènement des indépendances.\nSecond axe, la déchéance de Fama : les phrases exclamatives (« Fama Doumbouya ! », « Ah ! Les soleils des indépendances ! », « Bâtard de bâtardise ! », « Gnamokodé ! ») et les phrases déclaratives traduisant l'énervement de Fama révèlent son état d'âme : désenchanté, car avec l'avènement des indépendances il a perdu son prestige de prince, d'où le langage ordurier. Dans la situation d'évaluation, les figures de style (métaphores « un prince… faisait bande avec les hyènes », « le dernier et légitime descendant… était un vautour », et la gradation « bousculer, menacer, injurier pour marcher ») traduisent l'ampleur de la déchéance de Fama, relégué au bas de l'échelle sociale, obligé de mendier pour obtenir sa pitance.\nBilan : l'étude des temps verbaux, du lexique, des types de phrases et des figures de style révèle le déshonneur de Fama, relégué au bas de la société par l'avènement des indépendances ; l'hypothèse générale est donc vérifiée et enrichie.",
+      "conceptExplanation": "Le passage à étudier est extrait du roman Les soleils des indépendances d'Ahmadou Kourouma ; il se situe au chapitre 1 de la première partie, pages 11 à 12, et sera étudié selon l'axe de la satire des indépendances en Afrique. Fama se rend aux funérailles de Koné Ibrahima. Hypothèse générale : récit satirique présentant la déchéance de Fama.\nPremier axe, un récit satirique : par les temps verbaux, le présent de narration (« comprend », « rapporte », « vendent ») actualise le récit, et l'imparfait (« faisait », « était », « se dépêchait », « marchait », « récriait ») a une valeur descriptive ; le présent et l'imparfait permettent au narrateur de relater l'histoire des mendiants de l'indépendance. Par le lexique, « ruinés » est un participe passé pris comme adjectif qualificatif, et « les vautours », « bande d'hyènes », « un charognard » sont des groupes nominaux à valeur péjorative, dépréciative : l'auteur critique cette nouvelle race de mendiants occasionnée par l'avènement des indépendances.\nSecond axe, la déchéance de Fama : les phrases exclamatives (« Fama Doumbouya ! », « Ah ! Les soleils des indépendances ! », « Bâtard de bâtardise ! », « Gnamokodé ! ») et les phrases déclaratives traduisant l'énervement de Fama révèlent son état d'âme : désenchanté, car avec l'avènement des indépendances il a perdu son prestige de prince, d'où le langage ordurier. Les figures de style (métaphores « un prince… faisait bande avec les hyènes », « le dernier et légitime descendant… était un vautour », et la gradation « bousculer, menacer, injurier pour marcher ») traduisent l'ampleur de la déchéance de Fama, relégué au bas de l'échelle sociale, obligé de mendier pour obtenir sa pitance.\nBilan : l'étude des temps verbaux, du lexique, des types de phrases et des figures de style révèle le déshonneur de Fama, relégué au bas de la société par l'avènement des indépendances ; l'hypothèse générale est donc vérifiée et enrichie.",
       "keyRule": "Récit satirique : présent de narration, imparfait descriptif et lexique péjoratif ; déchéance de Fama : un prince devenu « vautour », au bas de l'échelle sociale.",
       "formulas": [],
       "workedExample": {
-        "title": "Traiter la situation d'évaluation sur les figures de style",
+        "title": "Analyser les figures de style du passage",
         "statement": "Indices : « Un prince Doumbouya ! Totem panthère, faisait bande avec les hyènes », « Le dernier et légitime descendant des princes Doumbouya… était un vautour », « Il fallait bousculer, menacer, injurier pour marcher ». Donne l'entrée, analyse et interprète.",
         "methodSteps": [
           "L'entrée correspondant à ces indices est les figures de style.",
@@ -966,7 +966,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
               "Récit célébrant le prestige retrouvé de Fama"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'hypothèse énoncée dans la lecture méthodique de la séance 4."
+            "explanation": "Le passage des pages 11-12 est lu comme un récit satirique présentant la déchéance de Fama."
           }
         },
         {
@@ -1056,9 +1056,9 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "La gradation de la situation d'évaluation",
-          "stepTheme": "La gradation de la situation d'évaluation",
-          "stepBadge": "La gradation de la situation d'évaluation",
+          "stepTitle": "La gradation du passage",
+          "stepTheme": "La gradation du passage",
+          "stepBadge": "La gradation du passage",
           "paragraphText": "Exemple de figure relevée : « Il fallait bousculer, menacer, injurier pour marcher ».\nLa leçon l'analyse comme une gradation, qui traduit avec les métaphores l'ampleur de la déchéance de Fama.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p05_q6",
@@ -1071,7 +1071,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
               "Un espace romanesque"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le traitement de la situation d'évaluation nomme cette succession croissante une gradation."
+            "explanation": "« Bousculer, menacer, injurier » : une succession de verbes d'intensité croissante, c'est une gradation."
           }
         }
       ],
@@ -1087,7 +1087,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
             "Récit célébrant le prestige retrouvé de Fama"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'hypothèse énoncée dans la lecture méthodique de la séance 4."
+          "explanation": "Le passage des pages 11-12 est lu comme un récit satirique présentant la déchéance de Fama."
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p05_q2",
@@ -1152,7 +1152,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
             "Un espace romanesque"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le traitement de la situation d'évaluation nomme cette succession croissante une gradation."
+          "explanation": "« Bousculer, menacer, injurier » : une succession de verbes d'intensité croissante, c'est une gradation."
         }
       ]
     },
@@ -1161,12 +1161,12 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
       "order": 6,
       "title": "Lecture dirigée et conclusion générale : les niveaux de la déchéance de Fama",
       "summary": "Construire le sens des trois fragments de la lecture dirigée et retenir la conclusion générale de l'étude de l'œuvre.",
-      "conceptExplanation": "La lecture dirigée porte sur trois fragments, toujours selon l'axe de la satire des indépendances en Afrique, avec pour fil conducteur le regard sur la déchéance de Fama. Le premier fragment (pages 12-13), où Fama se rend aux funérailles d'Ibrahima Koné, montre la déchéance sociale de Fama Doumbouya : il reçoit publiquement des affronts, des « yeux et sourires narquois » se lèvent, il est « un prince presque mendiant » ; sa situation a changé, il a perdu sa respectabilité et il est, sous les indépendances, ravalé au même titre que ses subalternes.\nLe deuxième fragment (pages 106-107), où Fama se retrouve à Togobala pour les obsèques de son cousin Lacina, montre le déclin de la dynastie des Doumbouya : les négations (« rien de pulpeux », « rien de lourd », « rien de gras ») expriment le manque et la pauvreté matérielle, les « murs fendillés » et le « chaume noir et vieux » renvoient au champ lexical de la vétusté matérielle, les animaux « faméliques » à la décrépitude animale, et les vieillards et vieillottes à la décrépitude humaine.\nLe troisième fragment (pages 126-127), proposé en situation d'évaluation, a pour titre la pauvreté de Fama : les indices (« les nuits de Fama s'allongeaient », « soucis d'argent », « mains et poches vides »), phrases déclaratives et groupes nominaux, traduisent l'anxiété de Fama ; lui, naguère né dans l'argent et l'or, est désormais en proie à des soucis d'argent, car les indépendances ont entraîné sa chute. Bilan de la lecture dirigée : la déchéance de Fama se situe à plusieurs niveaux, matériel, humain et financier, et les indépendances ont bouleversé les valeurs traditionnelles en Afrique.\nConclusion générale de l'étude : Les soleils des indépendances abordent des thèmes propres à la culture africaine comme la gestion du pouvoir, le rôle de la femme, l'excision, les valeurs morales, et l'œuvre se veut dénonciatrice. Avec la venue des indépendances et l'avènement du nouveau régime politique, la dynastie des Doumbouya perd ses privilèges ; l'étude révèle une vision pessimiste des indépendances africaines : à travers l'analyse de certains personnages, de l'espace et du temps, les indépendances constituent un échec total en Afrique. L'inéluctable mort de Fama, dans ses tentatives de reconstruction de sa dignité et de son humanité perdue, en est l'illustration.",
+      "conceptExplanation": "La lecture dirigée porte sur trois fragments, toujours selon l'axe de la satire des indépendances en Afrique, avec pour fil conducteur le regard sur la déchéance de Fama. Le premier fragment (pages 12-13), où Fama se rend aux funérailles d'Ibrahima Koné, montre la déchéance sociale de Fama Doumbouya : il reçoit publiquement des affronts, des « yeux et sourires narquois » se lèvent, il est « un prince presque mendiant » ; sa situation a changé, il a perdu sa respectabilité et il est, sous les indépendances, ravalé au même titre que ses subalternes.\nLe deuxième fragment (pages 106-107), où Fama se retrouve à Togobala pour les obsèques de son cousin Lacina, montre le déclin de la dynastie des Doumbouya : les négations (« rien de pulpeux », « rien de lourd », « rien de gras ») expriment le manque et la pauvreté matérielle, les « murs fendillés » et le « chaume noir et vieux » renvoient au champ lexical de la vétusté matérielle, les animaux « faméliques » à la décrépitude animale, et les vieillards et vieillottes à la décrépitude humaine.\nLe troisième fragment (pages 126-127) a pour titre la pauvreté de Fama : les indices (« les nuits de Fama s'allongeaient », « soucis d'argent », « mains et poches vides »), phrases déclaratives et groupes nominaux, traduisent l'anxiété de Fama ; lui, naguère né dans l'argent et l'or, est désormais en proie à des soucis d'argent, car les indépendances ont entraîné sa chute. Bilan de la lecture dirigée : la déchéance de Fama se situe à plusieurs niveaux, matériel, humain et financier, et les indépendances ont bouleversé les valeurs traditionnelles en Afrique.\nConclusion générale de l'étude : Les soleils des indépendances abordent des thèmes propres à la culture africaine comme la gestion du pouvoir, le rôle de la femme, l'excision, les valeurs morales, et l'œuvre se veut dénonciatrice. Avec la venue des indépendances et l'avènement du nouveau régime politique, la dynastie des Doumbouya perd ses privilèges ; l'étude révèle une vision pessimiste des indépendances africaines : à travers l'analyse de certains personnages, de l'espace et du temps, les indépendances constituent un échec total en Afrique. L'inéluctable mort de Fama, dans ses tentatives de reconstruction de sa dignité et de son humanité perdue, en est l'illustration.",
       "keyRule": "Lecture dirigée : déchéance sociale, déclin de la dynastie, pauvreté de Fama ; conclusion : vision pessimiste, les indépendances comme un échec total en Afrique, illustré par la mort de Fama.",
       "formulas": [],
       "workedExample": {
         "title": "Construire le sens du fragment 3 : la pauvreté de Fama",
-        "statement": "Pour le fragment des pages 126-127, donne un titre, relève les indices, analyse-les et interprète, comme dans la situation d'évaluation.",
+        "statement": "Pour le fragment des pages 126-127 des Soleils des indépendances, où les nuits de Fama s'allongent à cause de ses soucis d'argent, donne un titre, relève les indices, analyse-les et interprète.",
         "methodSteps": [
           "Donner le titre : la pauvreté de Fama.",
           "Relever les indices : « les nuits de Fama s'allongeaient », « soucis d'argent », « pauvre », « la pauvreté », « mains et poches vides ».",
@@ -1245,11 +1245,11 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "stepTitle": "Titrer, relever, analyser, interpréter",
           "stepTheme": "Titrer, relever, analyser, interpréter",
           "stepBadge": "Titrer, relever, analyser, interpréter",
-          "paragraphText": "Méthode de la situation d'évaluation : donner un titre au fragment, relever les indices textuels en rapport avec ce titre, les analyser, puis en faire une interprétation.\nPour le fragment 3, le titre retenu est la pauvreté de Fama.",
+          "paragraphText": "Méthode : donner un titre au fragment, relever les indices textuels en rapport avec ce titre, les analyser, puis en faire une interprétation.\nPour le fragment des pages 126-127, le titre retenu est la pauvreté de Fama.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p06_q4",
             "type": "mcq",
-            "prompt": "La première tâche demandée pour le fragment 3 est de :",
+            "prompt": "Pour construire le sens d'un fragment de roman, la première tâche est de :",
             "options": [
               "Résumer tout le roman",
               "Donner un titre au fragment",
@@ -1257,7 +1257,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
               "Présenter l'auteur"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La consigne de la situation d'évaluation commence par donner un titre au fragment."
+            "explanation": "On commence par donner un titre au fragment ; les indices relevés ensuite doivent s'y rapporter."
           }
         },
         {
@@ -1346,7 +1346,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p06_q4",
           "type": "mcq",
-          "prompt": "La première tâche demandée pour le fragment 3 est de :",
+          "prompt": "Pour construire le sens d'un fragment de roman, la première tâche est de :",
           "options": [
             "Résumer tout le roman",
             "Donner un titre au fragment",
@@ -1354,7 +1354,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
             "Présenter l'auteur"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La consigne de la situation d'évaluation commence par donner un titre au fragment."
+          "explanation": "On commence par donner un titre au fragment ; les indices relevés ensuite doivent s'y rapporter."
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p06_q5",

@@ -26,8 +26,8 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
       "keyRule": "Le capitalisme repose sur quatre bases : liberté d'entreprise, libre concurrence, recherche du profit et propriété privée des moyens de production.",
       "formulas": [],
       "workedExample": {
-        "title": "Identifier les fondements dans la situation d'apprentissage",
-        "statement": "Lors d'un débat sur Africa 24 sur la crise économique mondiale, un invité affirme que les crises sont inhérentes à l'économie capitaliste. Des élèves cherchent à identifier les fondements du capitalisme.",
+        "title": "Identifier les fondements du capitalisme",
+        "statement": "Lors d'un débat télévisé sur la crise économique mondiale, un invité affirme que les crises sont inhérentes à l'économie capitaliste. Des élèves cherchent à identifier les fondements du capitalisme.",
         "methodSteps": [
           "Repérer le mot capital : l'ensemble des moyens financiers, matériels et humains nécessaires à la création d'une entreprise.",
           "Citer les quatre bases : liberté, concurrence, recherche du profit et propriété privée.",
@@ -353,7 +353,7 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "stepTitle": "Inverser mercantile et industriel",
           "stepTheme": "Inverser mercantile et industriel",
           "stepBadge": "Inverser mercantile et industriel",
-          "paragraphText": "Piège : le capitalisme industriel ne précède pas le capitalisme mercantile.\nL'activité d'application de la leçon le confirme : l'affirmation selon laquelle le capitalisme industriel précède le capitalisme mercantile est fausse.",
+          "paragraphText": "Piège : le capitalisme industriel ne précède pas le capitalisme mercantile.\nL'affirmation selon laquelle le capitalisme industriel précède le capitalisme mercantile est donc fausse.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p02_q5",
             "type": "mcq",
@@ -480,8 +480,8 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
       "keyRule": "Trois monnaies (métallique, fiduciaire, scripturale) et trois banques (émission, affaires, dépôt) : chaque type a une fonction précise à retenir avec son exemple.",
       "formulas": [],
       "workedExample": {
-        "title": "Classer les monnaies de l'activité d'application",
-        "statement": "L'activité d'application de la leçon demande de relier : monnaie métallique, monnaie fiduciaire et monnaie scripturale à leurs correspondants.",
+        "title": "Classer les types de monnaie",
+        "statement": "Relie la monnaie métallique, la monnaie fiduciaire et la monnaie scripturale à leurs supports : écritures bancaires et chèques, pièces, billets de banque.",
         "methodSteps": [
           "La monnaie métallique correspond aux pièces de monnaie.",
           "La monnaie fiduciaire correspond aux billets de banque.",
@@ -580,7 +580,7 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "stepTitle": "Confondre billet et monnaie scripturale",
           "stepTheme": "Confondre billet et monnaie scripturale",
           "stepBadge": "Confondre billet et monnaie scripturale",
-          "paragraphText": "Piège tiré de l'activité d'application : l'affirmation « le billet de banque est une monnaie scripturale » est fausse.\nLe billet de banque est la monnaie fiduciaire ; la monnaie scripturale prend la forme de chèques.",
+          "paragraphText": "Piège : l'affirmation « le billet de banque est une monnaie scripturale » est fausse.\nLe billet de banque est la monnaie fiduciaire ; la monnaie scripturale prend la forme de chèques.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p03_q5",
             "type": "mcq",
@@ -1162,7 +1162,7 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Analyser l'extrait du Manifeste de Karl Marx",
-        "statement": "Dans la situation d'évaluation, un conférencier lit un extrait du Manifeste du Parti communiste de Karl Marx : la société se divise en deux classes diamétralement opposées, la bourgeoisie et le prolétariat, et le développement de l'industrie accroît le nombre des prolétaires et leur force.",
+        "statement": "Un extrait du Manifeste du Parti communiste de Karl Marx affirme que la société se divise en deux classes diamétralement opposées, la bourgeoisie et le prolétariat, et que le développement de l'industrie accroît le nombre des prolétaires et leur force. Analyse cet extrait.",
         "methodSteps": [
           "Le texte parle de la division de la société capitaliste en deux classes opposées.",
           "La bourgeoisie détient les moyens de production ; le prolétariat regroupe les ouvriers exploités.",
@@ -1282,7 +1282,7 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "stepTitle": "L'appel de Karl Marx aux prolétaires",
           "stepTheme": "L'appel de Karl Marx aux prolétaires",
           "stepBadge": "L'appel de Karl Marx aux prolétaires",
-          "paragraphText": "Exemple : le document de la leçon reproduit le Manifeste du Parti communiste de 1848 de Karl Marx.\nIl se termine par l'appel : « Prolétaires de tous les pays, unissez-vous », qui pousse les ouvriers à s'organiser et à lutter ensemble.",
+          "paragraphText": "Exemple : le Manifeste du Parti communiste de 1848, de Karl Marx.\nIl se termine par l'appel : « Prolétaires de tous les pays, unissez-vous », qui pousse les ouvriers à s'organiser et à lutter ensemble.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p06_q6",
             "type": "mcq",
@@ -1294,7 +1294,7 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
               "Karl Marx"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est l'appel de Karl Marx, cité dans la leçon et dans l'extrait du Manifeste du Parti communiste de 1848."
+            "explanation": "C'est l'appel final du Manifeste du Parti communiste de Karl Marx (1848)."
           }
         }
       ],
@@ -1375,7 +1375,7 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
             "Karl Marx"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est l'appel de Karl Marx, cité dans la leçon et dans l'extrait du Manifeste du Parti communiste de 1848."
+          "explanation": "C'est l'appel final du Manifeste du Parti communiste de Karl Marx (1848)."
         }
       ]
     }

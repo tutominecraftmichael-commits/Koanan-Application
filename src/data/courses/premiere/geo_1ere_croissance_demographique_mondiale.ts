@@ -22,12 +22,12 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
       "order": 1,
       "title": "Une population mondiale en forte croissance",
       "summary": "Définir la croissance démographique et donner les grands repères de la population mondiale.",
-      "conceptExplanation": "La croissance démographique est l'augmentation de l'effectif d'une population au cours d'une période donnée.\nDepuis le XIXe siècle, la population mondiale ne cesse de croître. Elle est passée de 1 milliard d'habitants en 1800 à 2,5 milliards en 1950, pour atteindre aujourd'hui environ 7,7 milliards d'habitants.\nCette explosion de la population mondiale engendre de nombreux problèmes, tant dans les pays développés que dans les pays en voie de développement, problèmes pour lesquels des tentatives de solutions sont envisagées. L'activité d'application des exercices précise qu'avant 1800, la croissance démographique est très lente, et que la croissance de la population mondiale s'accélère à partir du XXe siècle. Le tableau de l'activité n°3 donne, en milliards : 1 en 1815, 1,6 en 1900, 2 en 1927, 3 en 1960, 4 en 1974, 5 en 1987, 7 en 2012 et 7,6 en 2017.",
-      "keyRule": "De 1 milliard en 1800 à environ 7,7 milliards aujourd'hui : une croissance lente avant 1800, accélérée depuis le XXe siècle.",
+      "conceptExplanation": "La croissance démographique est l'augmentation de l'effectif d'une population au cours d'une période donnée.\nDepuis le XIXe siècle, la population mondiale ne cesse de croître. Elle est passée de 1 milliard d'habitants en 1800 à 2,5 milliards en 1950, et elle a franchi le cap des 8 milliards d'habitants en 2022.\nCette explosion de la population mondiale engendre de nombreux problèmes, tant dans les pays développés que dans les pays en voie de développement, problèmes pour lesquels des tentatives de solutions sont envisagées. Avant 1800, la croissance démographique est très lente ; la croissance de la population mondiale s'accélère à partir du XXe siècle. En milliards d'habitants, on compte : 1 en 1815, 1,6 en 1900, 2 en 1927, 3 en 1960, 4 en 1974, 5 en 1987, 7 en 2012 et 7,6 en 2017.",
+      "keyRule": "De 1 milliard en 1800 à plus de 8 milliards en 2022 : une croissance lente avant 1800, accélérée depuis le XXe siècle.",
       "formulas": [],
       "workedExample": {
         "title": "Tracer la courbe de la population mondiale",
-        "statement": "L'activité d'application n°3 de la leçon demande de tracer la courbe d'évolution de la population mondiale de 1815 à 2017, à partir du tableau en milliards d'habitants. Décris cette évolution avant de la tracer.",
+        "statement": "La population mondiale vaut, en milliards d'habitants : 1 en 1815, 1,6 en 1900, 2 en 1927, 3 en 1960, 4 en 1974, 5 en 1987, 7 en 2012 et 7,6 en 2017. Décris cette évolution avant d'en tracer la courbe.",
         "methodSteps": [
           "Je relève les repères : 1 milliard en 1815, 1,6 milliard en 1900, 2 milliards en 1927.",
           "Je poursuis : 3 milliards en 1960, 4 milliards en 1974, 5 milliards en 1987.",
@@ -64,7 +64,7 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "stepTitle": "Les grands repères mondiaux",
           "stepTheme": "Les grands repères mondiaux",
           "stepBadge": "Les grands repères mondiaux",
-          "paragraphText": "La population mondiale est passée de 1 milliard d'habitants en 1800 à 2,5 milliards en 1950.\nElle atteint aujourd'hui environ 7,7 milliards d'habitants.",
+          "paragraphText": "La population mondiale est passée de 1 milliard d'habitants en 1800 à 2,5 milliards en 1950.\nElle a franchi le cap des 8 milliards d'habitants en 2022.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p01_q2",
             "type": "mcq",
@@ -72,11 +72,11 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
             "options": [
               "1 milliard d'habitants",
               "2,5 milliards d'habitants",
-              "7,7 milliards d'habitants",
+              "8 milliards d'habitants",
               "5 milliards d'habitants"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "1 milliard en 1800, 2,5 milliards en 1950, environ 7,7 milliards aujourd'hui."
+            "explanation": "1 milliard en 1800, 2,5 milliards en 1950, plus de 8 milliards depuis 2022."
           }
         },
         {
@@ -106,7 +106,7 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "stepTitle": "Lire un tableau en milliards",
           "stepTheme": "Lire un tableau en milliards",
           "stepBadge": "Lire un tableau en milliards",
-          "paragraphText": "Méthode : le tableau de l'activité n°3 exprime la population mondiale en milliards d'habitants, de 1815 à 2017.\nOn y lit l'accélération : il faut plus d'un siècle pour passer de 1 à 2 milliards, puis quelques décennies seulement pour chaque milliard supplémentaire.",
+          "paragraphText": "Méthode : un tableau exprime la population mondiale en milliards d'habitants, de 1815 à 2017.\nOn y lit l'accélération : il faut plus d'un siècle pour passer de 1 à 2 milliards, puis quelques décennies seulement pour chaque milliard supplémentaire.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p01_q4",
             "type": "mcq",
@@ -135,7 +135,7 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
             "options": [
               "Avant 1800, la croissance est très lente",
               "La croissance démographique a toujours été rapide",
-              "La population mondiale atteint environ 7,7 milliards aujourd'hui",
+              "La population mondiale dépasse 8 milliards depuis 2022",
               "La croissance s'accélère au XXe siècle"
             ],
             "correctAnswerIndex": 1,
@@ -152,7 +152,7 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p01_q6",
             "type": "mcq",
-            "prompt": "Selon le tableau de l'activité n°3, en 2012 la population mondiale est de :",
+            "prompt": "Quel repère récent correspond à la population mondiale en 2012 ?",
             "options": [
               "5 milliards",
               "6 milliards",
@@ -185,11 +185,11 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "options": [
             "1 milliard d'habitants",
             "2,5 milliards d'habitants",
-            "7,7 milliards d'habitants",
+            "8 milliards d'habitants",
             "5 milliards d'habitants"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "1 milliard en 1800, 2,5 milliards en 1950, environ 7,7 milliards aujourd'hui."
+          "explanation": "1 milliard en 1800, 2,5 milliards en 1950, plus de 8 milliards depuis 2022."
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p01_q3",
@@ -224,7 +224,7 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "options": [
             "Avant 1800, la croissance est très lente",
             "La croissance démographique a toujours été rapide",
-            "La population mondiale atteint environ 7,7 milliards aujourd'hui",
+            "La population mondiale dépasse 8 milliards depuis 2022",
             "La croissance s'accélère au XXe siècle"
           ],
           "correctAnswerIndex": 1,
@@ -233,7 +233,7 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p01_q6",
           "type": "mcq",
-          "prompt": "Selon le tableau de l'activité n°3, en 2012 la population mondiale est de :",
+          "prompt": "Quel repère récent correspond à la population mondiale en 2012 ?",
           "options": [
             "5 milliards",
             "6 milliards",
@@ -255,7 +255,7 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
       "formulas": [],
       "workedExample": {
         "title": "Vérifier les affirmations sur les pays développés",
-        "statement": "L'activité d'application n°1 de la leçon propose des affirmations à juger vraies ou fausses. Juge celle-ci : « La population mondiale augmente rapidement dans les pays développés », et justifie.",
+        "statement": "Juge vraie ou fausse l'affirmation : « La population mondiale augmente rapidement dans les pays développés », et justifie.",
         "methodSteps": [
           "Je rappelle le fait de la leçon : dans les pays développés, la croissance démographique est lente.",
           "Je cite la raison principale : la transition démographique y est achevée, avec une faible croissance naturelle de 0,07 pour mille.",
@@ -483,7 +483,7 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
       "formulas": [],
       "workedExample": {
         "title": "Expliquer l'accélération dans les pays en développement",
-        "statement": "Le conférencier de la situation d'évaluation affirme : « Les pays en développement sont les principaux responsables de la croissance accélérée de la population mondiale. » Explique ce passage avec les données de la leçon.",
+        "statement": "Un conférencier affirme : « Les pays en développement sont les principaux responsables de la croissance accélérée de la population mondiale. » Explique ce passage.",
         "methodSteps": [
           "Je pars des taux : mortalité de 8,4 décès pour 1000 habitants, natalité de 28,2 pour 1000 habitants en 2020.",
           "J'en déduis un accroissement naturel fort, car la natalité dépasse largement la mortalité.",
@@ -706,12 +706,12 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
       "order": 4,
       "title": "La structure par âge dans le monde : deux pyramides opposées",
       "summary": "Comparer les pyramides des âges des pays en développement et des pays développés.",
-      "conceptExplanation": "Dans les pays en développement, la pyramide des âges se présente sous une forme triangulaire ou en parasol. Elle a une base large, qui indique une jeunesse nombreuse, résultat d'un taux de natalité et d'une fécondité élevés (4 à 6 enfants par femme) ; des flancs concaves (arrondis à l'intérieur), qui symbolisent une population adulte moins élevée ; et un sommet effilé, signe d'une proportion de vieillards très faible, liée à une faible espérance de vie.\nDans les pays développés, la pyramide présente une base rétrécie, qui traduit une natalité et une fécondité faibles, signe d'une faible proportion de jeunes ; des flancs convexes (renflés), qui témoignent d'une population adulte assez importante ; et un sommet écrasé (ou large), qui signifie une forte population de vieillards (supérieure à 10 %), donc une espérance de vie très longue, de 80 ans ou plus. La forme générale des pyramides des pays développés se présente sous la forme d'ogive, d'as de pique et en urne.\nLa structure par âge du Bénin n'est donc pas identique à celle de l'Allemagne, comme le rappelle l'activité d'application n°1 de la leçon.",
+      "conceptExplanation": "Dans les pays en développement, la pyramide des âges se présente sous une forme triangulaire ou en parasol. Elle a une base large, qui indique une jeunesse nombreuse, résultat d'un taux de natalité et d'une fécondité élevés (4 à 6 enfants par femme) ; des flancs concaves (arrondis à l'intérieur), qui symbolisent une population adulte moins élevée ; et un sommet effilé, signe d'une proportion de vieillards très faible, liée à une faible espérance de vie.\nDans les pays développés, la pyramide présente une base rétrécie, qui traduit une natalité et une fécondité faibles, signe d'une faible proportion de jeunes ; des flancs convexes (renflés), qui témoignent d'une population adulte assez importante ; et un sommet écrasé (ou large), qui signifie une forte population de vieillards (supérieure à 10 %), donc une espérance de vie très longue, de 80 ans ou plus. La forme générale des pyramides des pays développés se présente sous la forme d'ogive, d'as de pique et en urne.\nLa structure par âge du Bénin, pays en développement, n'est donc pas identique à celle de l'Allemagne, pays développé.",
       "keyRule": "Base large et sommet effilé dans les pays en développement ; base rétrécie et sommet large dans les pays développés.",
       "formulas": [],
       "workedExample": {
         "title": "Compléter le texte à trous sur les pyramides",
-        "statement": "L'activité d'application n°2 de la leçon fait compléter un texte dont voici l'essentiel : la pyramide des âges des pays développés présente un élément qui traduit une natalité faible ; celle des pays en développement se présente sous une certaine forme, avec un élément caractéristique. Retrouve les mots attendus.",
+        "statement": "Complète : la pyramide des âges des pays développés présente une base … , qui traduit une natalité faible ; celle des pays en développement se présente sous une forme en … , avec un sommet … . Retrouve les mots attendus.",
         "methodSteps": [
           "Pour les pays développés, l'élément qui traduit une natalité faible est une base rétrécie.",
           "Pour les pays en développement, la forme est une forme en parasol.",
@@ -823,7 +823,7 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
               "La leçon ne permet pas de le dire"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'activité de la leçon classe cette affirmation parmi les fausses : les deux structures sont opposées."
+            "explanation": "L'affirmation est fausse : la pyramide du Bénin (base large) et celle de l'Allemagne (base rétrécie) sont opposées."
           }
         },
         {
@@ -912,7 +912,7 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
             "La leçon ne permet pas de le dire"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'activité de la leçon classe cette affirmation parmi les fausses : les deux structures sont opposées."
+          "explanation": "L'affirmation est fausse : la pyramide du Bénin (base large) et celle de l'Allemagne (base rétrécie) sont opposées."
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p04_q6",
@@ -934,7 +934,7 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
       "order": 5,
       "title": "Une inégale répartition : foyers de peuplement et espaces vides",
       "summary": "Localiser les trois grands foyers de peuplement et les régions faiblement peuplées du globe.",
-      "conceptExplanation": "La population mondiale est inégalement répartie sur la surface du globe. Cette répartition s'explique principalement par des contraintes naturelles : froid extrême, montagnes, déserts chauds et arides, forêts denses. La densité moyenne de la population est de 56 habitants au km², mais quelques foyers concentrent de nombreux individus alors que d'autres régions sont vides ou très faiblement peuplées. Plus de la moitié de la population mondiale vit concentrée sur le littoral.\nOn distingue trois principaux foyers de peuplement, qui regroupent 4,75 milliards d'habitants, soit 61 % de la population mondiale : l'Asie de l'Est (2,3 milliards d'habitants : Chine, Japon, Philippines, Indonésie, Corée) ; l'Asie du Sud (1,7 milliard d'habitants : Inde, Pakistan, Népal, Bangladesh) ; l'Europe (743 millions d'habitants).\nIl existe d'autres foyers de peuplement moins importants : le golfe de Guinée (260 millions d'habitants), le nord-est des États-Unis (150 millions d'habitants), le sud-est du Brésil (116 millions d'habitants). Les espaces vides ou faiblement peuplés sont les régions froides et polaires, les déserts chauds et les forêts denses. L'Afrique de l'Ouest, avec le golfe de Guinée, fait partie des foyers de peuplement, comme le rappelle l'activité de la leçon qui cite l'Afrique de l'Ouest et l'Afrique subsaharienne parmi les espaces peuplés.",
+      "conceptExplanation": "La population mondiale est inégalement répartie sur la surface du globe. Cette répartition s'explique principalement par des contraintes naturelles : froid extrême, montagnes, déserts chauds et arides, forêts denses. La densité moyenne de la population est de 56 habitants au km², mais quelques foyers concentrent de nombreux individus alors que d'autres régions sont vides ou très faiblement peuplées. Plus de la moitié de la population mondiale vit concentrée sur le littoral.\nOn distingue trois principaux foyers de peuplement, qui regroupent 4,75 milliards d'habitants, soit 61 % de la population mondiale : l'Asie de l'Est (2,3 milliards d'habitants : Chine, Japon, Philippines, Indonésie, Corée) ; l'Asie du Sud (1,7 milliard d'habitants : Inde, Pakistan, Népal, Bangladesh) ; l'Europe (743 millions d'habitants).\nIl existe d'autres foyers de peuplement moins importants : le golfe de Guinée (260 millions d'habitants), le nord-est des États-Unis (150 millions d'habitants), le sud-est du Brésil (116 millions d'habitants). Les espaces vides ou faiblement peuplés sont les régions froides et polaires, les déserts chauds et les forêts denses. L'Afrique de l'Ouest, avec le golfe de Guinée, fait partie des foyers de peuplement, tout comme l'Afrique subsaharienne compte parmi les espaces peuplés.",
       "keyRule": "Trois foyers majeurs réunissent 61 % de l'humanité ; à l'opposé, pôles, déserts chauds et forêts denses restent presque vides.",
       "formulas": [],
       "workedExample": {
@@ -1162,7 +1162,7 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
       "order": 6,
       "title": "Les problèmes des pays en développement",
       "summary": "Lister les problèmes socio-économiques et environnementaux de la croissance accélérée.",
-      "conceptExplanation": "Selon que la population est importante ou faible et connaît une croissance rapide ou lente, ou même une décroissance, elle pose des problèmes. Dans les pays en développement, la croissance accélérée est source de nombreux problèmes.\nProblèmes socio-économiques : pauvreté généralisée ; famine et sous-alimentation ; insuffisance des infrastructures socio-économiques de base (eau, électricité, école, hôpitaux, logement en milieu urbain, emplois…) ; multiplication de bidonvilles ; immigrations clandestines vers les pays de l'Europe et de l'Amérique du Nord ; problèmes d'insécurité et délinquance juvénile ; exode rural.\nProblèmes environnementaux : pollution, insalubrité, disparition du couvert végétal, désertification, disparition des espèces animales et végétales. Le texte à trous de l'activité n°2 le résume : un déséquilibre entre la croissance de la population et les ressources disponibles, dans les pays en voie de développement, entraîne des problèmes tels que la pauvreté et le chômage.",
+      "conceptExplanation": "Selon que la population est importante ou faible et connaît une croissance rapide ou lente, ou même une décroissance, elle pose des problèmes. Dans les pays en développement, la croissance accélérée est source de nombreux problèmes.\nProblèmes socio-économiques : pauvreté généralisée ; famine et sous-alimentation ; insuffisance des infrastructures socio-économiques de base (eau, électricité, école, hôpitaux, logement en milieu urbain, emplois…) ; multiplication de bidonvilles ; immigrations clandestines vers les pays de l'Europe et de l'Amérique du Nord ; problèmes d'insécurité et délinquance juvénile ; exode rural.\nProblèmes environnementaux : pollution, insalubrité, disparition du couvert végétal, désertification, disparition des espèces animales et végétales. En résumé, un déséquilibre entre la croissance de la population et les ressources disponibles, dans les pays en voie de développement, entraîne des problèmes tels que la pauvreté et le chômage.",
       "keyRule": "Le déséquilibre entre croissance de la population et ressources disponibles engendre pauvreté, chômage et dégradation de l'environnement.",
       "formulas": [],
       "workedExample": {
@@ -1195,7 +1195,7 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
               "L'achèvement de la transition"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la phrase du texte à trous de l'activité n°2 de la leçon."
+            "explanation": "Quand la population croît plus vite que les ressources, la pauvreté et le chômage augmentent."
           }
         },
         {
@@ -1316,7 +1316,7 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
             "L'achèvement de la transition"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la phrase du texte à trous de l'activité n°2 de la leçon."
+          "explanation": "Quand la population croît plus vite que les ressources, la pauvreté et le chômage augmentent."
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p06_q2",
@@ -1390,7 +1390,7 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
       "order": 7,
       "title": "Les politiques antinatalistes : de Malthus aux formes souple et radicale",
       "summary": "Présenter le malthusianisme, puis les formes souple et radicale des politiques antinatalistes.",
-      "conceptExplanation": "Thomas Robert Malthus, pasteur et économiste britannique (1766-1834), propose, face à la croissance rapide de la population, la restriction démographique. Le malthusianisme établit que plus la population croît vite, plus vite les ressources peuvent s'épuiser et entraîner la famine et la misère. Il suggère alors : l'espacement des naissances ; le recul de l'âge de mariage ; l'abstinence sexuelle. Le document 2 de la leçon ajoute que, pour Malthus, la population croît selon un rythme géométrique et la production agricole selon un rythme arithmétique, ce qui rendait la famine générale inéluctable à ses yeux ; ces thèses ont été infirmées par le développement économique lié à la révolution industrielle.\nCette vision est partagée par beaucoup de pays du tiers-monde, qui optent pour les politiques antinatalistes. Certains choisissent la forme souple, qui consiste à sensibiliser sur le planning familial, la scolarisation de la jeune fille, la distribution des contraceptifs et les méthodes contraceptives. Les résultats sont perceptibles dans les pays latino-américains (Brésil) et dans certains pays africains (Algérie) ; mais dans la plupart des pays africains, les résultats sont lents en raison des pesanteurs culturelles, de l'analphabétisme et du manque de changement de comportement.\nD'autres pays, surtout de l'Asie (Chine, Corée du Sud, Inde), ont opté pour la forme radicale : retard de l'âge de mariage ; réduction du nombre d'enfants par famille (1 par famille en Chine) ; stérilisation des couples ayant 3 enfants ; réduction des allocations familiales ; augmentation des impôts pour les familles nombreuses. Les résultats ont été nets, avec une baisse de la croissance démographique, mais cette politique a malheureusement provoqué des crises dans certains pays, comme en Inde, et l'infanticide en Chine.",
+      "conceptExplanation": "Thomas Robert Malthus, pasteur et économiste britannique (1766-1834), propose, face à la croissance rapide de la population, la restriction démographique. Le malthusianisme établit que plus la population croît vite, plus vite les ressources peuvent s'épuiser et entraîner la famine et la misère. Il suggère alors : l'espacement des naissances ; le recul de l'âge de mariage ; l'abstinence sexuelle. Pour Malthus, la population croît selon un rythme géométrique et la production agricole selon un rythme arithmétique, ce qui rendait la famine générale inéluctable à ses yeux ; ces thèses ont été infirmées par le développement économique lié à la révolution industrielle.\nCette vision est partagée par beaucoup de pays du tiers-monde, qui optent pour les politiques antinatalistes. Certains choisissent la forme souple, qui consiste à sensibiliser sur le planning familial, la scolarisation de la jeune fille, la distribution des contraceptifs et les méthodes contraceptives. Les résultats sont perceptibles dans les pays latino-américains (Brésil) et dans certains pays africains (Algérie) ; mais dans la plupart des pays africains, les résultats sont lents en raison des pesanteurs culturelles, de l'analphabétisme et du manque de changement de comportement.\nD'autres pays, surtout de l'Asie (Chine, Corée du Sud, Inde), ont opté pour la forme radicale : retard de l'âge de mariage ; réduction du nombre d'enfants par famille (1 par famille en Chine) ; stérilisation des couples ayant 3 enfants ; réduction des allocations familiales ; augmentation des impôts pour les familles nombreuses. Les résultats ont été nets, avec une baisse de la croissance démographique, mais cette politique a malheureusement provoqué des crises dans certains pays, comme en Inde, et l'infanticide en Chine.",
       "keyRule": "Malthus inspire les politiques antinatalistes : forme souple par la sensibilisation, forme radicale par la contrainte.",
       "formulas": [],
       "workedExample": {
@@ -1622,8 +1622,8 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
       "keyRule": "Vieillissement et manque de main-d'œuvre d'un côté ; encouragement maîtrisé des naissances de l'autre.",
       "formulas": [],
       "workedExample": {
-        "title": "Répondre à Bobo : les solutions diffèrent-elles selon les pays ?",
-        "statement": "Dans la situation d'évaluation n°2, Bobo pense que les pays développés sont plus impactés par l'évolution démographique. La troisième consigne demande si les solutions proposées aux problèmes démographiques diffèrent d'un pays à un autre. Réponds avec la leçon.",
+        "title": "Les solutions démographiques diffèrent-elles selon les pays ?",
+        "statement": "Bobo pense que les pays développés sont plus touchés par l'évolution démographique. Les solutions proposées aux problèmes démographiques diffèrent-elles d'un pays à un autre ? Justifie.",
         "methodSteps": [
           "Je rappelle le problème des pays en développement : croissance accélérée et déséquilibre avec les ressources.",
           "J'en déduis leur solution : des politiques antinatalistes, héritées du malthusianisme, sous forme souple ou radicale.",

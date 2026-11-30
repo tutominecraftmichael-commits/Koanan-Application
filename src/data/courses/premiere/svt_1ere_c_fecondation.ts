@@ -50,7 +50,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
               "L’ovaire"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé place l’attente dans l’ampoule, après captation par le pavillon et poussée des cils vibratiles."
+            "explanation": "L’ovocyte II, capté par le pavillon et poussé par les cils vibratiles, attend dans l’ampoule de la trompe."
           }
         },
         {
@@ -71,7 +71,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
               "Des cils vibratiles de la trompe"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé attribue la remontée au flagelle des spermatozoïdes."
+            "explanation": "Les spermatozoïdes remontent les voies génitales grâce à leur flagelle."
           }
         },
         {
@@ -113,7 +113,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
               "Les spermatozoïdes anormaux"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est l’explication du corrigé de la situation d’évaluation 2."
+            "explanation": "La glaire cervicale fait barrage aux spermatozoïdes anormaux."
           }
         },
         {
@@ -134,16 +134,16 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
               "La glaire cervicale"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé attribue cette destruction aux cellules phagocytaires de l’utérus."
+            "explanation": "Dans l’utérus, les cellules phagocytaires détruisent des spermatozoïdes, pris pour des éléments étrangers."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "La phase illustrée par le document",
-          "stepTheme": "La phase illustrée par le document",
-          "stepBadge": "La phase illustrée par le document",
-          "paragraphText": "Exemple de la situation : le document illustrant cette étape représente la migration des gamètes.\nSa conséquence est de rendre les spermatozoïdes capacitants, c’est-à-dire ayant le pouvoir fécondant.",
+          "stepTitle": "La conséquence de la migration",
+          "stepTheme": "La conséquence de la migration",
+          "stepBadge": "La conséquence de la migration",
+          "paragraphText": "Exemple : pendant la migration des gamètes, le nombre de spermatozoïdes diminue fortement.\nLes rescapés deviennent capacitants, c’est-à-dire qu’ils acquièrent le pouvoir fécondant.",
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p01_q6",
             "type": "mcq",
@@ -155,7 +155,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
               "La formation du zygote"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La déduction du corrigé dit que cette étape rend les spermatozoïdes capacitants."
+            "explanation": "La migration rend les spermatozoïdes rescapés capacitants : ils acquièrent le pouvoir fécondant."
           }
         }
       ],
@@ -171,7 +171,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "L’ovaire"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé place l’attente dans l’ampoule, après captation par le pavillon et poussée des cils vibratiles."
+          "explanation": "L’ovocyte II, capté par le pavillon et poussé par les cils vibratiles, attend dans l’ampoule de la trompe."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p01_q2",
@@ -184,7 +184,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "Des cils vibratiles de la trompe"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé attribue la remontée au flagelle des spermatozoïdes."
+          "explanation": "Les spermatozoïdes remontent les voies génitales grâce à leur flagelle."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p01_q3",
@@ -210,7 +210,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "Les spermatozoïdes anormaux"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est l’explication du corrigé de la situation d’évaluation 2."
+          "explanation": "La glaire cervicale fait barrage aux spermatozoïdes anormaux."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p01_q5",
@@ -223,7 +223,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "La glaire cervicale"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé attribue cette destruction aux cellules phagocytaires de l’utérus."
+          "explanation": "Dans l’utérus, les cellules phagocytaires détruisent des spermatozoïdes, pris pour des éléments étrangers."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p01_q6",
@@ -236,7 +236,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "La formation du zygote"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La déduction du corrigé dit que cette étape rend les spermatozoïdes capacitants."
+          "explanation": "La migration rend les spermatozoïdes rescapés capacitants : ils acquièrent le pouvoir fécondant."
         }
       ]
     },
@@ -256,7 +256,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "Viennent ensuite la pénétration puis l’activation de l’ovocyte II.",
           "La caryogamie précède le stade deux cellules."
         ],
-        "conclusion": "L’ordre corrigé enchaîne migration, rencontre, pénétration, activation, caryogamie et stade deux cellules."
+        "conclusion": "L’ordre enchaîne migration, rencontre, pénétration, activation, caryogamie et stade deux cellules."
       },
       "structuredSteps": [
         {
@@ -277,7 +277,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
               "Dans l’ampoule"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé situe la rencontre dans l’ampoule, lieu d’arrivée des deux gamètes."
+            "explanation": "Les deux gamètes se rencontrent dans l’ampoule de la trompe."
           }
         },
         {
@@ -298,7 +298,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
               "La zone pellucide"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé nomme corona radiata l’ensemble des cellules folliculaires autour de l’ovocyte II."
+            "explanation": "Les cellules folliculaires qui entourent l’ovocyte II forment la corona radiata."
           }
         },
         {
@@ -319,7 +319,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
               "Du flagelle"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé attribue perforation et digestion aux enzymes de l’acrosome."
+            "explanation": "Les enzymes de l’acrosome perforent la zone pellucide et digèrent la membrane de l’ovocyte II."
           }
         },
         {
@@ -370,7 +370,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "stepTitle": "De l’ovocyte II à l’ovule",
           "stepTheme": "De l’ovocyte II à l’ovule",
           "stepBadge": "De l’ovocyte II à l’ovule",
-          "paragraphText": "Exemple des deux structures de l’évaluation : la cellule A, avec un seul globule polaire, est l’ovocyte II bloqué en métaphase II.\nLa cellule B, avec deux globules polaires, est l’ovule, car la méiose est achevée.",
+          "paragraphText": "Exemple : une cellule avec un seul globule polaire est l’ovocyte II bloqué en métaphase II.\nUne cellule avec deux globules polaires est l’ovule, car la méiose est achevée.",
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p02_q6",
             "type": "mcq",
@@ -382,7 +382,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
               "L’achèvement de la méiose : la cellule est un ovule"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "La justification du corrigé relie deux globules polaires à l’achèvement de la méiose."
+            "explanation": "Le second globule polaire n’apparaît qu’à la fin de la méiose, déclenchée par la fécondation : la cellule est un ovule."
           }
         }
       ],
@@ -398,7 +398,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "Dans l’ampoule"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé situe la rencontre dans l’ampoule, lieu d’arrivée des deux gamètes."
+          "explanation": "Les deux gamètes se rencontrent dans l’ampoule de la trompe."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p02_q2",
@@ -411,7 +411,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "La zone pellucide"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé nomme corona radiata l’ensemble des cellules folliculaires autour de l’ovocyte II."
+          "explanation": "Les cellules folliculaires qui entourent l’ovocyte II forment la corona radiata."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p02_q3",
@@ -424,7 +424,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "Du flagelle"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé attribue perforation et digestion aux enzymes de l’acrosome."
+          "explanation": "Les enzymes de l’acrosome perforent la zone pellucide et digèrent la membrane de l’ovocyte II."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p02_q4",
@@ -463,7 +463,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "L’achèvement de la méiose : la cellule est un ovule"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "La justification du corrigé relie deux globules polaires à l’achèvement de la méiose."
+          "explanation": "Le second globule polaire n’apparaît qu’à la fin de la méiose, déclenchée par la fécondation : la cellule est un ovule."
         }
       ]
     },
@@ -504,7 +504,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
               "Une cellule folliculaire"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé dit que le noyau du spermatozoïde gonfle et devient le pronucléus mâle haploïde."
+            "explanation": "Après la pénétration, le noyau du spermatozoïde gonfle et devient le pronucléus mâle haploïde."
           }
         },
         {
@@ -546,7 +546,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
               "Diploïde"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé précise que le zygote est diploïde et rétablit le nombre diploïde de chromosomes."
+            "explanation": "La fusion des deux pronucléi haploïdes donne un zygote diploïde."
           }
         },
         {
@@ -559,7 +559,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p03_q4",
             "type": "mcq",
-            "prompt": "Dans l’ordre chronologique corrigé, la première étape est :",
+            "prompt": "Dans l’ordre chronologique de la fécondation, la première étape est :",
             "options": [
               "La fusion des noyaux",
               "La migration des gamètes",
@@ -567,7 +567,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
               "L’éclatement des granules corticaux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé de l’activité 3 commence par la migration des gamètes."
+            "explanation": "Tout commence par la migration des gamètes vers l’ampoule."
           }
         },
         {
@@ -588,7 +588,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
               "La rencontre des gamètes"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé dit que la cellule œuf débute ses divisions par le stade deux cellules."
+            "explanation": "La cellule œuf débute ses divisions par le stade deux cellules, après la caryogamie."
           }
         },
         {
@@ -625,7 +625,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "Une cellule folliculaire"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé dit que le noyau du spermatozoïde gonfle et devient le pronucléus mâle haploïde."
+          "explanation": "Après la pénétration, le noyau du spermatozoïde gonfle et devient le pronucléus mâle haploïde."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p03_q2",
@@ -651,12 +651,12 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "Diploïde"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé précise que le zygote est diploïde et rétablit le nombre diploïde de chromosomes."
+          "explanation": "La fusion des deux pronucléi haploïdes donne un zygote diploïde."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p03_q4",
           "type": "mcq",
-          "prompt": "Dans l’ordre chronologique corrigé, la première étape est :",
+          "prompt": "Dans l’ordre chronologique de la fécondation, la première étape est :",
           "options": [
             "La fusion des noyaux",
             "La migration des gamètes",
@@ -664,7 +664,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "L’éclatement des granules corticaux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé de l’activité 3 commence par la migration des gamètes."
+          "explanation": "Tout commence par la migration des gamètes vers l’ampoule."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p03_q5",
@@ -677,7 +677,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "La rencontre des gamètes"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé dit que la cellule œuf débute ses divisions par le stade deux cellules."
+          "explanation": "La cellule œuf débute ses divisions par le stade deux cellules, après la caryogamie."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p03_q6",
@@ -926,7 +926,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
       "order": 5,
       "title": "Fécondation et transmission du VIH de la mère à l’enfant",
       "summary": "La leçon relie la fécondation à la transmission du VIH : sans précaution, le virus peut passer de la mère à l’enfant pendant la grossesse, le travail, l’accouchement et l’allaitement.",
-      "conceptExplanation": "Le passage des gamètes à un nouvel individu se fait à travers la fécondation, d’une grande importance pour chaque espèce ; elle peut malheureusement aussi occasionner, en absence de précaution, la transmission du VIH de la mère à l’enfant.\nLa contamination par voie sanguine de la mère à l’enfant peut se faire pendant la grossesse, au cours du travail, de l’accouchement et au cours de l’allaitement.\nC’est la relation entre la fécondation, qui donne le nouvel individu, et la transmission du VIH demandée dès la situation d’apprentissage.",
+      "conceptExplanation": "Le passage des gamètes à un nouvel individu se fait à travers la fécondation, d’une grande importance pour chaque espèce ; elle peut malheureusement aussi occasionner, en absence de précaution, la transmission du VIH de la mère à l’enfant.\nLa contamination par voie sanguine de la mère à l’enfant peut se faire pendant la grossesse, au cours du travail, de l’accouchement et au cours de l’allaitement.\nC’est le lien entre la fécondation, qui donne le nouvel individu, et la transmission du VIH.",
       "keyRule": "La transmission mère-enfant du VIH est possible à la grossesse, à l’accouchement et à l’allaitement.",
       "formulas": [],
       "workedExample": {
@@ -937,7 +937,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "Elle peut survenir pendant la grossesse et au cours du travail et de l’accouchement.",
           "Elle peut aussi se faire au cours de l’allaitement."
         ],
-        "conclusion": "Quatre moments de risque sont cités dans le corrigé."
+        "conclusion": "Quatre moments de risque : la grossesse, le travail, l’accouchement et l’allaitement."
       },
       "structuredSteps": [
         {
@@ -967,11 +967,11 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "stepTitle": "La voie sanguine",
           "stepTheme": "La voie sanguine",
           "stepBadge": "La voie sanguine",
-          "paragraphText": "La contamination de la mère à l’enfant se fait par voie sanguine.\nElle est précisée dans le corrigé de la situation d’évaluation 2.",
+          "paragraphText": "La contamination de la mère à l’enfant se fait par voie sanguine.\nElle peut survenir avant, pendant ou après la naissance.",
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p05_q2",
             "type": "mcq",
-            "prompt": "La voie de contamination mère-enfant citée est la voie :",
+            "prompt": "La transmission du VIH de la mère à l’enfant se fait par voie :",
             "options": [
               "Cutanée simple",
               "Digestive chez l’adulte",
@@ -979,7 +979,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
               "Aérienne"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé dit : contamination par voie sanguine de la mère à l’enfant."
+            "explanation": "Le virus passe de la mère à l’enfant par voie sanguine."
           }
         },
         {
@@ -992,7 +992,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p05_q3",
             "type": "mcq",
-            "prompt": "Parmi les moments cités, on trouve :",
+            "prompt": "Parmi les moments où le VIH peut passer de la mère à l’enfant, on trouve :",
             "options": [
               "Le premier jour d’école",
               "La grossesse, le travail et l’accouchement",
@@ -1000,7 +1000,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
               "Uniquement la puberté de l’enfant"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé liste grossesse, travail et accouchement parmi les moments possibles."
+            "explanation": "La grossesse, le travail et l’accouchement sont des moments de contamination possible."
           }
         },
         {
@@ -1013,7 +1013,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p05_q4",
             "type": "mcq",
-            "prompt": "La contamination peut aussi se faire au cours de :",
+            "prompt": "La transmission du VIH de la mère à l’enfant peut aussi se faire au cours de :",
             "options": [
               "La migration des gamètes",
               "La rencontre des gamètes",
@@ -1021,7 +1021,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
               "L’allaitement"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le corrigé ajoute l’allaitement aux moments de contamination possible."
+            "explanation": "Le risque continue après la naissance : l’allaitement est aussi un moment de contamination possible."
           }
         },
         {
@@ -1030,7 +1030,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "stepTitle": "Les trompes bouchées, autre problème de fécondation",
           "stepTheme": "Les trompes bouchées, autre problème de fécondation",
           "stepBadge": "Les trompes bouchées, autre problème de fécondation",
-          "paragraphText": "Exemple de l’exercice 5 : une femme est stérile car ses trompes sont obstruées.\nLes trompes bouchées empêchent la rencontre entre le gamète mâle et le gamète femelle.",
+          "paragraphText": "Exemple : une femme est stérile car ses trompes sont obstruées.\nLes trompes bouchées empêchent la rencontre entre le gamète mâle et le gamète femelle.",
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p05_q5",
             "type": "mcq",
@@ -1042,16 +1042,16 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
               "La formation des pronucléi"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé de l’exercice 5 explique la stérilité par l’impossibilité de la rencontre des gamètes."
+            "explanation": "Trompes bouchées : spermatozoïdes et ovocyte II ne peuvent plus se rencontrer dans l’ampoule."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Identifier la phase du document",
-          "stepTheme": "Identifier la phase du document",
-          "stepBadge": "Identifier la phase du document",
-          "paragraphText": "Exemple corrigé : le document montrant des spermatozoïdes en route, avant réduction de leur nombre, illustre la migration des gamètes.\nCette phase précède la rencontre dans l’ampoule.",
+          "stepTitle": "Reconnaître la migration des gamètes",
+          "stepTheme": "Reconnaître la migration des gamètes",
+          "stepBadge": "Reconnaître la migration des gamètes",
+          "paragraphText": "Exemple : une image de spermatozoïdes en route dans les voies génitales, avant réduction de leur nombre, illustre la migration des gamètes.\nCette phase précède la rencontre dans l’ampoule.",
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p05_q6",
             "type": "mcq",
@@ -1063,7 +1063,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
               "La formation des pronucléi"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La situation d’évaluation 2 identifie la migration des gamètes."
+            "explanation": "Pendant la migration, l’acidité du vagin, la glaire et les phagocytes éliminent la plupart des spermatozoïdes."
           }
         }
       ],
@@ -1084,7 +1084,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p05_q2",
           "type": "mcq",
-          "prompt": "La voie de contamination mère-enfant citée est la voie :",
+          "prompt": "La transmission du VIH de la mère à l’enfant se fait par voie :",
           "options": [
             "Cutanée simple",
             "Digestive chez l’adulte",
@@ -1092,12 +1092,12 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "Aérienne"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé dit : contamination par voie sanguine de la mère à l’enfant."
+          "explanation": "Le virus passe de la mère à l’enfant par voie sanguine."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p05_q3",
           "type": "mcq",
-          "prompt": "Parmi les moments cités, on trouve :",
+          "prompt": "Parmi les moments où le VIH peut passer de la mère à l’enfant, on trouve :",
           "options": [
             "Le premier jour d’école",
             "La grossesse, le travail et l’accouchement",
@@ -1105,12 +1105,12 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "Uniquement la puberté de l’enfant"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé liste grossesse, travail et accouchement parmi les moments possibles."
+          "explanation": "La grossesse, le travail et l’accouchement sont des moments de contamination possible."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p05_q4",
           "type": "mcq",
-          "prompt": "La contamination peut aussi se faire au cours de :",
+          "prompt": "La transmission du VIH de la mère à l’enfant peut aussi se faire au cours de :",
           "options": [
             "La migration des gamètes",
             "La rencontre des gamètes",
@@ -1118,7 +1118,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "L’allaitement"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le corrigé ajoute l’allaitement aux moments de contamination possible."
+          "explanation": "Le risque continue après la naissance : l’allaitement est aussi un moment de contamination possible."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p05_q5",
@@ -1131,7 +1131,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "La formation des pronucléi"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé de l’exercice 5 explique la stérilité par l’impossibilité de la rencontre des gamètes."
+          "explanation": "Trompes bouchées : spermatozoïdes et ovocyte II ne peuvent plus se rencontrer dans l’ampoule."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p05_q6",
@@ -1144,7 +1144,7 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "La formation des pronucléi"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La situation d’évaluation 2 identifie la migration des gamètes."
+          "explanation": "Pendant la migration, l’acidité du vagin, la glaire et les phagocytes éliminent la plupart des spermatozoïdes."
         }
       ]
     }

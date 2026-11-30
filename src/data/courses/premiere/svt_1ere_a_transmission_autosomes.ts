@@ -19,18 +19,18 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
       "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p01",
       "order": 1,
       "title": "Les caractères et maladies héréditaires existent",
-      "summary": "Montrer, à partir des documents, que de nombreux caractères et maladies se transmettent par les chromosomes et affectent en général les deux sexes.",
-      "conceptExplanation": "Ces caractères qui se transmettent de génération en génération sont des caractères héréditaires, c'est-à-dire transmis par les chromosomes ; les enfants ressemblent plus ou moins à leurs parents.\nLe document 1 cite des exemples : l'aspect et la couleur des cheveux, la couleur des yeux, l'aspect ou la longueur du nez et l'aspect des globules rouges.\nLe document 2 présente des maladies héréditaires : la trisomie 21, anomalie du chromosome 21 avec déficience intellectuelle ; la mucoviscidose, qui lèse les poumons et le système digestif ; la maladie de Huntington, dégénérescence des cellules nerveuses ; la myopathie de Duchenne, dégénérescence musculaire touchant généralement les garçons ; la drépanocytose, déformation ou dégradation des globules rouges ; l'hémophilie, anomalie de la coagulation du sang ; la thalassémie, quantité inférieure à la normale d'une protéine qui transporte l'oxygène ; le syndrome de l'X fragile, causant une déficience intellectuelle.\nLa plupart des maladies affectent les deux sexes. L'activité d'application retient comme maladies héréditaires : le mongolisme, l'albinisme, la drépanocytose, l'hémophilie et la thalassémie, et non le paludisme, la fièvre jaune, la fièvre typhoïde ou la COVID 19.",
+      "summary": "Montrer, par des exemples, que de nombreux caractères et maladies se transmettent par les chromosomes et affectent en général les deux sexes.",
+      "conceptExplanation": "Ces caractères qui se transmettent de génération en génération sont des caractères héréditaires, c'est-à-dire transmis par les chromosomes ; les enfants ressemblent plus ou moins à leurs parents.\nExemples de caractères héréditaires : l'aspect et la couleur des cheveux, la couleur des yeux, l'aspect ou la longueur du nez et l'aspect des globules rouges.\nExemples de maladies héréditaires : la trisomie 21, anomalie du chromosome 21 avec déficience intellectuelle ; la mucoviscidose, qui lèse les poumons et le système digestif ; la maladie de Huntington, dégénérescence des cellules nerveuses ; la myopathie de Duchenne, dégénérescence musculaire touchant généralement les garçons ; la drépanocytose, déformation ou dégradation des globules rouges ; l'hémophilie, anomalie de la coagulation du sang ; la thalassémie, quantité inférieure à la normale d'une protéine qui transporte l'oxygène ; le syndrome de l'X fragile, causant une déficience intellectuelle.\nLa plupart des maladies affectent les deux sexes. Sont héréditaires : le mongolisme, l'albinisme, la drépanocytose, l'hémophilie et la thalassémie ; ne le sont pas : le paludisme, la fièvre jaune, la fièvre typhoïde ou la COVID 19.",
       "keyRule": "Héréditaire veut dire transmis par les chromosomes, de génération en génération : à distinguer des maladies infectieuses comme le paludisme ou la COVID 19.",
       "formulas": [],
       "workedExample": {
-        "title": "Trier les maladies héréditaires (activité d'application)",
+        "title": "Trier les maladies héréditaires",
         "statement": "Parmi le mongolisme, le paludisme, l'albinisme, la drépanocytose, la fièvre jaune, la fièvre typhoïde, l'hémophilie, la thalassémie et la COVID 19, relève les maladies héréditaires.",
         "methodSteps": [
           "Les maladies héréditaires relevées sont le mongolisme, l'albinisme, la drépanocytose, l'hémophilie et la thalassémie.",
           "Le paludisme, la fièvre jaune, la fièvre typhoïde et la COVID 19 sont des maladies infectieuses, non retenues."
         ],
-        "conclusion": "Corrigé de l'activité d'application de la partie I."
+        "conclusion": "Maladies héréditaires : mongolisme, albinisme, drépanocytose, hémophilie et thalassémie ; les autres sont des maladies infectieuses."
       },
       "structuredSteps": [
         {
@@ -60,7 +60,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "stepTitle": "Des exemples de caractères héréditaires",
           "stepTheme": "Des exemples de caractères héréditaires",
           "stepBadge": "Des exemples de caractères héréditaires",
-          "paragraphText": "L'analyse des documents cite plusieurs caractères héréditaires.\nCe sont par exemple l'aspect et la couleur des cheveux, la couleur des yeux, l'aspect ou la longueur du nez et l'aspect des globules rouges.",
+          "paragraphText": "Plusieurs caractères sont héréditaires.\nCe sont par exemple l'aspect et la couleur des cheveux, la couleur des yeux, l'aspect ou la longueur du nez et l'aspect des globules rouges.",
           "exercise": {
             "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p01_q2",
             "type": "mcq",
@@ -72,7 +72,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
               "Le prénom de l'enfant"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Analyse des documents de la partie I."
+            "explanation": "La couleur des yeux est transmise par les chromosomes ; la langue, le métier ou le prénom ne le sont pas."
           }
         },
         {
@@ -81,7 +81,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "stepTitle": "La drépanocytose",
           "stepTheme": "La drépanocytose",
           "stepBadge": "La drépanocytose",
-          "paragraphText": "La drépanocytose est présentée dans le document 2 des maladies héréditaires.\nC'est un groupe de maladies provoquant la déformation ou la dégradation des globules rouges.",
+          "paragraphText": "La drépanocytose fait partie des maladies héréditaires.\nC'est un groupe de maladies provoquant la déformation ou la dégradation des globules rouges.",
           "exercise": {
             "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p01_q3",
             "type": "mcq",
@@ -93,7 +93,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
               "Des lésions des poumons uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Document 2 de la partie I."
+            "explanation": "C'est la définition de cette maladie héréditaire."
           }
         },
         {
@@ -102,7 +102,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "stepTitle": "L'hémophilie",
           "stepTheme": "L'hémophilie",
           "stepBadge": "L'hémophilie",
-          "paragraphText": "L'hémophilie figure dans la liste des maladies héréditaires du document 2.\nC'est un trouble qui se caractérise par une anomalie du processus de coagulation du sang.",
+          "paragraphText": "L'hémophilie fait partie des maladies héréditaires.\nC'est un trouble qui se caractérise par une anomalie du processus de coagulation du sang.",
           "exercise": {
             "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p01_q4",
             "type": "mcq",
@@ -114,7 +114,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
               "Une anomalie du processus de coagulation du sang"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Document 2 de la partie I."
+            "explanation": "C'est la définition de cette maladie héréditaire."
           }
         },
         {
@@ -144,11 +144,11 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "stepTitle": "Héréditaire ne veut pas dire infectieux",
           "stepTheme": "Héréditaire ne veut pas dire infectieux",
           "stepBadge": "Héréditaire ne veut pas dire infectieux",
-          "paragraphText": "Piège de l'activité : le paludisme, la fièvre jaune, la fièvre typhoïde et la COVID 19 figurent dans la liste proposée.\nIls ne sont pas retenus au corrigé, car ce sont des maladies infectieuses et non héréditaires.",
+          "paragraphText": "Piège : ranger le paludisme, la fièvre jaune, la fièvre typhoïde ou la COVID 19 parmi les maladies héréditaires.\nCe sont des maladies infectieuses, causées par un microbe, et non héréditaires.",
           "exercise": {
             "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p01_q6",
             "type": "mcq",
-            "prompt": "Selon le corrigé de l'activité, la maladie héréditaire parmi ces propositions est :",
+            "prompt": "Parmi ces propositions, la maladie héréditaire est :",
             "options": [
               "L'albinisme",
               "Le paludisme",
@@ -156,7 +156,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
               "La COVID 19"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Corrigé de l'activité d'application de la partie I."
+            "explanation": "Maladies héréditaires : mongolisme, albinisme, drépanocytose, hémophilie et thalassémie ; les autres sont des maladies infectieuses."
           }
         }
       ],
@@ -185,7 +185,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
             "Le prénom de l'enfant"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Analyse des documents de la partie I."
+          "explanation": "La couleur des yeux est transmise par les chromosomes ; la langue, le métier ou le prénom ne le sont pas."
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p01_q3",
@@ -198,7 +198,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
             "Des lésions des poumons uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Document 2 de la partie I."
+          "explanation": "C'est la définition de cette maladie héréditaire."
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p01_q4",
@@ -211,7 +211,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
             "Une anomalie du processus de coagulation du sang"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Document 2 de la partie I."
+          "explanation": "C'est la définition de cette maladie héréditaire."
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p01_q5",
@@ -229,7 +229,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p01_q6",
           "type": "mcq",
-          "prompt": "Selon le corrigé de l'activité, la maladie héréditaire parmi ces propositions est :",
+          "prompt": "Parmi ces propositions, la maladie héréditaire est :",
           "options": [
             "L'albinisme",
             "Le paludisme",
@@ -237,7 +237,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
             "La COVID 19"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Corrigé de l'activité d'application de la partie I."
+          "explanation": "Maladies héréditaires : mongolisme, albinisme, drépanocytose, hémophilie et thalassémie ; les autres sont des maladies infectieuses."
         }
       ]
     },
@@ -473,18 +473,18 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
       "order": 3,
       "title": "Le déterminisme autosomique : réfuter l'hypothèse liée à X",
       "summary": "Tester l'hypothèse d'un allèle porté par le chromosome X à l'aide d'un échiquier de croisement et conclure à un gène autosomal.",
-      "conceptExplanation": "Pour déterminer si le caractère est lié au sexe, on suppose que l'allèle responsable de l'albinisme est porté par le chromosome sexuel X, le chromosome Y étant génétiquement inerte.\nPour le couple II1 et II2, on écrit les phénotypes [A] et [A], les génotypes avec X porteur de A ou de a pour la mère, et X porteur de A avec Y pour le père, puis les gamètes formés et l'échiquier de croisement. Le bilan donne des filles toutes normales [A] et des garçons pour moitié [A] et pour moitié [a].\nUn tel couple ne donnerait donc que des garçons albinos. Or la fille III3 est aussi albinos, ce qui est contraire au pédigrée. Le caractère albinos n'est donc pas lié aux chromosomes sexuels mais porté par des autosomes.\nLa même démarche est reprise dans l'exercice de consolidation sur la drépanocytose : la présence d'une fille malade II10 contredit l'hypothèse d'un allèle porté par X et conclut à un autosome.",
+      "conceptExplanation": "Exemple : dans une famille, deux parents normaux, II1 et II2, ont une fille albinos, III3. Pour déterminer si le caractère est lié au sexe, on suppose que l'allèle responsable de l'albinisme est porté par le chromosome sexuel X, le chromosome Y étant génétiquement inerte.\nPour le couple II1 et II2, on écrit les phénotypes [A] et [A], les génotypes avec X porteur de A ou de a pour la mère, et X porteur de A avec Y pour le père, puis les gamètes formés et l'échiquier de croisement. Le bilan donne des filles toutes normales [A] et des garçons pour moitié [A] et pour moitié [a].\nUn tel couple ne donnerait donc que des garçons albinos. Or la fille III3 est aussi albinos, ce qui contredit l'arbre généalogique. Le caractère albinos n'est donc pas lié aux chromosomes sexuels mais porté par des autosomes.\nLa même démarche vaut pour la drépanocytose : une fille malade née de deux parents sains contredit l'hypothèse d'un allèle porté par X et conduit à un autosome.",
       "keyRule": "Méthode : supposer X, construire l'échiquier, comparer au pédigrée réel ; une fille atteinte alors que le père est sain réfute la liaison à X pour un allèle récessif.",
       "formulas": [],
       "workedExample": {
-        "title": "Réfuter la liaison à X pour la drépanocytose (situation d'évaluation)",
-        "statement": "Pour la drépanocytose, transmise sur le mode récessif, teste l'hypothèse d'un allèle porté par X avec le couple II6 et II7, sachant que la fille II10 est malade.",
+        "title": "Réfuter la liaison à X pour la drépanocytose",
+        "statement": "La drépanocytose se transmet sur le mode récessif. Deux parents sains, II6 et II7, ont une fille malade, II10. Teste l'hypothèse d'un allèle porté par le chromosome X.",
         "methodSteps": [
           "Sous l'hypothèse liée à X, l'échiquier du couple donne des filles [A] ou [AS] mais aucune fille malade [S].",
           "Or la fille II10 est malade : les résultats théoriques sont contraires au pédigrée.",
           "L'allèle responsable n'est donc pas lié au chromosome X mais porté par un autosome."
         ],
-        "conclusion": "Corrigé de la situation d'évaluation, question 1."
+        "conclusion": "Si l'allèle était sur X, le père sain transmettrait un X sain à toutes ses filles : aucune ne serait malade. La fille II10 étant malade, le gène est porté par un autosome."
       },
       "structuredSteps": [
         {
@@ -514,7 +514,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "stepTitle": "Construire l'échiquier de croisement",
           "stepTheme": "Construire l'échiquier de croisement",
           "stepBadge": "Construire l'échiquier de croisement",
-          "paragraphText": "La vérification suit un ordre fixe : phénotypes, génotypes, gamètes formés avec leurs proportions, puis échiquier.\nL'exercice de consolidation le résume : écrire les phénotypes des parents, leurs génotypes et les gamètes produits, établir un échiquier avec génotypes, phénotypes et proportions des descendants.",
+          "paragraphText": "La vérification suit un ordre fixe : phénotypes, génotypes, gamètes formés avec leurs proportions, puis échiquier.\nOn écrit les phénotypes des parents, leurs génotypes et les gamètes produits, puis on établit un échiquier avec génotypes, phénotypes et proportions des descendants.",
           "exercise": {
             "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p03_q2",
             "type": "mcq",
@@ -526,7 +526,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
               "La liste des maladies héréditaires"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Démarche de vérification suivie pour les couples II1 et II2 puis II6 et II7."
+            "explanation": "Phénotypes, génotypes, gamètes, puis échiquier de croisement : l'ordre est toujours le même."
           }
         },
         {
@@ -598,7 +598,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "stepTitle": "Ne pas conclure avant la comparaison au pédigrée",
           "stepTheme": "Ne pas conclure avant la comparaison au pédigrée",
           "stepBadge": "Ne pas conclure avant la comparaison au pédigrée",
-          "paragraphText": "Piège : l'échiquier seul ne suffit pas ; il faut comparer ses résultats théoriques au pédigrée observé.\nSi les résultats théoriques sont différents de ceux observés dans la descendance, on conclut à un gène autosomal, comme le résume l'exercice 1 de consolidation.",
+          "paragraphText": "Piège : l'échiquier seul ne suffit pas ; il faut comparer ses résultats théoriques à l'arbre généalogique observé.\nSi les résultats théoriques sont différents de ceux observés dans la descendance, on conclut à un gène autosomal.",
           "exercise": {
             "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p03_q6",
             "type": "mcq",
@@ -610,7 +610,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
               "Il n'y a aucun enfant malade"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Texte complété de l'exercice 1 de consolidation (mot 8 : gène autosomal)."
+            "explanation": "Quand l'hypothèse « liée à X » ne colle pas avec la descendance réelle, on conclut à un gène autosomal."
           }
         }
       ],
@@ -639,7 +639,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
             "La liste des maladies héréditaires"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Démarche de vérification suivie pour les couples II1 et II2 puis II6 et II7."
+          "explanation": "Phénotypes, génotypes, gamètes, puis échiquier de croisement : l'ordre est toujours le même."
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p03_q3",
@@ -691,7 +691,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
             "Il n'y a aucun enfant malade"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Texte complété de l'exercice 1 de consolidation (mot 8 : gène autosomal)."
+          "explanation": "Quand l'hypothèse « liée à X » ne colle pas avec la descendance réelle, on conclut à un gène autosomal."
         }
       ]
     },
@@ -704,7 +704,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
       "keyRule": "Gène, allèle, locus, génotype, phénotype : la drépanocytose montre la codominance, avec le phénotype [AS] des hétérozygotes transmetteurs.",
       "formulas": [],
       "workedExample": {
-        "title": "Associer chaque définition à sa notion (activité d'application)",
+        "title": "Associer chaque définition à sa notion",
         "statement": "Associe : une des formes possibles d'un gène ; l'emplacement d'un gène sur un chromosome ; l'expression d'un gène ; l'unité de l'hérédité qui contrôle un caractère, aux notions allèle, locus, phénotype et gène.",
         "methodSteps": [
           "Une des formes possibles d'un gène : l'allèle.",
@@ -712,7 +712,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "L'expression d'un gène : le phénotype.",
           "L'unité de l'hérédité qui contrôle un caractère : le gène."
         ],
-        "conclusion": "Corrigé de l'activité : gène 4, phénotype 3, locus 2, allèle 1."
+        "conclusion": "Allèle : une des formes possibles d'un gène ; locus : l'emplacement d'un gène sur un chromosome ; phénotype : l'expression d'un gène ; gène : l'unité de l'hérédité qui contrôle un caractère."
       },
       "structuredSteps": [
         {
@@ -721,7 +721,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "stepTitle": "Le gène",
           "stepTheme": "Le gène",
           "stepBadge": "Le gène",
-          "paragraphText": "• Gène : portion d'ADN localisée sur un chromosome, unité de l'hérédité qui contrôle un caractère.\nL'exercice 2 de consolidation le confirme : le gène est l'unité d'hérédité portée par un chromosome ou une portion de la molécule d'ADN.",
+          "paragraphText": "• Gène : portion d'ADN localisée sur un chromosome, unité de l'hérédité qui contrôle un caractère.\nAutrement dit, le gène est l'unité d'hérédité portée par un chromosome, une portion de la molécule d'ADN.",
           "exercise": {
             "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p04_q1",
             "type": "mcq",
@@ -733,7 +733,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
               "La position d'un allèle uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Définitions de la partie II et exercice 2 (affirmation A vraie)."
+            "explanation": "Le gène est une portion d'ADN, sur un chromosome, qui contrôle un caractère."
           }
         },
         {
@@ -754,7 +754,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
               "Le locus"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Définitions de la partie II ; corrigé de l'activité (locus : définition 2)."
+            "explanation": "Le locus est l'emplacement d'un gène sur un chromosome."
           }
         },
         {
@@ -784,7 +784,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "stepTitle": "Homozygote et hétérozygote",
           "stepTheme": "Homozygote et hétérozygote",
           "stepBadge": "Homozygote et hétérozygote",
-          "paragraphText": "Un individu est homozygote si ses deux allèles sont identiques.\nIl est hétérozygote si les allèles sont différents ; affirmer qu'un homozygote a deux allèles différents est donc faux (exercice 2, affirmation I).",
+          "paragraphText": "Un individu est homozygote si ses deux allèles sont identiques.\nIl est hétérozygote si les allèles sont différents ; affirmer qu'un homozygote a deux allèles différents est donc faux.",
           "exercise": {
             "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p04_q4",
             "type": "mcq",
@@ -796,7 +796,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
               "Les chromosomes sont absents"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Définitions de la partie II et exercice 2 (affirmation I fausse)."
+            "explanation": "Hétérozygote : deux allèles différents ; homozygote : deux allèles identiques."
           }
         },
         {
@@ -838,7 +838,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
               "Des individus sans hémoglobine"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Situation d'évaluation sur la drépanocytose."
+            "explanation": "Les porteurs [AS] ont les deux hémoglobines : ils semblent sains mais peuvent transmettre l'allèle S."
           }
         }
       ],
@@ -854,7 +854,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
             "La position d'un allèle uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Définitions de la partie II et exercice 2 (affirmation A vraie)."
+          "explanation": "Le gène est une portion d'ADN, sur un chromosome, qui contrôle un caractère."
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p04_q2",
@@ -867,7 +867,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
             "Le locus"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Définitions de la partie II ; corrigé de l'activité (locus : définition 2)."
+          "explanation": "Le locus est l'emplacement d'un gène sur un chromosome."
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p04_q3",
@@ -893,7 +893,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
             "Les chromosomes sont absents"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Définitions de la partie II et exercice 2 (affirmation I fausse)."
+          "explanation": "Hétérozygote : deux allèles différents ; homozygote : deux allèles identiques."
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p04_q5",
@@ -919,7 +919,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
             "Des individus sans hémoglobine"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Situation d'évaluation sur la drépanocytose."
+          "explanation": "Les porteurs [AS] ont les deux hémoglobines : ils semblent sains mais peuvent transmettre l'allèle S."
         }
       ]
     }

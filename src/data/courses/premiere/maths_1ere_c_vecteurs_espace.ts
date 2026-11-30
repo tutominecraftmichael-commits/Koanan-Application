@@ -18,7 +18,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
       "order": 1,
       "title": "Vecteurs colinéaires, droites et plans : les droites",
       "summary": "Caractériser des vecteurs colinéaires et décrire une droite de l’espace par un point et un vecteur directeur.",
-      "conceptExplanation": "L’ensemble des vecteurs de l’espace est noté $W$.\nPropriété 1 : deux vecteurs sont colinéaires si l’un des deux est nul ou s’ils ont la même direction ; deux vecteurs $\\vec{u}$ et $\\vec{v}$ sont colinéaires si et seulement s’il existe un nombre réel $k$ tel que l’un soit le produit de l’autre par $k$.\nPropriété 2 : $A$ étant un point de l’espace et $\\vec{u}$ un vecteur non nul, l’ensemble des points $M$ tels que $\\overrightarrow{AM} = k\\vec{u}$ avec $k$ réel est la droite passant par $A$ et de vecteur directeur $\\vec{u}$, notée $D(A, \\vec{u})$.\nDans l’exercice de fixation de la leçon, un parallélogramme permet de justifier que deux vecteurs sont colinéaires et de relier l’un à l’autre par le coefficient $\\frac{1}{2}$.",
+      "conceptExplanation": "L’ensemble des vecteurs de l’espace est noté $W$.\nPropriété 1 : deux vecteurs sont colinéaires si l’un des deux est nul ou s’ils ont la même direction ; deux vecteurs $\\vec{u}$ et $\\vec{v}$ sont colinéaires si et seulement s’il existe un nombre réel $k$ tel que l’un soit le produit de l’autre par $k$.\nPropriété 2 : $A$ étant un point de l’espace et $\\vec{u}$ un vecteur non nul, l’ensemble des points $M$ tels que $\\overrightarrow{AM} = k\\vec{u}$ avec $k$ réel est la droite passant par $A$ et de vecteur directeur $\\vec{u}$, notée $D(A, \\vec{u})$.\nExemple : dans un parallélogramme $ABCD$, avec $I$ milieu de $[AB]$, les vecteurs $\\overrightarrow{AI}$ et $\\overrightarrow{DC}$ sont colinéaires, reliés par le coefficient $\\frac{1}{2}$.",
       "keyRule": "Colinéaire veut dire « même direction » ; une droite de l’espace se code par un point et un vecteur directeur.",
       "formulas": [
         {
@@ -90,14 +90,14 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "L’exercice de fixation du parallélogramme",
-          "stepTheme": "L’exercice de fixation du parallélogramme",
-          "stepBadge": "L’exercice de fixation du parallélogramme",
-          "paragraphText": "• Exercice de fixation : $ABCD$ est un parallélogramme et $I$ est le milieu du segment formé par $A$ et $B$.\nLes droites portant les vecteurs $\\overrightarrow{AI}$ et $\\overrightarrow{DC}$ sont parallèles, donc ces vecteurs sont colinéaires.",
+          "stepTitle": "Colinéarité dans un parallélogramme",
+          "stepTheme": "Colinéarité dans un parallélogramme",
+          "stepBadge": "Colinéarité dans un parallélogramme",
+          "paragraphText": "• Exemple : $ABCD$ est un parallélogramme et $I$ est le milieu du segment formé par $A$ et $B$.\nLes droites portant les vecteurs $\\overrightarrow{AI}$ et $\\overrightarrow{DC}$ sont parallèles, donc ces vecteurs sont colinéaires.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p01_q3",
             "type": "mcq",
-            "prompt": "Dans cet exercice, pourquoi les vecteurs $\\overrightarrow{AI}$ et $\\overrightarrow{DC}$ sont-ils colinéaires ?",
+            "prompt": "$ABCD$ est un parallélogramme et $I$ le milieu de $[AB]$. Pourquoi les vecteurs $\\overrightarrow{AI}$ et $\\overrightarrow{DC}$ sont-ils colinéaires ?",
             "options": [
               "Parce qu’ils sont orthogonaux",
               "Parce que $I$ est un sommet du parallélogramme",
@@ -114,11 +114,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "stepTitle": "Exprimer AI en fonction de DC",
           "stepTheme": "Exprimer AI en fonction de DC",
           "stepBadge": "Exprimer AI en fonction de DC",
-          "paragraphText": "• Exercice de fixation : $I$ étant le milieu du segment, le vecteur $\\overrightarrow{AI}$ vaut la moitié du vecteur $\\overrightarrow{AB}$.\nDans un parallélogramme, $\\overrightarrow{AB} = \\overrightarrow{DC}$, donc le coefficient reliant les deux vecteurs est $\\frac{1}{2}$.",
+          "paragraphText": "• Exemple : $I$ étant le milieu de $[AB]$, le vecteur $\\overrightarrow{AI}$ vaut la moitié du vecteur $\\overrightarrow{AB}$.\nDans un parallélogramme $ABCD$, $\\overrightarrow{AB} = \\overrightarrow{DC}$, donc le coefficient reliant les deux vecteurs est $\\frac{1}{2}$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p01_q4",
             "type": "mcq",
-            "prompt": "Dans cet exercice, le vecteur $\\overrightarrow{AI}$ s’exprime en fonction de $\\overrightarrow{DC}$ par :",
+            "prompt": "$ABCD$ est un parallélogramme et $I$ le milieu de $[AB]$. Le vecteur $\\overrightarrow{AI}$ s’exprime en fonction de $\\overrightarrow{DC}$ par :",
             "options": [
               "$\\overrightarrow{AI} = \\overrightarrow{DC}$",
               "$\\overrightarrow{AI} = \\frac{1}{2}\\overrightarrow{DC}$",
@@ -202,7 +202,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p01_q3",
           "type": "mcq",
-          "prompt": "Dans cet exercice, pourquoi les vecteurs $\\overrightarrow{AI}$ et $\\overrightarrow{DC}$ sont-ils colinéaires ?",
+          "prompt": "$ABCD$ est un parallélogramme et $I$ le milieu de $[AB]$. Pourquoi les vecteurs $\\overrightarrow{AI}$ et $\\overrightarrow{DC}$ sont-ils colinéaires ?",
           "options": [
             "Parce qu’ils sont orthogonaux",
             "Parce que $I$ est un sommet du parallélogramme",
@@ -215,7 +215,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p01_q4",
           "type": "mcq",
-          "prompt": "Dans cet exercice, le vecteur $\\overrightarrow{AI}$ s’exprime en fonction de $\\overrightarrow{DC}$ par :",
+          "prompt": "$ABCD$ est un parallélogramme et $I$ le milieu de $[AB]$. Le vecteur $\\overrightarrow{AI}$ s’exprime en fonction de $\\overrightarrow{DC}$ par :",
           "options": [
             "$\\overrightarrow{AI} = \\overrightarrow{DC}$",
             "$\\overrightarrow{AI} = \\frac{1}{2}\\overrightarrow{DC}$",
@@ -258,7 +258,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
       "order": 2,
       "title": "Vecteurs orthogonaux",
       "summary": "Définir des vecteurs orthogonaux et justifier une orthogonalité dans un pavé droit.",
-      "conceptExplanation": "Deux vecteurs $\\vec{u}$ et $\\vec{v}$ sont orthogonaux si l’un des deux est nul ou si leurs directions sont orthogonales ; on écrit $\\vec{u} \\perp \\vec{v}$.\nDeux vecteurs non nuls sont orthogonaux lorsqu’ils sont vecteurs directeurs respectifs de deux droites orthogonales.\nDans l’exercice de fixation de la leçon, un pavé droit fournit une droite orthogonale au plan de base, donc orthogonale à une droite de cette base, ce qui donne l’orthogonalité des deux vecteurs directeurs.",
+      "conceptExplanation": "Deux vecteurs $\\vec{u}$ et $\\vec{v}$ sont orthogonaux si l’un des deux est nul ou si leurs directions sont orthogonales ; on écrit $\\vec{u} \\perp \\vec{v}$.\nDeux vecteurs non nuls sont orthogonaux lorsqu’ils sont vecteurs directeurs respectifs de deux droites orthogonales.\nExemple : dans un pavé droit, une arête verticale est orthogonale au plan de base, donc orthogonale à toute droite de cette base, ce qui donne l’orthogonalité des deux vecteurs directeurs.",
       "keyRule": "Pour prouver une orthogonalité, cherche deux droites orthogonales dont les vecteurs sont directeurs.",
       "formulas": [
         {
@@ -326,14 +326,14 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "L’exercice de fixation du pavé droit",
-          "stepTheme": "L’exercice de fixation du pavé droit",
-          "stepBadge": "L’exercice de fixation du pavé droit",
-          "paragraphText": "• Exercice de fixation : dans un pavé droit $ABCDEFGH$, $\\vec{u}$ est un vecteur directeur de la droite passant par $D$ et $H$, et $\\vec{v}$ un vecteur directeur de la droite passant par $B$ et $C$.\nLe pavé droit donne une droite orthogonale au plan de base, donc orthogonale à la droite de la base.",
+          "stepTitle": "Orthogonalité dans un pavé droit",
+          "stepTheme": "Orthogonalité dans un pavé droit",
+          "stepBadge": "Orthogonalité dans un pavé droit",
+          "paragraphText": "• Exemple : dans un pavé droit $ABCDEFGH$, $\\vec{u}$ est un vecteur directeur de la droite passant par $D$ et $H$, et $\\vec{v}$ un vecteur directeur de la droite passant par $B$ et $C$.\nLe pavé droit donne une droite orthogonale au plan de base, donc orthogonale à la droite de la base.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p02_q3",
             "type": "mcq",
-            "prompt": "Dans cet exercice, que peut-on conclure pour les vecteurs $\\vec{u}$ et $\\vec{v}$ ?",
+            "prompt": "Dans un pavé droit $ABCDEFGH$, $\\vec{u}$ dirige la droite $(DH)$, orthogonale au plan de base $ABCD$, et $\\vec{v}$ dirige la droite $(BC)$ de ce plan. Que peut-on conclure pour $\\vec{u}$ et $\\vec{v}$ ?",
             "options": [
               "Ils sont orthogonaux",
               "Ils sont égaux",
@@ -438,7 +438,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p02_q3",
           "type": "mcq",
-          "prompt": "Dans cet exercice, que peut-on conclure pour les vecteurs $\\vec{u}$ et $\\vec{v}$ ?",
+          "prompt": "Dans un pavé droit $ABCDEFGH$, $\\vec{u}$ dirige la droite $(DH)$, orthogonale au plan de base $ABCD$, et $\\vec{v}$ dirige la droite $(BC)$ de ce plan. Que peut-on conclure pour $\\vec{u}$ et $\\vec{v}$ ?",
           "options": [
             "Ils sont orthogonaux",
             "Ils sont égaux",
@@ -738,7 +738,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
       "order": 4,
       "title": "Bases et coordonnées d’un vecteur",
       "summary": "Définir une base de l’espace et calculer avec les coordonnées des vecteurs.",
-      "conceptExplanation": "Propriété fondamentale : soient trois vecteurs non coplanaires ; pour tout vecteur $\\vec{u}$ de $W$, il existe un et un seul triplet de réels $(x ; y ; z)$ tels que $\\vec{u} = x\\vec{i} + y\\vec{j} + z\\vec{k}$.\nTout triplet de vecteurs non coplanaires est appelé une base de $W$, et l’unique triplet associé à un vecteur est le triplet de ses coordonnées dans cette base.\nDans une base, la somme de deux vecteurs et le produit d’un vecteur par un réel se calculent coordonnée par coordonnée, comme le montre l’exercice de fixation de la leçon.",
+      "conceptExplanation": "Propriété fondamentale : soient trois vecteurs non coplanaires ; pour tout vecteur $\\vec{u}$ de $W$, il existe un et un seul triplet de réels $(x ; y ; z)$ tels que $\\vec{u} = x\\vec{i} + y\\vec{j} + z\\vec{k}$.\nTout triplet de vecteurs non coplanaires est appelé une base de $W$, et l’unique triplet associé à un vecteur est le triplet de ses coordonnées dans cette base.\nDans une base, la somme de deux vecteurs et le produit d’un vecteur par un réel se calculent coordonnée par coordonnée.",
       "keyRule": "Trois vecteurs non coplanaires forment une base : chaque vecteur a alors une seule écriture, dont les coefficients sont ses coordonnées.",
       "formulas": [
         {
@@ -856,14 +856,14 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "L’exercice de fixation sur les coordonnées",
-          "stepTheme": "L’exercice de fixation sur les coordonnées",
-          "stepBadge": "L’exercice de fixation sur les coordonnées",
-          "paragraphText": "• Exercice de fixation : dans une base, un vecteur $\\vec{u}$ a pour coordonnées $(2 ; -1 ; 3)$ et un vecteur $\\vec{v}$ a pour coordonnées $(1 ; 2 ; -1)$.\nLe tableau de la leçon donne trois réponses possibles pour chaque calcul ; une seule est juste à chaque fois.",
+          "stepTitle": "Calculer avec les coordonnées",
+          "stepTheme": "Calculer avec les coordonnées",
+          "stepBadge": "Calculer avec les coordonnées",
+          "paragraphText": "• Exemple : dans une base, un vecteur $\\vec{u}$ a pour coordonnées $(2 ; -1 ; 3)$ et un vecteur $\\vec{v}$ a pour coordonnées $(1 ; 2 ; -1)$.\nChaque calcul se fait coordonnée par coordonnée.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p04_q5",
             "type": "mcq",
-            "prompt": "Les coordonnées du vecteur somme de $\\vec{u}$ et de $\\vec{v}$ sont :",
+            "prompt": "Dans une base, $\\vec{u}(2 ; -1 ; 3)$ et $\\vec{v}(1 ; 2 ; -1)$. Les coordonnées du vecteur $\\vec{u} + \\vec{v}$ sont :",
             "options": [
               "Le triplet $(3 ; 1 ; 2)$",
               "Le triplet $(1 ; 1 ; 2)$",
@@ -877,14 +877,14 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Deux autres calculs de la fixation",
-          "stepTheme": "Deux autres calculs de la fixation",
-          "stepBadge": "Deux autres calculs de la fixation",
-          "paragraphText": "• Exercice de fixation : avec les mêmes vecteurs, on calcule aussi une différence avec un double et une somme avec un triple.\nLes résultats validés par la leçon sont le triplet $(0 ; -5 ; 5)$ pour le premier calcul et le triplet $(7 ; -1 ; 8)$ pour le second.",
+          "stepTitle": "Deux autres calculs",
+          "stepTheme": "Deux autres calculs",
+          "stepBadge": "Deux autres calculs",
+          "paragraphText": "• Exemple : avec $\\vec{u}(2 ; -1 ; 3)$ et $\\vec{v}(1 ; 2 ; -1)$, on calcule aussi $\\vec{u} - 2\\vec{v}$ et $\\vec{v} + 3\\vec{u}$.\nOn obtient le triplet $(0 ; -5 ; 5)$ pour le premier calcul et le triplet $(7 ; -1 ; 8)$ pour le second.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p04_q6",
             "type": "mcq",
-            "prompt": "Les coordonnées du vecteur $\\vec{v} + 3\\vec{u}$ sont :",
+            "prompt": "Dans une base, $\\vec{u}(2 ; -1 ; 3)$ et $\\vec{v}(1 ; 2 ; -1)$. Les coordonnées du vecteur $\\vec{v} + 3\\vec{u}$ sont :",
             "options": [
               "Le triplet $(1 ; -1 ; 8)$",
               "Le triplet $(7 ; 0 ; 8)$",
@@ -952,7 +952,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p04_q5",
           "type": "mcq",
-          "prompt": "Les coordonnées du vecteur somme de $\\vec{u}$ et de $\\vec{v}$ sont :",
+          "prompt": "Dans une base, $\\vec{u}(2 ; -1 ; 3)$ et $\\vec{v}(1 ; 2 ; -1)$. Les coordonnées du vecteur $\\vec{u} + \\vec{v}$ sont :",
           "options": [
             "Le triplet $(3 ; 1 ; 2)$",
             "Le triplet $(1 ; 1 ; 2)$",
@@ -965,7 +965,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p04_q6",
           "type": "mcq",
-          "prompt": "Les coordonnées du vecteur $\\vec{v} + 3\\vec{u}$ sont :",
+          "prompt": "Dans une base, $\\vec{u}(2 ; -1 ; 3)$ et $\\vec{v}(1 ; 2 ; -1)$. Les coordonnées du vecteur $\\vec{v} + 3\\vec{u}$ sont :",
           "options": [
             "Le triplet $(1 ; -1 ; 8)$",
             "Le triplet $(7 ; 0 ; 8)$",
@@ -1226,7 +1226,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
       "order": 6,
       "title": "Produit scalaire dans l’espace : définition et coordonnées",
       "summary": "Définir le produit scalaire, calculer dans un tétraèdre régulier et dans une base orthonormée.",
-      "conceptExplanation": "On appelle produit scalaire des vecteurs $\\vec{u}$ et $\\vec{v}$ le nombre réel noté $\\vec{u} \\cdot \\vec{v}$, défini par $0$ si l’un des vecteurs est nul, et sinon par le produit des normes et du cosinus de l’angle formé par les deux vecteurs. On a aussi une expression à l’aide des normes de $\\vec{u}$, de $\\vec{v}$ et de leur somme.\nDans une base orthonormée, le produit scalaire est la somme des produits des coordonnées de même rang, et la norme est la racine carrée de la somme des carrés des coordonnées.\nDans l’exercice de fixation de la leçon, un tétraèdre régulier de côté $a$ donne des produits scalaires égaux à $\\frac{a^2}{2}$, $-\\frac{a^2}{2}$ ou $0$ selon les arêtes choisies.",
+      "conceptExplanation": "On appelle produit scalaire des vecteurs $\\vec{u}$ et $\\vec{v}$ le nombre réel noté $\\vec{u} \\cdot \\vec{v}$, défini par $0$ si l’un des vecteurs est nul, et sinon par le produit des normes et du cosinus de l’angle formé par les deux vecteurs. On a aussi une expression à l’aide des normes de $\\vec{u}$, de $\\vec{v}$ et de leur somme.\nDans une base orthonormée, le produit scalaire est la somme des produits des coordonnées de même rang, et la norme est la racine carrée de la somme des carrés des coordonnées.\nExemple : dans un tétraèdre régulier de côté $a$, les produits scalaires de vecteurs portés par des arêtes valent $\\frac{a^2}{2}$, $-\\frac{a^2}{2}$ ou $0$ selon les arêtes choisies.",
       "keyRule": "Le produit scalaire est un nombre : positif, négatif ou nul selon l’angle, et nul exactement quand les directions sont orthogonales.",
       "formulas": [
         {
@@ -1304,11 +1304,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "stepTitle": "Les produits scalaires du tétraèdre régulier",
           "stepTheme": "Les produits scalaires du tétraèdre régulier",
           "stepBadge": "Les produits scalaires du tétraèdre régulier",
-          "paragraphText": "• Exercice de fixation : dans un tétraèdre régulier de côté $a$, toutes les faces sont des triangles équilatéraux.\nLe produit scalaire de deux vecteurs portés par deux arêtes issues du même sommet vaut donc la moitié du carré du côté.",
+          "paragraphText": "• Exemple : dans un tétraèdre régulier $ABCD$ de côté $a$, toutes les faces sont des triangles équilatéraux.\nLe produit scalaire de deux vecteurs portés par deux arêtes issues du même sommet vaut donc la moitié du carré du côté.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p06_q3",
             "type": "mcq",
-            "prompt": "Dans ce tétraèdre, le produit scalaire des vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{AC}$ vaut :",
+            "prompt": "Dans un tétraèdre régulier $ABCD$ de côté $a$, le produit scalaire des vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{AC}$ vaut :",
             "options": [
               "$a^2$",
               "$0$",
@@ -1325,11 +1325,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "stepTitle": "Un produit scalaire négatif et un produit nul",
           "stepTheme": "Un produit scalaire négatif et un produit nul",
           "stepBadge": "Un produit scalaire négatif et un produit nul",
-          "paragraphText": "• Exercice de fixation : dans le même tétraèdre, le produit scalaire des vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{BC}$ est négatif, car l’angle correspondant est obtus.\nEt le produit scalaire des vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{CD}$ est nul : ces directions sont orthogonales.",
+          "paragraphText": "• Exemple : dans le même tétraèdre régulier $ABCD$, le produit scalaire des vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{BC}$ est négatif, car l’angle correspondant est obtus.\nEt le produit scalaire des vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{CD}$ est nul : ces arêtes opposées sont orthogonales.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p06_q4",
             "type": "mcq",
-            "prompt": "Dans ce tétraèdre, le produit scalaire des vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{CD}$ vaut :",
+            "prompt": "Dans un tétraèdre régulier $ABCD$ de côté $a$, le produit scalaire des vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{CD}$, portés par deux arêtes opposées, vaut :",
             "options": [
               "$\\frac{a^2}{2}$",
               "$-\\frac{a^2}{2}$",
@@ -1337,7 +1337,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
               "$0$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le calcul de la leçon donne un produit nul, ce qui traduit l’orthogonalité des deux directions."
+            "explanation": "$\\overrightarrow{AB} \\cdot \\overrightarrow{CD} = \\overrightarrow{AB} \\cdot \\overrightarrow{AD} - \\overrightarrow{AB} \\cdot \\overrightarrow{AC} = \\frac{a^2}{2} - \\frac{a^2}{2} = 0$ : les deux directions sont orthogonales."
           }
         },
         {
@@ -1368,14 +1368,14 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Le calcul de la fixation en coordonnées",
-          "stepTheme": "Le calcul de la fixation en coordonnées",
-          "stepBadge": "Le calcul de la fixation en coordonnées",
-          "paragraphText": "• Exercice de fixation : dans une base orthonormée, un vecteur a pour coordonnées $(1 ; 2 ; -3)$ et un autre $(2 ; -1 ; 2)$.\nLeur produit scalaire se calcule rang par rang, et la norme du second vaut $3$.",
+          "stepTitle": "Le produit scalaire en coordonnées",
+          "stepTheme": "Le produit scalaire en coordonnées",
+          "stepBadge": "Le produit scalaire en coordonnées",
+          "paragraphText": "• Exemple : dans une base orthonormée, un vecteur a pour coordonnées $(1 ; 2 ; -3)$ et un autre $(2 ; -1 ; 2)$.\nLeur produit scalaire se calcule rang par rang, et la norme du second vaut $3$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p06_q6",
             "type": "mcq",
-            "prompt": "Le produit scalaire de ces deux vecteurs vaut :",
+            "prompt": "Dans une base orthonormée, le produit scalaire des vecteurs de coordonnées $(1 ; 2 ; -3)$ et $(2 ; -1 ; 2)$ vaut :",
             "options": [
               "$6$",
               "$-6$",
@@ -1417,7 +1417,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p06_q3",
           "type": "mcq",
-          "prompt": "Dans ce tétraèdre, le produit scalaire des vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{AC}$ vaut :",
+          "prompt": "Dans un tétraèdre régulier $ABCD$ de côté $a$, le produit scalaire des vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{AC}$ vaut :",
           "options": [
             "$a^2$",
             "$0$",
@@ -1430,7 +1430,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p06_q4",
           "type": "mcq",
-          "prompt": "Dans ce tétraèdre, le produit scalaire des vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{CD}$ vaut :",
+          "prompt": "Dans un tétraèdre régulier $ABCD$ de côté $a$, le produit scalaire des vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{CD}$, portés par deux arêtes opposées, vaut :",
           "options": [
             "$\\frac{a^2}{2}$",
             "$-\\frac{a^2}{2}$",
@@ -1438,7 +1438,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
             "$0$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le calcul de la leçon donne un produit nul, ce qui traduit l’orthogonalité des deux directions."
+          "explanation": "$\\overrightarrow{AB} \\cdot \\overrightarrow{CD} = \\overrightarrow{AB} \\cdot \\overrightarrow{AD} - \\overrightarrow{AB} \\cdot \\overrightarrow{AC} = \\frac{a^2}{2} - \\frac{a^2}{2} = 0$ : les deux directions sont orthogonales."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p06_q5",
@@ -1456,7 +1456,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p06_q6",
           "type": "mcq",
-          "prompt": "Le produit scalaire de ces deux vecteurs vaut :",
+          "prompt": "Dans une base orthonormée, le produit scalaire des vecteurs de coordonnées $(1 ; 2 ; -3)$ et $(2 ; -1 ; 2)$ vaut :",
           "options": [
             "$6$",
             "$-6$",
@@ -1473,7 +1473,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
       "order": 7,
       "title": "Distances, orthogonalité et applications",
       "summary": "Calculer une distance dans un repère orthonormé, tester une orthogonalité et déterminer un vecteur orthogonal à deux vecteurs.",
-      "conceptExplanation": "Conséquence du produit scalaire : dans un repère orthonormé, la distance entre deux points $A$ et $B$ est la racine carrée de la somme des carrés des différences de leurs coordonnées. Dans l’exercice de fixation de la leçon, cette distance vaut la racine carrée de $10$.\nUn produit scalaire nul caractérise des vecteurs orthogonaux : dans l’exercice 8, deux vecteurs donnés sont orthogonaux, et la recherche d’un vecteur orthogonal à deux vecteurs se ramène à un système de deux équations.\nLa situation complexe de la leçon applique cette méthode dans un cube : les vecteurs orthogonaux à deux vecteurs diagonaux sont exactement ceux dont les coordonnées sont proportionnelles au triplet formé d’un réel, de son opposé et de son double.",
+      "conceptExplanation": "Conséquence du produit scalaire : dans un repère orthonormé, la distance entre deux points $A$ et $B$ est la racine carrée de la somme des carrés des différences de leurs coordonnées. Par exemple, entre les points $(2 ; 3 ; 1)$ et $(-1 ; 2 ; 1)$, cette distance vaut la racine carrée de $10$.\nUn produit scalaire nul caractérise des vecteurs orthogonaux : par exemple, les vecteurs $(2 ; 1 ; 0)$ et $(-1 ; 2 ; 4)$ sont orthogonaux, et la recherche d’un vecteur orthogonal à deux vecteurs se ramène à un système de deux équations.\nDans un cube, on applique la même méthode : les vecteurs orthogonaux à deux vecteurs diagonaux sont exactement ceux dont les coordonnées sont proportionnelles au triplet formé d’un réel, de son opposé et de son double.",
       "keyRule": "Distance égale norme du vecteur AB ; orthogonalité égale produit scalaire nul : deux réflexes pour tous les exercices de ce chapitre.",
       "formulas": [
         {
@@ -1486,7 +1486,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Un vecteur orthogonal à deux vecteurs (exercice 8)",
+        "title": "Un vecteur orthogonal à deux vecteurs",
         "statement": "Détermine un vecteur non nul orthogonal aux vecteurs de coordonnées $(2 ; 1 ; 0)$ et $(-1 ; 2 ; 4)$.",
         "methodSteps": [
           "On note $(x ; y ; z)$ les coordonnées du vecteur cherché et on impose les deux produits scalaires nuls.",
@@ -1524,14 +1524,14 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "stepNumber": 2,
           "stepKind": "exemple",
-          "stepTitle": "La distance de la fixation",
-          "stepTheme": "La distance de la fixation",
-          "stepBadge": "La distance de la fixation",
-          "paragraphText": "• Exercice de fixation : les points de coordonnées $(2 ; 3 ; 1)$ et $(-1 ; 2 ; 1)$ donnent un vecteur de coordonnées $(-3 ; -1 ; 0)$.\nLa somme des carrés vaut $10$, donc la distance est la racine carrée de $10$.",
+          "stepTitle": "Calculer une distance",
+          "stepTheme": "Calculer une distance",
+          "stepBadge": "Calculer une distance",
+          "paragraphText": "• Exemple : les points de coordonnées $(2 ; 3 ; 1)$ et $(-1 ; 2 ; 1)$ donnent un vecteur de coordonnées $(-3 ; -1 ; 0)$.\nLa somme des carrés vaut $10$, donc la distance est la racine carrée de $10$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p07_q2",
             "type": "mcq",
-            "prompt": "La distance entre ces deux points vaut :",
+            "prompt": "Dans un repère orthonormé, la distance entre les points $(2 ; 3 ; 1)$ et $(-1 ; 2 ; 1)$ vaut :",
             "options": [
               "$10$",
               "$\\sqrt{10}$",
@@ -1545,14 +1545,14 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "stepNumber": 3,
           "stepKind": "piege",
-          "stepTitle": "Les produits scalaires de l’exercice 7",
-          "stepTheme": "Les produits scalaires de l’exercice 7",
-          "stepBadge": "Les produits scalaires de l’exercice 7",
-          "paragraphText": "• Exercice 7 de la leçon : avec trois points de l’espace, on calcule les coordonnées de trois vecteurs puis leurs produits scalaires deux à deux.\nLes résultats de la leçon sont $-9$ pour le premier produit, $36$ pour le deuxième et $-26$ pour le troisième.",
+          "stepTitle": "Calculer un produit scalaire en coordonnées",
+          "stepTheme": "Calculer un produit scalaire en coordonnées",
+          "stepBadge": "Calculer un produit scalaire en coordonnées",
+          "paragraphText": "• Méthode : avec des points de l’espace, on calcule les coordonnées des vecteurs, puis leurs produits scalaires deux à deux, rang par rang.\nPar exemple, pour les vecteurs $(1 ; -2 ; 3)$ et $(-1 ; 1 ; -2)$, on obtient $-1 - 2 - 6 = -9$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p07_q3",
             "type": "mcq",
-            "prompt": "Dans l’exercice 7, le produit scalaire des deux premiers vecteurs calculés vaut :",
+            "prompt": "Dans une base orthonormée, que vaut le produit scalaire des vecteurs de coordonnées $(1 ; -2 ; 3)$ et $(-1 ; 1 ; -2)$ ?",
             "options": [
               "$36$",
               "$-26$",
@@ -1560,7 +1560,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
               "$9$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé de la leçon donne $-9$ pour ce premier produit scalaire."
+            "explanation": "On calcule $1 \\times (-1) + (-2) \\times 1 + 3 \\times (-2) = -1 - 2 - 6 = -9$."
           }
         },
         {
@@ -1569,11 +1569,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "stepTitle": "Tester une orthogonalité par le produit scalaire",
           "stepTheme": "Tester une orthogonalité par le produit scalaire",
           "stepBadge": "Tester une orthogonalité par le produit scalaire",
-          "paragraphText": "• Exercice 8 de la leçon : deux vecteurs de coordonnées $(2 ; 1 ; 0)$ et $(-1 ; 2 ; 4)$ ont des normes respectives la racine carrée de $5$ et la racine carrée de $21$.\nLeur produit scalaire vaut $0$ : c’est le test qui prouve leur orthogonalité.",
+          "paragraphText": "• Exemple : deux vecteurs de coordonnées $(2 ; 1 ; 0)$ et $(-1 ; 2 ; 4)$ ont des normes respectives la racine carrée de $5$ et la racine carrée de $21$.\nLeur produit scalaire vaut $0$ : c’est le test qui prouve leur orthogonalité.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p07_q4",
             "type": "mcq",
-            "prompt": "Le produit scalaire de ces deux vecteurs vaut :",
+            "prompt": "Dans une base orthonormée, le produit scalaire des vecteurs de coordonnées $(2 ; 1 ; 0)$ et $(-1 ; 2 ; 4)$ vaut :",
             "options": [
               "$5$, donc ils sont colinéaires",
               "$-4$, donc ils sont opposés",
@@ -1590,11 +1590,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "stepTitle": "Chercher un vecteur orthogonal à deux vecteurs",
           "stepTheme": "Chercher un vecteur orthogonal à deux vecteurs",
           "stepBadge": "Chercher un vecteur orthogonal à deux vecteurs",
-          "paragraphText": "• Exercice 8 de la leçon : pour trouver un vecteur non nul orthogonal à deux vecteurs donnés, on écrit ses coordonnées inconnues et on impose les deux produits scalaires nuls.\nOn obtient un système de deux équations ; un choix de la première coordonnée donne par exemple le vecteur de coordonnées $(1 ; -2 ; \\frac{5}{4})$.",
+          "paragraphText": "• Méthode : pour trouver un vecteur non nul orthogonal aux vecteurs $(2 ; 1 ; 0)$ et $(-1 ; 2 ; 4)$, on écrit ses coordonnées inconnues et on impose les deux produits scalaires nuls.\nOn obtient un système de deux équations ; le choix $x = 1$ donne par exemple le vecteur de coordonnées $(1 ; -2 ; \\frac{5}{4})$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p07_q5",
             "type": "mcq",
-            "prompt": "Le vecteur de coordonnées $(1 ; -2 ; \\frac{5}{4})$ de l’exercice 8 est :",
+            "prompt": "Le vecteur de coordonnées $(1 ; -2 ; \\frac{5}{4})$, comparé aux vecteurs $(2 ; 1 ; 0)$ et $(-1 ; 2 ; 4)$, est :",
             "options": [
               "Colinéaire aux deux vecteurs donnés",
               "Égal à leur somme",
@@ -1644,7 +1644,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p07_q2",
           "type": "mcq",
-          "prompt": "La distance entre ces deux points vaut :",
+          "prompt": "Dans un repère orthonormé, la distance entre les points $(2 ; 3 ; 1)$ et $(-1 ; 2 ; 1)$ vaut :",
           "options": [
             "$10$",
             "$\\sqrt{10}$",
@@ -1657,7 +1657,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p07_q3",
           "type": "mcq",
-          "prompt": "Dans l’exercice 7, le produit scalaire des deux premiers vecteurs calculés vaut :",
+          "prompt": "Dans une base orthonormée, que vaut le produit scalaire des vecteurs de coordonnées $(1 ; -2 ; 3)$ et $(-1 ; 1 ; -2)$ ?",
           "options": [
             "$36$",
             "$-26$",
@@ -1665,12 +1665,12 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
             "$9$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé de la leçon donne $-9$ pour ce premier produit scalaire."
+          "explanation": "On calcule $1 \\times (-1) + (-2) \\times 1 + 3 \\times (-2) = -1 - 2 - 6 = -9$."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p07_q4",
           "type": "mcq",
-          "prompt": "Le produit scalaire de ces deux vecteurs vaut :",
+          "prompt": "Dans une base orthonormée, le produit scalaire des vecteurs de coordonnées $(2 ; 1 ; 0)$ et $(-1 ; 2 ; 4)$ vaut :",
           "options": [
             "$5$, donc ils sont colinéaires",
             "$-4$, donc ils sont opposés",
@@ -1683,7 +1683,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p07_q5",
           "type": "mcq",
-          "prompt": "Le vecteur de coordonnées $(1 ; -2 ; \\frac{5}{4})$ de l’exercice 8 est :",
+          "prompt": "Le vecteur de coordonnées $(1 ; -2 ; \\frac{5}{4})$, comparé aux vecteurs $(2 ; 1 ; 0)$ et $(-1 ; 2 ; 4)$, est :",
           "options": [
             "Colinéaire aux deux vecteurs donnés",
             "Égal à leur somme",

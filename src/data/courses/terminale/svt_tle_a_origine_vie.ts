@@ -24,7 +24,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
       "keyRule": "Pechblende abondante et fers rubanés prouvent une atmosphère primitive réductrice, très pauvre en dioxygène.",
       "formulas": [],
       "workedExample": {
-        "title": "Ce que racontent les sables de 2,3 milliards d'années (texte 1)",
+        "title": "Ce que racontent les sables de 2,3 milliards d'années",
         "statement": "Des sables fluviatiles de 2,3 milliards d'années contiennent beaucoup de pechblende. Qu'en déduit-on pour l'atmosphère de l'époque ?",
         "methodSteps": [
           "La pechblende est un minerai d'uranium hautement oxydable : elle ne peut s'accumuler que si l'oxygène est rare.",
@@ -73,7 +73,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
               "Des fossiles en forme de ruban"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'explication donnée dans le texte 1 de la leçon."
+            "explanation": "Le fer rubané est formé d'une alternance de strates blanches et de strates rouges, d'où son nom."
           }
         },
         {
@@ -103,7 +103,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "stepTitle": "Des formations de plus de 2 milliards d'années",
           "stepTheme": "Des formations de plus de 2 milliards d'années",
           "stepBadge": "Des formations de plus de 2 milliards d'années",
-          "paragraphText": "Les fers rubanés ne se trouvent que dans les formations datant de plus de 2 milliards d'années.\nLa leçon en déduit que ces conditions atmosphériques alternées ont duré jusqu'à cette période.",
+          "paragraphText": "Les fers rubanés ne se trouvent que dans les formations datant de plus de 2 milliards d'années.\nOn en déduit que ces conditions atmosphériques alternées ont duré jusqu'à cette période.",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p01_q4",
             "type": "mcq",
@@ -115,7 +115,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
               "Uniquement l'ère actuelle"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la datation donnée dans le texte 1."
+            "explanation": "On ne trouve les fers rubanés que dans les formations de plus de 2 milliards d'années."
           }
         },
         {
@@ -136,7 +136,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
               "Composée uniquement d'ozone"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la première conclusion de l'analyse des résultats du texte 1."
+            "explanation": "Les sables anciens riches en pechblende montrent qu'au début de la vie l'atmosphère était très pauvre en dioxygène."
           }
         },
         {
@@ -186,7 +186,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
             "Des fossiles en forme de ruban"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'explication donnée dans le texte 1 de la leçon."
+          "explanation": "Le fer rubané est formé d'une alternance de strates blanches et de strates rouges, d'où son nom."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p01_q3",
@@ -212,7 +212,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
             "Uniquement l'ère actuelle"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la datation donnée dans le texte 1."
+          "explanation": "On ne trouve les fers rubanés que dans les formations de plus de 2 milliards d'années."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p01_q5",
@@ -225,7 +225,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
             "Composée uniquement d'ozone"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la première conclusion de l'analyse des résultats du texte 1."
+          "explanation": "Les sables anciens riches en pechblende montrent qu'au début de la vie l'atmosphère était très pauvre en dioxygène."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p01_q6",
@@ -251,7 +251,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
       "keyRule": "Couches rouges, ozone protecteur et diversification vont ensemble : l'oxygène devenu constant permet le passage des procaryotes aux eucaryotes puis aux pluricellulaires.",
       "formulas": [],
       "workedExample": {
-        "title": "Dater le changement avec les couches rouges (texte 1)",
+        "title": "Dater le changement avec les couches rouges",
         "statement": "Que remplacent les couches rouges et que prouve leur abondance ?",
         "methodSteps": [
           "Au-delà de 2 milliards d'années, les couches rouges remplacent les fers rubanés.",
@@ -279,7 +279,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
               "De l'apparition des vertébrés"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'interprétation donnée dans le texte 1."
+            "explanation": "Les couches rouges, riches en oxyde de fer, témoignent de la présence constante d'oxygène dans l'atmosphère."
           }
         },
         {
@@ -321,7 +321,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
               "De la déshydratation uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le rôle indiqué dans le texte 1."
+            "explanation": "L'ozone formé à partir du dioxygène filtre les radiations solaires ultraviolettes."
           }
         },
         {
@@ -330,11 +330,11 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "stepTitle": "De procaryotes à pluricellulaires",
           "stepTheme": "De procaryotes à pluricellulaires",
           "stepBadge": "De procaryotes à pluricellulaires",
-          "paragraphText": "La leçon résume la diversification en trois passages successifs.\nDes procaryotes aux eucaryotes puis aux êtres pluricellulaires ; de la reproduction asexuée à la reproduction sexuée ; des invertébrés aquatiques aux vertébrés terrestres.",
+          "paragraphText": "On résume la diversification en trois passages successifs.\nDes procaryotes aux eucaryotes puis aux êtres pluricellulaires ; de la reproduction asexuée à la reproduction sexuée ; des invertébrés aquatiques aux vertébrés terrestres.",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p02_q4",
             "type": "mcq",
-            "prompt": "Selon l'interprétation de la leçon, on passe successivement :",
+            "prompt": "Au cours de la diversification du vivant, on passe successivement :",
             "options": [
               "Des vertébrés aux invertébrés",
               "Des eucaryotes aux procaryotes",
@@ -342,7 +342,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
               "Des pluricellulaires aux unicellulaires"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est l'ordre donné dans le document d'interprétation de la leçon."
+            "explanation": "La vie s'est complexifiée progressivement : les premières cellules sans noyau (procaryotes) ont précédé les cellules à noyau (eucaryotes), qui se sont ensuite associées pour former des êtres pluricellulaires."
           }
         },
         {
@@ -363,7 +363,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
               "Des eucaryotes à noyau bien formé"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Conclusion générale de la leçon : l'apparition de la vie est l'apparition des premières cellules, les procaryotes."
+            "explanation": "Conclusion générale : l'apparition de la vie est l'apparition des premières cellules, les procaryotes."
           }
         },
         {
@@ -384,7 +384,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
               "Des vertébrés aux invertébrés"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la formulation même de la conclusion de la leçon."
+            "explanation": "L'enrichissement en dioxygène accompagne le passage des unicellulaires aux pluricellulaires."
           }
         }
       ],
@@ -400,7 +400,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
             "De l'apparition des vertébrés"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'interprétation donnée dans le texte 1."
+          "explanation": "Les couches rouges, riches en oxyde de fer, témoignent de la présence constante d'oxygène dans l'atmosphère."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p02_q2",
@@ -426,12 +426,12 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
             "De la déshydratation uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le rôle indiqué dans le texte 1."
+          "explanation": "L'ozone formé à partir du dioxygène filtre les radiations solaires ultraviolettes."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p02_q4",
           "type": "mcq",
-          "prompt": "Selon l'interprétation de la leçon, on passe successivement :",
+          "prompt": "Au cours de la diversification du vivant, on passe successivement :",
           "options": [
             "Des vertébrés aux invertébrés",
             "Des eucaryotes aux procaryotes",
@@ -439,7 +439,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
             "Des pluricellulaires aux unicellulaires"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est l'ordre donné dans le document d'interprétation de la leçon."
+          "explanation": "La vie s'est complexifiée progressivement : les premières cellules sans noyau (procaryotes) ont précédé les cellules à noyau (eucaryotes), qui se sont ensuite associées pour former des êtres pluricellulaires."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p02_q5",
@@ -452,7 +452,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
             "Des eucaryotes à noyau bien formé"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Conclusion générale de la leçon : l'apparition de la vie est l'apparition des premières cellules, les procaryotes."
+          "explanation": "Conclusion générale : l'apparition de la vie est l'apparition des premières cellules, les procaryotes."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p02_q6",
@@ -465,7 +465,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
             "Des vertébrés aux invertébrés"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la formulation même de la conclusion de la leçon."
+          "explanation": "L'enrichissement en dioxygène accompagne le passage des unicellulaires aux pluricellulaires."
         }
       ]
     },
@@ -474,12 +474,12 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
       "order": 3,
       "title": "Une vie née dans des conditions hostiles, dans l'océan primitif",
       "summary": "Montrer, avec les bactéries des geysers et des dorsales, que la vie a pu apparaître dans l'océan primitif hostile.",
-      "conceptExplanation": "Dans les eaux chaudes et acides (90 degrés, pH égal à 1) des geysers du parc de Yellowstone (Wyoming), on trouve des bactéries du genre Sulfolobus, dont le diamètre varie de 1 à 2 micromètres (le texte écrit Sulfoborus puis Sulforobus pour le même genre).\nLes fumeurs des dorsales océaniques rejettent des eaux à 350 degrés, riches en sulfures. On y a trouvé des organismes très proches des premières bactéries.\nSi des bactéries peuvent vivre dans cet environnement hostile, il est logique de penser que la vie a pu apparaître dans l'océan primitif, où les conditions étaient comparables.\nLa leçon conclut que les premiers êtres vivants sont apparus dans des conditions hostiles, dans l'océan primitif à température élevée, acide ou riche en sulfures.",
+      "conceptExplanation": "Dans les eaux chaudes et acides (90 degrés, pH égal à 1) des geysers du parc de Yellowstone (Wyoming), on trouve des bactéries du genre Sulfolobus, dont le diamètre varie de 1 à 2 micromètres.\nLes fumeurs des dorsales océaniques rejettent des eaux à 350 degrés, riches en sulfures. On y a trouvé des organismes très proches des premières bactéries.\nSi des bactéries peuvent vivre dans cet environnement hostile, il est logique de penser que la vie a pu apparaître dans l'océan primitif, où les conditions étaient comparables.\nOn en conclut que les premiers êtres vivants sont apparus dans des conditions hostiles, dans l'océan primitif à température élevée, acide ou riche en sulfures.",
       "keyRule": "Des bactéries vivent aujourd'hui dans des eaux à 90 degrés et pH 1 ou des fumeurs à 350 degrés riches en sulfures : la vie a donc pu naître en milieu hostile, dans l'océan primitif.",
       "formulas": [],
       "workedExample": {
-        "title": "Des geysers de Yellowstone à l'océan primitif (texte 2)",
-        "statement": "Quel raisonnement la leçon tire-t-elle des bactéries de Yellowstone et des dorsales océaniques ?",
+        "title": "Des geysers de Yellowstone à l'océan primitif",
+        "statement": "Des bactéries vivent dans les eaux chaudes et acides des geysers de Yellowstone (90 degrés, pH 1) et près des fumeurs des dorsales océaniques (eaux à 350 degrés riches en sulfures). Quel raisonnement en tire-t-on sur l'origine de la vie ?",
         "methodSteps": [
           "À Yellowstone, des bactéries vivent dans des eaux chaudes et acides à 90 degrés et pH 1.",
           "Près des fumeurs des dorsales, des organismes proches des premières bactéries vivent dans des eaux à 350 degrés riches en sulfures.",
@@ -494,7 +494,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "stepTitle": "Les bactéries de Yellowstone",
           "stepTheme": "Les bactéries de Yellowstone",
           "stepBadge": "Les bactéries de Yellowstone",
-          "paragraphText": "• Bactéries des geysers de Yellowstone : bactéries du genre appelé Sulfoborus dans le texte, vivant dans des eaux chaudes et acides des geysers du Wyoming.\nLeur diamètre varie de 1 à 2 micromètres.",
+          "paragraphText": "• Bactéries des geysers de Yellowstone : bactéries du genre Sulfolobus, vivant dans les eaux chaudes (90 degrés) et acides (pH 1) des geysers du Wyoming.\nLeur diamètre varie de 1 à 2 micromètres.",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p03_q1",
             "type": "mcq",
@@ -506,7 +506,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
               "Sans aucun sulfure, à 20 degrés"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les conditions chiffrées données dans le texte 2."
+            "explanation": "Ces bactéries vivent dans des eaux à 90 degrés et de pH 1, donc chaudes et très acides."
           }
         },
         {
@@ -527,7 +527,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
               "Sans organismes vivants"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Ce sont les valeurs et la composition données dans le texte 2."
+            "explanation": "Les fumeurs rejettent des eaux à 350 degrés, riches en sulfures, où vivent des organismes proches des premières bactéries."
           }
         },
         {
@@ -536,11 +536,11 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "stepTitle": "Raisonner par comparaison des conditions",
           "stepTheme": "Raisonner par comparaison des conditions",
           "stepBadge": "Raisonner par comparaison des conditions",
-          "paragraphText": "Méthode de la leçon : comparer les milieux extrêmes actuels à l'océan primitif.\nSi des bactéries vivent dans cet environnement hostile, la vie a pu apparaître dans l'océan primitif où les conditions étaient comparables.",
+          "paragraphText": "Méthode : comparer les milieux extrêmes actuels à l'océan primitif.\nSi des bactéries vivent dans cet environnement hostile, la vie a pu apparaître dans l'océan primitif où les conditions étaient comparables.",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p03_q3",
             "type": "mcq",
-            "prompt": "Le raisonnement du texte 2 conclut que la vie a pu apparaître :",
+            "prompt": "Des bactéries vivent aujourd'hui dans des milieux hostiles (geysers à 90 degrés et pH 1, fumeurs à 350 degrés). Le raisonnement par comparaison conclut que la vie a pu apparaître :",
             "options": [
               "Uniquement dans les lacs d'eau douce",
               "Dans l'océan primitif, aux conditions comparables aux milieux hostiles actuels",
@@ -548,7 +548,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
               "Dans l'atmosphère actuelle"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la conclusion logique tirée dans le texte 2."
+            "explanation": "Si la vie existe dans ces milieux hostiles, elle a pu apparaître dans l'océan primitif aux conditions comparables."
           }
         },
         {
@@ -590,7 +590,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
               "1 à 2 millimètres"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la fourchette donnée dans le texte 2."
+            "explanation": "Les bactéries de Yellowstone mesurent de 1 à 2 micromètres de diamètre."
           }
         },
         {
@@ -627,7 +627,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
             "Sans aucun sulfure, à 20 degrés"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les conditions chiffrées données dans le texte 2."
+          "explanation": "Ces bactéries vivent dans des eaux à 90 degrés et de pH 1, donc chaudes et très acides."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p03_q2",
@@ -640,12 +640,12 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
             "Sans organismes vivants"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Ce sont les valeurs et la composition données dans le texte 2."
+          "explanation": "Les fumeurs rejettent des eaux à 350 degrés, riches en sulfures, où vivent des organismes proches des premières bactéries."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p03_q3",
           "type": "mcq",
-          "prompt": "Le raisonnement du texte 2 conclut que la vie a pu apparaître :",
+          "prompt": "Des bactéries vivent aujourd'hui dans des milieux hostiles (geysers à 90 degrés et pH 1, fumeurs à 350 degrés). Le raisonnement par comparaison conclut que la vie a pu apparaître :",
           "options": [
             "Uniquement dans les lacs d'eau douce",
             "Dans l'océan primitif, aux conditions comparables aux milieux hostiles actuels",
@@ -653,7 +653,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
             "Dans l'atmosphère actuelle"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la conclusion logique tirée dans le texte 2."
+          "explanation": "Si la vie existe dans ces milieux hostiles, elle a pu apparaître dans l'océan primitif aux conditions comparables."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p03_q4",
@@ -679,7 +679,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
             "1 à 2 millimètres"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la fourchette donnée dans le texte 2."
+          "explanation": "Les bactéries de Yellowstone mesurent de 1 à 2 micromètres de diamètre."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p03_q6",
@@ -743,7 +743,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "stepTitle": "Les auteurs et la date de l'hypothèse",
           "stepTheme": "Les auteurs et la date de l'hypothèse",
           "stepBadge": "Les auteurs et la date de l'hypothèse",
-          "paragraphText": "L'hypothèse de la soupe primitive est émise en 1920.\nLe texte l'attribue à Oparin et à Haldane, orthographié Aldane dans la suite du document.",
+          "paragraphText": "L'hypothèse de la soupe primitive est émise en 1920.\nElle est attribuée à Oparin et à Haldane (parfois orthographié Aldane).",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p04_q2",
             "type": "mcq",
@@ -933,7 +933,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
       "keyRule": "Les expériences produisent molécules et coacervats, mais jamais un être vivant : le passage de l'inanimé au vivant reste inconnu, et c'est la limite à retenir.",
       "formulas": [],
       "workedExample": {
-        "title": "L'expérience du laboratoire de la vie, à Tokyo (texte expérimental)",
+        "title": "L'expérience du laboratoire de la vie, à Tokyo",
         "statement": "Quelles conditions l'expérience de Tokyo réunit-elle et que montre-t-elle ?",
         "methodSteps": [
           "On mélange d'énormes quantités d'acides aminés dans de l'eau et de l'azote, sans dioxygène.",
@@ -1034,7 +1034,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "stepTitle": "Jamais une propriété du vivant",
           "stepTheme": "Jamais une propriété du vivant",
           "stepBadge": "Jamais une propriété du vivant",
-          "paragraphText": "Piège majeur de la leçon : aucun produit expérimental n'a manifesté une propriété fondamentale des êtres vivants.\nNi autorégulation ni reproduction n'ont été obtenues, et le passage de la molécule inerte à la cellule vivante reste totalement inconnu.",
+          "paragraphText": "Piège majeur : aucun produit expérimental n'a manifesté une propriété fondamentale des êtres vivants.\nNi autorégulation ni reproduction n'ont été obtenues, et le passage de la molécule inerte à la cellule vivante reste totalement inconnu.",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p05_q5",
             "type": "mcq",
@@ -1046,7 +1046,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
               "Aucun acide aminé"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la limite formulée dans l'interprétation de la leçon."
+            "explanation": "Ni autorégulation ni reproduction n'ont été obtenues : le passage de la matière inerte au vivant reste inexpliqué."
           }
         },
         {
@@ -1055,7 +1055,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "stepTitle": "Il y a trois ou quatre milliards d'années",
           "stepTheme": "Il y a trois ou quatre milliards d'années",
           "stepBadge": "Il y a trois ou quatre milliards d'années",
-          "paragraphText": "L'expérience de Tokyo conduit la leçon à dater l'apparition possible de la vie dans les profondeurs de la mer primitive.\nCette apparition remonterait à trois ou quatre milliards d'années.",
+          "paragraphText": "L'expérience de Tokyo conduit à dater l'apparition possible de la vie dans les profondeurs de la mer primitive.\nCette apparition remonterait à trois ou quatre milliards d'années.",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p05_q6",
             "type": "mcq",
@@ -1067,7 +1067,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
               "1953 ans"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la datation donnée à la fin du récit de l'expérience de Tokyo."
+            "explanation": "La vie serait apparue dans les profondeurs de la mer primitive il y a trois ou quatre milliards d'années."
           }
         }
       ],
@@ -1135,7 +1135,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
             "Aucun acide aminé"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la limite formulée dans l'interprétation de la leçon."
+          "explanation": "Ni autorégulation ni reproduction n'ont été obtenues : le passage de la matière inerte au vivant reste inexpliqué."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p05_q6",
@@ -1148,7 +1148,7 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
             "1953 ans"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la datation donnée à la fin du récit de l'expérience de Tokyo."
+          "explanation": "La vie serait apparue dans les profondeurs de la mer primitive il y a trois ou quatre milliards d'années."
         }
       ]
     }

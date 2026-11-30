@@ -538,7 +538,7 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           "stepTitle": "Kant : une belle représentation",
           "stepTheme": "Kant : une belle représentation",
           "stepBadge": "Kant : une belle représentation",
-          "paragraphText": "Kant (Critique de la faculté de juger, § 48) : la beauté artistique est « une belle représentation d'une chose », et non la représentation d'une belle chose.\nL'artiste peut rendre beau même un sujet laid.",
+          "paragraphText": "Kant (Critique de la faculté de juger, paragraphe 48) : la beauté artistique est « une belle représentation d'une chose », et non la représentation d'une belle chose.\nL'artiste peut rendre beau même un sujet laid.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p03_q3",
             "type": "mcq",
@@ -969,7 +969,7 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           "stepTitle": "La vraie thèse de Freud est nuancée",
           "stepTheme": "La vraie thèse de Freud est nuancée",
           "stepBadge": "La vraie thèse de Freud est nuancée",
-          "paragraphText": "Le corrigé du PDF résume la thèse : les hommes ne sont pas plus heureux. C'est incomplet.\nFreud conclut que la domination de la nature n'est pas la seule condition du bonheur, mais il refuse de dire que la technique est sans valeur pour notre bonheur.",
+          "paragraphText": "On résume souvent la thèse de ce texte de Freud (Malaise dans la civilisation) ainsi : les hommes ne sont pas plus heureux. C'est incomplet.\nFreud conclut que la domination de la nature n'est pas la seule condition du bonheur, mais il refuse de dire que la technique est sans valeur pour notre bonheur.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p05_q2",
             "type": "mcq",
@@ -1279,7 +1279,7 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           "stepTitle": "Ellul, critique de la technique",
           "stepTheme": "Ellul, critique de la technique",
           "stepBadge": "Ellul, critique de la technique",
-          "paragraphText": "Le corrigé du PDF cite Jacques Ellul comme s'il célébrait la technique (« le nouveau Dieu qui sauve »).\nAttention : Ellul (La Technique ou l'enjeu du siècle) est un grand critique de la technique. Il décrit la technique devenue sacrée pour l'homme moderne afin de le dénoncer, pas pour l'approuver.",
+          "paragraphText": "On cite parfois Jacques Ellul comme s'il célébrait la technique (« le nouveau Dieu qui sauve »).\nAttention : Ellul (La Technique ou l'enjeu du siècle) est un grand critique de la technique. Il décrit la technique devenue sacrée pour l'homme moderne afin de le dénoncer, pas pour l'approuver.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p06_q6",
             "type": "mcq",

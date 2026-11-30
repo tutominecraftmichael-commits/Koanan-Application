@@ -119,7 +119,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
               "La présence de camps d’extermination"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les trois caractéristiques énumérées dans le résumé."
+            "explanation": "Ce sont les trois caractéristiques d'une violence de masse."
           }
         },
         {
@@ -140,7 +140,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
               "Elle est jugée uniquement par la Cour pénale internationale"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Non-préméditation générale et absence de groupe visé : c’est la distinction du résumé."
+            "explanation": "Non-préméditation générale et absence de groupe visé au préalable : c'est ce qui distingue la violence de masse du génocide."
           }
         },
         {
@@ -161,7 +161,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
               "La condamnation de Ratko Mladic"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La répression coloniale en Côte d’Ivoire est un des deux exemples du résumé."
+            "explanation": "La répression coloniale en Côte d'Ivoire est un exemple de violence de masse, comme le massacre des civils pendant la Deuxième Guerre mondiale."
           }
         }
       ],
@@ -216,7 +216,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
             "La présence de camps d’extermination"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les trois caractéristiques énumérées dans le résumé."
+          "explanation": "Ce sont les trois caractéristiques d'une violence de masse."
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p01_q5",
@@ -229,7 +229,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
             "Elle est jugée uniquement par la Cour pénale internationale"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Non-préméditation générale et absence de groupe visé : c’est la distinction du résumé."
+          "explanation": "Non-préméditation générale et absence de groupe visé au préalable : c'est ce qui distingue la violence de masse du génocide."
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p01_q6",
@@ -242,7 +242,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
             "La condamnation de Ratko Mladic"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La répression coloniale en Côte d’Ivoire est un des deux exemples du résumé."
+          "explanation": "La répression coloniale en Côte d'Ivoire est un exemple de violence de masse, comme le massacre des civils pendant la Deuxième Guerre mondiale."
         }
       ]
     },
@@ -368,7 +368,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
               "Que les victimes soient uniquement européennes"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Un seul critère vraiment vérifié suffit, d’après la règle énoncée dans le résumé."
+            "explanation": "Un seul critère distinctif vraiment vérifié suffit pour parler de génocide."
           }
         },
         {
@@ -457,7 +457,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
             "Que les victimes soient uniquement européennes"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Un seul critère vraiment vérifié suffit, d’après la règle énoncée dans le résumé."
+          "explanation": "Un seul critère distinctif vraiment vérifié suffit pour parler de génocide."
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p02_q6",
@@ -484,7 +484,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Expliquer l’origine idéologique de la Shoah",
-        "statement": "À partir du résumé, explique en trois temps comment l’idéologie nazie prépare l’extermination des Juifs d’Europe.",
+        "statement": "Explique en trois temps comment l'idéologie nazie prépare l'extermination des Juifs d'Europe : désignation d'ennemis, classement racial, premières mesures dès 1933.",
         "methodSteps": [
           "Les Juifs sont désignés, avec les Slaves, les Tziganes, les homosexuels et les handicapés physiques et mentaux, comme des ennemis irréductibles.",
           "L’idéologie les assimile à une race inférieure, par opposition aux Aryens, peuple germanique considéré comme supérieur.",
@@ -532,7 +532,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
               "Les juges de Nuremberg"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Slaves et Tziganes, ainsi que homosexuels et handicapés, sont cités dans le résumé."
+            "explanation": "Les Slaves et les Tziganes, ainsi que les homosexuels et les handicapés, sont désignés avec les Juifs."
           }
         },
         {
@@ -645,7 +645,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
             "Les juges de Nuremberg"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Slaves et Tziganes, ainsi que homosexuels et handicapés, sont cités dans le résumé."
+          "explanation": "Les Slaves et les Tziganes, ainsi que les homosexuels et les handicapés, sont désignés avec les Juifs."
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p03_q3",
@@ -706,12 +706,12 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
       "order": 4,
       "title": "La Shoah : un crime organisé et atroce",
       "summary": "Décrire les rafles, les camps de concentration et d’extermination et les traitements infligés aux victimes à partir de 1942.",
-      "conceptExplanation": "Les génocides sont des crimes organisés. En 1942 commence la déportation des Juifs dans les camps de concentration, comme Buchenwald, Flossenbürg et Mauthausen au centre, les camps d’extermination, comme Chelmno, Auschwitz et Majdanek à l’ouest selon la formulation du résumé, et des centres d’euthanasie, comme Branddenbourg, Sonnenstein et Bernbourg au centre. Ils avaient été mis en place pour le massacre organisé des populations jugées indésirables, principalement les Juifs.\nLes populations sont capturées, hommes, femmes et enfants, pendant des rafles avec la participation des autorités. Les autorités réagissaient de connivence avec ceux qui capturaient, et personne n’était épargné pourvu que tu sois Juif. La documentation de la leçon précise que l’extermination des Juifs, appelée pudiquement solution finale, est décidée à la fin de 1941 et prend effet dans les premiers mois de 1942.\nUne fois dans les camps de concentration, les victimes sont battues, mutilées, stérilisées, soumises aux travaux forcés, affamées, entassées, asphyxiées par les gaz d’échappement et tuées par gaz, le cyclone B.",
+      "conceptExplanation": "Les génocides sont des crimes organisés. En 1942 commence la déportation des Juifs dans les camps de concentration, comme Buchenwald, Flossenbürg et Mauthausen, dans les camps d'extermination, comme Chelmno, Auschwitz et Majdanek, situés à l'est, en Pologne occupée, et dans des centres d'euthanasie, comme Brandebourg, Sonnenstein et Bernbourg, en Allemagne. Ils avaient été mis en place pour le massacre organisé des populations jugées indésirables, principalement les Juifs.\nLes populations sont capturées, hommes, femmes et enfants, pendant des rafles avec la participation des autorités. Les autorités réagissaient de connivence avec ceux qui capturaient, et personne n'était épargné pourvu que l'on soit Juif. L'extermination des Juifs, appelée pudiquement solution finale, est décidée à la fin de 1941 et prend effet dans les premiers mois de 1942.\nUne fois dans les camps, les victimes sont battues, mutilées, stérilisées, soumises aux travaux forcés, affamées, entassées, asphyxiées par les gaz d'échappement et tuées par gaz, le Zyklon B.",
       "keyRule": "Rafles avec connivence des autorités, camps différenciés et mise à mort organisée : la Shoah est un crime planifié, pas une violence spontanée.",
       "formulas": [],
       "workedExample": {
         "title": "Décrire l’organisation de la solution finale",
-        "statement": "En utilisant le résumé et le document sur la solution finale, décris l’organisation du crime, de la décision à la déportation.",
+        "statement": "La solution finale est décidée à la fin de 1941 ; dès 1942, rafles et déportations conduisent les Juifs vers des camps de concentration et d'extermination. Décris l'organisation de ce crime, de la décision à la déportation.",
         "methodSteps": [
           "L’extermination des Juifs, appelée solution finale, est décidée à la fin de 1941 et prend effet dans les premiers mois de 1942.",
           "En 1942 commence la déportation des Juifs vers les camps de concentration, les camps d’extermination et les centres d’euthanasie mis en place pour le massacre organisé des populations jugées indésirables.",
@@ -727,7 +727,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "stepTitle": "La solution finale",
           "stepTheme": "La solution finale",
           "stepBadge": "La solution finale",
-          "paragraphText": "• Solution finale : nom donné pudiquement, selon la documentation de la leçon, à l’extermination des Juifs.\nElle est décidée à la fin de 1941 et prend effet dans les premiers mois de 1942.",
+          "paragraphText": "• Solution finale : nom donné pudiquement à l'extermination des Juifs.\nElle est décidée à la fin de 1941 et prend effet dans les premiers mois de 1942.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p04_q1",
             "type": "mcq",
@@ -760,7 +760,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
               "1944"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "1942 est l’année de début de la déportation donnée par le résumé."
+            "explanation": "La déportation des Juifs dans les camps commence en 1942."
           }
         },
         {
@@ -769,7 +769,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "stepTitle": "Trois types de lieux cités",
           "stepTheme": "Trois types de lieux cités",
           "stepBadge": "Trois types de lieux cités",
-          "paragraphText": "La leçon distingue des camps de concentration, comme Buchenwald, Flossenbürg et Mauthausen.\nElle cite aussi des camps d’extermination, comme Chelmno, Auschwitz et Majdanek, et des centres d’euthanasie, comme Branddenbourg, Sonnenstein et Bernbourg.",
+          "paragraphText": "La leçon distingue des camps de concentration, comme Buchenwald, Flossenbürg et Mauthausen.\nElle cite aussi des camps d’extermination, comme Chelmno, Auschwitz et Majdanek, et des centres d’euthanasie, comme Brandebourg, Sonnenstein et Bernbourg.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p04_q3",
             "type": "mcq",
@@ -811,7 +811,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "stepTitle": "Croire les victimes épargnées selon leur âge",
           "stepTheme": "Croire les victimes épargnées selon leur âge",
           "stepBadge": "Croire les victimes épargnées selon leur âge",
-          "paragraphText": "Piège : penser que les enfants ou les femmes étaient épargnés par les rafles.\nLa leçon insiste : les hommes, les femmes et les enfants sont capturés, et personne n’était épargné pourvu que tu sois Juif.",
+          "paragraphText": "Piège : penser que les enfants ou les femmes étaient épargnés par les rafles.\nLa leçon insiste : les hommes, les femmes et les enfants sont capturés, et personne n’était épargné pourvu que l’on soit Juif.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p04_q5",
             "type": "mcq",
@@ -823,7 +823,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
               "Personne, pourvu que la personne soit Juive"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Personne n’était épargné : c’est l’affirmation explicite du résumé."
+            "explanation": "Personne n'était épargné : hommes, femmes et enfants juifs étaient raflés."
           }
         },
         {
@@ -832,7 +832,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "stepTitle": "Les traitements subis dans les camps",
           "stepTheme": "Les traitements subis dans les camps",
           "stepBadge": "Les traitements subis dans les camps",
-          "paragraphText": "Exemple des traitements infligés dans les camps de concentration : les victimes sont battues, mutilées et stérilisées.\nElles sont aussi soumises aux travaux forcés, affamées, entassées, asphyxiées par les gaz d’échappement et tuées par gaz, le cyclone B.",
+          "paragraphText": "Exemple des traitements infligés dans les camps de concentration : les victimes sont battues, mutilées et stérilisées.\nElles sont aussi soumises aux travaux forcés, affamées, entassées, asphyxiées par les gaz d’échappement et tuées par gaz, le Zyklon B.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p04_q6",
             "type": "mcq",
@@ -844,7 +844,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
               "Dédommagées et réparées immédiatement"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Battues, mutilées, stérilisées et soumises aux travaux forcés figurent dans la liste du résumé."
+            "explanation": "Battues, mutilées, stérilisées et soumises aux travaux forcés : ce sont des traitements subis dans les camps."
           }
         }
       ],
@@ -873,7 +873,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
             "1944"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "1942 est l’année de début de la déportation donnée par le résumé."
+          "explanation": "La déportation des Juifs dans les camps commence en 1942."
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p04_q3",
@@ -912,7 +912,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
             "Personne, pourvu que la personne soit Juive"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Personne n’était épargné : c’est l’affirmation explicite du résumé."
+          "explanation": "Personne n'était épargné : hommes, femmes et enfants juifs étaient raflés."
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p04_q6",
@@ -925,7 +925,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
             "Dédommagées et réparées immédiatement"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Battues, mutilées, stérilisées et soumises aux travaux forcés figurent dans la liste du résumé."
+          "explanation": "Battues, mutilées, stérilisées et soumises aux travaux forcés : ce sont des traitements subis dans les camps."
         }
       ]
     },
@@ -939,7 +939,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Lire le bilan chiffré de la Shoah",
-        "statement": "À partir des chiffres du résumé et du document de Bernstein et Milza, présente le bilan de l’extermination des Juifs d’Europe.",
+        "statement": "Environ 72 pour cent des Juifs d'Europe ont été exterminés ; localement, 85 pour cent en Pologne, 82 pour cent en Tchécoslovaquie et près de 90 pour cent dans les pays baltes (d'après les historiens Bernstein et Milza). Présente ce bilan.",
         "methodSteps": [
           "Population de départ : 8 300 000 Juifs vivant en Europe en 1939.",
           "Victimes : 5 978 000 Juifs périssent dans les camps.",
@@ -1009,7 +1009,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
               "85 pour cent"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "85 pour cent en Pologne, selon la liste du résumé."
+            "explanation": "85 pour cent des Juifs de Pologne ont été exterminés."
           }
         },
         {
@@ -1114,7 +1114,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
             "85 pour cent"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "85 pour cent en Pologne, selon la liste du résumé."
+          "explanation": "85 pour cent des Juifs de Pologne ont été exterminés."
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p05_q4",
@@ -1167,7 +1167,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Présenter la lutte juridique contre les génocides",
-        "statement": "En complétant le texte à trous de l’activité d’application, présente les moyens juridiques de lutte contre les génocides et le rôle de la Cour pénale internationale.",
+        "statement": "Présente les moyens juridiques de lutte contre les génocides et le rôle de la Cour pénale internationale.",
         "methodSteps": [
           "Les violences de masse, dont les génocides, sont considérées comme des crimes contre l’humanité.",
           "Pour lutter contre ces crimes, des moyens juridiques sont mis en place : conventions de prévention et de répression, Déclaration universelle des droits de l’homme de 1948 et Droit international humanitaire de 1949.",
@@ -1183,7 +1183,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "stepTitle": "La Déclaration universelle des droits de l’homme",
           "stepTheme": "La Déclaration universelle des droits de l’homme",
           "stepBadge": "La Déclaration universelle des droits de l’homme",
-          "paragraphText": "• Déclaration universelle des droits de l’homme : texte cité par la leçon parmi les moyens juridiques de lutte.\nElle date du 10 décembre 1948 à Paris, par la résolution 217 A.",
+          "paragraphText": "• Déclaration universelle des droits de l'homme : un des moyens juridiques de lutte contre les génocides.\nElle date du 10 décembre 1948 à Paris, par la résolution 217 A.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p06_q1",
             "type": "mcq",
@@ -1216,7 +1216,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
               "2002 à La Haye"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "1949 à Genève : lieu et date associés au Droit international humanitaire dans le résumé."
+            "explanation": "1949 à Genève : lieu et date associés au Droit international humanitaire."
           }
         },
         {
@@ -1329,7 +1329,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
             "2002 à La Haye"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "1949 à Genève : lieu et date associés au Droit international humanitaire dans le résumé."
+          "explanation": "1949 à Genève : lieu et date associés au Droit international humanitaire."
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p06_q3",

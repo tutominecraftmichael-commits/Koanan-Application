@@ -165,11 +165,11 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "stepTitle": "Le point de départ : des lapins aux pois",
           "stepTheme": "Le point de départ : des lapins aux pois",
           "stepBadge": "Le point de départ : des lapins aux pois",
-          "paragraphText": "La situation d’apprentissage part de lapins au pelage noir et aux yeux noirs donnant un lapereau au pelage blanc et aux yeux rouges.\nPour comprendre la transmission de deux caractères à la fois, la leçon réalise ensuite des croisements contrôlés avec des pois.",
+          "paragraphText": "Exemple : des lapins au pelage noir et aux yeux noirs donnant un lapereau au pelage blanc et aux yeux rouges.\nPour comprendre la transmission de deux caractères à la fois, la leçon réalise ensuite des croisements contrôlés avec des pois.",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p01_q7",
             "type": "mcq",
-            "prompt": "Dans la situation d’apprentissage, le lapereau différent de ses parents a :",
+            "prompt": "Deux lapins au pelage noir et aux yeux noirs donnent un lapereau différent d’eux. Ce lapereau a :",
             "options": [
               "Un pelage noir et des yeux noirs",
               "Un pelage noir et des yeux rouges",
@@ -263,7 +263,7 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p01_q7",
           "type": "mcq",
-          "prompt": "Dans la situation d’apprentissage, le lapereau différent de ses parents a :",
+          "prompt": "Deux lapins au pelage noir et aux yeux noirs donnent un lapereau différent d’eux. Ce lapereau a :",
           "options": [
             "Un pelage noir et des yeux noirs",
             "Un pelage noir et des yeux rouges",
@@ -1563,7 +1563,7 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p07_q5",
             "type": "mcq",
-            "prompt": "La valeur de P obtenue par ce calcul est :",
+            "prompt": "Chez la drosophile, le croisement F1 × F1 donne 216 doubles récessifs [n vg] sur 1025 ; leur fréquence théorique vaut (1 − P)/4, car le mâle ne fait pas de crossing-over. La valeur de P est :",
             "options": [
               "0,157",
               "0,5",
@@ -1571,7 +1571,7 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
               "0,843"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La résolution de la leçon donne P égal à 0,157, soit 15,7 pour cent de recombinaison."
+            "explanation": "(1 − P)/4 = 216/1025 donne 1 − P ≈ 0,843, soit P ≈ 0,157 : 15,7 pour cent de recombinaison."
           }
         },
         {
@@ -1673,7 +1673,7 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p07_q5",
           "type": "mcq",
-          "prompt": "La valeur de P obtenue par ce calcul est :",
+          "prompt": "Chez la drosophile, le croisement F1 × F1 donne 216 doubles récessifs [n vg] sur 1025 ; leur fréquence théorique vaut (1 − P)/4, car le mâle ne fait pas de crossing-over. La valeur de P est :",
           "options": [
             "0,157",
             "0,5",
@@ -1681,7 +1681,7 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
             "0,843"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La résolution de la leçon donne P égal à 0,157, soit 15,7 pour cent de recombinaison."
+          "explanation": "(1 − P)/4 = 216/1025 donne 1 − P ≈ 0,843, soit P ≈ 0,157 : 15,7 pour cent de recombinaison."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p07_q6",

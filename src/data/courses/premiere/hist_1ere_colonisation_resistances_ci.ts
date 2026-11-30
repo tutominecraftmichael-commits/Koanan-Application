@@ -22,12 +22,12 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
       "order": 1,
       "title": "Le système d'administration indirecte anglais",
       "summary": "Décrire l'indirect rule anglais : administrer en s'appuyant sur les autorités traditionnelles.",
-      "conceptExplanation": "En Afrique de l'Ouest, les Européens ont adopté deux systèmes d'administration coloniale : le système d'administration directe et le système d'administration indirecte. Les Anglais ont appliqué le mode d'administration indirecte dans leurs colonies. Il est aussi appelé indirect rule ou self-government. C'est un système inventé par Lord Frédéric Lugard, gouverneur de l'Ouganda de 1912 à 1914.\nCe système consistait à gérer la colonie en s'appuyant sur les autorités traditionnelles. Dans ce système, les autorités traditionnelles africaines participent, aux côtés des autorités britanniques, à la gestion des affaires de la colonie. Les Anglais respectaient les institutions déjà existantes et prenaient en compte la collaboration avec les chefs traditionnels dans les prises de décision : c'est la politique d'association. La leçon donne comme exemple de colonie anglaise la Gold Coast. Le document précise qu'au Nigeria du Nord, l'émir rendait la justice et collectait les impôts, assisté par un conseil exécutif, des chefs de district et des chefs de villages.",
+      "conceptExplanation": "En Afrique de l'Ouest, les Européens ont adopté deux systèmes d'administration coloniale : le système d'administration directe et le système d'administration indirecte. Les Anglais ont appliqué le mode d'administration indirecte dans leurs colonies. Il est aussi appelé indirect rule ou self-government. C'est un système mis au point par Lord Frédéric Lugard, haut-commissaire du Nigeria du Nord à partir de 1900 puis gouverneur du Nigeria de 1912 à 1919.\nCe système consistait à gérer la colonie en s'appuyant sur les autorités traditionnelles. Dans ce système, les autorités traditionnelles africaines participent, aux côtés des autorités britanniques, à la gestion des affaires de la colonie. Les Anglais respectaient les institutions déjà existantes et prenaient en compte la collaboration avec les chefs traditionnels dans les prises de décision : c'est la politique d'association. Exemple de colonie anglaise : la Gold Coast. Au Nigeria du Nord, l'émir rendait la justice et collectait les impôts, assisté par un conseil exécutif, des chefs de district et des chefs de villages.",
       "keyRule": "Indirect rule égale gouverner avec les chefs traditionnels et respecter les institutions existantes : c'est le système anglais de Lugard.",
       "formulas": [],
       "workedExample": {
-        "title": "Répondre à l'exercice sur l'indirect rule",
-        "statement": "L'exercice demande : l'indirect rule est le mode d'administration mis en place par les Français, les Portugais ou les Anglais ?",
+        "title": "Attribuer l'indirect rule à la bonne puissance",
+        "statement": "L'indirect rule est-il le mode d'administration mis en place par les Français, les Portugais ou les Anglais ?",
         "methodSteps": [
           "L'indirect rule consiste à s'appuyer sur les autorités traditionnelles.",
           "Ce système est inventé par Lord Frédéric Lugard.",
@@ -63,7 +63,7 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "stepTitle": "Lord Frédéric Lugard, inventeur du système",
           "stepTheme": "Lord Frédéric Lugard, inventeur du système",
           "stepBadge": "Lord Frédéric Lugard, inventeur du système",
-          "paragraphText": "Le système d'administration indirecte est inventé par Lord Frédéric Lugard.\nLa leçon le présente comme gouverneur de l'Ouganda de 1912 à 1914 ; le document ajoute qu'il commandait en 1900 le Nigeria du Nord, où il s'entendit avec les émirs peulhs.",
+          "paragraphText": "Le système d'administration indirecte est mis au point par Lord Frédéric Lugard.\nEn 1900, il commandait le Nigeria du Nord, où il s'entendit avec les émirs peuls ; il fut ensuite gouverneur du Nigeria de 1912 à 1919.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p01_q2",
             "type": "mcq",
@@ -126,11 +126,11 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "stepTitle": "L'émir du Nigeria du Nord",
           "stepTheme": "L'émir du Nigeria du Nord",
           "stepBadge": "L'émir du Nigeria du Nord",
-          "paragraphText": "Exemple du document : au Nigeria du Nord, l'émir rendait la justice et collectait les impôts.\nIl était assisté par un conseil exécutif composé de fonctionnaires ou ministres, et par des chefs de district et des chefs de villages chargés des mêmes tâches à petite échelle.",
+          "paragraphText": "Exemple : au Nigeria du Nord, l'émir rendait la justice et collectait les impôts.\nIl était assisté par un conseil exécutif composé de fonctionnaires ou ministres, et par des chefs de district et des chefs de villages chargés des mêmes tâches à petite échelle.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p01_q5",
             "type": "mcq",
-            "prompt": "Dans le document, l'émir du Nigeria du Nord :",
+            "prompt": "Sous l'indirect rule britannique, au Nigeria du Nord, l'émir :",
             "options": [
               "Est déporté au Gabon",
               "Rend la justice et collecte les impôts",
@@ -138,7 +138,7 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
               "Construit les chemins de fer"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document montre le fonctionnement concret de l'indirect rule : l'émir conserve des attributions réelles de justice et d'impôts."
+            "explanation": "L'émir conserve des attributions réelles de justice et d'impôts : c'est le fonctionnement concret de l'indirect rule."
           }
         },
         {
@@ -159,7 +159,7 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
               "Les Belges"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la bonne réponse de l'exercice de la leçon : l'indirect rule est anglais."
+            "explanation": "L'indirect rule est le système d'administration des Anglais."
           }
         }
       ],
@@ -219,7 +219,7 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p01_q5",
           "type": "mcq",
-          "prompt": "Dans le document, l'émir du Nigeria du Nord :",
+          "prompt": "Sous l'indirect rule britannique, au Nigeria du Nord, l'émir :",
           "options": [
             "Est déporté au Gabon",
             "Rend la justice et collecte les impôts",
@@ -227,7 +227,7 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
             "Construit les chemins de fer"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document montre le fonctionnement concret de l'indirect rule : l'émir conserve des attributions réelles de justice et d'impôts."
+          "explanation": "L'émir conserve des attributions réelles de justice et d'impôts : c'est le fonctionnement concret de l'indirect rule."
         },
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p01_q6",
@@ -240,7 +240,7 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
             "Les Belges"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la bonne réponse de l'exercice de la leçon : l'indirect rule est anglais."
+          "explanation": "L'indirect rule est le système d'administration des Anglais."
         }
       ]
     },
@@ -254,7 +254,7 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Compléter l'organigramme de l'administration française",
-        "statement": "L'activité d'application demande de compléter l'organigramme : Ministère des colonies, Gouverneur Général, Gouverneur de la colonie, Commandant de cercle, Chef de subdivision, Chef de canton et Chef de village.",
+        "statement": "Complète l'organigramme de l'administration française en plaçant du sommet à la base : Ministère des colonies, Gouverneur Général, Gouverneur de la colonie, Commandant de cercle, Chef de subdivision, Chef de canton et Chef de village.",
         "methodSteps": [
           "Au sommet : le Ministère des colonies, qui agit au nom de la République.",
           "Au niveau fédéral : le Gouverneur Général de l'Afrique occidentale française, chef des forces armées et ordonnateur du budget fédéral.",
@@ -332,11 +332,11 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "stepTitle": "Le Commandant de cercle, homme clé",
           "stepTheme": "Le Commandant de cercle, homme clé",
           "stepBadge": "Le Commandant de cercle, homme clé",
-          "paragraphText": "L'organigramme qualifie le Commandant de cercle d'homme clé du système.\nIl dirige toutes les forces militaires ; le document ajoute qu'il est à la fois ingénieur, agent de police, chef militaire et inspecteur, et qu'il commande et décide de tout.",
+          "paragraphText": "Dans l'organigramme français, le Commandant de cercle est l'homme clé du système.\nIl dirige toutes les forces militaires ; il est à la fois ingénieur, agent de police, chef militaire et inspecteur, et il commande et décide de tout.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p02_q4",
             "type": "mcq",
-            "prompt": "Dans l'organigramme, l'homme clé du système est :",
+            "prompt": "Dans l'organigramme de l'administration coloniale française, l'homme clé du système est :",
             "options": [
               "Le Chef de village",
               "Le Chef de canton",
@@ -353,7 +353,7 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "stepTitle": "Croire les chefs associés à la gestion",
           "stepTheme": "Croire les chefs associés à la gestion",
           "stepBadge": "Croire les chefs associés à la gestion",
-          "paragraphText": "Piège tiré des exercices : dans le système français en Côte d'Ivoire, les chefs traditionnels n'étaient pas associés à la gestion des affaires de la colonie.\nLes chefs de village et de canton font uniquement exécuter les ordres des colons ; le document précise que le chef indigène n'a aucun pouvoir propre.",
+          "paragraphText": "Piège : croire que, dans le système français en Côte d'Ivoire, les chefs traditionnels étaient associés à la gestion des affaires de la colonie.\nLes chefs de village et de canton font uniquement exécuter les ordres des colons ; le chef indigène n'a aucun pouvoir propre.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p02_q5",
             "type": "mcq",
@@ -433,7 +433,7 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p02_q4",
           "type": "mcq",
-          "prompt": "Dans l'organigramme, l'homme clé du système est :",
+          "prompt": "Dans l'organigramme de l'administration coloniale française, l'homme clé du système est :",
           "options": [
             "Le Chef de village",
             "Le Chef de canton",
@@ -481,7 +481,7 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Expliquer que la main-d'œuvre est la clé du système",
-        "statement": "Dans la situation d'évaluation, des témoins affirment que le travail de la main-d'œuvre a été la clé de voûte de tout le système colonial. Explique cette affirmation.",
+        "statement": "Des témoins affirment que le travail de la main-d'œuvre a été la clé de voûte de tout le système colonial. Explique cette affirmation.",
         "methodSteps": [
           "La mise en valeur exige la réalisation de grands travaux : routes, chemins de fer et wharfs.",
           "Ces travaux demandent une main-d'œuvre nombreuse, ivoirienne et étrangère africaine.",
@@ -930,11 +930,11 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
       "order": 5,
       "title": "Les résistances à la colonisation et ses conséquences",
       "summary": "Expliquer les abus à l'origine des résistances, leurs formes de désobéissance et les conséquences durables de la colonisation.",
-      "conceptExplanation": "Les résistances à la colonisation s'expliquent par les abus du colon : les travaux forcés, les corvées, les injustices dans le traitement entre populations locales et colons, les différents prix pratiqués pour les mêmes produits agricoles entre colons et populations indigènes et l'exploitation abusive des richesses du pays. Toutes ces pratiques ont conduit à des actions de désobéissance : le boycott des produits européens, le refus de vendre les produits agricoles aux Européens, le refus d'utiliser la monnaie au profit des cauris, les grèves sur les chantiers des grands travaux, les journées de marche contre les pratiques coloniales, la destruction des voies ferroviaires et l'assassinat de certains Européens. L'exercice cite aussi la révolte des Abbey comme forme de résistance à la colonisation.\nLa colonisation a entraîné la perte du pouvoir des chefs traditionnels, la perte de leur indépendance, l'introduction de nouvelles cultures comme le café, le cacao et le coton, l'apparition d'une bourgeoisie agricole, le développement de l'urbanisation, la construction d'infrastructures socioéducatives et de routes, et la naissance de nouvelles classes sociales : blancs, métis, indigènes, intellectuels, leaders politiques, évolués et interprètes. La conclusion rappelle que la Côte d'Ivoire est devenue colonie française le 10 mars 1893 et que les résistances des populations locales ont été étouffées par le colonisateur, qui finit par imposer sa domination.",
+      "conceptExplanation": "Les résistances à la colonisation s'expliquent par les abus du colon : les travaux forcés, les corvées, les injustices dans le traitement entre populations locales et colons, les différents prix pratiqués pour les mêmes produits agricoles entre colons et populations indigènes et l'exploitation abusive des richesses du pays. Toutes ces pratiques ont conduit à des actions de désobéissance : le boycott des produits européens, le refus de vendre les produits agricoles aux Européens, le refus d'utiliser la monnaie au profit des cauris, les grèves sur les chantiers des grands travaux, les journées de marche contre les pratiques coloniales, la destruction des voies ferroviaires et l'assassinat de certains Européens. La révolte des Abbey est aussi une forme de résistance à la colonisation.\nLa colonisation a entraîné la perte du pouvoir des chefs traditionnels, la perte de leur indépendance, l'introduction de nouvelles cultures comme le café, le cacao et le coton, l'apparition d'une bourgeoisie agricole, le développement de l'urbanisation, la construction d'infrastructures socioéducatives et de routes, et la naissance de nouvelles classes sociales : blancs, métis, indigènes, intellectuels, leaders politiques, évolués et interprètes. En conclusion, la Côte d'Ivoire est devenue colonie française le 10 mars 1893 et les résistances des populations locales ont été étouffées par le colonisateur, qui finit par imposer sa domination.",
       "keyRule": "Abus coloniaux, désobéissances multiples, puis des conséquences mêlées : chefs dépossédés, nouvelles cultures, urbanisation et nouvelles classes sociales.",
       "formulas": [],
       "workedExample": {
-        "title": "Montrer une résistance multiforme dans la situation d'évaluation",
+        "title": "Expliquer une résistance multiforme",
         "statement": "Lors de la commémoration de l'indépendance, un élève répond que les populations ivoiriennes ont opposé à la colonisation une résistance multiforme. Explique ce passage avec les formes de la leçon.",
         "methodSteps": [
           "Formes économiques : boycott des produits européens et refus de vendre les produits agricoles aux Européens.",
@@ -1010,10 +1010,10 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "methode",
-          "stepTitle": "Classer causes et conséquences dans l'activité",
-          "stepTheme": "Classer causes et conséquences dans l'activité",
-          "stepBadge": "Classer causes et conséquences dans l'activité",
-          "paragraphText": "L'activité d'application demande de classer : destitution des chefs traditionnels, boycott des produits européens, groupements politiques démantelés, construction d'écoles, privation de liberté et création des villes.\nLe boycott relève des résistances ; la construction d'écoles et la création des villes relèvent des conséquences.",
+          "stepTitle": "Classer causes, résistances et conséquences",
+          "stepTheme": "Classer causes, résistances et conséquences",
+          "stepBadge": "Classer causes, résistances et conséquences",
+          "paragraphText": "Exemple de classement : destitution des chefs traditionnels, boycott des produits européens, groupements politiques démantelés, construction d'écoles, privation de liberté et création des villes.\nLe boycott relève des résistances ; la construction d'écoles et la création des villes relèvent des conséquences.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p05_q4",
             "type": "mcq",
@@ -1067,7 +1067,7 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
               "En 1893"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la bonne réponse de l'exercice : en 1893, date que la conclusion précise au 10 mars 1893."
+            "explanation": "Le territoire ivoirien a été déclaré colonie française en 1893, le 10 mars 1893 précisément."
           }
         }
       ],
@@ -1148,7 +1148,7 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
             "En 1893"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la bonne réponse de l'exercice : en 1893, date que la conclusion précise au 10 mars 1893."
+          "explanation": "Le territoire ivoirien a été déclaré colonie française en 1893, le 10 mars 1893 précisément."
         }
       ]
     }

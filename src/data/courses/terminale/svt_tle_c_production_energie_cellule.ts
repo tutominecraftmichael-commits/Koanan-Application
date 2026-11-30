@@ -18,7 +18,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
       "order": 1,
       "title": "La respiration : produire de l’énergie en présence d’oxygène",
       "summary": "En milieu aérobie, les levures dégradent complètement le glucose et consomment de l’oxygène pour produire de l’ATP.",
-      "conceptExplanation": "L’expérience met en évidence l’action de la levure sur le glucose dans un milieu enrichi en oxygène, suivie par un dispositif EXAO.\nAvant l’ajout de la solution de glucose, la quantité d’oxygène est fixe à 23 pour cent. Après l’ajout, elle baisse rapidement pour s’annuler aux environs de 2,7 minutes.\nLa baisse de la quantité d’oxygène traduit sa réaction avec le glucose. Cette oxydation en milieu oxygéné ou milieu aérobie est appelée respiration ou oxydation respiratoire.\nEn présence d’oxygène, les levures utilisent le glucose et le dégradent complètement pour produire de l’énergie sous forme d’ATP, avec formation de dioxyde de carbone et d’eau selon l’équation donnée dans le résumé.",
+      "conceptExplanation": "On étudie l’action de la levure sur le glucose dans un milieu enrichi en oxygène, suivie par un dispositif EXAO.\nAvant l’ajout de la solution de glucose, la quantité d’oxygène est fixe à 23 pour cent. Après l’ajout, elle baisse rapidement pour s’annuler aux environs de 2,7 minutes.\nLa baisse de la quantité d’oxygène traduit sa réaction avec le glucose. Cette oxydation en milieu oxygéné ou milieu aérobie est appelée respiration ou oxydation respiratoire.\nEn présence d’oxygène, les levures utilisent le glucose et le dégradent complètement pour produire de l’énergie sous forme d’ATP, avec formation de dioxyde de carbone et d’eau : C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + énergie (ATP).",
       "keyRule": "Respiration = dégradation complète du glucose en présence d’oxygène, avec production d’ATP.",
       "formulas": [],
       "workedExample": {
@@ -50,7 +50,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "Un phénomène uniquement musculaire"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé définit la respiration comme l’oxydation en milieu aérobie."
+            "explanation": "La respiration est l’oxydation complète du glucose en milieu aérobie, c’est-à-dire en présence d’oxygène."
           }
         },
         {
@@ -80,7 +80,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
           "stepTitle": "Les produits de la respiration",
           "stepTheme": "Les produits de la respiration",
           "stepBadge": "Les produits de la respiration",
-          "paragraphText": "La respiration du glucose produit du dioxyde de carbone et de l’eau, en plus de l’énergie sous forme d’ATP.\nL’équation du résumé associe le glucose et le dioxygène à ces produits.",
+          "paragraphText": "La respiration du glucose produit du dioxyde de carbone et de l’eau, en plus de l’énergie sous forme d’ATP.\nBilan : C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + énergie (ATP).",
           "exercise": {
             "id": "terminale_c_svt_l03_production_energie_cellule_p01_q3",
             "type": "mcq",
@@ -92,7 +92,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "Uniquement l’acide pyruvique"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est l’équation de la respiration donnée dans le résumé."
+            "explanation": "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + ATP : dioxyde de carbone, eau et énergie."
           }
         },
         {
@@ -113,7 +113,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "Une fermentation sans oxygène"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est l’interprétation de l’expérience du résumé."
+            "explanation": "L’oxygène disparaît parce qu’il réagit avec le glucose : c’est une oxydation respiratoire."
           }
         },
         {
@@ -134,7 +134,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "Absente"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La conclusion du résumé oppose dégradation complète pour la respiration et partielle pour la fermentation."
+            "explanation": "La respiration dégrade complètement le glucose ; la fermentation ne le dégrade que partiellement."
           }
         },
         {
@@ -143,11 +143,11 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
           "stepTitle": "Les modifications pendant le sport",
           "stepTheme": "Les modifications pendant le sport",
           "stepBadge": "Les modifications pendant le sport",
-          "paragraphText": "Exemple de la situation d’apprentissage : pendant le sport, la température corporelle et les rythmes cardiaque et respiratoire augmentent.\nLe professeur d’EPS explique ces modifications par la production d’énergie par les cellules et un besoin accru d’oxygène.",
+          "paragraphText": "Exemple : pendant le sport, la température corporelle et les rythmes cardiaque et respiratoire augmentent.\nCes modifications s’expliquent par la production d’énergie par les cellules et un besoin accru d’oxygène.",
           "exercise": {
             "id": "terminale_c_svt_l03_production_energie_cellule_p01_q6",
             "type": "mcq",
-            "prompt": "Pendant l’exercice physique, le besoin de l’organisme en oxygène est :",
+            "prompt": "Pendant le sport, la température du corps et les rythmes cardiaque et respiratoire augmentent car les cellules produisent plus d’énergie. Le besoin de l’organisme en oxygène est alors :",
             "options": [
               "Diminué",
               "Inchangé",
@@ -155,7 +155,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "Supprimé"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La situation d’apprentissage parle d’un besoin accru d’oxygène."
+            "explanation": "Les cellules produisent plus d’énergie par respiration : elles ont besoin de plus d’oxygène."
           }
         }
       ],
@@ -171,7 +171,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "Un phénomène uniquement musculaire"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé définit la respiration comme l’oxydation en milieu aérobie."
+          "explanation": "La respiration est l’oxydation complète du glucose en milieu aérobie, c’est-à-dire en présence d’oxygène."
         },
         {
           "id": "terminale_c_svt_l03_production_energie_cellule_p01_q2",
@@ -197,7 +197,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "Uniquement l’acide pyruvique"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est l’équation de la respiration donnée dans le résumé."
+          "explanation": "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + ATP : dioxyde de carbone, eau et énergie."
         },
         {
           "id": "terminale_c_svt_l03_production_energie_cellule_p01_q4",
@@ -210,7 +210,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "Une fermentation sans oxygène"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est l’interprétation de l’expérience du résumé."
+          "explanation": "L’oxygène disparaît parce qu’il réagit avec le glucose : c’est une oxydation respiratoire."
         },
         {
           "id": "terminale_c_svt_l03_production_energie_cellule_p01_q5",
@@ -223,12 +223,12 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "Absente"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La conclusion du résumé oppose dégradation complète pour la respiration et partielle pour la fermentation."
+          "explanation": "La respiration dégrade complètement le glucose ; la fermentation ne le dégrade que partiellement."
         },
         {
           "id": "terminale_c_svt_l03_production_energie_cellule_p01_q6",
           "type": "mcq",
-          "prompt": "Pendant l’exercice physique, le besoin de l’organisme en oxygène est :",
+          "prompt": "Pendant le sport, la température du corps et les rythmes cardiaque et respiratoire augmentent car les cellules produisent plus d’énergie. Le besoin de l’organisme en oxygène est alors :",
           "options": [
             "Diminué",
             "Inchangé",
@@ -236,7 +236,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "Supprimé"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La situation d’apprentissage parle d’un besoin accru d’oxygène."
+          "explanation": "Les cellules produisent plus d’énergie par respiration : elles ont besoin de plus d’oxygène."
         }
       ]
     },
@@ -277,7 +277,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "Sans glucose"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé oppose milieu aérobie pour la respiration et anaérobie pour la fermentation."
+            "explanation": "La respiration se fait en milieu aérobie, la fermentation en milieu anaérobie, pauvre en oxygène."
           }
         },
         {
@@ -319,7 +319,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "Uniquement thermique"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est le corrigé de l’activité d’application sur la fermentation."
+            "explanation": "La fermentation ne dégrade le glucose que partiellement : l’alcool formé contient encore de l’énergie."
           }
         },
         {
@@ -340,7 +340,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "Lactique"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la distinction du corrigé de l’activité d’application."
+            "explanation": "L’acide pyruvique donne de l’acide acétique dans la fermentation acétique, de l’éthanol dans la fermentation alcoolique."
           }
         },
         {
@@ -349,7 +349,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
           "stepTitle": "La fermentation libère peu d’énergie",
           "stepTheme": "La fermentation libère peu d’énergie",
           "stepBadge": "La fermentation libère peu d’énergie",
-          "paragraphText": "Piège : croire que la fermentation produit autant d’énergie que la respiration.\nLe résumé insiste : la fermentation est un processus au cours duquel très peu d’énergie est libérée par la cellule.",
+          "paragraphText": "Piège : croire que la fermentation produit autant d’énergie que la respiration.\nLa fermentation est un processus au cours duquel très peu d’énergie est libérée par la cellule.",
           "exercise": {
             "id": "terminale_c_svt_l03_production_energie_cellule_p02_q5",
             "type": "mcq",
@@ -361,7 +361,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "Aucune énergie"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé complète : très peu d’énergie est libérée."
+            "explanation": "La fermentation libère très peu d’énergie : 2 ATP par glucose contre 38 pour la respiration."
           }
         },
         {
@@ -398,7 +398,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "Sans glucose"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé oppose milieu aérobie pour la respiration et anaérobie pour la fermentation."
+          "explanation": "La respiration se fait en milieu aérobie, la fermentation en milieu anaérobie, pauvre en oxygène."
         },
         {
           "id": "terminale_c_svt_l03_production_energie_cellule_p02_q2",
@@ -424,7 +424,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "Uniquement thermique"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est le corrigé de l’activité d’application sur la fermentation."
+          "explanation": "La fermentation ne dégrade le glucose que partiellement : l’alcool formé contient encore de l’énergie."
         },
         {
           "id": "terminale_c_svt_l03_production_energie_cellule_p02_q4",
@@ -437,7 +437,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "Lactique"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la distinction du corrigé de l’activité d’application."
+          "explanation": "L’acide pyruvique donne de l’acide acétique dans la fermentation acétique, de l’éthanol dans la fermentation alcoolique."
         },
         {
           "id": "terminale_c_svt_l03_production_energie_cellule_p02_q5",
@@ -450,7 +450,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "Aucune énergie"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé complète : très peu d’énergie est libérée."
+          "explanation": "La fermentation libère très peu d’énergie : 2 ATP par glucose contre 38 pour la respiration."
         },
         {
           "id": "terminale_c_svt_l03_production_energie_cellule_p02_q6",
@@ -476,11 +476,11 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
       "keyRule": "Mitochondrie = siège de la respiration ; hyaloplasme = siège de la fermentation et de la glycolyse.",
       "formulas": [],
       "workedExample": {
-        "title": "Situation d’évaluation : les éléments isolés des cellules hépatiques",
+        "title": "Les éléments isolés des cellules hépatiques",
         "statement": "On isole par centrifugation des éléments de cellules hépatiques de souris qui consomment l’oxygène d’un bioréacteur. Nomme ces éléments et leur rôle.",
         "methodSteps": [
           "L’observation au microscope du culot montre des mitochondries.",
-          "Placées avec des nutriments carbonés, elles font baisser la teneur en oxygène d’environ 9,5 mg par litre à environ 4 mg par litre en 9 minutes selon le corrigé.",
+          "Placées avec des nutriments carbonés, elles font baisser la teneur en oxygène d’environ 9,5 mg par litre à environ 4 mg par litre en 9 minutes.",
           "Cette consommation d’oxygène sert à produire de l’énergie sous forme d’ATP."
         ],
         "conclusion": "Les éléments isolés sont les mitochondries, organites de la production d’énergie par respiration."
@@ -504,7 +504,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "La membrane plasmique"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la conclusion de la partie II du résumé."
+            "explanation": "La mitochondrie est l’organite où la cellule dégrade complètement le glucose en présence d’oxygène."
           }
         },
         {
@@ -534,7 +534,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
           "stepTitle": "Annoter une mitochondrie",
           "stepTheme": "Annoter une mitochondrie",
           "stepBadge": "Annoter une mitochondrie",
-          "paragraphText": "Méthode d’annotation du corrigé : membrane externe, membrane interne, crête, matrice, ADN mitochondrial et ribosome.\nLa matrice est le lieu de l’étape mitochondriale de la dégradation du glucose.",
+          "paragraphText": "Méthode d’annotation : membrane externe, membrane interne, crête, matrice, ADN mitochondrial et ribosome.\nLa matrice est le lieu de l’étape mitochondriale de la dégradation du glucose.",
           "exercise": {
             "id": "terminale_c_svt_l03_production_energie_cellule_p03_q3",
             "type": "mcq",
@@ -546,7 +546,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "Le hyaloplasme"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé situe l’étape du cycle de Krebs dans la matrice mitochondriale."
+            "explanation": "Le cycle de Krebs se déroule dans la matrice mitochondriale."
           }
         },
         {
@@ -567,7 +567,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "Les crêtes mitochondriales"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé le précise après l’interprétation sur les mitochondries."
+            "explanation": "La fermentation a lieu dans le hyaloplasme, en dehors des mitochondries."
           }
         },
         {
@@ -588,7 +588,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "Multipliées"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est l’interprétation exacte du résumé."
+            "explanation": "Sans oxygène, les mitochondries ne respirent pas, même en présence de glucose."
           }
         },
         {
@@ -597,11 +597,11 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
           "stepTitle": "La baisse d’oxygène dans le bioréacteur",
           "stepTheme": "La baisse d’oxygène dans le bioréacteur",
           "stepBadge": "La baisse d’oxygène dans le bioréacteur",
-          "paragraphText": "Exemple de la situation d’évaluation corrigée : la teneur en oxygène baisse régulièrement d’environ 9,5 mg par litre à environ 4 mg par litre au bout de 9 minutes.\nLe corrigé explique cette baisse par l’utilisation de l’oxygène par les mitochondries pour produire de l’ATP.",
+          "paragraphText": "Exemple : des mitochondries isolées de cellules de foie de souris sont placées dans un bioréacteur ; la teneur en oxygène baisse régulièrement d’environ 9,5 mg par litre à environ 4 mg par litre au bout de 9 minutes.\nCette baisse s’explique par l’utilisation de l’oxygène par les mitochondries pour produire de l’ATP.",
           "exercise": {
             "id": "terminale_c_svt_l03_production_energie_cellule_p03_q6",
             "type": "mcq",
-            "prompt": "La baisse d’oxygène dans le bioréacteur s’explique par :",
+            "prompt": "Des mitochondries isolées de cellules de foie sont placées dans un bioréacteur : la teneur en oxygène passe de 9,5 à 4 mg par litre en 9 minutes. Cette baisse s’explique par :",
             "options": [
               "Sa production par les mitochondries",
               "Son utilisation par les mitochondries pour produire de l’ATP",
@@ -609,7 +609,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "L’arrêt des nutriments"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est l’explication du corrigé de la situation d’évaluation."
+            "explanation": "Les mitochondries consomment l’oxygène pour oxyder les nutriments et produire de l’ATP."
           }
         }
       ],
@@ -625,7 +625,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "La membrane plasmique"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la conclusion de la partie II du résumé."
+          "explanation": "La mitochondrie est l’organite où la cellule dégrade complètement le glucose en présence d’oxygène."
         },
         {
           "id": "terminale_c_svt_l03_production_energie_cellule_p03_q2",
@@ -651,7 +651,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "Le hyaloplasme"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé situe l’étape du cycle de Krebs dans la matrice mitochondriale."
+          "explanation": "Le cycle de Krebs se déroule dans la matrice mitochondriale."
         },
         {
           "id": "terminale_c_svt_l03_production_energie_cellule_p03_q4",
@@ -664,7 +664,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "Les crêtes mitochondriales"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé le précise après l’interprétation sur les mitochondries."
+          "explanation": "La fermentation a lieu dans le hyaloplasme, en dehors des mitochondries."
         },
         {
           "id": "terminale_c_svt_l03_production_energie_cellule_p03_q5",
@@ -677,12 +677,12 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "Multipliées"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est l’interprétation exacte du résumé."
+          "explanation": "Sans oxygène, les mitochondries ne respirent pas, même en présence de glucose."
         },
         {
           "id": "terminale_c_svt_l03_production_energie_cellule_p03_q6",
           "type": "mcq",
-          "prompt": "La baisse d’oxygène dans le bioréacteur s’explique par :",
+          "prompt": "Des mitochondries isolées de cellules de foie sont placées dans un bioréacteur : la teneur en oxygène passe de 9,5 à 4 mg par litre en 9 minutes. Cette baisse s’explique par :",
           "options": [
             "Sa production par les mitochondries",
             "Son utilisation par les mitochondries pour produire de l’ATP",
@@ -690,7 +690,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "L’arrêt des nutriments"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est l’explication du corrigé de la situation d’évaluation."
+          "explanation": "Les mitochondries consomment l’oxygène pour oxyder les nutriments et produire de l’ATP."
         }
       ]
     },
@@ -699,7 +699,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
       "order": 4,
       "title": "La glycolyse, première étape de la dégradation du glucose",
       "summary": "Dans le hyaloplasme, le glucose est divisé en deux molécules d’acide pyruvique avec production d’ATP.",
-      "conceptExplanation": "La dégradation du glucose dans la cellule se fait en deux étapes : l’étape du hyaloplasme ou cytosol et l’étape de la matrice mitochondriale.\nDans le hyaloplasme, une molécule de glucose est divisée en deux molécules d’acide pyruvique : c’est la glycolyse.\nLa glycolyse est la décomposition du glucose suite à une série de réactions catalysées par des enzymes spécifiques pour produire de l’acide pyruvique, de l’ATP, des protons et de l’eau, avec formation de NADH selon l’équation du résumé.\nLe glucose comporte 6 atomes de carbone et chaque acide pyruvique en comporte 3, comme le rappelle l’activité d’application sur la fermentation qui commence aussi par la glycolyse.",
+      "conceptExplanation": "La dégradation du glucose dans la cellule se fait en deux étapes : l’étape du hyaloplasme ou cytosol et l’étape de la matrice mitochondriale.\nDans le hyaloplasme, une molécule de glucose est divisée en deux molécules d’acide pyruvique : c’est la glycolyse.\nLa glycolyse est la décomposition du glucose suite à une série de réactions catalysées par des enzymes spécifiques pour produire de l’acide pyruvique, de l’ATP, des protons et de l’eau, avec formation de NADH : glucose + 2 ADP + 2 Pi + 2 NAD⁺ → 2 pyruvates + 2 ATP + 2 NADH + 2 H⁺ + 2 H₂O.\nLe glucose comporte 6 atomes de carbone et chaque acide pyruvique en comporte 3 ; la fermentation commence elle aussi par la glycolyse.",
       "keyRule": "Glycolyse dans le hyaloplasme : un glucose à 6 carbones donne deux acides pyruviques à 3 carbones.",
       "formulas": [],
       "workedExample": {
@@ -719,7 +719,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
           "stepTitle": "Définition de la glycolyse",
           "stepTheme": "Définition de la glycolyse",
           "stepBadge": "Définition de la glycolyse",
-          "paragraphText": "• Glycolyse : décomposition du glucose, dans le hyaloplasme, en deux molécules d’acide pyruvique par une série de réactions catalysées par des enzymes spécifiques.\nElle produit aussi de l’ATP, des protons, de l’eau et du NADH selon le résumé.",
+          "paragraphText": "• Glycolyse : décomposition du glucose, dans le hyaloplasme, en deux molécules d’acide pyruvique par une série de réactions catalysées par des enzymes spécifiques.\nElle produit aussi de l’ATP, des protons, de l’eau et du NADH.",
           "exercise": {
             "id": "terminale_c_svt_l03_production_energie_cellule_p04_q1",
             "type": "mcq",
@@ -752,7 +752,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "De l’alcool directement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est le corrigé de l’activité d’application."
+            "explanation": "Un glucose à 6 carbones donne deux acides pyruviques à 3 carbones chacun."
           }
         },
         {
@@ -761,11 +761,11 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
           "stepTitle": "Les produits énergétiques de la glycolyse",
           "stepTheme": "Les produits énergétiques de la glycolyse",
           "stepBadge": "Les produits énergétiques de la glycolyse",
-          "paragraphText": "L’équation du résumé associe à la glycolyse la formation de pyruvates, d’ATP, d’eau et de NADH à partir du glucose, d’ADP, de Pi et de NAD+.\nCes produits montrent que même la première étape libère de l’énergie utilisable.",
+          "paragraphText": "La glycolyse transforme le glucose, l’ADP, le Pi et le NAD⁺ en pyruvates, ATP, eau et NADH.\nCes produits montrent que même la première étape libère de l’énergie utilisable.",
           "exercise": {
             "id": "terminale_c_svt_l03_production_energie_cellule_p04_q3",
             "type": "mcq",
-            "prompt": "Selon l’équation du résumé, la glycolyse produit notamment :",
+            "prompt": "La glycolyse produit notamment :",
             "options": [
               "Uniquement de l’alcool",
               "Des pyruvates, de l’ATP et du NADH",
@@ -794,7 +794,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "Le milieu extracellulaire"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé distingue étape du hyaloplasme et étape de la matrice mitochondriale."
+            "explanation": "La glycolyse a lieu dans le hyaloplasme, la seconde étape dans la matrice mitochondriale."
           }
         },
         {
@@ -815,16 +815,16 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "Produire de l’oxygène"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’activité d’application cite l’alcool et l’acide acétique, et la partie III la voie mitochondriale."
+            "explanation": "Le pyruvate est un carrefour : alcool ou acide acétique par fermentation, ou voie mitochondriale par respiration."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Le texte à compléter corrigé",
-          "stepTheme": "Le texte à compléter corrigé",
-          "stepBadge": "Le texte à compléter corrigé",
-          "paragraphText": "Exemple : le corrigé complète que la dégradation en absence de dioxygène est la fermentation et qu’elle commence par la glycolyse.\nIl précise ensuite la dégradation partielle et les résidus encore chargés d’énergie.",
+          "stepTitle": "Fermentation et glycolyse",
+          "stepTheme": "Fermentation et glycolyse",
+          "stepBadge": "Fermentation et glycolyse",
+          "paragraphText": "Exemple : la dégradation du glucose en absence de dioxygène est la fermentation, et elle commence par la glycolyse.\nLa dégradation est partielle et les résidus restent chargés d’énergie.",
           "exercise": {
             "id": "terminale_c_svt_l03_production_energie_cellule_p04_q6",
             "type": "mcq",
@@ -836,7 +836,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "La glycogénolyse musculaire"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est le deuxième mot du corrigé de l’activité d’application."
+            "explanation": "La fermentation, comme la respiration, commence par la glycolyse dans le hyaloplasme."
           }
         }
       ],
@@ -865,12 +865,12 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "De l’alcool directement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est le corrigé de l’activité d’application."
+          "explanation": "Un glucose à 6 carbones donne deux acides pyruviques à 3 carbones chacun."
         },
         {
           "id": "terminale_c_svt_l03_production_energie_cellule_p04_q3",
           "type": "mcq",
-          "prompt": "Selon l’équation du résumé, la glycolyse produit notamment :",
+          "prompt": "La glycolyse produit notamment :",
           "options": [
             "Uniquement de l’alcool",
             "Des pyruvates, de l’ATP et du NADH",
@@ -891,7 +891,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "Le milieu extracellulaire"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé distingue étape du hyaloplasme et étape de la matrice mitochondriale."
+          "explanation": "La glycolyse a lieu dans le hyaloplasme, la seconde étape dans la matrice mitochondriale."
         },
         {
           "id": "terminale_c_svt_l03_production_energie_cellule_p04_q5",
@@ -904,7 +904,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "Produire de l’oxygène"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’activité d’application cite l’alcool et l’acide acétique, et la partie III la voie mitochondriale."
+          "explanation": "Le pyruvate est un carrefour : alcool ou acide acétique par fermentation, ou voie mitochondriale par respiration."
         },
         {
           "id": "terminale_c_svt_l03_production_energie_cellule_p04_q6",
@@ -917,7 +917,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "La glycogénolyse musculaire"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est le deuxième mot du corrigé de l’activité d’application."
+          "explanation": "La fermentation, comme la respiration, commence par la glycolyse dans le hyaloplasme."
         }
       ]
     },
@@ -926,7 +926,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
       "order": 5,
       "title": "Le cycle de Krebs dans la matrice mitochondriale",
       "summary": "Le pyruvate est transformé en acétylcoenzyme A puis engagé dans le cycle de Krebs, producteur de molécules énergétiques.",
-      "conceptExplanation": "Le pyruvate est transporté dans la matrice de la mitochondrie par une protéine membranaire appelée pyruvate translocase.\nDans la matrice, le coenzyme A fixe le pyruvate pour donner l’acétylcoenzyme A. L’acétyl-CoA se fixe à son tour à une molécule à 4 carbones appelée oxaloacétate.\nCe complexe s’engage dans une série de réactions catalysées par des enzymes, déshydrogénases et carboxylases, pour aboutir à la formation d’une autre molécule d’oxaloacétate : cette série de réactions est le cycle de Krebs.\nAu cours du cycle de Krebs, le résumé cite la production d’ATP, de NADH dont chacun contient de l’énergie transformée en ATP, et de FADH2 capable de produire de l’ATP.",
+      "conceptExplanation": "Le pyruvate est transporté dans la matrice de la mitochondrie par une protéine membranaire appelée pyruvate translocase.\nDans la matrice, le coenzyme A fixe le pyruvate pour donner l’acétylcoenzyme A. L’acétyl-CoA se fixe à son tour à une molécule à 4 carbones appelée oxaloacétate.\nCe complexe s’engage dans une série de réactions catalysées par des enzymes, déshydrogénases et carboxylases, pour aboutir à la formation d’une autre molécule d’oxaloacétate : cette série de réactions est le cycle de Krebs.\nAu cours du cycle de Krebs, il y a production d’ATP, de NADH dont chacun contient de l’énergie transformée en ATP, et de FADH₂ capable de produire de l’ATP.",
       "keyRule": "Pyruvate, acétyl-CoA, oxaloacétate : le cycle de Krebs régénère son point de départ dans la matrice.",
       "formulas": [],
       "workedExample": {
@@ -979,7 +979,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "Une déshydrogénase extracellulaire"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé distingue le transport par la translocase et la fixation par le coenzyme A."
+            "explanation": "La translocase transporte le pyruvate ; c’est le coenzyme A, dans la matrice, qui le fixe."
           }
         },
         {
@@ -1000,7 +1000,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "2 atomes de carbone"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé précise une molécule à 4 carbones."
+            "explanation": "L’oxaloacétate est une molécule à 4 carbones."
           }
         },
         {
@@ -1009,11 +1009,11 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
           "stepTitle": "Les molécules énergétiques du cycle",
           "stepTheme": "Les molécules énergétiques du cycle",
           "stepBadge": "Les molécules énergétiques du cycle",
-          "paragraphText": "Au cours du cycle de Krebs, le résumé cite de l’ATP, du NADH et du FADH2.\nIl précise que chaque NADH contient de l’énergie transformée en ATP et que le FADH2 est capable de produire de l’ATP.",
+          "paragraphText": "Au cours du cycle de Krebs, la cellule produit de l’ATP, du NADH et du FADH₂.\nChaque NADH contient de l’énergie transformée en ATP et le FADH₂ est capable de produire de l’ATP.",
           "exercise": {
             "id": "terminale_c_svt_l03_production_energie_cellule_p05_q4",
             "type": "mcq",
-            "prompt": "Parmi les molécules citées pour le cycle de Krebs, on trouve :",
+            "prompt": "Parmi les molécules produites au cours du cycle de Krebs, on trouve :",
             "options": [
               "Le NADH et le FADH2",
               "Uniquement l’alcool",
@@ -1021,7 +1021,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "L’acétylcholine"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Ce sont les molécules énergétiques listées dans le résumé."
+            "explanation": "Le cycle de Krebs produit de l’ATP, du NADH et du FADH₂, molécules riches en énergie."
           }
         },
         {
@@ -1042,7 +1042,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "La pompe à protons seule"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé nomme cette protéine membranaire."
+            "explanation": "La pyruvate translocase est la protéine membranaire qui fait entrer le pyruvate dans la matrice."
           }
         },
         {
@@ -1051,7 +1051,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
           "stepTitle": "Les enzymes du cycle",
           "stepTheme": "Les enzymes du cycle",
           "stepBadge": "Les enzymes du cycle",
-          "paragraphText": "Exemple : le résumé précise que les réactions du cycle sont catalysées par des enzymes, déshydrogénases et carboxylases.\nComme pour la glycolyse, chaque étape dépend donc d’enzymes spécifiques.",
+          "paragraphText": "Exemple : les réactions du cycle sont catalysées par des enzymes, déshydrogénases et carboxylases.\nComme pour la glycolyse, chaque étape dépend donc d’enzymes spécifiques.",
           "exercise": {
             "id": "terminale_c_svt_l03_production_energie_cellule_p05_q6",
             "type": "mcq",
@@ -1092,7 +1092,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "Une déshydrogénase extracellulaire"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé distingue le transport par la translocase et la fixation par le coenzyme A."
+          "explanation": "La translocase transporte le pyruvate ; c’est le coenzyme A, dans la matrice, qui le fixe."
         },
         {
           "id": "terminale_c_svt_l03_production_energie_cellule_p05_q3",
@@ -1105,12 +1105,12 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "2 atomes de carbone"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé précise une molécule à 4 carbones."
+          "explanation": "L’oxaloacétate est une molécule à 4 carbones."
         },
         {
           "id": "terminale_c_svt_l03_production_energie_cellule_p05_q4",
           "type": "mcq",
-          "prompt": "Parmi les molécules citées pour le cycle de Krebs, on trouve :",
+          "prompt": "Parmi les molécules produites au cours du cycle de Krebs, on trouve :",
           "options": [
             "Le NADH et le FADH2",
             "Uniquement l’alcool",
@@ -1118,7 +1118,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "L’acétylcholine"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Ce sont les molécules énergétiques listées dans le résumé."
+          "explanation": "Le cycle de Krebs produit de l’ATP, du NADH et du FADH₂, molécules riches en énergie."
         },
         {
           "id": "terminale_c_svt_l03_production_energie_cellule_p05_q5",
@@ -1131,7 +1131,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "La pompe à protons seule"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé nomme cette protéine membranaire."
+          "explanation": "La pyruvate translocase est la protéine membranaire qui fait entrer le pyruvate dans la matrice."
         },
         {
           "id": "terminale_c_svt_l03_production_energie_cellule_p05_q6",
@@ -1152,12 +1152,12 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
       "id": "terminale_c_svt_l03_production_energie_cellule_p06",
       "order": 6,
       "title": "Bilan comparé : respiration contre fermentation",
-      "summary": "Le tableau du résumé oppose une respiration à haut rendement et une fermentation rapide mais à faible rendement.",
-      "conceptExplanation": "Le résumé compare la respiration et la fermentation dans un tableau. L’état de dégradation du glucose est totale ou complète pour la respiration et partielle ou incomplète pour la fermentation.\nLa localisation est la mitochondrie pour la respiration et le hyaloplasme pour la fermentation ; la voie est aérobie pour l’une et anaérobie pour l’autre.\nLe bilan énergétique est élevé pour la respiration, avec 38 ATP et un rendement élevé de 40 pour cent selon le tableau, et faible pour la fermentation, avec 2 ATP et un rendement faible de 2 pour cent.\nEnfin, la rapidité de production de l’ATP est peu rapide pour la respiration et rapide pour la fermentation. Le bilan global de la dégradation du glucose annoncé dans le texte est de 38 ATP, contre 2 ATP pour la fermentation.",
+      "summary": "La respiration a un haut rendement ; la fermentation est rapide mais à faible rendement.",
+      "conceptExplanation": "On compare la respiration et la fermentation point par point. L’état de dégradation du glucose est totale ou complète pour la respiration et partielle ou incomplète pour la fermentation.\nLa localisation est la mitochondrie pour la respiration et le hyaloplasme pour la fermentation ; la voie est aérobie pour l’une et anaérobie pour l’autre.\nLe bilan énergétique est élevé pour la respiration, avec 38 ATP et un rendement élevé de 40 pour cent, et faible pour la fermentation, avec 2 ATP et un rendement faible de 2 pour cent.\nEnfin, la production de l’ATP est peu rapide pour la respiration et rapide pour la fermentation.",
       "keyRule": "Retiens le tableau : respiration 38 ATP et rendement 40 pour cent ; fermentation 2 ATP et rendement 2 pour cent, mais production rapide.",
       "formulas": [],
       "workedExample": {
-        "title": "Compléter le tableau comparatif (exercice 2)",
+        "title": "Compléter le tableau comparatif",
         "statement": "Complète le tableau respiration contre fermentation pour l’état de dégradation, la localisation, la voie, le bilan et la rapidité.",
         "methodSteps": [
           "État de dégradation : totale pour la respiration, partielle pour la fermentation.",
@@ -1198,7 +1198,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_svt_l03_production_energie_cellule_p06_q2",
             "type": "mcq",
-            "prompt": "Le bilan de la fermentation selon le tableau est de :",
+            "prompt": "Le bilan énergétique de la fermentation est de :",
             "options": [
               "38 ATP",
               "2 ATP",
@@ -1206,7 +1206,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "Aucun ATP"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la valeur du tableau comparatif du résumé."
+            "explanation": "La fermentation ne fournit que 2 ATP par glucose, avec un rendement de 2 pour cent."
           }
         },
         {
@@ -1266,7 +1266,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
               "La fermentation",
               "La respiration",
               "La glycolyse seule",
-              "La situation d’évaluation"
+              "Le cycle de Krebs seul"
             ],
             "correctAnswerIndex": 1,
             "explanation": "Le tableau associe rendement élevé et respiration."
@@ -1311,7 +1311,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l03_production_energie_cellule_p06_q2",
           "type": "mcq",
-          "prompt": "Le bilan de la fermentation selon le tableau est de :",
+          "prompt": "Le bilan énergétique de la fermentation est de :",
           "options": [
             "38 ATP",
             "2 ATP",
@@ -1319,7 +1319,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "Aucun ATP"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la valeur du tableau comparatif du résumé."
+          "explanation": "La fermentation ne fournit que 2 ATP par glucose, avec un rendement de 2 pour cent."
         },
         {
           "id": "terminale_c_svt_l03_production_energie_cellule_p06_q3",
@@ -1355,7 +1355,7 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "La fermentation",
             "La respiration",
             "La glycolyse seule",
-            "La situation d’évaluation"
+            "Le cycle de Krebs seul"
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le tableau associe rendement élevé et respiration."

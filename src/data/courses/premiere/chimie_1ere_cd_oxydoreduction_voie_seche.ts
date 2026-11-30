@@ -53,7 +53,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "stepTitle": "Une oxydoréduction par voie sèche",
           "stepTheme": "Une oxydoréduction par voie sèche",
           "stepBadge": "Une oxydoréduction par voie sèche",
-          "paragraphText": "• Oxydoréduction par voie sèche : réaction d'oxydoréduction qui se déroule en dehors du milieu aqueux.\nLa combustion du magnésium en est l'exemple de la leçon, comme les feux d'artifice de la situation d'apprentissage.",
+          "paragraphText": "• Oxydoréduction par voie sèche : réaction d'oxydoréduction qui se déroule en dehors du milieu aqueux.\nLa combustion du magnésium en est un exemple, comme celle des feux d'artifice.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p01_q1",
             "type": "mcq",
@@ -65,7 +65,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
               "Sans transfert d'électrons"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la conclusion du §1.4 : la réaction a lieu entre un solide et un gaz, hors de toute solution."
+            "explanation": "Dans la combustion du magnésium, la réaction a lieu entre un solide (le magnésium) et un gaz (le dioxygène), hors de toute solution : c'est la voie sèche."
           }
         },
         {
@@ -186,7 +186,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
             "Sans transfert d'électrons"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la conclusion du §1.4 : la réaction a lieu entre un solide et un gaz, hors de toute solution."
+          "explanation": "Dans la combustion du magnésium, la réaction a lieu entre un solide (le magnésium) et un gaz (le dioxygène), hors de toute solution : c'est la voie sèche."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p01_q2",
@@ -401,7 +401,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
               "Elle oppose des solides chauffés, hors milieu aqueux"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la conclusion du §2.3 de la leçon."
+            "explanation": "L'oxyde de cuivre et le carbone sont deux solides chauffés ensemble, sans eau ni solution : la réaction se fait donc par voie sèche."
           }
         }
       ],
@@ -482,7 +482,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
             "Elle oppose des solides chauffés, hors milieu aqueux"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la conclusion du §2.3 de la leçon."
+          "explanation": "L'oxyde de cuivre et le carbone sont deux solides chauffés ensemble, sans eau ni solution : la réaction se fait donc par voie sèche."
         }
       ]
     },
@@ -515,7 +515,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "L'oxyde de chrome est l'oxydant et l'aluminium le réducteur ; l'aluminium présent est en excès par rapport aux $5{,}0$ g d'oxyde.",
           "La quantité de chrome vaut 2 fois celle de l'oxyde, de masse molaire 152 g par mol : on obtient $3{,}42$ g de chrome."
         ],
-        "conclusion": "On obtient $3{,}42$ g de chrome métallique, comme dans le corrigé de la situation d'évaluation."
+        "conclusion": "L'équation est $Cr_2O_3 + 2Al \\rightarrow 2Cr + Al_2O_3$ : $Al$ est le réducteur, $Cr_2O_3$ l'oxydant. Avec $M(Cr_2O_3) = 152$ g par mol, on obtient $3{,}42$ g de chrome métallique."
       },
       "structuredSteps": [
         {
@@ -587,11 +587,11 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "stepTitle": "Une application industrielle",
           "stepTheme": "Une application industrielle",
           "stepBadge": "Une application industrielle",
-          "paragraphText": "La situation d'évaluation indique que le chrome métallique est préparé industriellement par aluminothermie.\nOn part de l'oxyde de chrome III et de l'aluminium, et on obtient le chrome et l'alumine.",
+          "paragraphText": "Le chrome métallique est préparé industriellement par aluminothermie.\nOn part de l'oxyde de chrome III et de l'aluminium, et on obtient le chrome et l'alumine.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p03_q4",
             "type": "mcq",
-            "prompt": "Par aluminothermie, on prépare industriellement, d'après la leçon :",
+            "prompt": "Par aluminothermie, on prépare industriellement :",
             "options": [
               "Le magnésium",
               "Le cuivre",
@@ -599,7 +599,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
               "Le carbone"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est l'exemple traité dans la situation d'évaluation, avec $3{,}42$ g de chrome obtenus pour $5{,}0$ g d'oxyde."
+            "explanation": "L'aluminium réduit l'oxyde de chrome III selon $Cr_2O_3 + 2Al \\rightarrow 2Cr + Al_2O_3$ : on obtient du chrome métallique et de l'alumine."
           }
         },
         {
@@ -629,11 +629,11 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "stepTitle": "La masse de chrome obtenue",
           "stepTheme": "La masse de chrome obtenue",
           "stepBadge": "La masse de chrome obtenue",
-          "paragraphText": "La quantité de chrome formé vaut 2 fois celle de l'oxyde de chrome engagé.\nLe corrigé de la situation d'évaluation donne le résultat pour $5{,}0$ g d'oxyde et un excès d'aluminium.",
+          "paragraphText": "L'équation $Cr_2O_3 + 2Al \\rightarrow 2Cr + Al_2O_3$ montre que la quantité de chrome formé vaut 2 fois celle de l'oxyde de chrome engagé.\nExemple : on part de $5{,}0$ g d'oxyde de chrome III et d'un excès d'aluminium, avec $M(Cr) = 52$ g par mol et $M(O) = 16$ g par mol.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p03_q6",
             "type": "mcq",
-            "prompt": "La masse de chrome obtenue à partir de $5{,}0$ g d'oxyde de chrome III vaut :",
+            "prompt": "Par aluminothermie ($Cr_2O_3 + 2Al \\rightarrow 2Cr + Al_2O_3$), avec un excès d'aluminium, $M(Cr) = 52$ g par mol et $M(O) = 16$ g par mol, la masse de chrome obtenue à partir de $5{,}0$ g d'oxyde de chrome III vaut :",
             "options": [
               "$3{,}42$ g",
               "$5{,}0$ g",
@@ -641,7 +641,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
               "$1{,}71$ g"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le calcul du corrigé donne $3{,}42$ g : deux moles de chrome de 52 g par mole pour une mole d'oxyde de 152 g."
+            "explanation": "$M(Cr_2O_3) = 2 \\times 52 + 3 \\times 16 = 152$ g par mol, donc $n = 5{,}0 / 152 \\approx 0{,}0329$ mol d'oxyde. On forme $2n \\approx 0{,}0658$ mol de chrome, soit $0{,}0658 \\times 52 \\approx 3{,}42$ g."
           }
         }
       ],
@@ -688,7 +688,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p03_q4",
           "type": "mcq",
-          "prompt": "Par aluminothermie, on prépare industriellement, d'après la leçon :",
+          "prompt": "Par aluminothermie, on prépare industriellement :",
           "options": [
             "Le magnésium",
             "Le cuivre",
@@ -696,7 +696,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
             "Le carbone"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est l'exemple traité dans la situation d'évaluation, avec $3{,}42$ g de chrome obtenus pour $5{,}0$ g d'oxyde."
+          "explanation": "L'aluminium réduit l'oxyde de chrome III selon $Cr_2O_3 + 2Al \\rightarrow 2Cr + Al_2O_3$ : on obtient du chrome métallique et de l'alumine."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p03_q5",
@@ -714,7 +714,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p03_q6",
           "type": "mcq",
-          "prompt": "La masse de chrome obtenue à partir de $5{,}0$ g d'oxyde de chrome III vaut :",
+          "prompt": "Par aluminothermie ($Cr_2O_3 + 2Al \\rightarrow 2Cr + Al_2O_3$), avec un excès d'aluminium, $M(Cr) = 52$ g par mol et $M(O) = 16$ g par mol, la masse de chrome obtenue à partir de $5{,}0$ g d'oxyde de chrome III vaut :",
           "options": [
             "$3{,}42$ g",
             "$5{,}0$ g",
@@ -722,7 +722,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
             "$1{,}71$ g"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le calcul du corrigé donne $3{,}42$ g : deux moles de chrome de 52 g par mole pour une mole d'oxyde de 152 g."
+          "explanation": "$M(Cr_2O_3) = 2 \\times 52 + 3 \\times 16 = 152$ g par mol, donc $n = 5{,}0 / 152 \\approx 0{,}0329$ mol d'oxyde. On forme $2n \\approx 0{,}0658$ mol de chrome, soit $0{,}0658 \\times 52 \\approx 3{,}42$ g."
         }
       ]
     },
@@ -748,7 +748,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Calculer des nombres d'oxydation (activité d'application)",
+        "title": "Calculer des nombres d'oxydation",
         "statement": "Calcule le nombre d'oxydation des éléments dans $Cu$, $Al^{3+}$, $CO_2$, $Al_2O_3$ et $H_2SO_4$.",
         "methodSteps": [
           "Corps pur simple : le nombre d'oxydation du cuivre vaut 0 ; ion monoatomique : celui de $Al^{3+}$ vaut +III.",
@@ -756,7 +756,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "Dans $Al_2O_3$ : deux nombres d'oxydation de l'aluminium compensent trois fois -II, donc l'aluminium vaut +III.",
           "Dans $H_2SO_4$ : avec l'hydrogène à +I et l'oxygène à -II, le soufre vaut +VI."
         ],
-        "conclusion": "On obtient 0, +III, +IV, +III et +VI : ce sont les résultats de l'activité d'application de la leçon."
+        "conclusion": "On obtient 0 pour $Cu$, +III pour $Al^{3+}$, +IV pour le carbone de $CO_2$, +III pour l'aluminium de $Al_2O_3$ et +VI pour le soufre de $H_2SO_4$."
       },
       "structuredSteps": [
         {
@@ -798,7 +798,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
               "Nul"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Exemples du document : le sodium et le fer ont un nombre d'oxydation de 0."
+            "explanation": "Un corps pur simple n'a ni gagné ni perdu d'électrons : par exemple le sodium $Na$ et le fer $Fe$ ont un nombre d'oxydation de 0."
           }
         },
         {
@@ -819,7 +819,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
               "Au nombre de ses atomes"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la règle du §4.2.2 : par exemple $Fe^{2+}$ a le nombre d'oxydation +II."
+            "explanation": "Pour un ion monoatomique, le nombre d'oxydation est égal à sa charge : par exemple $Fe^{2+}$ a le nombre d'oxydation +II."
           }
         },
         {
@@ -861,7 +861,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
               "+IV"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Il vaut l'opposé de deux fois -II, soit +IV : c'est le calcul de l'activité d'application."
+            "explanation": "Dans $CO_2$, la somme des nombres d'oxydation est nulle : $x + 2 \\times (-II) = 0$, donc $x = +IV$."
           }
         },
         {
@@ -882,7 +882,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
               "-I et +II"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Ce sont les deux règles du §4.2.4, utilisées dans tous les calculs de la leçon."
+            "explanation": "Sauf dans $O_2$ et $H_2$ (corps purs simples, de nombre d'oxydation 0), l'oxygène vaut -II et l'hydrogène +I dans les composés : ces valeurs servent de référence dans tous les calculs."
           }
         }
       ],
@@ -911,7 +911,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
             "Nul"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Exemples du document : le sodium et le fer ont un nombre d'oxydation de 0."
+          "explanation": "Un corps pur simple n'a ni gagné ni perdu d'électrons : par exemple le sodium $Na$ et le fer $Fe$ ont un nombre d'oxydation de 0."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p04_q3",
@@ -924,7 +924,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
             "Au nombre de ses atomes"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la règle du §4.2.2 : par exemple $Fe^{2+}$ a le nombre d'oxydation +II."
+          "explanation": "Pour un ion monoatomique, le nombre d'oxydation est égal à sa charge : par exemple $Fe^{2+}$ a le nombre d'oxydation +II."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p04_q4",
@@ -950,7 +950,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
             "+IV"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Il vaut l'opposé de deux fois -II, soit +IV : c'est le calcul de l'activité d'application."
+          "explanation": "Dans $CO_2$, la somme des nombres d'oxydation est nulle : $x + 2 \\times (-II) = 0$, donc $x = +IV$."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p04_q6",
@@ -963,7 +963,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
             "-I et +II"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Ce sont les deux règles du §4.2.4, utilisées dans tous les calculs de la leçon."
+          "explanation": "Sauf dans $O_2$ et $H_2$ (corps purs simples, de nombre d'oxydation 0), l'oxygène vaut -II et l'hydrogène +I dans les composés : ces valeurs servent de référence dans tous les calculs."
         }
       ]
     },
@@ -991,7 +991,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "Magnésium : le nombre d'oxydation passe de 0 à +II, il augmente.",
           "Oxygène : le nombre d'oxydation passe de 0 à -II, il diminue."
         ],
-        "conclusion": "Le magnésium est oxydé et l'oxygène est réduit : ce sont les conclusions de l'activité d'application de la leçon."
+        "conclusion": "Pour $Mg \\rightarrow Mg^{2+} + 2e^-$, le nombre d'oxydation passe de 0 à +II : le magnésium est oxydé. Pour $O_2 + 4e^- \\rightarrow 2O^{2-}$, il passe de 0 à -II : l'oxygène est réduit."
       },
       "structuredSteps": [
         {
@@ -1012,7 +1012,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
               "Une simple dilution"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la première règle du §4.3 de la leçon."
+            "explanation": "Un nombre d'oxydation qui augmente traduit une perte d'électrons, c'est-à-dire une oxydation."
           }
         },
         {
@@ -1033,7 +1033,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
               "Le solvant"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la seconde règle du §4.3 : diminution, réduction, oxydant."
+            "explanation": "Un nombre d'oxydation qui diminue traduit un gain d'électrons : l'élément est réduit, donc le corps qui le contient est l'oxydant."
           }
         },
         {
@@ -1054,7 +1054,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
               "0 à +II"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Il augmente de 0 à +II : le magnésium a été oxydé, conformément à l'activité d'application."
+            "explanation": "Il augmente de 0 (corps pur simple $Mg$) à +II (ion $Mg^{2+}$) : le magnésium a perdu deux électrons, il a été oxydé."
           }
         },
         {
@@ -1133,7 +1133,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
             "Une simple dilution"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la première règle du §4.3 de la leçon."
+          "explanation": "Un nombre d'oxydation qui augmente traduit une perte d'électrons, c'est-à-dire une oxydation."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p05_q2",
@@ -1146,7 +1146,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
             "Le solvant"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la seconde règle du §4.3 : diminution, réduction, oxydant."
+          "explanation": "Un nombre d'oxydation qui diminue traduit un gain d'électrons : l'élément est réduit, donc le corps qui le contient est l'oxydant."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p05_q3",
@@ -1159,7 +1159,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
             "0 à +II"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Il augmente de 0 à +II : le magnésium a été oxydé, conformément à l'activité d'application."
+          "explanation": "Il augmente de 0 (corps pur simple $Mg$) à +II (ion $Mg^{2+}$) : le magnésium a perdu deux électrons, il a été oxydé."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p05_q4",
@@ -1220,14 +1220,14 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le volume de dioxyde de carbone (exercice 5 de la leçon)",
+        "title": "Le volume de dioxyde de carbone formé",
         "statement": "On fait réagir de l'acide sulfurique concentré à chaud avec 18 g de carbone. Calcule le volume de dioxyde de carbone formé, avec $M(C) = 12$ g par mol et un volume molaire de 28 L par mol.",
         "methodSteps": [
           "D'après le bilan, la quantité de dioxyde de carbone égale celle du carbone engagé.",
           "La quantité de carbone vaut $1{,}5$ mol pour 18 g.",
           "Le volume vaut donc $1{,}5$ fois 28 L, soit 42 L."
         ],
-        "conclusion": "Le volume de dioxyde de carbone formé est de 42 L, comme dans le corrigé de l'exercice 5."
+        "conclusion": "On a $n(C) = 18 / 12 = 1{,}5$ mol, donc $1{,}5$ mol de dioxyde de carbone, soit $1{,}5 \\times 28 = 42$ L."
       },
       "structuredSteps": [
         {
@@ -1248,7 +1248,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
               "Elle se fait à chaud"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les variations +VI vers +IV et 0 vers +IV qui prouvent le caractère redox, selon le corrigé."
+            "explanation": "Le soufre passe de +VI dans $H_2SO_4$ à +IV dans $SO_2$ (réduction) et le carbone de 0 à +IV dans $CO_2$ (oxydation) : ces variations prouvent le caractère redox."
           }
         },
         {
@@ -1278,11 +1278,11 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "stepTitle": "Le volume de dioxyde de carbone formé",
           "stepTheme": "Le volume de dioxyde de carbone formé",
           "stepBadge": "Le volume de dioxyde de carbone formé",
-          "paragraphText": "Chaque mole de carbone donne une mole de dioxyde de carbone.\nAvec 18 g de carbone et un volume molaire de 28 L par mol, le corrigé obtient un volume précis.",
+          "paragraphText": "Chaque mole de carbone donne une mole de dioxyde de carbone.\nExemple : on fait réagir 18 g de carbone, avec $M(C) = 12$ g par mol et un volume molaire de 28 L par mol.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p06_q3",
             "type": "mcq",
-            "prompt": "Le volume de dioxyde de carbone formé à partir de 18 g de carbone vaut :",
+            "prompt": "On fait réagir 18 g de carbone avec de l'acide sulfurique concentré à chaud ; une mole de carbone donne une mole de dioxyde de carbone. Avec $M(C) = 12$ g par mol et un volume molaire de 28 L par mol, le volume de dioxyde de carbone formé vaut :",
             "options": [
               "28 L",
               "14 L",
@@ -1299,7 +1299,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "stepTitle": "La réaction du haut fourneau",
           "stepTheme": "La réaction du haut fourneau",
           "stepBadge": "La réaction du haut fourneau",
-          "paragraphText": "La documentation explique que le minerai de fer contient de l'oxyde de fer III mélangé à de la gangue.\nLe réducteur utilisé dans le haut fourneau est le monoxyde de carbone, produit par la combustion du coke.",
+          "paragraphText": "Le minerai de fer contient de l'oxyde de fer III mélangé à de la gangue.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p06_q4",
             "type": "mcq",
@@ -1311,7 +1311,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
               "La soude"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le bilan donné dans la documentation : $Fe_2O_3 + 3CO \\rightarrow 2Fe + 3CO_2$."
+            "explanation": "Au haut fourneau, le monoxyde de carbone réduit l'oxyde de fer III : $Fe_2O_3 + 3CO \\rightarrow 2Fe + 3CO_2$."
           }
         },
         {
@@ -1369,7 +1369,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
             "Elle se fait à chaud"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les variations +VI vers +IV et 0 vers +IV qui prouvent le caractère redox, selon le corrigé."
+          "explanation": "Le soufre passe de +VI dans $H_2SO_4$ à +IV dans $SO_2$ (réduction) et le carbone de 0 à +IV dans $CO_2$ (oxydation) : ces variations prouvent le caractère redox."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p06_q2",
@@ -1387,7 +1387,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p06_q3",
           "type": "mcq",
-          "prompt": "Le volume de dioxyde de carbone formé à partir de 18 g de carbone vaut :",
+          "prompt": "On fait réagir 18 g de carbone avec de l'acide sulfurique concentré à chaud ; une mole de carbone donne une mole de dioxyde de carbone. Avec $M(C) = 12$ g par mol et un volume molaire de 28 L par mol, le volume de dioxyde de carbone formé vaut :",
           "options": [
             "28 L",
             "14 L",
@@ -1408,7 +1408,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
             "La soude"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le bilan donné dans la documentation : $Fe_2O_3 + 3CO \\rightarrow 2Fe + 3CO_2$."
+          "explanation": "Au haut fourneau, le monoxyde de carbone réduit l'oxyde de fer III : $Fe_2O_3 + 3CO \\rightarrow 2Fe + 3CO_2$."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p06_q5",

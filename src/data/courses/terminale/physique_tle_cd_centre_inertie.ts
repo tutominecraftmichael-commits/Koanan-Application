@@ -24,13 +24,13 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
       "keyRule": "Galiléen = le principe de l'inertie y est vérifié ; le référentiel terrestre ne l'est qu'en approximation, pour des expériences courtes.",
       "formulas": [],
       "workedExample": {
-        "title": "Vrai ou faux ? (activité d'application)",
+        "title": "Vrai ou faux sur les référentiels galiléens",
         "statement": "Juge les affirmations : (1) si la somme des forces extérieures est nulle, le solide est nécessairement au repos ; (3) un solide en mouvement rectiligne et uniforme peut être considéré comme un référentiel galiléen.",
         "methodSteps": [
           "(1) Faux : si ΣF = 0, le centre d'inertie peut aussi être en mouvement rectiligne uniforme, pas seulement au repos.",
           "(3) Vrai : un solide en MRU constitue un référentiel galiléen."
         ],
-        "conclusion": "Ce sont les réponses du tableau de l'activité d'application du résumé."
+        "conclusion": "(1) Faux : si la somme des forces est nulle, le solide est au repos OU en mouvement rectiligne uniforme. (3) Vrai : un solide en mouvement rectiligne uniforme par rapport à un référentiel galiléen peut lui-même servir de référentiel galiléen."
       },
       "structuredSteps": [
         {
@@ -39,7 +39,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "Définition d'un référentiel galiléen",
           "stepTheme": "Définition d'un référentiel galiléen",
           "stepBadge": "Définition d'un référentiel galiléen",
-          "paragraphText": "• Référentiel galiléen : référentiel dans lequel le principe de l'inertie est vérifié.\nC'est la définition demandée dans la situation d'évaluation et dans l'exercice 5.",
+          "paragraphText": "• Référentiel galiléen : référentiel dans lequel le principe de l'inertie est vérifié.\nC'est dans un tel référentiel que s'appliquent les théorèmes de la mécanique.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p01_q1",
             "type": "mcq",
@@ -51,7 +51,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "La Terre est immobile dans l'Univers"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §1.1 du résumé."
+            "explanation": "Un référentiel est galiléen si le principe de l'inertie y est vérifié."
           }
         },
         {
@@ -72,7 +72,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "Le centre d'inertie du solide étudié"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'exemple du §1.2 : origine au centre du système solaire, axes pointés vers trois étoiles fixes."
+            "explanation": "Le référentiel de Copernic a pour origine le centre du système solaire et ses axes pointés vers trois étoiles fixes."
           }
         },
         {
@@ -93,7 +93,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "Le principe de l'inertie, qui n'y est pas vérifié"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Même orientation d'axes, mais l'origine est le centre de la Terre (§1.2 du résumé)."
+            "explanation": "Même orientation d'axes que celui de Copernic, mais l'origine est le centre d'inertie de la Terre."
           }
         },
         {
@@ -102,7 +102,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "Le référentiel terrestre, galiléen approché",
           "stepTheme": "Le référentiel terrestre, galiléen approché",
           "stepBadge": "Le référentiel terrestre, galiléen approché",
-          "paragraphText": "Le référentiel terrestre (du laboratoire) a pour solide de référence un objet immobile situé sur la Terre, comme un arbre ou un mur.\nLe résumé précise qu'il est supposé galiléen pour des expériences de courtes durées.",
+          "paragraphText": "Le référentiel terrestre (du laboratoire) a pour solide de référence un objet immobile situé sur la Terre, comme un arbre ou un mur.\nIl est supposé galiléen pour des expériences de courtes durées.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p01_q4",
             "type": "mcq",
@@ -114,7 +114,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "Pour des expériences de courtes durées"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la restriction donnée au §1.2 : l'approximation vaut pour les expériences de courte durée."
+            "explanation": "La Terre tourne : le référentiel terrestre n'est galiléen qu'approximativement, pour des expériences de courte durée."
           }
         },
         {
@@ -123,7 +123,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "Somme des forces nulle n'implique pas le repos",
           "stepTheme": "Somme des forces nulle n'implique pas le repos",
           "stepBadge": "Somme des forces nulle n'implique pas le repos",
-          "paragraphText": "L'affirmation n° 1 de l'activité prétend qu'un solide soumis à une somme de forces nulle est nécessairement au repos.\nLa solution la juge fausse : le solide peut être en mouvement rectiligne uniforme.",
+          "paragraphText": "Affirmation fréquente : « un solide soumis à une somme de forces nulle est nécessairement au repos ».\nElle est fausse : le solide peut aussi être en mouvement rectiligne uniforme.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p01_q5",
             "type": "mcq",
@@ -135,7 +135,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "En chute libre"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le principe de l'inertie : aG = 0 donne v = 0 (repos) ou v constante (MRU), remarque du §2 du résumé."
+            "explanation": "C'est le principe de l'inertie : aG = 0 donne v = 0 (repos) ou v constante (mouvement rectiligne uniforme)."
           }
         },
         {
@@ -144,7 +144,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "Un solide en MRU peut servir de référentiel galiléen",
           "stepTheme": "Un solide en MRU peut servir de référentiel galiléen",
           "stepBadge": "Un solide en MRU peut servir de référentiel galiléen",
-          "paragraphText": "L'affirmation n° 3 de l'activité est jugée vraie dans la solution.\nUn solide en mouvement rectiligne et uniforme par rapport à un référentiel galiléen peut lui-même être considéré comme un référentiel galiléen.",
+          "paragraphText": "Affirmation vraie : un solide en mouvement rectiligne et uniforme par rapport à un référentiel galiléen peut lui-même être considéré comme un référentiel galiléen.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p01_q6",
             "type": "mcq",
@@ -156,7 +156,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "Un référentiel non galiléen"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la réponse « Vrai » de l'activité d'application pour l'affirmation n° 3."
+            "explanation": "Un solide en mouvement rectiligne uniforme par rapport à un référentiel galiléen peut lui-même servir de référentiel galiléen."
           }
         }
       ],
@@ -172,7 +172,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "La Terre est immobile dans l'Univers"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §1.1 du résumé."
+          "explanation": "Un référentiel est galiléen si le principe de l'inertie y est vérifié."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p01_q2",
@@ -185,7 +185,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "Le centre d'inertie du solide étudié"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'exemple du §1.2 : origine au centre du système solaire, axes pointés vers trois étoiles fixes."
+          "explanation": "Le référentiel de Copernic a pour origine le centre du système solaire et ses axes pointés vers trois étoiles fixes."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p01_q3",
@@ -198,7 +198,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "Le principe de l'inertie, qui n'y est pas vérifié"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Même orientation d'axes, mais l'origine est le centre de la Terre (§1.2 du résumé)."
+          "explanation": "Même orientation d'axes que celui de Copernic, mais l'origine est le centre d'inertie de la Terre."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p01_q4",
@@ -211,7 +211,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "Pour des expériences de courtes durées"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la restriction donnée au §1.2 : l'approximation vaut pour les expériences de courte durée."
+          "explanation": "La Terre tourne : le référentiel terrestre n'est galiléen qu'approximativement, pour des expériences de courte durée."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p01_q5",
@@ -224,7 +224,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "En chute libre"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le principe de l'inertie : aG = 0 donne v = 0 (repos) ou v constante (MRU), remarque du §2 du résumé."
+          "explanation": "C'est le principe de l'inertie : aG = 0 donne v = 0 (repos) ou v constante (mouvement rectiligne uniforme)."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p01_q6",
@@ -237,7 +237,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "Un référentiel non galiléen"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la réponse « Vrai » de l'activité d'application pour l'affirmation n° 3."
+          "explanation": "Un solide en mouvement rectiligne uniforme par rapport à un référentiel galiléen peut lui-même servir de référentiel galiléen."
         }
       ]
     },
@@ -246,7 +246,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
       "order": 2,
       "title": "Le théorème du centre d'inertie",
       "summary": "ΣFext = m·aG dans un référentiel galiléen ; si ΣFext = 0, on retrouve le principe de l'inertie.",
-      "conceptExplanation": "Dans un référentiel galiléen, la somme vectorielle des forces extérieures appliquées à un solide est égale au produit de la masse de ce solide par le vecteur-accélération de son centre d'inertie : ΣFext = m·aG.\nSi la somme des forces extérieures est nulle, alors aG = 0 : le centre d'inertie est immobile ou en mouvement rectiligne uniforme, ce qui est le principe de l'inertie.\nL'activité d'application confirme que les théorèmes du centre d'inertie et de l'énergie cinétique ne sont applicables que dans des référentiels galiléens.\nEn chute libre (exercice 1), le théorème du centre d'inertie donne a = g, le poids étant la seule force extérieure.",
+      "conceptExplanation": "Dans un référentiel galiléen, la somme vectorielle des forces extérieures appliquées à un solide est égale au produit de la masse de ce solide par le vecteur-accélération de son centre d'inertie : ΣFext = m·aG.\nSi la somme des forces extérieures est nulle, alors aG = 0 : le centre d'inertie est immobile ou en mouvement rectiligne uniforme, ce qui est le principe de l'inertie.\nLes théorèmes du centre d'inertie et de l'énergie cinétique ne sont applicables que dans des référentiels galiléens.\nEn chute libre, le théorème du centre d'inertie donne a = g, le poids étant la seule force extérieure.",
       "keyRule": "ΣFext = m·aG : le théorème relie les forces extérieures à l'accélération du centre d'inertie, uniquement dans un référentiel galiléen.",
       "formulas": [
         {
@@ -261,14 +261,14 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'exercice 2 : le solide lancé verticalement",
+        "title": "Un solide lancé verticalement vers le haut",
         "statement": "Un solide est lancé verticalement vers le haut. Au cours de sa montée, que vaut son vecteur-accélération ?",
         "methodSteps": [
           "La seule force extérieure est le poids (en négligeant l'air) : ΣFext = P.",
           "Le théorème du centre d'inertie donne m·a = m·g, donc a = g.",
           "L'accélération a le même sens que le vecteur g (vers le bas), même pendant la montée."
         ],
-        "conclusion": "La réponse correcte de l'exercice 2 est la proposition c."
+        "conclusion": "Pendant la montée, la seule force est le poids : le théorème du centre d'inertie donne a = g. L'accélération est verticale, dirigée vers le bas comme g, donc opposée à la vitesse : le mouvement est retardé."
       },
       "structuredSteps": [
         {
@@ -289,7 +289,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "$\\vec{a}_G = m \\times \\sum \\vec{F}_{ext}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la relation du §2 du résumé, demandée telle quelle dans la situation d'évaluation."
+            "explanation": "ΣF⃗ext = m·a⃗G : la somme des forces extérieures égale la masse fois l'accélération du centre d'inertie."
           }
         },
         {
@@ -310,7 +310,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "Uniquement les forces de contact"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'énoncé du résumé parle bien des « forces extérieures appliquées à un solide »."
+            "explanation": "Le théorème porte sur les forces extérieures appliquées au solide ; les forces intérieures n'y figurent pas."
           }
         },
         {
@@ -319,7 +319,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "Le cas ΣFext = 0 : le principe de l'inertie",
           "stepTheme": "Le cas ΣFext = 0 : le principe de l'inertie",
           "stepBadge": "Le cas ΣFext = 0 : le principe de l'inertie",
-          "paragraphText": "Remarque du résumé : si ΣFext = 0, alors a = dv/dt = 0.\nDonc soit v = 0 (le système est immobile), soit v = constante (le mouvement est uniforme) : on retrouve le principe de l'inertie.",
+          "paragraphText": "Remarque : si ΣFext = 0, alors a = dv/dt = 0.\nDonc soit v = 0 (le système est immobile), soit v = constante (le mouvement est uniforme) : on retrouve le principe de l'inertie.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p02_q3",
             "type": "mcq",
@@ -331,7 +331,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "Égale à son poids"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Réponse « Vrai » de l'affirmation n° 4 de l'activité : MRU implique aG = 0, donc ΣFext = 0."
+            "explanation": "En mouvement rectiligne uniforme, aG = 0, donc ΣFext = m·aG = 0."
           }
         },
         {
@@ -340,7 +340,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "Les théorèmes exigent un référentiel galiléen",
           "stepTheme": "Les théorèmes exigent un référentiel galiléen",
           "stepBadge": "Les théorèmes exigent un référentiel galiléen",
-          "paragraphText": "L'affirmation n° 2 de l'activité est jugée vraie : les théorèmes de l'énergie cinétique et du centre d'inertie ne sont applicables que dans des référentiels galiléens.\nL'exercice 1 le répète : ces deux théorèmes ne s'appliquent que dans des référentiels galiléens.",
+          "paragraphText": "Les théorèmes de l'énergie cinétique et du centre d'inertie ne sont applicables que dans des référentiels galiléens.\nAvant de les utiliser, il faut donc toujours préciser le référentiel galiléen choisi.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p02_q4",
             "type": "mcq",
@@ -352,7 +352,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "Uniquement dans un référentiel galiléen"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la condition d'application soulignée par l'activité et par l'exercice 1."
+            "explanation": "Le théorème du centre d'inertie n'est valable que dans un référentiel galiléen."
           }
         },
         {
@@ -361,7 +361,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "La chute libre : a = g",
           "stepTheme": "La chute libre : a = g",
           "stepBadge": "La chute libre : a = g",
-          "paragraphText": "Dans l'exercice 1, un solide en chute libre n'est soumis qu'à son poids.\nEn appliquant le théorème du centre d'inertie dans le référentiel terrestre, on montre que son vecteur-accélération vaut a = g.",
+          "paragraphText": "Exemple : un solide en chute libre n'est soumis qu'à son poids.\nEn appliquant le théorème du centre d'inertie dans le référentiel terrestre, on montre que son vecteur-accélération vaut a = g.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p02_q5",
             "type": "mcq",
@@ -373,7 +373,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "a dépend de la masse"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "P = m·a avec P = m·g, donc a = g, indépendant de la masse (texte complété de l'exercice 1)."
+            "explanation": "P⃗ = m·a⃗ avec P⃗ = m·g⃗, donc a⃗ = g⃗, indépendant de la masse."
           }
         },
         {
@@ -382,19 +382,19 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "L'accélération d'un projectile lancé vers le haut",
           "stepTheme": "L'accélération d'un projectile lancé vers le haut",
           "stepBadge": "L'accélération d'un projectile lancé vers le haut",
-          "paragraphText": "Dans l'exercice 2, le solide lancé verticalement vers le haut garde l'accélération a = g pendant toute la montée.\nSon accélération a donc le même sens que g, opposé à la vitesse pendant la montée : le mouvement est retardé.",
+          "paragraphText": "Un solide lancé verticalement vers le haut garde l'accélération a = g pendant toute la montée.\nSon accélération a donc le même sens que g, opposé à la vitesse pendant la montée : le mouvement est retardé.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p02_q6",
             "type": "mcq",
             "prompt": "Pendant la montée d'un solide lancé verticalement, son vecteur-accélération :",
             "options": [
               "A le même sens que sa vitesse",
-              "A le même sens que le vecteur g (réponse c de l'exercice 2)",
+              "A le même sens que le vecteur g⃗ (vers le bas)",
               "Est nul au sommet seulement",
               "Change de sens à mi-montée"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La seule force est le poids, dirigé vers le bas comme g : la solution de l'exercice 2 choisit la proposition c."
+            "explanation": "La seule force est le poids, dirigé vers le bas comme g⃗ : a⃗ = g⃗, même pendant la montée."
           }
         }
       ],
@@ -410,7 +410,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "$\\vec{a}_G = m \\times \\sum \\vec{F}_{ext}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la relation du §2 du résumé, demandée telle quelle dans la situation d'évaluation."
+          "explanation": "ΣF⃗ext = m·a⃗G : la somme des forces extérieures égale la masse fois l'accélération du centre d'inertie."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p02_q2",
@@ -423,7 +423,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "Uniquement les forces de contact"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'énoncé du résumé parle bien des « forces extérieures appliquées à un solide »."
+          "explanation": "Le théorème porte sur les forces extérieures appliquées au solide ; les forces intérieures n'y figurent pas."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p02_q3",
@@ -436,7 +436,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "Égale à son poids"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Réponse « Vrai » de l'affirmation n° 4 de l'activité : MRU implique aG = 0, donc ΣFext = 0."
+          "explanation": "En mouvement rectiligne uniforme, aG = 0, donc ΣFext = m·aG = 0."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p02_q4",
@@ -449,7 +449,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "Uniquement dans un référentiel galiléen"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la condition d'application soulignée par l'activité et par l'exercice 1."
+          "explanation": "Le théorème du centre d'inertie n'est valable que dans un référentiel galiléen."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p02_q5",
@@ -462,7 +462,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "a dépend de la masse"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "P = m·a avec P = m·g, donc a = g, indépendant de la masse (texte complété de l'exercice 1)."
+          "explanation": "P⃗ = m·a⃗ avec P⃗ = m·g⃗, donc a⃗ = g⃗, indépendant de la masse."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p02_q6",
@@ -470,12 +470,12 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "prompt": "Pendant la montée d'un solide lancé verticalement, son vecteur-accélération :",
           "options": [
             "A le même sens que sa vitesse",
-            "A le même sens que le vecteur g (réponse c de l'exercice 2)",
+            "A le même sens que le vecteur g⃗ (vers le bas)",
             "Est nul au sommet seulement",
             "Change de sens à mi-montée"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La seule force est le poids, dirigé vers le bas comme g : la solution de l'exercice 2 choisit la proposition c."
+          "explanation": "La seule force est le poids, dirigé vers le bas comme g⃗ : a⃗ = g⃗, même pendant la montée."
         }
       ]
     },
@@ -484,7 +484,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
       "order": 3,
       "title": "Le théorème de l'énergie cinétique",
       "summary": "ΔEC égale la somme des travaux des forces extérieures entre les deux instants.",
-      "conceptExplanation": "Dans un référentiel galiléen, la variation de l'énergie cinétique d'un solide entre deux instants est égale à la somme algébrique des travaux effectués entre ces deux instants par toutes les forces extérieures appliquées au solide : ΔEC = ECB − ECA = Σ W_AB(Fext).\nL'affirmation n° 5 de l'activité, qui remplace les travaux par « la somme des forces », est donc fausse.\nEn chute libre d'une hauteur h (exercice 1), le théorème de l'énergie cinétique donne v² = 2gh.\nUne force perpendiculaire au déplacement, comme la réaction normale d'un support, a un travail nul et ne figure pas dans le bilan énergétique.",
+      "conceptExplanation": "Dans un référentiel galiléen, la variation de l'énergie cinétique d'un solide entre deux instants est égale à la somme algébrique des travaux effectués entre ces deux instants par toutes les forces extérieures appliquées au solide : ΔEC = ECB − ECA = Σ W_AB(Fext).\nDire que ΔEC égale « la somme des forces » est donc faux : ce sont les travaux des forces.\nEn chute libre d'une hauteur h, le théorème de l'énergie cinétique donne v² = 2gh.\nUne force perpendiculaire au déplacement, comme la réaction normale d'un support, a un travail nul et ne figure pas dans le bilan énergétique.",
       "keyRule": "ΔEC = somme des TRAVAUX des forces extérieures (en joules), pas la somme des forces.",
       "formulas": [
         {
@@ -499,14 +499,14 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La vitesse après une chute de hauteur h (exercice 1)",
+        "title": "La vitesse après une chute de hauteur h",
         "statement": "Un solide tombe en chute libre d'une hauteur h, sans vitesse initiale. Établis sa vitesse d'arrivée par le théorème de l'énergie cinétique.",
         "methodSteps": [
           "ΔEC = ½mv² − 0.",
           "Le seul travail est celui du poids : W(P) = mgh.",
           "Donc ½mv² = mgh, soit v² = 2gh."
         ],
-        "conclusion": "C'est la relation établie dans le texte complété de l'exercice 1."
+        "conclusion": "Entre le départ (v = 0) et l'arrivée, ½mv² − 0 = W(P⃗) = mgh, donc v² = 2gh et v = √(2gh)."
       },
       "structuredSteps": [
         {
@@ -527,7 +527,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "Au travail du seul poids"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'énoncé du §3 du résumé ; confondre travaux et forces est l'erreur de l'affirmation n° 5, jugée fausse."
+            "explanation": "ΔEC égale la somme algébrique des travaux des forces extérieures, et non la somme des forces elles-mêmes."
           }
         },
         {
@@ -548,7 +548,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "Vraie dans le référentiel terrestre uniquement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le corrigé de l'activité d'application (affirmation n° 5 : Faux)."
+            "explanation": "C'est faux : le théorème de l'énergie cinétique fait intervenir les travaux des forces (en joules), pas les forces."
           }
         },
         {
@@ -557,11 +557,11 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "Le travail d'une force perpendiculaire est nul",
           "stepTheme": "Le travail d'une force perpendiculaire est nul",
           "stepBadge": "Le travail d'une force perpendiculaire est nul",
-          "paragraphText": "Dans la situation d'évaluation (banc incliné), la réaction R est perpendiculaire au déplacement AB.\nLa résolution écrit donc W(R) = 0, et seul le travail du poids fait varier l'énergie cinétique.",
+          "paragraphText": "Exemple : sur un banc incliné, la réaction R est perpendiculaire au déplacement AB.\nOn écrit donc W(R) = 0, et seul le travail du poids fait varier l'énergie cinétique.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p03_q3",
             "type": "mcq",
-            "prompt": "Le travail de la réaction normale d'un support lors d'un déplacement le long du support vaut :",
+            "prompt": "Un mobile glisse sans frottement le long d'un support ; la réaction normale R⃗ du support est perpendiculaire au déplacement. Le travail de cette réaction vaut :",
             "options": [
               "R × distance",
               "−R × distance",
@@ -569,7 +569,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "0, car la réaction est perpendiculaire au déplacement"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "W(R) = 0 car R ⊥ (AB) : c'est un pas clé de la résolution de la situation d'évaluation."
+            "explanation": "W(R⃗) = R × AB × cos 90° = 0, car R⃗ est perpendiculaire au déplacement."
           }
         },
         {
@@ -590,7 +590,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "W(P) = 0"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'expression utilisée dans la résolution de la situation d'évaluation : le poids est moteur dans une descente."
+            "explanation": "Dans une descente, le poids est moteur : W(P⃗) = m·g·h avec h = l·sinθ, donc W(P⃗) = mgl·sinθ."
           }
         },
         {
@@ -599,7 +599,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "Un travail résistant est négatif",
           "stepTheme": "Un travail résistant est négatif",
           "stepBadge": "Un travail résistant est négatif",
-          "paragraphText": "Les travaux sont algébriques : une force opposée au déplacement, comme les frottements, a un travail négatif.\nDans l'exercice 4, le travail de la résultante des frottements sur une distance l s'écrit W(f) = −f·l.",
+          "paragraphText": "Les travaux sont algébriques : une force opposée au déplacement, comme les frottements, a un travail négatif.\nPar exemple, le travail de la résultante des frottements sur une distance l s'écrit W(f) = −f·l.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p03_q5",
             "type": "mcq",
@@ -611,7 +611,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "f × l × cos(0)"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Force et déplacement sont opposés : le travail est résistant, donc négatif, comme dans l'exercice 4."
+            "explanation": "Force et déplacement sont opposés (cos 180° = −1) : le travail est résistant, W = −f·l."
           }
         },
         {
@@ -620,7 +620,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "Choisir le bon théorème",
           "stepTheme": "Choisir le bon théorème",
           "stepBadge": "Choisir le bon théorème",
-          "paragraphText": "Le protocole du résumé demande d'appliquer le théorème du centre d'inertie ou celui de l'énergie cinétique selon le besoin.\nLe premier donne l'accélération ; le second relie les vitesses à deux positions, sans le temps.",
+          "paragraphText": "Selon le besoin, on applique le théorème du centre d'inertie ou celui de l'énergie cinétique.\nLe premier donne l'accélération ; le second relie les vitesses à deux positions, sans le temps.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p03_q6",
             "type": "mcq",
@@ -632,7 +632,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "Le principe de l'inertie"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le TEC relie ΔEC aux travaux, donc aux positions : c'est son usage dans la situation d'évaluation (calcul de VB)."
+            "explanation": "Le théorème de l'énergie cinétique relie ΔEC aux travaux, donc aux positions, sans faire intervenir le temps."
           }
         }
       ],
@@ -648,7 +648,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "Au travail du seul poids"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'énoncé du §3 du résumé ; confondre travaux et forces est l'erreur de l'affirmation n° 5, jugée fausse."
+          "explanation": "ΔEC égale la somme algébrique des travaux des forces extérieures, et non la somme des forces elles-mêmes."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p03_q2",
@@ -661,12 +661,12 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "Vraie dans le référentiel terrestre uniquement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le corrigé de l'activité d'application (affirmation n° 5 : Faux)."
+          "explanation": "C'est faux : le théorème de l'énergie cinétique fait intervenir les travaux des forces (en joules), pas les forces."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p03_q3",
           "type": "mcq",
-          "prompt": "Le travail de la réaction normale d'un support lors d'un déplacement le long du support vaut :",
+          "prompt": "Un mobile glisse sans frottement le long d'un support ; la réaction normale R⃗ du support est perpendiculaire au déplacement. Le travail de cette réaction vaut :",
           "options": [
             "R × distance",
             "−R × distance",
@@ -674,7 +674,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "0, car la réaction est perpendiculaire au déplacement"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "W(R) = 0 car R ⊥ (AB) : c'est un pas clé de la résolution de la situation d'évaluation."
+          "explanation": "W(R⃗) = R × AB × cos 90° = 0, car R⃗ est perpendiculaire au déplacement."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p03_q4",
@@ -687,7 +687,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "W(P) = 0"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'expression utilisée dans la résolution de la situation d'évaluation : le poids est moteur dans une descente."
+          "explanation": "Dans une descente, le poids est moteur : W(P⃗) = m·g·h avec h = l·sinθ, donc W(P⃗) = mgl·sinθ."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p03_q5",
@@ -700,7 +700,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "f × l × cos(0)"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Force et déplacement sont opposés : le travail est résistant, donc négatif, comme dans l'exercice 4."
+          "explanation": "Force et déplacement sont opposés (cos 180° = −1) : le travail est résistant, W = −f·l."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p03_q6",
@@ -713,7 +713,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "Le principe de l'inertie"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le TEC relie ΔEC aux travaux, donc aux positions : c'est son usage dans la situation d'évaluation (calcul de VB)."
+          "explanation": "Le théorème de l'énergie cinétique relie ΔEC aux travaux, donc aux positions, sans faire intervenir le temps."
         }
       ]
     },
@@ -722,7 +722,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
       "order": 4,
       "title": "Protocole et plan incliné sans frottements",
       "summary": "Les quatre étapes de résolution ; sur un plan incliné lisse, ax = g·sinθ.",
-      "conceptExplanation": "Pour résoudre un problème de mécanique, il faut : définir le système ; choisir un référentiel galiléen convenable muni d'un repère orthonormé ; faire le bilan des forces appliquées au système, avec un schéma si possible ; appliquer le théorème du centre d'inertie ou le théorème de l'énergie cinétique selon le besoin.\nDans la situation d'évaluation, un mobile de masse m = 630 g est lâché sans vitesse initiale sur un banc à coussin d'air de longueur AB = 2 m, incliné de θ = 30° : les forces sont le poids P et la réaction R du banc.\nLa projection du théorème du centre d'inertie sur l'axe de la pente donne ax = g·sinθ = 5 m/s².\nLe théorème de l'énergie cinétique donne ensuite VB = √(2gl·sinθ) ≈ 4,5 m/s.",
+      "conceptExplanation": "Pour résoudre un problème de mécanique, il faut : définir le système ; choisir un référentiel galiléen convenable muni d'un repère orthonormé ; faire le bilan des forces appliquées au système, avec un schéma si possible ; appliquer le théorème du centre d'inertie ou le théorème de l'énergie cinétique selon le besoin.\nExemple : un mobile de masse m = 630 g est lâché sans vitesse initiale sur un banc à coussin d'air de longueur AB = 2 m, incliné de θ = 30° : les forces sont le poids P et la réaction R du banc.\nLa projection du théorème du centre d'inertie sur l'axe de la pente donne ax = g·sinθ = 5 m/s² (g = 10 m/s²).\nLe théorème de l'énergie cinétique donne ensuite VB = √(2gl·sinθ) ≈ 4,5 m/s.",
       "keyRule": "Sur un plan incliné sans frottements, l'accélération ne dépend que de g et de θ : ax = g·sinθ (pas de la masse).",
       "formulas": [
         {
@@ -737,14 +737,14 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La situation d'évaluation pas à pas",
+        "title": "Un mobile sur un banc incliné, pas à pas",
         "statement": "Mobile lâché sans vitesse en A sur un banc de 2 m incliné à 30° (g = 10 m/s²). Détermine ax puis VB.",
         "methodSteps": [
           "Système : le solide ; référentiel terrestre supposé galiléen ; forces : P et R.",
           "Projection du TCI sur l'axe (A, x) de la pente : 0 + mg·sinθ = m·ax, donc ax = g·sinθ = 5 m/s².",
           "TEC entre A et B : ½mVB² = mgl·sinθ, d'où VB = √(2gl·sinθ) ≈ 4,5 m/s."
         ],
-        "conclusion": "Ce sont les résultats de la résolution de la situation d'évaluation du résumé."
+        "conclusion": "TCI projeté sur la pente : m·ax = mg·sinθ, donc ax = g·sinθ = 10 × 0,5 = 5 m/s². TEC entre A et B : ½m·VB² = mg·l·sinθ, donc VB = √(2 × 10 × 2 × 0,5) = √20 ≈ 4,5 m/s."
       },
       "structuredSteps": [
         {
@@ -753,7 +753,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "Les quatre étapes du protocole",
           "stepTheme": "Les quatre étapes du protocole",
           "stepBadge": "Les quatre étapes du protocole",
-          "paragraphText": "Le §4 du résumé donne le protocole de résolution d'un problème de mécanique en quatre points.\nSystème, référentiel galiléen et repère, bilan des forces, puis choix du théorème.",
+          "paragraphText": "Protocole de résolution d'un problème de mécanique en quatre points.\nSystème, référentiel galiléen et repère, bilan des forces, puis choix du théorème.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p04_q1",
             "type": "mcq",
@@ -765,7 +765,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "Tracer les courbes"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le protocole commence toujours par « définir le système » avant tout bilan de forces."
+            "explanation": "Le protocole commence toujours par définir le système, avant le référentiel, le bilan des forces et le théorème."
           }
         },
         {
@@ -774,7 +774,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "Le bilan des forces sur le banc incliné",
           "stepTheme": "Le bilan des forces sur le banc incliné",
           "stepBadge": "Le bilan des forces sur le banc incliné",
-          "paragraphText": "Sur le banc à coussin d'air, les frottements sont négligeables grâce au coussin d'air.\nLe bilan de la situation d'évaluation ne retient que le poids P du solide et la réaction R de la piste.",
+          "paragraphText": "Sur un banc à coussin d'air, les frottements sont négligeables grâce au coussin d'air.\nLe bilan ne retient donc que le poids P du solide et la réaction R de la piste.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p04_q2",
             "type": "mcq",
@@ -786,7 +786,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "La réaction seulement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le bilan de la résolution : P et R, les frottements étant supprimés par le coussin d'air."
+            "explanation": "Sur un banc à coussin d'air, les frottements sont supprimés : il ne reste que le poids P⃗ et la réaction R⃗."
           }
         },
         {
@@ -807,7 +807,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "R + mg = m·ax"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Rx = 0 et Px = +mg·sinθ : c'est l'étape de projection de la résolution."
+            "explanation": "Rx = 0 et Px = +mg·sinθ, d'où mg·sinθ = m·ax."
           }
         },
         {
@@ -816,7 +816,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "ax = g·sinθ = 5 m/s²",
           "stepTheme": "ax = g·sinθ = 5 m/s²",
           "stepBadge": "ax = g·sinθ = 5 m/s²",
-          "paragraphText": "Il vient ax = g·sinθ, indépendant de la masse du mobile.\nApplication numérique : ax = 10 × sin 30° = 5 m/s², dans la situation comme dans l'exercice 3 (même inclinaison).",
+          "paragraphText": "Il vient ax = g·sinθ, indépendant de la masse du mobile.\nApplication numérique : ax = 10 × sin 30° = 5 m/s².",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p04_q4",
             "type": "mcq",
@@ -828,7 +828,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "5 m/s²"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "ax = g·sinθ = 10 × 0,5 = 5 m/s² : résultat commun à la situation d'évaluation et à l'exercice 3."
+            "explanation": "ax = g·sinθ = 10 × 0,5 = 5 m/s²."
           }
         },
         {
@@ -837,7 +837,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "La masse n'intervient pas dans ax",
           "stepTheme": "La masse n'intervient pas dans ax",
           "stepBadge": "La masse n'intervient pas dans ax",
-          "paragraphText": "Piège : la masse m = 630 g de la situation semble devoir entrer dans le calcul.\nElle se simplifie entre le poids (proportionnel à m) et le terme m·ax : tous les mobiles ont la même accélération sur ce plan.",
+          "paragraphText": "Piège : la masse du mobile (par exemple m = 630 g) semble devoir entrer dans le calcul.\nElle se simplifie entre le poids (proportionnel à m) et le terme m·ax : tous les mobiles ont la même accélération sur ce plan.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p04_q5",
             "type": "mcq",
@@ -858,11 +858,11 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "La vitesse en B par le TEC",
           "stepTheme": "La vitesse en B par le TEC",
           "stepBadge": "La vitesse en B par le TEC",
-          "paragraphText": "Le théorème de l'énergie cinétique entre A (repos) et B donne ½mVB² = mgl·sinθ.\nLa résolution obtient VB = √(2gl·sinθ) ≈ 4,5 m/s pour l = 2 m, g = 10 m/s² et θ = 30°.",
+          "paragraphText": "Le théorème de l'énergie cinétique entre A (repos) et B donne ½mVB² = mgl·sinθ.\nOn obtient VB = √(2gl·sinθ) ≈ 4,5 m/s pour l = 2 m, g = 10 m/s² et θ = 30°.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p04_q6",
             "type": "mcq",
-            "prompt": "La vitesse du mobile au point B (bas du banc de 2 m incliné à 30°) vaut environ :",
+            "prompt": "Un mobile part du repos en haut d'un banc de 2 m incliné à 30° et glisse sans frottement (g = 10 m/s²). Sa vitesse au point B, en bas du banc, vaut environ :",
             "options": [
               "2,2 m/s",
               "4,5 m/s",
@@ -870,7 +870,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "20 m/s"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "VB = √(2 × 10 × 2 × 0,5) = √20 ≈ 4,5 m/s d'après la résolution (le PDF imprime l'unité « m/s² » par erreur)."
+            "explanation": "VB = √(2 × 10 × 2 × 0,5) = √20 ≈ 4,5 m/s."
           }
         }
       ],
@@ -886,7 +886,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "Tracer les courbes"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le protocole commence toujours par « définir le système » avant tout bilan de forces."
+          "explanation": "Le protocole commence toujours par définir le système, avant le référentiel, le bilan des forces et le théorème."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p04_q2",
@@ -899,7 +899,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "La réaction seulement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le bilan de la résolution : P et R, les frottements étant supprimés par le coussin d'air."
+          "explanation": "Sur un banc à coussin d'air, les frottements sont supprimés : il ne reste que le poids P⃗ et la réaction R⃗."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p04_q3",
@@ -912,7 +912,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "R + mg = m·ax"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Rx = 0 et Px = +mg·sinθ : c'est l'étape de projection de la résolution."
+          "explanation": "Rx = 0 et Px = +mg·sinθ, d'où mg·sinθ = m·ax."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p04_q4",
@@ -925,7 +925,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "5 m/s²"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "ax = g·sinθ = 10 × 0,5 = 5 m/s² : résultat commun à la situation d'évaluation et à l'exercice 3."
+          "explanation": "ax = g·sinθ = 10 × 0,5 = 5 m/s²."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p04_q5",
@@ -943,7 +943,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l02_centre_inertie_p04_q6",
           "type": "mcq",
-          "prompt": "La vitesse du mobile au point B (bas du banc de 2 m incliné à 30°) vaut environ :",
+          "prompt": "Un mobile part du repos en haut d'un banc de 2 m incliné à 30° et glisse sans frottement (g = 10 m/s²). Sa vitesse au point B, en bas du banc, vaut environ :",
           "options": [
             "2,2 m/s",
             "4,5 m/s",
@@ -951,16 +951,16 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "20 m/s"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "VB = √(2 × 10 × 2 × 0,5) = √20 ≈ 4,5 m/s d'après la résolution (le PDF imprime l'unité « m/s² » par erreur)."
+          "explanation": "VB = √(2 × 10 × 2 × 0,5) = √20 ≈ 4,5 m/s."
         }
       ]
     },
     {
       "id": "terminale_c_physique_l02_centre_inertie_p05",
       "order": 5,
-      "title": "Plan incliné avec frottements : l'exercice 4",
+      "title": "Plan incliné avec frottements",
       "summary": "Un véhicule en panne descend une côte avec frottements constants : déterminer f puis la distance d'arrêt.",
-      "conceptExplanation": "Dans l'exercice 4, un véhicule de masse m = 800 kg, abandonné au sommet O d'une côte de longueur ℓ = 500 m inclinée de α = 20°, arrive au bas A avec vA = 15 m/s, en mouvement rectiligne uniformément varié.\nLa cinématique donne ax = (vA² − v0²)/(2ℓ) = 0,225 m/s².\nLa projection du théorème du centre d'inertie, avec la résultante constante f des frottements opposée au mouvement, donne ax = g·sinα − f/m, d'où f = m(g·sinα − ax) = 2501,4 N ; le théorème de l'énergie cinétique entre O et A conduit au même résultat.\nSur le tronçon horizontal AB, le théorème de l'énergie cinétique donne la distance d'arrêt d = m·vA²/(2f) = 36 m.",
+      "conceptExplanation": "Exemple : un véhicule de masse m = 800 kg, abandonné au sommet O d'une côte de longueur ℓ = 500 m inclinée de α = 20°, arrive au bas A avec vA = 15 m/s, en mouvement rectiligne uniformément varié (g = 9,8 m/s²).\nLa cinématique donne ax = (vA² − v0²)/(2ℓ) = 0,225 m/s².\nLa projection du théorème du centre d'inertie, avec la résultante constante f des frottements opposée au mouvement, donne ax = g·sinα − f/m, d'où f = m(g·sinα − ax) = 2501,4 N ; le théorème de l'énergie cinétique entre O et A conduit au même résultat.\nSur le tronçon horizontal AB, le théorème de l'énergie cinétique donne la distance d'arrêt d = m·vA²/(2f) = 36 m.",
       "keyRule": "Avec frottements : ax = g·sinα − f/m ; les deux théorèmes doivent donner la même valeur de f.",
       "formulas": [
         {
@@ -982,7 +982,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "Donc f = m(g·sinα − vA²/(2ℓ)).",
           "L'application numérique donne f = 2501,4 N, comme par le théorème du centre d'inertie."
         ],
-        "conclusion": "Les deux méthodes concordent : c'est la double détermination demandée à la question 4.2 de l'exercice 4."
+        "conclusion": "f = (mg·ℓ·sinα − ½m·vA²)/ℓ = (800 × 9,8 × 500 × 0,342 − ½ × 800 × 225)/500 ≈ 2501 N : on retrouve la valeur obtenue avec le théorème du centre d'inertie."
       },
       "structuredSteps": [
         {
@@ -991,7 +991,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "Le bilan des forces avec frottements",
           "stepTheme": "Le bilan des forces avec frottements",
           "stepBadge": "Le bilan des forces avec frottements",
-          "paragraphText": "Sur le trajet OA, le bilan de l'exercice 4 comprend trois forces : le poids P, la réaction normale RN de la piste et la résultante f des frottements.\nLa force f est parallèle à la route et opposée au vecteur-vitesse.",
+          "paragraphText": "Exemple : un véhicule descend une côte avec frottements. Le bilan comprend trois forces : le poids P, la réaction normale RN de la piste et la résultante f des frottements.\nLa force f est parallèle à la route et opposée au vecteur-vitesse.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p05_q1",
             "type": "mcq",
@@ -1012,11 +1012,11 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "L'accélération par la cinématique",
           "stepTheme": "L'accélération par la cinématique",
           "stepBadge": "L'accélération par la cinématique",
-          "paragraphText": "Le mouvement étant rectiligne et uniformément varié, on utilise la relation Δv² = 2·ax·Δx de la leçon 1.\nEntre O (v0 = 0) et A (vA = 15 m/s) sur ℓ = 500 m, la résolution obtient ax = 0,225 m/s².",
+          "paragraphText": "Le mouvement étant rectiligne et uniformément varié, on utilise la relation Δv² = 2·ax·Δx.\nEntre O (v0 = 0) et A (vA = 15 m/s) sur ℓ = 500 m, on obtient ax = 15²/(2 × 500) = 0,225 m/s².",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p05_q2",
             "type": "mcq",
-            "prompt": "L'accélération du véhicule entre O et A vaut :",
+            "prompt": "Un véhicule part du repos en O et atteint vA = 15 m/s en A, après 500 m en mouvement rectiligne uniformément varié. Son accélération entre O et A vaut :",
             "options": [
               "3,35 m/s²",
               "0,225 m/s²",
@@ -1024,7 +1024,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "9,8 m/s²"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Par la relation Δv² = 2·ax·Δx appliquée entre O et A, la résolution obtient ax = 0,225 m/s² (question 4.1 de l'exercice 4)."
+            "explanation": "vA² − v0² = 2·ax·ℓ donne ax = 15²/(2 × 500) = 225/1000 = 0,225 m/s²."
           }
         },
         {
@@ -1033,7 +1033,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "L'expression ax = g·sinα − f/m",
           "stepTheme": "L'expression ax = g·sinα − f/m",
           "stepBadge": "L'expression ax = g·sinα − f/m",
-          "paragraphText": "La projection du TCI (RN + P + f = m·a) sur l'axe de la route donne : 0 + mg·sinα − f = m·ax.\nD'où l'expression ax = g·sinα − f/m demandée à la question 3.2.",
+          "paragraphText": "La projection du TCI (RN + P + f = m·a) sur l'axe de la route donne : 0 + mg·sinα − f = m·ax.\nD'où l'expression ax = g·sinα − f/m.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p05_q3",
             "type": "mcq",
@@ -1045,7 +1045,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "ax = f/m seulement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La composante du poids vaut +mg·sinα et celle des frottements −f (question 3.2 de l'exercice 4)."
+            "explanation": "Sur l'axe de la route : la réaction se projette à 0, le poids à +mg·sinα et les frottements à −f."
           }
         },
         {
@@ -1054,11 +1054,11 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "La valeur des frottements : f = 2501,4 N",
           "stepTheme": "La valeur des frottements : f = 2501,4 N",
           "stepBadge": "La valeur des frottements : f = 2501,4 N",
-          "paragraphText": "De l'expression de ax, on tire f = m(g·sinα − ax) avec m = 800 kg, g = 9,8 m/s², α = 20° et ax = 0,225 m/s².\nLa résolution obtient f = 2501,4 N.",
+          "paragraphText": "De l'expression de ax, on tire f = m(g·sinα − ax) avec m = 800 kg, g = 9,8 m/s², α = 20° et ax = 0,225 m/s².\nOn obtient f = 2501,4 N.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p05_q4",
             "type": "mcq",
-            "prompt": "La résultante des forces de frottement sur le véhicule vaut environ :",
+            "prompt": "Un véhicule de 800 kg descend une côte inclinée de 20° avec une accélération de 0,225 m/s² (g = 9,8 m/s²). La résultante des forces de frottement vaut environ :",
             "options": [
               "250 N",
               "25 N",
@@ -1066,7 +1066,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "2501,4 N"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "f = 800 × (9,8 × sin 20° − 0,225) ≈ 2501,4 N (question 4.2 de l'exercice 4)."
+            "explanation": "f = 800 × (9,8 × sin 20° − 0,225) = 800 × (3,352 − 0,225) ≈ 2501,4 N."
           }
         },
         {
@@ -1096,11 +1096,11 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "La distance d'arrêt sur le tronçon horizontal",
           "stepTheme": "La distance d'arrêt sur le tronçon horizontal",
           "stepBadge": "La distance d'arrêt sur le tronçon horizontal",
-          "paragraphText": "Sur AB horizontal, le poids et la réaction ont des travaux nuls ; seul le travail de f arrête le véhicule.\nLe TEC donne 0 − ½m·vA² = −f·d, et la résolution obtient d = 36 m.",
+          "paragraphText": "Sur AB horizontal, le poids et la réaction ont des travaux nuls ; seul le travail de f arrête le véhicule.\nLe TEC donne 0 − ½m·vA² = −f·d, et on obtient d = 800 × 15²/(2 × 2501,4) ≈ 36 m.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p05_q6",
             "type": "mcq",
-            "prompt": "La distance parcourue sur le tronçon horizontal avant l'arrêt complet vaut :",
+            "prompt": "Un véhicule de 800 kg arrive sur un tronçon horizontal à 15 m/s et n'est freiné que par des frottements de 2501,4 N. La distance parcourue avant l'arrêt vaut :",
             "options": [
               "500 m",
               "36 m",
@@ -1108,7 +1108,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "250 m"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "d = m·vA²/(2f) = 36 m (question 4.3 de l'exercice 4)."
+            "explanation": "d = m·vA²/(2f) = 800 × 225 / (2 × 2501,4) ≈ 36 m."
           }
         }
       ],
@@ -1129,7 +1129,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l02_centre_inertie_p05_q2",
           "type": "mcq",
-          "prompt": "L'accélération du véhicule entre O et A vaut :",
+          "prompt": "Un véhicule part du repos en O et atteint vA = 15 m/s en A, après 500 m en mouvement rectiligne uniformément varié. Son accélération entre O et A vaut :",
           "options": [
             "3,35 m/s²",
             "0,225 m/s²",
@@ -1137,7 +1137,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "9,8 m/s²"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Par la relation Δv² = 2·ax·Δx appliquée entre O et A, la résolution obtient ax = 0,225 m/s² (question 4.1 de l'exercice 4)."
+          "explanation": "vA² − v0² = 2·ax·ℓ donne ax = 15²/(2 × 500) = 225/1000 = 0,225 m/s²."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p05_q3",
@@ -1150,12 +1150,12 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "ax = f/m seulement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La composante du poids vaut +mg·sinα et celle des frottements −f (question 3.2 de l'exercice 4)."
+          "explanation": "Sur l'axe de la route : la réaction se projette à 0, le poids à +mg·sinα et les frottements à −f."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p05_q4",
           "type": "mcq",
-          "prompt": "La résultante des forces de frottement sur le véhicule vaut environ :",
+          "prompt": "Un véhicule de 800 kg descend une côte inclinée de 20° avec une accélération de 0,225 m/s² (g = 9,8 m/s²). La résultante des forces de frottement vaut environ :",
           "options": [
             "250 N",
             "25 N",
@@ -1163,7 +1163,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "2501,4 N"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "f = 800 × (9,8 × sin 20° − 0,225) ≈ 2501,4 N (question 4.2 de l'exercice 4)."
+          "explanation": "f = 800 × (9,8 × sin 20° − 0,225) = 800 × (3,352 − 0,225) ≈ 2501,4 N."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p05_q5",
@@ -1181,7 +1181,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l02_centre_inertie_p05_q6",
           "type": "mcq",
-          "prompt": "La distance parcourue sur le tronçon horizontal avant l'arrêt complet vaut :",
+          "prompt": "Un véhicule de 800 kg arrive sur un tronçon horizontal à 15 m/s et n'est freiné que par des frottements de 2501,4 N. La distance parcourue avant l'arrêt vaut :",
           "options": [
             "500 m",
             "36 m",
@@ -1189,14 +1189,14 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "250 m"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "d = m·vA²/(2f) = 36 m (question 4.3 de l'exercice 4)."
+          "explanation": "d = m·vA²/(2f) = 800 × 225 / (2 × 2501,4) ≈ 36 m."
         }
       ]
     },
     {
       "id": "terminale_c_physique_l02_centre_inertie_p06",
       "order": 6,
-      "title": "Application complète : la piste avec demi-cercle (exercice 5)",
+      "title": "Application complète : la piste avec demi-cercle",
       "summary": "Combiner TEC et TCI : vitesse en B, vitesse constante sur BC, réaction en M et condition de décollage.",
       "conceptExplanation": "Un solide, initialement au repos en A, est lancé sur une piste parfaitement lisse ACD : une force horizontale constante F agit le long de AB (de longueur L = 1,5 m), puis la piste devient horizontale (BC) et se termine par un demi-cercle de rayon r.\nPar le théorème de l'énergie cinétique entre A et B, la vitesse en B vaut vB = √(2FL/m), les travaux du poids et de la réaction étant nuls sur ce tronçon horizontal.\nSur BC, la projection du théorème du centre d'inertie donne ax = 0 : la vitesse reste constante, donc vC = vB.\nSur le demi-cercle, le TEC donne vM en un point repéré par l'angle θ, et le TCI dans la base de Frenet donne la réaction R = 2FL/r − mg(2 − 3cosθ) ; le solide quitte la piste au point K (θ = 90°) si RK = 0, ce qui fixe la force minimale F₀ = mgr/L.",
       "keyRule": "Combiner les deux théorèmes : le TEC pour les vitesses, le TCI (souvent dans Frenet) pour les forces et réactions.",
@@ -1225,7 +1225,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "Le TCI projeté sur l'axe horizontal donne 0 + 0 = m·ax, donc ax = 0.",
           "La vitesse est constante sur BC : vC = vB."
         ],
-        "conclusion": "C'est l'établissement demandé à la question 3.2 de l'exercice 5 (le TEC donnerait le même résultat)."
+        "conclusion": "Sur BC horizontal et lisse, P⃗ et R⃗ sont verticales : le TCI projeté sur l'horizontale donne ax = 0, la vitesse est constante, vC = vB. Le théorème de l'énergie cinétique donnerait le même résultat (travaux nuls)."
       },
       "structuredSteps": [
         {
@@ -1234,7 +1234,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "Le bilan des forces entre A et B",
           "stepTheme": "Le bilan des forces entre A et B",
           "stepBadge": "Le bilan des forces entre A et B",
-          "paragraphText": "Entre A et B, la solution liste trois forces : le poids P, la réaction R de la piste et la force motrice F, horizontale et constante.\nLa piste étant parfaitement lisse, il n'y a pas de frottements.",
+          "paragraphText": "Entre A et B, trois forces agissent : le poids P, la réaction R de la piste et la force motrice F, horizontale et constante.\nLa piste étant parfaitement lisse, il n'y a pas de frottements.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p06_q1",
             "type": "mcq",
@@ -1246,7 +1246,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "P, R, F et les frottements"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le bilan de la question 2.1 de l'exercice 5 : la piste lisse supprime les frottements."
+            "explanation": "La piste lisse supprime les frottements : il reste le poids P⃗, la réaction R⃗ et la force motrice F⃗."
           }
         },
         {
@@ -1259,7 +1259,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p06_q2",
             "type": "mcq",
-            "prompt": "La vitesse du solide au point B s'exprime par :",
+            "prompt": "Un solide part du repos en A sur un plan horizontal sans frottement ; une force horizontale constante F le pousse sur la distance L = AB. Sa vitesse au point B s'exprime par :",
             "options": [
               "$v_B = F \\times L/m$",
               "$v_B = \\sqrt{2FL/m}$",
@@ -1267,7 +1267,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "$v_B = 2FL/m$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'expression établie à la question 3.1 par le théorème de l'énergie cinétique."
+            "explanation": "Le TEC donne ½m·vB² = F·L, car les travaux du poids et de la réaction sont nuls : vB = √(2FL/m)."
           }
         },
         {
@@ -1288,7 +1288,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "S'annule en C"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Projection nulle du TCI sur l'horizontale, donc accélération nulle (question 3.2 de l'exercice 5)."
+            "explanation": "Aucune force n'a de composante horizontale : l'accélération est nulle et la vitesse reste constante."
           }
         },
         {
@@ -1297,7 +1297,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "La vitesse en M sur le demi-cercle",
           "stepTheme": "La vitesse en M sur le demi-cercle",
           "stepBadge": "La vitesse en M sur le demi-cercle",
-          "paragraphText": "Entre C et un point M du demi-cercle (repéré par θ, hauteur h = r(1 − cosθ)), le TEC tient compte du travail résistant du poids.\nLa solution obtient vM = √(2FL/m − 2gr(1 − cosθ)) : le solide ralentit en montant.",
+          "paragraphText": "Entre C et un point M du demi-cercle (repéré par θ, hauteur h = r(1 − cosθ)), le TEC tient compte du travail résistant du poids.\nOn obtient vM = √(2FL/m − 2gr(1 − cosθ)) : le solide ralentit en montant.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p06_q4",
             "type": "mcq",
@@ -1309,7 +1309,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "Diminue, car le travail du poids est résistant"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le terme −2gr(1 − cosθ) de l'expression de vM traduit la perte de vitesse en montée (question 3.3)."
+            "explanation": "Le terme −2gr(1 − cosθ) de l'expression de vM traduit la perte de vitesse en montée."
           }
         },
         {
@@ -1318,7 +1318,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "La réaction R par le TCI dans Frenet",
           "stepTheme": "La réaction R par le TCI dans Frenet",
           "stepBadge": "La réaction R par le TCI dans Frenet",
-          "paragraphText": "Au point M, on projette le TCI suivant la normale de Frenet : R − P·cosθ = m·vM²/r.\nEn remplaçant vM, la solution obtient R = 2FL/r − mg(2 − 3cosθ).",
+          "paragraphText": "Au point M, on projette le TCI suivant la normale de Frenet : R − P·cosθ = m·vM²/r.\nEn remplaçant vM, on obtient R = 2FL/r − mg(2 − 3cosθ).",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p06_q5",
             "type": "mcq",
@@ -1330,7 +1330,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "Par le seul théorème de l'énergie cinétique"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la démarche de la question 3.4 : R − P·cosθ = m·an dans la base de Frenet."
+            "explanation": "Suivant la normale de Frenet : R − P·cosθ = m·aₙ, avec aₙ = vM²/r."
           }
         },
         {
@@ -1351,7 +1351,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "Le poids devient nul"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Sans contact, plus de réaction : la condition RK = 0 fixe F₀ = mgr/L (question 4.1 de l'exercice 5)."
+            "explanation": "Sans contact, plus de réaction : la condition RK = 0 en θ = 90° donne F₀ = mgr/L."
           }
         }
       ],
@@ -1367,12 +1367,12 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "P, R, F et les frottements"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le bilan de la question 2.1 de l'exercice 5 : la piste lisse supprime les frottements."
+          "explanation": "La piste lisse supprime les frottements : il reste le poids P⃗, la réaction R⃗ et la force motrice F⃗."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p06_q2",
           "type": "mcq",
-          "prompt": "La vitesse du solide au point B s'exprime par :",
+          "prompt": "Un solide part du repos en A sur un plan horizontal sans frottement ; une force horizontale constante F le pousse sur la distance L = AB. Sa vitesse au point B s'exprime par :",
           "options": [
             "$v_B = F \\times L/m$",
             "$v_B = \\sqrt{2FL/m}$",
@@ -1380,7 +1380,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "$v_B = 2FL/m$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'expression établie à la question 3.1 par le théorème de l'énergie cinétique."
+          "explanation": "Le TEC donne ½m·vB² = F·L, car les travaux du poids et de la réaction sont nuls : vB = √(2FL/m)."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p06_q3",
@@ -1393,7 +1393,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "S'annule en C"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Projection nulle du TCI sur l'horizontale, donc accélération nulle (question 3.2 de l'exercice 5)."
+          "explanation": "Aucune force n'a de composante horizontale : l'accélération est nulle et la vitesse reste constante."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p06_q4",
@@ -1406,7 +1406,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "Diminue, car le travail du poids est résistant"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le terme −2gr(1 − cosθ) de l'expression de vM traduit la perte de vitesse en montée (question 3.3)."
+          "explanation": "Le terme −2gr(1 − cosθ) de l'expression de vM traduit la perte de vitesse en montée."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p06_q5",
@@ -1419,7 +1419,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "Par le seul théorème de l'énergie cinétique"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la démarche de la question 3.4 : R − P·cosθ = m·an dans la base de Frenet."
+          "explanation": "Suivant la normale de Frenet : R − P·cosθ = m·aₙ, avec aₙ = vM²/r."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p06_q6",
@@ -1432,7 +1432,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "Le poids devient nul"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Sans contact, plus de réaction : la condition RK = 0 fixe F₀ = mgr/L (question 4.1 de l'exercice 5)."
+          "explanation": "Sans contact, plus de réaction : la condition RK = 0 en θ = 90° donne F₀ = mgr/L."
         }
       ]
     }

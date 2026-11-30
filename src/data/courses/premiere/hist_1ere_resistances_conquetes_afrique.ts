@@ -26,8 +26,8 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
       "keyRule": "On résiste pour défendre sa souveraineté, pour garder ses avantages commerciaux d'intermédiaire et, pour les peuples islamisés, pour défendre l'islam.",
       "formulas": [],
       "workedExample": {
-        "title": "Classer causes et formes de l'activité d'application",
-        "statement": "L'activité d'application demande de classer : attaques des installations françaises, atteinte à la souveraineté, technique de la terre brûlée, fermeture de la lagune Ébrié, refus de perdre les avantages commerciaux, bouleversement des structures politiques et crainte de la disparition de l'islam.",
+        "title": "Classer causes et formes des résistances",
+        "statement": "Classe en causes ou en formes de résistance : attaques des installations françaises, atteinte à la souveraineté, technique de la terre brûlée, fermeture de la lagune Ébrié, refus de perdre les avantages commerciaux, bouleversement des structures politiques et crainte de la disparition de l'islam.",
         "methodSteps": [
           "Causes : atteinte à la souveraineté, bouleversement des structures politiques, refus de perdre les avantages commerciaux et crainte de la disparition de l'islam.",
           "Formes : attaques des installations françaises, technique de la terre brûlée et fermeture de la lagune Ébrié au commerce européen."
@@ -480,7 +480,7 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
       "formulas": [],
       "workedExample": {
         "title": "Répondre au journaliste sur les résistances violentes",
-        "statement": "Dans la situation d'évaluation, un journaliste affirme que les résistances à la conquête coloniale en Côte d'Ivoire furent violentes. Donne trois preuves tirées des résistances Akan et forestières.",
+        "statement": "Un journaliste affirme que les résistances à la conquête coloniale en Côte d'Ivoire furent violentes. Donne trois preuves tirées des résistances Akan et forestières.",
         "methodSteps": [
           "Les Baoulé attaquent les convois et les colonnes militaires françaises de 1894 à 1899.",
           "Le royaume du Ndényé se soulève en 1898 et son roi Kassi Dihyé est arrêté et déporté.",
@@ -707,7 +707,7 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
       "formulas": [],
       "workedExample": {
         "title": "Ordonner les étapes de la conquête",
-        "statement": "L'activité d'application demande de ranger dans l'ordre chronologique : fin de la pacification, signature des traités d'amitié, création des comptoirs, installation des cercles militaires, création de la colonie et début de la conquête coloniale.",
+        "statement": "Range dans l'ordre chronologique : fin de la pacification, signature des traités d'amitié, création des comptoirs, installation des cercles militaires, création de la colonie et début de la conquête coloniale.",
         "methodSteps": [
           "D'abord la création des comptoirs et la signature des traités d'amitié, au XIXe siècle.",
           "Ensuite la création de la colonie de Côte d'Ivoire, le 10 mars 1893, qui marque le début organisé de la conquête coloniale.",
@@ -934,13 +934,13 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
       "formulas": [],
       "workedExample": {
         "title": "Compléter le texte lacunaire sur les deux conquêtes",
-        "statement": "L'activité d'application demande de compléter un texte avec : brutale, Louis Gabriel Angoulvant, 1920, conquête pacifique, 1893, Louis Gustave Binger et 10 mars 1893. Reconstitue les deux phases.",
+        "statement": "Complète un texte sur les deux phases de la conquête avec : brutale, Louis Gabriel Angoulvant, 1920, conquête pacifique, 1893, Louis Gustave Binger et 10 mars 1893.",
         "methodSteps": [
           "La Côte d'Ivoire devient colonie française le 10 mars 1893, avec Binger, initiateur de la conquête pacifique de 1893 à 1908.",
           "Cette forme ne permet pas de conquérir tout le territoire.",
           "Une deuxième forme, dite brutale, est mise en place par Louis Gabriel Angoulvant à partir de 1908, jusqu'en 1920, date à laquelle tout le territoire est soumis."
         ],
-        "conclusion": "Le texte lacunaire résume toute la leçon : deux gouverneurs, deux méthodes, une conquête achevée en 1920."
+        "conclusion": "Deux gouverneurs, deux méthodes : la conquête pacifique de Binger à partir de 1893, puis la conquête brutale d'Angoulvant, achevée en 1920."
       },
       "structuredSteps": [
         {
@@ -1054,7 +1054,7 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           "stepTitle": "La lettre d'Angoulvant de 1908",
           "stepTheme": "La lettre d'Angoulvant de 1908",
           "stepBadge": "La lettre d'Angoulvant de 1908",
-          "paragraphText": "Exemple : le document de la leçon reproduit la lettre circulaire d'Angoulvant aux administrateurs, datée du 26 novembre 1908 à Bingerville.\nIl y affirme avoir choisi le second procédé : vouloir que la civilisation marche à grands pas, au prix d'une action, plutôt que d'attendre l'effet de l'influence française.",
+          "paragraphText": "Exemple : dans une lettre circulaire aux administrateurs, datée du 26 novembre 1908 à Bingerville, Angoulvant affirme avoir choisi le second procédé : vouloir que la civilisation marche à grands pas, au prix d'une action, plutôt que d'attendre l'effet de l'influence française.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p05_q6",
             "type": "mcq",
@@ -1066,7 +1066,7 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
               "De rétablir les protectorats"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document cite son choix : une action rapide pour soumettre les hostiles et rendre l'autorité indiscutable."
+            "explanation": "Angoulvant choisit une action rapide pour soumettre les éléments hostiles et rendre l'autorité indiscutable."
           }
         }
       ],
@@ -1147,7 +1147,7 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
             "De rétablir les protectorats"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document cite son choix : une action rapide pour soumettre les hostiles et rendre l'autorité indiscutable."
+          "explanation": "Angoulvant choisit une action rapide pour soumettre les éléments hostiles et rendre l'autorité indiscutable."
         }
       ]
     }

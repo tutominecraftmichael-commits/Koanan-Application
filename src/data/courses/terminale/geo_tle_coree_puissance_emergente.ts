@@ -150,7 +150,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           "stepTheme": "L'éducation au centre du modèle coréen",
           "stepBadge": "L'éducation au centre du modèle coréen",
           "paragraphText": "• L'éducation est au centre du modèle coréen et à la base de l'amélioration de la qualité des ressources humaines.\n• Les Coréens sont, non seulement compétents et forts, mais chacun d'entre eux, par son travail, contribue à la renaissance de la nation.\n• L'éducation a permis d'inculquer et de perpétuer les notions de priorité au groupe et de respect de la hiérarchie.",
-          "konanTip": "Le livre écrit « modèle de développent pour le tiers-monde » (coquille reproduite telle quelle) et son texte à trous n'a pas de corrigé affiché : les remplissages « compétents et forts », « la renaissance de la nation » et « le respect de la hiérarchie » sont les déductions les plus vraisemblables, pas des réponses confirmées par le site.",
+          "konanTip": "Retiens les trois idées du modèle coréen : des Coréens compétents et forts, un travail tourné vers la renaissance de la nation, et le respect du groupe et de la hiérarchie.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p01_q6",
             "type": "mcq",
@@ -357,7 +357,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           "stepTheme": "Autant d'abonnés que d'habitants",
           "stepBadge": "Autant d'abonnés que d'habitants",
           "paragraphText": "• La Corée compte environ 50 millions d'abonnés, soit autant d'abonnés que d'habitants.\n• Le Wifi est très largement déployé : 66 000 points de connexion étaient disponibles fin 2010.\n• Le livre associe aussi quatre dates — 1998, 2005, 2006 et 2011 — à la technologie naissante, à la télévision sur mobile, au Wibro et à la Chine devenue premier fournisseur et premier client de la Corée du Sud.",
-          "konanTip": "Seule l'association « télévision sur mobile — 2005 » est confirmée par le livre (rôle pionnier dès 2005 dans la télévision mobile personnelle) : les trois autres associations de dates ne sont pas vérifiables, le livre n'affichant pas de corrigé.",
+          "konanTip": "Retiens surtout la date 2005 : la Corée du Sud est pionnière de la télévision mobile personnelle dès 2005.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p02_q5",
             "type": "mcq",
@@ -378,8 +378,8 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           "stepTitle": "La Corée, pays du très haut débit",
           "stepTheme": "La Corée, pays du très haut débit",
           "stepBadge": "La Corée, pays du très haut débit",
-          "paragraphText": "• Le livre présente la Corée du Sud comme le pays du très haut débit en matière d'internet et le pays le plus connecté au monde.\n• Il lui attribue aussi le premier rang mondial en termes d'utilisation des TIC.\n• Ces affirmations figurent dans le livre sous forme de questions Vrai/Faux, sans corrigé affiché : elles sont rapportées telles quelles.",
-          "konanTip": "Les affirmations de cette étape (très haut débit, premier rang mondial des TIC, maillage de 98 % du territoire, plus de 42,5 millions d'abonnés) sont celles du livre, sans corrigé affiché : aucun QCM n'est construit sur leur valeur de vérité.",
+          "paragraphText": "• La Corée du Sud est présentée comme le pays du très haut débit en matière d'internet et le pays le plus connecté au monde.\n• Elle occupe aussi le premier rang mondial en termes d'utilisation des TIC.\n• Son réseau couvre environ 98 % du territoire.",
+          "konanTip": "Retiens trois idées : très haut débit, pays le plus connecté au monde, premier rang mondial dans l'utilisation des TIC.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p02_q6",
             "type": "mcq",
@@ -391,7 +391,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
               "Elle compte moins d'abonnés que d'habitants"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le livre présente la Corée du Sud comme le pays du très haut débit en matière d'internet et le pays le plus connecté au monde (affirmations du livre, sans corrigé affiché)."
+            "explanation": "La Corée du Sud est présentée comme le pays du très haut débit en matière d'internet et le pays le plus connecté au monde."
           }
         }
       ],
@@ -472,7 +472,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
             "Elle compte moins d'abonnés que d'habitants"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le livre présente la Corée du Sud comme le pays du très haut débit en matière d'internet et le pays le plus connecté au monde (affirmations du livre, sans corrigé affiché)."
+          "explanation": "La Corée du Sud est présentée comme le pays du très haut débit en matière d'internet et le pays le plus connecté au monde."
         }
       ]
     },

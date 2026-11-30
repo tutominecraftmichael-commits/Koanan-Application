@@ -142,14 +142,14 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "La lumière rouge de l'activité d'application",
-          "stepTheme": "La lumière rouge de l'activité d'application",
-          "stepBadge": "La lumière rouge de l'activité d'application",
-          "paragraphText": "Dans l'activité d'application, une lumière rouge remplace le métronome.\nLumière seule au départ : pas de salivation ; viande seule : salivation ; lumière puis viande répétées : salivation ; lumière seule ensuite : salivation ; lumière seule prolongée sans viande : plus de salivation.",
+          "stepTitle": "La lumière rouge à la place du métronome",
+          "stepTheme": "La lumière rouge à la place du métronome",
+          "stepBadge": "La lumière rouge à la place du métronome",
+          "paragraphText": "Exemple : une lumière rouge remplace le métronome.\nLumière seule au départ : pas de salivation ; viande seule : salivation ; lumière puis viande répétées : salivation ; lumière seule ensuite : salivation ; lumière seule prolongée sans viande : plus de salivation.",
           "exercise": {
             "id": "premiere_a1_svt_l01_reflexe_conditionnel_p01_q6",
             "type": "mcq",
-            "prompt": "Dans l'activité d'application, après répétition lumière puis viande, la lumière rouge seule provoque :",
+            "prompt": "Chez un chien, on associe plusieurs fois une lumière rouge (d'abord sans effet) à la présentation de viande. Ensuite, la lumière rouge seule provoque :",
             "options": [
               "Pas de salivation",
               "La salivation",
@@ -157,7 +157,7 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
               "Uniquement un clignement des yeux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Corrigé de l'activité : expérience 4, salivation."
+            "explanation": "La lumière, associée de façon répétée à la viande, est devenue un stimulus conditionnel : elle déclenche seule la salivation."
           }
         }
       ],
@@ -230,7 +230,7 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p01_q6",
           "type": "mcq",
-          "prompt": "Dans l'activité d'application, après répétition lumière puis viande, la lumière rouge seule provoque :",
+          "prompt": "Chez un chien, on associe plusieurs fois une lumière rouge (d'abord sans effet) à la présentation de viande. Ensuite, la lumière rouge seule provoque :",
           "options": [
             "Pas de salivation",
             "La salivation",
@@ -238,7 +238,7 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "Uniquement un clignement des yeux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Corrigé de l'activité : expérience 4, salivation."
+          "explanation": "La lumière, associée de façon répétée à la viande, est devenue un stimulus conditionnel : elle déclenche seule la salivation."
         }
       ]
     },
@@ -251,14 +251,14 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
       "keyRule": "Viande = stimulus absolu et réflexe inné ; son associé puis seul = stimulus conditionnel et réflexe acquis ; réflexe non entretenu = extinction.",
       "formulas": [],
       "workedExample": {
-        "title": "Compléter le texte de l'exercice 2 de consolidation",
+        "title": "Compléter un texte sur le réflexe de salivation",
         "statement": "Complète : la viande est un stimulus … dans le réflexe de salivation, ce réflexe est … ; le son du métronome est au départ un stimulus … ; après association, il devient … et le réflexe est …",
         "methodSteps": [
           "La viande est le stimulus absolu et le réflexe de salivation à la viande est inné.",
           "Le son est d'abord un stimulus neutre ; associé plusieurs fois, il devient un stimulus conditionnel.",
           "Le réflexe de salivation déclenché par le son seul est alors un réflexe acquis."
         ],
-        "conclusion": "Corrigé de l'exercice 2 : absolu, inné, neutre, puis stimulus conditionnel et réflexe acquis."
+        "conclusion": "Absolu, inné, neutre, puis stimulus conditionnel et réflexe acquis."
       },
       "structuredSteps": [
         {
@@ -369,14 +369,14 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "L'assiette rouge de la situation d'apprentissage",
-          "stepTheme": "L'assiette rouge de la situation d'apprentissage",
-          "stepBadge": "L'assiette rouge de la situation d'apprentissage",
+          "stepTitle": "L'assiette rouge",
+          "stepTheme": "L'assiette rouge",
+          "stepBadge": "L'assiette rouge",
           "paragraphText": "Un élève donne chaque jour à manger à son chien dans une assiette rouge.\nDeux mois après, le chien salive dès qu'il voit l'assiette rouge : l'assiette, stimulus neutre au départ, est devenue un stimulus conditionnel par association répétée à la nourriture.",
           "exercise": {
             "id": "premiere_a1_svt_l01_reflexe_conditionnel_p02_q6",
             "type": "mcq",
-            "prompt": "Dans la situation d'apprentissage, le chien salive à la vue de l'assiette rouge parce que :",
+            "prompt": "Un élève nourrit chaque jour son chien dans une assiette rouge. Deux mois après, le chien salive dès qu'il voit l'assiette, même vide. C'est parce que :",
             "options": [
               "L'assiette contient toujours de la viande",
               "La couleur rouge déclenche naturellement la salivation",
@@ -457,7 +457,7 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p02_q6",
           "type": "mcq",
-          "prompt": "Dans la situation d'apprentissage, le chien salive à la vue de l'assiette rouge parce que :",
+          "prompt": "Un élève nourrit chaque jour son chien dans une assiette rouge. Deux mois après, le chien salive dès qu'il voit l'assiette, même vide. C'est parce que :",
           "options": [
             "L'assiette contient toujours de la viande",
             "La couleur rouge déclenche naturellement la salivation",
@@ -478,14 +478,14 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
       "keyRule": "Sans cerveau, le circuit inné suffit ; avec l'apprentissage, une nouvelle liaison corticale rend le son efficace, à condition d'associer, de répéter et d'entretenir.",
       "formulas": [],
       "workedExample": {
-        "title": "Classer les éléments du trajet (activité d'application)",
+        "title": "Classer les éléments du trajet de l'influx",
         "statement": "Classe : bulbe rachidien, glande salivaire, neurone moteur, neurone d'association, neurone sensitif, oreille interne, selon centre nerveux, effecteur, structure nerveuse et récepteur.",
         "methodSteps": [
           "Le bulbe rachidien est le centre nerveux et la glande salivaire l'effecteur.",
           "Les neurones moteur, d'association et sensitif sont les structures nerveuses.",
           "L'oreille interne est le récepteur du son."
         ],
-        "conclusion": "Corrigé de l'activité : centre = bulbe rachidien ; effecteur = glande salivaire ; structures = neurones moteur, d'association et sensitif ; récepteur = oreille interne."
+        "conclusion": "Centre nerveux : bulbe rachidien ; effecteur : glande salivaire ; structures nerveuses : neurones moteur, d'association et sensitif ; récepteur : oreille interne."
       },
       "structuredSteps": [
         {
@@ -527,7 +527,7 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
               "Le bulbe rachidien"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Corrigé de l'activité d'application de la partie II."
+            "explanation": "La glande salivaire réalise la réponse : c'est l'organe effecteur."
           }
         },
         {
@@ -557,7 +557,7 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "stepTitle": "Le rôle du cerveau dans le réflexe conditionnel",
           "stepTheme": "Le rôle du cerveau dans le réflexe conditionnel",
           "stepBadge": "Le rôle du cerveau dans le réflexe conditionnel",
-          "paragraphText": "En A, le circuit du réflexe inné se réalise en absence du cerveau, avec le bulbe rachidien comme centre.\nEn B et C, le circuit du message nerveux conditionnel nécessite la présence du cerveau, où la liaison devient fonctionnelle.",
+          "paragraphText": "Chez un animal privé de cerveau, le réflexe inné de salivation se réalise encore, avec le bulbe rachidien comme centre.\nLe réflexe conditionnel, lui, nécessite la présence du cerveau, où la nouvelle liaison devient fonctionnelle.",
           "exercise": {
             "id": "premiere_a1_svt_l01_reflexe_conditionnel_p03_q4",
             "type": "mcq",
@@ -569,7 +569,7 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
               "Aucun centre nerveux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Analyse des documents A, B et C de la leçon."
+            "explanation": "Sans cerveau, le réflexe conditionnel disparaît : la nouvelle liaison se forme dans le cerveau."
           }
         },
         {
@@ -640,7 +640,7 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "Le bulbe rachidien"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Corrigé de l'activité d'application de la partie II."
+          "explanation": "La glande salivaire réalise la réponse : c'est l'organe effecteur."
         },
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p03_q3",
@@ -666,7 +666,7 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "Aucun centre nerveux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Analyse des documents A, B et C de la leçon."
+          "explanation": "Sans cerveau, le réflexe conditionnel disparaît : la nouvelle liaison se forme dans le cerveau."
         },
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p03_q5",
@@ -701,18 +701,18 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
       "order": 4,
       "title": "Les avantages des réflexes conditionnels",
       "summary": "Montrer que les réflexes conditionnels permettent l'adaptation, les automatismes, l'éducation de l'homme et le dressage des animaux.",
-      "conceptExplanation": "Les réflexes conditionnels acquis au cours de la vie jouent plusieurs rôles très importants : ils permettent l'adaptation de l'individu au milieu.\nIls donnent naissance à des comportements automatiques tels que la marche, l'écriture, le langage, la lecture, la natation et la conduite d'une voiture, et ils aident l'homme dans la vie.\nIls servent au développement de l'automatisme chez l'homme (exemple : la natation), à l'éducation de l'homme (la langue, l'écriture, la lecture) et au dressage des animaux (chiens de police, chiens pour aveugles, chiens de chasse, perroquets annonceurs).\nL'activité d'application ajoute, chez les animaux : le dressage pour des spectacles et la recherche de drogue ou de bombe ; chez les animaux et chez les hommes : l'apprentissage associatif, les moyens de communication, les signaux des rapports sociaux et l'adaptation individuelle ; chez les hommes : l'habituation et l'acquisition d'automatismes comme la conduite.",
+      "conceptExplanation": "Les réflexes conditionnels acquis au cours de la vie jouent plusieurs rôles très importants : ils permettent l'adaptation de l'individu au milieu.\nIls donnent naissance à des comportements automatiques tels que la marche, l'écriture, le langage, la lecture, la natation et la conduite d'une voiture, et ils aident l'homme dans la vie.\nIls servent au développement de l'automatisme chez l'homme (exemple : la natation), à l'éducation de l'homme (la langue, l'écriture, la lecture) et au dressage des animaux (chiens de police, chiens pour aveugles, chiens de chasse, perroquets annonceurs).\nOn peut aussi citer, chez les animaux : le dressage pour des spectacles et la recherche de drogue ou de bombe ; chez les animaux et chez les hommes : l'apprentissage associatif, les moyens de communication, les signaux des rapports sociaux et l'adaptation individuelle ; chez les hommes : l'habituation et l'acquisition d'automatismes comme la conduite.",
       "keyRule": "Le réflexe conditionnel adapte l'individu à son milieu : automatismes et éducation chez l'homme, dressage chez l'animal.",
       "formulas": [],
       "workedExample": {
-        "title": "Le singe des vols spatiaux (situation d'évaluation)",
+        "title": "Le singe des vols spatiaux",
         "statement": "Un singe appuie sur une touche quand un voyant est allumé pour obtenir de la nourriture. À partir de la 4e série, il n'omet plus jamais d'appuyer. Explique ce résultat.",
         "methodSteps": [
           "L'association régulière du stimulus neutre (la lumière) et du stimulus absolu (la nourriture) a créé une nouvelle liaison nerveuse entre l'aire visuelle et l'aire motrice.",
           "Cette liaison devenue efficace permet au singe d'appuyer directement sur la touche à la vue du voyant.",
           "Le nombre d'omissions passe de 5 en série 1 à 0 dès la série 4."
         ],
-        "conclusion": "Corrigé de la situation d'évaluation : le comportement du singe dès la 4e série est un réflexe conditionnel."
+        "conclusion": "Le voyant, associé à la nourriture, déclenche désormais l'appui sur la touche : dès la 4e série, c'est un réflexe conditionnel."
       },
       "structuredSteps": [
         {
@@ -784,11 +784,11 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "stepTitle": "Le dressage des animaux",
           "stepTheme": "Le dressage des animaux",
           "stepBadge": "Le dressage des animaux",
-          "paragraphText": "Le dressage des animaux repose sur les réflexes conditionnels.\nLa leçon cite les chiens de police, les chiens pour aveugles, les chiens de chasse et les perroquets annonceurs ; l'activité ajoute la recherche de drogue ou de bombe.",
+          "paragraphText": "Le dressage des animaux repose sur les réflexes conditionnels.\nExemples : les chiens de police, les chiens pour aveugles, les chiens de chasse, les perroquets annonceurs et les chiens dressés à rechercher de la drogue ou des bombes.",
           "exercise": {
             "id": "premiere_a1_svt_l01_reflexe_conditionnel_p04_q4",
             "type": "mcq",
-            "prompt": "La recherche de drogue ou de bombe par un chien relève, selon l'activité d'application, d'un avantage des réflexes conditionnels :",
+            "prompt": "La recherche de drogue ou de bombe par un chien dressé est un avantage des réflexes conditionnels :",
             "options": [
               "Uniquement chez les hommes",
               "Chez les animaux",
@@ -796,7 +796,7 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
               "Uniquement en laboratoire"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Corrigé de l'activité de la partie III : la recherche de drogue ou de bombe est classée chez les animaux."
+            "explanation": "C'est un exemple de dressage : un avantage des réflexes conditionnels chez les animaux."
           }
         },
         {
@@ -830,7 +830,7 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_svt_l01_reflexe_conditionnel_p04_q6",
             "type": "mcq",
-            "prompt": "Chez le singe de la situation d'évaluation, dès la 4e série, le comportement observé est :",
+            "prompt": "Un singe appuie sur une touche quand un voyant s'allume pour obtenir de la nourriture ; dès la 4e série, il n'oublie plus jamais. Ce comportement est :",
             "options": [
               "Un réflexe conditionnel",
               "Un réflexe inné",
@@ -838,7 +838,7 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
               "Un hasard sans apprentissage"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Déduction du corrigé de la situation d'évaluation."
+            "explanation": "Le voyant, stimulus d'abord neutre, déclenche seul la réponse apprise : c'est un réflexe conditionnel."
           }
         }
       ],
@@ -885,7 +885,7 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p04_q4",
           "type": "mcq",
-          "prompt": "La recherche de drogue ou de bombe par un chien relève, selon l'activité d'application, d'un avantage des réflexes conditionnels :",
+          "prompt": "La recherche de drogue ou de bombe par un chien dressé est un avantage des réflexes conditionnels :",
           "options": [
             "Uniquement chez les hommes",
             "Chez les animaux",
@@ -893,7 +893,7 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "Uniquement en laboratoire"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Corrigé de l'activité de la partie III : la recherche de drogue ou de bombe est classée chez les animaux."
+          "explanation": "C'est un exemple de dressage : un avantage des réflexes conditionnels chez les animaux."
         },
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p04_q5",
@@ -911,7 +911,7 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p04_q6",
           "type": "mcq",
-          "prompt": "Chez le singe de la situation d'évaluation, dès la 4e série, le comportement observé est :",
+          "prompt": "Un singe appuie sur une touche quand un voyant s'allume pour obtenir de la nourriture ; dès la 4e série, il n'oublie plus jamais. Ce comportement est :",
           "options": [
             "Un réflexe conditionnel",
             "Un réflexe inné",
@@ -919,7 +919,7 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "Un hasard sans apprentissage"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Déduction du corrigé de la situation d'évaluation."
+          "explanation": "Le voyant, stimulus d'abord neutre, déclenche seul la réponse apprise : c'est un réflexe conditionnel."
         }
       ]
     }

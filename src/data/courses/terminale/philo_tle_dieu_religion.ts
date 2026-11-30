@@ -1032,7 +1032,7 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           "stepTitle": "Le texte de Rousseau : attention au contresens",
           "stepTheme": "Le texte de Rousseau : attention au contresens",
           "stepBadge": "Le texte de Rousseau : attention au contresens",
-          "paragraphText": "Texte : Du contrat social, livre IV, chapitre 8, « De la religion civile » (le PDF écrit chapitre 7).\nThèse réelle de Rousseau : la religion de l'Évangile est « sainte, sublime, véritable », mais elle détache les citoyens de l'État ; elle est contraire à l'esprit social.\nLe corrigé du PDF y voit une invitation à pratiquer l'Évangile : c'est un contresens.",
+          "paragraphText": "Texte : Du contrat social, livre IV, chapitre 8, « De la religion civile » (on le cite parfois, à tort, comme le chapitre 7).\nThèse réelle de Rousseau : la religion de l'Évangile est « sainte, sublime, véritable », mais elle détache les citoyens de l'État ; elle est contraire à l'esprit social.\nY voir une invitation à pratiquer l'Évangile est un contresens.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p05_q5",
             "type": "mcq",

@@ -1341,7 +1341,7 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "stepTitle": "Retrouver l'atout naturel",
           "stepTheme": "Retrouver l'atout naturel",
           "stepBadge": "Retrouver l'atout naturel",
-          "paragraphText": "Activité d'application : on te donne une liste d'atouts mélangés.\nApplique la même question à chacun : « Vient-il de la nature ou des hommes ? »\nLa façade maritime, par exemple, est un élément du milieu naturel.\nLa population et les étrangers, eux, sont des atouts humains.",
+          "paragraphText": "À toi de jouer : on te donne une liste d'atouts mélangés.\nPose la même question pour chacun : « Vient-il de la nature ou des hommes ? »\nLa façade maritime, par exemple, est un élément du milieu naturel.\nLa population et les étrangers, eux, sont des atouts humains.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p05_q8",
             "type": "mcq",
@@ -2003,8 +2003,8 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
       "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p08",
       "order": 8,
       "title": "Entraînement type BAC",
-      "summary": "S'entraîner aux consignes de la situation d'évaluation et à la construction d'une courbe de population.",
-      "conceptExplanation": "Une situation d'évaluation se traite en trois consignes.\n« De quoi s'agit-il ? » : une phrase qui nomme le sujet.\n« Explique… » : des faits précis tirés du cours.\n« Partages-tu l'avis… ? Justifie » : une prise de position suivie d'arguments.\nPour une courbe, on applique l'échelle avec soin sur chaque axe.",
+      "summary": "S'entraîner aux consignes des sujets type BAC et à la construction d'une courbe de population.",
+      "conceptExplanation": "Un sujet type BAC se traite en trois consignes.\n« De quoi s'agit-il ? » : une phrase qui nomme le sujet.\n« Explique… » : des faits précis tirés du cours.\n« Partages-tu l'avis… ? Justifie » : une prise de position suivie d'arguments.\nPour une courbe, on applique l'échelle avec soin sur chaque axe.",
       "keyRule": "Au BAC, chaque consigne a sa forme : nommer le sujet, expliquer avec des faits, puis prendre position et justifier.",
       "formulas": [],
       "workedExample": {

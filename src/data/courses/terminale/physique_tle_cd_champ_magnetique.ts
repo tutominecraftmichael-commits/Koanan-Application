@@ -20,7 +20,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
       "order": 1,
       "title": "Mise en évidence des interactions magnétiques",
       "summary": "Pôles de même nom se repoussent, pôles de noms différents s'attirent — pour les aimants comme pour les bobines parcourues par un courant.",
-      "conceptExplanation": "Les expériences du §I montrent les interactions magnétiques : les pôles de même nom de deux aimants se repoussent, les pôles de noms différents s'attirent.\nLe même comportement s'observe avec des bobines parcourues par un courant électrique : les faces de même nom se repoussent, les faces de noms différents s'attirent.\nDans la situation d'apprentissage, une aiguille aimantée dévie lorsqu'elle est proche d'un aimant ou d'une bobine parcourue par un courant : les propriétés du lieu sont modifiées.\nConclusion du résumé : en présence d'un aimant ou d'une bobine parcourue par un courant, on dit qu'il règne un champ magnétique dans la région concernée.",
+      "conceptExplanation": "Les expériences montrent les interactions magnétiques : les pôles de même nom de deux aimants se repoussent, les pôles de noms différents s'attirent.\nLe même comportement s'observe avec des bobines parcourues par un courant électrique : les faces de même nom se repoussent, les faces de noms différents s'attirent.\nUne aiguille aimantée dévie lorsqu'elle est proche d'un aimant ou d'une bobine parcourue par un courant : les propriétés du lieu sont modifiées.\nConclusion : en présence d'un aimant ou d'une bobine parcourue par un courant, on dit qu'il règne un champ magnétique dans la région concernée.",
       "keyRule": "Même nom ⇒ répulsion ; noms différents ⇒ attraction — pour les pôles d'aimants comme pour les faces de bobines.",
       "formulas": [
         {
@@ -30,14 +30,14 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'aiguille aimantée du réparateur (situation d'apprentissage)",
+        "title": "L'aiguille aimantée qui dévie",
         "statement": "Un élève observe qu'une aiguille aimantée dévie près d'un aimant ou d'une bobine parcourue par un courant électrique. Qu'en conclure ?",
         "methodSteps": [
           "L'aiguille aimantée est sensible aux interactions magnétiques : elle s'oriente selon le champ présent.",
           "Sa déviation révèle que l'aimant et la bobine parcourue par un courant modifient les propriétés de l'espace environnant.",
           "Aimants et courants sont donc deux sources de champ magnétique."
         ],
-        "conclusion": "C'est le point de départ du §I du résumé : la mise en évidence expérimentale du champ magnétique."
+        "conclusion": "L'aiguille est soumise à une action magnétique : un aimant comme un courant modifie les propriétés de l'espace qui l'entoure. On dit qu'il y règne un champ magnétique."
       },
       "structuredSteps": [
         {
@@ -46,7 +46,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "stepTitle": "Deux pôles de même nom se repoussent",
           "stepTheme": "Deux pôles de même nom se repoussent",
           "stepBadge": "Deux pôles de même nom se repoussent",
-          "paragraphText": "L'expérience du §I.1 est sans ambiguïté : deux pôles nord, ou deux pôles sud, se repoussent.\nC'est la même règle que pour les charges électriques de même signe.",
+          "paragraphText": "L'expérience est sans ambiguïté : deux pôles nord, ou deux pôles sud, se repoussent.\nC'est la même règle que pour les charges électriques de même signe.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p01_q1",
             "type": "mcq",
@@ -58,7 +58,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Se neutralisent"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la première observation du §I.1 du résumé."
+            "explanation": "Deux pôles de même nom (deux nord ou deux sud) se repoussent."
           }
         },
         {
@@ -79,7 +79,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "N'ont aucun effet l'un sur l'autre"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Deuxième observation du §I.1 : les pôles de noms différents s'attirent."
+            "explanation": "Les pôles de noms différents (nord et sud) s'attirent."
           }
         },
         {
@@ -88,7 +88,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "stepTitle": "Les bobines se comportent comme des aimants",
           "stepTheme": "Les bobines se comportent comme des aimants",
           "stepBadge": "Les bobines se comportent comme des aimants",
-          "paragraphText": "Une bobine parcourue par un courant possède deux faces qui jouent le rôle de pôles.\nLe résumé note que les faces de même nom de deux bobines se repoussent et que les faces de noms différents s'attirent, exactement comme des aimants.",
+          "paragraphText": "Une bobine parcourue par un courant possède deux faces qui jouent le rôle de pôles.\nLes faces de même nom de deux bobines se repoussent et les faces de noms différents s'attirent, exactement comme des aimants.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p01_q3",
             "type": "mcq",
@@ -100,7 +100,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Créent un courant dans l'air"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est l'observation du §I.1 pour les bobines : un courant crée donc un champ magnétique."
+            "explanation": "Une bobine parcourue par un courant agit comme un aimant : un courant crée donc un champ magnétique."
           }
         },
         {
@@ -109,7 +109,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "stepTitle": "La conclusion : il règne un champ magnétique",
           "stepTheme": "La conclusion : il règne un champ magnétique",
           "stepBadge": "La conclusion : il règne un champ magnétique",
-          "paragraphText": "La présence d'un aimant ou d'une bobine parcourue par un courant modifie les propriétés d'un lieu.\nLe résumé conclut : on dit qu'il règne un champ magnétique dans cette région de l'espace.",
+          "paragraphText": "La présence d'un aimant ou d'une bobine parcourue par un courant modifie les propriétés d'un lieu.\nOn dit qu'il règne un champ magnétique dans cette région de l'espace.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p01_q4",
             "type": "mcq",
@@ -121,7 +121,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Un champ magnétique"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la conclusion du §I.2, qui motive la définition de l'espace champ magnétique."
+            "explanation": "Aimants et courants modifient l'espace qui les entoure : c'est ce qui définit un espace champ magnétique."
           }
         },
         {
@@ -130,11 +130,11 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "stepTitle": "L'aiguille aimantée : un détecteur de champ",
           "stepTheme": "L'aiguille aimantée : un détecteur de champ",
           "stepBadge": "L'aiguille aimantée : un détecteur de champ",
-          "paragraphText": "Placée dans un champ magnétique, une aiguille aimantée libre dévie et s'oriente.\nC'est l'observation de la situation d'apprentissage : l'aiguille réagit à l'aimant comme à la bobine alimentée.",
+          "paragraphText": "Placée dans un champ magnétique, une aiguille aimantée libre dévie et s'oriente.\nElle réagit à un aimant comme à une bobine alimentée.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p01_q5",
             "type": "mcq",
-            "prompt": "Dans la situation d'apprentissage, l'aiguille aimantée dévie lorsqu'elle est proche :",
+            "prompt": "Un élève observe qu'une aiguille aimantée dévie. Elle dévie lorsqu'elle est proche :",
             "options": [
               "D'un aimant ou d'une bobine parcourue par un courant électrique",
               "D'un morceau de bois",
@@ -163,7 +163,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Jamais : seuls les aimants en créent"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Toutes les expériences du §I précisent « bobine parcourue par un courant électrique »."
+            "explanation": "Une bobine ne crée de champ magnétique que si elle est parcourue par un courant électrique."
           }
         }
       ],
@@ -179,7 +179,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Se neutralisent"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la première observation du §I.1 du résumé."
+          "explanation": "Deux pôles de même nom (deux nord ou deux sud) se repoussent."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p01_q2",
@@ -192,7 +192,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "N'ont aucun effet l'un sur l'autre"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Deuxième observation du §I.1 : les pôles de noms différents s'attirent."
+          "explanation": "Les pôles de noms différents (nord et sud) s'attirent."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p01_q3",
@@ -205,7 +205,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Créent un courant dans l'air"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est l'observation du §I.1 pour les bobines : un courant crée donc un champ magnétique."
+          "explanation": "Une bobine parcourue par un courant agit comme un aimant : un courant crée donc un champ magnétique."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p01_q4",
@@ -218,12 +218,12 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Un champ magnétique"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la conclusion du §I.2, qui motive la définition de l'espace champ magnétique."
+          "explanation": "Aimants et courants modifient l'espace qui les entoure : c'est ce qui définit un espace champ magnétique."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p01_q5",
           "type": "mcq",
-          "prompt": "Dans la situation d'apprentissage, l'aiguille aimantée dévie lorsqu'elle est proche :",
+          "prompt": "Un élève observe qu'une aiguille aimantée dévie. Elle dévie lorsqu'elle est proche :",
           "options": [
             "D'un aimant ou d'une bobine parcourue par un courant électrique",
             "D'un morceau de bois",
@@ -244,7 +244,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Jamais : seuls les aimants en créent"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Toutes les expériences du §I précisent « bobine parcourue par un courant électrique »."
+          "explanation": "Une bobine ne crée de champ magnétique que si elle est parcourue par un courant électrique."
         }
       ]
     },
@@ -253,7 +253,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
       "order": 2,
       "title": "L'espace champ magnétique et le vecteur B",
       "summary": "Le champ est caractérisé en tout point par le vecteur B : direction de l'aiguille aimantée, sens du sud vers le nord de l'aiguille, valeur en teslas.",
-      "conceptExplanation": "Un espace champ magnétique est une région de l'espace dont les propriétés sont modifiées par la présence d'un aimant ou d'un conducteur parcouru par un courant électrique.\nLes sources de champ magnétique citées par le résumé sont les aimants, les courants et la Terre.\nEn tout point de cet espace, le champ est caractérisé par un vecteur, le vecteur champ magnétique B : son point d'application est le point M considéré, sa direction est celle de l'axe d'une aiguille aimantée placée en M, et son sens va du pôle sud vers le pôle nord de cette aiguille.\nSa valeur se mesure en tesla (T), à l'aide d'un teslamètre.",
+      "conceptExplanation": "Un espace champ magnétique est une région de l'espace dont les propriétés sont modifiées par la présence d'un aimant ou d'un conducteur parcouru par un courant électrique.\nLes sources de champ magnétique sont les aimants, les courants et la Terre.\nEn tout point de cet espace, le champ est caractérisé par un vecteur, le vecteur champ magnétique B : son point d'application est le point M considéré, sa direction est celle de l'axe d'une aiguille aimantée placée en M, et son sens va du pôle sud vers le pôle nord de cette aiguille.\nSa valeur se mesure en tesla (T), à l'aide d'un teslamètre.",
       "keyRule": "B au point M : direction de l'aiguille en M, sens sud → nord de l'aiguille, valeur en tesla (T).",
       "formulas": [
         {
@@ -270,7 +270,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "Direction : celle de l'axe de l'aiguille aimantée en M.",
           "Sens : du pôle sud vers le pôle nord de l'aiguille ; valeur : lue au teslamètre, en teslas."
         ],
-        "conclusion": "Ce sont les quatre caractéristiques du §II.2 du résumé."
+        "conclusion": "Point d'application : M. Direction : celle de l'axe de l'aiguille, horizontale, nord-sud. Sens : du pôle sud vers le pôle nord de l'aiguille, donc vers le nord. Valeur : à mesurer en teslas au teslamètre."
       },
       "structuredSteps": [
         {
@@ -291,7 +291,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Traversée par la lumière uniquement"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §II.1 du résumé."
+            "explanation": "Un espace champ magnétique est une région dont les propriétés sont modifiées par un aimant ou par un courant."
           }
         },
         {
@@ -300,11 +300,11 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "stepTitle": "Les sources de champ magnétique",
           "stepTheme": "Les sources de champ magnétique",
           "stepBadge": "Les sources de champ magnétique",
-          "paragraphText": "Le résumé liste trois sources de champ magnétique.\nLes aimants, les courants électriques, et la Terre elle-même, dont le champ oriente les boussoles.",
+          "paragraphText": "Il existe trois sources de champ magnétique.\nLes aimants, les courants électriques, et la Terre elle-même, dont le champ oriente les boussoles.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p02_q2",
             "type": "mcq",
-            "prompt": "D'après le résumé, les sources de champ magnétique sont :",
+            "prompt": "Les sources de champ magnétique sont :",
             "options": [
               "Les charges électriques immobiles",
               "Les aimants, les courants et la Terre",
@@ -312,7 +312,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Les masses et la gravitation"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les trois sources listées au §II.1 ; une charge immobile ne crée pas de champ magnétique."
+            "explanation": "Les sources de champ magnétique sont les aimants, les courants électriques et la Terre ; une charge immobile ne crée pas de champ magnétique."
           }
         },
         {
@@ -333,7 +333,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Celle du rayon lumineux qui passe en M"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la caractéristique « direction » du §II.2."
+            "explanation": "La direction du champ en un point est celle de l'axe sud-nord d'une petite aiguille aimantée placée en ce point."
           }
         },
         {
@@ -354,7 +354,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Du pôle sud vers le pôle nord de l'aiguille aimantée"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la caractéristique « sens » du §II.2 du résumé."
+            "explanation": "Le vecteur B⃗ va du pôle sud vers le pôle nord de l'aiguille aimantée placée au point considéré."
           }
         },
         {
@@ -363,7 +363,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "stepTitle": "La valeur de B : le tesla et le teslamètre",
           "stepTheme": "La valeur de B : le tesla et le teslamètre",
           "stepBadge": "La valeur de B : le tesla et le teslamètre",
-          "paragraphText": "La valeur (ou norme) du champ magnétique se mesure en tesla, symbole T.\nL'appareil de mesure est le teslamètre, utilisé dans la situation d'évaluation et l'exercice 5 pour relever B en fonction de I.",
+          "paragraphText": "La valeur (ou norme) du champ magnétique se mesure en tesla, symbole T.\nL'appareil de mesure est le teslamètre, qui permet par exemple de relever B en fonction de I dans un solénoïde.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p02_q5",
             "type": "mcq",
@@ -375,7 +375,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "D'une boussole graduée en ampères"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'indication du §II.2 : la valeur de B est mesurée au teslamètre."
+            "explanation": "La valeur de B se mesure au teslamètre, en tesla (T)."
           }
         },
         {
@@ -396,7 +396,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Le pôle nord seulement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la première caractéristique du §II.2 : le champ est une grandeur définie en tout point de l'espace."
+            "explanation": "Le champ magnétique est une grandeur définie en tout point de l'espace."
           }
         }
       ],
@@ -412,12 +412,12 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Traversée par la lumière uniquement"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §II.1 du résumé."
+          "explanation": "Un espace champ magnétique est une région dont les propriétés sont modifiées par un aimant ou par un courant."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p02_q2",
           "type": "mcq",
-          "prompt": "D'après le résumé, les sources de champ magnétique sont :",
+          "prompt": "Les sources de champ magnétique sont :",
           "options": [
             "Les charges électriques immobiles",
             "Les aimants, les courants et la Terre",
@@ -425,7 +425,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Les masses et la gravitation"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les trois sources listées au §II.1 ; une charge immobile ne crée pas de champ magnétique."
+          "explanation": "Les sources de champ magnétique sont les aimants, les courants électriques et la Terre ; une charge immobile ne crée pas de champ magnétique."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p02_q3",
@@ -438,7 +438,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Celle du rayon lumineux qui passe en M"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la caractéristique « direction » du §II.2."
+          "explanation": "La direction du champ en un point est celle de l'axe sud-nord d'une petite aiguille aimantée placée en ce point."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p02_q4",
@@ -451,7 +451,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Du pôle sud vers le pôle nord de l'aiguille aimantée"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la caractéristique « sens » du §II.2 du résumé."
+          "explanation": "Le vecteur B⃗ va du pôle sud vers le pôle nord de l'aiguille aimantée placée au point considéré."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p02_q5",
@@ -464,7 +464,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "D'une boussole graduée en ampères"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'indication du §II.2 : la valeur de B est mesurée au teslamètre."
+          "explanation": "La valeur de B se mesure au teslamètre, en tesla (T)."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p02_q6",
@@ -477,7 +477,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Le pôle nord seulement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la première caractéristique du §II.2 : le champ est une grandeur définie en tout point de l'espace."
+          "explanation": "Le champ magnétique est une grandeur définie en tout point de l'espace."
         }
       ]
     },
@@ -486,7 +486,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
       "order": 3,
       "title": "Lignes de champ et spectres magnétiques",
       "summary": "Une ligne de champ est tangente en chaque point au vecteur B et orientée dans son sens ; leur ensemble forme le spectre magnétique.",
-      "conceptExplanation": "Une ligne de champ est une courbe tangente, en chacun de ses points, au vecteur champ magnétique B, et orientée dans le même sens que B.\nUn spectre magnétique est l'ensemble des lignes de champ d'une source ; le résumé montre ceux de l'aimant droit et de l'aimant en U.\nÀ l'extérieur d'un aimant, les lignes sortent par le pôle nord et rentrent par le pôle sud ; elles ne se coupent jamais.\nLa documentation rappelle que le champ magnétique est une grandeur vectorielle — norme, direction et sens définis en tout point de l'espace — et que sa présence se traduit notamment par la force de Lorentz sur les charges électriques en mouvement.",
+      "conceptExplanation": "Une ligne de champ est une courbe tangente, en chacun de ses points, au vecteur champ magnétique B, et orientée dans le même sens que B.\nUn spectre magnétique est l'ensemble des lignes de champ d'une source ; on connaît notamment ceux de l'aimant droit et de l'aimant en U.\nÀ l'extérieur d'un aimant, les lignes sortent par le pôle nord et rentrent par le pôle sud ; elles ne se coupent jamais.\nLe champ magnétique est une grandeur vectorielle — norme, direction et sens définis en tout point de l'espace — et sa présence se traduit notamment par la force de Lorentz sur les charges électriques en mouvement.",
       "keyRule": "Ligne de champ : tangente à B en tout point, orientée comme B ; lignes serrées = champ intense.",
       "formulas": [
         {
@@ -503,7 +503,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "En un point quelconque, le vecteur B est tangent à la ligne qui y passe.",
           "L'orientation des lignes donne directement le sens de B."
         ],
-        "conclusion": "C'est la lecture des spectres du §II.3, utilisée dans l'exercice 1 pour le solénoïde."
+        "conclusion": "À l'extérieur de l'aimant, les lignes de champ sortent par le pôle nord et rentrent par le pôle sud : le pôle nord est celui d'où partent les lignes, et le sens du champ est celui des flèches des lignes."
       },
       "structuredSteps": [
         {
@@ -524,7 +524,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Qui entoure les charges électriques immobiles"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la définition du §II.3 du résumé."
+            "explanation": "Une ligne de champ est tangente au vecteur B⃗ en chacun de ses points et orientée dans le sens de B⃗."
           }
         },
         {
@@ -533,7 +533,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "stepTitle": "Le spectre magnétique",
           "stepTheme": "Le spectre magnétique",
           "stepBadge": "Le spectre magnétique",
-          "paragraphText": "• Spectre magnétique : ensemble des lignes de champ d'une source donnée.\nLe résumé présente les spectres de l'aimant droit et de l'aimant en U, que l'on visualise classiquement avec de la limaille de fer.",
+          "paragraphText": "• Spectre magnétique : ensemble des lignes de champ d'une source donnée.\nOn connaît notamment les spectres de l'aimant droit et de l'aimant en U, que l'on visualise classiquement avec de la limaille de fer.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p03_q2",
             "type": "mcq",
@@ -545,7 +545,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Le graphique de B en fonction du temps"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition qui suit celle de ligne de champ au §II.3."
+            "explanation": "L'ensemble des lignes de champ d'une source forme son spectre magnétique."
           }
         },
         {
@@ -593,14 +593,14 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "propriete",
-          "stepTitle": "Un champ vectoriel (documentation)",
-          "stepTheme": "Un champ vectoriel (documentation)",
-          "stepBadge": "Un champ vectoriel (documentation)",
-          "paragraphText": "La documentation définit le champ magnétique comme une grandeur ayant le caractère d'un champ vectoriel.\nElle est caractérisée par une norme, une direction et un sens, définis en tout point de l'espace.",
+          "stepTitle": "Un champ vectoriel",
+          "stepTheme": "Un champ vectoriel",
+          "stepBadge": "Un champ vectoriel",
+          "paragraphText": "Le champ magnétique est une grandeur ayant le caractère d'un champ vectoriel.\nEn chaque point, il est représenté par un vecteur.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p03_q5",
             "type": "mcq",
-            "prompt": "D'après la documentation, le champ magnétique est une grandeur vectorielle caractérisée par :",
+            "prompt": "Le champ magnétique est une grandeur vectorielle caractérisée par :",
             "options": [
               "Une norme seulement",
               "Une température et une pression",
@@ -608,20 +608,20 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Une norme, une direction et un sens, en tout point de l'espace"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la première phrase de la documentation (Wikipédia) qui clôt le résumé."
+            "explanation": "Le champ magnétique est un vecteur : il a, en tout point de l'espace, une norme, une direction et un sens."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "propriete",
-          "stepTitle": "La force de Lorentz (documentation)",
-          "stepTheme": "La force de Lorentz (documentation)",
-          "stepBadge": "La force de Lorentz (documentation)",
-          "paragraphText": "La documentation indique que la présence du champ magnétique se traduit par une force sur les charges électriques en mouvement.\nCette force, dite force de Lorentz, est à l'origine de nombreux effets sur les matériaux (ferromagnétisme, paramagnétisme…).",
+          "stepTitle": "La force de Lorentz",
+          "stepTheme": "La force de Lorentz",
+          "stepBadge": "La force de Lorentz",
+          "paragraphText": "La présence du champ magnétique se traduit par une force sur les charges électriques en mouvement : la force de Lorentz.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p03_q6",
             "type": "mcq",
-            "prompt": "D'après la documentation, le champ magnétique exerce la force de Lorentz sur :",
+            "prompt": "Le champ magnétique exerce la force de Lorentz sur :",
             "options": [
               "Les charges électriques en mouvement",
               "Les charges électriques immobiles",
@@ -629,7 +629,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Les photons uniquement"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'effet cité par la documentation ; une charge immobile ne subit pas de force magnétique."
+            "explanation": "La force de Lorentz n'agit que sur des charges en mouvement ; une charge immobile ne subit pas de force magnétique."
           }
         }
       ],
@@ -645,7 +645,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Qui entoure les charges électriques immobiles"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la définition du §II.3 du résumé."
+          "explanation": "Une ligne de champ est tangente au vecteur B⃗ en chacun de ses points et orientée dans le sens de B⃗."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p03_q2",
@@ -658,7 +658,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Le graphique de B en fonction du temps"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition qui suit celle de ligne de champ au §II.3."
+          "explanation": "L'ensemble des lignes de champ d'une source forme son spectre magnétique."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p03_q3",
@@ -689,7 +689,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p03_q5",
           "type": "mcq",
-          "prompt": "D'après la documentation, le champ magnétique est une grandeur vectorielle caractérisée par :",
+          "prompt": "Le champ magnétique est une grandeur vectorielle caractérisée par :",
           "options": [
             "Une norme seulement",
             "Une température et une pression",
@@ -697,12 +697,12 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Une norme, une direction et un sens, en tout point de l'espace"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la première phrase de la documentation (Wikipédia) qui clôt le résumé."
+          "explanation": "Le champ magnétique est un vecteur : il a, en tout point de l'espace, une norme, une direction et un sens."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p03_q6",
           "type": "mcq",
-          "prompt": "D'après la documentation, le champ magnétique exerce la force de Lorentz sur :",
+          "prompt": "Le champ magnétique exerce la force de Lorentz sur :",
           "options": [
             "Les charges électriques en mouvement",
             "Les charges électriques immobiles",
@@ -710,7 +710,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Les photons uniquement"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'effet cité par la documentation ; une charge immobile ne subit pas de force magnétique."
+          "explanation": "La force de Lorentz n'agit que sur des charges en mouvement ; une charge immobile ne subit pas de force magnétique."
         }
       ]
     },
@@ -719,24 +719,24 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
       "order": 4,
       "title": "Le solénoïde et son champ intérieur",
       "summary": "Dans un solénoïde long, le champ intérieur est uniforme, porté par l'axe ; son sens est donné par la règle du bonhomme d'Ampère.",
-      "conceptExplanation": "Un solénoïde est une bobine dont la longueur L est au moins dix fois supérieure à son rayon (L ≥ 10·R).\nÀ l'intérieur d'un solénoïde infiniment long, le champ magnétique est uniforme : sa direction est celle de l'axe du solénoïde.\nSon sens est donné par la règle du bonhomme d'Ampère, ou par les règles de la main droite : le bonhomme, placé sur le fil de sorte que le courant entre par ses pieds et sorte par sa tête, tend le bras gauche dans le sens du vecteur champ.\nLes deux extrémités du solénoïde se comportent comme les pôles d'un aimant : la face par où sortent les lignes de champ est la face nord, l'autre est la face sud (exercice 1).",
+      "conceptExplanation": "Un solénoïde est une bobine dont la longueur L est au moins dix fois supérieure à son rayon (L ≥ 10·R).\nÀ l'intérieur d'un solénoïde infiniment long, le champ magnétique est uniforme : sa direction est celle de l'axe du solénoïde.\nSon sens est donné par la règle du bonhomme d'Ampère, ou par les règles de la main droite : le bonhomme, placé sur le fil de sorte que le courant entre par ses pieds et sorte par sa tête, tend le bras gauche dans le sens du vecteur champ.\nLes deux extrémités du solénoïde se comportent comme les pôles d'un aimant : la face par où sortent les lignes de champ est la face nord, l'autre est la face sud.",
       "keyRule": "Solénoïde : champ intérieur uniforme, direction = l'axe, sens = règle du bonhomme d'Ampère ; face de sortie des lignes = face nord.",
       "formulas": [
         {
           "name": "Condition de solénoïde",
           "formula": "L \\geq 10 \\times R",
-          "note": "L longueur de la bobine, R son rayon : c'est la définition du §II.4.1."
+          "note": "L longueur de la bobine, R son rayon : le solénoïde est dit long quand L est grand devant R."
         }
       ],
       "workedExample": {
-        "title": "Nommer les faces d'un solénoïde (exercice 1)",
+        "title": "Nommer les faces d'un solénoïde",
         "statement": "Sur le schéma d'un solénoïde parcouru par un courant, comment identifier la face nord et la face sud ?",
         "methodSteps": [
           "On représente d'abord les lignes de champ à l'intérieur du solénoïde, parallèles à son axe.",
           "On oriente ces lignes avec la règle du bonhomme d'Ampère, selon le sens du courant.",
           "La face par laquelle les lignes sortent du solénoïde est la face nord ; celle par laquelle elles entrent est la face sud."
         ],
-        "conclusion": "C'est la correction de l'exercice 1 : face nord du côté de la sortie des lignes, face sud du côté de l'entrée."
+        "conclusion": "On détermine le sens de B⃗ à l'intérieur par la règle du bonhomme d'Ampère : la face par où sortent les lignes de champ est la face nord, celle par où elles entrent est la face sud."
       },
       "structuredSteps": [
         {
@@ -757,7 +757,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "La longueur est égale au diamètre"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §II.4.1, redemandée à la question 1.1 de la situation d'évaluation."
+            "explanation": "Un solénoïde est une bobine dont la longueur est au moins dix fois son rayon (L ≥ 10·R)."
           }
         },
         {
@@ -778,7 +778,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Maximal aux extrémités seulement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la propriété du §II.4.1 : B garde même direction, même sens et même valeur à l'intérieur."
+            "explanation": "À l'intérieur d'un long solénoïde, B garde même direction, même sens et même valeur : le champ est uniforme."
           }
         },
         {
@@ -787,7 +787,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "stepTitle": "La direction : celle de l'axe",
           "stepTheme": "La direction : celle de l'axe",
           "stepBadge": "La direction : celle de l'axe",
-          "paragraphText": "La direction du champ intérieur est celle de l'axe du solénoïde.\nUne aiguille aimantée placée au centre s'aligne donc sur cet axe, comme dans l'exercice 4.",
+          "paragraphText": "La direction du champ intérieur est celle de l'axe du solénoïde.\nUne aiguille aimantée placée au centre s'aligne donc sur cet axe.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p04_q3",
             "type": "mcq",
@@ -799,7 +799,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Verticale dans tous les cas"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la première caractéristique du champ intérieur donnée au §II.4.1."
+            "explanation": "Le champ intérieur a pour direction l'axe du solénoïde."
           }
         },
         {
@@ -820,7 +820,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Son bras gauche tendu, le courant entrant par ses pieds et sortant par sa tête"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est le N.B. du résumé, sous le §II.4 : on peut aussi utiliser les règles de la main droite."
+            "explanation": "Le bonhomme d'Ampère, traversé par le courant des pieds vers la tête et regardant l'intérieur, tend le bras gauche dans le sens de B⃗ (on peut aussi utiliser la règle de la main droite)."
           }
         },
         {
@@ -829,7 +829,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "stepTitle": "Les faces nord et sud du solénoïde",
           "stepTheme": "Les faces nord et sud du solénoïde",
           "stepBadge": "Les faces nord et sud du solénoïde",
-          "paragraphText": "Comme un aimant, le solénoïde possède une face nord et une face sud.\nLes lignes de champ sortent par la face nord et entrent par la face sud : c'est ce que demande l'exercice 1 sur le schéma.",
+          "paragraphText": "Comme un aimant, le solénoïde possède une face nord et une face sud.\nLes lignes de champ sortent par la face nord et entrent par la face sud.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p04_q5",
             "type": "mcq",
@@ -841,7 +841,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Qui ne laisse passer aucune ligne"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'identification faite dans la correction de l'exercice 1."
+            "explanation": "Comme pour un aimant, les lignes de champ sortent par la face nord."
           }
         },
         {
@@ -878,7 +878,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "La longueur est égale au diamètre"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §II.4.1, redemandée à la question 1.1 de la situation d'évaluation."
+          "explanation": "Un solénoïde est une bobine dont la longueur est au moins dix fois son rayon (L ≥ 10·R)."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p04_q2",
@@ -891,7 +891,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Maximal aux extrémités seulement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la propriété du §II.4.1 : B garde même direction, même sens et même valeur à l'intérieur."
+          "explanation": "À l'intérieur d'un long solénoïde, B garde même direction, même sens et même valeur : le champ est uniforme."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p04_q3",
@@ -904,7 +904,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Verticale dans tous les cas"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la première caractéristique du champ intérieur donnée au §II.4.1."
+          "explanation": "Le champ intérieur a pour direction l'axe du solénoïde."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p04_q4",
@@ -917,7 +917,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Son bras gauche tendu, le courant entrant par ses pieds et sortant par sa tête"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est le N.B. du résumé, sous le §II.4 : on peut aussi utiliser les règles de la main droite."
+          "explanation": "Le bonhomme d'Ampère, traversé par le courant des pieds vers la tête et regardant l'intérieur, tend le bras gauche dans le sens de B⃗ (on peut aussi utiliser la règle de la main droite)."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p04_q5",
@@ -930,7 +930,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Qui ne laisse passer aucune ligne"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'identification faite dans la correction de l'exercice 1."
+          "explanation": "Comme pour un aimant, les lignes de champ sortent par la face nord."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p04_q6",
@@ -952,7 +952,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
       "order": 5,
       "title": "La valeur du champ dans un solénoïde : B = μ₀·n·I",
       "summary": "B = μ₀·(N/L)·I = μ₀·n·I, avec μ₀ = 4π × 10⁻⁷ SI : le champ est proportionnel à l'intensité et au nombre de spires par mètre.",
-      "conceptExplanation": "La valeur du champ à l'intérieur d'un solénoïde est B = μ₀·(N/L)·I, où N est le nombre de spires, L la longueur et I l'intensité du courant.\nEn introduisant le nombre de spires par mètre n = N/L, on écrit plus simplement B = μ₀·n·I.\nLa constante μ₀ est la perméabilité du vide : μ₀ = 4π × 10⁻⁷ en unités SI.\nDans l'exercice d'application, n = 1000 spires/m et I = 2,0 A donnent B = 2,5 × 10⁻³ T ; dans l'exercice 3, un champ de 12,0 mT sous 2,5 A correspond à n = 3819 spires/m, soit N = 3055 spires pour 80 cm, et doubler B (24 mT) exige de doubler le courant (I' = 5 A).",
+      "conceptExplanation": "La valeur du champ à l'intérieur d'un solénoïde est B = μ₀·(N/L)·I, où N est le nombre de spires, L la longueur et I l'intensité du courant.\nEn introduisant le nombre de spires par mètre n = N/L, on écrit plus simplement B = μ₀·n·I.\nLa constante μ₀ est la perméabilité du vide : μ₀ = 4π × 10⁻⁷ en unités SI.\nExemples : n = 1000 spires/m et I = 2,0 A donnent B = 2,5 × 10⁻³ T ; un champ de 12,0 mT sous 2,5 A correspond à n = 3819 spires/m, soit N = 3055 spires pour 80 cm, et doubler B (24 mT) exige de doubler le courant (I' = 5 A).",
       "keyRule": "B = μ₀·n·I : proportionnel à I et à n ; sans courant, pas de champ.",
       "formulas": [
         {
@@ -962,14 +962,14 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'exercice 3 : retrouver n, N puis I'",
+        "title": "Retrouver n, N puis I'",
         "statement": "Un solénoïde de longueur l = 80 cm, parcouru par I = 2,5 A, génère un champ B = 12,0 mT. Détermine n, puis N, puis l'intensité I' qui donnerait B = 24 mT.",
         "methodSteps": [
           "De B = μ₀·n·I, on tire n = 3819 spires/m.",
           "Le nombre total de spires est N = n·l = 3055 spires.",
           "B étant proportionnel à I, doubler B impose I' = 5 A."
         ],
-        "conclusion": "Ce sont les trois résultats de la solution de l'exercice 3."
+        "conclusion": "n = B/(μ₀·I) = 12,0 × 10⁻³ / (4π × 10⁻⁷ × 2,5) ≈ 3819 spires/m ; N = n·l = 3819 × 0,80 ≈ 3055 spires ; B est proportionnel à I, donc pour 24 mT il faut I' = 2 × 2,5 = 5 A."
       },
       "structuredSteps": [
         {
@@ -990,7 +990,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "$B = \\mu_0 n/I$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la formule du §II.4.1, avec n le nombre de spires par mètre."
+            "explanation": "B = μ₀ n I, avec n le nombre de spires par mètre."
           }
         },
         {
@@ -1011,16 +1011,16 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "μ₀ = 9 × 10⁹ SI"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la donnée rappelée dans tout le résumé et ses exercices."
+            "explanation": "La perméabilité du vide vaut μ₀ = 4π × 10⁻⁷ SI."
           }
         },
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice d'application : n = 1000 spires/m, I = 2 A",
-          "stepTheme": "L'exercice d'application : n = 1000 spires/m, I = 2 A",
-          "stepBadge": "L'exercice d'application : n = 1000 spires/m, I = 2 A",
-          "paragraphText": "Pour le solénoïde de l'exercice d'application (n = 1000 spires par mètre, I = 2,0 A), l'application de la formule donne un champ de l'ordre du millitesla.\nOn trouve B = μ₀·n·I = 2,5 × 10⁻³ T.",
+          "stepTitle": "Un solénoïde de 1000 spires/m parcouru par 2 A",
+          "stepTheme": "Un solénoïde de 1000 spires/m parcouru par 2 A",
+          "stepBadge": "Un solénoïde de 1000 spires/m parcouru par 2 A",
+          "paragraphText": "Exemple : pour un solénoïde de n = 1000 spires par mètre parcouru par I = 2,0 A, l'application de la formule donne un champ de l'ordre du millitesla.\nOn trouve B = μ₀·n·I = 4π × 10⁻⁷ × 1000 × 2 ≈ 2,5 × 10⁻³ T.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p05_q3",
             "type": "mcq",
@@ -1041,7 +1041,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "stepTitle": "B est proportionnel à I",
           "stepTheme": "B est proportionnel à I",
           "stepBadge": "B est proportionnel à I",
-          "paragraphText": "À solénoïde donné, n et μ₀ sont constants : B est donc proportionnel à l'intensité du courant.\nDoubler le courant double le champ, comme dans l'exercice 3 où passer de 12 mT à 24 mT exige de passer de 2,5 A à 5 A.",
+          "paragraphText": "À solénoïde donné, n et μ₀ sont constants : B est donc proportionnel à l'intensité du courant.\nDoubler le courant double le champ : par exemple, passer de 12 mT à 24 mT exige de passer de 2,5 A à 5 A.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p05_q4",
             "type": "mcq",
@@ -1053,20 +1053,20 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Doubler l'intensité du courant"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "B = μ₀·n·I est proportionnel à I : c'est la conclusion de la question 3 de l'exercice 3."
+            "explanation": "B = μ₀·n·I est proportionnel à I : pour doubler B, on double I."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 3 : le nombre de spires par mètre",
-          "stepTheme": "L'exercice 3 : le nombre de spires par mètre",
-          "stepBadge": "L'exercice 3 : le nombre de spires par mètre",
-          "paragraphText": "De la mesure B = 12,0 mT sous I = 2,5 A, la solution de l'exercice 3 déduit n = 3819 spires/m.\nPour une longueur de 80 cm, cela représente un total de N = 3055 spires.",
+          "stepTitle": "Le nombre de spires par mètre",
+          "stepTheme": "Le nombre de spires par mètre",
+          "stepBadge": "Le nombre de spires par mètre",
+          "paragraphText": "Exemple : un solénoïde de 80 cm crée B = 12,0 mT sous I = 2,5 A ; on en déduit n = B/(μ₀·I) = 3819 spires/m.\nPour une longueur de 80 cm, cela représente un total de N = 3055 spires.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p05_q5",
             "type": "mcq",
-            "prompt": "Le nombre de spires par mètre du solénoïde de l'exercice 3 (B = 12,0 mT ; I = 2,5 A) vaut environ :",
+            "prompt": "Un solénoïde parcouru par I = 2,5 A crée à l'intérieur un champ B = 12,0 mT (μ₀ = 4π × 10⁻⁷ SI). Son nombre de spires par mètre vaut environ :",
             "options": [
               "3819 spires/m",
               "1000 spires/m",
@@ -1074,7 +1074,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "1592 spires/m"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "n = B/(μ₀·I) donne 3819 spires/m ; 3055 est le nombre total N de spires, et 1592 celui de la situation d'évaluation."
+            "explanation": "n = B/(μ₀·I) = 0,012 / (4π × 10⁻⁷ × 2,5) ≈ 3819 spires/m."
           }
         },
         {
@@ -1095,7 +1095,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "n = N − L"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la relation utilisée dans la situation d'évaluation : N = n·L."
+            "explanation": "Par définition, n = N/L (spires par mètre) ; inversement N = n·L."
           }
         }
       ],
@@ -1111,7 +1111,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "$B = \\mu_0 n/I$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la formule du §II.4.1, avec n le nombre de spires par mètre."
+          "explanation": "B = μ₀ n I, avec n le nombre de spires par mètre."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p05_q2",
@@ -1124,7 +1124,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "μ₀ = 9 × 10⁹ SI"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la donnée rappelée dans tout le résumé et ses exercices."
+          "explanation": "La perméabilité du vide vaut μ₀ = 4π × 10⁻⁷ SI."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p05_q3",
@@ -1150,12 +1150,12 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Doubler l'intensité du courant"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "B = μ₀·n·I est proportionnel à I : c'est la conclusion de la question 3 de l'exercice 3."
+          "explanation": "B = μ₀·n·I est proportionnel à I : pour doubler B, on double I."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p05_q5",
           "type": "mcq",
-          "prompt": "Le nombre de spires par mètre du solénoïde de l'exercice 3 (B = 12,0 mT ; I = 2,5 A) vaut environ :",
+          "prompt": "Un solénoïde parcouru par I = 2,5 A crée à l'intérieur un champ B = 12,0 mT (μ₀ = 4π × 10⁻⁷ SI). Son nombre de spires par mètre vaut environ :",
           "options": [
             "3819 spires/m",
             "1000 spires/m",
@@ -1163,7 +1163,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "1592 spires/m"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "n = B/(μ₀·I) donne 3819 spires/m ; 3055 est le nombre total N de spires, et 1592 celui de la situation d'évaluation."
+          "explanation": "n = B/(μ₀·I) = 0,012 / (4π × 10⁻⁷ × 2,5) ≈ 3819 spires/m."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p05_q6",
@@ -1176,7 +1176,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "n = N − L"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la relation utilisée dans la situation d'évaluation : N = n·L."
+          "explanation": "Par définition, n = N/L (spires par mètre) ; inversement N = n·L."
         }
       ]
     },
@@ -1185,7 +1185,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
       "order": 6,
       "title": "Mesures et compositions de champs",
       "summary": "La courbe B = f(I) permet de déterminer n et N d'un solénoïde inconnu ; le champ terrestre se compose vectoriellement avec celui du solénoïde.",
-      "conceptExplanation": "Dans la situation d'évaluation, on mesure B à l'intérieur d'un solénoïde pour plusieurs intensités : la courbe B = f(I) est une droite passant par l'origine, ce qui montre que B est proportionnel à I.\nLe coefficient de proportionnalité vaut k = 2 × 10⁻³ T/A ; par identification avec B = μ₀·n·I, on obtient n = 1592 spires/m, puis N = n·L = 637 spires pour L = 40 cm, soit environ 160 spires par couche pour un bobinage en 4 couches.\nDans l'exercice 4, une aiguille placée au centre d'un solénoïde dévie de α = 30° sous l'effet combiné du champ du solénoïde et du champ magnétique terrestre Bh = 2 × 10⁻⁵ T, perpendiculaire à l'axe : le champ du solénoïde vaut B₀ = Bh·tan α = 1,15 × 10⁻⁵ T et le champ résultant 2,3 × 10⁻⁵ T.",
+      "conceptExplanation": "Exemple : on mesure B à l'intérieur d'un solénoïde pour plusieurs intensités : la courbe B = f(I) est une droite passant par l'origine, ce qui montre que B est proportionnel à I.\nLe coefficient de proportionnalité vaut k = 2 × 10⁻³ T/A ; par identification avec B = μ₀·n·I, on obtient n = 1592 spires/m, puis N = n·L = 637 spires pour L = 40 cm, soit environ 160 spires par couche pour un bobinage en 4 couches.\nAutre exemple : une aiguille placée au centre d'un solénoïde dévie de α = 30° sous l'effet combiné du champ du solénoïde et du champ magnétique terrestre Bh = 2 × 10⁻⁵ T, perpendiculaire à l'axe : le champ du solénoïde vaut B₀ = Bh·tan α = 1,15 × 10⁻⁵ T et le champ résultant 2,3 × 10⁻⁵ T.",
       "keyRule": "B = f(I) droite par l'origine ⇒ k = μ₀·n ; deux champs perpendiculaires se composent par Pythagore.",
       "formulas": [
         {
@@ -1196,18 +1196,18 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         {
           "name": "Composition avec le champ terrestre",
           "formula": "B_0 = B_h \\tan\\alpha \\quad ; \\quad B = \\sqrt{B_0^2 + B_h^2}",
-          "note": "Cas de l'exercice 4 : les deux champs sont perpendiculaires."
+          "note": "Cas où les deux champs sont perpendiculaires."
         }
       ],
       "workedExample": {
-        "title": "Le solénoïde inconnu de la situation d'évaluation",
+        "title": "Un solénoïde inconnu",
         "statement": "Un solénoïde de longueur L = 40 cm, bobiné en 4 couches, donne les mesures B = 1,00 mT pour I = 0,5 A, 2,00 mT pour 1 A, jusqu'à 5,95 mT pour 3 A. Détermine k, n, N et le nombre de spires par couche.",
         "methodSteps": [
           "La courbe B = f(I) est une droite par l'origine : B est proportionnel à I, de coefficient k = 2 × 10⁻³ T/A.",
           "Par identification avec μ₀·n, on trouve n = 1592 spires/m.",
           "N = n·L = 637 spires au total, soit environ 160 spires par couche."
         ],
-        "conclusion": "Ce sont les résultats des questions 4.1 à 4.4 de la situation d'évaluation."
+        "conclusion": "Pente : k = B/I = 2,00 × 10⁻³ / 1 = 2 × 10⁻³ T/A. n = k/μ₀ = 2 × 10⁻³ / (4π × 10⁻⁷) ≈ 1592 spires/m. N = n·L = 1592 × 0,40 ≈ 637 spires, soit environ 637/4 ≈ 160 spires par couche."
       },
       "structuredSteps": [
         {
@@ -1216,7 +1216,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "stepTitle": "La droite B = f(I) prouve la proportionnalité",
           "stepTheme": "La droite B = f(I) prouve la proportionnalité",
           "stepBadge": "La droite B = f(I) prouve la proportionnalité",
-          "paragraphText": "Les points expérimentaux de la situation d'évaluation s'alignent sur une droite passant par l'origine.\nC'est la signature graphique d'une proportionnalité : B = k·I, avec k constant pour le solénoïde étudié.",
+          "paragraphText": "Les points expérimentaux B = f(I) d'un solénoïde s'alignent sur une droite passant par l'origine.\nC'est la signature graphique d'une proportionnalité : B = k·I, avec k constant pour le solénoïde étudié.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p06_q1",
             "type": "mcq",
@@ -1228,7 +1228,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "B est proportionnel au carré de I"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la question 3 de la situation d'évaluation, reprise à l'exercice 5 partie B."
+            "explanation": "Une droite passant par l'origine traduit une proportionnalité : B = k·I."
           }
         },
         {
@@ -1241,7 +1241,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p06_q2",
             "type": "mcq",
-            "prompt": "Dans la situation d'évaluation, le nombre de spires par mètre et le nombre total de spires valent :",
+            "prompt": "Un solénoïde de longueur L = 40 cm a une courbe B = f(I) de pente k = 2 × 10⁻³ T/A (μ₀ = 4π × 10⁻⁷ SI). Son nombre de spires par mètre et son nombre total de spires valent :",
             "options": [
               "n = 637 spires/m et N = 1592",
               "n = 1592 spires/m et N = 637",
@@ -1249,7 +1249,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "n = 3819 spires/m et N = 3055"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "n = k/μ₀ = 1592 spires/m et N = n·L avec L = 0,4 m (questions 4.2 et 4.3) ; 3819 et 3055 appartiennent à l'exercice 3."
+            "explanation": "n = k/μ₀ ≈ 1592 spires/m et N = n·L = 1592 × 0,4 ≈ 637 spires."
           }
         },
         {
@@ -1258,11 +1258,11 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "stepTitle": "Le nombre de spires par couche",
           "stepTheme": "Le nombre de spires par couche",
           "stepBadge": "Le nombre de spires par couche",
-          "paragraphText": "Le bobinage de la situation est réparti sur quatre couches superposées.\nEn divisant le nombre total de spires par le nombre de couches, la solution obtient environ 160 spires par couche.",
+          "paragraphText": "Exemple : un bobinage de 637 spires est réparti sur quatre couches superposées.\nEn divisant le nombre total de spires par le nombre de couches, on obtient environ 160 spires par couche.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p06_q3",
             "type": "mcq",
-            "prompt": "Le solénoïde de la situation (637 spires en 4 couches) compte environ, par couche :",
+            "prompt": "Un solénoïde compte 637 spires, bobinées en 4 couches identiques. Le nombre de spires par couche vaut environ :",
             "options": [
               "637 spires",
               "40 spires",
@@ -1270,7 +1270,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "1592 spires"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Question 4.4 : on répartit les 637 spires sur les 4 couches."
+            "explanation": "On répartit les 637 spires sur les 4 couches : 637 ÷ 4 ≈ 160 spires par couche."
           }
         },
         {
@@ -1279,11 +1279,11 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "stepTitle": "Sans courant, il reste le champ terrestre",
           "stepTheme": "Sans courant, il reste le champ terrestre",
           "stepBadge": "Sans courant, il reste le champ terrestre",
-          "paragraphText": "Dans l'exercice 4, en l'absence de courant, l'aiguille au centre du solénoïde indique la direction du seul champ présent.\nLa solution nomme ce champ : il s'agit du champ magnétique terrestre, de valeur Bh = 2 × 10⁻⁵ T.",
+          "paragraphText": "Exemple : en l'absence de courant, une aiguille placée au centre d'un solénoïde indique la direction du seul champ présent.\nCe champ est le champ magnétique terrestre, de composante horizontale Bh = 2 × 10⁻⁵ T.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p06_q4",
             "type": "mcq",
-            "prompt": "Au centre du solénoïde de l'exercice 4, sans courant, le champ présent est :",
+            "prompt": "Une aiguille aimantée est placée au centre d'un solénoïde dans lequel ne passe aucun courant. Le champ qui l'oriente est :",
             "options": [
               "Le champ du solénoïde éteint",
               "Un champ nul",
@@ -1291,7 +1291,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Le champ magnétique terrestre, Bh = 2 × 10⁻⁵ T"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la réponse à la question 1 de l'exercice 4 : la Terre est l'une des sources listées au §II.1."
+            "explanation": "Sans courant, le solénoïde ne crée aucun champ : il ne reste que le champ magnétique terrestre (Bh ≈ 2 × 10⁻⁵ T)."
           }
         },
         {
@@ -1304,7 +1304,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p06_q5",
             "type": "mcq",
-            "prompt": "L'aiguille de l'exercice 4 dévie parce que :",
+            "prompt": "Une aiguille placée au centre d'un solénoïde perpendiculaire au champ terrestre dévie quand on fait passer un courant. Elle dévie parce que :",
             "options": [
               "Le champ terrestre disparaît",
               "Le champ résultant, combinaison du champ terrestre et de celui du solénoïde, a changé de direction",
@@ -1312,20 +1312,20 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
               "Le solénoïde devient un aimant permanent"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la justification de la question 2 de l'exercice 4 : B = B₀ + Bh (somme vectorielle)."
+            "explanation": "Le champ résultant est la somme vectorielle B⃗ = B⃗₀ + B⃗h : sa direction n'est plus celle du seul champ terrestre."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Les valeurs de l'exercice 4 (α = 30°)",
-          "stepTheme": "Les valeurs de l'exercice 4 (α = 30°)",
-          "stepBadge": "Les valeurs de l'exercice 4 (α = 30°)",
-          "paragraphText": "Avec Bh = 2 × 10⁻⁵ T et une déviation de 30°, la solution calcule le champ du solénoïde B₀ = Bh·tan α.\nElle obtient B₀ = 1,15 × 10⁻⁵ T, et un champ résultant de 2,3 × 10⁻⁵ T.",
+          "stepTitle": "Une aiguille déviée de 30°",
+          "stepTheme": "Une aiguille déviée de 30°",
+          "stepBadge": "Une aiguille déviée de 30°",
+          "paragraphText": "Exemple : avec Bh = 2 × 10⁻⁵ T et une déviation de 30°, le champ du solénoïde vaut B₀ = Bh·tan α.\nOn obtient B₀ = 1,15 × 10⁻⁵ T, et un champ résultant de √(B₀² + Bh²) ≈ 2,3 × 10⁻⁵ T.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p06_q6",
             "type": "mcq",
-            "prompt": "Le champ créé par le solénoïde dans l'exercice 4 (déviation de 30°, Bh = 2 × 10⁻⁵ T) vaut environ :",
+            "prompt": "Au centre d'un solénoïde dont l'axe est perpendiculaire au champ terrestre (Bh = 2 × 10⁻⁵ T), une aiguille dévie de 30° quand le courant passe. Le champ créé par le solénoïde vaut environ :",
             "options": [
               "1,15 × 10⁻⁵ T",
               "2,3 × 10⁻⁵ T",
@@ -1349,12 +1349,12 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "B est proportionnel au carré de I"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la question 3 de la situation d'évaluation, reprise à l'exercice 5 partie B."
+          "explanation": "Une droite passant par l'origine traduit une proportionnalité : B = k·I."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p06_q2",
           "type": "mcq",
-          "prompt": "Dans la situation d'évaluation, le nombre de spires par mètre et le nombre total de spires valent :",
+          "prompt": "Un solénoïde de longueur L = 40 cm a une courbe B = f(I) de pente k = 2 × 10⁻³ T/A (μ₀ = 4π × 10⁻⁷ SI). Son nombre de spires par mètre et son nombre total de spires valent :",
           "options": [
             "n = 637 spires/m et N = 1592",
             "n = 1592 spires/m et N = 637",
@@ -1362,12 +1362,12 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "n = 3819 spires/m et N = 3055"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "n = k/μ₀ = 1592 spires/m et N = n·L avec L = 0,4 m (questions 4.2 et 4.3) ; 3819 et 3055 appartiennent à l'exercice 3."
+          "explanation": "n = k/μ₀ ≈ 1592 spires/m et N = n·L = 1592 × 0,4 ≈ 637 spires."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p06_q3",
           "type": "mcq",
-          "prompt": "Le solénoïde de la situation (637 spires en 4 couches) compte environ, par couche :",
+          "prompt": "Un solénoïde compte 637 spires, bobinées en 4 couches identiques. Le nombre de spires par couche vaut environ :",
           "options": [
             "637 spires",
             "40 spires",
@@ -1375,12 +1375,12 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "1592 spires"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Question 4.4 : on répartit les 637 spires sur les 4 couches."
+          "explanation": "On répartit les 637 spires sur les 4 couches : 637 ÷ 4 ≈ 160 spires par couche."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p06_q4",
           "type": "mcq",
-          "prompt": "Au centre du solénoïde de l'exercice 4, sans courant, le champ présent est :",
+          "prompt": "Une aiguille aimantée est placée au centre d'un solénoïde dans lequel ne passe aucun courant. Le champ qui l'oriente est :",
           "options": [
             "Le champ du solénoïde éteint",
             "Un champ nul",
@@ -1388,12 +1388,12 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Le champ magnétique terrestre, Bh = 2 × 10⁻⁵ T"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la réponse à la question 1 de l'exercice 4 : la Terre est l'une des sources listées au §II.1."
+          "explanation": "Sans courant, le solénoïde ne crée aucun champ : il ne reste que le champ magnétique terrestre (Bh ≈ 2 × 10⁻⁵ T)."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p06_q5",
           "type": "mcq",
-          "prompt": "L'aiguille de l'exercice 4 dévie parce que :",
+          "prompt": "Une aiguille placée au centre d'un solénoïde perpendiculaire au champ terrestre dévie quand on fait passer un courant. Elle dévie parce que :",
           "options": [
             "Le champ terrestre disparaît",
             "Le champ résultant, combinaison du champ terrestre et de celui du solénoïde, a changé de direction",
@@ -1401,12 +1401,12 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "Le solénoïde devient un aimant permanent"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la justification de la question 2 de l'exercice 4 : B = B₀ + Bh (somme vectorielle)."
+          "explanation": "Le champ résultant est la somme vectorielle B⃗ = B⃗₀ + B⃗h : sa direction n'est plus celle du seul champ terrestre."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p06_q6",
           "type": "mcq",
-          "prompt": "Le champ créé par le solénoïde dans l'exercice 4 (déviation de 30°, Bh = 2 × 10⁻⁵ T) vaut environ :",
+          "prompt": "Au centre d'un solénoïde dont l'axe est perpendiculaire au champ terrestre (Bh = 2 × 10⁻⁵ T), une aiguille dévie de 30° quand le courant passe. Le champ créé par le solénoïde vaut environ :",
           "options": [
             "1,15 × 10⁻⁵ T",
             "2,3 × 10⁻⁵ T",

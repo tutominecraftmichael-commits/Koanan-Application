@@ -22,14 +22,14 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
       "keyRule": "Séismes et volcans se concentrent dans les mêmes zones instables, qui délimitent les plaques lithosphériques.",
       "formulas": [],
       "workedExample": {
-        "title": "Identifier les plaques sur le document de la leçon",
-        "statement": "Le document présente quelques plaques lithosphériques désignées par des chiffres de 1 à 8. Associe chaque plaque à sa dénomination.",
+        "title": "Nommer les grandes plaques lithosphériques",
+        "statement": "La surface de la Terre est découpée en grandes plaques lithosphériques. Cite huit de ces plaques.",
         "methodSteps": [
-          "Le corrigé donne : 1 égale plaque pacifique et 2 égale plaque nord-américaine.",
+          "On peut commencer par les deux plus vastes autour du Pacifique : la plaque pacifique et la plaque nord-américaine.",
           "3 égale plaque africaine et 4 égale plaque Nazca.",
           "5 égale plaque australo-indienne, 6 égale plaque sud-américaine, 7 égale plaque antarctique et 8 égale plaque eurasiatique."
         ],
-        "conclusion": "Ce sont les associations du corrigé de l’activité d’application de la partie I."
+        "conclusion": "Par exemple : plaques eurasiatique, africaine, nord-américaine, sud-américaine, pacifique, indo-australienne, antarctique et de Nazca."
       },
       "structuredSteps": [
         {
@@ -249,15 +249,15 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
       "keyRule": "Au niveau du rift, l’accrétion crée une nouvelle croûte océanique et provoque l’expansion des fonds océaniques.",
       "formulas": [],
       "workedExample": {
-        "title": "Compléter le texte sur les fonds océaniques de l’activité 1",
-        "statement": "Complète le texte de l’activité d’application 1 avec les mots proposés : fossé, dorsale, basaltique, sédiments, accrétion, expansion, tectonique des plaques.",
+        "title": "Compléter un texte sur les fonds océaniques",
+        "statement": "Complète avec les mots fossé, dorsale, basaltique, sédiments, accrétion, expansion, tectonique des plaques : « Au milieu des océans, la … est une chaîne sous-marine creusée en son axe d'un … ; le plancher océanique, de nature …, est recouvert de … ; à la dorsale, la fabrication de nouveau plancher est l'… ; elle entraîne l'… des fonds océaniques, expliquée par la théorie de la … ».",
         "methodSteps": [
           "Au centre de l’océan Atlantique, on observe une large surélévation avec à sa crête un fossé profond : c’est la dorsale.",
           "Les bassins océaniques sont de nature basaltique et recouverts de sédiments.",
           "Au niveau du rift sont émises des laves basaltiques : cette émission est appelée accrétion.",
           "On observe ainsi une expansion des fonds océaniques ; les mouvements des plaques sont appelés tectonique des plaques."
         ],
-        "conclusion": "Ce sont les réponses du corrigé de l’activité d’application 1 de la leçon."
+        "conclusion": "Dorsale, fossé, basaltique, sédiments, accrétion, expansion, tectonique des plaques."
       },
       "structuredSteps": [
         {
@@ -299,7 +299,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
               "Constitués uniquement de sédiments"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les définitions des reliefs données dans l’analyse des documents."
+            "explanation": "Les talus sont des reliefs à forte pente situés aux limites océans-continents."
           }
         },
         {
@@ -320,7 +320,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
               "Granites et calcaires uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est l’ordre donné dans l’analyse des documents sur les fonds océaniques."
+            "explanation": "Du bas vers le haut : péridotites, gabbros, basaltes, puis sédiments."
           }
         },
         {
@@ -412,7 +412,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
             "Constitués uniquement de sédiments"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les définitions des reliefs données dans l’analyse des documents."
+          "explanation": "Les talus sont des reliefs à forte pente situés aux limites océans-continents."
         },
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p02_q3",
@@ -425,7 +425,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
             "Granites et calcaires uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est l’ordre donné dans l’analyse des documents sur les fonds océaniques."
+          "explanation": "Du bas vers le haut : péridotites, gabbros, basaltes, puis sédiments."
         },
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p02_q4",
@@ -701,19 +701,19 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
       "order": 4,
       "title": "Les conséquences des mouvements : subduction, obduction et collision",
       "summary": "Distinguer convergence, divergence et décrochement, puis subduction, obduction et collision et leurs conséquences.",
-      "conceptExplanation": "On distingue les mouvements ou forces tectoniques de convergence, qui rapprochent deux plaques lithosphériques, les mouvements de divergence, qui séparent deux plaques lithosphériques, et les mouvements de décrochement, qui font déplacer horizontalement deux plaques l’une par rapport à l’autre.\nLes forces tectoniques peuvent provoquer la séparation de deux plaques, ce qui conduit à la formation de dorsales océaniques et à l’ouverture des océans.\nElles peuvent aussi provoquer l’affrontement de deux plaques : dans la subduction, une plaque océanique s’enfonce sous une autre plaque, continentale ou océanique ; la zone d’affrontement est appelée zone de subduction, et la subduction entraîne la formation de fosses océaniques, des éruptions volcaniques, des séismes, un métamorphisme et la formation de chaînes de montagnes de subduction.\nDans l’obduction, une plaque océanique s’enfonce totalement sous une plaque continentale puis monte sur cette dernière, ce qui entraîne la formation de chaînes de montagnes d’obduction.\nDans la collision, deux plaques de même densité s’affrontent, ce qui entraîne la formation de chaînes de montagnes de collision, comme la chaîne de l’Himalaya évoquée dans la situation d’apprentissage, formée par la rencontre de la plaque indienne et de la plaque asiatique.",
+      "conceptExplanation": "On distingue les mouvements ou forces tectoniques de convergence, qui rapprochent deux plaques lithosphériques, les mouvements de divergence, qui séparent deux plaques lithosphériques, et les mouvements de décrochement, qui font déplacer horizontalement deux plaques l’une par rapport à l’autre.\nLes forces tectoniques peuvent provoquer la séparation de deux plaques, ce qui conduit à la formation de dorsales océaniques et à l’ouverture des océans.\nElles peuvent aussi provoquer l’affrontement de deux plaques : dans la subduction, une plaque océanique s’enfonce sous une autre plaque, continentale ou océanique ; la zone d’affrontement est appelée zone de subduction, et la subduction entraîne la formation de fosses océaniques, des éruptions volcaniques, des séismes, un métamorphisme et la formation de chaînes de montagnes de subduction.\nDans l’obduction, un fragment de lithosphère océanique, au lieu de s’enfoncer, chevauche une plaque continentale et vient la recouvrir, ce qui entraîne la formation de chaînes de montagnes d’obduction.\nDans la collision, deux plaques continentales de densités voisines s’affrontent, ce qui entraîne la formation de chaînes de montagnes de collision, comme la chaîne de l’Himalaya, formée par la rencontre de la plaque indienne et de la plaque asiatique.",
       "keyRule": "Subduction, obduction et collision sont trois formes d’affrontement de plaques qui conduisent à la formation de chaînes de montagnes.",
       "formulas": [],
       "workedExample": {
-        "title": "Nommer les mouvements des documents de la situation d’évaluation 1",
-        "statement": "Les documents présentent trois mouvements désignés par a, b et c. Nomme chacun d’eux et décris son déroulement.",
+        "title": "Nommer trois mouvements de plaques",
+        "statement": "Trois mouvements de plaques sont décrits : a) une plaque océanique s’enfonce sous une autre plaque ; b) deux plaques continentales s’affrontent ; c) un fragment de plaque océanique chevauche une plaque continentale. Nomme chacun d’eux et décris son déroulement.",
         "methodSteps": [
           "a égale subduction : une plaque océanique s’enfonce sous une autre plaque.",
           "b égale collision : deux plaques de même densité s’affrontent.",
-          "c égale obduction : une plaque océanique s’enfonce totalement sous une plaque continentale puis monte sur cette dernière.",
+          "c égale obduction : un fragment de lithosphère océanique chevauche une plaque continentale au lieu de s’enfoncer sous elle.",
           "Ces mouvements de plaques conduisent à la formation des chaînes de montagnes."
         ],
-        "conclusion": "Ce sont les réponses du corrigé de la situation d’évaluation 1."
+        "conclusion": "a) subduction ; b) collision ; c) obduction."
       },
       "structuredSteps": [
         {
@@ -776,7 +776,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
               "La séparation de deux plaques"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la définition donnée dans la leçon et reprise dans le corrigé de la situation d’évaluation 1."
+            "explanation": "La subduction est l’enfoncement d’une plaque océanique sous une autre plaque."
           }
         },
         {
@@ -806,7 +806,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "stepTitle": "L’obduction et la collision",
           "stepTheme": "L’obduction et la collision",
           "stepBadge": "L’obduction et la collision",
-          "paragraphText": "• Obduction : une plaque océanique s’enfonce totalement sous une plaque continentale puis monte sur cette dernière, formant des chaînes de montagnes d’obduction.\n• Collision : deux plaques de même densité s’affrontent, formant des chaînes de montagnes de collision.",
+          "paragraphText": "• Obduction : un fragment de lithosphère océanique chevauche une plaque continentale au lieu de s’enfoncer sous elle, formant des chaînes de montagnes d’obduction.\n• Collision : deux plaques de même densité s’affrontent, formant des chaînes de montagnes de collision.",
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p04_q5",
             "type": "mcq",
@@ -827,11 +827,11 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "stepTitle": "L’exemple de l’Himalaya",
           "stepTheme": "L’exemple de l’Himalaya",
           "stepBadge": "L’exemple de l’Himalaya",
-          "paragraphText": "La situation d’apprentissage évoque la chaîne de montagnes de l’Himalaya, située à la frontière entre le continent indien et le continent asiatique.\nElle s’est formée à la suite d’une rencontre entre la plaque indienne et la plaque asiatique.",
+          "paragraphText": "Exemple : la chaîne de montagnes de l’Himalaya est située à la frontière entre le continent indien et le continent asiatique.\nElle s’est formée à la suite d’une rencontre entre la plaque indienne et la plaque asiatique.",
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p04_q6",
             "type": "mcq",
-            "prompt": "D’après la situation d’apprentissage, la chaîne de l’Himalaya s’est formée à la suite :",
+            "prompt": "La chaîne de l’Himalaya, entre le continent indien et le continent asiatique, s’est formée à la suite :",
             "options": [
               "D’une accrétion océanique",
               "D’une érosion intense",
@@ -881,7 +881,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
             "La séparation de deux plaques"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la définition donnée dans la leçon et reprise dans le corrigé de la situation d’évaluation 1."
+          "explanation": "La subduction est l’enfoncement d’une plaque océanique sous une autre plaque."
         },
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p04_q4",
@@ -912,7 +912,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p04_q6",
           "type": "mcq",
-          "prompt": "D’après la situation d’apprentissage, la chaîne de l’Himalaya s’est formée à la suite :",
+          "prompt": "La chaîne de l’Himalaya, entre le continent indien et le continent asiatique, s’est formée à la suite :",
           "options": [
             "D’une accrétion océanique",
             "D’une érosion intense",

@@ -149,10 +149,10 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Un déterminant nul : le système S2 de la fixation",
-          "stepTheme": "Un déterminant nul : le système S2 de la fixation",
-          "stepBadge": "Un déterminant nul : le système S2 de la fixation",
-          "paragraphText": "• Exercice de fixation : pour le système formé de $3x + 15y + 2 = 0$ et $2x + 10y - 6 = 0$, le déterminant vaut $3 \\times 10 - 2 \\times 15$.\nCe calcul donne $0$ : les coefficients des deux équations sont proportionnels.",
+          "stepTitle": "Un système de déterminant nul",
+          "stepTheme": "Un système de déterminant nul",
+          "stepBadge": "Un système de déterminant nul",
+          "paragraphText": "• Exemple : pour le système formé de $3x + 15y + 2 = 0$ et $2x + 10y - 6 = 0$, le déterminant vaut $3 \\times 10 - 2 \\times 15$.\nCe calcul donne $0$ : les coefficients des deux équations sont proportionnels.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p01_q6",
             "type": "mcq",
@@ -254,7 +254,7 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
       "order": 2,
       "title": "Nombre de solutions d’un système dans R2",
       "summary": "Utiliser le déterminant pour déterminer le nombre de solutions d’un système de deux équations.",
-      "conceptExplanation": "On considère un système de deux équations du premier degré à deux inconnues, avec $(a, b) \\neq (0, 0)$ et $(a', b') \\neq (0, 0)$.\nPropriété : le système admet une unique solution si et seulement si son déterminant est différent de $0$.\nRemarque : le système n’admet pas de solution ou admet une infinité de solutions si et seulement si son déterminant est égal à $0$.\nDans l’exercice de fixation, le premier système a un déterminant égal à $-7$ et une unique solution ; le second a un déterminant égal à $0$.",
+      "conceptExplanation": "On considère un système de deux équations du premier degré à deux inconnues, avec $(a, b) \\neq (0, 0)$ et $(a', b') \\neq (0, 0)$.\nPropriété : le système admet une unique solution si et seulement si son déterminant est différent de $0$.\nRemarque : le système n’admet pas de solution ou admet une infinité de solutions si et seulement si son déterminant est égal à $0$.\nExemples : le système formé de $x + 2y - 5 = 0$ et $3x - y + 2 = 0$ a un déterminant égal à $-7$ et une unique solution ; le système formé de $3x + 15y + 2 = 0$ et $2x + 10y - 6 = 0$ a un déterminant égal à $0$.",
       "keyRule": "Avant de résoudre, calcule le déterminant : non nul, la solution est unique ; nul, il faut tester un couple pour trancher.",
       "formulas": [
         {
@@ -263,8 +263,8 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         }
       ],
       "workedExample": {
-        "title": "Le nombre de solutions des deux systèmes de la fixation",
-        "statement": "Détermine le nombre de solutions de chacun des deux systèmes de l’exercice de fixation.",
+        "title": "Le nombre de solutions de deux systèmes",
+        "statement": "Détermine le nombre de solutions du système formé de $x + 2y - 5 = 0$ et $3x - y + 2 = 0$, puis de celui formé de $3x + 15y + 2 = 0$ et $2x + 10y - 6 = 0$.",
         "methodSteps": [
           "Le premier système a pour déterminant $1 \\times (-1) - 3 \\times 2 = -7$, différent de $0$.",
           "Le second système a pour déterminant $3 \\times 10 - 2 \\times 15 = 0$."
@@ -317,10 +317,10 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "Le système S1 de la fixation : une solution",
-          "stepTheme": "Le système S1 de la fixation : une solution",
-          "stepBadge": "Le système S1 de la fixation : une solution",
-          "paragraphText": "• Exercice de fixation : le système formé de $x + 2y - 5 = 0$ et $3x - y + 2 = 0$ a pour déterminant $-7$.\nComme $-7 \\neq 0$, ce système admet exactement un couple de solutions.",
+          "stepTitle": "Un système à solution unique",
+          "stepTheme": "Un système à solution unique",
+          "stepBadge": "Un système à solution unique",
+          "paragraphText": "• Exemple : le système formé de $x + 2y - 5 = 0$ et $3x - y + 2 = 0$ a pour déterminant $-7$.\nComme $-7 \\neq 0$, ce système admet exactement un couple de solutions.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p02_q3",
             "type": "mcq",
@@ -338,10 +338,10 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "Le système S2 de la fixation : déterminant nul",
-          "stepTheme": "Le système S2 de la fixation : déterminant nul",
-          "stepBadge": "Le système S2 de la fixation : déterminant nul",
-          "paragraphText": "• Exercice de fixation : le système formé de $3x + 15y + 2 = 0$ et $2x + 10y - 6 = 0$ a pour déterminant $0$.\nIl n’admet donc pas de couples solutions, ou il en admet une infinité.",
+          "stepTitle": "Un déterminant nul",
+          "stepTheme": "Un déterminant nul",
+          "stepBadge": "Un déterminant nul",
+          "paragraphText": "• Exemple : le système formé de $3x + 15y + 2 = 0$ et $2x + 10y - 6 = 0$ a pour déterminant $0$.\nIl n’admet donc pas de couples solutions, ou il en admet une infinité.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p02_q4",
             "type": "mcq",
@@ -383,7 +383,7 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "stepTitle": "Ne pas conclure trop vite avec un déterminant nul",
           "stepTheme": "Ne pas conclure trop vite avec un déterminant nul",
           "stepBadge": "Ne pas conclure trop vite avec un déterminant nul",
-          "paragraphText": "• Piège : un déterminant nul ne signifie pas automatiquement « aucune solution ».\nDans l’exercice 1 de la leçon, un système de déterminant nul n’a aucune solution, mais dans l’exercice 2, un autre système de déterminant nul a une infinité de solutions.",
+          "paragraphText": "• Piège : un déterminant nul ne signifie pas automatiquement « aucune solution ».\nLe système formé de $3x + 15y + 2 = 0$ et $2x + 10y - 6 = 0$ n’a aucune solution, mais celui formé de $-\\sqrt{2}x + y = \\sqrt{3}$ et $2x - \\sqrt{2}y = -\\sqrt{6}$, lui aussi de déterminant nul, en a une infinité.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p02_q6",
             "type": "mcq",
@@ -515,9 +515,9 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "stepNumber": 1,
           "stepKind": "methode",
-          "stepTitle": "Les trois déterminants de la résolution",
-          "stepTheme": "Les trois déterminants de la résolution",
-          "stepBadge": "Les trois déterminants de la résolution",
+          "stepTitle": "Les trois déterminants",
+          "stepTheme": "Les trois déterminants",
+          "stepBadge": "Les trois déterminants",
           "paragraphText": "• Synthèse de la leçon : quand le déterminant $D$ est non nul, on calcule deux autres déterminants, $D_x$ et $D_y$, en remplaçant successivement une colonne de coefficients par la colonne des seconds membres.\nLa solution est alors donnée par des quotients de ces déterminants.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p03_q1",
@@ -733,7 +733,7 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
       "keyRule": "Substitution et combinaison donnent le même couple ; le graphique le lit à l’intersection des deux droites.",
       "formulas": [],
       "workedExample": {
-        "title": "Le premier système de l’exercice 2 par substitution",
+        "title": "Résoudre un système par substitution",
         "statement": "Résous par substitution le système formé de $2x + 3y = 2$ et $x + 2y = -3$.",
         "methodSteps": [
           "La deuxième équation donne $x = -3 - 2y$.",
@@ -749,7 +749,7 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "stepTitle": "La méthode de substitution",
           "stepTheme": "La méthode de substitution",
           "stepBadge": "La méthode de substitution",
-          "paragraphText": "• Méthode : par substitution, on exprime une inconnue en fonction de l’autre à partir d’une équation, puis on remplace dans l’autre équation.\nDans l’exercice 2 de la leçon, la deuxième équation du premier système donne $x = -3 - 2y$.",
+          "paragraphText": "• Méthode : par substitution, on exprime une inconnue en fonction de l’autre à partir d’une équation, puis on remplace dans l’autre équation.\nExemple : dans le système formé de $2x + 3y = 2$ et $x + 2y = -3$, la deuxième équation donne $x = -3 - 2y$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p04_q1",
             "type": "mcq",
@@ -767,10 +767,10 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "stepNumber": 2,
           "stepKind": "exemple",
-          "stepTitle": "Le premier système de l’exercice 2 par substitution",
-          "stepTheme": "Le premier système de l’exercice 2 par substitution",
-          "stepBadge": "Le premier système de l’exercice 2 par substitution",
-          "paragraphText": "• Exercice 2 de la leçon : pour le système formé de $2x + 3y = 2$ et $x + 2y = -3$, on remplace $x$ par $-3 - 2y$ dans la première équation.\nOn obtient $y = -8$, puis $x = 13$ en revenant dans l’expression de $x$.",
+          "stepTitle": "Résoudre un système par substitution",
+          "stepTheme": "Résoudre un système par substitution",
+          "stepBadge": "Résoudre un système par substitution",
+          "paragraphText": "• Exemple : pour le système formé de $2x + 3y = 2$ et $x + 2y = -3$, on remplace $x$ par $-3 - 2y$ dans la première équation.\nOn obtient $y = -8$, puis $x = 13$ en revenant dans l’expression de $x$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p04_q2",
             "type": "mcq",
@@ -782,7 +782,7 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
               "Le couple $(13 ; 8)$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La résolution donne $y = -8$ puis $x = -3 - 2 \\times (-8) = 13$ : le couple solution est $(13 ; -8)$."
+            "explanation": "On obtient $y = -8$ puis $x = -3 - 2 \\times (-8) = 13$ : le couple solution est $(13 ; -8)$."
           }
         },
         {
@@ -809,10 +809,10 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "Le deuxième système de l’exercice 2",
-          "stepTheme": "Le deuxième système de l’exercice 2",
-          "stepBadge": "Le deuxième système de l’exercice 2",
-          "paragraphText": "• Exercice 2 de la leçon : le système formé de $3x - y = 1$ et $5x - 2y = -1$ se résout par substitution avec $y = 3x - 1$.\nPar combinaison, le calcul donne $x = 3$, puis $y = 8$.",
+          "stepTitle": "Un autre système par substitution",
+          "stepTheme": "Un autre système par substitution",
+          "stepBadge": "Un autre système par substitution",
+          "paragraphText": "• Exemple : le système formé de $3x - y = 1$ et $5x - 2y = -1$ se résout par substitution avec $y = 3x - 1$.\nOn obtient $5x - 2(3x - 1) = -1$, soit $x = 3$, puis $y = 8$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p04_q4",
             "type": "mcq",
@@ -830,9 +830,9 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "stepNumber": 5,
           "stepKind": "methode",
-          "stepTitle": "La résolution graphique",
-          "stepTheme": "La résolution graphique",
-          "stepBadge": "La résolution graphique",
+          "stepTitle": "La méthode graphique",
+          "stepTheme": "La méthode graphique",
+          "stepBadge": "La méthode graphique",
           "paragraphText": "• Méthode : graphiquement, chaque équation est l’équation d’une droite ; la solution du système est le couple de coordonnées du point d’intersection des deux droites.\nExemple de la leçon : les droites d’équations $x + 2y - 5 = 0$ et $x - y + 1 = 0$ sont sécantes au point $A$ de coordonnées $(1 ; 2)$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p04_q5",
@@ -895,7 +895,7 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
             "Le couple $(13 ; 8)$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La résolution donne $y = -8$ puis $x = -3 - 2 \\times (-8) = 13$ : le couple solution est $(13 ; -8)$."
+          "explanation": "On obtient $y = -8$ puis $x = -3 - 2 \\times (-8) = 13$ : le couple solution est $(13 ; -8)$."
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p04_q3",
@@ -1010,7 +1010,7 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p05_q2",
             "type": "mcq",
-            "prompt": "Dans un système triangulaire, par quelle équation commence-t-on la résolution ?",
+            "prompt": "Dans un système triangulaire, par quelle équation commence-t-on à résoudre ?",
             "options": [
               "Par la première équation",
               "Par la deuxième équation",
@@ -1087,14 +1087,14 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Résoudre un système triangulaire de l’exercice 3",
-          "stepTheme": "Résoudre un système triangulaire de l’exercice 3",
-          "stepBadge": "Résoudre un système triangulaire de l’exercice 3",
-          "paragraphText": "• Exercice 3 de la leçon : le système triangulaire formé de $x + 2y + z = 8$, $-3y - 2z = -12$ et $-22z = -66$ se résout en remontant.\nLa dernière équation donne $z = 3$, la deuxième donne alors $y = 2$, puis la première donne $x = 1$.",
+          "stepTitle": "Résoudre un système triangulaire",
+          "stepTheme": "Résoudre un système triangulaire",
+          "stepBadge": "Résoudre un système triangulaire",
+          "paragraphText": "• Exemple : le système triangulaire formé de $x + 2y + z = 8$, $-3y - 2z = -12$ et $-22z = -66$ se résout en remontant.\nLa dernière équation donne $z = 3$, la deuxième donne alors $y = 2$, puis la première donne $x = 1$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p05_q6",
             "type": "mcq",
-            "prompt": "La solution de ce système triangulaire est :",
+            "prompt": "La solution du système triangulaire formé de $x + 2y + z = 8$, $-3y - 2z = -12$ et $-22z = -66$ est :",
             "options": [
               "Le triplet $(3 ; 2 ; 1)$",
               "Le triplet $(1 ; 3 ; 2)$",
@@ -1123,7 +1123,7 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p05_q2",
           "type": "mcq",
-          "prompt": "Dans un système triangulaire, par quelle équation commence-t-on la résolution ?",
+          "prompt": "Dans un système triangulaire, par quelle équation commence-t-on à résoudre ?",
           "options": [
             "Par la première équation",
             "Par la deuxième équation",
@@ -1175,7 +1175,7 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p05_q6",
           "type": "mcq",
-          "prompt": "La solution de ce système triangulaire est :",
+          "prompt": "La solution du système triangulaire formé de $x + 2y + z = 8$, $-3y - 2z = -12$ et $-22z = -66$ est :",
           "options": [
             "Le triplet $(3 ; 2 ; 1)$",
             "Le triplet $(1 ; 3 ; 2)$",
@@ -1296,11 +1296,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "stepTitle": "Application : l’équation d’une parabole",
           "stepTheme": "Application : l’équation d’une parabole",
           "stepBadge": "Application : l’équation d’une parabole",
-          "paragraphText": "• Exercice 4 de la leçon : la parabole d’équation $y = ax^2 + bx + c$ passe par les points de coordonnées $(1 ; 0)$, $(2 ; -5)$ et $(3 ; -12)$.\nCes trois conditions donnent un système de trois équations en $a$, $b$ et $c$, résolu par substitution ou par le pivot de Gauss.",
+          "paragraphText": "• Exemple : la parabole d’équation $y = ax^2 + bx + c$ passe par les points de coordonnées $(1 ; 0)$, $(2 ; -5)$ et $(3 ; -12)$.\nCes trois conditions donnent un système de trois équations en $a$, $b$ et $c$, résolu par substitution ou par le pivot de Gauss.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p06_q5",
             "type": "mcq",
-            "prompt": "Les coefficients de cette parabole sont :",
+            "prompt": "La parabole d’équation $y = ax^2 + bx + c$ passe par $(1 ; 0)$, $(2 ; -5)$ et $(3 ; -12)$. Ses coefficients sont :",
             "options": [
               "$a = 1$, $b = 2$ et $c = 3$",
               "$a = -1$, $b = -2$ et $c = 3$",
@@ -1389,7 +1389,7 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p06_q5",
           "type": "mcq",
-          "prompt": "Les coefficients de cette parabole sont :",
+          "prompt": "La parabole d’équation $y = ax^2 + bx + c$ passe par $(1 ; 0)$, $(2 ; -5)$ et $(3 ; -12)$. Ses coefficients sont :",
           "options": [
             "$a = 1$, $b = 2$ et $c = 3$",
             "$a = -1$, $b = -2$ et $c = 3$",

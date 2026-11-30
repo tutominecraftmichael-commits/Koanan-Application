@@ -26,8 +26,8 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
       "keyRule": "Poésie lyrique : poésie du cœur, émotions et sentiments, première personne, ponctuation expressive et figures de style.",
       "formulas": [],
       "workedExample": {
-        "title": "Identifier le genre du poème de Bernard Dadié (situation d'évaluation)",
-        "statement": "Un voisin n'arrive pas à déterminer le genre poétique de l'extrait de Bernard Dadié qui commence par « Je vous remercie mon Dieu, de m'avoir créé Noir ». Aide-le selon le corrigé de la leçon.",
+        "title": "Identifier le genre d'un poème de Bernard Dadié",
+        "statement": "Un voisin n'arrive pas à déterminer le genre poétique d'un poème de Bernard Dadié qui commence par « Je vous remercie mon Dieu, de m'avoir créé Noir ». Le poète y parle à la première personne et multiplie les hyperboles. Aide-le à identifier ce genre.",
         "methodSteps": [
           "Identifier la nature de l'extrait : c'est un poème.",
           "Relever les indices de la personne : « Je », « Mon » répété, « Me », « Moi ».",
@@ -55,7 +55,7 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
               "À la mémoire des dates uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la fin de la définition de la poésie donnée dans la séance 1."
+            "explanation": "La poésie parle particulièrement à l'imagination et à la sensibilité."
           }
         },
         {
@@ -148,11 +148,11 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "stepTitle": "Le poème lyrique de Victor Hugo",
           "stepTheme": "Le poème lyrique de Victor Hugo",
           "stepBadge": "Le poème lyrique de Victor Hugo",
-          "paragraphText": "Exemple du corpus : le texte 1, tiré des Contemplations de Victor Hugo (1856), commence par « J'ai cueilli cette fleur pour toi sur la colline ».\nLe poète y offre une fleur à sa bien-aimée et y exprime sa tristesse : il est présenté comme le poème lyrique du corpus.",
+          "paragraphText": "Exemple : un poème des Contemplations de Victor Hugo (1856) commence par « J'ai cueilli cette fleur pour toi sur la colline ».\nLe poète y offre une fleur à sa bien-aimée et y exprime sa tristesse : c'est un poème lyrique.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p01_q6",
             "type": "mcq",
-            "prompt": "Le texte 1 du corpus, de Victor Hugo, est présenté comme :",
+            "prompt": "Dans un poème des Contemplations qui commence par « J'ai cueilli cette fleur pour toi sur la colline », Victor Hugo offre une fleur à sa bien-aimée et exprime sa tristesse. Ce poème est :",
             "options": [
               "Un poème épique",
               "Un poème didactique",
@@ -176,7 +176,7 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
             "À la mémoire des dates uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la fin de la définition de la poésie donnée dans la séance 1."
+          "explanation": "La poésie parle particulièrement à l'imagination et à la sensibilité."
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p01_q2",
@@ -233,7 +233,7 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p01_q6",
           "type": "mcq",
-          "prompt": "Le texte 1 du corpus, de Victor Hugo, est présenté comme :",
+          "prompt": "Dans un poème des Contemplations qui commence par « J'ai cueilli cette fleur pour toi sur la colline », Victor Hugo offre une fleur à sa bien-aimée et exprime sa tristesse. Ce poème est :",
           "options": [
             "Un poème épique",
             "Un poème didactique",
@@ -482,7 +482,7 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
       "keyRule": "Poésie satirique : critiquer les vices et les ridicules des hommes, dévaloriser l'adversaire en le caricaturant et en exagérant.",
       "formulas": [],
       "workedExample": {
-        "title": "Caractériser le genre de l'extrait des Châtiments (situation d'évaluation de la séance 2)",
+        "title": "Caractériser le genre d'un extrait des Châtiments",
         "statement": "Après lecture de l'extrait des Châtiments de Victor Hugo, relève les champs lexicaux de l'injustice et de la souffrance, puis caractérise le genre poétique.",
         "methodSteps": [
           "Relever le champ lexical de l'injustice : meurtre juridique, assassiné, place publique, traîné, mains liées, César.",
@@ -574,7 +574,7 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
               "Gloire, lauriers et conquêtes"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé de la situation d'évaluation relève meurtre juridique, assassiné, place publique, traîné, mains liées et César pour l'injustice."
+            "explanation": "Pour l'injustice, on relève meurtre juridique, assassiné, place publique, traîné, mains liées et César."
           }
         },
         {
@@ -671,7 +671,7 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
             "Gloire, lauriers et conquêtes"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé de la situation d'évaluation relève meurtre juridique, assassiné, place publique, traîné, mains liées et César pour l'injustice."
+          "explanation": "Pour l'injustice, on relève meurtre juridique, assassiné, place publique, traîné, mains liées et César."
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p03_q5",
@@ -738,7 +738,7 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
               "Défendre une cause à tout prix"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La séance 2 donne « L'art pour l'art » comme slogan du Parnasse, voué à la seule beauté."
+            "explanation": "« L'art pour l'art » est le slogan du Parnasse, voué à la seule beauté."
           }
         },
         {
@@ -759,7 +759,7 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
               "Décrire uniquement des mythes antiques"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la définition donnée dans la séance 2 pour la poésie engagée."
+            "explanation": "La poésie engagée défend un point de vue, réfute une thèse, combat ou soutient une cause."
           }
         },
         {
@@ -859,7 +859,7 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
             "Défendre une cause à tout prix"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La séance 2 donne « L'art pour l'art » comme slogan du Parnasse, voué à la seule beauté."
+          "explanation": "« L'art pour l'art » est le slogan du Parnasse, voué à la seule beauté."
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p04_q2",
@@ -872,7 +872,7 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
             "Décrire uniquement des mythes antiques"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la définition donnée dans la séance 2 pour la poésie engagée."
+          "explanation": "La poésie engagée défend un point de vue, réfute une thèse, combat ou soutient une cause."
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p04_q3",
@@ -933,18 +933,18 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
       "order": 5,
       "title": "Repères : quelques poètes et l'identification des genres poétiques",
       "summary": "Classer quelques poètes ivoiriens, africains et étrangers cités par les séances et récapituler les exemples des genres poétiques.",
-      "conceptExplanation": "La séance 2 présente quelques poètes. En littérature ivoirienne : Amoy Fatho (Chaque aurore est une chance) et Bernard Dadié (La Ronde des jours). En littérature africaine : Léopold Sédar Senghor (Ethiopiques) et Maxime N'Debeka (L'Oseille, les citrons). En littérature étrangère : Léon Gontran Damas (Pigments) et Victor Hugo (Les Contemplations).\nCes repères s'ajoutent aux exemples donnés pour chaque genre : Victor Hugo, Les Contemplations, pour la poésie lyrique ; Homère, l'Iliade et l'Odyssée, pour la poésie épique ; La Fontaine, les Fables, pour la poésie didactique ; Paul Verlaine, Monsieur Prudhomme, pour la poésie satirique ; Leconte de Lisle, Poèmes antiques, pour la poésie parnassienne ; Aimé Césaire, Cahier d'un retour au pays natal, pour la poésie engagée.\nLa méthode d'identification reste la même : relever les marques du poème (personne employée, thèmes, vocabulaire, figures, but du poète), puis les rapprocher de la définition du genre correspondant, comme dans les deux situations d'évaluation des séances 1 et 2.",
+      "conceptExplanation": "Quelques poètes à connaître. En littérature ivoirienne : Amoy Fatho (Chaque aurore est une chance) et Bernard Dadié (La Ronde des jours). En littérature africaine : Léopold Sédar Senghor (Ethiopiques) et Maxime N'Debeka (L'Oseille, les citrons). En littérature étrangère : Léon Gontran Damas (Pigments) et Victor Hugo (Les Contemplations).\nCes repères s'ajoutent aux exemples donnés pour chaque genre : Victor Hugo, Les Contemplations, pour la poésie lyrique ; Homère, l'Iliade et l'Odyssée, pour la poésie épique ; La Fontaine, les Fables, pour la poésie didactique ; Paul Verlaine, Monsieur Prudhomme, pour la poésie satirique ; Leconte de Lisle, Poèmes antiques, pour la poésie parnassienne ; Aimé Césaire, Cahier d'un retour au pays natal, pour la poésie engagée.\nLa méthode d'identification reste la même : relever les marques du poème (personne employée, thèmes, vocabulaire, figures, but du poète), puis les rapprocher de la définition du genre correspondant.",
       "keyRule": "Repères : Dadié et Amoy Fatho (Ivoiriens), Senghor et N'Debeka (Africains), Damas et Hugo (étrangers) ; chaque genre a son exemple de référence.",
       "formulas": [],
       "workedExample": {
         "title": "Classer six poètes selon leur origine",
-        "statement": "Classe Amoy Fatho, Bernard Dadié, Léopold Sédar Senghor, Maxime N'Debeka, Léon Gontran Damas et Victor Hugo selon la présentation de la séance 2.",
+        "statement": "Classe Amoy Fatho, Bernard Dadié, Léopold Sédar Senghor, Maxime N'Debeka, Léon Gontran Damas et Victor Hugo en poètes ivoiriens, africains et étrangers.",
         "methodSteps": [
           "Littérature ivoirienne : Amoy Fatho, avec Chaque aurore est une chance, et Bernard Dadié, avec La Ronde des jours.",
           "Littérature africaine : Léopold Sédar Senghor, avec Ethiopiques, et Maxime N'Debeka, avec L'Oseille, les citrons.",
           "Littérature étrangère : Léon Gontran Damas, avec Pigments, et Victor Hugo, avec Les Contemplations."
         ],
-        "conclusion": "Deux poètes par rubrique : Ivoiriens, Africains et étrangers, chacun associé à l'œuvre citée par la leçon."
+        "conclusion": "Deux poètes par rubrique : Amoy Fatho et Dadié (Ivoiriens), Senghor et N'Debeka (Africains), Damas et Hugo (étrangers)."
       },
       "structuredSteps": [
         {
@@ -953,7 +953,7 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "stepTitle": "Les poètes ivoiriens cités",
           "stepTheme": "Les poètes ivoiriens cités",
           "stepBadge": "Les poètes ivoiriens cités",
-          "paragraphText": "• Poètes ivoiriens de la séance : Amoy Fatho, avec Chaque aurore est une chance, et Bernard Dadié, avec La Ronde des jours.\nLe poème « Je vous remercie mon Dieu » de Bernard Dadié, tiré de La Ronde des jours, sert de support à la séance 1.",
+          "paragraphText": "• Poètes ivoiriens : Amoy Fatho, avec Chaque aurore est une chance, et Bernard Dadié, avec La Ronde des jours.\nLe poème « Je vous remercie mon Dieu » de Bernard Dadié est tiré de La Ronde des jours.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p05_q1",
             "type": "mcq",
@@ -1016,11 +1016,11 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "stepTitle": "Identifier un genre par ses marques",
           "stepTheme": "Identifier un genre par ses marques",
           "stepBadge": "Identifier un genre par ses marques",
-          "paragraphText": "Méthode : relever la personne employée, les thèmes, le vocabulaire et les figures du poème, puis les comparer aux définitions des genres.\nC'est la démarche des situations d'évaluation : indices de la personne et hyperboles conduisent au poème lyrique chez Dadié, champs lexicaux de l'injustice et de la souffrance au poème satirique chez Hugo.",
+          "paragraphText": "Méthode : relever la personne employée, les thèmes, le vocabulaire et les figures du poème, puis les comparer aux définitions des genres.\nPar exemple, indices de la première personne et hyperboles conduisent au poème lyrique chez Dadié ; champs lexicaux de l'injustice et de la souffrance au poème satirique dans Les Châtiments de Hugo.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p05_q4",
             "type": "mcq",
-            "prompt": "Pour identifier le genre d'un poème, la démarche des séances consiste à :",
+            "prompt": "Pour identifier le genre d'un poème, la démarche consiste à :",
             "options": [
               "Choisir le genre au hasard",
               "Relever les marques du poème et les rapprocher des définitions des genres",
@@ -1028,7 +1028,7 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
               "Compter les pages du livre"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les deux corrigés des séances procèdent par relevés d'indices avant de nommer le genre poétique."
+            "explanation": "On relève d'abord les indices du poème, puis on nomme le genre en le rapprochant des définitions."
           }
         },
         {
@@ -1117,7 +1117,7 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p05_q4",
           "type": "mcq",
-          "prompt": "Pour identifier le genre d'un poème, la démarche des séances consiste à :",
+          "prompt": "Pour identifier le genre d'un poème, la démarche consiste à :",
           "options": [
             "Choisir le genre au hasard",
             "Relever les marques du poème et les rapprocher des définitions des genres",
@@ -1125,7 +1125,7 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
             "Compter les pages du livre"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les deux corrigés des séances procèdent par relevés d'indices avant de nommer le genre poétique."
+          "explanation": "On relève d'abord les indices du poème, puis on nomme le genre en le rapprochant des définitions."
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p05_q5",
@@ -1165,7 +1165,7 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Introduire l'étude des Fleurs du mal",
-        "statement": "Construis l'introduction à l'étude de l'œuvre intégrale poétique en suivant la séance 1.",
+        "statement": "Construis l'introduction à l'étude des Fleurs du mal de Charles Baudelaire : vie du poète, composition du recueil, contexte du spleen et axe de lecture de la quête de l'ailleurs.",
         "methodSteps": [
           "Présenter l'auteur : Charles Baudelaire, né à Paris en 1821 et mort en 1867, enfance malheureuse, vie de bohème au quartier latin, voyages en Orient qui influencent son goût pour l'exotisme.",
           "Présenter l'œuvre : Les Fleurs du mal, recueil de poèmes publié le 25 juin 1857 avec cinq sections, puis six sections en 1861.",
@@ -1265,7 +1265,7 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "stepTitle": "Les Fleurs du mal est un recueil de poèmes, pas un roman",
           "stepTheme": "Les Fleurs du mal est un recueil de poèmes, pas un roman",
           "stepBadge": "Les Fleurs du mal est un recueil de poèmes, pas un roman",
-          "paragraphText": "Piège : la page de titre du résumé source annonce par erreur une œuvre narrative, mais le contenu fait foi.\nLes Fleurs du mal est un recueil de poèmes de Charles Baudelaire : c'est l'œuvre intégrale poétique de cette leçon.",
+          "paragraphText": "Piège : confondre œuvre poétique et œuvre narrative.\nLes Fleurs du mal est un recueil de poèmes de Charles Baudelaire, publié en 1857 : c'est une œuvre intégrale poétique, pas un roman.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p06_q5",
             "type": "mcq",

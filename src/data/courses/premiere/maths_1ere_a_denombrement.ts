@@ -30,7 +30,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Les nombres impairs d'un ensemble (exercice de fixation)",
+        "title": "Les nombres impairs d'un ensemble",
         "statement": "On donne $E = \\{1 ; 2 ; 3 ; 4 ; 5 ; 7 ; 8 ; 9 ; 10 ; 11\\}$. Détermine l'ensemble $A$ des nombres impairs de $E$, puis le cardinal de son complémentaire.",
         "methodSteps": [
           "L'ensemble des impairs est $A = \\{1 ; 3 ; 5 ; 7 ; 9 ; 11\\}$, donc $Card(A) = 6$.",
@@ -109,7 +109,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "L'exemple des nombres impairs",
           "stepTheme": "L'exemple des nombres impairs",
           "stepBadge": "L'exemple des nombres impairs",
-          "paragraphText": "• Exemple de l'exercice de fixation : pour $E = \\{1 ; 2 ; 3 ; 4 ; 5 ; 7 ; 8 ; 9 ; 10 ; 11\\}$, l'ensemble $A$ des nombres impairs de $E$ est $\\{1 ; 3 ; 5 ; 7 ; 9 ; 11\\}$.\nSon cardinal est $6$, et celui de son complémentaire se calcule par la propriété.",
+          "paragraphText": "• Exemple : pour $E = \\{1 ; 2 ; 3 ; 4 ; 5 ; 7 ; 8 ; 9 ; 10 ; 11\\}$, l'ensemble $A$ des nombres impairs de $E$ est $\\{1 ; 3 ; 5 ; 7 ; 9 ; 11\\}$.\nSon cardinal est $6$, et celui de son complémentaire se calcule par la propriété.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p01_q4",
             "type": "mcq",
@@ -151,11 +151,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Le complémentaire des impairs",
           "stepTheme": "Le complémentaire des impairs",
           "stepBadge": "Le complémentaire des impairs",
-          "paragraphText": "• Exemple complet de l'exercice de fixation : $Card(E) = 10$ et $Card(A) = 6$ pour les impairs.\nLe complémentaire de $A$, formé des nombres pairs de $E$, a donc pour cardinal $4$.",
+          "paragraphText": "• Exemple complet : pour $E = \\{1 ; 2 ; 3 ; 4 ; 5 ; 7 ; 8 ; 9 ; 10 ; 11\\}$, on a $Card(E) = 10$ et $Card(A) = 6$ pour l'ensemble $A$ des impairs.\nLe complémentaire de $A$, formé des nombres pairs de $E$, a donc pour cardinal $4$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p01_q6",
             "type": "mcq",
-            "prompt": "Dans l'exercice de fixation, que vaut le cardinal du complémentaire de l'ensemble des nombres impairs de $E$ ?",
+            "prompt": "On donne $E = \\{1 ; 2 ; 3 ; 4 ; 5 ; 7 ; 8 ; 9 ; 10 ; 11\\}$ et $A$ l'ensemble des nombres impairs de $E$. Que vaut le cardinal du complémentaire de $A$ dans $E$ ?",
             "options": [
               "$6$",
               "$10$",
@@ -236,7 +236,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p01_q6",
           "type": "mcq",
-          "prompt": "Dans l'exercice de fixation, que vaut le cardinal du complémentaire de l'ensemble des nombres impairs de $E$ ?",
+          "prompt": "On donne $E = \\{1 ; 2 ; 3 ; 4 ; 5 ; 7 ; 8 ; 9 ; 10 ; 11\\}$ et $A$ l'ensemble des nombres impairs de $E$. Que vaut le cardinal du complémentaire de $A$ dans $E$ ?",
           "options": [
             "$6$",
             "$10$",
@@ -263,7 +263,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le cardinal d'un produit (exercice de fixation)",
+        "title": "Le cardinal d'un produit cartésien",
         "statement": "On donne $A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$. Calcule $Card(A \\times B)$.",
         "methodSteps": [
           "On compte les éléments : $Card(A) = 3$ et $Card(B) = 4$.",
@@ -496,7 +496,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Des nombres de trois chiffres (exercice de fixation 2)",
+        "title": "Des nombres de trois chiffres",
         "statement": "Calcule le nombre de nombres à trois chiffres que l'on peut former avec les éléments de l'ensemble $A = \\{2 ; 3 ; 5 ; 7 ; 8 ; 9\\}$.",
         "methodSteps": [
           "Un tel nombre, comme $357$, est un élément du produit cartésien $A \\times A \\times A = A^3$.",
@@ -554,7 +554,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Compter les listes d'un ensemble à 6 éléments",
           "stepTheme": "Compter les listes d'un ensemble à 6 éléments",
           "stepBadge": "Compter les listes d'un ensemble à 6 éléments",
-          "paragraphText": "• Exercice de fixation 1 : pour un ensemble $E$ avec $Card(E) = 6$, le cardinal de $E^3$ se calcule comme un produit de trois cardinaux égaux.\nOn obtient $6 \\times 6 \\times 6$.",
+          "paragraphText": "• Exemple : pour un ensemble $E$ avec $Card(E) = 6$, le cardinal de $E^3$ se calcule comme un produit de trois cardinaux égaux.\nOn obtient $6 \\times 6 \\times 6$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p03_q3",
             "type": "mcq",
@@ -575,7 +575,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Former des nombres de trois chiffres",
           "stepTheme": "Former des nombres de trois chiffres",
           "stepBadge": "Former des nombres de trois chiffres",
-          "paragraphText": "• Exercice de fixation 2 : un nombre de trois chiffres formé avec les éléments de $A = \\{2 ; 3 ; 5 ; 7 ; 8 ; 9\\}$ est un élément de $A^3$, comme $357$.\nLe nombre de ces nombres est donc $Card(A^3)$.",
+          "paragraphText": "• Exemple : un nombre de trois chiffres formé avec les éléments de $A = \\{2 ; 3 ; 5 ; 7 ; 8 ; 9\\}$ est un élément de $A^3$, comme $357$.\nLe nombre de ces nombres est donc $Card(A^3)$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p03_q4",
             "type": "mcq",
@@ -729,7 +729,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Des arrangements à trois éléments (exercice de fixation)",
+        "title": "Des arrangements à trois éléments",
         "statement": "On donne $A = \\{a ; 2 ; b ; e ; f ; 5\\}$. Calcule le nombre d'arrangements à $3$ éléments de $A$.",
         "methodSteps": [
           "L'ensemble $A$ a $6$ éléments et on en choisit $3$, distincts et ordonnés.",
@@ -808,7 +808,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Calculer un nombre d'arrangements",
           "stepTheme": "Calculer un nombre d'arrangements",
           "stepBadge": "Calculer un nombre d'arrangements",
-          "paragraphText": "• Exercice de fixation : pour $A = \\{a ; 2 ; b ; e ; f ; 5\\}$, qui a $6$ éléments, le nombre d'arrangements à $3$ éléments se calcule comme un produit de trois facteurs décroissants.\nOn part de $6$, puis $5$, puis $4$.",
+          "paragraphText": "• Exemple : pour $A = \\{a ; 2 ; b ; e ; f ; 5\\}$, qui a $6$ éléments, le nombre d'arrangements à $3$ éléments se calcule comme un produit de trois facteurs décroissants.\nOn part de $6$, puis $5$, puis $4$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p04_q4",
             "type": "mcq",
@@ -967,7 +967,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Deux arrangements par les factorielles (exercice de fixation)",
+        "title": "Deux arrangements par les factorielles",
         "statement": "Calcule $A_5^2$ et $A_6^3$.",
         "methodSteps": [
           "Pour $A_5^2$ : $\\frac{5!}{3!} = 5 \\times 4 = 20$.",
@@ -1045,7 +1045,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Un second calcul d'arrangement",
           "stepTheme": "Un second calcul d'arrangement",
           "stepBadge": "Un second calcul d'arrangement",
-          "paragraphText": "• Exercice de fixation : le nombre $A_6^3$ se calcule aussi avec les factorielles, en simplifiant par $3!$.\nOn retrouve le résultat déjà obtenu par le produit direct.",
+          "paragraphText": "• Exemple : le nombre $A_6^3$ se calcule aussi avec les factorielles, en simplifiant par $3!$.\nOn retrouve le résultat obtenu par le produit direct $6 \\times 5 \\times 4$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p05_q4",
             "type": "mcq",
@@ -1199,7 +1199,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Calculer $C_5^2$ (exercice de fixation)",
+        "title": "Calculer $C_5^2$",
         "statement": "Calcule $C_5^2$.",
         "methodSteps": [
           "On applique la formule : $C_5^2 = \\frac{5!}{2! \\times 3!}$.",
@@ -1299,7 +1299,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Des équipes comme combinaisons",
           "stepTheme": "Des équipes comme combinaisons",
           "stepBadge": "Des équipes comme combinaisons",
-          "paragraphText": "• Exercice de renforcement : former une équipe de $5$ élèves dans une classe de $36$ élèves est une combinaison de $5$ éléments dans un ensemble à $36$ éléments, car l'ordre des membres ne compte pas.\nLe nombre d'équipes est donc $C_{36}^5$.",
+          "paragraphText": "• Exemple : former une équipe de $5$ élèves dans une classe de $36$ élèves est une combinaison de $5$ éléments dans un ensemble à $36$ éléments, car l'ordre des membres ne compte pas.\nLe nombre d'équipes est donc $C_{36}^5$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p06_q5",
             "type": "mcq",
@@ -1320,7 +1320,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Composer une équipe mixte",
           "stepTheme": "Composer une équipe mixte",
           "stepBadge": "Composer une équipe mixte",
-          "paragraphText": "• Suite de l'exercice : une équipe de $3$ filles parmi $18$ et de $2$ garçons parmi $18$ combine deux choix indépendants.\nLe nombre d'équipes est le produit $C_{18}^3 \\times C_{18}^2$.",
+          "paragraphText": "• Suite de l'exemple : la classe compte $18$ filles et $18$ garçons. Une équipe de $3$ filles parmi $18$ et de $2$ garçons parmi $18$ combine deux choix indépendants.\nLe nombre d'équipes est le produit $C_{18}^3 \\times C_{18}^2$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p06_q6",
             "type": "mcq",
@@ -1422,7 +1422,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
       "order": 7,
       "title": "Modélisation : choisir le bon outil",
       "summary": "Associer chaque type de tirage à son outil de dénombrement : combinaison, $p$-uplet ou arrangement.",
-      "conceptExplanation": "Pour choisir entre $p$-uplet, arrangement, permutation ou combinaison, on peut ramener le problème au modèle du tirage de boules : une urne contient $n$ boules et on tire $p$ boules, avec $p \\leq n$.\nPour un tirage simultané de $p$ boules, l'outil est la combinaison et le nombre de tirages est $C_n^p$. Pour un tirage successif avec remise, l'outil est le $p$-uplet et le nombre de tirages est $n^p$. Pour un tirage successif sans remise, l'outil est l'arrangement et le nombre de tirages est $A_n^p$.\nApplication : faire asseoir $4$ personnalités sur $4$ fauteuils donne $4! = 24$ manières, ce qui tranche la discussion de la situation d'apprentissage.",
+      "conceptExplanation": "Pour choisir entre $p$-uplet, arrangement, permutation ou combinaison, on peut ramener le problème au modèle du tirage de boules : une urne contient $n$ boules et on tire $p$ boules, avec $p \\leq n$.\nPour un tirage simultané de $p$ boules, l'outil est la combinaison et le nombre de tirages est $C_n^p$. Pour un tirage successif avec remise, l'outil est le $p$-uplet et le nombre de tirages est $n^p$. Pour un tirage successif sans remise, l'outil est l'arrangement et le nombre de tirages est $A_n^p$.\nApplication : faire asseoir $4$ personnalités sur $4$ fauteuils donne $4! = 24$ manières.",
       "keyRule": "Trois questions pour choisir : l'ordre compte-t-il ? Les répétitions sont-elles possibles ? Tire-t-on tout d'un coup ?",
       "formulas": [
         {
@@ -1563,7 +1563,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "stepTitle": "Des tirages avec remise dans une urne",
           "stepTheme": "Des tirages avec remise dans une urne",
           "stepBadge": "Des tirages avec remise dans une urne",
-          "paragraphText": "• Exercice de renforcement : une urne contient $10$ boules au total et on tire successivement $3$ boules avec remise.\nLe nombre de tirages possibles est celui des $3$-uplets d'un ensemble à $10$ éléments.",
+          "paragraphText": "• Exemple : une urne contient $10$ boules au total et on tire successivement $3$ boules avec remise.\nLe nombre de tirages possibles est celui des $3$-uplets d'un ensemble à $10$ éléments.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p07_q6",
             "type": "mcq",

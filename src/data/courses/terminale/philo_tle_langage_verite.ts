@@ -475,7 +475,7 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
       "order": 3,
       "title": "Le langage et la pensée",
       "summary": "Penser dans les mots : Descartes, Hegel, Merleau-Ponty, Boileau.",
-      "conceptExplanation": "Pour Descartes, la parole manifeste la pensée : les animaux ne parlent pas parce qu'ils ne pensent pas.\nPour Hegel (Encyclopédie des sciences philosophiques, § 462), « c'est dans les mots que nous pensons » : le mot donne à la pensée son existence la plus haute et la plus vraie.\nMerleau-Ponty : il n'y a pas de pensée extérieure au langage.\nBoileau (Art poétique) : « Ce que l'on conçoit bien s'énonce clairement, et les mots pour le dire arrivent aisément ».\nPour Platon, la pensée est un dialogue intérieur de l'âme avec elle-même.",
+      "conceptExplanation": "Pour Descartes, la parole manifeste la pensée : les animaux ne parlent pas parce qu'ils ne pensent pas.\nPour Hegel (Encyclopédie des sciences philosophiques, paragraphe 462), « c'est dans les mots que nous pensons » : le mot donne à la pensée son existence la plus haute et la plus vraie.\nMerleau-Ponty : il n'y a pas de pensée extérieure au langage.\nBoileau (Art poétique) : « Ce que l'on conçoit bien s'énonce clairement, et les mots pour le dire arrivent aisément ».\nPour Platon, la pensée est un dialogue intérieur de l'âme avec elle-même.",
       "keyRule": "Pensée et langage sont inséparables : on pense dans les mots.",
       "formulas": [],
       "workedExample": {
@@ -536,7 +536,7 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "stepTitle": "La bonne source de Hegel",
           "stepTheme": "La bonne source de Hegel",
           "stepBadge": "La bonne source de Hegel",
-          "paragraphText": "Le PDF situe cette citation dans la Phénoménologie de l'esprit.\nElle vient en réalité de l'Encyclopédie des sciences philosophiques (Philosophie de l'esprit, § 462). Au BAC, citez l'Encyclopédie.",
+          "paragraphText": "On situe souvent cette citation dans la Phénoménologie de l'esprit.\nElle vient en réalité de l'Encyclopédie des sciences philosophiques (Philosophie de l'esprit, paragraphe 462). Au BAC, citez l'Encyclopédie.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p03_q3",
             "type": "mcq",

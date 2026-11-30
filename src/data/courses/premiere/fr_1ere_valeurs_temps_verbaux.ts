@@ -27,7 +27,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Repérer l’énonciation dans le texte de Dadié",
-        "statement": "Texte support de Bernard Dadié : « J’ai là mon billet, dans la poche. » Par rapport à quel moment le présent situe-t-il l’action ?",
+        "statement": "Dans un texte de Bernard Dadié, le locuteur dit : « J’ai là mon billet, dans la poche. » Par rapport à quel moment le présent situe-t-il l’action ?",
         "methodSteps": [
           "Le locuteur parle à la première personne et montre son billet.",
           "L’action d’avoir le billet se déroule au moment où il parle.",
@@ -219,11 +219,11 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
       "keyRule": "Je et tu signalent le discours ; il et elle signalent le récit où le locuteur s’efface.",
       "formulas": [],
       "workedExample": {
-        "title": "Classer les deux textes supports",
-        "statement": "Texte 1 de Dadié : un locuteur dit « je » et s’adresse à un « tu ». Texte 2 de Sadji : une jeune fille désignée par « elle ». Lequel est un discours, lequel est un récit ?",
+        "title": "Classer deux textes : discours ou récit",
+        "statement": "Dans un texte de Bernard Dadié, un locuteur dit « je » et s’adresse à un « tu ». Dans un extrait de Maïmouna d’Abdoulaye Sadji, une jeune fille est désignée par « elle » : « La jeune fille ne sut que répondre. » Lequel est un discours, lequel est un récit ?",
         "methodSteps": [
-          "Texte 1 : première personne et destinataire présent, le locuteur est dans son texte : discours.",
-          "Texte 2 : troisième personne, le narrateur semble s’effacer : récit.",
+          "Texte de Dadié : première personne et destinataire présent, le locuteur est dans son texte : discours.",
+          "Extrait de Maïmouna : troisième personne, le narrateur semble s’effacer : récit.",
           "Chaque texte relèvera donc d’un système de temps différent."
         ],
         "conclusion": "Les pronoms personnels permettent de classer les textes avant même d’étudier leurs temps."
@@ -319,11 +319,11 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Maïmouna d’Abdoulaye Sadji",
           "stepTheme": "Maïmouna d’Abdoulaye Sadji",
           "stepBadge": "Maïmouna d’Abdoulaye Sadji",
-          "paragraphText": "Exemple : « La jeune fille ne sut que répondre. Elle n’eut pas su non plus dire ce qu’elle éprouvait. »\nLa troisième personne et les temps du passé font de ce texte support un récit.",
+          "paragraphText": "Exemple : « La jeune fille ne sut que répondre. Elle n’eut pas su non plus dire ce qu’elle éprouvait. »\nLa troisième personne et les temps du passé font de cet extrait de Maïmouna un récit.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p02_q5",
             "type": "mcq",
-            "prompt": "Le texte de Sadji est un récit car :",
+            "prompt": "« La jeune fille ne sut que répondre. Elle n’eut pas su non plus dire ce qu’elle éprouvait. » (Abdoulaye Sadji, Maïmouna). Ce texte est un récit car :",
             "options": [
               "Le locuteur y dit je à chaque phrase",
               "Il emploie la troisième personne et les temps du récit",
@@ -331,7 +331,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
               "Il ne contient aucun verbe"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "« Elle », « sut », « eut » : marques du récit dans le texte support."
+            "explanation": "« Elle », « sut », « eut » : troisième personne et passé simple, marques du récit."
           }
         }
       ],
@@ -391,7 +391,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p02_q5",
           "type": "mcq",
-          "prompt": "Le texte de Sadji est un récit car :",
+          "prompt": "« La jeune fille ne sut que répondre. Elle n’eut pas su non plus dire ce qu’elle éprouvait. » (Abdoulaye Sadji, Maïmouna). Ce texte est un récit car :",
           "options": [
             "Le locuteur y dit je à chaque phrase",
             "Il emploie la troisième personne et les temps du récit",
@@ -399,7 +399,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
             "Il ne contient aucun verbe"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "« Elle », « sut », « eut » : marques du récit dans le texte support."
+          "explanation": "« Elle », « sut », « eut » : troisième personne et passé simple, marques du récit."
         }
       ]
     },
@@ -419,7 +419,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "Futur simple : « je le sortirai » — action non encore produite mais certaine.",
           "Passé composé : « combien de fois l’ai-je sorti depuis hier » — fait passé proche, aux conséquences encore sensibles."
         ],
-        "conclusion": "Les trois temps dominants du discours sont réunis dans le seul texte support."
+        "conclusion": "Présent, futur et passé composé : les trois temps dominants du discours se retrouvent dans ce seul texte."
       },
       "structuredSteps": [
         {
@@ -509,14 +509,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "L’exercice de Kidi Bebey",
-          "stepTheme": "L’exercice de Kidi Bebey",
-          "stepBadge": "L’exercice de Kidi Bebey",
-          "paragraphText": "Exemple corrigé : dans le texte de Kidi Bebey, « Écoutez », « vous voulez », « vous savez » sont au présent.\nLe corrigé précise que ce présent actualise les faits et donne l’illusion du réel ; « j’ai eu peur », « j’ai senti » sont au passé composé, pour une action achevée dans le temps.",
+          "stepTitle": "Le présent et le passé composé chez Kidi Bebey",
+          "stepTheme": "Le présent et le passé composé chez Kidi Bebey",
+          "stepBadge": "Le présent et le passé composé chez Kidi Bebey",
+          "paragraphText": "Exemple : dans un texte de Kidi Bebey, « Écoutez », « vous voulez », « vous savez » sont au présent.\nCe présent actualise les faits et donne l’illusion du réel ; « j’ai eu peur », « j’ai senti » sont au passé composé, pour une action achevée dans le temps.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p03_q5",
             "type": "mcq",
-            "prompt": "Dans le corrigé de l’exercice 2, le présent de « Écoutez, vous voulez, vous savez » a pour valeur de :",
+            "prompt": "Dans un texte de Kidi Bebey, le locuteur dit : « Écoutez, vous voulez, vous savez ». Le présent de ces verbes a pour valeur de :",
             "options": [
               "Raconter un décor passé",
               "Actualiser les faits et donner l’illusion du réel",
@@ -524,7 +524,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
               "Marquer une action très ancienne"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Actualisation et illusion du réel : les valeurs relevées par le corrigé de la leçon."
+            "explanation": "Le présent du discours actualise les faits et donne l’illusion du réel."
           }
         }
       ],
@@ -584,7 +584,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p03_q5",
           "type": "mcq",
-          "prompt": "Dans le corrigé de l’exercice 2, le présent de « Écoutez, vous voulez, vous savez » a pour valeur de :",
+          "prompt": "Dans un texte de Kidi Bebey, le locuteur dit : « Écoutez, vous voulez, vous savez ». Le présent de ces verbes a pour valeur de :",
           "options": [
             "Raconter un décor passé",
             "Actualiser les faits et donner l’illusion du réel",
@@ -592,7 +592,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
             "Marquer une action très ancienne"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Actualisation et illusion du réel : les valeurs relevées par le corrigé de la leçon."
+          "explanation": "Le présent du discours actualise les faits et donne l’illusion du réel."
         }
       ]
     },
@@ -601,18 +601,18 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
       "order": 4,
       "title": "Les temps du récit et leurs valeurs",
       "summary": "Passé simple de base, imparfait de description et plus-que-parfait dans le système du récit.",
-      "conceptExplanation": "Les principaux temps du récit sont le passé simple, l’imparfait et le plus-que-parfait.\nLe passé simple est le temps de base du récit : il exprime une action soudaine, brève et rapide ; il a une valeur accomplie et achevée, parce que l’action qu’il exprime est terminée au moment où le narrateur parle. Exemple du texte de Sadji : « Elle comprit ».\nL’imparfait et le plus-que-parfait servent à traduire une action passée qui dure dans le temps. L’imparfait sert à planter le décor de la scène : c’est le temps de la description. Dans le corrigé de la leçon, le récit du texte 2 présente les passés simples « sut, eut, comprit » et les plus-que-parfaits « avait consulté, s’était détachée ».",
+      "conceptExplanation": "Les principaux temps du récit sont le passé simple, l’imparfait et le plus-que-parfait.\nLe passé simple est le temps de base du récit : il exprime une action soudaine, brève et rapide ; il a une valeur accomplie et achevée, parce que l’action qu’il exprime est terminée au moment où le narrateur parle. Exemple tiré de Maïmouna d’Abdoulaye Sadji : « Elle comprit ».\nL’imparfait et le plus-que-parfait servent à traduire une action passée qui dure dans le temps. L’imparfait sert à planter le décor de la scène : c’est le temps de la description. Dans le même extrait de Sadji, on relève les passés simples « sut, eut, comprit » et les plus-que-parfaits « avait consulté, s’était détachée ».",
       "keyRule": "Récit égale passé simple pour l’action brève et achevée, imparfait pour le décor qui dure.",
       "formulas": [],
       "workedExample": {
         "title": "Les temps du récit chez Sadji",
         "statement": "Dans le texte de Sadji, relève les temps du récit et donne la valeur de « Elle comprit ».",
         "methodSteps": [
-          "Passés simples relevés par le corrigé : sut, eut, comprit.",
+          "Passés simples relevés : sut, eut, comprit.",
           "Plus-que-parfaits relevés : avait consulté, s’était détachée.",
           "« Elle comprit » : action soudaine et achevée, valeur accomplie du passé simple, temps de base du récit."
         ],
-        "conclusion": "Le texte support illustre le système complet des temps du récit."
+        "conclusion": "Passé simple, imparfait et plus-que-parfait : l’extrait illustre le système complet des temps du récit."
       },
       "structuredSteps": [
         {
@@ -663,11 +663,11 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Le plus-que-parfait dans le récit",
           "stepTheme": "Le plus-que-parfait dans le récit",
           "stepBadge": "Le plus-que-parfait dans le récit",
-          "paragraphText": "Propriété : le plus-que-parfait, avec l’imparfait, traduit une action passée qui dure ou qui est antérieure dans le passé du récit.\nExemples du corrigé : « avait consulté », « s’était détachée ».",
+          "paragraphText": "Propriété : le plus-que-parfait, avec l’imparfait, traduit une action passée qui dure ou qui est antérieure dans le passé du récit.\nExemples tirés de Maïmouna de Sadji : « avait consulté », « s’était détachée ».",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p04_q3",
             "type": "mcq",
-            "prompt": "Dans le corrigé du texte de Sadji, « avait consulté » et « s’était détachée » sont :",
+            "prompt": "Dans un récit d’Abdoulaye Sadji, les formes « avait consulté » et « s’était détachée » sont :",
             "options": [
               "Des présents",
               "Des futurs simples",
@@ -675,7 +675,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
               "Des passés composés du discours"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Ce sont les deux plus-que-parfaits relevés par le corrigé de la leçon."
+            "explanation": "Auxiliaire à l’imparfait suivi du participe passé : ce sont des plus-que-parfaits."
           }
         },
         {
@@ -751,7 +751,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p04_q3",
           "type": "mcq",
-          "prompt": "Dans le corrigé du texte de Sadji, « avait consulté » et « s’était détachée » sont :",
+          "prompt": "Dans un récit d’Abdoulaye Sadji, les formes « avait consulté » et « s’était détachée » sont :",
           "options": [
             "Des présents",
             "Des futurs simples",
@@ -759,7 +759,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
             "Des passés composés du discours"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Ce sont les deux plus-que-parfaits relevés par le corrigé de la leçon."
+          "explanation": "Auxiliaire à l’imparfait suivi du participe passé : ce sont des plus-que-parfaits."
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p04_q4",
@@ -799,7 +799,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Éloignement et proximité dans un récit",
-        "statement": "Un récit emploie le passé simple pour des faits anciens, puis le présent pour un fait récent. Quel effet chaque choix produit-il, selon la séance 2 ?",
+        "statement": "Un récit emploie le passé simple pour des faits anciens, puis le présent pour un fait récent. Quel effet chaque choix produit-il ?",
         "methodSteps": [
           "Passé simple et imparfait : faits passés, effet d’éloignement.",
           "Présent et passé composé : faits récents, effet de proximité.",
@@ -826,7 +826,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
               "Supprimer tous les verbes"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la première rupture étudiée dans la séance 2."
+            "explanation": "C’est la rupture à l’intérieur d’un même système : le récit reste un récit."
           }
         },
         {
@@ -868,7 +868,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
               "L’imparfait de description"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les deux temps de proximité cités par la séance 2."
+            "explanation": "Le présent et le passé composé rapprochent les faits du moment de la lecture."
           }
         },
         {
@@ -889,7 +889,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
               "Un changement d’auteur"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Même système, autres temps : rupture interne, selon la séance 2."
+            "explanation": "Même système, autres temps : c’est une rupture interne."
           }
         },
         {
@@ -902,7 +902,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p05_q5",
             "type": "mcq",
-            "prompt": "Selon la séance 2, le plus-que-parfait peut aussi servir au narrateur à :",
+            "prompt": "Dans un récit, le plus-que-parfait peut aussi servir au narrateur à :",
             "options": [
               "Donner un ordre au lecteur",
               "Faire un commentaire ou une confidence",
@@ -910,7 +910,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
               "Exprimer une certitude future"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Commentaire ou confidence du narrateur : valeur particulière du plus-que-parfait relevée dans la séance."
+            "explanation": "Commentaire ou confidence du narrateur : c’est une valeur particulière du plus-que-parfait."
           }
         }
       ],
@@ -926,7 +926,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
             "Supprimer tous les verbes"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la première rupture étudiée dans la séance 2."
+          "explanation": "C’est la rupture à l’intérieur d’un même système : le récit reste un récit."
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p05_q2",
@@ -952,7 +952,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
             "L’imparfait de description"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les deux temps de proximité cités par la séance 2."
+          "explanation": "Le présent et le passé composé rapprochent les faits du moment de la lecture."
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p05_q4",
@@ -965,12 +965,12 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
             "Un changement d’auteur"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Même système, autres temps : rupture interne, selon la séance 2."
+          "explanation": "Même système, autres temps : c’est une rupture interne."
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p05_q5",
           "type": "mcq",
-          "prompt": "Selon la séance 2, le plus-que-parfait peut aussi servir au narrateur à :",
+          "prompt": "Dans un récit, le plus-que-parfait peut aussi servir au narrateur à :",
           "options": [
             "Donner un ordre au lecteur",
             "Faire un commentaire ou une confidence",
@@ -978,7 +978,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
             "Exprimer une certitude future"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Commentaire ou confidence du narrateur : valeur particulière du plus-que-parfait relevée dans la séance."
+          "explanation": "Commentaire ou confidence du narrateur : c’est une valeur particulière du plus-que-parfait."
         }
       ]
     },
@@ -991,14 +991,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
       "keyRule": "Changement de type de texte égale changement de système ; mélange inséparable égale brouillage.",
       "formulas": [],
       "workedExample": {
-        "title": "Le récit dialogué de l’exercice 1",
-        "statement": "Exercice de la séance : un extrait mêle un récit (« La guerre avait gagné tout le pays », « il était parti avec sa passion ») et des répliques (« Je reviendrai, attends-moi »). Quel phénomène observe-t-on ?",
+        "title": "Un récit dialogué",
+        "statement": "Un extrait mêle un récit (« La guerre avait gagné tout le pays », « il était parti avec sa passion ») et des répliques (« Je reviendrai, attends-moi »). Quel phénomène observe-t-on ?",
         "methodSteps": [
           "Partie récit : plus-que-parfait et imparfait, effet duratif et descriptif.",
           "Partie dialogue : présent et futur simple, qui ravivent l’intrigue et lui donnent certitude et vivacité.",
           "Passage du récit au dialogue : rupture d’un système à l’autre, dans un récit dialogué."
         ],
-        "conclusion": "Le corrigé nomme ce phénomène : rupture d’un système à l’autre."
+        "conclusion": "On passe du récit au dialogue : c’est une rupture d’un système à l’autre."
       },
       "structuredSteps": [
         {
@@ -1019,7 +1019,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
               "Un personnage change de nom"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la définition de la séance 2 pour le récit dialogué."
+            "explanation": "Récit dialogué : on change de type de texte, donc de système verbal."
           }
         },
         {
@@ -1061,7 +1061,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
               "Un récit sans aucun temps du passé"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le terme est celui de la séance 2 pour le mélange des deux systèmes."
+            "explanation": "Le brouillage est un mélange du récit et du discours qu’on ne peut plus séparer."
           }
         },
         {
@@ -1088,14 +1088,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Les verbes du dialogue dans l’exercice",
-          "stepTheme": "Les verbes du dialogue dans l’exercice",
-          "stepBadge": "Les verbes du dialogue dans l’exercice",
-          "paragraphText": "Exemple corrigé : dans le dialogue de l’exercice 1, on relève les présents « aimons », « pense », « s’aggrave », « je veux » et les futurs « reviendrai », « te retrouverai ».\nSelon le corrigé, ces temps ravivent l’intrigue, l’actualisent et lui donnent un effet de certitude et de vivacité.",
+          "stepTitle": "Les verbes d’un dialogue",
+          "stepTheme": "Les verbes d’un dialogue",
+          "stepBadge": "Les verbes d’un dialogue",
+          "paragraphText": "Exemple : dans un dialogue inséré dans un récit, on relève les présents « aimons », « pense », « s’aggrave », « je veux » et les futurs « reviendrai », « te retrouverai ».\nCes temps ravivent l’intrigue, l’actualisent et lui donnent un effet de certitude et de vivacité.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p06_q5",
             "type": "mcq",
-            "prompt": "Selon le corrigé, les temps du dialogue dans cet exercice servent à :",
+            "prompt": "Dans un récit de guerre, un dialogue emploie les présents « aimons », « pense », « je veux » et les futurs « reviendrai », « te retrouverai ». Ces temps servent à :",
             "options": [
               "Éloigner définitivement les faits",
               "Raviver l’intrigue, l’actualiser, lui donner certitude et vivacité",
@@ -1103,7 +1103,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
               "Clore le récit sans suite"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les effets relevés par le corrigé de la séance pour le passage au dialogue."
+            "explanation": "Présent et futur du dialogue ravivent et actualisent l’intrigue, avec certitude et vivacité."
           }
         }
       ],
@@ -1119,7 +1119,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
             "Un personnage change de nom"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la définition de la séance 2 pour le récit dialogué."
+          "explanation": "Récit dialogué : on change de type de texte, donc de système verbal."
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p06_q2",
@@ -1145,7 +1145,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
             "Un récit sans aucun temps du passé"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le terme est celui de la séance 2 pour le mélange des deux systèmes."
+          "explanation": "Le brouillage est un mélange du récit et du discours qu’on ne peut plus séparer."
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p06_q4",
@@ -1163,7 +1163,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p06_q5",
           "type": "mcq",
-          "prompt": "Selon le corrigé, les temps du dialogue dans cet exercice servent à :",
+          "prompt": "Dans un récit de guerre, un dialogue emploie les présents « aimons », « pense », « je veux » et les futurs « reviendrai », « te retrouverai ». Ces temps servent à :",
           "options": [
             "Éloigner définitivement les faits",
             "Raviver l’intrigue, l’actualiser, lui donner certitude et vivacité",
@@ -1171,7 +1171,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
             "Clore le récit sans suite"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les effets relevés par le corrigé de la séance pour le passage au dialogue."
+          "explanation": "Présent et futur du dialogue ravivent et actualisent l’intrigue, avec certitude et vivacité."
         }
       ]
     }

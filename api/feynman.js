@@ -188,8 +188,15 @@ export default async function handler(req, res) {
     return send(res, e?.code === 413 ? 413 : 400, { success: false, error: 'BAD_BODY' });
   }
 
+  // Batterie de KONÉ tenue par le serveur (tous les élèves connectés, Gratuit compris)
+  if (body?.action === 'kone_status' || body?.action === 'kone_drain' || body?.action === 'kone_recharge') {
+    const { handleKoneBatteryAction } = await import('./_koneBattery.js');
+    const { status, data } = await handleKoneBatteryAction({ body, uid, getDb });
+    return send(res, status, data);
+  }
+
   // Mode « Je ne comprends pas » (professeur particulier) : même fonction serveur, Vercel gratuit = 12 fonctions au plus
-  if (body?.action === 'tutor' || body?.action === 'tutor_status' || body?.action === 'tutor_voice') {
+  if (body?.action === 'tutor'|| body?.action === 'tutor_status' || body?.action === 'tutor_voice') {
     const { handleTutorAction } = await import('./_tutor.js');
     const { status, data } = await handleTutorAction({ body, uid, getDb, admin });
     return send(res, status, data);

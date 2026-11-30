@@ -20,7 +20,7 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
       "order": 1,
       "title": "Limite d'une fonction composée",
       "summary": "Calculer la limite d'une composée en composant les limites, étape par étape.",
-      "conceptExplanation": "Soit $f$ et $g$ deux fonctions numériques, et $a$, $b$ et $\\ell$ des éléments de $\\mathbb{R} \\cup \\{-\\infty ; +\\infty\\}$.\nSi $\\lim_{x \\to a} f(x) = b$ et $\\lim_{x \\to b} g(x) = \\ell$, alors $\\lim_{x \\to a} g \\circ f(x) = \\ell$.\nAutrement dit, pour calculer la limite d'une composée, on calcule d'abord la limite de la fonction intérieure, puis la limite de la fonction extérieure en cette valeur.\nLa situation d'apprentissage de la leçon utilise ce principe : la distance de mise au point $P = \\frac{10x}{5+x}$ tend vers $10$ quand $x$ tend vers $+\\infty$, car $\\frac{10x}{5+x}$ tend vers $10$.",
+      "conceptExplanation": "Soit $f$ et $g$ deux fonctions numériques, et $a$, $b$ et $\\ell$ des éléments de $\\mathbb{R} \\cup \\{-\\infty ; +\\infty\\}$.\nSi $\\lim_{x \\to a} f(x) = b$ et $\\lim_{x \\to b} g(x) = \\ell$, alors $\\lim_{x \\to a} g \\circ f(x) = \\ell$.\nAutrement dit, pour calculer la limite d'une composée, on calcule d'abord la limite de la fonction intérieure, puis la limite de la fonction extérieure en cette valeur.\nExemple : la distance de mise au point $P = \\frac{10x}{5+x}$ tend vers $10$ quand $x$ tend vers $+\\infty$, car $\\frac{10x}{5+x}$ tend vers $10$.",
       "keyRule": "Pour une composée, on compose les limites : d'abord la limite intérieure, puis la limite extérieure en cette valeur.",
       "formulas": [
         {

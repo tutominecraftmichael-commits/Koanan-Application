@@ -25,11 +25,11 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
         "title": "Vrai ou faux sur les acteurs",
         "statement": "Juge les affirmations : l’ADN porte l’information ; l’ARNt porte l’acide aminé correspondant à un codon ; le ribosome assure la lecture de l’ARNm ; l’ADN est un acide ribonucléique.",
         "methodSteps": [
-          "Les trois premières affirmations sont vraies d’après le corrigé.",
+          "Les trois premières affirmations sont vraies.",
           "La dernière est fausse : l’ADN n’est pas l’ARN.",
           "L’ARNt porte bien l’acide aminé correspondant à un codon précis."
         ],
-        "conclusion": "Le corrigé donne vrai, faux pour la peptidase-hormone, vrai, vrai, faux dans l’activité du cours."
+        "conclusion": "Vrai, vrai, vrai, faux : l’ADN est un acide désoxyribonucléique, pas ribonucléique."
       },
       "structuredSteps": [
         {
@@ -71,7 +71,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
               "La destruction de l’ADN"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé définit l’ARNm comme la copie qui fait passer l’information du noyau au cytoplasme."
+            "explanation": "L’ARNm est la copie de l’information qui passe du noyau au cytoplasme."
           }
         },
         {
@@ -92,7 +92,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
               "La guanine"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé dit que l’uracile remplace la thymine au niveau de l’ARN."
+            "explanation": "Dans l’ARN, l’uracile remplace la thymine."
           }
         },
         {
@@ -134,7 +134,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
               "Le transport des acides aminés seuls"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé des affirmations retient que le ribosome assure la lecture de l’ARNm."
+            "explanation": "Le ribosome se déplace le long de l’ARNm et en assure la lecture."
           }
         },
         {
@@ -184,7 +184,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "La destruction de l’ADN"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé définit l’ARNm comme la copie qui fait passer l’information du noyau au cytoplasme."
+          "explanation": "L’ARNm est la copie de l’information qui passe du noyau au cytoplasme."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p01_q3",
@@ -197,7 +197,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "La guanine"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé dit que l’uracile remplace la thymine au niveau de l’ARN."
+          "explanation": "Dans l’ARN, l’uracile remplace la thymine."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p01_q4",
@@ -223,7 +223,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "Le transport des acides aminés seuls"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé des affirmations retient que le ribosome assure la lecture de l’ARNm."
+          "explanation": "Le ribosome se déplace le long de l’ARNm et en assure la lecture."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p01_q6",
@@ -256,7 +256,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "Le codon initiateur débute la synthèse et le codon stop n’a aucune correspondance en acide aminé.",
           "Le code redondant correspond à l’existence de codons synonymes."
         ],
-        "conclusion": "Le corrigé donne les associations une à une pour les cinq notions."
+        "conclusion": "Codon : triplet de l’ARNm ; codon initiateur : AUG ; codon stop : UAA, UAG, UGA ; code redondant : plusieurs codons pour un acide aminé ; anticodon : triplet complémentaire porté par l’ARNt."
       },
       "structuredSteps": [
         {
@@ -319,7 +319,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
               "UGA"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé dit que toute synthèse débute par AUG, codon de la méthionine."
+            "explanation": "Toute synthèse protéique débute par AUG, codon de la méthionine."
           }
         },
         {
@@ -340,7 +340,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
               "Tous les codons de la méthionine"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé liste exactement UAA, UAG et UGA."
+            "explanation": "Les trois codons stop sont UAA, UAG et UGA."
           }
         },
         {
@@ -382,7 +382,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
               "Un triplet de bases complémentaires aux codons, porté par l’ARNt"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le corrigé des associations définit ainsi l’anticodon."
+            "explanation": "L’anticodon est le triplet de bases, porté par l’ARNt, complémentaire d’un codon."
           }
         }
       ],
@@ -424,7 +424,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "UGA"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé dit que toute synthèse débute par AUG, codon de la méthionine."
+          "explanation": "Toute synthèse protéique débute par AUG, codon de la méthionine."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p02_q4",
@@ -437,7 +437,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "Tous les codons de la méthionine"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé liste exactement UAA, UAG et UGA."
+          "explanation": "Les trois codons stop sont UAA, UAG et UGA."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p02_q5",
@@ -463,7 +463,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "Un triplet de bases complémentaires aux codons, porté par l’ARNt"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le corrigé des associations définit ainsi l’anticodon."
+          "explanation": "L’anticodon est le triplet de bases, porté par l’ARNt, complémentaire d’un codon."
         }
       ]
     },
@@ -567,7 +567,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
               "Aucune base"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé répète que l’uracile remplace la thymine au niveau de l’ARN."
+            "explanation": "Lors de la transcription, l’uracile prend la place de la thymine dans l’ARN."
           }
         },
         {
@@ -588,7 +588,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
               "Brin non transcrit"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé donne ces trois noms au brin matrice."
+            "explanation": "Le brin matrice est appelé brin codant, brin transcrit ou brin informatif."
           }
         },
         {
@@ -664,7 +664,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "Aucune base"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé répète que l’uracile remplace la thymine au niveau de l’ARN."
+          "explanation": "Lors de la transcription, l’uracile prend la place de la thymine dans l’ARN."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p03_q5",
@@ -677,7 +677,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "Brin non transcrit"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé donne ces trois noms au brin matrice."
+          "explanation": "Le brin matrice est appelé brin codant, brin transcrit ou brin informatif."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p03_q6",
@@ -710,7 +710,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "La liaison formée est la liaison peptidique, pendant l’élongation.",
           "Le codon stop marque la terminaison de la synthèse."
         ],
-        "conclusion": "Le texte lacunaire corrigé enchaîne initiation, élongation et terminaison."
+        "conclusion": "La traduction a lieu dans le cytoplasme, au ribosome ; les acides aminés sont unis par une liaison peptidique ; le codon stop marque la fin : initiation, élongation, terminaison."
       },
       "structuredSteps": [
         {
@@ -752,7 +752,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
               "Au site A, en face du deuxième codon"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est la description de l’élongation dans le résumé."
+            "explanation": "À l’élongation, le nouvel ARNt se place au site A, en face du deuxième codon."
           }
         },
         {
@@ -773,7 +773,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
               "Calcique"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé et le texte lacunaire nomment la liaison peptidique."
+            "explanation": "Les acides aminés voisins sont unis par une liaison peptidique."
           }
         },
         {
@@ -815,16 +815,16 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
               "Un codon stop, sans acide aminé correspondant"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé définit ainsi l’arrêt de la traduction, avec dissociation de l’ARNm et de la chaîne."
+            "explanation": "La traduction s’arrête au codon stop : l’ARNm et la chaîne polypeptidique se dissocient."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Le polysome dans le tableau comparatif",
-          "stepTheme": "Le polysome dans le tableau comparatif",
-          "stepBadge": "Le polysome dans le tableau comparatif",
-          "paragraphText": "Exemple du tableau corrigé : la formation de polysome est rangée du côté de la traduction.\nLa lecture de l’ARN messager et l’utilisation du code génétique y figurent aussi.",
+          "stepTitle": "Le polysome et la traduction",
+          "stepTheme": "Le polysome et la traduction",
+          "stepBadge": "Le polysome et la traduction",
+          "paragraphText": "Exemple : la formation de polysome se range du côté de la traduction.\nLa lecture de l’ARN messager et l’utilisation du code génétique en font aussi partie.",
           "exercise": {
             "id": "premiere_c_svt_l06_synthese_proteines_p04_q6",
             "type": "mcq",
@@ -836,7 +836,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
               "La réplication"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé de l’activité range la formation de polysome dans la colonne traduction."
+            "explanation": "Plusieurs ribosomes lisent en même temps le même ARNm : le polysome appartient à la traduction."
           }
         }
       ],
@@ -865,7 +865,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "Au site A, en face du deuxième codon"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est la description de l’élongation dans le résumé."
+          "explanation": "À l’élongation, le nouvel ARNt se place au site A, en face du deuxième codon."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p04_q3",
@@ -878,7 +878,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "Calcique"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé et le texte lacunaire nomment la liaison peptidique."
+          "explanation": "Les acides aminés voisins sont unis par une liaison peptidique."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p04_q4",
@@ -904,7 +904,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "Un codon stop, sans acide aminé correspondant"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé définit ainsi l’arrêt de la traduction, avec dissociation de l’ARNm et de la chaîne."
+          "explanation": "La traduction s’arrête au codon stop : l’ARNm et la chaîne polypeptidique se dissocient."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p04_q6",
@@ -917,7 +917,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "La réplication"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé de l’activité range la formation de polysome dans la colonne traduction."
+          "explanation": "Plusieurs ribosomes lisent en même temps le même ARNm : le polysome appartient à la traduction."
         }
       ]
     },
@@ -946,11 +946,11 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "stepTitle": "Le brin codant de l’ocytocine",
           "stepTheme": "Le brin codant de l’ocytocine",
           "stepBadge": "Le brin codant de l’ocytocine",
-          "paragraphText": "Le brin codant s’élabore par complémentarité à partir du brin non codant donné.\nPour l’ocytocine, le corrigé donne la séquence commençant par ACG ATG TAG.",
+          "paragraphText": "Le brin codant s’élabore par complémentarité à partir du brin non codant.\nPour l’ocytocine, le brin non codant commence par TGC TAC ATC ; le brin codant commence donc par ACG ATG TAG.",
           "exercise": {
             "id": "premiere_c_svt_l06_synthese_proteines_p05_q1",
             "type": "mcq",
-            "prompt": "Le brin codant de l’ocytocine commence par :",
+            "prompt": "Le brin non codant de l’ADN de l’ocytocine commence par TGC TAC ATC. Le brin codant, complémentaire, commence par :",
             "options": [
               "ACG ATG TAG",
               "TGC TAC ATC",
@@ -958,7 +958,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
               "CCC CTG GGC"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est le début de la séquence du corrigé de la situation d’évaluation."
+            "explanation": "Par complémentarité (A–T, C–G) : TGC TAC ATC donne ACG ATG TAG."
           }
         },
         {
@@ -971,7 +971,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_svt_l06_synthese_proteines_p05_q2",
             "type": "mcq",
-            "prompt": "Le troisième acide aminé de l’ocytocine est :",
+            "prompt": "L’ARNm de l’ocytocine commence par les codons UGC, UAC, AUC (Cys, Tyr, Ileu). Le troisième acide aminé de l’ocytocine est :",
             "options": [
               "L’arginine",
               "La leucine",
@@ -979,7 +979,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
               "La phénylalanine"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La chaîne corrigée de l’ocytocine donne Ileu en troisième position."
+            "explanation": "Le codon AUC code l’isoleucine (Ileu), troisième acide aminé."
           }
         },
         {
@@ -1000,7 +1000,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
               "La proline"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’explication du corrigé situe ce remplacement en troisième position."
+            "explanation": "En troisième position, la phénylalanine de la vasopressine remplace l’isoleucine de l’ocytocine."
           }
         },
         {
@@ -1009,7 +1009,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "stepTitle": "Le huitième acide aminé",
           "stepTheme": "Le huitième acide aminé",
           "stepBadge": "Le huitième acide aminé",
-          "paragraphText": "Au huitième acide aminé, la leucine de l’ocytocine est remplacée par l’arginine dans la vasopressine.\nLes autres positions des deux chaînes sont identiques dans le corrigé.",
+          "paragraphText": "Au huitième acide aminé, la leucine de l’ocytocine est remplacée par l’arginine dans la vasopressine.\nLes autres positions des deux chaînes sont identiques.",
           "exercise": {
             "id": "premiere_c_svt_l06_synthese_proteines_p05_q4",
             "type": "mcq",
@@ -1021,7 +1021,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
               "L’arginine"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le corrigé indique le remplacement de la leucine par l’arginine en huitième position."
+            "explanation": "En huitième position, l’arginine de la vasopressine remplace la leucine de l’ocytocine."
           }
         },
         {
@@ -1030,11 +1030,11 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "stepTitle": "Deux différences seulement",
           "stepTheme": "Deux différences seulement",
           "stepBadge": "Deux différences seulement",
-          "paragraphText": "Piège : les deux hormones sont très proches, pas entièrement différentes.\nLe corrigé ne relève que deux positions différentes, la troisième et la huitième.",
+          "paragraphText": "Piège : les deux hormones sont très proches, pas entièrement différentes.\nElles ne diffèrent que par deux positions, la troisième et la huitième.",
           "exercise": {
             "id": "premiere_c_svt_l06_synthese_proteines_p05_q5",
             "type": "mcq",
-            "prompt": "Les deux chaînes diffèrent au niveau :",
+            "prompt": "L’ocytocine et la vasopressine, deux hormones de 9 acides aminés, diffèrent au niveau :",
             "options": [
               "Uniquement du premier acide aminé",
               "D’aucune position",
@@ -1042,7 +1042,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
               "De toutes leurs positions"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est la conclusion exacte du corrigé de la situation d’évaluation."
+            "explanation": "Seules les positions 3 et 8 diffèrent : les deux hormones sont très proches."
           }
         },
         {
@@ -1051,7 +1051,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "stepTitle": "L’origine d’une anomalie : l’hémoglobine S",
           "stepTheme": "L’origine d’une anomalie : l’hémoglobine S",
           "stepBadge": "L’origine d’une anomalie : l’hémoglobine S",
-          "paragraphText": "Exemple de la situation 1 : la chaîne bêta anormale de l’hémoglobine S diffère de la normale au sixième acide aminé, où la valine remplace l’acide glutamique.\nL’origine se situe au niveau de la dix-septième base azotée, où la thymine de l’ADN normal est remplacée par l’adénine dans l’ADN anormal.",
+          "paragraphText": "Exemple : la chaîne bêta anormale de l’hémoglobine S diffère de la normale au sixième acide aminé, où la valine remplace l’acide glutamique.\nL’origine se situe au niveau de la dix-septième base azotée, où la thymine de l’ADN normal est remplacée par l’adénine dans l’ADN anormal.",
           "exercise": {
             "id": "premiere_c_svt_l06_synthese_proteines_p05_q6",
             "type": "mcq",
@@ -1063,7 +1063,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
               "La proline"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le corrigé de comparaison des chaînes d’hémoglobine donne ce remplacement."
+            "explanation": "Une seule base changée dans l’ADN fait remplacer l’acide glutamique par la valine en sixième position."
           }
         }
       ],
@@ -1071,7 +1071,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p05_q1",
           "type": "mcq",
-          "prompt": "Le brin codant de l’ocytocine commence par :",
+          "prompt": "Le brin non codant de l’ADN de l’ocytocine commence par TGC TAC ATC. Le brin codant, complémentaire, commence par :",
           "options": [
             "ACG ATG TAG",
             "TGC TAC ATC",
@@ -1079,12 +1079,12 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "CCC CTG GGC"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est le début de la séquence du corrigé de la situation d’évaluation."
+          "explanation": "Par complémentarité (A–T, C–G) : TGC TAC ATC donne ACG ATG TAG."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p05_q2",
           "type": "mcq",
-          "prompt": "Le troisième acide aminé de l’ocytocine est :",
+          "prompt": "L’ARNm de l’ocytocine commence par les codons UGC, UAC, AUC (Cys, Tyr, Ileu). Le troisième acide aminé de l’ocytocine est :",
           "options": [
             "L’arginine",
             "La leucine",
@@ -1092,7 +1092,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "La phénylalanine"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La chaîne corrigée de l’ocytocine donne Ileu en troisième position."
+          "explanation": "Le codon AUC code l’isoleucine (Ileu), troisième acide aminé."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p05_q3",
@@ -1105,7 +1105,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "La proline"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’explication du corrigé situe ce remplacement en troisième position."
+          "explanation": "En troisième position, la phénylalanine de la vasopressine remplace l’isoleucine de l’ocytocine."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p05_q4",
@@ -1118,12 +1118,12 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "L’arginine"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le corrigé indique le remplacement de la leucine par l’arginine en huitième position."
+          "explanation": "En huitième position, l’arginine de la vasopressine remplace la leucine de l’ocytocine."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p05_q5",
           "type": "mcq",
-          "prompt": "Les deux chaînes diffèrent au niveau :",
+          "prompt": "L’ocytocine et la vasopressine, deux hormones de 9 acides aminés, diffèrent au niveau :",
           "options": [
             "Uniquement du premier acide aminé",
             "D’aucune position",
@@ -1131,7 +1131,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "De toutes leurs positions"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est la conclusion exacte du corrigé de la situation d’évaluation."
+          "explanation": "Seules les positions 3 et 8 diffèrent : les deux hormones sont très proches."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p05_q6",
@@ -1144,7 +1144,7 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "La proline"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le corrigé de comparaison des chaînes d’hémoglobine donne ce remplacement."
+          "explanation": "Une seule base changée dans l’ADN fait remplacer l’acide glutamique par la valine en sixième position."
         }
       ]
     }

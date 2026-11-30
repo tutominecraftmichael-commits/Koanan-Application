@@ -24,7 +24,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
       "keyRule": "Cathode égale réduction et anode égale oxydation, toujours, au cours d'une électrolyse.",
       "formulas": [],
       "workedExample": {
-        "title": "Compléter le texte de l'exercice 1",
+        "title": "Compléter un texte sur l'électrolyse",
         "statement": "Complète : l'électrolyse est l'inverse de la réaction d'oxydoréduction spontanée ; il se produit une … à la cathode et une … à l'anode ; c'est le réducteur le plus fort qui est … et l'oxydant le plus fort qui est … .",
         "methodSteps": [
           "À la cathode, les cations captent des électrons : c'est une réduction.",
@@ -52,7 +52,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
               "Un précipité"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §1 de la leçon."
+            "explanation": "La solution dans laquelle plongent les électrodes et qui conduit le courant grâce à ses ions s'appelle l'électrolyte."
           }
         },
         {
@@ -73,7 +73,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
               "Une combustion"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la règle rappelée dans les exercices 1 et 2 de la leçon."
+            "explanation": "À la cathode, les cations captent des électrons ; or capter des électrons, c'est une réduction."
           }
         },
         {
@@ -115,7 +115,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
               "La cathode"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la réponse de l'exercice 2 : les cations vont vers la cathode."
+            "explanation": "Les cations sont positifs : ils sont attirés par l'électrode négative, la cathode, où ils sont réduits."
           }
         },
         {
@@ -124,7 +124,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "stepTitle": "Quelles espèces réagissent en priorité ?",
           "stepTheme": "Quelles espèces réagissent en priorité ?",
           "stepBadge": "Quelles espèces réagissent en priorité ?",
-          "paragraphText": "D'après le texte à compléter de l'exercice 1, toutes les espèces présentes ne réagissent pas.\nCe sont les plus fortes de chaque famille qui sont transformées.",
+          "paragraphText": "Toutes les espèces présentes dans l'électrolyte ne réagissent pas.\nCe sont les plus fortes de chaque famille qui sont transformées.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p01_q5",
             "type": "mcq",
@@ -149,7 +149,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p01_q6",
             "type": "mcq",
-            "prompt": "La réaction d'une électrolyse est qualifiée, dans l'exercice 2, de :",
+            "prompt": "La réaction chimique qui se produit au cours d'une électrolyse est qualifiée de :",
             "options": [
               "Naturelle",
               "Non naturelle",
@@ -157,7 +157,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
               "Instantanée et sans énergie"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Elle exige un apport d'énergie électrique : c'est le §5 de la leçon."
+            "explanation": "Elle ne se produit pas toute seule : elle exige un apport d'énergie électrique par le générateur."
           }
         }
       ],
@@ -173,7 +173,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
             "Un précipité"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §1 de la leçon."
+          "explanation": "La solution dans laquelle plongent les électrodes et qui conduit le courant grâce à ses ions s'appelle l'électrolyte."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p01_q2",
@@ -186,7 +186,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
             "Une combustion"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la règle rappelée dans les exercices 1 et 2 de la leçon."
+          "explanation": "À la cathode, les cations captent des électrons ; or capter des électrons, c'est une réduction."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p01_q3",
@@ -212,7 +212,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
             "La cathode"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la réponse de l'exercice 2 : les cations vont vers la cathode."
+          "explanation": "Les cations sont positifs : ils sont attirés par l'électrode négative, la cathode, où ils sont réduits."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p01_q5",
@@ -230,7 +230,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l11_electrolyse_p01_q6",
           "type": "mcq",
-          "prompt": "La réaction d'une électrolyse est qualifiée, dans l'exercice 2, de :",
+          "prompt": "La réaction chimique qui se produit au cours d'une électrolyse est qualifiée de :",
           "options": [
             "Naturelle",
             "Non naturelle",
@@ -238,7 +238,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
             "Instantanée et sans énergie"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Elle exige un apport d'énergie électrique : c'est le §5 de la leçon."
+          "explanation": "Elle ne se produit pas toute seule : elle exige un apport d'énergie électrique par le générateur."
         }
       ]
     },
@@ -375,7 +375,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
               "Étain"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le platine, inattaquable, est précisé dans le protocole du §2.1."
+            "explanation": "Le platine est un métal inattaquable : il conduit le courant sans réagir, ce sont l'eau et les ions hydronium qui sont transformés."
           }
         },
         {
@@ -464,7 +464,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
             "Étain"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le platine, inattaquable, est précisé dans le protocole du §2.1."
+          "explanation": "Le platine est un métal inattaquable : il conduit le courant sans réagir, ce sont l'eau et les ions hydronium qui sont transformés."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p02_q6",
@@ -486,7 +486,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
       "order": 3,
       "title": "Électrolyse de la solution de chlorure d'étain",
       "summary": "L'électrolyse du chlorure d'étain dépose de l'étain à la cathode et dégage du dichlore à l'anode.",
-      "conceptExplanation": "Dans un électrolyseur à électrodes de graphite contenant une solution acidifiée de chlorure d'étain, on observe des bulles gazeuses à l'anode et un dépôt métallique arborescent à la cathode. Une goutte d'indigo versée près de l'anode se décolore, ce qui révèle le dichlore.\nÀ l'anode, les ions chlorure sont oxydés en dichlore en cédant des électrons. À la cathode, l'arborescence métallique est l'étain : les ions étain $Sn^{2+}$ sont réduits en captant des électrons.\nC'est le principe de l'étamage des couverts présenté dans la situation d'apprentissage.",
+      "conceptExplanation": "Dans un électrolyseur à électrodes de graphite contenant une solution acidifiée de chlorure d'étain, on observe des bulles gazeuses à l'anode et un dépôt métallique arborescent à la cathode. Une goutte d'indigo versée près de l'anode se décolore, ce qui révèle le dichlore.\nÀ l'anode, les ions chlorure sont oxydés en dichlore en cédant des électrons. À la cathode, l'arborescence métallique est l'étain : les ions étain $Sn^{2+}$ sont réduits en captant des électrons.\nC'est le principe de l'étamage des couverts de table.",
       "keyRule": "À retenir : le métal se dépose toujours à la cathode, où ses cations sont réduits.",
       "formulas": [
         {
@@ -503,8 +503,8 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Interpréter l'électrolyse du chlorure d'étain (exercice 3)",
-        "statement": "On observe un dépôt métallique brillant sur la cathode et des bulles de gaz du côté de l'anode. Interprète ces observations et écris le bilan.",
+        "title": "Interpréter l'électrolyse du chlorure d'étain",
+        "statement": "On électrolyse une solution de chlorure d'étain II ($Sn^{2+} + 2Cl^-$) entre deux électrodes de graphite. On observe un dépôt métallique brillant sur la cathode et des bulles de gaz du côté de l'anode. Interprète ces observations et écris le bilan.",
         "methodSteps": [
           "À l'anode, le gaz est du dichlore, obtenu par l'oxydation des ions chlorure.",
           "À la cathode, le dépôt métallique est de l'étain, obtenu par la réduction des ions étain II.",
@@ -603,7 +603,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "stepTitle": "L'application : l'étamage",
           "stepTheme": "L'application : l'étamage",
           "stepBadge": "L'application : l'étamage",
-          "paragraphText": "La situation d'apprentissage explique que certains couverts de table sont étamés par électrolyse.\nUne solution contenant des ions étain $Sn^{2+}$ recouvre ainsi les couverts d'une couche d'étain.",
+          "paragraphText": "Certains couverts de table sont étamés par électrolyse.\nUne solution contenant des ions étain $Sn^{2+}$ recouvre ainsi les couverts d'une couche d'étain.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p03_q5",
             "type": "mcq",
@@ -636,7 +636,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
               "Cuivre"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le protocole du §3.1 de la leçon."
+            "explanation": "On utilise des électrodes de graphite, conductrices et inertes : l'étain déposé à la cathode vient donc uniquement des ions $Sn^{2+}$ de la solution."
           }
         }
       ],
@@ -717,7 +717,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
             "Cuivre"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le protocole du §3.1 de la leçon."
+          "explanation": "On utilise des électrodes de graphite, conductrices et inertes : l'étain déposé à la cathode vient donc uniquement des ions $Sn^{2+}$ de la solution."
         }
       ]
     },
@@ -813,7 +813,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
               "$H_2$ et $Cl_2$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la conclusion du §4.2 : dihydrogène à la cathode et dichlore à l'anode."
+            "explanation": "À la cathode, l'eau est réduite en dihydrogène ; à l'anode, les ions chlorure sont oxydés en dichlore : $2H_2O + 2Cl^- \\rightarrow H_2 + Cl_2 + 2OH^-$."
           }
         },
         {
@@ -826,7 +826,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p04_q4",
             "type": "mcq",
-            "prompt": "À la cathode de cette électrolyse, on observe :",
+            "prompt": "On électrolyse une solution de chlorure de sodium additionnée de phénolphtaléine, dans un tube en U à électrodes de graphite. À la cathode, on observe :",
             "options": [
               "Un dégagement de dihydrogène et un milieu basique",
               "Un dépôt de sodium métallique",
@@ -834,7 +834,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
               "Aucun changement"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Les observations du §4.1 sont un gaz et le virage au rose de la phénolphtaléine."
+            "explanation": "L'eau y est réduite : $2H_2O + 2e^- \\rightarrow H_2 + 2OH^-$. On voit un dégagement gazeux, et les ions hydroxyde formés font virer la phénolphtaléine au rose."
           }
         },
         {
@@ -855,7 +855,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
               "Un bécher avec agitateur magnétique"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le protocole du §4.1 de la leçon."
+            "explanation": "On utilise un tube en U muni de deux électrodes de graphite, pour observer séparément ce qui se passe autour de chaque électrode."
           }
         },
         {
@@ -918,12 +918,12 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
             "$H_2$ et $Cl_2$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la conclusion du §4.2 : dihydrogène à la cathode et dichlore à l'anode."
+          "explanation": "À la cathode, l'eau est réduite en dihydrogène ; à l'anode, les ions chlorure sont oxydés en dichlore : $2H_2O + 2Cl^- \\rightarrow H_2 + Cl_2 + 2OH^-$."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p04_q4",
           "type": "mcq",
-          "prompt": "À la cathode de cette électrolyse, on observe :",
+          "prompt": "On électrolyse une solution de chlorure de sodium additionnée de phénolphtaléine, dans un tube en U à électrodes de graphite. À la cathode, on observe :",
           "options": [
             "Un dégagement de dihydrogène et un milieu basique",
             "Un dépôt de sodium métallique",
@@ -931,7 +931,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
             "Aucun changement"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Les observations du §4.1 sont un gaz et le virage au rose de la phénolphtaléine."
+          "explanation": "L'eau y est réduite : $2H_2O + 2e^- \\rightarrow H_2 + 2OH^-$. On voit un dégagement gazeux, et les ions hydroxyde formés font virer la phénolphtaléine au rose."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p04_q5",
@@ -944,7 +944,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
             "Un bécher avec agitateur magnétique"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le protocole du §4.1 de la leçon."
+          "explanation": "On utilise un tube en U muni de deux électrodes de graphite, pour observer séparément ce qui se passe autour de chaque électrode."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p04_q6",
@@ -986,7 +986,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "stepTitle": "Le caractère de la réaction d'électrolyse",
           "stepTheme": "Le caractère de la réaction d'électrolyse",
           "stepBadge": "Le caractère de la réaction d'électrolyse",
-          "paragraphText": "Le §5 oppose nettement les deux types de réactions.\nL'une est spontanée, l'autre est provoquée.",
+          "paragraphText": "Il faut opposer nettement les deux types de réactions d'oxydoréduction.\nL'une est spontanée, l'autre est provoquée.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p05_q1",
             "type": "mcq",
@@ -1019,7 +1019,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
               "Transformée en précipité"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le mécanisme décrit au §5 de la leçon."
+            "explanation": "Le générateur fournit de l'énergie électrique au système ; cette énergie est absorbée et force la réaction à se faire dans le sens inverse du sens naturel."
           }
         },
         {
@@ -1040,7 +1040,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
               "La réaction inverse"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la première phrase du texte de l'exercice 1 : l'électrolyse est l'inverse de la réaction spontanée."
+            "explanation": "L'électrolyse est l'inverse de la réaction d'oxydoréduction spontanée entre les mêmes couples : le courant force le sens non naturel."
           }
         },
         {
@@ -1082,7 +1082,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
               "Toujours une combustion"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la première phrase du §5 de la leçon."
+            "explanation": "Une oxydoréduction naturelle se produit toute seule, sans apport d'énergie : elle est spontanée, et peut même fournir de l'énergie, comme dans une pile."
           }
         },
         {
@@ -1103,7 +1103,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
               "Le volume du tube"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la règle de l'exercice 1 appliquée aux trois électrolyses de la leçon."
+            "explanation": "On recense les espèces présentes, puis on cherche le réducteur le plus fort (oxydé à l'anode) et l'oxydant le plus fort (réduit à la cathode)."
           }
         }
       ],
@@ -1132,7 +1132,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
             "Transformée en précipité"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le mécanisme décrit au §5 de la leçon."
+          "explanation": "Le générateur fournit de l'énergie électrique au système ; cette énergie est absorbée et force la réaction à se faire dans le sens inverse du sens naturel."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p05_q3",
@@ -1145,7 +1145,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
             "La réaction inverse"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la première phrase du texte de l'exercice 1 : l'électrolyse est l'inverse de la réaction spontanée."
+          "explanation": "L'électrolyse est l'inverse de la réaction d'oxydoréduction spontanée entre les mêmes couples : le courant force le sens non naturel."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p05_q4",
@@ -1171,7 +1171,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
             "Toujours une combustion"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la première phrase du §5 de la leçon."
+          "explanation": "Une oxydoréduction naturelle se produit toute seule, sans apport d'énergie : elle est spontanée, et peut même fournir de l'énergie, comme dans une pile."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p05_q6",
@@ -1184,7 +1184,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
             "Le volume du tube"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la règle de l'exercice 1 appliquée aux trois électrolyses de la leçon."
+          "explanation": "On recense les espèces présentes, puis on cherche le réducteur le plus fort (oxydé à l'anode) et l'oxydant le plus fort (réduit à la cathode)."
         }
       ]
     },
@@ -1193,7 +1193,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
       "order": 6,
       "title": "Importance et applications : dépôts métalliques et quantité d'électricité",
       "summary": "L'électrolyse protège et purifie les métaux, et la quantité déposée se calcule avec le courant.",
-      "conceptExplanation": "L'électrolyse a un intérêt économique et on la rencontre dans les industries chimiques : elle sert à préparer certains produits peu abondants dans la nature, à protéger les métaux par dépôt d'une couche métallique (galvanoplastie) et à purifier certains métaux précieux comme l'or, par électrolyse à anode soluble.\nPour protéger un objet, on le place en cathode dans une solution contenant les ions du métal protecteur : ces ions sont réduits et le métal formé recouvre l'objet, comme l'argent sur la bague de la situation d'évaluation.\nLa quantité de métal déposé se relie à la quantité d'électricité traversée : elle vaut le produit de l'intensité par la durée, et chaque mole d'électrons correspond à la constante $F = N \\times e$.",
+      "conceptExplanation": "L'électrolyse a un intérêt économique et on la rencontre dans les industries chimiques : elle sert à préparer certains produits peu abondants dans la nature, à protéger les métaux par dépôt d'une couche métallique (galvanoplastie) et à purifier certains métaux précieux comme l'or, par électrolyse à anode soluble.\nPour protéger un objet, on le place en cathode dans une solution contenant les ions du métal protecteur : ces ions sont réduits et le métal formé recouvre l'objet, comme l'argent déposé sur une bague en cuivre.\nLa quantité de métal déposé se relie à la quantité d'électricité traversée : elle vaut le produit de l'intensité par la durée, et chaque mole d'électrons correspond à la constante $F = N \\times e$.",
       "keyRule": "Pièce à recouvrir égale cathode ; quantité d'électricité $Q = I \\times t = n(e^-) \\times F$.",
       "formulas": [
         {
@@ -1206,7 +1206,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Dépôts successifs de cuivre puis de nickel (exercice 4)",
+        "title": "Dépôts successifs de cuivre puis de nickel",
         "statement": "Une pièce métallique, cathode d'un électrolyseur, reçoit d'abord un dépôt de $0{,}32$ g de cuivre provenant de 100 mL de solution, puis un dépôt de $0{,}20$ g de nickel provenant de 250 mL de solution. Détermine les concentrations des deux solutions, puis explique pourquoi le cuivre se dépose avant le nickel, avec $E^\\circ$ du couple du cuivre égal à $0{,}34$ V et celui du couple du nickel égal à $-0{,}25$ V.",
         "methodSteps": [
           "À la cathode : $Cu^{2+} + 2e^- \\rightarrow Cu$, puis $Ni^{2+} + 2e^- \\rightarrow Ni$.",
@@ -1223,7 +1223,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "stepTitle": "La galvanoplastie",
           "stepTheme": "La galvanoplastie",
           "stepBadge": "La galvanoplastie",
-          "paragraphText": "• Galvanoplastie : protection des métaux par dépôt d'une couche métallique obtenue par électrolyse.\nC'est l'une des applications citées au §6 de la leçon.",
+          "paragraphText": "• Galvanoplastie : protection des métaux par dépôt d'une couche métallique obtenue par électrolyse.\nC'est l'une des grandes applications industrielles de l'électrolyse.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p06_q1",
             "type": "mcq",
@@ -1235,7 +1235,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
               "La combustion"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le terme donné entre parenthèses au §6 de la leçon."
+            "explanation": "Le mot désigne justement le dépôt, par électrolyse, d'une couche métallique protectrice sur un objet placé en cathode."
           }
         },
         {
@@ -1244,7 +1244,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "stepTitle": "Où placer la bague à argenter ?",
           "stepTheme": "Où placer la bague à argenter ?",
           "stepBadge": "Où placer la bague à argenter ?",
-          "paragraphText": "Dans la situation d'évaluation, le bijoutier argente une bague en cuivre avec une solution de chlorure d'argent.\nPour recevoir le dépôt d'argent, la bague doit être le siège de la réduction des ions $Ag^+$.",
+          "paragraphText": "Exemple : un bijoutier argente une bague en cuivre en l'électrolysant dans une solution contenant des ions argent $Ag^+$.\nPour recevoir le dépôt d'argent, la bague doit être le siège de la réduction des ions $Ag^+$.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p06_q2",
             "type": "mcq",
@@ -1290,7 +1290,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p06_q4",
             "type": "mcq",
-            "prompt": "D'après le §6, l'électrolyse sert à purifier, par anode soluble :",
+            "prompt": "L'électrolyse à anode soluble sert à purifier un métal précieux comme :",
             "options": [
               "L'or",
               "Le carbone",
@@ -1319,7 +1319,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
               "$Q = \\frac{t}{I}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la relation utilisée dans l'exercice 5 de la leçon pour trouver la durée d'un dépôt d'argent."
+            "explanation": "Le courant d'intensité $I$ circule pendant la durée $t$ : la quantité d'électricité est $Q = I \\times t$ (en coulombs si $I$ est en A et $t$ en s)."
           }
         },
         {
@@ -1328,11 +1328,11 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "stepTitle": "L'ordre des dépôts suit les potentiels",
           "stepTheme": "L'ordre des dépôts suit les potentiels",
           "stepBadge": "L'ordre des dépôts suit les potentiels",
-          "paragraphText": "Piège de l'exercice 4 : le nickel ne se dépose pas en premier, même mélangé au cuivre dans l'électrolyseur.\nL'ion de l'oxydant le plus fort, de potentiel le plus élevé, est réduit en priorité, avec la tension la plus faible.",
+          "paragraphText": "Piège : même si les ions nickel et les ions cuivre sont dans le même électrolyseur, le nickel ne se dépose pas en premier.\nL'ion de l'oxydant le plus fort, de potentiel le plus élevé, est réduit en priorité, avec la tension la plus faible.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p06_q6",
             "type": "mcq",
-            "prompt": "Le cuivre se dépose avant le nickel parce que :",
+            "prompt": "Sachant que $E^\\circ(Cu^{2+}/Cu) = 0{,}34$ V et $E^\\circ(Ni^{2+}/Ni) = -0{,}25$ V, lors d'une électrolyse le cuivre se dépose avant le nickel parce que :",
             "options": [
               "Il est plus léger",
               "Sa solution est la plus colorée",
@@ -1356,7 +1356,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
             "La combustion"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le terme donné entre parenthèses au §6 de la leçon."
+          "explanation": "Le mot désigne justement le dépôt, par électrolyse, d'une couche métallique protectrice sur un objet placé en cathode."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p06_q2",
@@ -1387,7 +1387,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l11_electrolyse_p06_q4",
           "type": "mcq",
-          "prompt": "D'après le §6, l'électrolyse sert à purifier, par anode soluble :",
+          "prompt": "L'électrolyse à anode soluble sert à purifier un métal précieux comme :",
           "options": [
             "L'or",
             "Le carbone",
@@ -1408,12 +1408,12 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
             "$Q = \\frac{t}{I}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la relation utilisée dans l'exercice 5 de la leçon pour trouver la durée d'un dépôt d'argent."
+          "explanation": "Le courant d'intensité $I$ circule pendant la durée $t$ : la quantité d'électricité est $Q = I \\times t$ (en coulombs si $I$ est en A et $t$ en s)."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p06_q6",
           "type": "mcq",
-          "prompt": "Le cuivre se dépose avant le nickel parce que :",
+          "prompt": "Sachant que $E^\\circ(Cu^{2+}/Cu) = 0{,}34$ V et $E^\\circ(Ni^{2+}/Ni) = -0{,}25$ V, lors d'une électrolyse le cuivre se dépose avant le nickel parce que :",
           "options": [
             "Il est plus léger",
             "Sa solution est la plus colorée",

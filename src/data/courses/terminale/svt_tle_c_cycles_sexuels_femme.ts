@@ -477,7 +477,7 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Dater les menstrues dans le cycle utérin",
-        "statement": "Une jeune fille est surprise par ses premières menstrues, comme dans la situation d'apprentissage. À quel moment du cycle utérin se produisent les menstrues et à quoi correspondent-elles ?",
+        "statement": "Une jeune fille est surprise par ses premières menstrues. À quel moment du cycle utérin se produisent les menstrues et à quoi correspondent-elles ?",
         "methodSteps": [
           "Les menstrues se situent au début de la phase folliculaire.",
           "Elles correspondent à la desquamation : la partie supérieure de l'endomètre est éliminée progressivement.",

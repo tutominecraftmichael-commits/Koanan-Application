@@ -23,14 +23,14 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Relier les mots de génétique à leurs significations",
-        "statement": "Associe : génétique, hétérozygote, gène autosomal, allèle, déterminisme génétique, fécondation — aux définitions du tableau de la leçon.",
+        "statement": "Associe : génétique, hétérozygote, gène autosomal, allèle, déterminisme génétique, fécondation — à leurs définitions.",
         "methodSteps": [
           "Génétique : étude de la transmission de caractères d’une génération à l’autre.",
           "Hétérozygote : présence de deux allèles différents d’un même gène.",
           "Gène autosomal : portion d’ADN d’un autosome ; allèle : forme d’un gène occupant un locus.",
           "Déterminisme génétique : modalités du contrôle d’un caractère par un ou plusieurs gènes ; fécondation : union de deux gamètes d’individus de sexes différents."
         ],
-        "conclusion": "Ce sont les associations du tableau de l’exercice de la leçon."
+        "conclusion": "Chaque mot correspond à une seule définition : par exemple, un allèle est une version d’un gène, et un hétérozygote porte deux allèles différents."
       },
       "structuredSteps": [
         {
@@ -216,7 +216,7 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
       "keyRule": "Descendance homogène au premier croisement : races pures ; trois quarts et un quart au deuxième : deux hétérozygotes, dominance complète.",
       "formulas": [],
       "workedExample": {
-        "title": "Expliquer les cobayes gris et blancs d’une situation d’évaluation",
+        "title": "Expliquer les cobayes gris et blancs",
         "statement": "Un mâle blanc et une femelle grise donnent des cobayes tous gris ; un couple de ces cobayes gris donne ensuite des petits gris, majoritaires, et des petits blancs, minoritaires, dans un rapport de trois pour un. Analyse et interprète, comme dans la leçon.",
         "methodSteps": [
           "Premier croisement : parents de phénotypes différents, descendance homogène — races pures ; le gris qui s’exprime est dominant, le blanc récessif.",

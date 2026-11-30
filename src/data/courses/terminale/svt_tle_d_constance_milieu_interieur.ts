@@ -22,14 +22,14 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
       "keyRule": "Néphron égale corpuscule de Malpighi plus tubes urinaires : c’est l’unité structurale et fonctionnelle du rein.",
       "formulas": [],
       "workedExample": {
-        "title": "Compléter le tableau des constituants du néphron (activité d’application)",
+        "title": "Compléter le tableau des constituants du néphron",
         "statement": "Complète le tableau de l’activité : donne les constituants du corpuscule de Malpighi, des tubes urinaires et du néphron entier.",
         "methodSteps": [
           "Le corpuscule de Malpighi comprend la capsule de Bowman et le glomérule.",
           "Les tubes urinaires comprennent le tube proximal, le tube distal, l’anse de Henlé et le tube collecteur de Bellini.",
           "Le néphron réunit donc le corpuscule de Malpighi et les tubes urinaires."
         ],
-        "conclusion": "C’est le corrigé de l’activité d’application sur la structure."
+        "conclusion": "Corpuscule de Malpighi : capsule de Bowman et glomérule ; tubes urinaires : tube contourné proximal, anse de Henlé, tube contourné distal et tube collecteur ; le néphron entier réunit le corpuscule et les tubes."
       },
       "structuredSteps": [
         {
@@ -71,7 +71,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
               "Le bassinet et l’uretère"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Corrigé de l’activité sur les constituants du néphron."
+            "explanation": "Le corpuscule de Malpighi réunit la capsule de Bowman et le glomérule qu’elle entoure."
           }
         },
         {
@@ -184,7 +184,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
             "Le bassinet et l’uretère"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Corrigé de l’activité sur les constituants du néphron."
+          "explanation": "Le corpuscule de Malpighi réunit la capsule de Bowman et le glomérule qu’elle entoure."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p01_q3",
@@ -256,7 +256,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "Le rein les bloque pendant la filtration glomérulaire, au niveau du glomérule.",
           "Le rein joue donc le rôle de filtre sélectif et le liquide filtré forme l’urine primitive."
         ],
-        "conclusion": "C’est l’interprétation du document 1 dans la partie sur les fonctions du rein."
+        "conclusion": "Les grosses molécules (protéines, lipides) ne traversent pas le filtre du glomérule ; le glucose filtré est entièrement réabsorbé par les tubules : ces substances manquent donc dans l’urine définitive."
       },
       "structuredSteps": [
         {
@@ -277,7 +277,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
               "La réabsorption du glucose"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Définition donnée dans l’interprétation du document 1."
+            "explanation": "L’urine primitive est le filtrat obtenu par filtration glomérulaire du plasma."
           }
         },
         {
@@ -340,7 +340,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
               "Jamais, même en excès"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Définition des substances à seuil dans l’interprétation du document 1."
+            "explanation": "Le glucose n’apparaît dans l’urine qu’au-delà d’un seuil de concentration sanguine."
           }
         },
         {
@@ -361,7 +361,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
               "Du bassinet"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Phrase de l’interprétation du document 1 sur le lieu de la filtration."
+            "explanation": "La filtration se fait au niveau du glomérule du néphron."
           }
         },
         {
@@ -398,7 +398,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
             "La réabsorption du glucose"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Définition donnée dans l’interprétation du document 1."
+          "explanation": "L’urine primitive est le filtrat obtenu par filtration glomérulaire du plasma."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p02_q2",
@@ -437,7 +437,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
             "Jamais, même en excès"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Définition des substances à seuil dans l’interprétation du document 1."
+          "explanation": "Le glucose n’apparaît dans l’urine qu’au-delà d’un seuil de concentration sanguine."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p02_q5",
@@ -450,7 +450,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
             "Du bassinet"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Phrase de l’interprétation du document 1 sur le lieu de la filtration."
+          "explanation": "La filtration se fait au niveau du glomérule du néphron."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p02_q6",
@@ -476,15 +476,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
       "keyRule": "Sécrétion égale substances absentes du plasma retrouvées dans l’urine ; réabsorption égale retour au plasma ; excrétion égale élimination.",
       "formulas": [],
       "workedExample": {
-        "title": "Relier fonctions et parties du néphron selon le corrigé de consolidation",
-        "statement": "Dans l’exercice 1 de consolidation, associe chaque fonction à la partie retenue par le corrigé : excrétion, filtration, réabsorption et sécrétion, face au tube contourné proximal, à l’anse de Henlé, à la capsule de Bowman et au tube collecteur.",
+        "title": "Relier fonctions et parties du néphron",
+        "statement": "Associe chaque fonction — excrétion, filtration, réabsorption et sécrétion — à l’une de ces parties du néphron : tube contourné proximal, anse de Henlé, capsule de Bowman et tube collecteur.",
         "methodSteps": [
-          "Le corrigé associe l’excrétion au tube collecteur, numéro 4.",
+          "L’excrétion est associée au tube collecteur, numéro 4 du schéma.",
           "Il associe la filtration à la capsule de Bowman, numéro 3.",
           "Il associe la réabsorption au tube contourné proximal, numéro 1.",
           "Il associe la sécrétion à l’anse de Henlé, numéro 2."
         ],
-        "conclusion": "Ce sont exactement les associations du corrigé de l’exercice 1 de consolidation : A-4, B-3, C-1, D-2."
+        "conclusion": "Excrétion : tube collecteur ; filtration : capsule de Bowman ; réabsorption : tube contourné proximal ; sécrétion : anse de Henlé."
       },
       "structuredSteps": [
         {
@@ -505,7 +505,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
               "Le bassinet"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Interprétation du document 1 sur le rôle sécréteur du rein."
+            "explanation": "L’acide hippurique, absent du plasma, est fabriqué et rejeté par les tubules : c’est la sécrétion."
           }
         },
         {
@@ -526,7 +526,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
               "Le blocage des protéines"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Interprétation du document 1 sur le rôle excréteur."
+            "explanation": "Le rein excrète l’eau et des sels minéraux dans l’urine, au niveau des tubules."
           }
         },
         {
@@ -547,7 +547,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
               "Réservée au glomérule"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Précision donnée à propos du document 2 sur les fonctions du néphron."
+            "explanation": "La réabsorption tubulaire peut être totale ou partielle, active ou passive."
           }
         },
         {
@@ -577,11 +577,11 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "stepTitle": "La sécrétion consiste à fabriquer",
           "stepTheme": "La sécrétion consiste à fabriquer",
           "stepBadge": "La sécrétion consiste à fabriquer",
-          "paragraphText": "Piège tiré de l’exercice 3 de consolidation : définir la sécrétion comme une simple destruction ou un simple rejet passif.\nLe corrigé retient que la sécrétion consiste à fabriquer de nouveaux éléments.",
+          "paragraphText": "Piège : définir la sécrétion comme une simple destruction ou un simple rejet passif.\nLa sécrétion consiste à fabriquer de nouveaux éléments.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p03_q5",
             "type": "mcq",
-            "prompt": "D’après le corrigé de l’exercice 3, la sécrétion consiste à :",
+            "prompt": "Au niveau des tubules du néphron, la sécrétion consiste à :",
             "options": [
               "Détruire certains éléments",
               "Rejeter seulement des déchets du plasma",
@@ -589,28 +589,28 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
               "Filtrer le plasma"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Corrigé de l’exercice 3 : question 4, réponse a."
+            "explanation": "Sécréter, c’est fabriquer de nouveaux éléments, comme l’acide hippurique ou l’ammoniaque."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Le lieu de la réabsorption du glucose selon le corrigé",
-          "stepTheme": "Le lieu de la réabsorption du glucose selon le corrigé",
-          "stepBadge": "Le lieu de la réabsorption du glucose selon le corrigé",
-          "paragraphText": "L’exercice 3 de consolidation demande aussi où se fait la réabsorption du glucose et si elle peut être passive ou active.\nSon corrigé retient qu’elle peut être passive ou active et qu’elle se fait au niveau du tube collecteur.",
+          "stepTitle": "Le lieu de la réabsorption du glucose",
+          "stepTheme": "Le lieu de la réabsorption du glucose",
+          "stepBadge": "Le lieu de la réabsorption du glucose",
+          "paragraphText": "La réabsorption du glucose est active : elle se fait contre le gradient, avec dépense d’énergie.\nElle a lieu surtout au niveau du tube contourné proximal, juste après le corpuscule de Malpighi.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p03_q6",
             "type": "mcq",
-            "prompt": "D’après le corrigé de l’exercice 3, la réabsorption du glucose se fait au niveau :",
+            "prompt": "La réabsorption active du glucose se fait surtout au niveau :",
             "options": [
               "De la capsule de Bowman",
-              "Du tube collecteur",
+              "Du tube contourné proximal",
               "Des vaisseaux sanguins",
               "Du bassinet"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Corrigé de l’exercice 3 : question 1 réponse a, question 2 réponse b."
+            "explanation": "Le glucose filtré est réabsorbé activement dès le tube contourné proximal."
           }
         }
       ],
@@ -626,7 +626,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
             "Le bassinet"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Interprétation du document 1 sur le rôle sécréteur du rein."
+          "explanation": "L’acide hippurique, absent du plasma, est fabriqué et rejeté par les tubules : c’est la sécrétion."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p03_q2",
@@ -639,7 +639,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
             "Le blocage des protéines"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Interprétation du document 1 sur le rôle excréteur."
+          "explanation": "Le rein excrète l’eau et des sels minéraux dans l’urine, au niveau des tubules."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p03_q3",
@@ -652,7 +652,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
             "Réservée au glomérule"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Précision donnée à propos du document 2 sur les fonctions du néphron."
+          "explanation": "La réabsorption tubulaire peut être totale ou partielle, active ou passive."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p03_q4",
@@ -670,7 +670,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p03_q5",
           "type": "mcq",
-          "prompt": "D’après le corrigé de l’exercice 3, la sécrétion consiste à :",
+          "prompt": "Au niveau des tubules du néphron, la sécrétion consiste à :",
           "options": [
             "Détruire certains éléments",
             "Rejeter seulement des déchets du plasma",
@@ -678,20 +678,20 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
             "Filtrer le plasma"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Corrigé de l’exercice 3 : question 4, réponse a."
+          "explanation": "Sécréter, c’est fabriquer de nouveaux éléments, comme l’acide hippurique ou l’ammoniaque."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p03_q6",
           "type": "mcq",
-          "prompt": "D’après le corrigé de l’exercice 3, la réabsorption du glucose se fait au niveau :",
+          "prompt": "La réabsorption active du glucose se fait surtout au niveau :",
           "options": [
             "De la capsule de Bowman",
-            "Du tube collecteur",
+            "Du tube contourné proximal",
             "Des vaisseaux sanguins",
             "Du bassinet"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Corrigé de l’exercice 3 : question 1 réponse a, question 2 réponse b."
+          "explanation": "Le glucose filtré est réabsorbé activement dès le tube contourné proximal."
         }
       ]
     },
@@ -704,7 +704,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
       "keyRule": "Eau en excès égale peu d’ADH, peu de réabsorption, polyurie ; eau en déficit égale beaucoup d’ADH, forte réabsorption, oligurie.",
       "formulas": [],
       "workedExample": {
-        "title": "Expliquer la relation entre débit urinaire et pression osmotique (situation d’évaluation)",
+        "title": "Expliquer la relation entre débit urinaire et pression osmotique",
         "statement": "Après ingestion d’une quantité importante d’eau chez un chien, le débit urinaire augmente pendant que la pression osmotique sanguine chute de 300 à 291 millimoles par litre puis revient à 300. Explique cette relation.",
         "methodSteps": [
           "L’eau absorbée augmente la volémie et dilue le plasma : la pression osmotique baisse.",
@@ -712,7 +712,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "La faible ADH diminue la réabsorption tubulaire de l’eau : le débit urinaire augmente fortement.",
           "L’élimination de l’eau ramène ensuite la volémie et la pression osmotique à leurs valeurs initiales."
         ],
-        "conclusion": "C’est l’explication du corrigé de la situation d’évaluation sur la régulation de l’eau."
+        "conclusion": "L’eau bue dilue le sang : la pression osmotique baisse, la sécrétion d’ADH diminue, l’eau est moins réabsorbée et le débit urinaire augmente jusqu’au retour à 300 millimoles par litre."
       },
       "structuredSteps": [
         {
@@ -721,7 +721,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "stepTitle": "L’ADH, hormone antidiurétique",
           "stepTheme": "L’ADH, hormone antidiurétique",
           "stepBadge": "L’ADH, hormone antidiurétique",
-          "paragraphText": "• ADH (hormone antidiurétique) : hormone dont la sécrétion par la posthypophyse règle la réabsorption de l’eau au niveau des tubules rénaux.\nElle est sécrétée dans l’hypothalamus puis déversée dans le sang au niveau de la posthypophyse, d’après le texte à compléter de la leçon.",
+          "paragraphText": "• ADH (hormone antidiurétique) : hormone dont la sécrétion par la posthypophyse règle la réabsorption de l’eau au niveau des tubules rénaux.\nElle est produite dans l’hypothalamus puis déversée dans le sang au niveau de la posthypophyse.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p04_q1",
             "type": "mcq",
@@ -733,7 +733,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
               "La sécrétion d’aldostérone"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Rôle freinateur de l’ADH sur la diurèse, par la réabsorption de l’eau, dans le texte à compléter corrigé."
+            "explanation": "L’ADH freine la diurèse en favorisant la réabsorption de l’eau par le tubule urinaire."
           }
         },
         {
@@ -854,7 +854,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
             "La sécrétion d’aldostérone"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Rôle freinateur de l’ADH sur la diurèse, par la réabsorption de l’eau, dans le texte à compléter corrigé."
+          "explanation": "L’ADH freine la diurèse en favorisant la réabsorption de l’eau par le tubule urinaire."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p04_q2",
@@ -932,14 +932,14 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
       "keyRule": "Sodium en excès égale peu de rénine, peu d’angiotensine, peu d’aldostérone, peu de réabsorption et forte élimination urinaire.",
       "formulas": [],
       "workedExample": {
-        "title": "Nommer la substance X des surrénales (situation d’évaluation sur le sodium)",
+        "title": "Nommer la substance X des surrénales",
         "statement": "Un régime dépourvu de sodium provoque une hypersécrétion d’une substance X par les surrénales, tandis qu’un régime très salé met sa sécrétion au repos ; l’ablation des reins fait chuter sa production et les extraits de rein la relancent. Nomme la substance X et la substance active des extraits de rein.",
         "methodSteps": [
           "La sécrétion de X dépend de la teneur du milieu en sodium, mais le sodium n’agit pas directement sur les surrénales, comme le montre la perfusion des surrénales.",
           "Les reins interviennent donc par une substance véhiculée par le sang, contenue dans leurs extraits.",
           "Cette substance active est l’angiotensine, et la substance X sécrétée par les surrénales est l’aldostérone."
         ],
-        "conclusion": "Ce sont les conclusions du corrigé de la situation d’évaluation sur le sodium."
+        "conclusion": "La substance X est l’aldostérone, produite par la corticosurrénale ; la substance active des extraits de rein est la rénine."
       },
       "structuredSteps": [
         {
@@ -948,7 +948,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "stepTitle": "L’aldostérone et son origine",
           "stepTheme": "L’aldostérone et son origine",
           "stepBadge": "L’aldostérone et son origine",
-          "paragraphText": "• Aldostérone : hormone produite par la corticosurrénale, ou glande corticosurrénale.\nElle stimule la réabsorption du sodium au niveau du tubule urinaire, d’après le texte à compléter de la leçon.",
+          "paragraphText": "• Aldostérone : hormone produite par la corticosurrénale, ou glande corticosurrénale.\nElle stimule la réabsorption du sodium au niveau du tubule urinaire.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p05_q1",
             "type": "mcq",
@@ -960,7 +960,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
               "Le glomérule"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Texte à compléter corrigé et conclusion de la régulation du sodium."
+            "explanation": "L’aldostérone est produite par la glande corticosurrénale."
           }
         },
         {
@@ -1002,7 +1002,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
               "La posthypophyse"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Activité d’application sur la régulation du sodium, affirmation 3 jugée vraie dans le corrigé."
+            "explanation": "L’angiotensinogène est produit par le foie ; la rénine des reins le transforme en angiotensine."
           }
         },
         {
@@ -1032,11 +1032,11 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "stepTitle": "Le sodium n’agit pas directement sur les surrénales",
           "stepTheme": "Le sodium n’agit pas directement sur les surrénales",
           "stepBadge": "Le sodium n’agit pas directement sur les surrénales",
-          "paragraphText": "Piège tiré de la situation d’évaluation : croire que le sodium stimule directement les glandes surrénales.\nLa perfusion des surrénales par des solutions variées en chlorure de sodium ne modifie pas significativement la production d’aldostérone : l’action passe par les reins et l’angiotensine.",
+          "paragraphText": "Piège : croire que le sodium stimule directement les glandes surrénales.\nLa perfusion des surrénales par des solutions variées en chlorure de sodium ne modifie pas significativement la production d’aldostérone : l’action passe par les reins et l’angiotensine.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p05_q5",
             "type": "mcq",
-            "prompt": "La conclusion de l’expérience de perfusion des surrénales est que le sodium :",
+            "prompt": "On perfuse des glandes surrénales avec des solutions plus ou moins riches en chlorure de sodium : la production d’aldostérone ne change pas significativement. On en conclut que le sodium :",
             "options": [
               "Agit directement sur les surrénales",
               "N’agit pas directement sur les glandes surrénales pour déclencher la sécrétion",
@@ -1044,7 +1044,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
               "Est sans effet sur l’aldostérone"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Corrigé de la situation d’évaluation sur le sodium, question 2."
+            "explanation": "La perfusion ne change rien : le sodium agit par l’intermédiaire des reins (rénine) et de l’angiotensine."
           }
         },
         {
@@ -1065,7 +1065,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
               "Une sécrétion par la posthypophyse"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Expérience A de la situation d’évaluation sur le sodium."
+            "explanation": "Un régime très salé met la sécrétion d’aldostérone au repos ; un régime sans sodium la stimule."
           }
         }
       ],
@@ -1081,7 +1081,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
             "Le glomérule"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Texte à compléter corrigé et conclusion de la régulation du sodium."
+          "explanation": "L’aldostérone est produite par la glande corticosurrénale."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p05_q2",
@@ -1107,7 +1107,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
             "La posthypophyse"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Activité d’application sur la régulation du sodium, affirmation 3 jugée vraie dans le corrigé."
+          "explanation": "L’angiotensinogène est produit par le foie ; la rénine des reins le transforme en angiotensine."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p05_q4",
@@ -1125,7 +1125,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p05_q5",
           "type": "mcq",
-          "prompt": "La conclusion de l’expérience de perfusion des surrénales est que le sodium :",
+          "prompt": "On perfuse des glandes surrénales avec des solutions plus ou moins riches en chlorure de sodium : la production d’aldostérone ne change pas significativement. On en conclut que le sodium :",
           "options": [
             "Agit directement sur les surrénales",
             "N’agit pas directement sur les glandes surrénales pour déclencher la sécrétion",
@@ -1133,7 +1133,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
             "Est sans effet sur l’aldostérone"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Corrigé de la situation d’évaluation sur le sodium, question 2."
+          "explanation": "La perfusion ne change rien : le sodium agit par l’intermédiaire des reins (rénine) et de l’angiotensine."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p05_q6",
@@ -1146,7 +1146,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
             "Une sécrétion par la posthypophyse"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Expérience A de la situation d’évaluation sur le sodium."
+          "explanation": "Un régime très salé met la sécrétion d’aldostérone au repos ; un régime sans sodium la stimule."
         }
       ]
     },
@@ -1159,14 +1159,14 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
       "keyRule": "Homéostasie égale constance du milieu intérieur maintenue par des régulations, dont celles du rein sur l’eau, le sodium et le pH.",
       "formulas": [],
       "workedExample": {
-        "title": "Compléter le texte sur la réabsorption de l’eau et du sodium (activité d’application)",
+        "title": "Compléter le texte sur la réabsorption de l’eau et du sodium",
         "statement": "Complète avec les mots de l’activité : l’ADH est déversée au niveau de la posthypophyse et favorise la réabsorption de l’eau ; l’aldostérone, sécrétée par la glande corticosurrénale, stimule la réabsorption du sodium ; les variations de la pression osmotique stimulent les osmorécepteurs carotidiens, qui informent l’hypothalamus par voie nerveuse.",
         "methodSteps": [
           "ADH : posthypophyse, rôle freinateur sur la diurèse, réabsorption de l’eau par le tubule.",
           "Aldostérone : glande corticosurrénale, réabsorption du sodium par le tubule.",
           "Déclenchement : récepteurs spécifiques sensibles à la pression osmotique, les osmorécepteurs, information transmise par voie nerveuse à l’hypothalamus qui module la libération de l’ADH."
         ],
-        "conclusion": "Ce sont les réponses du corrigé de l’activité, à l’exception de l’inversion signalée entre les numéros 12 et 13, reproduite dans le rapport."
+        "conclusion": "L’ADH règle la réabsorption de l’eau, l’aldostérone celle du sodium ; les osmorécepteurs carotidiens informent l’hypothalamus par voie nerveuse."
       },
       "structuredSteps": [
         {

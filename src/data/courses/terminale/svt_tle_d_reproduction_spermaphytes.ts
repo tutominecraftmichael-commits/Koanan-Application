@@ -22,7 +22,7 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
       "keyRule": "Cellule mère diploïde, méiose, tétrade de microspores haploïdes, puis une mitose par microspore : voilà la formation du grain de pollen.",
       "formulas": [],
       "workedExample": {
-        "title": "Les étapes de la formation du grain de pollen (exercice 2 de la leçon)",
+        "title": "Les étapes de la formation du grain de pollen",
         "statement": "Range dans l’ordre chronologique les étapes suivantes : grains de pollen, cellule mère des grains de pollen, tétraspores, stade deux cellules.",
         "methodSteps": [
           "On part de la cellule mère des grains de pollen, diploïde, située dans le sac pollinique.",
@@ -251,7 +251,7 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Annoter le schéma d’un grain de pollen",
-        "statement": "Sur le schéma de la structure d’un grain de pollen (document 1 de la leçon), identifie les éléments numérotés 5 à 8.",
+        "statement": "Un grain de pollen mûr est entouré de deux enveloppes et contient deux noyaux. Nomme l’enveloppe externe, l’enveloppe interne et les deux noyaux.",
         "methodSteps": [
           "L’élément 5 est l’exine, la membrane externe, épaisse et garnie d’épines.",
           "L’élément 6 est le noyau reproducteur, porté par la petite cellule reproductrice.",
@@ -478,7 +478,7 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
       "keyRule": "Carpelles soudés et loges dans l’ovaire ; funicule, hile, chalaze, téguments, micropyle et nucelle dans l’ovule.",
       "formulas": [],
       "workedExample": {
-        "title": "Compléter le texte sur les organes de la fleur (exercice 1 de la leçon)",
+        "title": "Compléter le texte sur les organes de la fleur",
         "statement": "Complète : les grains de pollen se forment dans les anthères et les ovules se trouvent dans l’ovaire du pistil ; le sac embryonnaire se forme dans l’ovule, à partir d’une cellule mère.",
         "methodSteps": [
           "Les grains de pollen se forment dans les anthères et sont stockés dans les sacs polliniques des anthères mûres.",
@@ -599,7 +599,7 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "stepTitle": "Les ovules dans l’ovaire du pistil",
           "stepTheme": "Les ovules dans l’ovaire du pistil",
           "stepBadge": "Les ovules dans l’ovaire du pistil",
-          "paragraphText": "L’exercice 1 de la leçon le rappelle : les ovules se trouvent dans l’ovaire du pistil.\nLe sac embryonnaire se forme ensuite dans l’ovule, à partir d’une cellule mère.",
+          "paragraphText": "À retenir : les ovules se trouvent dans l’ovaire du pistil.\nLe sac embryonnaire se forme ensuite dans l’ovule, à partir d’une cellule mère.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p03_q6",
             "type": "mcq",
@@ -611,7 +611,7 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
               "Dans la graine"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "D’après l’exercice 1 et l’analyse du document 3, les ovules sont dans l’ovaire, portés par les placentas des carpelles."
+            "explanation": "Les ovules sont dans l’ovaire du pistil, portés par les placentas des carpelles."
           }
         }
       ],
@@ -692,7 +692,7 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
             "Dans la graine"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "D’après l’exercice 1 et l’analyse du document 3, les ovules sont dans l’ovaire, portés par les placentas des carpelles."
+          "explanation": "Les ovules sont dans l’ovaire du pistil, portés par les placentas des carpelles."
         }
       ]
     },
@@ -968,7 +968,7 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Les deux unions de la double fécondation",
-        "statement": "Sur le schéma de la double fécondation (document 6 de la leçon), explique ce que devient chacun des deux anthérozoïdes.",
+        "statement": "Lors de la double fécondation, le tube pollinique libère deux anthérozoïdes (n) dans le sac embryonnaire. L’un s’unit à l’oosphère (n), l’autre aux deux noyaux polaires (n + n). Explique ce que devient chacun des deux anthérozoïdes.",
         "methodSteps": [
           "Le tube pollinique amène les deux anthérozoïdes, issus de la division du noyau reproducteur, jusqu’au sac embryonnaire.",
           "L’anthérozoïde n°1 s’unit à l’oosphère : il se forme l’œuf principal, ou œuf embryon, diploïde.",
@@ -995,7 +995,7 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
               "Des antipodes"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "D’après le document 5 de la leçon, la germination débute par la sortie d’un petit tube pollinique."
+            "explanation": "Lorsque le grain de pollen germe sur le stigmate, il émet d’abord un petit tube pollinique, qui s’allonge ensuite dans le style."
           }
         },
         {
@@ -1037,7 +1037,7 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
               "Devient un anthérozoïde"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Selon l’analyse du document 5, à la fin de la croissance du tube pollinique, le noyau végétatif dégénère."
+            "explanation": "Le noyau végétatif guide la croissance du tube pollinique ; à la fin de cette croissance, il dégénère et seuls les deux anthérozoïdes interviennent dans la fécondation."
           }
         },
         {
@@ -1109,7 +1109,7 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "stepTitle": "Un caractère des spermaphytes",
           "stepTheme": "Un caractère des spermaphytes",
           "stepBadge": "Un caractère des spermaphytes",
-          "paragraphText": "La conclusion générale de la leçon le souligne : la double fécondation est caractéristique de la reproduction chez les spermaphytes.\nL’expérience de la situation d’apprentissage le montre : seule la fleur dont le pistil a été saupoudré de pollen devient un fruit contenant des graines.",
+          "paragraphText": "Conclusion : la double fécondation est caractéristique de la reproduction chez les spermaphytes.\nUne expérience le montre : seule la fleur dont le pistil a été saupoudré de pollen devient un fruit contenant des graines.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p05_q7",
             "type": "mcq",
@@ -1137,7 +1137,7 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
             "Des antipodes"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "D’après le document 5 de la leçon, la germination débute par la sortie d’un petit tube pollinique."
+          "explanation": "Lorsque le grain de pollen germe sur le stigmate, il émet d’abord un petit tube pollinique, qui s’allonge ensuite dans le style."
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p05_q2",
@@ -1163,7 +1163,7 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
             "Devient un anthérozoïde"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Selon l’analyse du document 5, à la fin de la croissance du tube pollinique, le noyau végétatif dégénère."
+          "explanation": "Le noyau végétatif guide la croissance du tube pollinique ; à la fin de cette croissance, il dégénère et seuls les deux anthérozoïdes interviennent dans la fécondation."
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p05_q4",
@@ -1350,7 +1350,7 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "stepTitle": "Le rôle préalable du pollen",
           "stepTheme": "Le rôle préalable du pollen",
           "stepBadge": "Le rôle préalable du pollen",
-          "paragraphText": "Dans la situation d’apprentissage, la fleur dont le pistil a été saupoudré de pollen est devenue un fruit contenant des graines.\nSans dépôt de pollen, il n’y a ni germination, ni double fécondation, ni graines.",
+          "paragraphText": "Dans une expérience, la fleur dont le pistil a été saupoudré de pollen est devenue un fruit contenant des graines.\nSans dépôt de pollen, il n’y a ni germination, ni double fécondation, ni graines.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p06_q6",
             "type": "mcq",
@@ -1362,7 +1362,7 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
               "A perdu ses anthères"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "D’après la situation d’apprentissage, seule la fleur dont le pistil a été saupoudré de pollen est devenue un fruit contenant des graines."
+            "explanation": "Seule la fleur dont le pistil a été saupoudré de pollen est devenue un fruit contenant des graines."
           }
         }
       ],
@@ -1443,7 +1443,7 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
             "A perdu ses anthères"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "D’après la situation d’apprentissage, seule la fleur dont le pistil a été saupoudré de pollen est devenue un fruit contenant des graines."
+          "explanation": "Seule la fleur dont le pistil a été saupoudré de pollen est devenue un fruit contenant des graines."
         }
       ]
     }

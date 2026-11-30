@@ -26,14 +26,14 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
       "keyRule": "La question moderne est celle du fondement de la connaissance : raison, expérience, ou leur union chez Kant.",
       "formulas": [],
       "workedExample": {
-        "title": "Départager raison et sens (situation d'apprentissage)",
-        "statement": "Pendant la récréation, un élève de première A rapporte qu'il a appris que la raison est la source de toutes nos connaissances ; un autre affirme avoir lu que ce sont plutôt les sens qui en constituent la source. Quelles recherches les élèves décident-ils d'effectuer selon la situation ?",
+        "title": "Départager raison et sens",
+        "statement": "Pendant la récréation, un élève de première A rapporte qu'il a appris que la raison est la source de toutes nos connaissances ; un autre affirme avoir lu que ce sont plutôt les sens qui en constituent la source. Quelles recherches doivent-ils effectuer pour les départager ?",
         "methodSteps": [
           "Connaître les fondements de la connaissance.",
           "Apprécier les doctrines des penseurs de l'époque moderne.",
           "Comparer la réponse rationaliste, la réponse empiriste et la réponse critique de Kant."
         ],
-        "conclusion": "Le débat de la situation d'apprentissage est exactement la question de la période moderne : la source ou le fondement de la connaissance."
+        "conclusion": "Ce débat est exactement la question de la période moderne : la source ou le fondement de la connaissance."
       },
       "structuredSteps": [
         {
@@ -88,7 +88,7 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p01_q3",
             "type": "mcq",
-            "prompt": "Les deux sources discutées dans la situation d'apprentissage sont :",
+            "prompt": "Un élève affirme que la raison est la source de toutes nos connaissances, un autre que ce sont les sens. Les deux sources discutées sont :",
             "options": [
               "La foi et la charité",
               "La nature et la loi",
@@ -193,7 +193,7 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p01_q3",
           "type": "mcq",
-          "prompt": "Les deux sources discutées dans la situation d'apprentissage sont :",
+          "prompt": "Un élève affirme que la raison est la source de toutes nos connaissances, un autre que ce sont les sens. Les deux sources discutées sont :",
           "options": [
             "La foi et la charité",
             "La nature et la loi",
@@ -480,14 +480,14 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
       "keyRule": "Raison égale bon sens : faculté de bien juger ; par le raisonnement et la déduction, l'esprit se détache des sens et atteint la vérité.",
       "formulas": [],
       "workedExample": {
-        "title": "Compléter le texte sur Descartes (exercice 1)",
-        "statement": "Le professeur annonce un devoir sur René Descartes. Complète : Descartes est un philosophe de la période moderne, sa doctrine est le rationalisme, selon laquelle toutes nos connaissances découlent de la raison et non de l'expérience.",
+        "title": "Compléter un texte sur Descartes",
+        "statement": "Complète : Descartes est un philosophe de la période …, sa doctrine est le …, selon laquelle toutes nos connaissances découlent de la … et non de l'expérience.",
         "methodSteps": [
           "Identifier l'auteur et sa période : René Descartes, philosophe de la période moderne (1596-1650).",
           "Nommer sa doctrine : le rationalisme.",
           "Appliquer la définition : selon cette doctrine, toutes nos connaissances découlent de la raison et non de l'expérience."
         ],
-        "conclusion": "L'exercice 1 de la leçon se complète avec la raison comme source des connaissances chez le rationaliste Descartes."
+        "conclusion": "Période moderne, rationalisme, raison : chez Descartes, la raison est la source des connaissances."
       },
       "structuredSteps": [
         {
@@ -601,11 +601,11 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "stepTitle": "Deux actes de l'entendement chez Descartes",
           "stepTheme": "Deux actes de l'entendement chez Descartes",
           "stepBadge": "Deux actes de l'entendement chez Descartes",
-          "paragraphText": "L'exercice 2 de la leçon associe à Descartes cette position : deux actes de notre entendement nous permettent de parvenir à la connaissance.\nCes deux actes sont l'intuition et la déduction.",
+          "paragraphText": "Pour Descartes, deux actes de notre entendement nous permettent de parvenir à la connaissance.\nCes deux actes sont l'intuition et la déduction.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p03_q6",
             "type": "mcq",
-            "prompt": "Selon la position associée à Descartes dans l'exercice 2, nous parvenons à la connaissance par :",
+            "prompt": "Selon Descartes, nous parvenons à la connaissance par :",
             "options": [
               "L'intuition et la déduction",
               "Les perceptions des sens uniquement",
@@ -613,7 +613,7 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
               "L'induction sans sensation"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Intuition et déduction : ce sont les deux actes de l'entendement rangés du côté de Descartes dans l'exercice de la leçon."
+            "explanation": "Intuition et déduction : ce sont, pour Descartes, les deux actes de l'entendement qui mènent à la connaissance."
           }
         }
       ],
@@ -686,7 +686,7 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p03_q6",
           "type": "mcq",
-          "prompt": "Selon la position associée à Descartes dans l'exercice 2, nous parvenons à la connaissance par :",
+          "prompt": "Selon Descartes, nous parvenons à la connaissance par :",
           "options": [
             "L'intuition et la déduction",
             "Les perceptions des sens uniquement",
@@ -694,7 +694,7 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
             "L'induction sans sensation"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Intuition et déduction : ce sont les deux actes de l'entendement rangés du côté de Descartes dans l'exercice de la leçon."
+          "explanation": "Intuition et déduction : ce sont, pour Descartes, les deux actes de l'entendement qui mènent à la connaissance."
         }
       ]
     },
@@ -935,8 +935,8 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
       "keyRule": "Commencer avec l'expérience n'est pas dériver toute de l'expérience : la connaissance compose impressions sensibles et pouvoir propre de connaître.",
       "formulas": [],
       "workedExample": {
-        "title": "Analyser le sujet : la raison peut-elle connaître indépendamment des sens ? (situation d'évaluation)",
-        "statement": "Des élèves de première du Lycée Moderne de Daoukro débattent de l'origine de la connaissance autour du sujet : « La raison peut-elle connaître indépendamment des sens ? » Reformule le sujet, formule le problème et ses aspects à la lumière de la leçon.",
+        "title": "Analyser le sujet : la raison peut-elle connaître indépendamment des sens ?",
+        "statement": "Des élèves de première débattent de l'origine de la connaissance autour du sujet : « La raison peut-elle connaître indépendamment des sens ? » Reformule le sujet, formule le problème et ses aspects.",
         "methodSteps": [
           "Reformulation : la raison peut-elle produire la connaissance sans le concours des sensations et de l'expérience ?",
           "Problème : quelle est la source de la connaissance, la raison seule, les sens seuls, ou leur union ?",
@@ -944,7 +944,7 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "Aspect empiriste : pour Locke, toutes nos connaissances proviennent de l'expérience qui frappe nos sens.",
           "Aspect critique : pour Kant, la connaissance commence avec l'expérience mais naît de l'union entre la raison et l'expérience."
         ],
-        "conclusion": "Le sujet oppose rationalisme et empirisme, et la leçon le tranche par le criticisme : ni la raison seule ni les sens seuls, mais leur union."
+        "conclusion": "Le sujet oppose rationalisme et empirisme, et le criticisme le tranche : ni la raison seule ni les sens seuls, mais leur union."
       },
       "structuredSteps": [
         {

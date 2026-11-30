@@ -88,7 +88,14 @@ import type { EditorTab } from './features/avatar/AvatarEditorModal';
 import { ProfilePage, PublicProfileSheet } from './features/profile/ProfilePage';
 import { fetchStudyGoal, fetchSubscription, saveStudyGoal as saveStudyGoalApi, setAdminTier, subscriptionErrorText, type PaidTier, type StudyGoal, type SubscriptionInfo } from './services/subscriptionApi';
 import { studyGoalInfo } from './lib/studyGoals';
-import { getTutorStatus, type TutorContext, type TutorStatus } from './services/tutorApi';
+import {
+  getServerKoneBattery,
+  getTutorStatus,
+  rechargeKoneOnServer,
+  reportKoneMissedSessions,
+  type TutorContext,
+  type TutorStatus,
+} from './services/tutorApi';
 import { LeaguePage } from './features/gamification/LeagueView';
 import { nextNameChangeAt } from '../api/_nameRules.js';
 import { leagueAvatarOf } from './lib/gamification/leagueAvatar';
@@ -655,6 +662,10 @@ export function App() {
     return () => clearTimeout(timer);
   }, [state]);
 
+  // Batterie KONÉ : séances ratées repérées ici, à signaler au serveur (qui tient la valeur de référence).
+  // Rempli dans la mise à jour d'état ci-dessous, envoyé par un effet plus bas (jamais d'appel réseau dans setState).
+  const pendingKoneMissedRef = useRef<Set<string>>(new Set());
+
   // Dynamic Real-Time Adaptability: Detect missed sessions of today and reschedule for evening catch-up
   useEffect(() => {
     // Never run catch-up checks if user is logged out or guest
@@ -752,6 +763,12 @@ export function App() {
               new Date(),
             )
           : null;
+        if (batterySettlement && batterySettlement.newlyMissedCount > 0 && !prev.isDemoMode) {
+          const known = new Set(prev.konePenalizedKeys || []);
+          for (const key of batterySettlement.konePenalizedKeys) {
+            if (!known.has(key)) pendingKoneMissedRef.current.add(key);
+          }
+        }
 
         if (rescheduledCount > 0 || restoredCount > 0 || hasSessionDurationChange || hasInvalidSubject || hasInvalidSession || hasInvalidSlots || batterySettlement?.changed) {
           // Mise à jour silencieuse de l'emploi du temps et de la batterie KONÉ
@@ -899,15 +916,24 @@ export function App() {
     updateGamification((prev) => spendEnergy(prev.gamification, exercisePlan));
     return true;
   };
+  // Message « +25 % » : préparé dans la mise à jour d'état, affiché une fois l'état réellement appliqué
+  // (une variable locale lue juste après setState restait souvent vide : React applique la mise à jour plus tard).
+  const pendingBatteryToastRef = useRef<string | null>(null);
+  useEffect(() => {
+    const msg = pendingBatteryToastRef.current;
+    if (!msg) return;
+    pendingBatteryToastRef.current = null;
+    showToast(msg, 4500);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [state.koneBattery, state.koneBatteryUpdatedAt]);
   const handleRechargeKoneBattery = useCallback((activityLabel: string) => {
-    let gainedToast: string | null = null;
     setState((prev) => {
       const before = clampKoneBattery(prev.koneBattery, KONE_BATTERY_DEFAULT);
       const after = rechargeKoneBattery(before, 1);
       if (after === before && typeof prev.koneBattery === 'number') return prev;
       const nowIso = new Date().toISOString();
       if (after > before) {
-        gainedToast = `⚡ Batterie de KONÉ : ${after} % (+${after - before} % grâce à ta ${activityLabel}) !`;
+        pendingBatteryToastRef.current = `Batterie de KONÉ : ${after} % (+${after - before} % grâce à ta ${activityLabel}) !`;
       }
       const next: AppState = {
         ...prev,
@@ -928,11 +954,41 @@ export function App() {
       }
       return next;
     });
-    if (gainedToast) showToast(gainedToast, 4500);
+    // La valeur de référence est tenue par le serveur : il applique (ou refuse) la recharge, l'appli s'aligne
+    rechargeKoneOnServer().then((value) => { if (value !== null) adoptServerKoneBattery(value); });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const handleFinishSeries = (mistakes: number, startedAt: Date, total: number): number => {
+  // Aligne l'affichage sur la batterie tenue par le serveur (seule valeur qui débloque ou bloque KONÉ)
+  const adoptServerKoneBattery = useCallback((value: number) => {
+    setState((prev) => {
+      if (prev.isDemoMode) return prev;
+      const v = clampKoneBattery(value, KONE_BATTERY_DEFAULT);
+      if (typeof prev.koneBattery === 'number' && clampKoneBattery(prev.koneBattery) === v) return prev;
+      const nowIso = new Date().toISOString();
+      const next: AppState = {
+        ...prev,
+        koneBattery: v,
+        koneBatteryUpdatedAt: nowIso,
+        ...(prev.userAccount ? { userAccount: { ...prev.userAccount, koneBattery: v, koneBatteryUpdatedAt: nowIso } } : {}),
+      };
+      if (next.userAccount?.googleId) saveUserState(next.userAccount.googleId, next);
+      return next;
+    });
+  }, []);
+
+  // Séances ratées repérées par le planning : signalées au serveur (chacune n'y est comptée qu'une fois)
+  useEffect(() => {
+    const keys = Array.from(pendingKoneMissedRef.current);
+    if (!keys.length) return;
+    pendingKoneMissedRef.current.clear();
+    reportKoneMissedSessions(keys).then((value) => {
+      if (value !== null) adoptServerKoneBattery(value);
+      else keys.forEach((k) => pendingKoneMissedRef.current.add(k)); // serveur injoignable : renvoyées au prochain passage
+    });
+  }, [state.konePenalizedKeys, adoptServerKoneBattery]);
+
+  const handleFinishSeries =(mistakes: number, startedAt: Date, total: number): number => {
     const now = new Date();
     const preview = finishSeries(state.gamification, mistakes, startedAt, now, total);
     updateGamification((prev) => finishSeries(prev.gamification, mistakes, startedAt, now, total).gamification);
@@ -1031,6 +1087,13 @@ export function App() {
     getTutorStatus().then((s) => { if (alive) setTutorStatus(s); });
     return () => { alive = false; };
   }, [subscriptionAccount, subscriptionTierKey]);
+  // Batterie de KONÉ : à la connexion, l'appli reprend la valeur tenue par le serveur (Gratuit, Pro et Plus)
+  useEffect(() => {
+    if (!subscriptionAccount) return;
+    let alive = true;
+    getServerKoneBattery().then((value) => { if (alive && value !== null) adoptServerKoneBattery(value); });
+    return () => { alive = false; };
+  }, [subscriptionAccount, adoptServerKoneBattery]);
   // Réservé aux abonnés KONAN Pro (rappel du fondateur, 2026-11-23) : un élève Gratuit ne voit ni la peluche,
   // ni les boutons « Je ne comprends pas » (le serveur refuse aussi tout élève sans abonnement payé).
   const tutorAvailable = Boolean(tutorStatus?.enabled && tutorStatus.paid);
@@ -3386,6 +3449,7 @@ export function App() {
             goalLabel={studyGoalInfo(studyGoal)?.short}
             koneBattery={clampKoneBattery(state.koneBattery, KONE_BATTERY_DEFAULT)}
             koneBatteryUpdatedAt={state.koneBatteryUpdatedAt}
+            onServerStrike={() => adoptServerKoneBattery(0)}
             onCalmKone={() => {
               setTutorOpen(null);
               if (activeView === 'tutor') {

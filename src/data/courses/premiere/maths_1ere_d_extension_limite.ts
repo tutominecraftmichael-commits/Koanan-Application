@@ -38,7 +38,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Trois limites de l’exercice d’application",
+        "title": "Trois limites infinies",
         "statement": "Complète les égalités suivantes : $\\lim_{x \\to 4, x > 4} \\frac{1}{x - 4}$, $\\lim_{x \\to 0} \\frac{1}{x^2}$ et $\\lim_{x \\to 0, x > 0} \\frac{1}{x}$.",
         "methodSteps": [
           "Pour $\\frac{1}{x - 4}$ à droite de $4$ : le dénominateur tend vers $0$ en restant positif, la limite est $+\\infty$.",
@@ -117,7 +117,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
           "stepTitle": "Une limite à droite de 4",
           "stepTheme": "Une limite à droite de 4",
           "stepBadge": "Une limite à droite de 4",
-          "paragraphText": "• Exercice d’application : $\\lim_{x \\to 4, x > 4} \\frac{1}{x - 4} = +\\infty$.\nJuste à droite de $4$, la quantité $x - 4$ est petite et positive, donc son inverse devient très grand.",
+          "paragraphText": "• Exemple : $\\lim_{x \\to 4, x > 4} \\frac{1}{x - 4} = +\\infty$.\nJuste à droite de $4$, la quantité $x - 4$ est petite et positive, donc son inverse devient très grand.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l08_extension_limite_p01_q4",
             "type": "mcq",
@@ -129,7 +129,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
               "$0$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est le premier résultat du corrigé de l’exercice d’application : $+\\infty$."
+            "explanation": "À droite de $4$, $x - 4$ tend vers $0$ par valeurs positives : son inverse tend vers $+\\infty$."
           }
         },
         {
@@ -226,7 +226,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
             "$0$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est le premier résultat du corrigé de l’exercice d’application : $+\\infty$."
+          "explanation": "À droite de $4$, $x - 4$ tend vers $0$ par valeurs positives : son inverse tend vers $+\\infty$."
         },
         {
           "id": "premiere_d_maths_numerique_l08_extension_limite_p01_q5",
@@ -327,7 +327,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
           "stepTitle": "Interpréter une limite infinie à gauche",
           "stepTheme": "Interpréter une limite infinie à gauche",
           "stepBadge": "Interpréter une limite infinie à gauche",
-          "paragraphText": "• Exercice de fixation : $f$ est une fonction de représentation graphique $(C)$ avec $\\lim_{x \\to 6, x < 6} f(x) = +\\infty$.\nInterprétation : la droite d’équation $x = 6$ est une asymptote verticale à la courbe $(C)$.",
+          "paragraphText": "• Exemple : $f$ est une fonction de représentation graphique $(C)$ avec $\\lim_{x \\to 6, x < 6} f(x) = +\\infty$.\nInterprétation : la droite d’équation $x = 6$ est une asymptote verticale à la courbe $(C)$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l08_extension_limite_p02_q3",
             "type": "mcq",
@@ -369,7 +369,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
           "stepTitle": "Verticale ou horizontale",
           "stepTheme": "Verticale ou horizontale",
           "stepBadge": "Verticale ou horizontale",
-          "paragraphText": "• Piège de l’exercice de renforcement : l’affirmation « si $\\lim_{x \\to -7} f(x) = +\\infty$, alors la droite d’équation $x = -7$ est une asymptote horizontale » est fausse.\nUne limite infinie en un point concerne une asymptote verticale ; l’horizontale concerne une limite finie à l’infini.",
+          "paragraphText": "• Piège : l’affirmation « si $\\lim_{x \\to -7} f(x) = +\\infty$, alors la droite d’équation $x = -7$ est une asymptote horizontale » est fausse.\nUne limite infinie en un point concerne une asymptote verticale ; l’horizontale concerne une limite finie à l’infini.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l08_extension_limite_p02_q5",
             "type": "mcq",
@@ -381,7 +381,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
               "Une tangente horizontale"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé de l’exercice juge l’affirmation « horizontale » fausse : c’est une asymptote verticale."
+            "explanation": "Une limite infinie en $-7$ donne une asymptote verticale d’équation $x = -7$, pas horizontale."
           }
         },
         {
@@ -390,7 +390,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
           "stepTitle": "Une seule limite infinie suffit",
           "stepTheme": "Une seule limite infinie suffit",
           "stepBadge": "Une seule limite infinie suffit",
-          "paragraphText": "• Méthode : pour justifier une asymptote verticale, il suffit d’une limite infinie, même d’un seul côté.\nPour l’exercice précédent en $-2$, la limite à gauche vaut $-\\infty$ et la limite à droite $+\\infty$ : les deux confirment la même asymptote.",
+          "paragraphText": "• Méthode : pour justifier une asymptote verticale, il suffit d’une limite infinie, même d’un seul côté.\nPour $f(x) = \\frac{1}{(x + 2)^3}$ en $-2$, la limite à gauche vaut $-\\infty$ et la limite à droite $+\\infty$ : les deux confirment l’asymptote d’équation $x = -2$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l08_extension_limite_p02_q6",
             "type": "mcq",
@@ -470,7 +470,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
             "Une tangente horizontale"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé de l’exercice juge l’affirmation « horizontale » fausse : c’est une asymptote verticale."
+          "explanation": "Une limite infinie en $-7$ donne une asymptote verticale d’équation $x = -7$, pas horizontale."
         },
         {
           "id": "premiere_d_maths_numerique_l08_extension_limite_p02_q6",
@@ -536,7 +536,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
               "$7$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est l’un des résultats du corrigé de l’exercice de fixation : $+\\infty$."
+            "explanation": "Pour tout entier naturel non nul $n$, $x^n$ tend vers $+\\infty$ en $+\\infty$ : ici $x^7$ tend vers $+\\infty$."
           }
         },
         {
@@ -557,7 +557,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
               "$-\\infty$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "L’exposant $15$ est impair : en $-\\infty$, la limite est $-\\infty$, comme dans le corrigé de l’exercice."
+            "explanation": "L’exposant $15$ est impair : en $-\\infty$, la limite est $-\\infty$."
           }
         },
         {
@@ -641,7 +641,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
               "$+\\infty$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est le premier résultat du corrigé de l’exercice de fixation : l’inverse d’une puissance tend vers $0$."
+            "explanation": "L’inverse d’une puissance tend vers $0$ à l’infini : $\\frac{1}{x^5}$ tend vers $0$."
           }
         }
       ],
@@ -657,7 +657,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
             "$7$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est l’un des résultats du corrigé de l’exercice de fixation : $+\\infty$."
+          "explanation": "Pour tout entier naturel non nul $n$, $x^n$ tend vers $+\\infty$ en $+\\infty$ : ici $x^7$ tend vers $+\\infty$."
         },
         {
           "id": "premiere_d_maths_numerique_l08_extension_limite_p03_q2",
@@ -670,7 +670,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
             "$-\\infty$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "L’exposant $15$ est impair : en $-\\infty$, la limite est $-\\infty$, comme dans le corrigé de l’exercice."
+          "explanation": "L’exposant $15$ est impair : en $-\\infty$, la limite est $-\\infty$."
         },
         {
           "id": "premiere_d_maths_numerique_l08_extension_limite_p03_q3",
@@ -722,7 +722,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
             "$+\\infty$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est le premier résultat du corrigé de l’exercice de fixation : l’inverse d’une puissance tend vers $0$."
+          "explanation": "L’inverse d’une puissance tend vers $0$ à l’infini : $\\frac{1}{x^5}$ tend vers $0$."
         }
       ]
     },
@@ -744,7 +744,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Une somme de deux puissances en $-\\infty$ (exercice de fixation)",
+        "title": "Une somme de deux puissances en $-\\infty$",
         "statement": "Calcule $\\lim_{x \\to -\\infty} (x^7 + x^3)$.",
         "methodSteps": [
           "On calcule chaque limite : $\\lim_{x \\to -\\infty} x^7 = -\\infty$ car l’exposant $7$ est impair.",
@@ -760,7 +760,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
           "stepTitle": "La limite d’une somme de limites finies",
           "stepTheme": "La limite d’une somme de limites finies",
           "stepBadge": "La limite d’une somme de limites finies",
-          "paragraphText": "• Propriété : si $f$ tend vers $l$ et $g$ vers $l’$ (deux réels), alors $f + g$ tend vers $l + l’$.\nExemple de la leçon : $\\lim_{x \\to 0, x > 0} 5 = 5$ et $\\lim_{x \\to 0, x > 0} x = 0$ donnent une somme qui illustre aussi le rôle des limites infinies dans l’exercice suivant.",
+          "paragraphText": "• Propriété : si $f$ tend vers $l$ et $g$ vers $l’$ (deux réels), alors $f + g$ tend vers $l + l’$.\nExemple : $\\lim_{x \\to 0, x > 0} 5 = 5$ et $\\lim_{x \\to 0, x > 0} x = 0$, donc $\\lim_{x \\to 0, x > 0} (5 + x) = 5$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l08_extension_limite_p04_q1",
             "type": "mcq",
@@ -781,7 +781,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
           "stepTitle": "Une somme avec une limite infinie",
           "stepTheme": "Une somme avec une limite infinie",
           "stepBadge": "Une somme avec une limite infinie",
-          "paragraphText": "• Exercice de fixation : $\\lim_{x \\to 0, x > 0} \\frac{1}{x} = +\\infty$ et $\\lim_{x \\to 0, x > 0} x = 0$.\nD’après le tableau de la somme, $\\lim_{x \\to 0, x > 0} \\left(\\frac{1}{x} + x\\right) = +\\infty$ : l’infini l’emporte sur la limite finie.",
+          "paragraphText": "• Exemple : $\\lim_{x \\to 0, x > 0} \\frac{1}{x} = +\\infty$ et $\\lim_{x \\to 0, x > 0} x = 0$.\nD’après le tableau de la somme, $\\lim_{x \\to 0, x > 0} \\left(\\frac{1}{x} + x\\right) = +\\infty$ : l’infini l’emporte sur la limite finie.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l08_extension_limite_p04_q2",
             "type": "mcq",
@@ -865,7 +865,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
           "stepTitle": "Lever une indétermination par transformation",
           "stepTheme": "Lever une indétermination par transformation",
           "stepBadge": "Lever une indétermination par transformation",
-          "paragraphText": "• Méthode : le produit d’une limite $0$ et d’une limite infinie donne un résultat pas immédiat ; on transforme alors l’écriture.\nExemple du corrigé : $\\frac{1}{x} \\times x^7$ se réécrit $x^6$, et $\\lim_{x \\to +\\infty} x^6 = +\\infty$.",
+          "paragraphText": "• Méthode : le produit d’une limite $0$ et d’une limite infinie donne un résultat pas immédiat ; on transforme alors l’écriture.\nExemple : $\\frac{1}{x} \\times x^7$ se réécrit $x^6$, et $\\lim_{x \\to +\\infty} x^6 = +\\infty$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l08_extension_limite_p04_q6",
             "type": "mcq",
@@ -982,7 +982,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Trois quotients de l’exercice de fixation",
+        "title": "Trois limites de quotients",
         "statement": "Complète : 1) $f$ tend vers $+\\infty$ et $g$ vers $-6$ en $3$, limite de $\\frac{f}{g}$ en $3$ ; 2) $f$ tend vers $15$ et $g$ vers $-\\infty$ en $+\\infty$, limite de $\\frac{f}{g}$ ; 3) $f$ tend vers $15$ et $g$ vers $-3$ en $-\\infty$, limite de $\\frac{f}{g}$.",
         "methodSteps": [
           "Cas 1 : infini divisé par $-6$ donne $-\\infty$ par la règle des signes.",
@@ -998,7 +998,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
           "stepTitle": "L’inverse d’une limite finie non nulle",
           "stepTheme": "L’inverse d’une limite finie non nulle",
           "stepBadge": "L’inverse d’une limite finie non nulle",
-          "paragraphText": "• Propriété : si $f$ tend vers $l \\neq 0$, alors $\\frac{1}{f}$ tend vers $\\frac{1}{l}$.\nExercice de fixation : $x^2 + 3$ tend vers $4$ en $-1$, donc $\\frac{1}{x^2 + 3}$ tend vers une valeur finie en $-1$.",
+          "paragraphText": "• Propriété : si $f$ tend vers $l \\neq 0$, alors $\\frac{1}{f}$ tend vers $\\frac{1}{l}$.\nExemple : $x^2 + 3$ tend vers $4$ en $-1$, donc $\\frac{1}{x^2 + 3}$ tend vers une valeur finie en $-1$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l08_extension_limite_p05_q1",
             "type": "mcq",
@@ -1019,7 +1019,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
           "stepTitle": "L’inverse d’une limite infinie",
           "stepTheme": "L’inverse d’une limite infinie",
           "stepBadge": "L’inverse d’une limite infinie",
-          "paragraphText": "• Propriété : si $f$ tend vers $+\\infty$ ou $-\\infty$, alors $\\frac{1}{f}$ tend vers $0$.\nExercice de fixation : $x^2 + 3$ tend vers $+\\infty$ en $-\\infty$, donc son inverse tend vers $0$.",
+          "paragraphText": "• Propriété : si $f$ tend vers $+\\infty$ ou $-\\infty$, alors $\\frac{1}{f}$ tend vers $0$.\nExemple : $x^2 + 3$ tend vers $+\\infty$ en $-\\infty$, donc son inverse tend vers $0$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l08_extension_limite_p05_q2",
             "type": "mcq",
@@ -1040,7 +1040,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
           "stepTitle": "L’inverse d’une limite nulle",
           "stepTheme": "L’inverse d’une limite nulle",
           "stepBadge": "L’inverse d’une limite nulle",
-          "paragraphText": "• Propriété : si $f$ tend vers $0$ en restant positive, $\\frac{1}{f}$ tend vers $+\\infty$ ; si $f$ tend vers $0$ en restant négative, $\\frac{1}{f}$ tend vers $-\\infty$.\nExercice de fixation : $\\lim_{x \\to 0, x > 0} \\frac{1}{x} = +\\infty$.",
+          "paragraphText": "• Propriété : si $f$ tend vers $0$ en restant positive, $\\frac{1}{f}$ tend vers $+\\infty$ ; si $f$ tend vers $0$ en restant négative, $\\frac{1}{f}$ tend vers $-\\infty$.\nExemple : $\\lim_{x \\to 0, x > 0} \\frac{1}{x} = +\\infty$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l08_extension_limite_p05_q3",
             "type": "mcq",
@@ -1061,7 +1061,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
           "stepTitle": "Un quotient infini sur fini",
           "stepTheme": "Un quotient infini sur fini",
           "stepBadge": "Un quotient infini sur fini",
-          "paragraphText": "• Exercice de fixation : $f$ tend vers $+\\infty$ et $g$ vers $-6$ en $3$.\nLe quotient $\\frac{f}{g}$ suit la règle des signes appliquée au produit par l’inverse.",
+          "paragraphText": "• Exemple : $f$ tend vers $+\\infty$ et $g$ vers $-6$ en $3$.\nLe quotient $\\frac{f}{g}$ suit la règle des signes appliquée au produit par l’inverse.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l08_extension_limite_p05_q4",
             "type": "mcq",
@@ -1082,7 +1082,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
           "stepTitle": "Un quotient fini sur infini",
           "stepTheme": "Un quotient fini sur infini",
           "stepBadge": "Un quotient fini sur infini",
-          "paragraphText": "• Exercice de fixation : $f$ tend vers $15$ et $g$ vers $-\\infty$ en $+\\infty$.\nUn numérateur fini divisé par un dénominateur qui grandit sans borne donne une limite nulle.",
+          "paragraphText": "• Exemple : $f$ tend vers $15$ et $g$ vers $-\\infty$ en $+\\infty$.\nUn numérateur fini divisé par un dénominateur qui grandit sans borne donne une limite nulle.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l08_extension_limite_p05_q5",
             "type": "mcq",
@@ -1218,7 +1218,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Un polynôme en $+\\infty$ (exercice de fixation)",
+        "title": "Un polynôme en $+\\infty$",
         "statement": "Calcule $\\lim_{x \\to +\\infty} (-4x^3 + 2x^2 - 6x + 8)$.",
         "methodSteps": [
           "Le terme de plus haut degré du polynôme est $-4x^3$.",
@@ -1255,7 +1255,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
           "stepTitle": "Un polynôme dominé par un degré 7",
           "stepTheme": "Un polynôme dominé par un degré 7",
           "stepBadge": "Un polynôme dominé par un degré 7",
-          "paragraphText": "• Exercice de fixation : $\\lim_{x \\to -\\infty} (-4x^3 + 2x^2 - 6x^7 + 8x - 9) = \\lim_{x \\to -\\infty} (-6x^7)$.\nComme $x^7$ tend vers $-\\infty$ en $-\\infty$, le produit par $-6$ donne la limite cherchée.",
+          "paragraphText": "• Exemple : $\\lim_{x \\to -\\infty} (-4x^3 + 2x^2 - 6x^7 + 8x - 9) = \\lim_{x \\to -\\infty} (-6x^7)$.\nComme $x^7$ tend vers $-\\infty$ en $-\\infty$, le produit par $-6$ donne la limite cherchée.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l08_extension_limite_p06_q2",
             "type": "mcq",
@@ -1297,7 +1297,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
           "stepTitle": "Une rationnelle qui tend vers l’infini",
           "stepTheme": "Une rationnelle qui tend vers l’infini",
           "stepBadge": "Une rationnelle qui tend vers l’infini",
-          "paragraphText": "• Exercice de fixation : $\\lim_{x \\to -\\infty} \\frac{3x^5 - 6x + 8}{5x^3 + 2x^2 - x + 7} = \\lim_{x \\to -\\infty} \\frac{3x^5}{5x^3} = \\lim_{x \\to -\\infty} \\frac{3}{5}x^2$.\nUn carré tend vers $+\\infty$ en $-\\infty$.",
+          "paragraphText": "• Exemple : $\\lim_{x \\to -\\infty} \\frac{3x^5 - 6x + 8}{5x^3 + 2x^2 - x + 7} = \\lim_{x \\to -\\infty} \\frac{3x^5}{5x^3} = \\lim_{x \\to -\\infty} \\frac{3}{5}x^2$.\nUn carré tend vers $+\\infty$ en $-\\infty$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l08_extension_limite_p06_q4",
             "type": "mcq",
@@ -1318,7 +1318,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
           "stepTitle": "Une rationnelle qui tend vers 0",
           "stepTheme": "Une rationnelle qui tend vers 0",
           "stepBadge": "Une rationnelle qui tend vers 0",
-          "paragraphText": "• Exercice de fixation : $\\lim_{x \\to +\\infty} \\frac{3x + 8}{2x^2 - x + 7} = \\lim_{x \\to +\\infty} \\frac{3x}{2x^2} = \\lim_{x \\to +\\infty} \\frac{3}{2x}$.\nLe degré du dénominateur dépasse celui du numérateur : la limite est nulle.",
+          "paragraphText": "• Exemple : $\\lim_{x \\to +\\infty} \\frac{3x + 8}{2x^2 - x + 7} = \\lim_{x \\to +\\infty} \\frac{3x}{2x^2} = \\lim_{x \\to +\\infty} \\frac{3}{2x}$.\nLe degré du dénominateur dépasse celui du numérateur : la limite est nulle.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l08_extension_limite_p06_q5",
             "type": "mcq",
@@ -1339,7 +1339,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
           "stepTitle": "Le terme dominant seulement à l’infini",
           "stepTheme": "Le terme dominant seulement à l’infini",
           "stepBadge": "Le terme dominant seulement à l’infini",
-          "paragraphText": "• Piège de l’exercice de renforcement : l’égalité $\\lim_{x \\to -1} (3x^2 + 2x - 8) = \\lim_{x \\to -1} 3x^2$ est fausse.\nLa propriété du terme de plus haut degré ne s’applique qu’aux limites en $+\\infty$ ou en $-\\infty$, jamais en un point fini comme $-1$.",
+          "paragraphText": "• Piège : l’égalité $\\lim_{x \\to -1} (3x^2 + 2x - 8) = \\lim_{x \\to -1} 3x^2$ est fausse.\nLa propriété du terme de plus haut degré ne s’applique qu’aux limites en $+\\infty$ ou en $-\\infty$, jamais en un point fini comme $-1$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l08_extension_limite_p06_q6",
             "type": "mcq",
@@ -1351,7 +1351,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
               "Fausse, car $3x^2$ n’est pas un polynôme"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé juge cette affirmation fausse : en un point fini, on ne peut pas supprimer les autres termes."
+            "explanation": "En un point fini, on ne peut pas supprimer les autres termes : la limite en $-1$ vaut $3 - 2 - 8 = -7$, et non $3$."
           }
         }
       ],
@@ -1432,7 +1432,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
             "Fausse, car $3x^2$ n’est pas un polynôme"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé juge cette affirmation fausse : en un point fini, on ne peut pas supprimer les autres termes."
+          "explanation": "En un point fini, on ne peut pas supprimer les autres termes : la limite en $-1$ vaut $3 - 2 - 8 = -7$, et non $3$."
         }
       ]
     },
@@ -1454,7 +1454,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Encadrer la fonction $2x + \\cos(x^2)$ (exercice de fixation)",
+        "title": "Encadrer la fonction $2x + \\cos(x^2)$",
         "statement": "Soit $f$ la fonction définie sur $\\mathbb{R}$ par $f(x) = 2x + \\cos(x^2)$. Calcule $\\lim_{x \\to -\\infty} f(x)$ et $\\lim_{x \\to +\\infty} f(x)$.",
         "methodSteps": [
           "Pour tout réel $x$, $-1 \\leq \\cos(x^2) \\leq 1$, donc $2x - 1 \\leq f(x) \\leq 2x + 1$.",
@@ -1512,7 +1512,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
           "stepTitle": "Encadrer grâce au cosinus",
           "stepTheme": "Encadrer grâce au cosinus",
           "stepBadge": "Encadrer grâce au cosinus",
-          "paragraphText": "• Méthode de l’exercice de fixation : pour $f(x) = 2x + \\cos(x^2)$, on utilise $-1 \\leq \\cos(x^2) \\leq 1$.\nOn obtient l’encadrement $2x - 1 \\leq f(x) \\leq 2x + 1$, valable pour tout réel $x$.",
+          "paragraphText": "• Méthode : pour $f(x) = 2x + \\cos(x^2)$, on utilise $-1 \\leq \\cos(x^2) \\leq 1$.\nOn obtient l’encadrement $2x - 1 \\leq f(x) \\leq 2x + 1$, valable pour tout réel $x$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l08_extension_limite_p07_q3",
             "type": "mcq",
@@ -1533,7 +1533,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
           "stepTitle": "La limite en $-\\infty$ par majoration",
           "stepTheme": "La limite en $-\\infty$ par majoration",
           "stepBadge": "La limite en $-\\infty$ par majoration",
-          "paragraphText": "• Exemple du corrigé : $f(x) \\leq 2x + 1$ pour tout réel $x$, et $\\lim_{x \\to -\\infty} (2x + 1) = -\\infty$.\nOn conclut par comparaison que $\\lim_{x \\to -\\infty} f(x) = -\\infty$.",
+          "paragraphText": "• Exemple : pour $f(x) = 2x + \\cos(x^2)$, on a $f(x) \\leq 2x + 1$ pour tout réel $x$, et $\\lim_{x \\to -\\infty} (2x + 1) = -\\infty$.\nOn conclut par comparaison que $\\lim_{x \\to -\\infty} f(x) = -\\infty$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l08_extension_limite_p07_q4",
             "type": "mcq",
@@ -1554,7 +1554,7 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
           "stepTitle": "La limite en $+\\infty$ par minoration",
           "stepTheme": "La limite en $+\\infty$ par minoration",
           "stepBadge": "La limite en $+\\infty$ par minoration",
-          "paragraphText": "• Exemple du corrigé : $2x - 1 \\leq f(x)$ pour tout réel $x$, et $\\lim_{x \\to +\\infty} (2x - 1) = +\\infty$.\nOn conclut par comparaison que $\\lim_{x \\to +\\infty} f(x) = +\\infty$.",
+          "paragraphText": "• Exemple : pour $f(x) = 2x + \\cos(x^2)$, on a $2x - 1 \\leq f(x)$ pour tout réel $x$, et $\\lim_{x \\to +\\infty} (2x - 1) = +\\infty$.\nOn conclut par comparaison que $\\lim_{x \\to +\\infty} f(x) = +\\infty$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l08_extension_limite_p07_q5",
             "type": "mcq",

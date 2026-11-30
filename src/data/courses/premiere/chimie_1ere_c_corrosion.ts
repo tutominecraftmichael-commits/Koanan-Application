@@ -22,7 +22,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
       "keyRule": "Le fer se corrode en profondeur car sa rouille est poreuse, tandis qu’une couche d’oxyde imperméable protège certains métaux en surface.",
       "formulas": [],
       "workedExample": {
-        "title": "Expliquer la machette rouillée (situation d’apprentissage)",
+        "title": "Expliquer la machette rouillée",
         "statement": "Un élève retrouve une machette oubliée dans le champ de son père, recouverte de rouille. Explique ce phénomène.",
         "methodSteps": [
           "La machette est en fer, un métal altéré par le milieu qui l’entoure, en particulier l’air humide.",
@@ -38,7 +38,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "stepTitle": "La définition de la corrosion",
           "stepTheme": "La définition de la corrosion",
           "stepBadge": "La définition de la corrosion",
-          "paragraphText": "• Corrosion : l’ensemble des actions physico-chimiques qui produit la détérioration des matériaux, pierres et métaux, altérés par le milieu qui les entoure.\nLa machette oubliée dans le champ et recouverte de rouille, dans la situation d’apprentissage, en est un exemple.",
+          "paragraphText": "• Corrosion : l’ensemble des actions physico-chimiques qui produit la détérioration des matériaux, pierres et métaux, altérés par le milieu qui les entoure.\nUne machette oubliée dans un champ et recouverte de rouille en est un exemple.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p01_q1",
             "type": "mcq",
@@ -50,7 +50,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
               "Une réaction uniquement nucléaire"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la définition de la leçon, reprise dans la correction de la situation d’évaluation."
+            "explanation": "La corrosion désigne l’ensemble des actions physico-chimiques du milieu (air humide, eau, acides…) qui détériorent un matériau, comme la rouille qui ronge une machette laissée dehors."
           }
         },
         {
@@ -143,7 +143,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "stepTitle": "Expliquer la machette rouillée",
           "stepTheme": "Expliquer la machette rouillée",
           "stepBadge": "Expliquer la machette rouillée",
-          "paragraphText": "• Situation d’apprentissage : la machette oubliée dans le champ est recouverte de rouille.\nOn l’explique par la corrosion du fer au contact du milieu extérieur, notamment l’air humide : c’est le phénomène que le voisin de classe nomme corrosion.",
+          "paragraphText": "• Exemple : une machette oubliée dans un champ est recouverte de rouille.\nOn l’explique par la corrosion du fer au contact du milieu extérieur, notamment l’air humide.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p01_q6",
             "type": "mcq",
@@ -171,7 +171,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
             "Une réaction uniquement nucléaire"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la définition de la leçon, reprise dans la correction de la situation d’évaluation."
+          "explanation": "La corrosion désigne l’ensemble des actions physico-chimiques du milieu (air humide, eau, acides…) qui détériorent un matériau, comme la rouille qui ronge une machette laissée dehors."
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p01_q2",
@@ -381,11 +381,11 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "stepTitle": "Une micro-pile suffit à démarrer l’attaque",
           "stepTheme": "Une micro-pile suffit à démarrer l’attaque",
           "stepBadge": "Une micro-pile suffit à démarrer l’attaque",
-          "paragraphText": "• Micro-pile : l’exercice 1 de la leçon la définit comme la pile électrochimique responsable de la corrosion.\n• Piège : pas besoin d’une grosse pile visible ; une petite impureté à la surface du fer suffit à créer la micro-pile et à commencer l’attaque.",
+          "paragraphText": "• Micro-pile : c’est la pile électrochimique, de très petite taille, responsable de la corrosion.\n• Piège : pas besoin d’une grosse pile visible ; une petite impureté à la surface du fer suffit à créer la micro-pile et à commencer l’attaque.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p02_q6",
             "type": "mcq",
-            "prompt": "D’après l’exercice 1 de la leçon, une micro-pile est :",
+            "prompt": "En chimie de la corrosion, une micro-pile est :",
             "options": [
               "Une très petite peinture de protection",
               "La pile électrochimique responsable de la corrosion",
@@ -466,7 +466,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p02_q6",
           "type": "mcq",
-          "prompt": "D’après l’exercice 1 de la leçon, une micro-pile est :",
+          "prompt": "En chimie de la corrosion, une micro-pile est :",
           "options": [
             "Une très petite peinture de protection",
             "La pile électrochimique responsable de la corrosion",
@@ -487,7 +487,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
       "keyRule": "Trois logiques : changer l’acier, traiter sa surface dans un bain, ou l’isoler sous un revêtement.",
       "formulas": [],
       "workedExample": {
-        "title": "Classer des protections (situation d’évaluation)",
+        "title": "Classer des protections contre la corrosion",
         "statement": "Un camarade cite trois protections : recouvrement de la surface à protéger, immersion de la pièce dans un métal fondu, recouvrement électrolytique. Laquelle de ces méthodes correspond au recouvrement isolant par peinture ou vernis ?",
         "methodSteps": [
           "Le recouvrement de la surface à protéger utilise des peintures, des vernis, des laques, des matières plastiques ou de l’émail.",
@@ -566,7 +566,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "stepTitle": "Le recouvrement isolant de la surface",
           "stepTheme": "Le recouvrement isolant de la surface",
           "stepBadge": "Le recouvrement isolant de la surface",
-          "paragraphText": "• Recouvrement de la surface : on utilise des peintures, des vernis, des laques, des matières plastiques, de l’émail pour isoler la surface métallique de l’atmosphère oxydante.\nL’exercice 2 de la leçon le résume : revêtir la surface métallique d’une couche imperméable de vernis ou de peinture à huile évite la corrosion.",
+          "paragraphText": "• Recouvrement de la surface : on utilise des peintures, des vernis, des laques, des matières plastiques, de l’émail pour isoler la surface métallique de l’atmosphère oxydante.\nAutrement dit : revêtir la surface métallique d’une couche imperméable de vernis ou de peinture à huile évite la corrosion.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p03_q4",
             "type": "mcq",
@@ -946,7 +946,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
       "order": 5,
       "title": "La protection cathodique et l’anode sacrifiée",
       "summary": "Expliquer la protection cathodique : pièce en fer comme cathode, anode de zinc ou d’aluminium sacrifiée.",
-      "conceptExplanation": "La protection cathodique consiste à réaliser une pile électrochimique dans laquelle la cathode est la pièce en fer à protéger, et dont l’anode, en zinc ou en aluminium par exemple, sera sacrifiée.\nPremier exemple : la protection d’une canalisation enterrée, ou d’un rail, ou d’un pylône ; l’anode, qui se dissout, protège le fer.\nDeuxième exemple : la protection d’une coque de navire, où le zinc est oxydé à la place de l’acier de la coque.\nLa documentation de la leçon complète : le métal relié au fer a un potentiel plus faible, il se corrode à sa place et il suffit de le changer périodiquement ; une mole d’électrons correspond à une quantité d’électricité de $96500$ C, le faraday.",
+      "conceptExplanation": "La protection cathodique consiste à réaliser une pile électrochimique dans laquelle la cathode est la pièce en fer à protéger, et dont l’anode, en zinc ou en aluminium par exemple, sera sacrifiée.\nPremier exemple : la protection d’une canalisation enterrée, ou d’un rail, ou d’un pylône ; l’anode, qui se dissout, protège le fer.\nDeuxième exemple : la protection d’une coque de navire, où le zinc est oxydé à la place de l’acier de la coque.\nLe métal relié au fer a un potentiel plus faible : il se corrode à sa place et il suffit de le changer périodiquement ; une mole d’électrons correspond à une quantité d’électricité de $96500$ C, le faraday.",
       "keyRule": "Rends le fer cathode et sacrifie un métal plus réducteur : l’anode disparaît, la pièce reste.",
       "formulas": [
         {
@@ -954,13 +954,13 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "formula": "Zn \\rightarrow Zn^{2+} + 2e^-"
         },
         {
-          "name": "Le faraday (documentation)",
+          "name": "Le faraday",
           "formula": "1\\ \\mathrm{F} = 96500\\ \\mathrm{C}",
           "note": "Quantité d’électricité d’une mole d’électrons."
         }
       ],
       "workedExample": {
-        "title": "Expliquer la plaque de zinc d’une coque de bateau (exercice 4 de la leçon)",
+        "title": "Expliquer la plaque de zinc d’une coque de bateau",
         "statement": "Sur un chantier naval, on fixe une plaque de zinc sur la coque en acier d’un bateau. La masse de la plaque diminue de $20$ kg au cours d’un voyage. Explique cette diminution et le nom d’anode sacrificielle.",
         "methodSteps": [
           "La plaque de zinc et la coque forment une pile : la coque est la cathode protégée et la plaque est l’anode.",
@@ -1009,7 +1009,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
               "Le zinc se transforme en fer"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est l’explication de l’exercice 4 de la leçon : le zinc est oxydé, sa masse diminue pendant qu’il protège la coque."
+            "explanation": "Le zinc, plus réducteur que le fer, est oxydé ($Zn \\rightarrow Zn^{2+} + 2e^-$) : les ions $Zn^{2+}$ passent dans l’eau de mer, donc la masse de la plaque diminue pendant qu’elle protège la coque."
           }
         },
         {
@@ -1060,7 +1060,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "stepTitle": "Le nom d’anode sacrificielle",
           "stepTheme": "Le nom d’anode sacrificielle",
           "stepBadge": "Le nom d’anode sacrificielle",
-          "paragraphText": "• Anode sacrificielle : l’exercice 4 de la leçon justifie ce nom.\nL’anode de zinc a été sacrifiée, c’est-à-dire oxydée, pour protéger la coque : elle disparaît à la place de la pièce protégée.",
+          "paragraphText": "• Anode sacrificielle : ce nom vient de son rôle.\nL’anode de zinc a été sacrifiée, c’est-à-dire oxydée, pour protéger la coque : elle disparaît à la place de la pièce protégée.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p05_q5",
             "type": "mcq",
@@ -1081,7 +1081,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "stepTitle": "L’anode doit être plus réductrice que le fer",
           "stepTheme": "L’anode doit être plus réductrice que le fer",
           "stepBadge": "L’anode doit être plus réductrice que le fer",
-          "paragraphText": "• Piège : une anode faite d’un métal moins réducteur que le fer ne protégerait rien ; elle ferait au contraire du fer le métal oxydé, comme l’inclusion de cuivre du point sur les causes.\nLa documentation de la leçon le confirme : on relie le métal à protéger à un métal de potentiel plus faible, qui se corrode à sa place et que l’on change périodiquement.",
+          "paragraphText": "• Piège : une anode faite d’un métal moins réducteur que le fer ne protégerait rien ; elle ferait au contraire du fer le métal oxydé, comme une inclusion de cuivre dans une pièce de fer.\nOn relie donc le métal à protéger à un métal de potentiel plus faible, qui se corrode à sa place et que l’on change périodiquement.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p05_q6",
             "type": "mcq",
@@ -1122,7 +1122,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
             "Le zinc se transforme en fer"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est l’explication de l’exercice 4 de la leçon : le zinc est oxydé, sa masse diminue pendant qu’il protège la coque."
+          "explanation": "Le zinc, plus réducteur que le fer, est oxydé ($Zn \\rightarrow Zn^{2+} + 2e^-$) : les ions $Zn^{2+}$ passent dans l’eau de mer, donc la masse de la plaque diminue pendant qu’elle protège la coque."
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p05_q3",

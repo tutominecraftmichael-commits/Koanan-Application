@@ -22,14 +22,14 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
       "keyRule": "Évolution progressive égale gain d’horizons, de la roche mère dégradée jusqu’au climax.",
       "formulas": [],
       "workedExample": {
-        "title": "Reconnaître une évolution progressive d’après le document 1",
-        "statement": "Le document 1 montre les étapes de formation d’un sol : roche mère fissurée, roche mère en dégradation avec installation de végétaux, apparition d’un horizon humifère, puis de 3 horizons et enfin de 4 horizons. Déduis le type d’évolution.",
+        "title": "Reconnaître une évolution progressive",
+        "statement": "La formation d’un sol passe par ces étapes : roche mère fissurée, roche mère en dégradation avec installation de végétaux, apparition d’un horizon humifère, puis de 3 horizons et enfin de 4 horizons. Déduis le type d’évolution.",
         "methodSteps": [
           "La formation se fait par étapes, avec dégradation progressive de la roche mère et développement des végétaux.",
           "Des couches apparaissent de façon successive : le sol gagne des horizons.",
           "Un gain d’horizons caractérise l’évolution progressive."
         ],
-        "conclusion": "C’est l’analyse du document 1 de la leçon."
+        "conclusion": "Le sol gagne des horizons au fil des étapes : c’est une évolution progressive."
       },
       "structuredSteps": [
         {
@@ -50,7 +50,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
               "Une érosion intense"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la définition tirée de l’analyse du document 1."
+            "explanation": "Une évolution progressive se fait par un gain d’horizons, de la roche mère nue jusqu’à un sol à plusieurs horizons."
           }
         },
         {
@@ -92,7 +92,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
               "La migration de l’argile en profondeur"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la définition donnée dans l’interprétation du document 1."
+            "explanation": "L’humification transforme les débris végétaux en humus grâce aux micro-organismes."
           }
         },
         {
@@ -171,7 +171,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
             "Une érosion intense"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la définition tirée de l’analyse du document 1."
+          "explanation": "Une évolution progressive se fait par un gain d’horizons, de la roche mère nue jusqu’à un sol à plusieurs horizons."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p01_q2",
@@ -197,7 +197,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
             "La migration de l’argile en profondeur"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la définition donnée dans l’interprétation du document 1."
+          "explanation": "L’humification transforme les débris végétaux en humus grâce aux micro-organismes."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p01_q4",
@@ -245,7 +245,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
       "order": 2,
       "title": "L’évolution régressive des sols : la perte des horizons",
       "summary": "Expliquer la disparition d’horizons par la destruction du couvert végétal, l’érosion et la rupture du climax.",
-      "conceptExplanation": "Dans le document 2, au stade 1, le sol présente 6 horizons : du bas vers le haut, les horizons C, B2, B1, A2, A1 et A0 ; au stade 2, le sol ne présente plus que 3 horizons : C, A2 et A1.\nDu stade 1 au stade 2, on note donc une disparition de certains horizons : cette évolution du sol se fait par une perte d’horizons, on parle d’évolution régressive.\nLa disparition des horizons manquants est due à la destruction du couvert végétal par les actions de l’homme, comme les feux de brousse et le déboisement, et par des phénomènes naturels comme la sécheresse, qui mettent le sol à nu.\nUn tel sol subit l’érosion, qui emporte les horizons superficiels du sol, ce qui met la roche mère à nu.\nCeci entraîne la rupture des équilibres, ou rupture du climax.",
+      "conceptExplanation": "Exemple : au stade 1, un sol présente 6 horizons : du bas vers le haut, les horizons C, B2, B1, A2, A1 et A0 ; au stade 2, le même sol ne présente plus que 3 horizons : C, A2 et A1.\nDu stade 1 au stade 2, on note donc une disparition de certains horizons : cette évolution du sol se fait par une perte d’horizons, on parle d’évolution régressive.\nLa disparition des horizons manquants est due à la destruction du couvert végétal par les actions de l’homme, comme les feux de brousse et le déboisement, et par des phénomènes naturels comme la sécheresse, qui mettent le sol à nu.\nUn tel sol subit l’érosion, qui emporte les horizons superficiels du sol, ce qui met la roche mère à nu.\nCeci entraîne la rupture des équilibres, ou rupture du climax.",
       "keyRule": "Évolution régressive égale perte d’horizons, par destruction du couvert végétal puis érosion.",
       "formulas": [],
       "workedExample": {
@@ -256,7 +256,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "La destruction du couvert végétal par les actions de l’homme et la sécheresse a mis le sol à nu et l’érosion a emporté les horizons superficiels.",
           "Une perte d’horizons caractérise l’évolution régressive."
         ],
-        "conclusion": "C’est le corrigé de la situation d’évaluation 2 de la leçon."
+        "conclusion": "Le sol a perdu des horizons après la destruction du couvert végétal : c’est une évolution régressive."
       },
       "structuredSteps": [
         {
@@ -265,7 +265,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "stepTitle": "L’évolution régressive",
           "stepTheme": "L’évolution régressive",
           "stepBadge": "L’évolution régressive",
-          "paragraphText": "• Évolution régressive : évolution du sol qui se fait par une perte d’horizons.\nDans le document 2, le sol passe de 6 horizons au stade 1 à 3 horizons au stade 2.",
+          "paragraphText": "• Évolution régressive : évolution du sol qui se fait par une perte d’horizons.\nExemple : un sol passe de 6 horizons au stade 1 à 3 horizons au stade 2.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p02_q1",
             "type": "mcq",
@@ -277,20 +277,20 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
               "Une perte d’horizons"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est la définition tirée de l’analyse du document 2."
+            "explanation": "Une évolution régressive se fait par une perte d’horizons."
           }
         },
         {
           "stepNumber": 2,
           "stepKind": "propriete",
-          "stepTitle": "Les horizons du document 2",
-          "stepTheme": "Les horizons du document 2",
-          "stepBadge": "Les horizons du document 2",
+          "stepTitle": "Les horizons d’un sol en régression",
+          "stepTheme": "Les horizons d’un sol en régression",
+          "stepBadge": "Les horizons d’un sol en régression",
           "paragraphText": "Au stade 1, le sol présente, du bas vers le haut, les horizons C, B2, B1, A2, A1 et A0.\nAu stade 2, il ne présente plus que les horizons C, A2 et A1 : des horizons ont disparu.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p02_q2",
             "type": "mcq",
-            "prompt": "Au stade 2 du document 2, le sol présente les horizons :",
+            "prompt": "Un sol présente au stade 1 les horizons C, B2, B1, A2, A1 et A0 ; au stade 2, il a perdu les horizons A0, B1 et B2. Au stade 2, il présente donc les horizons :",
             "options": [
               "C, B2, B1, A2, A1 et A0",
               "C, A2 et A1",
@@ -298,7 +298,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
               "B1 et B2 uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les résultats de l’observation du document 2."
+            "explanation": "On retire A0, B1 et B2 des six horizons de départ : il reste C, A2 et A1."
           }
         },
         {
@@ -349,7 +349,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "stepTitle": "La rupture du climax",
           "stepTheme": "La rupture du climax",
           "stepBadge": "La rupture du climax",
-          "paragraphText": "• Rupture du climax : rupture des équilibres établis entre la végétation et le sol, entraînée par la destruction du couvert végétal et l’érosion.\nElle est la conséquence finale de l’évolution régressive décrite dans le document 2.",
+          "paragraphText": "• Rupture du climax : rupture des équilibres établis entre la végétation et le sol, entraînée par la destruction du couvert végétal et l’érosion.\nElle est la conséquence finale de l’évolution régressive.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p02_q5",
             "type": "mcq",
@@ -370,7 +370,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "stepTitle": "Progressive ou régressive : le critère est le nombre d’horizons",
           "stepTheme": "Progressive ou régressive : le critère est le nombre d’horizons",
           "stepBadge": "Progressive ou régressive : le critère est le nombre d’horizons",
-          "paragraphText": "Piège : ne pas juger sur l’aspect du sol, mais sur le devenir de ses horizons.\nGain d’horizons égale évolution progressive ; perte d’horizons égale évolution régressive, comme le vérifie l’activité d’application de la partie I.",
+          "paragraphText": "Piège : ne pas juger sur l’aspect du sol, mais sur le devenir de ses horizons.\nGain d’horizons égale évolution progressive ; perte d’horizons égale évolution régressive.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p02_q6",
             "type": "mcq",
@@ -382,7 +382,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
               "Uniquement chimique"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La naissance de couches fait partie des affirmations rapportées à l’évolution progressive dans le corrigé de l’activité."
+            "explanation": "De nouvelles couches qui apparaissent, c’est un gain d’horizons : l’évolution est progressive."
           }
         }
       ],
@@ -398,12 +398,12 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
             "Une perte d’horizons"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est la définition tirée de l’analyse du document 2."
+          "explanation": "Une évolution régressive se fait par une perte d’horizons."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p02_q2",
           "type": "mcq",
-          "prompt": "Au stade 2 du document 2, le sol présente les horizons :",
+          "prompt": "Un sol présente au stade 1 les horizons C, B2, B1, A2, A1 et A0 ; au stade 2, il a perdu les horizons A0, B1 et B2. Au stade 2, il présente donc les horizons :",
           "options": [
             "C, B2, B1, A2, A1 et A0",
             "C, A2 et A1",
@@ -411,7 +411,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
             "B1 et B2 uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les résultats de l’observation du document 2."
+          "explanation": "On retire A0, B1 et B2 des six horizons de départ : il reste C, A2 et A1."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p02_q3",
@@ -463,7 +463,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
             "Uniquement chimique"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La naissance de couches fait partie des affirmations rapportées à l’évolution progressive dans le corrigé de l’activité."
+          "explanation": "De nouvelles couches qui apparaissent, c’est un gain d’horizons : l’évolution est progressive."
         }
       ]
     },
@@ -483,7 +483,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "Le lessivage est la migration d’argile des horizons supérieurs vers les horizons inférieurs.",
           "La formation de cuirasse est l’accumulation d’oxydes de fer et d’aluminium en surface : ce n’est pas une migration descendante."
         ],
-        "conclusion": "Ce sont les associations du corrigé de l’activité d’application 2 de la leçon."
+        "conclusion": "Formation de cuirasse : accumulation d’oxydes en surface ; lixiviation : migration de sels ionisés vers les horizons inférieurs ; lessivage : migration d’argile vers les horizons inférieurs."
       },
       "structuredSteps": [
         {
@@ -504,7 +504,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
               "Des plantes vers le sol uniquement"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la distinction de l’analyse du document 3, tableaux A et B."
+            "explanation": "Les migrations descendantes vont des horizons de surface vers les horizons profonds ; les ascendantes, l’inverse."
           }
         },
         {
@@ -576,7 +576,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "stepTitle": "Le lessivage",
           "stepTheme": "Le lessivage",
           "stepBadge": "Le lessivage",
-          "paragraphText": "• Lessivage : migration de l’argile dispersée vers les horizons inférieurs du sol.\nL’activité d’application précise que le lessivage est l’entraînement des particules fines dans les horizons inférieurs et qu’il contribue à la mise en place de certains horizons.",
+          "paragraphText": "• Lessivage : migration de l’argile dispersée vers les horizons inférieurs du sol.\nC’est l’entraînement des particules fines dans les horizons inférieurs, qui contribue à la mise en place de certains horizons.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p03_q5",
             "type": "mcq",
@@ -588,7 +588,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
               "De la matière organique fraîche uniquement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est la définition du lessivage, confirmée par le corrigé de l’activité d’application de la partie II."
+            "explanation": "Le lessivage entraîne l’argile dispersée vers les horizons inférieurs."
           }
         },
         {
@@ -625,7 +625,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
             "Des plantes vers le sol uniquement"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la distinction de l’analyse du document 3, tableaux A et B."
+          "explanation": "Les migrations descendantes vont des horizons de surface vers les horizons profonds ; les ascendantes, l’inverse."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p03_q2",
@@ -677,7 +677,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
             "De la matière organique fraîche uniquement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est la définition du lessivage, confirmée par le corrigé de l’activité d’application de la partie II."
+          "explanation": "Le lessivage entraîne l’argile dispersée vers les horizons inférieurs."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p03_q6",
@@ -699,17 +699,17 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
       "order": 4,
       "title": "Les migrations ascendantes : croûte saline, cuirasse et induration",
       "summary": "Expliquer la remontée des sels et des oxydes par évaporation, la formation de la croûte saline et de la cuirasse, et la migration par les plantes.",
-      "conceptExplanation": "Dans le document 3-B, l’eau et les sels solubles ainsi que l’oxyde de fer migrent des horizons profonds vers les horizons de surface, et les sels minéraux sont absorbés par les plantes.\nLorsque la température est élevée, l’eau du sol est soumise à l’évaporation ; en remontant, l’eau entraîne les sels solubles qui s’accumulent à la surface pour former une couche dure appelée croûte saline.\nL’eau entraîne aussi les oxydes de fer et d’aluminium à la surface pour former une couche dure appelée cuirasse : c’est l’induration.\nLes sels minéraux absorbés par les plantes ont aussi une migration ascendante.\nL’activité d’application précise que la cuirasse ne se met pas en place dans l’horizon humifère, et que la cristallisation et l’induration des ions libres sont à l’origine de la formation des cuirasses.",
+      "conceptExplanation": "Dans un sol soumis à une forte chaleur, l’eau et les sels solubles ainsi que l’oxyde de fer migrent des horizons profonds vers les horizons de surface, et les sels minéraux sont absorbés par les plantes.\nLorsque la température est élevée, l’eau du sol est soumise à l’évaporation ; en remontant, l’eau entraîne les sels solubles qui s’accumulent à la surface pour former une couche dure appelée croûte saline.\nL’eau entraîne aussi les oxydes de fer et d’aluminium à la surface pour former une couche dure appelée cuirasse : c’est l’induration.\nLes sels minéraux absorbés par les plantes ont aussi une migration ascendante.\nÀ retenir : la cuirasse ne se met pas en place dans l’horizon humifère, et la cristallisation et l’induration des ions libres sont à l’origine de la formation des cuirasses.",
       "keyRule": "Par évaporation, l’eau remonte et dépose en surface sels (croûte saline) et oxydes de fer et d’aluminium (cuirasse).",
       "formulas": [],
       "workedExample": {
         "title": "Compléter le texte lacunaire sur la formation d’une cuirasse",
-        "statement": "Complète le texte de l’activité d’application 3 : un lessivage des horizons supérieurs amène une accumulation d’ions libres dans les horizons inférieurs ; que deviennent ces ions et que forment-ils ?",
+        "statement": "Un lessivage des horizons supérieurs amène une accumulation d’ions libres dans les horizons inférieurs. Que deviennent ces ions et que forment-ils ?",
         "methodSteps": [
           "Sous l’action de l’eau d’infiltration, il se produit un lessivage des horizons supérieurs, avec accumulation d’ions libres dans les horizons inférieurs.",
           "La cristallisation de ces ions, suivie de leur induration, conduit à la formation d’une cuirasse plus ou moins en profondeur."
         ],
-        "conclusion": "Ce sont les réponses du corrigé de l’activité d’application 3."
+        "conclusion": "Ces ions libres cristallisent et durcissent (induration) : ils forment une cuirasse."
       },
       "structuredSteps": [
         {
@@ -781,11 +781,11 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "stepTitle": "La migration ascendante par les plantes",
           "stepTheme": "La migration ascendante par les plantes",
           "stepBadge": "La migration ascendante par les plantes",
-          "paragraphText": "Les sels minéraux absorbés par les plantes ont aussi une migration ascendante.\nLe document 3-B signale en effet que les sels minéraux sont absorbés par les plantes, des racines vers les parties aériennes.",
+          "paragraphText": "Les sels minéraux absorbés par les plantes ont aussi une migration ascendante.\nIls montent des racines vers les parties aériennes.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p04_q4",
             "type": "mcq",
-            "prompt": "D’après le document 3-B, les sels minéraux absorbés par les plantes connaissent :",
+            "prompt": "Les sels minéraux du sol absorbés par les racines des plantes connaissent :",
             "options": [
               "Une migration descendante uniquement",
               "Aucune migration",
@@ -802,19 +802,19 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "stepTitle": "La cuirasse ne se forme pas dans l’horizon humifère",
           "stepTheme": "La cuirasse ne se forme pas dans l’horizon humifère",
           "stepBadge": "La cuirasse ne se forme pas dans l’horizon humifère",
-          "paragraphText": "Piège : l’activité d’application demande si la cuirasse se met en place dans l’horizon humifère, et le corrigé répond faux.\nLa cuirasse est une couche dure d’oxydes, formée par accumulation et induration, distincte de l’horizon humifère riche en humus.",
+          "paragraphText": "Piège : croire que la cuirasse se met en place dans l’horizon humifère.\nLa cuirasse est une couche dure d’oxydes, formée par accumulation et induration, distincte de l’horizon humifère riche en humus.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p04_q5",
             "type": "mcq",
             "prompt": "La cuirasse se met en place dans l’horizon humifère : cette affirmation est :",
             "options": [
-              "Fausse, selon le corrigé de l’activité",
-              "Vraie, selon le corrigé de l’activité",
+              "Fausse",
+              "Vraie",
               "Vraie seulement en forêt",
               "Impossible à vérifier"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le corrigé de l’activité d’application de la partie II répond faux à cette affirmation."
+            "explanation": "La cuirasse est une couche dure d’oxydes, pas l’horizon humifère riche en humus : l’affirmation est fausse."
           }
         },
         {
@@ -823,7 +823,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "stepTitle": "Cristallisation et induration des ions libres",
           "stepTheme": "Cristallisation et induration des ions libres",
           "stepBadge": "Cristallisation et induration des ions libres",
-          "paragraphText": "L’activité d’application retient que la cristallisation et l’induration des ions libres sont à l’origine de la formation des cuirasses.\nCes ions, accumulés après lessivage, durcissent donc pour former la couche de cuirasse.",
+          "paragraphText": "La cristallisation et l’induration des ions libres sont à l’origine de la formation des cuirasses.\nCes ions, accumulés après lessivage, durcissent donc pour former la couche de cuirasse.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p04_q6",
             "type": "mcq",
@@ -835,7 +835,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
               "La colonisation par les végétaux"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est l’affirmation jugée vraie dans le corrigé de l’activité d’application de la partie II."
+            "explanation": "Les ions libres accumulés cristallisent et s’indurent : ils forment la cuirasse."
           }
         }
       ],
@@ -882,7 +882,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p04_q4",
           "type": "mcq",
-          "prompt": "D’après le document 3-B, les sels minéraux absorbés par les plantes connaissent :",
+          "prompt": "Les sels minéraux du sol absorbés par les racines des plantes connaissent :",
           "options": [
             "Une migration descendante uniquement",
             "Aucune migration",
@@ -897,13 +897,13 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "type": "mcq",
           "prompt": "La cuirasse se met en place dans l’horizon humifère : cette affirmation est :",
           "options": [
-            "Fausse, selon le corrigé de l’activité",
-            "Vraie, selon le corrigé de l’activité",
+            "Fausse",
+            "Vraie",
             "Vraie seulement en forêt",
             "Impossible à vérifier"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le corrigé de l’activité d’application de la partie II répond faux à cette affirmation."
+          "explanation": "La cuirasse est une couche dure d’oxydes, pas l’horizon humifère riche en humus : l’affirmation est fausse."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p04_q6",
@@ -916,7 +916,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
             "La colonisation par les végétaux"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est l’affirmation jugée vraie dans le corrigé de l’activité d’application de la partie II."
+          "explanation": "Les ions libres accumulés cristallisent et s’indurent : ils forment la cuirasse."
         }
       ]
     },
@@ -936,7 +936,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "Le pH, la teneur en sels minéraux et la présence d’humus relèvent des propriétés chimiques.",
           "La présence de micro-organismes relève de la propriété biologique."
         ],
-        "conclusion": "Ce sont les associations de l’activité d’application de la partie III."
+        "conclusion": "Texture, porosité, structure et humidité : propriétés physiques ; pH, sels minéraux et humus : propriétés chimiques ; micro-organismes : propriété biologique."
       },
       "structuredSteps": [
         {

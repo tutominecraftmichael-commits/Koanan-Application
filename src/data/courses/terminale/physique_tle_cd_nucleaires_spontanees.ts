@@ -58,7 +58,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "Des neutrons"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le dispositif du §1.1, réalisé en 1909."
+            "explanation": "Rutherford (1909) bombarde une feuille d'or très mince avec des particules α."
           }
         },
         {
@@ -79,7 +79,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "Est chargé négativement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la première conclusion de Rutherford au §1.1."
+            "explanation": "La plupart des particules α passent sans être déviées : l'atome est essentiellement vide, il a une structure lacunaire."
           }
         },
         {
@@ -100,7 +100,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "De protons uniquement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la constitution donnée au §1.2 du résumé."
+            "explanation": "Le noyau est formé de nucléons : protons et neutrons."
           }
         },
         {
@@ -121,7 +121,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "N = A − Z"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la relation du §1.2 : les nucléons sont les protons plus les neutrons."
+            "explanation": "A compte tous les nucléons et Z les protons : il reste N = A − Z neutrons."
           }
         },
         {
@@ -142,7 +142,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "Un douzième de kilogramme"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §5, avec 1 u = 1,66 × 10⁻²⁷ kg = 931 MeV/c²."
+            "explanation": "1 u est le douzième de la masse de l'atome de carbone 12, soit 1,66 × 10⁻²⁷ kg ou 931 MeV/c²."
           }
         },
         {
@@ -163,7 +163,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "La masse et la charge de l'atome"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "A en exposant, Z en indice : convention du §3 sur le nucléide."
+            "explanation": "Dans ᴬZX, A (nombre de masse) s'écrit en haut et Z (numéro atomique) en bas."
           }
         }
       ],
@@ -179,7 +179,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "Des neutrons"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le dispositif du §1.1, réalisé en 1909."
+          "explanation": "Rutherford (1909) bombarde une feuille d'or très mince avec des particules α."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p01_q2",
@@ -192,7 +192,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "Est chargé négativement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la première conclusion de Rutherford au §1.1."
+          "explanation": "La plupart des particules α passent sans être déviées : l'atome est essentiellement vide, il a une structure lacunaire."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p01_q3",
@@ -205,7 +205,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "De protons uniquement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la constitution donnée au §1.2 du résumé."
+          "explanation": "Le noyau est formé de nucléons : protons et neutrons."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p01_q4",
@@ -218,7 +218,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "N = A − Z"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la relation du §1.2 : les nucléons sont les protons plus les neutrons."
+          "explanation": "A compte tous les nucléons et Z les protons : il reste N = A − Z neutrons."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p01_q5",
@@ -231,7 +231,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "Un douzième de kilogramme"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §5, avec 1 u = 1,66 × 10⁻²⁷ kg = 931 MeV/c²."
+          "explanation": "1 u est le douzième de la masse de l'atome de carbone 12, soit 1,66 × 10⁻²⁷ kg ou 931 MeV/c²."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p01_q6",
@@ -244,7 +244,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "La masse et la charge de l'atome"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "A en exposant, Z en indice : convention du §3 sur le nucléide."
+          "explanation": "Dans ᴬZX, A (nombre de masse) s'écrit en haut et Z (numéro atomique) en bas."
         }
       ]
     },
@@ -264,7 +264,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "Leurs A diffèrent (12, 13, 14) : ce sont trois nucléides distincts, isotopes les uns des autres.",
           "Leurs nombres de neutrons sont 6, 7 et 8."
         ],
-        "conclusion": "C'est l'exemple donné au §4 du résumé."
+        "conclusion": "Même Z = 6 : c'est le même élément, le carbone. Mais A diffère : ce sont trois nucléides différents, des isotopes, avec 6, 7 et 8 neutrons (N = A − Z)."
       },
       "structuredSteps": [
         {
@@ -285,7 +285,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "La même masse atomique"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §2 du résumé."
+            "explanation": "Un élément chimique regroupe toutes les espèces de même numéro atomique Z."
           }
         },
         {
@@ -306,7 +306,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "Sa charge électrique totale"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition du §3 du résumé."
+            "explanation": "Un nucléide est défini par le couple (A, Z)."
           }
         },
         {
@@ -327,7 +327,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "Des propriétés chimiques totalement différentes"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la définition du §4, illustrée par les carbones 12, 13 et 14."
+            "explanation": "Des isotopes ont le même Z mais des A différents, comme les carbones 12, 13 et 14."
           }
         },
         {
@@ -390,7 +390,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "Deux atomes d'hydrogène"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Même élément (Z = 6), mais A différent donc nucléides distincts (§3 et §4)."
+            "explanation": "Même élément (Z = 6), mais A différent : ce sont deux nucléides distincts, isotopes l'un de l'autre."
           }
         }
       ],
@@ -406,7 +406,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "La même masse atomique"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §2 du résumé."
+          "explanation": "Un élément chimique regroupe toutes les espèces de même numéro atomique Z."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p02_q2",
@@ -419,7 +419,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "Sa charge électrique totale"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition du §3 du résumé."
+          "explanation": "Un nucléide est défini par le couple (A, Z)."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p02_q3",
@@ -432,7 +432,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "Des propriétés chimiques totalement différentes"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la définition du §4, illustrée par les carbones 12, 13 et 14."
+          "explanation": "Des isotopes ont le même Z mais des A différents, comme les carbones 12, 13 et 14."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p02_q4",
@@ -471,7 +471,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "Deux atomes d'hydrogène"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Même élément (Z = 6), mais A différent donc nucléides distincts (§3 et §4)."
+          "explanation": "Même élément (Z = 6), mais A différent : ce sont deux nucléides distincts, isotopes l'un de l'autre."
         }
       ]
     },
@@ -484,14 +484,14 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
       "keyRule": "Radioactivité : père → fils + particule (α, β⁺, β⁻) et souvent γ ; le nom vient de la particule émise.",
       "formulas": [],
       "workedExample": {
-        "title": "Identifier les trois particules du tableau",
+        "title": "Identifier les trois particules émises",
         "statement": "Donne, pour chacune des particules α, β⁺ et β⁻ : son symbole nucléaire, sa charge et sa masse.",
         "methodSteps": [
           "α : noyau d'hélium ⁴₂He, charge +2e, masse 4 u.",
           "β⁺ : positon ⁰₁e, charge +e, masse 5,5 × 10⁻⁴ u.",
           "β⁻ : électron ⁰₋₁e, charge −e, masse 5,5 × 10⁻⁴ u."
         ],
-        "conclusion": "C'est le tableau du §6.2 du résumé."
+        "conclusion": "α : ⁴₂He, charge +2e, masse 4 u. β⁺ : ⁰₁e (positon), charge +e, masse 5,5 × 10⁻⁴ u. β⁻ : ⁰₋₁e (électron), charge −e, masse 5,5 × 10⁻⁴ u."
       },
       "structuredSteps": [
         {
@@ -512,7 +512,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "La fission provoquée par des neutrons"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §6.1 ; la fission provoquée fait l'objet de la leçon 19."
+            "explanation": "La radioactivité est la décomposition spontanée de noyaux instables ; la fission, elle, est provoquée par des neutrons."
           }
         },
         {
@@ -533,7 +533,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "Proton et neutron"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le vocabulaire du §6.1 du résumé."
+            "explanation": "Le noyau qui se désintègre est le noyau père, celui qui se forme est le noyau fils."
           }
         },
         {
@@ -554,7 +554,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "Un proton seul"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la première ligne du tableau du §6.2."
+            "explanation": "La particule α est un noyau d'hélium : 2 protons et 2 neutrons, charge +2e, masse 4 u."
           }
         },
         {
@@ -575,7 +575,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "Un positon (charge +e) et un électron (charge −e), de même masse 5,5 × 10⁻⁴ u"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Ce sont les lignes β du tableau du §6.2."
+            "explanation": "β⁺ est le positon (charge +e), β⁻ l'électron (charge −e) ; ils ont la même masse, 5,5 × 10⁻⁴ u."
           }
         },
         {
@@ -596,7 +596,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "Une onde sonore"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la précision qui suit le tableau du §6.2."
+            "explanation": "Le rayonnement γ est électromagnétique, comme la lumière, mais de fréquence bien plus grande (environ 10²¹ Hz)."
           }
         },
         {
@@ -617,7 +617,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "Uniquement un rayonnement γ"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le nom de la radioactivité est lié à la nature des particules émises (§6.2)."
+            "explanation": "Le nom de la radioactivité vient de la particule émise : β⁻ signifie émission d'un électron."
           }
         }
       ],
@@ -633,7 +633,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "La fission provoquée par des neutrons"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §6.1 ; la fission provoquée fait l'objet de la leçon 19."
+          "explanation": "La radioactivité est la décomposition spontanée de noyaux instables ; la fission, elle, est provoquée par des neutrons."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p03_q2",
@@ -646,7 +646,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "Proton et neutron"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le vocabulaire du §6.1 du résumé."
+          "explanation": "Le noyau qui se désintègre est le noyau père, celui qui se forme est le noyau fils."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p03_q3",
@@ -659,7 +659,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "Un proton seul"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la première ligne du tableau du §6.2."
+          "explanation": "La particule α est un noyau d'hélium : 2 protons et 2 neutrons, charge +2e, masse 4 u."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p03_q4",
@@ -672,7 +672,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "Un positon (charge +e) et un électron (charge −e), de même masse 5,5 × 10⁻⁴ u"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Ce sont les lignes β du tableau du §6.2."
+          "explanation": "β⁺ est le positon (charge +e), β⁻ l'électron (charge −e) ; ils ont la même masse, 5,5 × 10⁻⁴ u."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p03_q5",
@@ -685,7 +685,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "Une onde sonore"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la précision qui suit le tableau du §6.2."
+          "explanation": "Le rayonnement γ est électromagnétique, comme la lumière, mais de fréquence bien plus grande (environ 10²¹ Hz)."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p03_q6",
@@ -698,7 +698,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "Uniquement un rayonnement γ"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le nom de la radioactivité est lié à la nature des particules émises (§6.2)."
+          "explanation": "Le nom de la radioactivité vient de la particule émise : β⁻ signifie émission d'un électron."
         }
       ]
     },
@@ -717,14 +717,14 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'activité d'application : compléter trois équations",
+        "title": "Compléter trois équations de désintégration",
         "statement": "Complète : ¹⁴₆C → …N + ⁰₋₁e ; ¹²₇N → …C + ⁰₁e ; ²¹⁰₈₄Po → …Pb + ⁴₂He.",
         "methodSteps": [
           "β⁻ conserve A et augmente Z de 1 : ¹⁴₆C → ¹⁴₇N + ⁰₋₁e.",
           "β⁺ conserve A et diminue Z de 1 : ¹²₇N → ¹²₆C + ⁰₁e.",
           "α enlève 4 à A et 2 à Z : ²¹⁰₈₄Po → ²⁰⁶₈₂Pb + ⁴₂He."
         ],
-        "conclusion": "Ce sont les trois équations complétées dans l'activité d'application du §6."
+        "conclusion": "Par conservation de A et de Z : ¹⁴₆C → ¹⁴₇N + ⁰₋₁e ; ¹²₇N → ¹²₆C + ⁰₁e ; ²¹⁰₈₄Po → ²⁰⁶₈₂Pb + ⁴₂He."
       },
       "structuredSteps": [
         {
@@ -733,7 +733,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "stepTitle": "Les deux lois de conservation",
           "stepTheme": "Les deux lois de conservation",
           "stepBadge": "Les deux lois de conservation",
-          "paragraphText": "Citées aussi dans l'exercice 5 : conservation de la charge électrique (Z = Z₁ + Z₂) et conservation du nombre de nucléons (A = A₁ + A₂).\nElles permettent de compléter n'importe quelle équation de désintégration sans la connaître par cœur.",
+          "paragraphText": "Deux lois de conservation s'appliquent à toute désintégration : conservation de la charge électrique (Z = Z₁ + Z₂) et conservation du nombre de nucléons (A = A₁ + A₂).\nElles permettent de compléter n'importe quelle équation de désintégration sans la connaître par cœur.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p04_q1",
             "type": "mcq",
@@ -745,7 +745,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "De l'énergie cinétique"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Ce sont les lois du §6.3, rappelées à la question 1 de l'exercice 5."
+            "explanation": "Toute désintégration conserve le nombre de charge Z et le nombre de nucléons A."
           }
         },
         {
@@ -754,7 +754,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "stepTitle": "La radioactivité α : A − 4, Z − 2",
           "stepTheme": "La radioactivité α : A − 4, Z − 2",
           "stepBadge": "La radioactivité α : A − 4, Z − 2",
-          "paragraphText": "Éjecter un noyau d'hélium enlève 4 nucléons dont 2 protons : le fils recule de 2 cases dans la classification.\nExemple du résumé : le radium 226 donne le radon 222.",
+          "paragraphText": "Éjecter un noyau d'hélium enlève 4 nucléons dont 2 protons : le fils recule de 2 cases dans la classification.\nExemple : le radium 226 donne le radon 222.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p04_q2",
             "type": "mcq",
@@ -766,7 +766,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "ᴬZX → ᴬZX + γ"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'équation du §6.4, déduite des lois de conservation."
+            "explanation": "La particule α emporte 4 nucléons et 2 charges : A diminue de 4 et Z de 2."
           }
         },
         {
@@ -775,7 +775,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "stepTitle": "α concerne les noyaux lourds (A > 200, Z > 82)",
           "stepTheme": "α concerne les noyaux lourds (A > 200, Z > 82)",
           "stepBadge": "α concerne les noyaux lourds (A > 200, Z > 82)",
-          "paragraphText": "Perdre un paquet de 4 nucléons n'est favorable qu'aux très gros noyaux, trop chargés en protons.\nLe résumé fixe le domaine : noyaux lourds instables, A > 200 et Z > 82 — uranium, radium, polonium…",
+          "paragraphText": "Perdre un paquet de 4 nucléons n'est favorable qu'aux très gros noyaux, trop chargés en protons.\nLa radioactivité α concerne les noyaux lourds instables, A > 200 et Z > 82 — uranium, radium, polonium…",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p04_q3",
             "type": "mcq",
@@ -787,7 +787,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "Tous les noyaux sans exception"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le domaine indiqué au §6.4 du résumé."
+            "explanation": "La radioactivité α concerne les noyaux lourds instables : A > 200 et Z > 82."
           }
         },
         {
@@ -808,7 +808,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "Un proton qui se désintègre en neutron et positon"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la remarque du §6.5 : le positon, qui n'existe pas dans le noyau, naît de cette désintégration."
+            "explanation": "Dans le noyau, un proton se transforme en neutron en émettant un positon : ¹₁p → ¹₀n + ⁰₁e."
           }
         },
         {
@@ -829,7 +829,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "Augmente de 2"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Un neutron devient un proton (§6.6) : Z + 1 et A inchangé."
+            "explanation": "Un neutron devient un proton : Z augmente de 1, A ne change pas."
           }
         },
         {
@@ -850,7 +850,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "Un neutron"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la remarque qui clôt le §6 : Y* → Y + γ."
+            "explanation": "Le noyau fils excité Y* se désexcite en émettant un photon γ : Y* → Y + γ, sans changement de A ni de Z."
           }
         }
       ],
@@ -866,7 +866,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "De l'énergie cinétique"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Ce sont les lois du §6.3, rappelées à la question 1 de l'exercice 5."
+          "explanation": "Toute désintégration conserve le nombre de charge Z et le nombre de nucléons A."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p04_q2",
@@ -879,7 +879,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "ᴬZX → ᴬZX + γ"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'équation du §6.4, déduite des lois de conservation."
+          "explanation": "La particule α emporte 4 nucléons et 2 charges : A diminue de 4 et Z de 2."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p04_q3",
@@ -892,7 +892,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "Tous les noyaux sans exception"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le domaine indiqué au §6.4 du résumé."
+          "explanation": "La radioactivité α concerne les noyaux lourds instables : A > 200 et Z > 82."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p04_q4",
@@ -905,7 +905,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "Un proton qui se désintègre en neutron et positon"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la remarque du §6.5 : le positon, qui n'existe pas dans le noyau, naît de cette désintégration."
+          "explanation": "Dans le noyau, un proton se transforme en neutron en émettant un positon : ¹₁p → ¹₀n + ⁰₁e."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p04_q5",
@@ -918,7 +918,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "Augmente de 2"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Un neutron devient un proton (§6.6) : Z + 1 et A inchangé."
+          "explanation": "Un neutron devient un proton : Z augmente de 1, A ne change pas."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p04_q6",
@@ -931,7 +931,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "Un neutron"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la remarque qui clôt le §6 : Y* → Y + γ."
+          "explanation": "Le noyau fils excité Y* se désexcite en émettant un photon γ : Y* → Y + γ, sans changement de A ni de Z."
         }
       ]
     },
@@ -955,14 +955,14 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'exercice 4 : T et λ du polonium 210 par la courbe",
-        "statement": "Le tableau donne N/N₀ en fonction du temps pour un échantillon de polonium 210, émetteur α. En traçant −ln(N/N₀) en fonction de t, détermine la période puis la constante radioactive.",
+        "title": "La période et la constante du polonium 210",
+        "statement": "Un échantillon de polonium 210 (émetteur α) se désintègre ; la courbe de −ln(N/N₀) en fonction du temps est une droite passant par l'origine, et N/N₀ vaut 0,5 au bout de 138 jours. Détermine la période puis la constante radioactive.",
         "methodSteps": [
           "La courbe −ln(N/N₀) = λt est une droite passant par l'origine, de pente λ.",
           "La période est l'abscisse correspondant à −ln(N/N₀) = ln 2 ≈ 0,69 : on lit T = 138 jours.",
           "On en déduit λ = ln 2/T = 5,02 × 10⁻³ par jour, soit 5,81 × 10⁻⁸ s⁻¹."
         ],
-        "conclusion": "Ce sont les résultats des questions 3.1 et 3.2 de l'exercice 4."
+        "conclusion": "La période est le temps au bout duquel N/N₀ = 0,5 : T = 138 jours. λ = ln 2/T = 0,693/(138 × 86 400 s) ≈ 5,81 × 10⁻⁸ s⁻¹ (c'est aussi la pente de la droite −ln(N/N₀) = λt)."
       },
       "structuredSteps": [
         {
@@ -983,7 +983,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "Réversible"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la première phrase du §7.1 du résumé."
+            "explanation": "La désintégration d'un noyau isolé est aléatoire : on ne peut pas prévoir quand elle se produira."
           }
         },
         {
@@ -992,7 +992,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "stepTitle": "La constante radioactive λ",
           "stepTheme": "La constante radioactive λ",
           "stepBadge": "La constante radioactive λ",
-          "paragraphText": "• Constante radioactive λ : coefficient de proportionnalité de dN = −λN·dt ; elle caractérise le nucléide et s'exprime en s⁻¹.\nExercice 5 : N₀ désigne le nombre initial de noyaux radioactifs présents à la date t = 0, et λ la constante radioactive du radionucléide.",
+          "paragraphText": "• Constante radioactive λ : coefficient de proportionnalité de dN = −λN·dt ; elle caractérise le nucléide et s'exprime en s⁻¹.\nN₀ désigne le nombre initial de noyaux radioactifs présents à la date t = 0.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p05_q2",
             "type": "mcq",
@@ -1004,7 +1004,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "Années"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la précision du §7.1 ; en becquerels s'exprime l'activité (point 6)."
+            "explanation": "λ s'exprime en s⁻¹ ; c'est l'activité qui s'exprime en becquerels."
           }
         },
         {
@@ -1013,7 +1013,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "stepTitle": "La loi N = N₀·e^(−λt)",
           "stepTheme": "La loi N = N₀·e^(−λt)",
           "stepBadge": "La loi N = N₀·e^(−λt)",
-          "paragraphText": "L'intégration de dN/N = −λ·dt entre 0 et t donne ln(N/N₀) = −λt.\nLe nombre de noyaux restants décroît donc exponentiellement : c'est la courbe de décroissance radioactive du §7.3.",
+          "paragraphText": "L'intégration de dN/N = −λ·dt entre 0 et t donne ln(N/N₀) = −λt.\nLe nombre de noyaux restants décroît donc exponentiellement : c'est la courbe de décroissance radioactive.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p05_q3",
             "type": "mcq",
@@ -1025,7 +1025,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "N = N₀·e^(λt)"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le résultat de l'intégration du §7.1."
+            "explanation": "ln(N/N₀) = −λt donne N = N₀·e^(−λt) : une décroissance exponentielle."
           }
         },
         {
@@ -1046,7 +1046,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "La moitié des noyaux initialement présents s'est désintégrée"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la définition du §7.2, qui conduit à T = ln 2/λ."
+            "explanation": "Au bout d'une demi-vie T, il reste la moitié des noyaux : N₀/2 = N₀·e^(−λT), d'où T = ln 2/λ."
           }
         },
         {
@@ -1067,7 +1067,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "De l'âge de l'échantillon"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la remarque explicite du §7.2 du résumé."
+            "explanation": "T = ln 2/λ ne dépend que de λ, donc du nucléide, et pas du nombre de noyaux."
           }
         },
         {
@@ -1076,7 +1076,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "stepTitle": "Des demi-vies très contrastées",
           "stepTheme": "Des demi-vies très contrastées",
           "stepBadge": "Des demi-vies très contrastées",
-          "paragraphText": "Le tableau du résumé oppose l'uranium 235 (4,5 × 10⁹ ans), le carbone 14 (quelques milliers d'années) et le soufre 30 (3 minutes).\nDans l'exercice 5, la courbe du cobalt donne graphiquement T = 5,3 ans, soit λ = 0,13 par an.",
+          "paragraphText": "Quelques demi-vies : uranium 235 (4,5 × 10⁹ ans), carbone 14 (quelques milliers d'années, environ 5 590 ans) et soufre 30 (3 minutes).\nPour un échantillon de cobalt, la courbe de décroissance donne graphiquement T = 5,3 ans, soit λ = ln 2/T ≈ 0,13 par an.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p05_q6",
             "type": "mcq",
@@ -1088,7 +1088,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "138 jours dans les trois cas"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le tableau d'exemples du §7.2 ; 138 jours est la période du polonium 210 (exercice 4)."
+            "explanation": "Uranium 235 : 4,5 × 10⁹ ans ; carbone 14 : quelques milliers d'années ; soufre 30 : 3 min. (138 jours est la période du polonium 210.)"
           }
         }
       ],
@@ -1104,7 +1104,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "Réversible"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la première phrase du §7.1 du résumé."
+          "explanation": "La désintégration d'un noyau isolé est aléatoire : on ne peut pas prévoir quand elle se produira."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p05_q2",
@@ -1117,7 +1117,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "Années"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la précision du §7.1 ; en becquerels s'exprime l'activité (point 6)."
+          "explanation": "λ s'exprime en s⁻¹ ; c'est l'activité qui s'exprime en becquerels."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p05_q3",
@@ -1130,7 +1130,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "N = N₀·e^(λt)"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le résultat de l'intégration du §7.1."
+          "explanation": "ln(N/N₀) = −λt donne N = N₀·e^(−λt) : une décroissance exponentielle."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p05_q4",
@@ -1143,7 +1143,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "La moitié des noyaux initialement présents s'est désintégrée"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la définition du §7.2, qui conduit à T = ln 2/λ."
+          "explanation": "Au bout d'une demi-vie T, il reste la moitié des noyaux : N₀/2 = N₀·e^(−λT), d'où T = ln 2/λ."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p05_q5",
@@ -1156,7 +1156,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "De l'âge de l'échantillon"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la remarque explicite du §7.2 du résumé."
+          "explanation": "T = ln 2/λ ne dépend que de λ, donc du nucléide, et pas du nombre de noyaux."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p05_q6",
@@ -1169,7 +1169,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "138 jours dans les trois cas"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le tableau d'exemples du §7.2 ; 138 jours est la période du polonium 210 (exercice 4)."
+          "explanation": "Uranium 235 : 4,5 × 10⁹ ans ; carbone 14 : quelques milliers d'années ; soufre 30 : 3 min. (138 jours est la période du polonium 210.)"
         }
       ]
     },
@@ -1178,7 +1178,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
       "order": 6,
       "title": "L'activité radioactive et la datation au carbone 14",
       "summary": "A = λN, en becquerels, décroît comme N ; en comparant l'activité d'un échantillon ancien à celle d'un échantillon actuel, on date les vestiges (14 930 ans pour le bois de la grotte).",
-      "conceptExplanation": "L'activité d'une substance radioactive est le nombre de désintégrations par unité de temps ; elle s'exprime en becquerel (Bq) et vaut A = λN, donc A = A₀·e^(−λt).\nPour 1 mg de césium 137 de période 8,25 × 10⁸ s, l'exercice 2 obtient une activité initiale de 3,69 × 10⁹ Bq.\nLa datation au carbone 14 inverse la loi : l'activité d'application 2 compare un bois ancien (212 désintégrations par minute) à un bois jeune de même masse (1350 par minute) et obtient un âge de 14 930 ans avec T = 5590 ans.\nLa situation d'évaluation refait le calcul complet pour un objet d'art : le carbone 14 y est β⁻, sa constante vaut λ = 3,93 × 10⁻¹² s⁻¹, l'activité initiale de l'échantillon vaut 1,97 × 10⁶ Bq et son activité mesurée de 1180 Bq conduit à un âge d'environ 1,9 × 10¹² s.",
+      "conceptExplanation": "L'activité d'une substance radioactive est le nombre de désintégrations par unité de temps ; elle s'exprime en becquerel (Bq) et vaut A = λN, donc A = A₀·e^(−λt).\nExemple : pour 1 mg de césium 137 de période 8,25 × 10⁸ s, l'activité initiale vaut 3,69 × 10⁹ Bq.\nLa datation au carbone 14 inverse la loi : un bois ancien (212 désintégrations par minute) comparé à un bois jeune de même masse (1350 par minute) a un âge de 14 930 ans, avec T = 5590 ans.\nAutre exemple, un objet d'art en carbone : le carbone 14 y est β⁻, sa constante vaut λ = 3,93 × 10⁻¹² s⁻¹ ; une activité initiale de 1,97 × 10⁶ Bq et une activité mesurée de 1180 Bq conduisent à un âge d'environ 1,9 × 10¹² s.",
       "keyRule": "Dater = comparer A mesurée à A₀ et inverser A = A₀·e^(−λt) : t = (1/λ)·ln(A₀/A).",
       "formulas": [
         {
@@ -1189,18 +1189,18 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
         {
           "name": "Âge d'un échantillon",
           "formula": "t = \\frac{1}{\\lambda} \\ln\\left(\\frac{A_0}{A}\\right) = \\frac{T}{\\ln 2} \\ln\\left(\\frac{A_0}{A}\\right)",
-          "note": "Formule de datation utilisée dans l'activité 2 et la situation."
+          "note": "Formule de datation : on compare l'activité mesurée A à l'activité A₀ d'un échantillon actuel."
         }
       ],
       "workedExample": {
-        "title": "L'activité d'application 2 : dater le bois de la grotte",
+        "title": "Dater un bois ancien",
         "statement": "La période du carbone 14 est 5590 ans. Un bois ancien donne 212 désintégrations par minute ; un bois jeune de même masse en donne 1350. Détermine l'âge du bois ancien.",
         "methodSteps": [
           "L'activité décroît comme A = A₀·e^(−λt) : l'âge s'obtient en inversant cette loi.",
           "Avec λ = ln 2/T, l'âge vaut (T/ln 2) × ln(A₀/A).",
           "La solution obtient t = 14 930 ans."
         ],
-        "conclusion": "C'est le résultat de l'activité d'application 2 du §7."
+        "conclusion": "t = (T/ln 2) × ln(A₀/A) = (5590/0,693) × ln(1350/212) ≈ 8 065 × 1,85 ≈ 14 930 ans."
       },
       "structuredSteps": [
         {
@@ -1221,7 +1221,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "Unités de masse atomique"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition et l'unité du §7.4 du résumé."
+            "explanation": "L'activité s'exprime en becquerels : 1 Bq = 1 désintégration par seconde."
           }
         },
         {
@@ -1242,15 +1242,15 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "A est constante dans le temps"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la relation du §7.4 : A = λN = A₀·e^(−λt)."
+            "explanation": "A = λN, et comme N = N₀·e^(−λt), A = A₀·e^(−λt)."
           }
         },
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 2 : 1 mg de césium 137",
-          "stepTheme": "L'exercice 2 : 1 mg de césium 137",
-          "stepBadge": "L'exercice 2 : 1 mg de césium 137",
+          "stepTitle": "L'activité de 1 mg de césium 137",
+          "stepTheme": "L'activité de 1 mg de césium 137",
+          "stepBadge": "L'activité de 1 mg de césium 137",
           "paragraphText": "L'échantillon de césium 137 a une période de 8,25 × 10⁸ s et contient un très grand nombre de noyaux dans un seul milligramme.\nSon activité initiale atteint 3,69 × 10⁹ Bq : plusieurs milliards de désintégrations par seconde.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q3",
@@ -1263,7 +1263,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "0,13 par an"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "A₀ = λ·N₀ donne 3,69 × 10⁹ Bq dans la solution de l'exercice 2."
+            "explanation": "N₀ = (1 × 10⁻³/137) × 6,02 × 10²³ ≈ 4,4 × 10¹⁸ noyaux ; λ = ln 2/T ≈ 8,4 × 10⁻¹⁰ s⁻¹ ; A₀ = λ·N₀ ≈ 3,69 × 10⁹ Bq."
           }
         },
         {
@@ -1284,7 +1284,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "Il cesse de consommer des composés carbonés et la concentration en ¹⁴C commence à décroître"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est le principe exposé dans la situation d'évaluation."
+            "explanation": "Un organisme vivant renouvelle son carbone 14 ; à sa mort, ce renouvellement cesse et la quantité de ¹⁴C décroît selon la loi de décroissance radioactive."
           }
         },
         {
@@ -1297,7 +1297,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q5",
             "type": "mcq",
-            "prompt": "L'âge du bois ancien de l'activité 2 (212 contre 1350 désintégrations par minute) est de :",
+            "prompt": "Un bois ancien donne 212 désintégrations par minute, un bois jeune de même masse 1350 (période du carbone 14 : 5590 ans). L'âge du bois ancien est de :",
             "options": [
               "14 930 ans",
               "5 590 ans",
@@ -1305,7 +1305,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "212 ans"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le résultat de l'activité d'application 2 ; 5 590 ans est la période utilisée."
+            "explanation": "t = (5590/ln 2) × ln(1350/212) ≈ 14 930 ans ; 5 590 ans n'est que la période."
           }
         },
         {
@@ -1318,7 +1318,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q6",
             "type": "mcq",
-            "prompt": "La constante radioactive du carbone 14 utilisée dans la situation (T = 5590 ans) vaut environ :",
+            "prompt": "La période du carbone 14 vaut T = 5590 ans. Sa constante radioactive vaut environ :",
             "options": [
               "0,13 par an",
               "3,93 × 10⁻¹² s⁻¹",
@@ -1326,7 +1326,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
               "3,69 × 10⁹ Bq"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "λ = ln 2/T avec T convertie en secondes (question 2.2) ; 5,81 × 10⁻⁸ s⁻¹ est la constante du polonium 210."
+            "explanation": "λ = ln 2/T avec T = 5590 × 3,15 × 10⁷ s ≈ 1,76 × 10¹¹ s : λ ≈ 3,93 × 10⁻¹² s⁻¹ (5,81 × 10⁻⁸ s⁻¹ est la constante du polonium 210)."
           }
         }
       ],
@@ -1342,7 +1342,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "Unités de masse atomique"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition et l'unité du §7.4 du résumé."
+          "explanation": "L'activité s'exprime en becquerels : 1 Bq = 1 désintégration par seconde."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q2",
@@ -1355,7 +1355,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "A est constante dans le temps"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la relation du §7.4 : A = λN = A₀·e^(−λt)."
+          "explanation": "A = λN, et comme N = N₀·e^(−λt), A = A₀·e^(−λt)."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q3",
@@ -1368,7 +1368,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "0,13 par an"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "A₀ = λ·N₀ donne 3,69 × 10⁹ Bq dans la solution de l'exercice 2."
+          "explanation": "N₀ = (1 × 10⁻³/137) × 6,02 × 10²³ ≈ 4,4 × 10¹⁸ noyaux ; λ = ln 2/T ≈ 8,4 × 10⁻¹⁰ s⁻¹ ; A₀ = λ·N₀ ≈ 3,69 × 10⁹ Bq."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q4",
@@ -1381,12 +1381,12 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "Il cesse de consommer des composés carbonés et la concentration en ¹⁴C commence à décroître"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est le principe exposé dans la situation d'évaluation."
+          "explanation": "Un organisme vivant renouvelle son carbone 14 ; à sa mort, ce renouvellement cesse et la quantité de ¹⁴C décroît selon la loi de décroissance radioactive."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q5",
           "type": "mcq",
-          "prompt": "L'âge du bois ancien de l'activité 2 (212 contre 1350 désintégrations par minute) est de :",
+          "prompt": "Un bois ancien donne 212 désintégrations par minute, un bois jeune de même masse 1350 (période du carbone 14 : 5590 ans). L'âge du bois ancien est de :",
           "options": [
             "14 930 ans",
             "5 590 ans",
@@ -1394,12 +1394,12 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "212 ans"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le résultat de l'activité d'application 2 ; 5 590 ans est la période utilisée."
+          "explanation": "t = (5590/ln 2) × ln(1350/212) ≈ 14 930 ans ; 5 590 ans n'est que la période."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q6",
           "type": "mcq",
-          "prompt": "La constante radioactive du carbone 14 utilisée dans la situation (T = 5590 ans) vaut environ :",
+          "prompt": "La période du carbone 14 vaut T = 5590 ans. Sa constante radioactive vaut environ :",
           "options": [
             "0,13 par an",
             "3,93 × 10⁻¹² s⁻¹",
@@ -1407,7 +1407,7 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "3,69 × 10⁹ Bq"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "λ = ln 2/T avec T convertie en secondes (question 2.2) ; 5,81 × 10⁻⁸ s⁻¹ est la constante du polonium 210."
+          "explanation": "λ = ln 2/T avec T = 5590 × 3,15 × 10⁷ s ≈ 1,76 × 10¹¹ s : λ ≈ 3,93 × 10⁻¹² s⁻¹ (5,81 × 10⁻⁸ s⁻¹ est la constante du polonium 210)."
         }
       ]
     }

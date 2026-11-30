@@ -1439,8 +1439,8 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "Les interventions américaines après 1991",
           "stepTheme": "Les interventions américaines après 1991",
           "stepBadge": "Les interventions américaines après 1991",
-          "paragraphText": "• On assiste à de nouvelles guerres, telles que les deux guerres du Golfe ou d'Irak en 1991 et en 2002 (tel qu'écrit dans le cours).\n• Les interventions des États-Unis en Somalie en 1992, en Haïti en 1994 et en Afghanistan en 2001 en font partie.\n• Leurs conséquences continuent d'ébranler le monde.",
-          "konanTip": "Le cours écrit les deux guerres du Golfe ou d'Irak « en 1991 et en 2002 » : la seconde guerre d'Irak est habituellement datée de 2003 (la leçon 3 du même lot écrit 2003).",
+          "paragraphText": "• On assiste à de nouvelles guerres, telles que les deux guerres du Golfe ou d'Irak, en 1991 et en 2003.\n• Les interventions des États-Unis en Somalie en 1992, en Haïti en 1994 et en Afghanistan en 2001 en font partie.\n• Leurs conséquences continuent d'ébranler le monde.",
+          "konanTip": "Ne confonds pas les deux guerres du Golfe : la première date de 1991, la seconde guerre d'Irak de 2003.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p07_q2",
             "type": "mcq",
@@ -1482,7 +1482,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "Vérifier une affirmation : perestroïka et glasnost",
           "stepTheme": "Vérifier une affirmation : perestroïka et glasnost",
           "stepBadge": "Vérifier une affirmation : perestroïka et glasnost",
-          "paragraphText": "• L'activité d'application du cours demande d'entourer les affirmations justes : « Après l'éclatement et la disparition de l'URSS le monde devient unipolaire », « La guerre froide commencée en 1947 prend fin en 1991 avec l'effondrement du bloc oriental » et « Le 9 novembre 1989, le mur de Berlin est démantelé et la réunification de la RDA et de la RFA est faite en octobre 1990 » sont justes.\n• En revanche, « La glasnost est une politique de restructuration économique » est fausse : la restructuration économique, c'est la perestroïka.\n• De même, « La perestroïka ou transparence est destinée à lutter contre les blocages du système politique » est fausse : la transparence, c'est la glasnost ; la perestroïka lutte contre les blocages du système économique.",
+          "paragraphText": "• Parmi ces affirmations sur la fin de la guerre froide, trois sont justes : « Après l'éclatement et la disparition de l'URSS le monde devient unipolaire », « La guerre froide commencée en 1947 prend fin en 1991 avec l'effondrement du bloc oriental » et « Le 9 novembre 1989, le mur de Berlin est démantelé et la réunification de la RDA et de la RFA est faite en octobre 1990 ».\n• En revanche, « La glasnost est une politique de restructuration économique » est fausse : la restructuration économique, c'est la perestroïka.\n• De même, « La perestroïka ou transparence est destinée à lutter contre les blocages du système politique » est fausse : la transparence, c'est la glasnost ; la perestroïka lutte contre les blocages du système économique.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p07_q4",
             "type": "mcq",

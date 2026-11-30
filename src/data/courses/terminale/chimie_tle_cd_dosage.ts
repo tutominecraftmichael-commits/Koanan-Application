@@ -30,7 +30,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le protocole expérimental du résumé",
+        "title": "Le protocole d'un dosage colorimétrique",
         "statement": "Décris le protocole d'un dosage colorimétrique.",
         "methodSteps": [
           "On prélève un volume Va de la solution à doser, versé dans un Erlenmeyer.",
@@ -38,7 +38,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "À l'aide d'une burette graduée, on verse progressivement la solution titrante jusqu'à l'apparition d'une nouvelle couleur.",
           "On relève alors le volume Véq de solution titrante versée."
         ],
-        "conclusion": "C'est le protocole expérimental du §I.1 du résumé."
+        "conclusion": "On verse un volume Va connu de la solution à doser dans un Erlenmeyer, avec quelques gouttes d'indicateur coloré, sur un agitateur magnétique. La solution titrante, de concentration connue, est dans une burette graduée : on la verse progressivement jusqu'au changement de couleur de l'indicateur, puis on relève le volume versé, le volume équivalent Véq."
       },
       "structuredSteps": [
         {
@@ -47,7 +47,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTitle": "Définition d'un dosage",
           "stepTheme": "Définition d'un dosage",
           "stepBadge": "Définition d'un dosage",
-          "paragraphText": "• Dosage : technique expérimentale qui permet de déterminer la concentration molaire inconnue d'une espèce chimique dans une solution.\nC'est aussi la réponse attendue à l'exercice 3 du résumé.",
+          "paragraphText": "• Dosage : technique expérimentale qui permet de déterminer la concentration molaire inconnue d'une espèce chimique dans une solution.\nOn fait réagir cette espèce avec un réactif de concentration connue.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p01_q1",
             "type": "mcq",
@@ -59,7 +59,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "La température d'une réaction"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du résumé, reprise dans l'intérêt du dosage (§7)."
+            "explanation": "Doser une espèce, c'est déterminer sa concentration molaire inconnue dans une solution."
           }
         },
         {
@@ -68,7 +68,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTitle": "Les qualités de la réaction de dosage",
           "stepTheme": "Les qualités de la réaction de dosage",
           "stepBadge": "Les qualités de la réaction de dosage",
-          "paragraphText": "La réaction chimique entre l'espèce à doser et le réactif titrant doit être unique, rapide et totale.\nLes réactions acido-basiques étudiées dans la leçon 10 remplissent ces trois conditions.",
+          "paragraphText": "La réaction chimique entre l'espèce à doser et le réactif titrant doit être unique, rapide et totale.\nLes réactions acido-basiques entre un acide et une base forte (ou une base et un acide fort) remplissent ces trois conditions.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p01_q2",
             "type": "mcq",
@@ -80,7 +80,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "Unique mais équilibrée"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les trois qualités exigées par le résumé au §I.2."
+            "explanation": "Pour qu'un dosage soit fiable, la réaction doit être unique (pas de réaction parasite), rapide et totale."
           }
         },
         {
@@ -89,7 +89,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTitle": "Les deux types de dosages acido-basiques",
           "stepTheme": "Les deux types de dosages acido-basiques",
           "stepBadge": "Les deux types de dosages acido-basiques",
-          "paragraphText": "Le résumé distingue deux types de dosages acido-basiques.\nLe dosage pH-métrique suit le pH au pH-mètre ; le dosage colorimétrique repère l'équivalence par le changement de couleur d'un indicateur.",
+          "paragraphText": "On distingue deux types de dosages acido-basiques.\nLe dosage pH-métrique suit le pH au pH-mètre ; le dosage colorimétrique repère l'équivalence par le changement de couleur d'un indicateur.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p01_q3",
             "type": "mcq",
@@ -101,7 +101,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "Le dosage direct et le dosage en retour uniquement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Ce sont les deux types listés dans les généralités du résumé."
+            "explanation": "Un dosage acido-basique est soit pH-métrique (on suit le pH), soit colorimétrique (on repère un changement de couleur)."
           }
         },
         {
@@ -122,7 +122,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "Dans la burette graduée"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le protocole du résumé verse la solution titrante progressivement à l'aide de la burette graduée."
+            "explanation": "La solution titrante, de concentration connue, est versée progressivement à l'aide de la burette graduée ; la solution à doser est dans l'Erlenmeyer."
           }
         },
         {
@@ -143,7 +143,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "Quand le pH atteint 7 dans tous les cas"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le changement de couleur signale l'équivalence ; on relève alors Véq (protocole du résumé)."
+            "explanation": "Le changement de couleur de l'indicateur signale l'équivalence ; on relève alors le volume versé Véq."
           }
         },
         {
@@ -152,7 +152,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTitle": "La réaction de dosage d'un acide faible",
           "stepTheme": "La réaction de dosage d'un acide faible",
           "stepBadge": "La réaction de dosage d'un acide faible",
-          "paragraphText": "Les réactions de dosage listées par le résumé sont celles de la leçon 10 : pour un acide faible dosé par une base forte, AH + OH⁻ → A⁻ + H₂O.\nPour une base faible dosée par un acide fort : B + H₃O⁺ → BH⁺ + H₂O.",
+          "paragraphText": "Les réactions de dosage à connaître : pour un acide faible dosé par une base forte, AH + OH⁻ → A⁻ + H₂O.\nPour une base faible dosée par un acide fort : B + H₃O⁺ → BH⁺ + H₂O.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p01_q6",
             "type": "mcq",
@@ -164,7 +164,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "BH⁺ + OH⁻ → B + H₂O"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'équation « acide fort – base faible » des généralités du résumé."
+            "explanation": "L'acide fort apporte H₃O⁺, qui réagit totalement avec la base faible : B + H₃O⁺ → BH⁺ + H₂O."
           }
         }
       ],
@@ -180,7 +180,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "La température d'une réaction"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du résumé, reprise dans l'intérêt du dosage (§7)."
+          "explanation": "Doser une espèce, c'est déterminer sa concentration molaire inconnue dans une solution."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p01_q2",
@@ -193,7 +193,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "Unique mais équilibrée"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les trois qualités exigées par le résumé au §I.2."
+          "explanation": "Pour qu'un dosage soit fiable, la réaction doit être unique (pas de réaction parasite), rapide et totale."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p01_q3",
@@ -206,7 +206,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "Le dosage direct et le dosage en retour uniquement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Ce sont les deux types listés dans les généralités du résumé."
+          "explanation": "Un dosage acido-basique est soit pH-métrique (on suit le pH), soit colorimétrique (on repère un changement de couleur)."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p01_q4",
@@ -219,7 +219,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "Dans la burette graduée"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le protocole du résumé verse la solution titrante progressivement à l'aide de la burette graduée."
+          "explanation": "La solution titrante, de concentration connue, est versée progressivement à l'aide de la burette graduée ; la solution à doser est dans l'Erlenmeyer."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p01_q5",
@@ -232,7 +232,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "Quand le pH atteint 7 dans tous les cas"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le changement de couleur signale l'équivalence ; on relève alors Véq (protocole du résumé)."
+          "explanation": "Le changement de couleur de l'indicateur signale l'équivalence ; on relève alors le volume versé Véq."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p01_q6",
@@ -245,7 +245,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "BH⁺ + OH⁻ → B + H₂O"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'équation « acide fort – base faible » des généralités du résumé."
+          "explanation": "L'acide fort apporte H₃O⁺, qui réagit totalement avec la base faible : B + H₃O⁺ → BH⁺ + H₂O."
         }
       ]
     },
@@ -265,7 +265,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
       ],
       "workedExample": {
         "title": "Pourquoi diluer le vinaigre avant le dosage ?",
-        "statement": "Le vinaigre commercial est à 8° et sa concentration C₀ est élevée. Le résumé prélève 10 mL et le dilue 10 fois avant de doser 10 mL de la solution obtenue. Quel est le lien entre C₀ et la concentration Ca mesurée par le dosage ?",
+        "statement": "Le vinaigre commercial est à 8° et sa concentration C₀ est élevée. On en prélève 10 mL et on le dilue 10 fois, puis on dose 10 mL de la solution obtenue. Quel est le lien entre C₀ et la concentration Ca mesurée par le dosage ?",
         "methodSteps": [
           "La dilution conserve la quantité de matière : C₀·V₀ = Ca·(10 × V₀) pour une dilution de facteur 10.",
           "Donc C₀ = 10 × Ca."
@@ -291,7 +291,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "Chauffé à ébullition"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la préparation du §II.1 : dilution au dixième du prélèvement de 10 mL."
+            "explanation": "On dilue au dixième un prélèvement de 10 mL de vinaigre avant de le doser."
           }
         },
         {
@@ -300,11 +300,11 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTitle": "Le montage : Erlenmeyer et burette",
           "stepTheme": "Le montage : Erlenmeyer et burette",
           "stepBadge": "Le montage : Erlenmeyer et burette",
-          "paragraphText": "Le schéma du résumé place 10 mL de solution diluée de vinaigre (incolore) avec quelques gouttes de phénolphtaléine dans l'Erlenmeyer, sur agitateur magnétique.\nLa burette graduée contient la solution de soude de concentration Cb = 10⁻¹ mol/L.",
+          "paragraphText": "Montage : 10 mL de solution diluée de vinaigre (incolore) avec quelques gouttes de phénolphtaléine sont placés dans l'Erlenmeyer, sur agitateur magnétique.\nLa burette graduée contient la solution de soude de concentration Cb = 10⁻¹ mol/L.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p02_q2",
             "type": "mcq",
-            "prompt": "La concentration de la solution de soude utilisée pour doser le vinaigre vaut :",
+            "prompt": "Pour doser un vinaigre dilué, on place dans la burette une solution de soude de concentration Cb = 10⁻¹ mol/L. La concentration de cette solution de soude vaut :",
             "options": [
               "10⁻² mol/L",
               "10⁻¹ mol/L",
@@ -312,7 +312,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "Elle est inconnue"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La soude est le réactif titrant, de concentration connue Cb = 10⁻¹ mol/L (schéma du résumé)."
+            "explanation": "La soude est le réactif titrant : sa concentration doit être connue, ici Cb = 10⁻¹ mol/L."
           }
         },
         {
@@ -333,7 +333,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "20 mL"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est l'observation du §II.3 : le mélange devient rose violacé à 13 mL de soude versée."
+            "explanation": "Le mélange devient rose violacé, de façon persistante, quand 13 mL de soude ont été versés."
           }
         },
         {
@@ -342,7 +342,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTitle": "Le virage marque l'équivalence",
           "stepTheme": "Le virage marque l'équivalence",
           "stepBadge": "Le virage marque l'équivalence",
-          "paragraphText": "Interprétation du résumé : quand la couleur devient rose violacée, la réaction entre le vinaigre et la soude est terminée.\nL'équivalence acido-basique est atteinte : nA (vinaigre) = nB (soude).",
+          "paragraphText": "Interprétation : quand la couleur devient rose violacée, la réaction entre le vinaigre et la soude est terminée.\nL'équivalence acido-basique est atteinte : nA (vinaigre) = nB (soude).",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p02_q4",
             "type": "mcq",
@@ -354,16 +354,16 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "L'équivalence acido-basique, avec nA = nB"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est l'interprétation du §II.4 : le virage signale que les réactifs sont en proportions stœchiométriques."
+            "explanation": "Le virage signale que les réactifs ont été mélangés en proportions stœchiométriques : c'est l'équivalence, nA = nB."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "piege",
-          "stepTitle": "Le rôle de la phénolphtaléine (situation d'évaluation)",
-          "stepTheme": "Le rôle de la phénolphtaléine (situation d'évaluation)",
-          "stepBadge": "Le rôle de la phénolphtaléine (situation d'évaluation)",
-          "paragraphText": "Dans le dosage de l'acide benzoïque de la situation d'évaluation, la phénolphtaléine vire au rose violacé pour 20 mL de soude versée.\nLe corrigé précise son rôle : indicateur coloré dont le changement de couleur marque la fin du dosage et signale l'équivalence.",
+          "stepTitle": "Le rôle de la phénolphtaléine",
+          "stepTheme": "Le rôle de la phénolphtaléine",
+          "stepBadge": "Le rôle de la phénolphtaléine",
+          "paragraphText": "Exemple : dans le dosage d'une solution d'acide benzoïque par la soude, la phénolphtaléine vire au rose violacé pour 20 mL de soude versée.\nC'est un indicateur coloré : son changement de couleur marque la fin du dosage et signale l'équivalence.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p02_q5",
             "type": "mcq",
@@ -375,7 +375,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "De mesurer le pH avec précision"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la réponse du corrigé de l'exercice 2 : l'indicateur signale la fin du dosage, il ne participe pas à la réaction."
+            "explanation": "L'indicateur ne participe pas à la réaction de dosage : son changement de couleur signale seulement que l'équivalence est atteinte."
           }
         },
         {
@@ -384,7 +384,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTitle": "Le pH au virage : 8,8",
           "stepTheme": "Le pH au virage : 8,8",
           "stepBadge": "Le pH au virage : 8,8",
-          "paragraphText": "Au moment du virage, le pH du mélange vaut 8,8 : c'est le pH à l'équivalence de ce dosage d'acide faible par une base forte.\nIl est supérieur à 7, en accord avec la leçon 10 : il reste la base conjuguée CH₃COO⁻.",
+          "paragraphText": "Au moment du virage, le pH du mélange vaut 8,8 : c'est le pH à l'équivalence de ce dosage d'acide faible par une base forte.\nIl est supérieur à 7, car il reste en solution la base conjuguée CH₃COO⁻.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p02_q6",
             "type": "mcq",
@@ -396,7 +396,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "4,8"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé donne pH = 8,8 au virage : mélange basique, car l'équivalence contient l'ion éthanoate."
+            "explanation": "À l'équivalence, il reste surtout l'ion éthanoate, une base faible : le mélange est basique, avec un pH d'environ 8,8."
           }
         }
       ],
@@ -412,12 +412,12 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "Chauffé à ébullition"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la préparation du §II.1 : dilution au dixième du prélèvement de 10 mL."
+          "explanation": "On dilue au dixième un prélèvement de 10 mL de vinaigre avant de le doser."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p02_q2",
           "type": "mcq",
-          "prompt": "La concentration de la solution de soude utilisée pour doser le vinaigre vaut :",
+          "prompt": "Pour doser un vinaigre dilué, on place dans la burette une solution de soude de concentration Cb = 10⁻¹ mol/L. La concentration de cette solution de soude vaut :",
           "options": [
             "10⁻² mol/L",
             "10⁻¹ mol/L",
@@ -425,7 +425,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "Elle est inconnue"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La soude est le réactif titrant, de concentration connue Cb = 10⁻¹ mol/L (schéma du résumé)."
+          "explanation": "La soude est le réactif titrant : sa concentration doit être connue, ici Cb = 10⁻¹ mol/L."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p02_q3",
@@ -438,7 +438,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "20 mL"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est l'observation du §II.3 : le mélange devient rose violacé à 13 mL de soude versée."
+          "explanation": "Le mélange devient rose violacé, de façon persistante, quand 13 mL de soude ont été versés."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p02_q4",
@@ -451,7 +451,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "L'équivalence acido-basique, avec nA = nB"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est l'interprétation du §II.4 : le virage signale que les réactifs sont en proportions stœchiométriques."
+          "explanation": "Le virage signale que les réactifs ont été mélangés en proportions stœchiométriques : c'est l'équivalence, nA = nB."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p02_q5",
@@ -464,7 +464,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "De mesurer le pH avec précision"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la réponse du corrigé de l'exercice 2 : l'indicateur signale la fin du dosage, il ne participe pas à la réaction."
+          "explanation": "L'indicateur ne participe pas à la réaction de dosage : son changement de couleur signale seulement que l'équivalence est atteinte."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p02_q6",
@@ -477,7 +477,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "4,8"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé donne pH = 8,8 au virage : mélange basique, car l'équivalence contient l'ion éthanoate."
+          "explanation": "À l'équivalence, il reste surtout l'ion éthanoate, une base faible : le mélange est basique, avec un pH d'environ 8,8."
         }
       ]
     },
@@ -486,7 +486,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
       "order": 3,
       "title": "Le choix de l'indicateur coloré",
       "summary": "L'indicateur est approprié si le pH à l'équivalence appartient à sa zone de virage.",
-      "conceptExplanation": "Le pH à l'équivalence du dosage du vinaigre vaut environ 8,8, et la zone de virage de la phénolphtaléine se situe entre 8,2 et 10.\nComme 8,2 < 8,8 < 10, la phénolphtaléine est l'indicateur coloré approprié à ce dosage.\nL'activité d'application 2 généralise : pour un acide fort dosé par une base forte (pHE = 7), le BBT convient ; pour une base forte dosée par un acide fort, le BBT convient aussi ; pour un acide faible dosé par une base forte (pHE > 7), la phénolphtaléine convient ; pour une base faible dosée par un acide fort (pHE < 7), l'hélianthine convient.\nLa documentation ajoute que pour une réaction entre un acide faible et une base faible, on ne peut pas conclure a priori : un calcul avec les pKa est nécessaire.",
+      "conceptExplanation": "Le pH à l'équivalence du dosage du vinaigre vaut environ 8,8, et la zone de virage de la phénolphtaléine se situe entre 8,2 et 10.\nComme 8,2 < 8,8 < 10, la phénolphtaléine est l'indicateur coloré approprié à ce dosage.\nRègles générales : pour un acide fort dosé par une base forte (pHE = 7), le BBT convient ; pour une base forte dosée par un acide fort, le BBT convient aussi ; pour un acide faible dosé par une base forte (pHE > 7), la phénolphtaléine convient ; pour une base faible dosée par un acide fort (pHE < 7), l'hélianthine convient.\nPour une réaction entre un acide faible et une base faible, on ne peut pas conclure a priori : un calcul avec les pKa est nécessaire.",
       "keyRule": "Choisir l'indicateur dont la zone de virage contient le pH à l'équivalence.",
       "formulas": [],
       "workedExample": {
@@ -496,7 +496,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "On cherche la zone de virage qui contient 8,8.",
           "3,1–4,4 : non ; 6–7,6 : non ; 8,2–10 : oui, car 8,2 < 8,8 < 10."
         ],
-        "conclusion": "La phénolphtaléine est l'indicateur approprié : c'est la démarche du §II.5 du résumé."
+        "conclusion": "Seule la zone de virage de la phénolphtaléine (8,2–10) contient le pH à l'équivalence 8,8 : c'est l'indicateur approprié."
       },
       "structuredSteps": [
         {
@@ -517,7 +517,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "Sa zone de virage contient toujours 7"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le critère appliqué au §II.5 pour la phénolphtaléine (8,2 < 8,8 < 10)."
+            "explanation": "Le pH à l'équivalence doit être dans la zone de virage : pour la phénolphtaléine, 8,2 < 8,8 < 10 convient."
           }
         },
         {
@@ -526,7 +526,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTitle": "Dosage fort/fort : le BBT",
           "stepTheme": "Dosage fort/fort : le BBT",
           "stepBadge": "Dosage fort/fort : le BBT",
-          "paragraphText": "Pour le dosage d'un acide fort par une base forte, le pHE vaut 7 à 25 °C.\nLa solution de l'activité 2 choisit le BBT, car 7 est compris dans sa zone de virage (6–7,6).",
+          "paragraphText": "Pour le dosage d'un acide fort par une base forte, le pHE vaut 7 à 25 °C.\nOn choisit le BBT, car 7 est compris dans sa zone de virage (6–7,6).",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p03_q2",
             "type": "mcq",
@@ -538,7 +538,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "Aucun indicateur ne convient"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Réponse 1 de l'activité 2 : la zone de virage du BBT contient le pH d'équivalence 7."
+            "explanation": "La zone de virage du BBT (6–7,6) contient le pH d'équivalence 7 d'un dosage acide fort/base forte."
           }
         },
         {
@@ -547,7 +547,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTitle": "Dosage acide faible/base forte : la phénolphtaléine",
           "stepTheme": "Dosage acide faible/base forte : la phénolphtaléine",
           "stepBadge": "Dosage acide faible/base forte : la phénolphtaléine",
-          "paragraphText": "Pour le dosage d'un acide faible par une base forte, le pHE est supérieur à 7 à 25 °C.\nLa solution de l'activité 2 indique que la phénolphtaléine est appropriée, comme pour le vinaigre.",
+          "paragraphText": "Pour le dosage d'un acide faible par une base forte, le pHE est supérieur à 7 à 25 °C.\nLa phénolphtaléine (zone 8,2–10) est alors appropriée, comme pour le vinaigre.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p03_q3",
             "type": "mcq",
@@ -559,7 +559,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "Le rouge de méthyle uniquement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Réponse 3 de l'activité 2 : la zone de virage basique de la phénolphtaléine (8,2–10) encadre le pHE."
+            "explanation": "La zone de virage de la phénolphtaléine (8,2–10) encadre le pH d'équivalence, supérieur à 7."
           }
         },
         {
@@ -568,7 +568,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTitle": "Dosage base faible/acide fort : l'hélianthine",
           "stepTheme": "Dosage base faible/acide fort : l'hélianthine",
           "stepBadge": "Dosage base faible/acide fort : l'hélianthine",
-          "paragraphText": "Pour le dosage d'une base faible par un acide fort, le pHE est inférieur à 7 à 25 °C.\nLa solution de l'activité 2 indique que l'hélianthine (zone 3,1–4,4) est appropriée.",
+          "paragraphText": "Pour le dosage d'une base faible par un acide fort, le pHE est inférieur à 7 à 25 °C.\nL'hélianthine (zone 3,1–4,4) est alors appropriée.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p03_q4",
             "type": "mcq",
@@ -580,7 +580,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "L'hélianthine"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Réponse 4 de l'activité 2 : l'hélianthine vire dans la zone acide où se situe le pHE."
+            "explanation": "L'hélianthine vire en zone acide (3,1–4,4), là où se situe le pH d'équivalence, inférieur à 7."
           }
         },
         {
@@ -589,7 +589,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTitle": "Dosage base forte par acide fort : encore le BBT",
           "stepTheme": "Dosage base forte par acide fort : encore le BBT",
           "stepBadge": "Dosage base forte par acide fort : encore le BBT",
-          "paragraphText": "Piège : le sens du dosage ne change pas le pH d'équivalence fort/fort, qui reste 7.\nLa solution de l'activité 2 choisit donc aussi le BBT pour une base forte dosée par un acide fort.",
+          "paragraphText": "Piège : le sens du dosage ne change pas le pH d'équivalence fort/fort, qui reste 7.\nOn choisit donc aussi le BBT pour une base forte dosée par un acide fort.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p03_q5",
             "type": "mcq",
@@ -601,7 +601,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "pHE = 7 et l'hélianthine"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Réponse 2 de l'activité 2 : l'équivalence fort/fort est neutre quel que soit le sens du versement."
+            "explanation": "L'équivalence entre un acide fort et une base forte est neutre, pHE = 7, quel que soit le sens du versement : le BBT convient."
           }
         },
         {
@@ -610,7 +610,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTitle": "Le cas faible/faible : pas de conclusion a priori",
           "stepTheme": "Le cas faible/faible : pas de conclusion a priori",
           "stepBadge": "Le cas faible/faible : pas de conclusion a priori",
-          "paragraphText": "La documentation du résumé regroupe les titrages en quatre familles selon la force des réactifs.\nPour la réaction entre un acide faible et une base faible, le pH d'équivalence ne peut pas être prévu a priori : un calcul à l'aide des pKa des couples est nécessaire.",
+          "paragraphText": "On regroupe les titrages en quatre familles selon la force des réactifs.\nPour la réaction entre un acide faible et une base faible, le pH d'équivalence ne peut pas être prévu a priori : un calcul à l'aide des pKa des couples est nécessaire.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p03_q6",
             "type": "mcq",
@@ -622,7 +622,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "Aucun indicateur n'existe"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la remarque de la documentation : la quatrième famille ne permet pas de conclure a priori sur la zone d'équivalence."
+            "explanation": "Pour un couple acide faible/base faible, on ne peut pas conclure a priori sur la zone d'équivalence : un calcul avec les pKa est nécessaire."
           }
         }
       ],
@@ -638,7 +638,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "Sa zone de virage contient toujours 7"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le critère appliqué au §II.5 pour la phénolphtaléine (8,2 < 8,8 < 10)."
+          "explanation": "Le pH à l'équivalence doit être dans la zone de virage : pour la phénolphtaléine, 8,2 < 8,8 < 10 convient."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p03_q2",
@@ -651,7 +651,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "Aucun indicateur ne convient"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Réponse 1 de l'activité 2 : la zone de virage du BBT contient le pH d'équivalence 7."
+          "explanation": "La zone de virage du BBT (6–7,6) contient le pH d'équivalence 7 d'un dosage acide fort/base forte."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p03_q3",
@@ -664,7 +664,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "Le rouge de méthyle uniquement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Réponse 3 de l'activité 2 : la zone de virage basique de la phénolphtaléine (8,2–10) encadre le pHE."
+          "explanation": "La zone de virage de la phénolphtaléine (8,2–10) encadre le pH d'équivalence, supérieur à 7."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p03_q4",
@@ -677,7 +677,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "L'hélianthine"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Réponse 4 de l'activité 2 : l'hélianthine vire dans la zone acide où se situe le pHE."
+          "explanation": "L'hélianthine vire en zone acide (3,1–4,4), là où se situe le pH d'équivalence, inférieur à 7."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p03_q5",
@@ -690,7 +690,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "pHE = 7 et l'hélianthine"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Réponse 2 de l'activité 2 : l'équivalence fort/fort est neutre quel que soit le sens du versement."
+          "explanation": "L'équivalence entre un acide fort et une base forte est neutre, pHE = 7, quel que soit le sens du versement : le BBT convient."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p03_q6",
@@ -703,7 +703,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "Aucun indicateur n'existe"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la remarque de la documentation : la quatrième famille ne permet pas de conclure a priori sur la zone d'équivalence."
+          "explanation": "Pour un couple acide faible/base faible, on ne peut pas conclure a priori sur la zone d'équivalence : un calcul avec les pKa est nécessaire."
         }
       ]
     },
@@ -723,18 +723,18 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
         {
           "name": "Retour à la solution commerciale",
           "formula": "C_0 = k \\times C_a",
-          "note": "k est le facteur de dilution (k = 10 pour le vinaigre du résumé)."
+          "note": "k est le facteur de dilution (k = 10 pour un vinaigre dilué 10 fois)."
         }
       ],
       "workedExample": {
-        "title": "L'activité d'application 1 : doser par la potasse",
+        "title": "Doser l'acide éthanoïque par la potasse",
         "statement": "On dose Va = 15 mL d'une solution d'acide éthanoïque par de l'hydroxyde de potassium (Cb = 10⁻² mol/L). L'équivalence est atteinte pour Vb = 16 mL. Calcule Ca.",
         "methodSteps": [
           "À l'équivalence : n(CH₃COOH) = n(OH⁻), soit Ca·Va = Cb·VbE.",
           "Ca = Cb·VbE/Va.",
           "Le résumé obtient Ca = 1,06 × 10⁻² mol/L."
         ],
-        "conclusion": "C'est la solution de l'activité d'application 1 du résumé."
+        "conclusion": "À l'équivalence, Ca·Va = Cb·Vb, donc Ca = Cb·Vb/Va = 10⁻² × 16 / 15 ≈ 1,07 × 10⁻² mol/L."
       },
       "structuredSteps": [
         {
@@ -755,7 +755,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "$C_a = V_{bE}/(C_b \\times V_a)$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la relation du §II.6.1, issue de l'égalité des quantités de matière à l'équivalence."
+            "explanation": "À l'équivalence, les quantités de matière sont égales : Ca × Va = Cb × VbE, d'où Ca = Cb × VbE/Va."
           }
         },
         {
@@ -764,11 +764,11 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTitle": "Le résultat pour le vinaigre dilué",
           "stepTheme": "Le résultat pour le vinaigre dilué",
           "stepBadge": "Le résultat pour le vinaigre dilué",
-          "paragraphText": "Avec Cb = 10⁻¹ mol/L, VbE = 13 mL et Va = 10 mL, le résumé calcule la concentration de la solution diluée.\nIl obtient Ca = 0,13 mol/L.",
+          "paragraphText": "Avec Cb = 10⁻¹ mol/L, VbE = 13 mL et Va = 10 mL, on calcule la concentration de la solution diluée.\nOn obtient Ca = Cb·VbE/Va = 0,13 mol/L.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p04_q2",
             "type": "mcq",
-            "prompt": "La concentration de la solution diluée de vinaigre vaut :",
+            "prompt": "On dose Va = 10 mL de vinaigre dilué par de la soude (Cb = 10⁻¹ mol/L) ; l'équivalence est obtenue pour VbE = 13 mL. La concentration de la solution diluée de vinaigre vaut :",
             "options": [
               "0,013 mol/L",
               "0,13 mol/L",
@@ -776,7 +776,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "0,077 mol/L"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ca = Cb·VbE/Va = 0,13 mol/L d'après le calcul du résumé."
+            "explanation": "Ca = Cb·VbE/Va = 10⁻¹ × 13 / 10 = 0,13 mol/L."
           }
         },
         {
@@ -797,7 +797,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "13 mol/L"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C₀ = 10 × Ca = 1,3 mol/L : résultat du §II.6.2 du résumé."
+            "explanation": "La solution dosée a été diluée 10 fois : C₀ = 10 × Ca = 10 × 0,13 = 1,3 mol/L."
           }
         },
         {
@@ -806,7 +806,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTitle": "Les espèces présentes à l'équivalence",
           "stepTheme": "Les espèces présentes à l'équivalence",
           "stepBadge": "Les espèces présentes à l'équivalence",
-          "paragraphText": "L'inventaire du résumé à l'équivalence du dosage du vinaigre : cations H₃O⁺ et Na⁺ ; anions OH⁻ et CH₃COO⁻.\nEt les molécules H₂O et CH₃COOH, cette dernière en très faible quantité.",
+          "paragraphText": "Inventaire des espèces à l'équivalence du dosage du vinaigre par la soude : cations H₃O⁺ et Na⁺ ; anions OH⁻ et CH₃COO⁻.\nEt les molécules H₂O et CH₃COOH, cette dernière en très faible quantité.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p04_q4",
             "type": "mcq",
@@ -827,7 +827,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTitle": "[CH₃COOH] à l'équivalence : presque nulle",
           "stepTheme": "[CH₃COOH] à l'équivalence : presque nulle",
           "stepBadge": "[CH₃COOH] à l'équivalence : presque nulle",
-          "paragraphText": "Par conservation de la matière et électroneutralité, le résumé obtient [CH₃COOH] ≈ [OH⁻] = 6,25 × 10⁻⁶ mol/L à l'équivalence.\nPiège : à l'équivalence, l'acide n'a pas totalement disparu, mais il n'en reste qu'une trace, régénérée par la réaction de CH₃COO⁻ avec l'eau.",
+          "paragraphText": "Par conservation de la matière et électroneutralité, on obtient [CH₃COOH] ≈ [OH⁻] = 6,25 × 10⁻⁶ mol/L à l'équivalence.\nPiège : à l'équivalence, l'acide n'a pas totalement disparu, mais il n'en reste qu'une trace, régénérée par la réaction de CH₃COO⁻ avec l'eau.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p04_q5",
             "type": "mcq",
@@ -839,7 +839,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "Exactement 0 mol/L"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le résultat du §II.6.3.2 : il reste une trace d'acide, égale à [OH⁻]."
+            "explanation": "À l'équivalence, il ne reste qu'une trace d'acide éthanoïque, de concentration égale à celle des ions OH⁻, environ 6,25 × 10⁻⁶ mol/L."
           }
         },
         {
@@ -848,7 +848,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTitle": "[Na⁺] à l'équivalence",
           "stepTheme": "[Na⁺] à l'équivalence",
           "stepBadge": "[Na⁺] à l'équivalence",
-          "paragraphText": "L'ion sodium, spectateur, a pour concentration $[Na^+] = C_b V_{bE}/(V_a + V_{bE})$.\nLe résumé calcule [Na⁺] = 56 × 10⁻³ mol/L à l'équivalence du dosage du vinaigre.",
+          "paragraphText": "L'ion sodium, spectateur, a pour concentration $[Na^+] = C_b V_{bE}/(V_a + V_{bE})$.\nPour le vinaigre (Cb = 10⁻¹ mol/L, VbE = 13 mL, Va = 10 mL), on obtient [Na⁺] = 1,3/23 ≈ 56 × 10⁻³ mol/L à l'équivalence.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p04_q6",
             "type": "mcq",
@@ -860,7 +860,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "1,6 × 10⁻⁹ mol/L"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la valeur calculée au §II.6.3.2 ; 1,6 × 10⁻⁹ mol/L est [H₃O⁺] et 6,25 × 10⁻⁶ mol/L est [OH⁻]."
+            "explanation": "[Na⁺] ≈ 56 × 10⁻³ mol/L ; 1,6 × 10⁻⁹ mol/L est [H₃O⁺] et 6,25 × 10⁻⁶ mol/L est [OH⁻]."
           }
         }
       ],
@@ -876,12 +876,12 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "$C_a = V_{bE}/(C_b \\times V_a)$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la relation du §II.6.1, issue de l'égalité des quantités de matière à l'équivalence."
+          "explanation": "À l'équivalence, les quantités de matière sont égales : Ca × Va = Cb × VbE, d'où Ca = Cb × VbE/Va."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p04_q2",
           "type": "mcq",
-          "prompt": "La concentration de la solution diluée de vinaigre vaut :",
+          "prompt": "On dose Va = 10 mL de vinaigre dilué par de la soude (Cb = 10⁻¹ mol/L) ; l'équivalence est obtenue pour VbE = 13 mL. La concentration de la solution diluée de vinaigre vaut :",
           "options": [
             "0,013 mol/L",
             "0,13 mol/L",
@@ -889,7 +889,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "0,077 mol/L"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ca = Cb·VbE/Va = 0,13 mol/L d'après le calcul du résumé."
+          "explanation": "Ca = Cb·VbE/Va = 10⁻¹ × 13 / 10 = 0,13 mol/L."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p04_q3",
@@ -902,7 +902,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "13 mol/L"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C₀ = 10 × Ca = 1,3 mol/L : résultat du §II.6.2 du résumé."
+          "explanation": "La solution dosée a été diluée 10 fois : C₀ = 10 × Ca = 10 × 0,13 = 1,3 mol/L."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p04_q4",
@@ -928,7 +928,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "Exactement 0 mol/L"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le résultat du §II.6.3.2 : il reste une trace d'acide, égale à [OH⁻]."
+          "explanation": "À l'équivalence, il ne reste qu'une trace d'acide éthanoïque, de concentration égale à celle des ions OH⁻, environ 6,25 × 10⁻⁶ mol/L."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p04_q6",
@@ -941,7 +941,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "1,6 × 10⁻⁹ mol/L"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la valeur calculée au §II.6.3.2 ; 1,6 × 10⁻⁹ mol/L est [H₃O⁺] et 6,25 × 10⁻⁶ mol/L est [OH⁻]."
+          "explanation": "[Na⁺] ≈ 56 × 10⁻³ mol/L ; 1,6 × 10⁻⁹ mol/L est [H₃O⁺] et 6,25 × 10⁻⁶ mol/L est [OH⁻]."
         }
       ]
     },
@@ -950,24 +950,24 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
       "order": 5,
       "title": "Le dosage pH-métrique et ses exercices",
       "summary": "Lire E sur la courbe par les tangentes parallèles, puis appliquer Ca·Va = Cb·VbE.",
-      "conceptExplanation": "En dosage pH-métrique, on utilise le graphe pH = f(V), où V est le volume de réactif versé, lu au pH-mètre.\nOn trace la courbe pH-métrique et on détermine le point d'équivalence E par la méthode des tangentes parallèles.\nConnaissant pHE et VE, on utilise l'équation-bilan de la réaction acido-basique pour déterminer la concentration de la solution dosée.\nC'est la démarche de l'exercice 1 (acide méthanoïque : VBE ≈ 21,5 mL, CA = 4,3 × 10⁻² mol/L) et de l'exercice 3 (acide fort HA : CA = 0,11 mol/L).",
+      "conceptExplanation": "En dosage pH-métrique, on utilise le graphe pH = f(V), où V est le volume de réactif versé, lu au pH-mètre.\nOn trace la courbe pH-métrique et on détermine le point d'équivalence E par la méthode des tangentes parallèles.\nConnaissant pHE et VE, on utilise l'équation-bilan de la réaction acido-basique pour déterminer la concentration de la solution dosée.\nExemples : 50,0 mL d'acide méthanoïque dosés par la soude à 0,10 mol/L donnent VBE ≈ 21,5 mL, d'où CA = 4,3 × 10⁻² mol/L ; 10 mL d'un acide fort HA dosés par une base forte à 10⁻¹ mol/L donnent VBE = 11 mL, d'où CA = 0,11 mol/L.",
       "keyRule": "pH-métrie : courbe → tangentes parallèles → (VE, pHE) → relation d'équivalence → concentration.",
       "formulas": [
         {
           "name": "pH d'une solution d'acide fort",
           "formula": "\\mathrm{pH} = -\\log C_A",
-          "note": "Avec CA = [H₃O⁺] pour un acide fort totalement ionisé (exercice 5)."
+          "note": "Avec CA = [H₃O⁺] pour un acide fort totalement ionisé."
         }
       ],
       "workedExample": {
-        "title": "Le dosage de l'acide iodhydrique (exercice 5)",
+        "title": "Le dosage de l'acide iodhydrique",
         "statement": "On dose VA = 10 mL d'une solution d'acide iodhydrique (acide fort) par de la soude (CB = 10⁻² mol/L) ; l'équivalence est repérée à VBE = 22 mL. Calcule CA puis le pH de la solution d'acide.",
         "methodSteps": [
           "À l'équivalence : CA·VA = CB·VBE, d'où CA = 2,2 × 10⁻² mol/L.",
           "L'acide iodhydrique est fort : pH = −log CA.",
           "On obtient pH = 1,65."
         ],
-        "conclusion": "Ce sont les résultats de la solution de l'exercice 5, où l'indicateur approprié est le BBT (pHE = 7)."
+        "conclusion": "CA = CB·VBE/VA = 10⁻² × 22 / 10 = 2,2 × 10⁻² mol/L. Pour un acide fort, pH = −log CA ≈ 1,65. L'équivalence d'un dosage fort/fort a lieu à pH 7 : l'indicateur approprié est le BBT."
       },
       "structuredSteps": [
         {
@@ -988,20 +988,20 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "Par le pH initial seulement"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la méthode décrite au §III du résumé (remarque : le pH se lit au pH-mètre)."
+            "explanation": "En pH-métrie, on lit le pH au pH-mètre, on trace pH = f(V) et on repère E par la méthode des tangentes parallèles."
           }
         },
         {
           "stepNumber": 2,
           "stepKind": "exemple",
-          "stepTitle": "Exercice 1 : le volume équivalent lu sur la courbe",
-          "stepTheme": "Exercice 1 : le volume équivalent lu sur la courbe",
-          "stepBadge": "Exercice 1 : le volume équivalent lu sur la courbe",
-          "paragraphText": "Pour le dosage de l'acide méthanoïque (VA = 50,0 mL) par la soude (CB = 0,10 mol/L), la courbe pH-métrique est fournie.\nPar la méthode des tangentes, la solution trouve VBE ≈ 21,5 mL.",
+          "stepTitle": "Lire le volume équivalent sur la courbe",
+          "stepTheme": "Lire le volume équivalent sur la courbe",
+          "stepBadge": "Lire le volume équivalent sur la courbe",
+          "paragraphText": "Exemple : on dose VA = 50,0 mL d'acide méthanoïque par la soude (CB = 0,10 mol/L) en traçant la courbe pH-métrique.\nPar la méthode des tangentes parallèles, on trouve VBE ≈ 21,5 mL.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p05_q2",
             "type": "mcq",
-            "prompt": "Dans l'exercice 1, le volume de soude versé à l'équivalence vaut environ :",
+            "prompt": "On dose 50,0 mL d'acide méthanoïque par la soude (CB = 0,10 mol/L). Sur la courbe pH = f(V), la méthode des tangentes parallèles place le point d'équivalence à une abscisse d'environ 21,5 mL. Le volume de soude versé à l'équivalence vaut donc :",
             "options": [
               "50 mL",
               "21,5 mL",
@@ -1009,20 +1009,20 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "43 mL"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la valeur lue sur la courbe par la méthode des tangentes dans la solution de l'exercice 1."
+            "explanation": "Le volume équivalent est l'abscisse du point E trouvé par la méthode des tangentes parallèles, ici environ 21,5 mL."
           }
         },
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "Exercice 1 : la concentration de l'acide méthanoïque",
-          "stepTheme": "Exercice 1 : la concentration de l'acide méthanoïque",
-          "stepBadge": "Exercice 1 : la concentration de l'acide méthanoïque",
-          "paragraphText": "L'équation du dosage est HCOOH + OH⁻ → HCOO⁻ + H₂O.\nÀ l'équivalence, CA = CB·VBE/VA : la solution obtient CA = 4,3 × 10⁻² mol/L.",
+          "stepTitle": "La concentration de l'acide méthanoïque",
+          "stepTheme": "La concentration de l'acide méthanoïque",
+          "stepBadge": "La concentration de l'acide méthanoïque",
+          "paragraphText": "L'équation du dosage est HCOOH + OH⁻ → HCOO⁻ + H₂O.\nÀ l'équivalence, CA = CB·VBE/VA : avec VA = 50,0 mL, CB = 0,10 mol/L et VBE = 21,5 mL, on obtient CA = 4,3 × 10⁻² mol/L.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p05_q3",
             "type": "mcq",
-            "prompt": "La concentration de la solution d'acide méthanoïque de l'exercice 1 vaut :",
+            "prompt": "On dose VA = 50,0 mL d'acide méthanoïque par la soude (CB = 0,10 mol/L) ; l'équivalence est obtenue pour VBE = 21,5 mL. La concentration de l'acide vaut :",
             "options": [
               "0,10 mol/L",
               "4,3 × 10⁻³ mol/L",
@@ -1030,20 +1030,20 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "2,15 × 10⁻² mol/L"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Par la relation d'équivalence CA = CB·VBE/VA, la solution de l'exercice 1 obtient 4,3 × 10⁻² mol/L."
+            "explanation": "CA = CB·VBE/VA = 0,10 × 21,5 / 50,0 = 4,3 × 10⁻² mol/L."
           }
         },
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "Exercice 3 : justifier l'indicateur par la courbe",
-          "stepTheme": "Exercice 3 : justifier l'indicateur par la courbe",
-          "stepBadge": "Exercice 3 : justifier l'indicateur par la courbe",
-          "paragraphText": "Pour le dosage d'un acide fort HA par une base forte, la courbe montre un pH à l'équivalence égal à 7.\nLa solution choisit le BBT car 7 est contenu dans sa zone de virage (6–7,6), puis calcule CA = 0,11 mol/L.",
+          "stepTitle": "Justifier l'indicateur par la courbe",
+          "stepTheme": "Justifier l'indicateur par la courbe",
+          "stepBadge": "Justifier l'indicateur par la courbe",
+          "paragraphText": "Exemple : pour le dosage de 10 mL d'un acide fort HA par une base forte (10⁻¹ mol/L), la courbe montre un pH à l'équivalence égal à 7 pour VBE = 11 mL.\nOn choisit le BBT car 7 est contenu dans sa zone de virage (6–7,6), puis on calcule CA = 0,11 mol/L.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p05_q4",
             "type": "mcq",
-            "prompt": "Dans l'exercice 3, la concentration de l'acide fort dosé (VA = 10 mL, CB = 10⁻¹ mol/L) vaut :",
+            "prompt": "On dose VA = 10 mL d'un acide fort HA par une base forte (CB = 10⁻¹ mol/L) ; la courbe pH-métrique donne un volume équivalent de 11 mL. La concentration de l'acide vaut :",
             "options": [
               "0,10 mol/L",
               "0,011 mol/L",
@@ -1060,11 +1060,11 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTitle": "Le pH d'un acide fort se déduit de sa concentration",
           "stepTheme": "Le pH d'un acide fort se déduit de sa concentration",
           "stepBadge": "Le pH d'un acide fort se déduit de sa concentration",
-          "paragraphText": "L'exercice 5 rappelle que pour une solution aqueuse d'acide fort, pH = −log CA, avec CA = [H₃O⁺].\nPour l'acide iodhydrique dosé (CA = 2,2 × 10⁻² mol/L), on obtient pH = 1,65.",
+          "paragraphText": "Pour une solution aqueuse d'acide fort, pH = −log CA, avec CA = [H₃O⁺].\nPour une solution d'acide iodhydrique de concentration CA = 2,2 × 10⁻² mol/L, on obtient pH = 1,65.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p05_q5",
             "type": "mcq",
-            "prompt": "Le pH de la solution d'acide iodhydrique de l'exercice 5 (CA = 2,2 × 10⁻² mol/L) vaut :",
+            "prompt": "Une solution d'acide iodhydrique (acide fort) a pour concentration CA = 2,2 × 10⁻² mol/L. Son pH vaut :",
             "options": [
               "1,65",
               "2,2",
@@ -1072,16 +1072,16 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "12,35"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "pH = −log(2,2 × 10⁻²) ≈ 1,65 : c'est le calcul final de la solution de l'exercice 5."
+            "explanation": "Pour un acide fort, [H₃O⁺] = CA : pH = −log(2,2 × 10⁻²) ≈ 1,65."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "piege",
-          "stepTitle": "L'indicateur de l'exercice 5 : le BBT",
-          "stepTheme": "L'indicateur de l'exercice 5 : le BBT",
-          "stepBadge": "L'indicateur de l'exercice 5 : le BBT",
-          "paragraphText": "L'acide iodhydrique est un acide fort dosé par une base forte : pHE = 7.\nLa solution choisit le bleu de bromothymol car sa zone de virage (6–7,6) contient le pH à l'équivalence.",
+          "stepTitle": "L'indicateur du dosage fort/fort : le BBT",
+          "stepTheme": "L'indicateur du dosage fort/fort : le BBT",
+          "stepBadge": "L'indicateur du dosage fort/fort : le BBT",
+          "paragraphText": "L'acide iodhydrique est un acide fort dosé par une base forte : pHE = 7.\nOn choisit le bleu de bromothymol car sa zone de virage (6–7,6) contient le pH à l'équivalence.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p05_q6",
             "type": "mcq",
@@ -1093,7 +1093,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "Le vert de malachite"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Réponse de l'exercice 5 : 6 < pHE = 7 < 7,6, la zone de virage du BBT contient le pH d'équivalence."
+            "explanation": "Dosage acide fort / base forte : pHE = 7, et 6 < 7 < 7,6 : la zone de virage du BBT contient le pH d'équivalence."
           }
         }
       ],
@@ -1109,12 +1109,12 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "Par le pH initial seulement"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la méthode décrite au §III du résumé (remarque : le pH se lit au pH-mètre)."
+          "explanation": "En pH-métrie, on lit le pH au pH-mètre, on trace pH = f(V) et on repère E par la méthode des tangentes parallèles."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p05_q2",
           "type": "mcq",
-          "prompt": "Dans l'exercice 1, le volume de soude versé à l'équivalence vaut environ :",
+          "prompt": "On dose 50,0 mL d'acide méthanoïque par la soude (CB = 0,10 mol/L). Sur la courbe pH = f(V), la méthode des tangentes parallèles place le point d'équivalence à une abscisse d'environ 21,5 mL. Le volume de soude versé à l'équivalence vaut donc :",
           "options": [
             "50 mL",
             "21,5 mL",
@@ -1122,12 +1122,12 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "43 mL"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la valeur lue sur la courbe par la méthode des tangentes dans la solution de l'exercice 1."
+          "explanation": "Le volume équivalent est l'abscisse du point E trouvé par la méthode des tangentes parallèles, ici environ 21,5 mL."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p05_q3",
           "type": "mcq",
-          "prompt": "La concentration de la solution d'acide méthanoïque de l'exercice 1 vaut :",
+          "prompt": "On dose VA = 50,0 mL d'acide méthanoïque par la soude (CB = 0,10 mol/L) ; l'équivalence est obtenue pour VBE = 21,5 mL. La concentration de l'acide vaut :",
           "options": [
             "0,10 mol/L",
             "4,3 × 10⁻³ mol/L",
@@ -1135,12 +1135,12 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "2,15 × 10⁻² mol/L"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Par la relation d'équivalence CA = CB·VBE/VA, la solution de l'exercice 1 obtient 4,3 × 10⁻² mol/L."
+          "explanation": "CA = CB·VBE/VA = 0,10 × 21,5 / 50,0 = 4,3 × 10⁻² mol/L."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p05_q4",
           "type": "mcq",
-          "prompt": "Dans l'exercice 3, la concentration de l'acide fort dosé (VA = 10 mL, CB = 10⁻¹ mol/L) vaut :",
+          "prompt": "On dose VA = 10 mL d'un acide fort HA par une base forte (CB = 10⁻¹ mol/L) ; la courbe pH-métrique donne un volume équivalent de 11 mL. La concentration de l'acide vaut :",
           "options": [
             "0,10 mol/L",
             "0,011 mol/L",
@@ -1153,7 +1153,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l11_dosage_p05_q5",
           "type": "mcq",
-          "prompt": "Le pH de la solution d'acide iodhydrique de l'exercice 5 (CA = 2,2 × 10⁻² mol/L) vaut :",
+          "prompt": "Une solution d'acide iodhydrique (acide fort) a pour concentration CA = 2,2 × 10⁻² mol/L. Son pH vaut :",
           "options": [
             "1,65",
             "2,2",
@@ -1161,7 +1161,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "12,35"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "pH = −log(2,2 × 10⁻²) ≈ 1,65 : c'est le calcul final de la solution de l'exercice 5."
+          "explanation": "Pour un acide fort, [H₃O⁺] = CA : pH = −log(2,2 × 10⁻²) ≈ 1,65."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p05_q6",
@@ -1174,7 +1174,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "Le vert de malachite"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Réponse de l'exercice 5 : 6 < pHE = 7 < 7,6, la zone de virage du BBT contient le pH d'équivalence."
+          "explanation": "Dosage acide fort / base forte : pHE = 7, et 6 < 7 < 7,6 : la zone de virage du BBT contient le pH d'équivalence."
         }
       ]
     },
@@ -1182,8 +1182,8 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
       "id": "terminale_c_chimie_l11_dosage_p06",
       "order": 6,
       "title": "Applications : acide benzoïque et vinaigre du commerce",
-      "summary": "La situation d'évaluation (acide benzoïque) et l'exercice 4 (concentration d'une bouteille de vinaigre).",
-      "conceptExplanation": "Dans la situation d'évaluation, on dose Va = 50 mL d'une solution d'acide benzoïque par une solution de soude (Cb = 10⁻¹ mol/L) ; la phénolphtaléine vire au rose violacé pour Vb = 20 mL de soude versée.\nL'équation du dosage est C₆H₅COOH + OH⁻ → C₆H₅COO⁻ + H₂O, et la relation d'équivalence donne Ca = 4 × 10⁻² mol/L.\nÀ l'équivalence, le mélange est basique : c'est une solution de benzoate de sodium.\nDans l'exercice 4, un vinaigre est dilué, puis 10 mL de la solution diluée sont dosés par de l'hydroxyde de potassium (C₂ = 10⁻² mol/L) avec un volume équivalent VE = 11,5 mL, d'où la concentration de la solution diluée C₁ = 1,15 × 10⁻² mol/L, puis celle de la bouteille par le facteur de dilution.",
+      "summary": "Deux applications : le dosage d'une solution d'acide benzoïque et la concentration d'une bouteille de vinaigre.",
+      "conceptExplanation": "Exemple 1 : on dose Va = 50 mL d'une solution d'acide benzoïque par une solution de soude (Cb = 10⁻¹ mol/L) ; la phénolphtaléine vire au rose violacé pour Vb = 20 mL de soude versée.\nL'équation du dosage est C₆H₅COOH + OH⁻ → C₆H₅COO⁻ + H₂O, et la relation d'équivalence donne Ca = 4 × 10⁻² mol/L.\nÀ l'équivalence, le mélange est basique : c'est une solution de benzoate de sodium.\nExemple 2 : un vinaigre est dilué, puis 10 mL de la solution diluée sont dosés par de l'hydroxyde de potassium (C₂ = 10⁻² mol/L) avec un volume équivalent VE = 11,5 mL, d'où la concentration de la solution diluée C₁ = 1,15 × 10⁻² mol/L, puis celle de la bouteille par le facteur de dilution.",
       "keyRule": "Toujours la même chaîne : virage ou courbe → Véq → Ca·Va = Cb·Véq → facteur de dilution si besoin.",
       "formulas": [
         {
@@ -1193,27 +1193,27 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La concentration de l'acide benzoïque (situation d'évaluation)",
+        "title": "La concentration d'une solution d'acide benzoïque",
         "statement": "Va = 50 mL d'acide benzoïque dosés par la soude (Cb = 10⁻¹ mol/L), virage à Vb = 20 mL. Détermine Ca et la nature du mélange à l'équivalence.",
         "methodSteps": [
           "À l'équivalence : n(C₆H₅COOH) = n(OH⁻), soit Ca·Va = Cb·VbE.",
           "Ca = Cb·VbE/Va = 4 × 10⁻² mol/L.",
           "À l'équivalence, le mélange contient le benzoate de sodium : il est basique."
         ],
-        "conclusion": "Ce sont les réponses du corrigé de la situation d'évaluation (repris en exercice 2)."
+        "conclusion": "Ca = Cb·Vb/Va = 10⁻¹ × 20 / 50 = 4 × 10⁻² mol/L. À l'équivalence, tout l'acide est transformé en ion benzoate, une base faible : le mélange est basique, c'est une solution de benzoate de sodium."
       },
       "structuredSteps": [
         {
           "stepNumber": 1,
           "stepKind": "exemple",
-          "stepTitle": "Le résultat de la situation d'évaluation",
-          "stepTheme": "Le résultat de la situation d'évaluation",
-          "stepBadge": "Le résultat de la situation d'évaluation",
-          "paragraphText": "Le virage de la phénolphtaléine a lieu pour 20 mL de soude (Cb = 10⁻¹ mol/L) versés dans 50 mL de solution d'acide benzoïque.\nLe corrigé en déduit Ca = 4 × 10⁻² mol/L.",
+          "stepTitle": "La concentration de l'acide benzoïque",
+          "stepTheme": "La concentration de l'acide benzoïque",
+          "stepBadge": "La concentration de l'acide benzoïque",
+          "paragraphText": "Exemple : le virage de la phénolphtaléine a lieu pour 20 mL de soude (Cb = 10⁻¹ mol/L) versés dans 50 mL de solution d'acide benzoïque.\nOn en déduit Ca = Cb·Vb/Va = 4 × 10⁻² mol/L.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p06_q1",
             "type": "mcq",
-            "prompt": "La concentration de la solution d'acide benzoïque de la situation d'évaluation vaut :",
+            "prompt": "On dose 50 mL d'une solution d'acide benzoïque par la soude (Cb = 10⁻¹ mol/L) ; la phénolphtaléine vire pour 20 mL de soude versée. La concentration de la solution d'acide benzoïque vaut :",
             "options": [
               "4 × 10⁻² mol/L",
               "4 × 10⁻¹ mol/L",
@@ -1221,7 +1221,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "10⁻¹ mol/L"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La relation Ca = Cb·VbE/Va donne 4 × 10⁻² mol/L (corrigé de l'exercice 2)."
+            "explanation": "Ca = Cb·VbE/Va = 10⁻¹ × 20 / 50 = 4 × 10⁻² mol/L."
           }
         },
         {
@@ -1230,32 +1230,32 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTitle": "Le mélange à l'équivalence est basique",
           "stepTheme": "Le mélange à l'équivalence est basique",
           "stepBadge": "Le mélange à l'équivalence est basique",
-          "paragraphText": "À l'équivalence du dosage de l'acide benzoïque, tout l'acide est converti en ion benzoate.\nLe corrigé conclut : le mélange est basique, c'est une solution de benzoate de sodium.",
+          "paragraphText": "À l'équivalence du dosage de l'acide benzoïque, tout l'acide est converti en ion benzoate.\nLe mélange est donc basique : c'est une solution de benzoate de sodium.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p06_q2",
             "type": "mcq",
             "prompt": "À l'équivalence du dosage de l'acide benzoïque par la soude, le mélange est :",
             "options": [
               "Neutre",
-              "Basique (solution de benzoate de sodium)",
+              "Basique, car c'est une solution de benzoate de sodium",
               "Acide",
               "Une solution tampon"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Réponse 5 du corrigé : la base conjuguée de l'acide faible rend le mélange basique."
+            "explanation": "L'ion benzoate, base conjuguée de l'acide faible, rend le mélange basique à l'équivalence."
           }
         },
         {
           "stepNumber": 3,
           "stepKind": "methode",
-          "stepTitle": "Exercice 4 : la démarche en deux temps",
-          "stepTheme": "Exercice 4 : la démarche en deux temps",
-          "stepBadge": "Exercice 4 : la démarche en deux temps",
-          "paragraphText": "Dans l'exercice 4, on prélève 5 mL de vinaigre de la bouteille, on le dilue pour obtenir la solution S₁.\nOn dose ensuite 10 mL de S₁ par l'hydroxyde de potassium : on obtient d'abord C₁, puis la concentration de la bouteille par le facteur de dilution.",
+          "stepTitle": "Le vinaigre d'une bouteille : la démarche en deux temps",
+          "stepTheme": "Le vinaigre d'une bouteille : la démarche en deux temps",
+          "stepBadge": "Le vinaigre d'une bouteille : la démarche en deux temps",
+          "paragraphText": "Exemple : on prélève 5 mL du vinaigre d'une bouteille et on le dilue pour obtenir la solution S₁.\nOn dose ensuite 10 mL de S₁ par l'hydroxyde de potassium : on obtient d'abord C₁, puis la concentration de la bouteille par le facteur de dilution.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p06_q3",
             "type": "mcq",
-            "prompt": "Dans l'exercice 4, la concentration de la bouteille de vinaigre s'obtient à partir de C₁ par :",
+            "prompt": "On dilue un vinaigre pour obtenir une solution S₁, dont le dosage donne la concentration C₁. La concentration C₀ du vinaigre de la bouteille s'obtient à partir de C₁ par :",
             "options": [
               "C₀ = C₁, sans correction",
               "C₀ = C₁ divisée par le facteur de dilution",
@@ -1269,14 +1269,14 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "Exercice 4 : la concentration de la solution diluée",
-          "stepTheme": "Exercice 4 : la concentration de la solution diluée",
-          "stepBadge": "Exercice 4 : la concentration de la solution diluée",
-          "paragraphText": "Le changement de teinte de la phénolphtaléine est obtenu pour VE = 11,5 mL d'hydroxyde de potassium (C₂ = 10⁻² mol/L) versés dans 10 mL de S₁.\nLa solution calcule C₁ = 1,15 × 10⁻² mol/L.",
+          "stepTitle": "La concentration de la solution diluée S₁",
+          "stepTheme": "La concentration de la solution diluée S₁",
+          "stepBadge": "La concentration de la solution diluée S₁",
+          "paragraphText": "Exemple : le changement de teinte de la phénolphtaléine est obtenu pour VE = 11,5 mL d'hydroxyde de potassium (C₂ = 10⁻² mol/L) versés dans 10 mL de S₁.\nOn calcule C₁ = C₂·VE/V₁ = 1,15 × 10⁻² mol/L.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p06_q4",
             "type": "mcq",
-            "prompt": "La concentration C₁ de la solution diluée de l'exercice 4 vaut :",
+            "prompt": "On dose 10 mL d'une solution diluée de vinaigre S₁ par de l'hydroxyde de potassium (C₂ = 10⁻² mol/L) ; l'équivalence est obtenue pour VE = 11,5 mL. La concentration C₁ vaut :",
             "options": [
               "1,15 × 10⁻³ mol/L",
               "10⁻² mol/L",
@@ -1284,7 +1284,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "1,15 × 10⁻² mol/L"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "La relation C₁ = C₂·VE/V donne 1,15 × 10⁻² mol/L (solution de l'exercice 4)."
+            "explanation": "C₁ = C₂·VE/V₁ = 10⁻² × 11,5 / 10 = 1,15 × 10⁻² mol/L."
           }
         },
         {
@@ -1305,7 +1305,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "En divisant par le facteur de dilution"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la démarche du §II.6.2 (C₀ = 10 × Ca) et de l'exercice 4 : la solution mère est plus concentrée que la solution dosée."
+            "explanation": "La dilution conserve la quantité de matière : la solution mère est k fois plus concentrée que la solution dosée, donc C₀ = k × Ca (par exemple 10 × 0,13 = 1,3 mol/L)."
           }
         },
         {
@@ -1314,7 +1314,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTitle": "L'intérêt du dosage",
           "stepTheme": "L'intérêt du dosage",
           "stepBadge": "L'intérêt du dosage",
-          "paragraphText": "Le résumé conclut la leçon sur l'intérêt du dosage : déterminer la concentration molaire volumique d'une espèce chimique présente dans une solution.\nC'est ainsi que l'élève de la situation d'apprentissage peut vérifier la teneur en acide éthanoïque du vinaigre.",
+          "paragraphText": "L'intérêt du dosage : déterminer la concentration molaire volumique d'une espèce chimique présente dans une solution.\nC'est ainsi qu'on peut vérifier la teneur en acide éthanoïque d'un vinaigre du commerce.",
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p06_q6",
             "type": "mcq",
@@ -1326,7 +1326,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
               "Sa masse volumique uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'objectif de la situation d'apprentissage : contrôler la teneur réelle du produit commercial."
+            "explanation": "Le dosage permet de contrôler la teneur réelle en acide éthanoïque d'un vinaigre du commerce."
           }
         }
       ],
@@ -1334,7 +1334,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l11_dosage_p06_q1",
           "type": "mcq",
-          "prompt": "La concentration de la solution d'acide benzoïque de la situation d'évaluation vaut :",
+          "prompt": "On dose 50 mL d'une solution d'acide benzoïque par la soude (Cb = 10⁻¹ mol/L) ; la phénolphtaléine vire pour 20 mL de soude versée. La concentration de la solution d'acide benzoïque vaut :",
           "options": [
             "4 × 10⁻² mol/L",
             "4 × 10⁻¹ mol/L",
@@ -1342,7 +1342,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "10⁻¹ mol/L"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La relation Ca = Cb·VbE/Va donne 4 × 10⁻² mol/L (corrigé de l'exercice 2)."
+          "explanation": "Ca = Cb·VbE/Va = 10⁻¹ × 20 / 50 = 4 × 10⁻² mol/L."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p06_q2",
@@ -1350,17 +1350,17 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "prompt": "À l'équivalence du dosage de l'acide benzoïque par la soude, le mélange est :",
           "options": [
             "Neutre",
-            "Basique (solution de benzoate de sodium)",
+            "Basique, car c'est une solution de benzoate de sodium",
             "Acide",
             "Une solution tampon"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Réponse 5 du corrigé : la base conjuguée de l'acide faible rend le mélange basique."
+          "explanation": "L'ion benzoate, base conjuguée de l'acide faible, rend le mélange basique à l'équivalence."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p06_q3",
           "type": "mcq",
-          "prompt": "Dans l'exercice 4, la concentration de la bouteille de vinaigre s'obtient à partir de C₁ par :",
+          "prompt": "On dilue un vinaigre pour obtenir une solution S₁, dont le dosage donne la concentration C₁. La concentration C₀ du vinaigre de la bouteille s'obtient à partir de C₁ par :",
           "options": [
             "C₀ = C₁, sans correction",
             "C₀ = C₁ divisée par le facteur de dilution",
@@ -1373,7 +1373,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l11_dosage_p06_q4",
           "type": "mcq",
-          "prompt": "La concentration C₁ de la solution diluée de l'exercice 4 vaut :",
+          "prompt": "On dose 10 mL d'une solution diluée de vinaigre S₁ par de l'hydroxyde de potassium (C₂ = 10⁻² mol/L) ; l'équivalence est obtenue pour VE = 11,5 mL. La concentration C₁ vaut :",
           "options": [
             "1,15 × 10⁻³ mol/L",
             "10⁻² mol/L",
@@ -1381,7 +1381,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "1,15 × 10⁻² mol/L"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "La relation C₁ = C₂·VE/V donne 1,15 × 10⁻² mol/L (solution de l'exercice 4)."
+          "explanation": "C₁ = C₂·VE/V₁ = 10⁻² × 11,5 / 10 = 1,15 × 10⁻² mol/L."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p06_q5",
@@ -1394,7 +1394,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "En divisant par le facteur de dilution"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la démarche du §II.6.2 (C₀ = 10 × Ca) et de l'exercice 4 : la solution mère est plus concentrée que la solution dosée."
+          "explanation": "La dilution conserve la quantité de matière : la solution mère est k fois plus concentrée que la solution dosée, donc C₀ = k × Ca (par exemple 10 × 0,13 = 1,3 mol/L)."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p06_q6",
@@ -1407,7 +1407,7 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "Sa masse volumique uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'objectif de la situation d'apprentissage : contrôler la teneur réelle du produit commercial."
+          "explanation": "Le dosage permet de contrôler la teneur réelle en acide éthanoïque d'un vinaigre du commerce."
         }
       ]
     }

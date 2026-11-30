@@ -53,7 +53,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
               "Un recueil de proverbes"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Imagination et prose : les deux traits de la définition de la séance 1."
+            "explanation": "Imagination et prose : ce sont les deux traits de la définition du roman."
           }
         },
         {
@@ -95,7 +95,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
               "De correspondance administrative"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les trois fonctions énumérées par la séance 1."
+            "explanation": "Le roman est devenu un outil de réflexion, de connaissance et d’enseignement."
           }
         },
         {
@@ -153,7 +153,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
             "Un recueil de proverbes"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Imagination et prose : les deux traits de la définition de la séance 1."
+          "explanation": "Imagination et prose : ce sont les deux traits de la définition du roman."
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p01_q2",
@@ -179,7 +179,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
             "De correspondance administrative"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les trois fonctions énumérées par la séance 1."
+          "explanation": "Le roman est devenu un outil de réflexion, de connaissance et d’enseignement."
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p01_q4",
@@ -407,16 +407,16 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
       "order": 3,
       "title": "L’espace et le temps dans un roman",
       "summary": "Un espace fictif ou réel qui donne l’illusion du réel, et un temps malléable ancré par des indicateurs temporels.",
-      "conceptExplanation": "L’espace romanesque est l’univers imaginaire, fictif où évoluent les personnages. Le romancier peut décrire ces espaces fictifs pour ancrer le récit dans le réel et donner l’illusion du réel. Exemple : Gbagbokaha dans Pour le bonheur des miens de Macaire Etty. Certains romans évoquent des espaces réels, comme Thiès dans Les Bouts de bois de Dieu de Sembène Ousmane.\nLe temps romanesque est malléable, réversible, raccourci. Mais les indicateurs temporels permettent d’ancrer le récit dans le réel. Exemple de la leçon : la grève des cheminots a duré un mois dans le roman Les Bouts de bois de Dieu, au lieu de trois mois.\nDans l’exercice d’évaluation, les indices qui rendent réels les faits fictifs du texte de Tierno Monénembo sont les indicateurs spatio-temporels : « avant le chant du coq », « vers l’est », « des monts », « des pentes », « sept jours », « sept nuits », « sous le soleil », « dans la bourrasque ».",
+      "conceptExplanation": "L’espace romanesque est l’univers imaginaire, fictif où évoluent les personnages. Le romancier peut décrire ces espaces fictifs pour ancrer le récit dans le réel et donner l’illusion du réel. Exemple : Gbagbokaha dans Pour le bonheur des miens de Macaire Etty. Certains romans évoquent des espaces réels, comme Thiès dans Les Bouts de bois de Dieu de Sembène Ousmane.\nLe temps romanesque est malléable, réversible, raccourci. Mais les indicateurs temporels permettent d’ancrer le récit dans le réel. Exemple : la grève des cheminots a duré un mois dans le roman Les Bouts de bois de Dieu, au lieu de trois mois.\nExemple : dans un texte de Tierno Monénembo où Samba marche longuement, les indices qui rendent réels les faits fictifs sont les indicateurs spatio-temporels : « avant le chant du coq », « vers l’est », « des monts », « des pentes », « sept jours », « sept nuits », « sous le soleil », « dans la bourrasque ».",
       "keyRule": "Espace fictif décrit pour l’illusion du réel ; temps malléable mais ancré par les indicateurs temporels.",
       "formulas": [],
       "workedExample": {
         "title": "Les indices de réel chez Monénembo",
-        "statement": "Texte d’évaluation : Samba marche « avant le chant du coq », « vers l’est », pendant « sept jours » et « sept nuits ». Quels indices rendent réels ces faits fictifs, selon le traitement de l’exercice ?",
+        "statement": "Dans un texte de Tierno Monénembo, Samba marche « avant le chant du coq », « vers l’est », pendant « sept jours » et « sept nuits », « sous le soleil » et « dans la bourrasque ». Quels indices rendent réels ces faits fictifs ?",
         "methodSteps": [
           "Relever les marques de lieu : vers l’est, des monts, des pentes, des fleuves.",
           "Relever les marques de temps : avant le chant du coq, sept jours, sept nuits, sous le soleil, dans la bourrasque.",
-          "Conclusion du corrigé : ce sont les indicateurs spatio-temporels qui rendent réels les faits fictifs."
+          "Conclusion : ce sont les indicateurs spatio-temporels qui rendent réels les faits fictifs."
         ],
         "conclusion": "Espace et temps précis donnent au récit fictif l’illusion du réel."
       },
@@ -511,11 +511,11 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "stepTitle": "Les indicateurs spatio-temporels",
           "stepTheme": "Les indicateurs spatio-temporels",
           "stepBadge": "Les indicateurs spatio-temporels",
-          "paragraphText": "Exemple du corrigé : « avant le chant du coq », « vers l’est », « sept jours », « sept nuits ».\nCes indicateurs temporels et spatiaux permettent d’ancrer le récit dans le réel, malgré la malléabilité du temps romanesque.",
+          "paragraphText": "Exemple : chez Tierno Monénembo, on relève « avant le chant du coq », « vers l’est », « sept jours », « sept nuits ».\nCes indicateurs temporels et spatiaux permettent d’ancrer le récit dans le réel, malgré la malléabilité du temps romanesque.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p03_q5",
             "type": "mcq",
-            "prompt": "Selon le corrigé de l’exercice, les indicateurs temporels servent à :",
+            "prompt": "Dans un texte de Tierno Monénembo, Samba marche « avant le chant du coq », « vers l’est », pendant « sept jours » et « sept nuits ». Ces indicateurs temporels servent à :",
             "options": [
               "Supprimer l’illusion du réel",
               "Ancrer le récit dans le réel",
@@ -523,7 +523,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
               "Indiquer les chapitres"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ancrage dans le réel : fonction des indicateurs temporels rappelée par la séance et le corrigé."
+            "explanation": "Des repères précis de moment, de durée et de lieu donnent au lecteur l’impression que les faits ont vraiment eu lieu : ils ancrent le récit dans le réel."
           }
         }
       ],
@@ -583,7 +583,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p03_q5",
           "type": "mcq",
-          "prompt": "Selon le corrigé de l’exercice, les indicateurs temporels servent à :",
+          "prompt": "Dans un texte de Tierno Monénembo, Samba marche « avant le chant du coq », « vers l’est », pendant « sept jours » et « sept nuits ». Ces indicateurs temporels servent à :",
           "options": [
             "Supprimer l’illusion du réel",
             "Ancrer le récit dans le réel",
@@ -591,7 +591,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
             "Indiquer les chapitres"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ancrage dans le réel : fonction des indicateurs temporels rappelée par la séance et le corrigé."
+          "explanation": "Des repères précis de moment, de durée et de lieu donnent au lecteur l’impression que les faits ont vraiment eu lieu : ils ancrent le récit dans le réel."
         }
       ]
     },
@@ -600,12 +600,12 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
       "order": 4,
       "title": "Les modes de narration et la focalisation",
       "summary": "Distinguer narrateur et auteur, puis reconnaître les focalisations zéro, interne et externe.",
-      "conceptExplanation": "Les modes de narration sont la manière dont les faits sont racontés, c’est-à-dire la position que prend le narrateur pour raconter son histoire. Le narrateur est un être fictif qui se différencie de l’auteur, personne réelle qui a écrit le livre. Pour analyser la position du narrateur, on se sert de la focalisation. Le narrateur peut adopter trois positions dans le récit.\nSi le narrateur sait tout et voit tout de l’action, et que sa position est supérieure à celle de ses personnages, la focalisation est dite zéro. Si le narrateur a la même vision, les mêmes sensations et les mêmes sentiments que son personnage, sa position est égale à celle de son personnage : on parle de focalisation interne. Si le narrateur est extérieur à l’action, en position de témoin neutre, on parle de focalisation externe.\nDans l’exercice d’évaluation, le narrateur du texte de Tierno Monénembo a une position de focalisation zéro, de supériorité par rapport à son personnage : il voit tout et sait tout du parcours et des pensées de Samba.",
+      "conceptExplanation": "Les modes de narration sont la manière dont les faits sont racontés, c’est-à-dire la position que prend le narrateur pour raconter son histoire. Le narrateur est un être fictif qui se différencie de l’auteur, personne réelle qui a écrit le livre. Pour analyser la position du narrateur, on se sert de la focalisation. Le narrateur peut adopter trois positions dans le récit.\nSi le narrateur sait tout et voit tout de l’action, et que sa position est supérieure à celle de ses personnages, la focalisation est dite zéro. Si le narrateur a la même vision, les mêmes sensations et les mêmes sentiments que son personnage, sa position est égale à celle de son personnage : on parle de focalisation interne. Si le narrateur est extérieur à l’action, en position de témoin neutre, on parle de focalisation externe.\nExemple : dans un texte de Tierno Monénembo, le narrateur suit la marche de Samba et connaît ses pensées : il a une position de focalisation zéro, de supériorité par rapport à son personnage, car il voit tout et sait tout du parcours et des pensées de Samba.",
       "keyRule": "Focalisation zéro : le narrateur sait tout ; interne : il voit comme le personnage ; externe : il reste témoin neutre.",
       "formulas": [],
       "workedExample": {
         "title": "La focalisation du texte de Monénembo",
-        "statement": "Le narrateur décrit la marche de Samba et connaît ses pensées sereines de jeune circoncis. Quelle est sa position, selon le traitement de l’exercice ?",
+        "statement": "Dans un texte de Tierno Monénembo, le narrateur décrit la marche de Samba et connaît ses pensées sereines de jeune circoncis. Quelle est la position du narrateur ?",
         "methodSteps": [
           "Le narrateur voit tout du parcours : monts, pentes, fleuves, sept jours et sept nuits.",
           "Il sait aussi tout de l’intérieur du personnage : ses pensées et sa confiance.",
@@ -704,7 +704,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "stepTitle": "Le parcours de Samba",
           "stepTheme": "Le parcours de Samba",
           "stepBadge": "Le parcours de Samba",
-          "paragraphText": "Exemple du corrigé : le narrateur suit Samba partout et connaît ses pensées sereines liées à sa circoncision.\nLe traitement de l’exercice conclut à une focalisation zéro, position de supériorité du narrateur.",
+          "paragraphText": "Exemple : chez Tierno Monénembo, le narrateur suit Samba partout et connaît ses pensées sereines liées à sa circoncision.\nIl sait tout de son personnage : c’est une focalisation zéro, position de supériorité du narrateur.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p04_q5",
             "type": "mcq",
@@ -716,7 +716,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
               "L’absence de narrateur"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Connaître les pensées du personnage dépasse le témoin neutre : c’est le zéro du corrigé."
+            "explanation": "Connaître les pensées du personnage dépasse le rôle de témoin neutre : le narrateur sait tout, c’est la focalisation zéro."
           }
         }
       ],
@@ -784,7 +784,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
             "L’absence de narrateur"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Connaître les pensées du personnage dépasse le témoin neutre : c’est le zéro du corrigé."
+          "explanation": "Connaître les pensées du personnage dépasse le rôle de témoin neutre : le narrateur sait tout, c’est la focalisation zéro."
         }
       ]
     },
@@ -793,16 +793,16 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
       "order": 5,
       "title": "Le roman historique et le roman autobiographique",
       "summary": "Deux sous-genres : emprunter son sujet au passé historique, ou retracer la vie de l’auteur ou d’une personne réelle.",
-      "conceptExplanation": "Dans la deuxième moitié du XVIIe siècle, on voit apparaître un nouveau type de roman d’un style réaliste : le roman historique. Ces romans empruntent leur sujet au passé historique. Exemple : La Princesse de Clèves de Madame de Lafayette. Le roman historique africain ressuscite les exploits des hommes du passé, le passé glorieux d’un peuple à travers ses héros. Exemples : Soundjata Kéita ou l’épopée mandingue de Djibril Tamsir Niane ; Le Crépuscule des temps anciens de Nazi Boni.\nLe roman autobiographique retrace la vie individuelle de l’auteur ou d’une personne réelle. Exemple : L’Enfant noir de Camara Laye. Il peut aussi relever de la fiction, à travers un personnage fictif qui raconte sa vie individuelle à la première personne. Exemples donnés par la leçon : L’Étranger d’Albert Camus ; Pour le bonheur des miens de Macaire Etty.\nDans l’exercice d’évaluation, l’extrait de Oui mon Commandant ! d’Amadou Hampâté Bâ est traité comme un roman autobiographique, caractérisé par une narration à la première personne marquée par les pronoms « je » et « nous ».",
+      "conceptExplanation": "Dans la deuxième moitié du XVIIe siècle, on voit apparaître un nouveau type de roman d’un style réaliste : le roman historique. Ces romans empruntent leur sujet au passé historique. Exemple : La Princesse de Clèves de Madame de Lafayette. Le roman historique africain ressuscite les exploits des hommes du passé, le passé glorieux d’un peuple à travers ses héros. Exemples : Soundjata Kéita ou l’épopée mandingue de Djibril Tamsir Niane ; Le Crépuscule des temps anciens de Nazi Boni.\nLe roman autobiographique retrace la vie individuelle de l’auteur ou d’une personne réelle. Exemple : L’Enfant noir de Camara Laye. Il peut aussi relever de la fiction, à travers un personnage fictif qui raconte sa vie individuelle à la première personne. Exemples : L’Étranger d’Albert Camus ; Pour le bonheur des miens de Macaire Etty.\nExemple : un extrait de Oui mon Commandant ! d’Amadou Hampâté Bâ (« Je ne devais jamais rencontrer Wangrin… nous retournâmes ensemble à Ouagadougou. ») relève du roman autobiographique, caractérisé par une narration à la première personne marquée par les pronoms « je » et « nous ».",
       "keyRule": "Historique égale sujet emprunté au passé ; autobiographique égale vie de l’auteur retracée, souvent à la première personne.",
       "formulas": [],
       "workedExample": {
         "title": "Reconnaître l’autobiographique chez Hampâté Bâ",
-        "statement": "Extrait d’évaluation : « Je ne devais jamais rencontrer Wangrin… nous retournâmes ensemble à Ouagadougou. » À quel sous-genre le corrigé rattache-t-il ce texte, et à quel indice ?",
+        "statement": "Extrait de Oui mon Commandant ! d’Amadou Hampâté Bâ : « Je ne devais jamais rencontrer Wangrin… nous retournâmes ensemble à Ouagadougou. » À quel sous-genre romanesque rattacher ce texte, et grâce à quel indice ?",
         "methodSteps": [
           "Le narrateur parle de sa propre vie et de son séjour en Haute-Volta.",
           "La narration est à la première personne : pronoms « je » et « nous ».",
-          "Conclusion du corrigé : extrait d’un roman autobiographique."
+          "Conclusion : extrait d’un roman autobiographique."
         ],
         "conclusion": "Vie de l’auteur racontée à la première personne : signature du roman autobiographique."
       },
@@ -867,7 +867,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
               "Roman autobiographique"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est l’exemple occidental du roman historique dans la séance 2."
+            "explanation": "La Princesse de Clèves est l’exemple occidental de roman historique ; Soundjata et Le Crépuscule des temps anciens en sont des exemples africains."
           }
         },
         {
@@ -951,7 +951,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
             "Roman autobiographique"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est l’exemple occidental du roman historique dans la séance 2."
+          "explanation": "La Princesse de Clèves est l’exemple occidental de roman historique ; Soundjata et Le Crépuscule des temps anciens en sont des exemples africains."
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p05_q4",
@@ -1090,11 +1090,11 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "stepTitle": "Deux branches, un même sous-genre",
           "stepTheme": "Deux branches, un même sous-genre",
           "stepBadge": "Deux branches, un même sous-genre",
-          "paragraphText": "Propriété : le roman d’analyse fait deux sortes d’analyses, psychologique et des mœurs.\nLa séance les présente comme les deux branches d’un même sous-genre romanesque.",
+          "paragraphText": "Propriété : le roman d’analyse fait deux sortes d’analyses, psychologique et des mœurs.\nCe sont les deux branches d’un même sous-genre romanesque.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p06_q5",
             "type": "mcq",
-            "prompt": "Le roman d’analyse comprend exactement, selon la séance :",
+            "prompt": "Le roman d’analyse comprend exactement :",
             "options": [
               "Trois branches : historique, psychologique, mœurs",
               "Une seule branche indifférenciée",
@@ -1102,7 +1102,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
               "Quatre branches saisonnières"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Deux sortes d’analyses : c’est l’architecture donnée par la séance 2."
+            "explanation": "Deux sortes d’analyses : l’analyse psychologique et l’analyse des mœurs."
           }
         }
       ],
@@ -1162,7 +1162,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p06_q5",
           "type": "mcq",
-          "prompt": "Le roman d’analyse comprend exactement, selon la séance :",
+          "prompt": "Le roman d’analyse comprend exactement :",
           "options": [
             "Trois branches : historique, psychologique, mœurs",
             "Une seule branche indifférenciée",
@@ -1170,7 +1170,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
             "Quatre branches saisonnières"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Deux sortes d’analyses : c’est l’architecture donnée par la séance 2."
+          "explanation": "Deux sortes d’analyses : l’analyse psychologique et l’analyse des mœurs."
         }
       ]
     },
@@ -1179,18 +1179,18 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
       "order": 7,
       "title": "Le nouveau roman",
       "summary": "Remise en cause du roman traditionnel : personnages anonymes, action limitée, ordre temporel bouleversé, primat du travail de l’écriture.",
-      "conceptExplanation": "Le nouveau roman est né dans les années 1950-1960 en Occident, avec notamment la remise en cause du roman traditionnel et de la notion de héros, de l’omniscience de l’écrivain, de la cohérence psychologique des personnages et de la vraisemblance. Ce qui compte pour les écrivains du nouveau roman, c’est le travail de l’écriture : leurs personnages sont anonymes, sans caractère prononcé, sans apparence physique, souvent même sans nom ; les thèmes sont banals, l’action est limitée à des événements sans importance, l’ordre temporel est bouleversé.\nExemples : La Jalousie de Robbe-Grillet ; Les Gommes — la leçon attribue ce titre à Michel Butor, et cite aussi La Modification de Michel Butor dans l’exercice d’évaluation.\nLe nouveau roman africain, pour sa part, est une libération de l’art qui s’appuie sur l’oralité de la tradition orale. Exemples : Le Temps de Tamango et Le Cavalier et son ombre de Boubacar Boris Diop. Dans l’exercice corrigé, l’extrait de La Modification est reconnu comme nouveau roman : le narrateur invite le lecteur, par le pronom « vous », à être témoin de l’action, et les personnages sont sans caractères prononcés et anonymes.",
+      "conceptExplanation": "Le nouveau roman est né dans les années 1950-1960 en Occident, avec notamment la remise en cause du roman traditionnel et de la notion de héros, de l’omniscience de l’écrivain, de la cohérence psychologique des personnages et de la vraisemblance. Ce qui compte pour les écrivains du nouveau roman, c’est le travail de l’écriture : leurs personnages sont anonymes, sans caractère prononcé, sans apparence physique, souvent même sans nom ; les thèmes sont banals, l’action est limitée à des événements sans importance, l’ordre temporel est bouleversé.\nExemples : La Jalousie et Les Gommes d’Alain Robbe-Grillet ; La Modification de Michel Butor.\nLe nouveau roman africain, pour sa part, est une libération de l’art qui s’appuie sur l’oralité de la tradition orale. Exemples : Le Temps de Tamango et Le Cavalier et son ombre de Boubacar Boris Diop. Exemple : un extrait de La Modification se reconnaît comme nouveau roman : le narrateur invite le lecteur, par le pronom « vous », à être témoin de l’action, et les personnages sont sans caractères prononcés et anonymes.",
       "keyRule": "Nouveau roman égale écriture d’abord : héros remis en cause, personnages anonymes, temps bouleversé.",
       "formulas": [],
       "workedExample": {
         "title": "Reconnaître La Modification comme nouveau roman",
-        "statement": "Extrait d’évaluation : une voiture suit une route, le texte s’adresse au lecteur par « vous », sans personnages caractérisés. Pourquoi le corrigé parle-t-il de nouveau roman ?",
+        "statement": "Dans un extrait de La Modification de Michel Butor, le texte décrit un trajet, s’adresse au lecteur par « vous », et les personnages ne sont ni nommés ni caractérisés. Pourquoi peut-on parler de nouveau roman ?",
         "methodSteps": [
           "Le narrateur invite le lecteur à être témoin de l’action, à voir ce qu’il voit, par l’emploi du pronom « vous ».",
           "Les personnages sont sans caractères prononcés et sont anonymes.",
           "Ces traits correspondent à la remise en cause du roman traditionnel décrite dans la séance."
         ],
-        "conclusion": "Personnages anonymes et lecteur témoin : les marques du nouveau roman selon le corrigé."
+        "conclusion": "Personnages anonymes et lecteur rendu témoin par le « vous » : ce sont les marques du nouveau roman."
       },
       "structuredSteps": [
         {
@@ -1211,7 +1211,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
               "En Afrique dans les années 2000"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Dates et lieu de naissance donnés par la séance 2."
+            "explanation": "Le nouveau roman naît en Occident dans les années 1950-1960."
           }
         },
         {
@@ -1311,7 +1311,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
             "En Afrique dans les années 2000"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Dates et lieu de naissance donnés par la séance 2."
+          "explanation": "Le nouveau roman naît en Occident dans les années 1950-1960."
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p07_q2",

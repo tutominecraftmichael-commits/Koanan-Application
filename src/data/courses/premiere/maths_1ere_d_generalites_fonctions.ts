@@ -22,8 +22,8 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
       "keyRule": "Dans une application, chaque élément de départ a exactement une image : c’est le point de départ de toute la leçon.",
       "formulas": [],
       "workedExample": {
-        "title": "La correspondance « salaire » de la situation d’apprentissage",
-        "statement": "Dans la PME de la situation d’apprentissage, le directeur est payé 200 000 francs, le comptable 150 000 francs et chacun des autres employés 70 000 francs. La correspondance qui à chaque personne associe son salaire est-elle une application ?",
+        "title": "La correspondance « salaire » dans une entreprise",
+        "statement": "Dans une PME, le directeur est payé 200 000 francs, le comptable 150 000 francs et chacun des autres employés 70 000 francs. La correspondance qui à chaque personne associe son salaire est-elle une application ?",
         "methodSteps": [
           "Chaque personne de la PME reçoit un salaire et un seul.",
           "La correspondance associe donc à tout élément de l’ensemble des employés un unique élément de l’ensemble des salaires.",
@@ -255,7 +255,7 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Injectivité de $f(x) = \\frac{2x + 1}{x - 1}$ (exercice de fixation)",
+        "title": "Injectivité de $f(x) = \\frac{2x + 1}{x - 1}$",
         "statement": "On considère l’application $f$ de $\\mathbb{R} \\setminus \\{1\\}$ vers $\\mathbb{R}$ définie par $f(x) = \\frac{2x + 1}{x - 1}$. Justifie que $f$ est injective.",
         "methodSteps": [
           "Soit $a$ et $b$ deux éléments de $\\mathbb{R} \\setminus \\{1\\}$ tels que $f(a) = f(b)$.",
@@ -292,11 +292,11 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Le critère des images égales",
           "stepTheme": "Le critère des images égales",
           "stepBadge": "Le critère des images égales",
-          "paragraphText": "• Propriété de la leçon : $f$ est une injection si et seulement si, pour tous $a$ et $b$ éléments de $E$, $f(a) = f(b)$ implique $a = b$.\nC’est le critère utilisé dans l’exercice de fixation de la leçon.",
+          "paragraphText": "• Propriété : $f$ est une injection si et seulement si, pour tous $a$ et $b$ éléments de $E$, $f(a) = f(b)$ implique $a = b$.\nC’est le critère le plus pratique pour démontrer une injectivité.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p02_q2",
             "type": "mcq",
-            "prompt": "D’après le critère de la leçon, $f$ est injective si $f(a) = f(b)$ implique toujours :",
+            "prompt": "D’après le critère d’injectivité, $f$ est injective si $f(a) = f(b)$ implique toujours :",
             "options": [
               "$a = -b$",
               "$a = b$",
@@ -355,11 +355,11 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Démontrer une injectivité",
           "stepTheme": "Démontrer une injectivité",
           "stepBadge": "Démontrer une injectivité",
-          "paragraphText": "• Exercice de fixation de la leçon : pour $f(x) = \\frac{2x + 1}{x - 1}$ sur $\\mathbb{R} \\setminus \\{1\\}$, l’égalité $f(a) = f(b)$ conduit à $3a = 3b$.\nOn en déduit $a = b$, ce qui prouve l’injectivité de $f$.",
+          "paragraphText": "• Exemple : pour $f(x) = \\frac{2x + 1}{x - 1}$ sur $\\mathbb{R} \\setminus \\{1\\}$, l’égalité $f(a) = f(b)$ conduit à $3a = 3b$.\nOn en déduit $a = b$, ce qui prouve l’injectivité de $f$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p02_q5",
             "type": "mcq",
-            "prompt": "Dans la démonstration de la leçon pour $f(x) = \\frac{2x + 1}{x - 1}$, l’égalité $f(a) = f(b)$ conduit à :",
+            "prompt": "Pour $f(x) = \\frac{2x + 1}{x - 1}$ sur $\\mathbb{R} \\setminus \\{1\\}$, l’égalité $f(a) = f(b)$ conduit, après produit en croix, à :",
             "options": [
               "$a = -b$",
               "$3a = 3b$, donc $a = b$",
@@ -409,7 +409,7 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p02_q2",
           "type": "mcq",
-          "prompt": "D’après le critère de la leçon, $f$ est injective si $f(a) = f(b)$ implique toujours :",
+          "prompt": "D’après le critère d’injectivité, $f$ est injective si $f(a) = f(b)$ implique toujours :",
           "options": [
             "$a = -b$",
             "$a = b$",
@@ -448,7 +448,7 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p02_q5",
           "type": "mcq",
-          "prompt": "Dans la démonstration de la leçon pour $f(x) = \\frac{2x + 1}{x - 1}$, l’égalité $f(a) = f(b)$ conduit à :",
+          "prompt": "Pour $f(x) = \\frac{2x + 1}{x - 1}$ sur $\\mathbb{R} \\setminus \\{1\\}$, l’égalité $f(a) = f(b)$ conduit, après produit en croix, à :",
           "options": [
             "$a = -b$",
             "$3a = 3b$, donc $a = b$",
@@ -482,7 +482,7 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
       "keyRule": "Surjective : aucune valeur d’arrivée oubliée ; chaque $b$ doit avoir au moins un antécédent.",
       "formulas": [],
       "workedExample": {
-        "title": "Surjectivité de $f(x) = x^2 + 1$ (exercice de fixation)",
+        "title": "Surjectivité de $f(x) = x^2 + 1$",
         "statement": "On considère l’application $f$ de $\\mathbb{R}$ vers $[1 ; +\\infty[$ définie par $f(x) = x^2 + 1$. Justifie que $f$ est surjective.",
         "methodSteps": [
           "Soit $y$ un élément de $[1 ; +\\infty[$.",
@@ -709,7 +709,7 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
       "keyRule": "Bijective = injective + surjective : exactement un antécédent pour chaque élément d’arrivée.",
       "formulas": [],
       "workedExample": {
-        "title": "Bijectivité de $f(x) = x^2$ sur $]-\\infty ; 0]$ (exercice de fixation)",
+        "title": "Bijectivité de $f(x) = x^2$ sur $]-\\infty ; 0]$",
         "statement": "On considère l’application $f$ de $]-\\infty ; 0]$ vers $[0 ; +\\infty[$ définie par $f(x) = x^2$. Justifie que $f$ est bijective.",
         "methodSteps": [
           "Soit $y$ un élément de $[0 ; +\\infty[$ : l’équation $x^2 = y$ donne $x = -\\sqrt{y}$ ou $x = \\sqrt{y}$.",
@@ -972,11 +972,11 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "name": "Réciproque de la racine carrée",
           "formula": "f : x \\mapsto \\sqrt{x} \\quad \\text{et} \\quad f^{-1} : x \\mapsto x^2",
-          "note": "Sur $\\mathbb{R}_+$, d’après l’exercice de fixation de la leçon."
+          "note": "Sur $\\mathbb{R}_+$."
         }
       ],
       "workedExample": {
-        "title": "La réciproque de $f(x) = \\sqrt{x}$ (exercice de fixation)",
+        "title": "La réciproque de $f(x) = \\sqrt{x}$",
         "statement": "Soit l’application bijective $f$ de $\\mathbb{R}_+$ vers $\\mathbb{R}_+$ définie par $f(x) = \\sqrt{x}$. Détermine sa bijection réciproque.",
         "methodSteps": [
           "Soit $b \\in \\mathbb{R}_+$ tel que $f(x) = b$ : alors $\\sqrt{x} = b$, donc $x = b^2$.",
@@ -1076,7 +1076,7 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "La réciproque de la racine carrée",
           "stepTheme": "La réciproque de la racine carrée",
           "stepBadge": "La réciproque de la racine carrée",
-          "paragraphText": "• Exercice de fixation de la leçon : la bijection $f$ de $\\mathbb{R}_+$ vers $\\mathbb{R}_+$ définie par $f(x) = \\sqrt{x}$ a pour réciproque $f^{-1}(x) = x^2$.\nOn le retrouve en résolvant $\\sqrt{x} = b$, qui donne $x = b^2$.",
+          "paragraphText": "• Exemple : la bijection $f$ de $\\mathbb{R}_+$ vers $\\mathbb{R}_+$ définie par $f(x) = \\sqrt{x}$ a pour réciproque $f^{-1}(x) = x^2$.\nOn le retrouve en résolvant $\\sqrt{x} = b$, qui donne $x = b^2$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p05_q5",
             "type": "mcq",
@@ -1476,7 +1476,7 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Composer $f(x) = \\frac{1}{x^2}$ et $g(x) = \\frac{x + 2}{x - 1}$ (exercice de fixation)",
+        "title": "Composer $f(x) = \\frac{1}{x^2}$ et $g(x) = \\frac{x + 2}{x - 1}$",
         "statement": "Soit $f$ et $g$ les fonctions de $\\mathbb{R}$ vers $\\mathbb{R}$ définies par $f(x) = \\frac{1}{x^2}$ et $g(x) = \\frac{x + 2}{x - 1}$. Détermine l’ensemble de définition de $g \\circ f$, puis explicite $g \\circ f(x)$.",
         "methodSteps": [
           "On a $D_f = \\mathbb{R} \\setminus \\{0\\}$ et $D_g = \\mathbb{R} \\setminus \\{1\\}$.",
@@ -1555,7 +1555,7 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Justifier que $x^2 + 1 \\geq 2x$",
           "stepTheme": "Justifier que $x^2 + 1 \\geq 2x$",
           "stepBadge": "Justifier que $x^2 + 1 \\geq 2x$",
-          "paragraphText": "• Exercice de fixation de la leçon : pour tout réel $x$, $x^2 + 1 - 2x = (x - 1)^2 \\geq 0$.\nDonc $x^2 + 1 \\geq 2x$ pour tout $x \\in \\mathbb{R}$.",
+          "paragraphText": "• Exemple : pour tout réel $x$, $x^2 + 1 - 2x = (x - 1)^2 \\geq 0$.\nDonc $x^2 + 1 \\geq 2x$ pour tout $x \\in \\mathbb{R}$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p07_q4",
             "type": "mcq",
@@ -1597,7 +1597,7 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "L’ensemble de définition d’une composée",
           "stepTheme": "L’ensemble de définition d’une composée",
           "stepBadge": "L’ensemble de définition d’une composée",
-          "paragraphText": "• D’après la leçon : $x \\in D_{g \\circ f}$ si et seulement si $x \\in D_f$ et $f(x) \\in D_g$.\nDans l’exercice de fixation, pour $f(x) = \\frac{1}{x^2}$ et $g(x) = \\frac{x + 2}{x - 1}$, on obtient $D_{g \\circ f} = \\mathbb{R} \\setminus \\{-1 ; 0 ; 1\\}$.",
+          "paragraphText": "• Propriété : $x \\in D_{g \\circ f}$ si et seulement si $x \\in D_f$ et $f(x) \\in D_g$.\nExemple : pour $f(x) = \\frac{1}{x^2}$ et $g(x) = \\frac{x + 2}{x - 1}$, on obtient $D_{g \\circ f} = \\mathbb{R} \\setminus \\{-1 ; 0 ; 1\\}$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p07_q6",
             "type": "mcq",
@@ -1737,8 +1737,8 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
       "keyRule": "Un décalage dans la formule devient un déplacement de la courbe : translation pour les décalages, symétrie pour les changements de signe.",
       "formulas": [],
       "workedExample": {
-        "title": "Construire la courbe de $g(x) = f(x - 3) + 1$ (exercice de fixation)",
-        "statement": "La courbe $(C)$ d’une fonction $f$ définie sur $[1 ; 4]$ est donnée. On considère $g$ définie par $g(x) = f(x - 3) + 1$. Comment obtient-on sa courbe $(C')$ à partir de $(C)$ ?",
+        "title": "Construire la courbe de $g(x) = f(x - 3) + 1$",
+        "statement": "Une fonction $f$ est définie sur $[1 ; 4]$, de courbe $(C)$. On considère $g$ définie par $g(x) = f(x - 3) + 1$. Comment obtient-on sa courbe $(C')$ à partir de $(C)$ ?",
         "methodSteps": [
           "La forme $f(x - 3) + 1$ correspond à une translation, avec $a = 3$ et $b = 1$.",
           "Le vecteur de la translation est donc le vecteur de coordonnées $(3 ; 1)$.",
@@ -1879,7 +1879,7 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Construire la courbe de $f(x - 3) + 1$",
           "stepTheme": "Construire la courbe de $f(x - 3) + 1$",
           "stepBadge": "Construire la courbe de $f(x - 3) + 1$",
-          "paragraphText": "• Exercice de fixation de la leçon : pour $g(x) = f(x - 3) + 1$, la courbe $(C')$ est l’image de $(C)$ par la translation de vecteur $(3 ; 1)$.\nOn déplace donc chaque point de $(C)$ de $3$ unités horizontalement et de $1$ unité verticalement.",
+          "paragraphText": "• Exemple : pour $g(x) = f(x - 3) + 1$, la courbe $(C')$ est l’image de $(C)$ par la translation de vecteur $(3 ; 1)$.\nOn déplace donc chaque point de $(C)$ de $3$ unités horizontalement et de $1$ unité verticalement.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p08_q7",
             "type": "mcq",

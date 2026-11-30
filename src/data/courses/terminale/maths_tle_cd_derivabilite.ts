@@ -160,7 +160,7 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p01_q6",
             "type": "mcq",
-            "prompt": "Pour la fonction de l'exercice corrigé, on a $f_g'(-1) = 2$ et $f_d'(-1) = 2$. Que conclut-on ?",
+            "prompt": "Soit $f$ définie par $f(x) = 1 - x^2$ pour $x < -1$ et $f(x) = \\frac{2x+2}{x+2}$ pour $x \\geq -1$. On trouve $f_g'(-1) = 2$ et $f_d'(-1) = 2$. Que conclut-on ?",
             "options": [
               "$f$ n'est pas dérivable en $-1$",
               "$f$ est dérivable en $-1$ et $f'(-1) = 2$",
@@ -241,7 +241,7 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p01_q6",
           "type": "mcq",
-          "prompt": "Pour la fonction de l'exercice corrigé, on a $f_g'(-1) = 2$ et $f_d'(-1) = 2$. Que conclut-on ?",
+          "prompt": "Soit $f$ définie par $f(x) = 1 - x^2$ pour $x < -1$ et $f(x) = \\frac{2x+2}{x+2}$ pour $x \\geq -1$. On trouve $f_g'(-1) = 2$ et $f_d'(-1) = 2$. Que conclut-on ?",
           "options": [
             "$f$ n'est pas dérivable en $-1$",
             "$f$ est dérivable en $-1$ et $f'(-1) = 2$",

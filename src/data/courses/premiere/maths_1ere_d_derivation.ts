@@ -129,7 +129,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "stepTitle": "Une limite infinie ne donne pas de nombre dérivé",
           "stepTheme": "Une limite infinie ne donne pas de nombre dérivé",
           "stepBadge": "Une limite infinie ne donne pas de nombre dérivé",
-          "paragraphText": "• Exercice de fixation : la fonction n’est dérivable en $x_0$ que dans le cas où la limite du taux vaut $-3$.\nLes cas où cette limite vaut $-\\infty$, vaut $+\\infty$ ou n’existe pas ne donnent pas de nombre dérivé.",
+          "paragraphText": "• Exemple : une fonction n’est dérivable en $x_0$ que si la limite de son taux d’accroissement en $x_0$ est un nombre réel, par exemple $-3$.\nLes cas où cette limite vaut $-\\infty$, vaut $+\\infty$ ou n’existe pas ne donnent pas de nombre dérivé.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p01_q5",
             "type": "mcq",
@@ -150,7 +150,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "stepTitle": "Un nombre dérivé nul calculé par la définition",
           "stepTheme": "Un nombre dérivé nul calculé par la définition",
           "stepBadge": "Un nombre dérivé nul calculé par la définition",
-          "paragraphText": "• Exercice 2 de la leçon : pour $f(x) = x^2 + 2x - 3$, le taux en $-1$ se simplifie en $x + 1$.\nSa limite en $-1$ vaut $0$ : le nombre dérivé en $-1$ est nul, sans que la fonction soit constante.",
+          "paragraphText": "• Exemple : pour $f(x) = x^2 + 2x - 3$, le taux en $-1$ se simplifie en $x + 1$.\nSa limite en $-1$ vaut $0$ : le nombre dérivé en $-1$ est nul, sans que la fonction soit constante.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p01_q6",
             "type": "mcq",
@@ -252,7 +252,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
       "order": 2,
       "title": "Interprétation graphique : la tangente à la courbe",
       "summary": "Interpréter le nombre dérivé comme coefficient directeur de la tangente et déterminer une équation de cette tangente.",
-      "conceptExplanation": "Propriété : soit $f$ une fonction, sa courbe représentative dans le plan muni d’un repère, et $A$ un point de cette courbe d’abscisse $x_0$.\nSi $f$ est dérivable en $x_0$, alors la courbe admet en son point $A$ une tangente de coefficient directeur $f'(x_0)$.\nUne équation de cette tangente est : $y = f'(x_0)(x - x_0) + f(x_0)$.\nExemple de l’exercice 3 : pour la fonction inverse en $-2$, le nombre dérivé vaut moins un quart et l’image vaut moins un demi, ce qui donne une tangente d’équation explicite.",
+      "conceptExplanation": "Propriété : soit $f$ une fonction, sa courbe représentative dans le plan muni d’un repère, et $A$ un point de cette courbe d’abscisse $x_0$.\nSi $f$ est dérivable en $x_0$, alors la courbe admet en son point $A$ une tangente de coefficient directeur $f'(x_0)$.\nUne équation de cette tangente est : $y = f'(x_0)(x - x_0) + f(x_0)$.\nExemple : pour la fonction inverse en $-2$, le nombre dérivé vaut $-\\frac{1}{4}$ et l’image vaut $-\\frac{1}{2}$, ce qui donne la tangente d’équation $y = -\\frac{1}{4}x - 1$.",
       "keyRule": "Tangente en $x_0$ : son coefficient directeur est le nombre dérivé $f'(x_0)$, et elle passe par le point de coordonnées $x_0$ et $f(x_0)$.",
       "formulas": [
         {
@@ -261,7 +261,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La tangente en $2$ (exercice de fixation)",
+        "title": "La tangente au point d’abscisse $2$",
         "statement": "Soit la fonction $f$ définie et dérivable en $2$ telle que $f(2) = -4$ et $f'(2) = -3$. Détermine une équation de la tangente à sa courbe au point d’abscisse $2$.",
         "methodSteps": [
           "Une équation de la tangente est $y = f'(2)(x - 2) + f(2)$.",
@@ -319,7 +319,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "stepTitle": "Calculer une équation de tangente",
           "stepTheme": "Calculer une équation de tangente",
           "stepBadge": "Calculer une équation de tangente",
-          "paragraphText": "• Exercice de fixation : avec $f(2) = -4$ et $f'(2) = -3$, l’équation $y = -3(x - 2) - 4$ se développe en $y = -3x + 2$.\nLa tangente est donc une droite de coefficient directeur $-3$.",
+          "paragraphText": "• Exemple : avec $f(2) = -4$ et $f'(2) = -3$, l’équation $y = -3(x - 2) - 4$ se développe en $y = -3x + 2$.\nLa tangente est donc une droite de coefficient directeur $-3$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p02_q3",
             "type": "mcq",
@@ -340,7 +340,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "stepTitle": "La tangente à la courbe de la fonction inverse",
           "stepTheme": "La tangente à la courbe de la fonction inverse",
           "stepBadge": "La tangente à la courbe de la fonction inverse",
-          "paragraphText": "• Exercice 3 : pour $f(x) = \\frac{1}{x}$, les calculs donnent $f'(-2)$ égal à moins un quart et $f(-2)$ égal à moins un demi.\nLa tangente au point d’abscisse $-2$ a ainsi un coefficient directeur négatif et faible en valeur absolue.",
+          "paragraphText": "• Exemple : pour $f(x) = \\frac{1}{x}$, les calculs donnent $f'(-2)$ égal à moins un quart et $f(-2)$ égal à moins un demi.\nLa tangente au point d’abscisse $-2$ a ainsi un coefficient directeur négatif et faible en valeur absolue.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p02_q4",
             "type": "mcq",
@@ -352,7 +352,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
               "Moins deux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le corrigé donne $f'(-2)$ égal à moins un quart, d’où la tangente d’équation $y$ égale à moins un quart de $x$, moins $1$."
+            "explanation": "$f'(x) = -\\frac{1}{x^2}$ donne $f'(-2) = -\\frac{1}{4}$, d’où la tangente d’équation $y = -\\frac{1}{4}x - 1$."
           }
         },
         {
@@ -361,7 +361,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "stepTitle": "Un nombre dérivé nul donne une tangente horizontale",
           "stepTheme": "Un nombre dérivé nul donne une tangente horizontale",
           "stepBadge": "Un nombre dérivé nul donne une tangente horizontale",
-          "paragraphText": "• Exercice 5 de la leçon : l’affirmation « si $f'(a) = 0$, alors la courbe de $f$ admet une tangente verticale au point d’abscisse $a$ » est fausse.\nUn coefficient directeur nul correspond à une droite horizontale.",
+          "paragraphText": "• Piège : l’affirmation « si $f'(a) = 0$, alors la courbe de $f$ admet une tangente verticale au point d’abscisse $a$ » est fausse.\nUn coefficient directeur nul correspond à une droite horizontale.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p02_q5",
             "type": "mcq",
@@ -373,7 +373,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
               "Confondue avec la courbe"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le coefficient directeur vaut $0$ : la tangente est horizontale, et l’affirmation de l’exercice 5 est fausse."
+            "explanation": "Le coefficient directeur vaut $0$ : la tangente est horizontale, jamais verticale."
           }
         },
         {
@@ -382,7 +382,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "stepTitle": "La démarche pour une équation de tangente",
           "stepTheme": "La démarche pour une équation de tangente",
           "stepBadge": "La démarche pour une équation de tangente",
-          "paragraphText": "• Méthode : on relève ou on calcule l’image $f(x_0)$ et le nombre dérivé $f'(x_0)$, puis on les reporte dans la formule de la tangente.\nC’est la démarche suivie dans l’exercice de fixation et dans l’exercice 3.",
+          "paragraphText": "• Méthode : on relève ou on calcule l’image $f(x_0)$ et le nombre dérivé $f'(x_0)$, puis on les reporte dans la formule de la tangente.\nC’est la même démarche pour toute fonction dérivable en $x_0$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p02_q6",
             "type": "mcq",
@@ -449,7 +449,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
             "Moins deux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le corrigé donne $f'(-2)$ égal à moins un quart, d’où la tangente d’équation $y$ égale à moins un quart de $x$, moins $1$."
+          "explanation": "$f'(x) = -\\frac{1}{x^2}$ donne $f'(-2) = -\\frac{1}{4}$, d’où la tangente d’équation $y = -\\frac{1}{4}x - 1$."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p02_q5",
@@ -462,7 +462,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
             "Confondue avec la courbe"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le coefficient directeur vaut $0$ : la tangente est horizontale, et l’affirmation de l’exercice 5 est fausse."
+          "explanation": "Le coefficient directeur vaut $0$ : la tangente est horizontale, jamais verticale."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p02_q6",
@@ -484,7 +484,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
       "order": 3,
       "title": "Dérivabilité et continuité",
       "summary": "Utiliser l’implication « dérivable en un point donc continue en ce point » et savoir que la réciproque est fausse.",
-      "conceptExplanation": "Propriété : si une fonction $f$ est dérivable en $x_0$, alors $f$ est continue en $x_0$.\nRemarque : réciproquement, $f$ continue en $x_0$ n’implique pas que $f$ soit dérivable en $x_0$.\nEn effet, la fonction $g$ définie sur $[0 ; +\\infty[$ par $g(x) = \\sqrt{x}$ est continue en $0$, mais elle n’est pas dérivable en $0$, comme l’a montré l’exemple 2 du premier point.\nExercice d’application : l’affirmation « toute fonction continue en $x_0$ est dérivable en $x_0$ » est fausse ; l’affirmation « toute fonction qui n’est pas continue en $x_0$ n’est pas dérivable en $x_0$ » est vraie ; l’affirmation « toute fonction dérivable en $x_0$ est continue en $x_0$ » est vraie.",
+      "conceptExplanation": "Propriété : si une fonction $f$ est dérivable en $x_0$, alors $f$ est continue en $x_0$.\nRemarque : réciproquement, $f$ continue en $x_0$ n’implique pas que $f$ soit dérivable en $x_0$.\nEn effet, la fonction $g$ définie sur $[0 ; +\\infty[$ par $g(x) = \\sqrt{x}$ est continue en $0$, mais elle n’est pas dérivable en $0$ : son taux d’accroissement en $0$, égal à $\\frac{1}{\\sqrt{x}}$, tend vers $+\\infty$.\nAinsi, l’affirmation « toute fonction continue en $x_0$ est dérivable en $x_0$ » est fausse ; l’affirmation « toute fonction qui n’est pas continue en $x_0$ n’est pas dérivable en $x_0$ » est vraie ; l’affirmation « toute fonction dérivable en $x_0$ est continue en $x_0$ » est vraie.",
       "keyRule": "La dérivabilité est plus forte que la continuité : dérivable implique continue, mais continue n’implique pas dérivable.",
       "formulas": [
         {
@@ -509,7 +509,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "stepTitle": "Dérivable implique continue",
           "stepTheme": "Dérivable implique continue",
           "stepBadge": "Dérivable implique continue",
-          "paragraphText": "• Propriété : si une fonction $f$ est dérivable en $x_0$, alors $f$ est continue en $x_0$.\nC’est l’affirmation 3 de l’exercice d’application, déclarée vraie.",
+          "paragraphText": "• Propriété : si une fonction $f$ est dérivable en $x_0$, alors $f$ est continue en $x_0$.\nL’affirmation « toute fonction dérivable en $x_0$ est continue en $x_0$ » est donc vraie.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p03_q1",
             "type": "mcq",
@@ -530,7 +530,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "stepTitle": "La réciproque est fausse",
           "stepTheme": "La réciproque est fausse",
           "stepBadge": "La réciproque est fausse",
-          "paragraphText": "• Exercice d’application : l’affirmation « toute fonction continue en $x_0$ est dérivable en $x_0$ » est fausse.\nLa continuité en un point ne suffit donc pas à garantir la dérivabilité en ce point.",
+          "paragraphText": "• Piège : l’affirmation « toute fonction continue en $x_0$ est dérivable en $x_0$ » est fausse.\nLa continuité en un point ne suffit donc pas à garantir la dérivabilité en ce point.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p03_q2",
             "type": "mcq",
@@ -538,11 +538,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
             "options": [
               "Vraie",
               "Fausse",
-              "Vraie seulement pour les polynômes dans cet exercice",
+              "Vraie seulement pour les polynômes",
               "Non traitée dans la leçon"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé de l’exercice d’application répond Faux à cette première affirmation."
+            "explanation": "Faux : la fonction racine carrée est continue en $0$ mais n’y est pas dérivable."
           }
         },
         {
@@ -572,7 +572,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "stepTitle": "La contraposée : pas continue, pas dérivable",
           "stepTheme": "La contraposée : pas continue, pas dérivable",
           "stepBadge": "La contraposée : pas continue, pas dérivable",
-          "paragraphText": "• Exercice d’application : l’affirmation « toute fonction qui n’est pas continue en $x_0$ n’est pas dérivable en $x_0$ » est vraie.\nC’est la contraposée de la propriété : si $f$ était dérivable en $x_0$, elle serait continue en $x_0$.",
+          "paragraphText": "• Conséquence : l’affirmation « toute fonction qui n’est pas continue en $x_0$ n’est pas dérivable en $x_0$ » est vraie.\nC’est la contraposée de la propriété : si $f$ était dérivable en $x_0$, elle serait continue en $x_0$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p03_q4",
             "type": "mcq",
@@ -584,28 +584,28 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
               "$f$ n’est pas dérivable en $x_0$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le corrigé déclare cette affirmation vraie : sans continuité, pas de dérivabilité."
+            "explanation": "C’est la contraposée de « dérivable implique continue » : sans continuité, pas de dérivabilité."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Le bilan de l’exercice d’application",
-          "stepTheme": "Le bilan de l’exercice d’application",
-          "stepBadge": "Le bilan de l’exercice d’application",
-          "paragraphText": "• Corrigé de l’exercice d’application : Faux pour « continue implique dérivable », Vrai pour « non continue implique non dérivable », Vrai pour « dérivable implique continue ».\nLes deux dernières affirmations disent la même chose, sous deux formes équivalentes.",
+          "stepTitle": "Le bilan des trois affirmations",
+          "stepTheme": "Le bilan des trois affirmations",
+          "stepBadge": "Le bilan des trois affirmations",
+          "paragraphText": "• Bilan : Faux pour « continue implique dérivable », Vrai pour « non continue implique non dérivable », Vrai pour « dérivable implique continue ».\nLes deux dernières affirmations disent la même chose, sous deux formes équivalentes.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p03_q5",
             "type": "mcq",
-            "prompt": "Dans l’exercice d’application, l’affirmation « toute fonction dérivable en $x_0$ est continue en $x_0$ » est :",
+            "prompt": "L’affirmation « toute fonction dérivable en $x_0$ est continue en $x_0$ » est :",
             "options": [
               "Vraie",
               "Fausse",
               "Vraie seulement en $0$",
-              "Non corrigée"
+              "Impossible à juger"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la troisième affirmation, déclarée vraie dans la solution de la leçon."
+            "explanation": "C’est exactement la propriété : la dérivabilité en un point entraîne la continuité en ce point."
           }
         },
         {
@@ -651,11 +651,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "options": [
             "Vraie",
             "Fausse",
-            "Vraie seulement pour les polynômes dans cet exercice",
+            "Vraie seulement pour les polynômes",
             "Non traitée dans la leçon"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé de l’exercice d’application répond Faux à cette première affirmation."
+          "explanation": "Faux : la fonction racine carrée est continue en $0$ mais n’y est pas dérivable."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p03_q3",
@@ -681,20 +681,20 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
             "$f$ n’est pas dérivable en $x_0$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le corrigé déclare cette affirmation vraie : sans continuité, pas de dérivabilité."
+          "explanation": "C’est la contraposée de « dérivable implique continue » : sans continuité, pas de dérivabilité."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p03_q5",
           "type": "mcq",
-          "prompt": "Dans l’exercice d’application, l’affirmation « toute fonction dérivable en $x_0$ est continue en $x_0$ » est :",
+          "prompt": "L’affirmation « toute fonction dérivable en $x_0$ est continue en $x_0$ » est :",
           "options": [
             "Vraie",
             "Fausse",
             "Vraie seulement en $0$",
-            "Non corrigée"
+            "Impossible à juger"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la troisième affirmation, déclarée vraie dans la solution de la leçon."
+          "explanation": "C’est exactement la propriété : la dérivabilité en un point entraîne la continuité en ce point."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p03_q6",
@@ -735,7 +735,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Relier chaque fonction à sa dérivée (exercice de fixation)",
+        "title": "Relier chaque fonction à sa dérivée",
         "statement": "Relie chaque fonction à sa fonction dérivée : la constante $-3$, la fonction $-3x$, la fonction $x^4$, le cosinus, l’inverse de $x$ et le sinus.",
         "methodSteps": [
           "La constante $-3$ a pour dérivée la fonction nulle.",
@@ -743,7 +743,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "Le cosinus a pour dérivée l’opposé du sinus, et le sinus a pour dérivée le cosinus.",
           "L’inverse de $x$ a pour dérivée l’opposé de l’inverse de $x^2$."
         ],
-        "conclusion": "Chaque fonction de référence a sa dérivée propre dans le tableau de la leçon."
+        "conclusion": "Chaque fonction de référence a sa dérivée propre : $0$, $-3$, $4x^3$, $-\\sin x$, $-\\frac{1}{x^2}$ et $\\cos x$."
       },
       "structuredSteps": [
         {
@@ -794,7 +794,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "stepTitle": "La dérivée d’une puissance",
           "stepTheme": "La dérivée d’une puissance",
           "stepBadge": "La dérivée d’une puissance",
-          "paragraphText": "• Tableau de référence : la fonction $x \\mapsto x^n$, pour $n$ entier naturel non nul, a pour dérivée la fonction $x \\mapsto n x^{n - 1}$, sur $\\mathbb{R}$.\nPour $n = 4$, on obtient la dérivée de $x^4$ utilisée dans l’exercice de fixation.",
+          "paragraphText": "• Formule de référence : la fonction $x \\mapsto x^n$, pour $n$ entier naturel non nul, a pour dérivée la fonction $x \\mapsto n x^{n - 1}$, sur $\\mathbb{R}$.\nPour $n = 4$, on obtient la dérivée de $x^4$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p04_q3",
             "type": "mcq",
@@ -836,7 +836,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "stepTitle": "Les dérivées du sinus et du cosinus",
           "stepTheme": "Les dérivées du sinus et du cosinus",
           "stepBadge": "Les dérivées du sinus et du cosinus",
-          "paragraphText": "• Tableau de référence : le sinus a pour dérivée le cosinus, et le cosinus a pour dérivée l’opposé du sinus, sur $\\mathbb{R}$.\nL’exercice de fixation relie ainsi le cosinus à l’opposé du sinus.",
+          "paragraphText": "• Formules de référence : le sinus a pour dérivée le cosinus, et le cosinus a pour dérivée l’opposé du sinus, sur $\\mathbb{R}$.\nAttention au signe moins, qui n’apparaît que pour la dérivée du cosinus.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p04_q5",
             "type": "mcq",
@@ -959,7 +959,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
       "order": 5,
       "title": "Dérivées et opérations",
       "summary": "Dériver une somme, un produit, un quotient, un multiple et des fonctions composées simples.",
-      "conceptExplanation": "Propriété : on suppose que $u$ et $v$ sont deux fonctions dérivables sur un intervalle ouvert $K$.\nLa dérivée d’une somme $u + v$ est la somme des dérivées ; la dérivée d’un produit $uv$ est $u'v + uv'$ ; la dérivée d’un multiple $au$ (avec $a$ réel) est $a$ fois $u'$ ; la dérivée de l’inverse de $u$, quand $u$ ne s’annule pas sur $K$, est l’opposé de $u'$ divisé par le carré de $u$ ; la dérivée du quotient de $u$ par $v$, quand $v$ ne s’annule pas sur $K$, est le quotient de $u'v - uv'$ par le carré de $v$.\nComposées usuelles du tableau : la dérivée de $x \\mapsto \\cos(ax + b)$ est $x \\mapsto -a \\sin(ax + b)$, celle de $x \\mapsto \\sin(ax + b)$ est $x \\mapsto a \\cos(ax + b)$, et celle de $x \\mapsto \\sqrt{ax + b}$ est $x \\mapsto \\frac{a}{2\\sqrt{ax + b}}$.\nExercice de fixation : ces règles donnent les dérivées de $x^3 + \\frac{1}{x} + \\cos x$, du quotient de $x^2$ par $x + 5$ et de $\\sqrt{3x + 6}$.",
+      "conceptExplanation": "Propriété : on suppose que $u$ et $v$ sont deux fonctions dérivables sur un intervalle ouvert $K$.\nLa dérivée d’une somme $u + v$ est la somme des dérivées ; la dérivée d’un produit $uv$ est $u'v + uv'$ ; la dérivée d’un multiple $au$ (avec $a$ réel) est $a$ fois $u'$ ; la dérivée de l’inverse de $u$, quand $u$ ne s’annule pas sur $K$, est l’opposé de $u'$ divisé par le carré de $u$ ; la dérivée du quotient de $u$ par $v$, quand $v$ ne s’annule pas sur $K$, est le quotient de $u'v - uv'$ par le carré de $v$.\nComposées usuelles : la dérivée de $x \\mapsto \\cos(ax + b)$ est $x \\mapsto -a \\sin(ax + b)$, celle de $x \\mapsto \\sin(ax + b)$ est $x \\mapsto a \\cos(ax + b)$, et celle de $x \\mapsto \\sqrt{ax + b}$ est $x \\mapsto \\frac{a}{2\\sqrt{ax + b}}$.\nExemples : ces règles donnent les dérivées de $x^3 + \\frac{1}{x} + \\cos x$, du quotient de $x^2$ par $x + 5$ et de $\\sqrt{3x + 6}$.",
       "keyRule": "Produit et quotient ont leurs formules propres : $(uv)' = u'v + uv'$ et le quotient retranche les termes au numérateur, jamais l’inverse.",
       "formulas": [
         {
@@ -978,7 +978,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Trois dérivées par les opérations (exercice de fixation)",
+        "title": "Trois dérivées par les opérations",
         "statement": "Détermine la fonction dérivée de chacune des fonctions suivantes : $f(x) = x^3 + \\frac{1}{x} + \\cos(x)$, le quotient $g(x)$ de $x^2$ par $x + 5$, et $h(x) = \\sqrt{3x + 6}$.",
         "methodSteps": [
           "$f$ est dérivable sur $\\mathbb{R}^*$ et $f'(x) = 3x^2 - \\frac{1}{x^2} - \\sin(x)$, par somme des dérivées de référence.",
@@ -994,7 +994,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "stepTitle": "La dérivée d’une somme et d’un multiple",
           "stepTheme": "La dérivée d’une somme et d’un multiple",
           "stepBadge": "La dérivée d’une somme et d’un multiple",
-          "paragraphText": "• Propriété : la dérivée de $u + v$ est $u' + v'$ et celle de $au$ est $a$ fois $u'$.\nC’est ce qui permet de dériver terme à terme la fonction de l’exercice de fixation.",
+          "paragraphText": "• Propriété : la dérivée de $u + v$ est $u' + v'$ et celle de $au$ est $a$ fois $u'$.\nC’est ce qui permet de dériver terme à terme une fonction comme $x^3 + \\frac{1}{x} + \\cos x$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p05_q1",
             "type": "mcq",
@@ -1048,7 +1048,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
               "$10x$ par $x + 5$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé calcule $2x(x + 5) - x^2 = x^2 + 10x$, divisé par le carré de $x + 5$."
+            "explanation": "On calcule $2x(x + 5) - x^2 \\times 1 = x^2 + 10x$, divisé par le carré de $x + 5$."
           }
         },
         {
@@ -1075,10 +1075,10 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "La dérivée complète de l’exercice de fixation",
-          "stepTheme": "La dérivée complète de l’exercice de fixation",
-          "stepBadge": "La dérivée complète de l’exercice de fixation",
-          "paragraphText": "• Corrigé : $f$ est dérivable sur $\\mathbb{R}^*$ et, pour tout $x$ de cet ensemble, $f'(x) = 3x^2 - \\frac{1}{x^2} - \\sin(x)$.\nOn y reconnaît les dérivées de $x^3$, de l’inverse de $x$ et du cosinus.",
+          "stepTitle": "La dérivée d’une somme de trois fonctions",
+          "stepTheme": "La dérivée d’une somme de trois fonctions",
+          "stepBadge": "La dérivée d’une somme de trois fonctions",
+          "paragraphText": "• Exemple : $f(x) = x^3 + \\frac{1}{x} + \\cos(x)$ est dérivable sur $\\mathbb{R}^*$ et, pour tout $x$ de cet ensemble, $f'(x) = 3x^2 - \\frac{1}{x^2} - \\sin(x)$.\nOn y reconnaît les dérivées de $x^3$, de l’inverse de $x$ et du cosinus.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p05_q5",
             "type": "mcq",
@@ -1099,7 +1099,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "stepTitle": "La dérivée de l’inverse d’une fonction garde le $u'$",
           "stepTheme": "La dérivée de l’inverse d’une fonction garde le $u'$",
           "stepBadge": "La dérivée de l’inverse d’une fonction garde le $u'$",
-          "paragraphText": "• Exercice 5 de la leçon : l’affirmation donnant la dérivée de l’inverse de $v$ comme l’opposé de l’inverse du carré de $v$ est fausse.\nLa formule correcte fait intervenir $v'$ au numérateur : c’est l’opposé de $v'$ divisé par le carré de $v$.",
+          "paragraphText": "• Piège : l’affirmation donnant la dérivée de l’inverse de $v$ comme l’opposé de l’inverse du carré de $v$ est fausse.\nLa formule correcte fait intervenir $v'$ au numérateur : c’est l’opposé de $v'$ divisé par le carré de $v$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p05_q6",
             "type": "mcq",
@@ -1111,7 +1111,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
               "L’inverse de $v'$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le numérateur contient $v'$ avec un signe moins : sans $v'$, la formule est fausse, comme le signale l’exercice 5."
+            "explanation": "Le numérateur contient $v'$ avec un signe moins : sans $v'$, la formule est fausse."
           }
         }
       ],
@@ -1153,7 +1153,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
             "$10x$ par $x + 5$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé calcule $2x(x + 5) - x^2 = x^2 + 10x$, divisé par le carré de $x + 5$."
+          "explanation": "On calcule $2x(x + 5) - x^2 \\times 1 = x^2 + 10x$, divisé par le carré de $x + 5$."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p05_q4",
@@ -1192,7 +1192,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
             "L’inverse de $v'$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le numérateur contient $v'$ avec un signe moins : sans $v'$, la formule est fausse, comme le signale l’exercice 5."
+          "explanation": "Le numérateur contient $v'$ avec un signe moins : sans $v'$, la formule est fausse."
         }
       ]
     },
@@ -1210,7 +1210,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Les variations de $x^3 - 3x$ (exercice de fixation)",
+        "title": "Les variations de $x^3 - 3x$",
         "statement": "Soit $f$ la fonction définie sur $\\mathbb{R}$ par $f(x) = x^3 - 3x$. Détermine $f'(x)$ pour tout réel $x$, puis les sens de variation de $f$.",
         "methodSteps": [
           "$f$ est dérivable sur $\\mathbb{R}$ et $f'(x) = 3x^2 - 3 = 3(x + 1)(x - 1)$.",
@@ -1268,7 +1268,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "stepTitle": "La dérivée de $x^3 - 3x$",
           "stepTheme": "La dérivée de $x^3 - 3x$",
           "stepBadge": "La dérivée de $x^3 - 3x$",
-          "paragraphText": "• Exercice de fixation : $f$ est dérivable sur $\\mathbb{R}$ et sa dérivée se factorise.\nCette factorisation permet d’étudier le signe de $f'(x)$ sur chaque intervalle.",
+          "paragraphText": "• Exemple : $f(x) = x^3 - 3x$ est dérivable sur $\\mathbb{R}$ et sa dérivée se factorise.\nCette factorisation permet d’étudier le signe de $f'(x)$ sur chaque intervalle.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p06_q3",
             "type": "mcq",
@@ -1289,7 +1289,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "stepTitle": "L’intervalle de décroissance de $x^3 - 3x$",
           "stepTheme": "L’intervalle de décroissance de $x^3 - 3x$",
           "stepBadge": "L’intervalle de décroissance de $x^3 - 3x$",
-          "paragraphText": "• Étude de signe du corrigé : $f'(x)$ s’annule en $-1$ et en $1$ et est négatif entre ces deux valeurs.\nPar la propriété 1, c’est là que la fonction décroît, strictement.",
+          "paragraphText": "• Étude de signe : pour $f(x) = x^3 - 3x$, $f'(x) = 3(x + 1)(x - 1)$ s’annule en $-1$ et en $1$ et est négatif entre ces deux valeurs.\nUne dérivée strictement négative sur un intervalle rend la fonction strictement décroissante sur cet intervalle.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p06_q4",
             "type": "mcq",
@@ -1307,14 +1307,14 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Les variations de la fonction de l’exercice 7",
-          "stepTheme": "Les variations de la fonction de l’exercice 7",
-          "stepBadge": "Les variations de la fonction de l’exercice 7",
-          "paragraphText": "• Exercice 7 : pour la fonction $h$ définie par un tiers de $x^3$, moins $x^2$, moins $3x$, plus $2$, la dérivée est le produit de $x + 1$ par $x - 3$.\nElle est positive à l’extérieur des racines $-1$ et $3$, et négative entre elles.",
+          "stepTitle": "Les variations d’un polynôme du troisième degré",
+          "stepTheme": "Les variations d’un polynôme du troisième degré",
+          "stepBadge": "Les variations d’un polynôme du troisième degré",
+          "paragraphText": "• Exemple : pour la fonction $h$ définie par $h(x) = \\frac{1}{3}x^3 - x^2 - 3x + 2$, la dérivée est $h'(x) = x^2 - 2x - 3 = (x + 1)(x - 3)$.\nElle est positive à l’extérieur des racines $-1$ et $3$, et négative entre elles.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p06_q5",
             "type": "mcq",
-            "prompt": "Pour cette fonction $h$, les intervalles de stricte croissance sont :",
+            "prompt": "Pour $h(x) = \\frac{1}{3}x^3 - x^2 - 3x + 2$, de dérivée $(x + 1)(x - 3)$, les intervalles de stricte croissance sont :",
             "options": [
               "$]-\\infty ; -1[$ et $]3 ; +\\infty[$",
               "$]-1 ; 3[$ seulement",
@@ -1331,7 +1331,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "stepTitle": "Une fonction positive n’est pas forcément croissante",
           "stepTheme": "Une fonction positive n’est pas forcément croissante",
           "stepBadge": "Une fonction positive n’est pas forcément croissante",
-          "paragraphText": "• Exercice 5 de la leçon : l’affirmation « si la fonction $f$ est positive sur un intervalle $K$, alors $f$ est croissante sur $K$ » est fausse.\nC’est le signe de la dérivée, et non celui de la fonction, qui décide des variations.",
+          "paragraphText": "• Piège : l’affirmation « si la fonction $f$ est positive sur un intervalle $K$, alors $f$ est croissante sur $K$ » est fausse.\nC’est le signe de la dérivée, et non celui de la fonction, qui décide des variations.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p06_q6",
             "type": "mcq",
@@ -1343,7 +1343,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
               "Non traitée dans la leçon"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé de l’exercice 5 répond Faux : la positivité de $f$ ne dit rien de ses variations."
+            "explanation": "Faux : la positivité de $f$ ne dit rien de ses variations ; par exemple $\\frac{1}{x}$ est positive et décroissante sur $]0 ; +\\infty[$."
           }
         }
       ],
@@ -1403,7 +1403,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p06_q5",
           "type": "mcq",
-          "prompt": "Pour cette fonction $h$, les intervalles de stricte croissance sont :",
+          "prompt": "Pour $h(x) = \\frac{1}{3}x^3 - x^2 - 3x + 2$, de dérivée $(x + 1)(x - 3)$, les intervalles de stricte croissance sont :",
           "options": [
             "$]-\\infty ; -1[$ et $]3 ; +\\infty[$",
             "$]-1 ; 3[$ seulement",
@@ -1424,7 +1424,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
             "Non traitée dans la leçon"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé de l’exercice 5 répond Faux : la positivité de $f$ ne dit rien de ses variations."
+          "explanation": "Faux : la positivité de $f$ ne dit rien de ses variations ; par exemple $\\frac{1}{x}$ est positive et décroissante sur $]0 ; +\\infty[$."
         }
       ]
     },
@@ -1433,7 +1433,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
       "order": 7,
       "title": "Extremums relatifs et optimisation",
       "summary": "Reconnaître un extremum relatif par le changement de signe de la dérivée et résoudre un problème d’optimisation.",
-      "conceptExplanation": "Propriété : soit $f$ une fonction dérivable sur un intervalle ouvert $K$ et $x_0$ un élément de $K$. Si $f'$ s’annule et change de signe en $x_0$, alors $f(x_0)$ est un extremum relatif de la fonction $f$.\nSi la dérivée passe du positif au négatif en $x_0$, alors $f(x_0)$ est un maximum relatif ; si elle passe du négatif au positif en $x_0$, alors $f(x_0)$ est un minimum relatif.\nExemple de l’exercice de fixation : pour la fonction $g$ définie par le quotient de $x^3$ par $x - 1$, la dérivée s’annule en trois demis en changeant de signe, du négatif au positif ; la fonction admet donc en trois demis un minimum relatif égal à vingt-sept quarts.\nApplication : dans la situation d’apprentissage reprise en exercice d’approfondissement, l’aire du rectangle $BPMQ$ inscrit dans le triangle $ABC$ rectangle en $B$, avec $AB = 8$, $BC = 6$ et $MC = x$, est une fonction de $x$ dont l’étude de la dérivée donne le maximum.",
+      "conceptExplanation": "Propriété : soit $f$ une fonction dérivable sur un intervalle ouvert $K$ et $x_0$ un élément de $K$. Si $f'$ s’annule et change de signe en $x_0$, alors $f(x_0)$ est un extremum relatif de la fonction $f$.\nSi la dérivée passe du positif au négatif en $x_0$, alors $f(x_0)$ est un maximum relatif ; si elle passe du négatif au positif en $x_0$, alors $f(x_0)$ est un minimum relatif.\nExemple : pour la fonction $g$ définie par le quotient de $x^3$ par $x - 1$, la dérivée s’annule en $\\frac{3}{2}$ en changeant de signe, du négatif au positif ; la fonction admet donc en $\\frac{3}{2}$ un minimum relatif égal à $\\frac{27}{4}$.\nApplication : l’aire du rectangle $BPMQ$ inscrit dans le triangle $ABC$ rectangle en $B$, avec $AB = 8$, $BC = 6$ et $MC = x$, est une fonction de $x$ dont l’étude de la dérivée donne le maximum.",
       "keyRule": "Un extremum relatif se repère là où la dérivée s’annule en changeant de signe : plus puis moins, maximum ; moins puis plus, minimum.",
       "formulas": [
         {
@@ -1443,7 +1443,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L’aire maximale du rectangle BPMQ (exercice 9)",
+        "title": "L’aire maximale du rectangle BPMQ",
         "statement": "Dans le triangle $ABC$ rectangle en $B$, avec $AB = 8$, $BC = 6$ et $AC = 10$, on construit le rectangle $BPMQ$ avec $M$ sur le segment d’extrémités $A$ et $C$, et on pose $MC = x$. Détermine la valeur de $x$ pour laquelle l’aire du rectangle est maximale, et cette aire.",
         "methodSteps": [
           "Par la propriété de Thalès dans le triangle $ABC$, on obtient $MQ$ égal à $6$ moins trois cinquièmes de $x$, et le triangle $CMP$ rectangle en $P$ donne $MP$ égal à quatre cinquièmes de $x$.",
@@ -1523,11 +1523,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "stepTitle": "Le minimum lu sur le tableau de variation",
           "stepTheme": "Le minimum lu sur le tableau de variation",
           "stepBadge": "Le minimum lu sur le tableau de variation",
-          "paragraphText": "• Exercice de fixation : dans le tableau de variation de la fonction $g$, quotient de $x^3$ par $x - 1$, la dérivée s’annule en trois demis en changeant de signe, du négatif au positif.\nLa valeur correspondante de $g$ est vingt-sept quarts.",
+          "paragraphText": "• Exemple : pour la fonction $g$, quotient de $x^3$ par $x - 1$, la dérivée s’annule en $\\frac{3}{2}$ en changeant de signe, du négatif au positif.\nLa valeur correspondante de $g$ est $\\frac{27}{4}$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p07_q4",
             "type": "mcq",
-            "prompt": "Quel extremum la fonction $g$ admet-elle d’après son tableau ?",
+            "prompt": "La fonction $g$, quotient de $x^3$ par $x - 1$, a une dérivée qui s’annule en trois demis en passant du négatif au positif, et $g$ vaut vingt-sept quarts en ce point. Quel extremum $g$ admet-elle ?",
             "options": [
               "Un maximum relatif égal à vingt-sept quarts",
               "Aucun extremum relatif",
@@ -1541,14 +1541,14 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Les extremums de la fonction de l’exercice 7",
-          "stepTheme": "Les extremums de la fonction de l’exercice 7",
-          "stepBadge": "Les extremums de la fonction de l’exercice 7",
-          "paragraphText": "• Exercice 7 : la fonction $h$ a pour dérivée le produit de $x + 1$ par $x - 3$ ; elle croît, puis décroît, puis croît.\nSon maximum relatif est atteint en $-1$ et son minimum relatif en $3$.",
+          "stepTitle": "Les extremums d’un polynôme du troisième degré",
+          "stepTheme": "Les extremums d’un polynôme du troisième degré",
+          "stepBadge": "Les extremums d’un polynôme du troisième degré",
+          "paragraphText": "• Exemple : la fonction $h(x) = \\frac{1}{3}x^3 - x^2 - 3x + 2$ a pour dérivée $(x + 1)(x - 3)$ ; elle croît, puis décroît, puis croît.\nSon maximum relatif est atteint en $-1$ et son minimum relatif en $3$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p07_q5",
             "type": "mcq",
-            "prompt": "Que vaut le maximum relatif de la fonction $h$ de l’exercice 7 ?",
+            "prompt": "Que vaut le maximum relatif de la fonction $h(x) = \\frac{1}{3}x^3 - x^2 - 3x + 2$, de dérivée $(x + 1)(x - 3)$ ?",
             "options": [
               "Onze tiers, atteint en $-1$",
               "Moins sept, atteint en $3$",
@@ -1565,11 +1565,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "stepTitle": "L’optimisation du rectangle inscrit",
           "stepTheme": "L’optimisation du rectangle inscrit",
           "stepBadge": "L’optimisation du rectangle inscrit",
-          "paragraphText": "• Exercice 9 : l’aire du rectangle $BPMQ$ est une fonction de $x = MC$ dont la dérivée s’annule en $5$ en changeant de signe.\nLa fonction croît sur $]0 ; 5[$ puis décroît sur $]5 ; 10[$.",
+          "paragraphText": "• Exemple : dans le triangle $ABC$ rectangle en $B$ ($AB = 8$, $BC = 6$), l’aire du rectangle inscrit $BPMQ$ est une fonction de $x = MC$, égale à $\\frac{12}{5} x \\left(2 - \\frac{x}{5}\\right)$, dont la dérivée s’annule en $5$ en changeant de signe.\nLa fonction croît sur $]0 ; 5[$ puis décroît sur $]5 ; 10[$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p07_q6",
             "type": "mcq",
-            "prompt": "Pour quelle valeur de $x$ l’aire du rectangle $BPMQ$ est-elle maximale ?",
+            "prompt": "Dans le triangle $ABC$ rectangle en $B$ avec $AB = 8$ et $BC = 6$, l’aire du rectangle inscrit $BPMQ$ vaut $\\frac{12}{5} x \\left(2 - \\frac{x}{5}\\right)$ avec $x = MC \\in ]0 ; 10[$. Pour quelle valeur de $x$ est-elle maximale ?",
             "options": [
               "$x = 10$",
               "$x = 2$",
@@ -1624,7 +1624,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p07_q4",
           "type": "mcq",
-          "prompt": "Quel extremum la fonction $g$ admet-elle d’après son tableau ?",
+          "prompt": "La fonction $g$, quotient de $x^3$ par $x - 1$, a une dérivée qui s’annule en trois demis en passant du négatif au positif, et $g$ vaut vingt-sept quarts en ce point. Quel extremum $g$ admet-elle ?",
           "options": [
             "Un maximum relatif égal à vingt-sept quarts",
             "Aucun extremum relatif",
@@ -1637,7 +1637,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p07_q5",
           "type": "mcq",
-          "prompt": "Que vaut le maximum relatif de la fonction $h$ de l’exercice 7 ?",
+          "prompt": "Que vaut le maximum relatif de la fonction $h(x) = \\frac{1}{3}x^3 - x^2 - 3x + 2$, de dérivée $(x + 1)(x - 3)$ ?",
           "options": [
             "Onze tiers, atteint en $-1$",
             "Moins sept, atteint en $3$",
@@ -1650,7 +1650,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p07_q6",
           "type": "mcq",
-          "prompt": "Pour quelle valeur de $x$ l’aire du rectangle $BPMQ$ est-elle maximale ?",
+          "prompt": "Dans le triangle $ABC$ rectangle en $B$ avec $AB = 8$ et $BC = 6$, l’aire du rectangle inscrit $BPMQ$ vaut $\\frac{12}{5} x \\left(2 - \\frac{x}{5}\\right)$ avec $x = MC \\in ]0 ; 10[$. Pour quelle valeur de $x$ est-elle maximale ?",
           "options": [
             "$x = 10$",
             "$x = 2$",

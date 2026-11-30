@@ -645,14 +645,14 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Le cercle de l'exercice 5",
-          "stepTheme": "Le cercle de l'exercice 5",
-          "stepBadge": "Le cercle de l'exercice 5",
-          "paragraphText": "• Exemple de la leçon : $ABC$ rectangle en $A$, $AB = 2a$, $AC = a$, $H = \\text{bar}\\{(A ; 3), (B ; 1), (C ; -2)\\}$, ensemble $3MA^2 + MB^2 - 2MC^2 = 8a^2$.\n• Après réduction, $MH^2 = 5a^2$ : c'est le cercle de centre $H$ et de rayon $a\\sqrt{5}$.",
+          "stepTitle": "Un cercle de rayon $a\\sqrt{5}$",
+          "stepTheme": "Un cercle de rayon $a\\sqrt{5}$",
+          "stepBadge": "Un cercle de rayon $a\\sqrt{5}$",
+          "paragraphText": "• Exemple : $ABC$ rectangle en $A$, $AB = 2a$, $AC = a$, $H = \\text{bar}\\{(A ; 3), (B ; 1), (C ; -2)\\}$, ensemble des points $M$ tels que $3MA^2 + MB^2 - 2MC^2 = 8a^2$.\n• Après réduction, $MH^2 = 5a^2$ : c'est le cercle de centre $H$ et de rayon $a\\sqrt{5}$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p04_q5",
             "type": "mcq",
-            "prompt": "Dans l'exercice 5 de la leçon, $H = \\text{bar}\\{(A ; 3), (B ; 1), (C ; -2)\\}$ et $3MA^2 + MB^2 - 2MC^2 = 8a^2$. Quel est le rayon du cercle obtenu ?",
+            "prompt": "$ABC$ est rectangle en $A$, avec $AB = 2a$ et $AC = a$ ; $H = \\text{bar}\\{(A ; 3), (B ; 1), (C ; -2)\\}$. L'ensemble des points $M$ tels que $3MA^2 + MB^2 - 2MC^2 = 8a^2$ est un cercle de centre $H$. Quel est son rayon ?",
             "options": ["$a\\sqrt{5}$", "$5a$", "$a\\sqrt{3}$", "$2a$"],
             "correctAnswerIndex": 0,
             "explanation": "La réduction donne $2MH^2 - 2a^2 = 8a^2$, soit $MH^2 = 5a^2$ et $MH = a\\sqrt{5}$ : le rayon est $a\\sqrt{5}$."
@@ -711,7 +711,7 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p04_q5",
           "type": "mcq",
-          "prompt": "Dans l'exercice 5 de la leçon, $H = \\text{bar}\\{(A ; 3), (B ; 1), (C ; -2)\\}$ et $3MA^2 + MB^2 - 2MC^2 = 8a^2$. Quel est le rayon du cercle obtenu ?",
+          "prompt": "$ABC$ est rectangle en $A$, avec $AB = 2a$ et $AC = a$ ; $H = \\text{bar}\\{(A ; 3), (B ; 1), (C ; -2)\\}$. L'ensemble des points $M$ tels que $3MA^2 + MB^2 - 2MC^2 = 8a^2$ est un cercle de centre $H$. Quel est son rayon ?",
           "options": ["$a\\sqrt{5}$", "$5a$", "$a\\sqrt{3}$", "$2a$"],
           "correctAnswerIndex": 0,
           "explanation": "La réduction donne $2MH^2 - 2a^2 = 8a^2$, soit $MH^2 = 5a^2$ et $MH = a\\sqrt{5}$ : le rayon est $a\\sqrt{5}$."
@@ -921,7 +921,7 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
       ],
       "workedExample": {
         "title": "Le centre de gravité d'un cube",
-        "statement": "On cherche le centre de gravité $G$ d'un cube homogène. La solution du manuel place $G$ sur la diagonale $[OD]$ du cube.",
+        "statement": "On cherche le centre de gravité $G$ d'un cube homogène. On note $O$ et $D$ deux sommets opposés du cube, reliés par la diagonale $[OD]$.",
         "methodSteps": [
           "Découper le cube en parties dont on connaît le centre de gravité.",
           "Affecter chaque centre partiel du volume de sa partie.",
@@ -966,18 +966,18 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
         {
           "stepNumber": 3,
           "stepKind": "piege",
-          "stepTitle": "La coquille de signe du manuel",
-          "stepTheme": "La coquille de signe du manuel",
-          "stepBadge": "La coquille de signe du manuel",
-          "paragraphText": "• Attention : dans la solution de la situation complexe, le manuel écrit successivement $\\overrightarrow{OG} = \\frac{1}{12}\\overrightarrow{OD}$ puis $\\overrightarrow{OG} = -\\frac{1}{12}\\overrightarrow{OD}$.\n• Les deux égalités ne peuvent pas être vraies en même temps : c'est une coquille de signe dans le manuel, reproduite ici telle quelle et signalée.",
-          "konanTip": "Quand un manuel se contredit sur un signe, ne recopie pas aveuglément : signale la coquille à ton professeur et retiens la méthode, pas le signe douteux.",
+          "stepTitle": "Une erreur de signe à repérer",
+          "stepTheme": "Une erreur de signe à repérer",
+          "stepBadge": "Une erreur de signe à repérer",
+          "paragraphText": "• Attention : en cherchant le centre de gravité $G$ d'un cube, on peut écrire successivement $\\overrightarrow{OG} = \\frac{1}{12}\\overrightarrow{OD}$ puis, par étourderie, $\\overrightarrow{OG} = -\\frac{1}{12}\\overrightarrow{OD}$.\n• Les deux égalités ne peuvent pas être vraies en même temps : l'une contient une erreur de signe, il faut reprendre le calcul.",
+          "konanTip": "Quand deux lignes d'un calcul se contredisent sur un signe, ne recopie pas aveuglément : reprends le calcul et vérifie que la position trouvée pour G est cohérente avec la figure.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p06_q3",
             "type": "mcq",
-            "prompt": "Dans la solution de la situation complexe (le cube), le manuel donne $\\overrightarrow{OG} = \\frac{1}{12}\\overrightarrow{OD}$ puis $\\overrightarrow{OG} = -\\frac{1}{12}\\overrightarrow{OD}$. Que faut-il en penser ?",
-            "options": ["Les deux sont vraies : $G$ est à deux endroits à la fois", "C'est une coquille de signe dans le manuel : les deux ne peuvent pas être vraies en même temps", "C'est normal : le signe dépend du repère choisi", "Le point $G$ est confondu avec $O$"],
+            "prompt": "En cherchant le centre de gravité $G$ d'un cube, un élève écrit $\\overrightarrow{OG} = \\frac{1}{12}\\overrightarrow{OD}$ puis, deux lignes plus loin, $\\overrightarrow{OG} = -\\frac{1}{12}\\overrightarrow{OD}$. Que faut-il en penser ?",
+            "options": ["Les deux sont vraies : $G$ est à deux endroits à la fois", "C'est une erreur de signe : les deux ne peuvent pas être vraies en même temps", "C'est normal : le signe dépend du repère choisi", "Le point $G$ est confondu avec $O$"],
             "correctAnswerIndex": 1,
-            "explanation": "Un même vecteur ne peut pas valoir à la fois $\\frac{1}{12}\\overrightarrow{OD}$ et $-\\frac{1}{12}\\overrightarrow{OD}$ : c'est une coquille de signe dans le manuel, signalée telle quelle."
+            "explanation": "Un même vecteur ne peut pas valoir à la fois $\\frac{1}{12}\\overrightarrow{OD}$ et $-\\frac{1}{12}\\overrightarrow{OD}$ : l'une des deux lignes contient une erreur de signe."
           }
         },
         {
@@ -993,7 +993,7 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
             "prompt": "Dans la situation complexe, où se trouve le centre de gravité $G$ du cube ?",
             "options": ["Sur une arête du cube", "Sur la diagonale $[OD]$ du cube", "En dehors du cube", "Au milieu d'une face du cube"],
             "correctAnswerIndex": 1,
-            "explanation": "La solution du manuel place $G$ sur la diagonale $[OD]$ du cube, ce que la symétrie du cube impose."
+            "explanation": "Par symétrie, le centre de gravité du cube est sur toutes ses diagonales : il est donc sur la diagonale $[OD]$."
           }
         },
         {
@@ -1049,10 +1049,10 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p06_q3",
           "type": "mcq",
-          "prompt": "Dans la solution de la situation complexe (le cube), le manuel donne $\\overrightarrow{OG} = \\frac{1}{12}\\overrightarrow{OD}$ puis $\\overrightarrow{OG} = -\\frac{1}{12}\\overrightarrow{OD}$. Que faut-il en penser ?",
-          "options": ["Les deux sont vraies : $G$ est à deux endroits à la fois", "C'est une coquille de signe dans le manuel : les deux ne peuvent pas être vraies en même temps", "C'est normal : le signe dépend du repère choisi", "Le point $G$ est confondu avec $O$"],
+          "prompt": "En cherchant le centre de gravité $G$ d'un cube, un élève écrit $\\overrightarrow{OG} = \\frac{1}{12}\\overrightarrow{OD}$ puis, deux lignes plus loin, $\\overrightarrow{OG} = -\\frac{1}{12}\\overrightarrow{OD}$. Que faut-il en penser ?",
+          "options": ["Les deux sont vraies : $G$ est à deux endroits à la fois", "C'est une erreur de signe : les deux ne peuvent pas être vraies en même temps", "C'est normal : le signe dépend du repère choisi", "Le point $G$ est confondu avec $O$"],
           "correctAnswerIndex": 1,
-          "explanation": "Un même vecteur ne peut pas valoir à la fois $\\frac{1}{12}\\overrightarrow{OD}$ et $-\\frac{1}{12}\\overrightarrow{OD}$ : c'est une coquille de signe dans le manuel, signalée telle quelle."
+          "explanation": "Un même vecteur ne peut pas valoir à la fois $\\frac{1}{12}\\overrightarrow{OD}$ et $-\\frac{1}{12}\\overrightarrow{OD}$ : l'une des deux lignes contient une erreur de signe."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p06_q4",
@@ -1060,7 +1060,7 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "prompt": "Dans la situation complexe, où se trouve le centre de gravité $G$ du cube ?",
           "options": ["Sur une arête du cube", "Sur la diagonale $[OD]$ du cube", "En dehors du cube", "Au milieu d'une face du cube"],
           "correctAnswerIndex": 1,
-          "explanation": "La solution du manuel place $G$ sur la diagonale $[OD]$ du cube, ce que la symétrie du cube impose."
+          "explanation": "Par symétrie, le centre de gravité du cube est sur toutes ses diagonales : il est donc sur la diagonale $[OD]$."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p06_q5",

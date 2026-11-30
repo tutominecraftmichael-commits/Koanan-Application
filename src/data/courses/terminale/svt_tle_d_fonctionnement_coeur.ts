@@ -22,15 +22,15 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
       "keyRule": "Cœur isolé qui bat égale automatisme ; tissu nodal détruit égale arrêt : le nœud sinusal est le pacemaker.",
       "formulas": [],
       "workedExample": {
-        "title": "Identifier les éléments du tissu nodal sur une coupe du cœur (exercice 1)",
-        "statement": "Sur la coupe longitudinale d’un cœur de mammifère de l’exercice 1, fais correspondre les éléments du tissu nodal : nœud sinusal, nœud septal, faisceau de His et réseau de Purkinje, dans l’ordre de propagation du potentiel d’action.",
+        "title": "Identifier les éléments du tissu nodal sur une coupe du cœur",
+        "statement": "Sur une coupe longitudinale d’un cœur de mammifère, le tissu nodal comprend : le nœud sinusal (paroi de l’oreillette droite), le nœud septal (cloison entre oreillettes et ventricules), le faisceau de His (dans la cloison interventriculaire) et le réseau de Purkinje (parois des ventricules). Range ces éléments dans l’ordre de propagation du potentiel d’action.",
         "methodSteps": [
           "Le potentiel d’action naît dans le nœud sinusal, premier élément du tissu nodal.",
           "Il passe dans le myocarde auriculaire puis parvient au nœud septal.",
           "Il emprunte ensuite le faisceau de His.",
           "Il se distribue enfin par le réseau de Purkinje aux ventricules."
         ],
-        "conclusion": "C’est l’ordre de propagation décrit dans l’interprétation des expériences sur l’automatisme."
+        "conclusion": "Le potentiel d’action naît dans le nœud sinusal, gagne le nœud septal, puis descend par le faisceau de His et se distribue aux ventricules par le réseau de Purkinje."
       },
       "structuredSteps": [
         {
@@ -39,7 +39,7 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           "stepTitle": "Le cœur isolé continue de battre",
           "stepTheme": "Le cœur isolé continue de battre",
           "stepBadge": "Le cœur isolé continue de battre",
-          "paragraphText": "Un cœur de grenouille isolé par section des vaisseaux sanguins et plongé dans un liquide physiologique, la solution de Ringer, continue de battre.\nC’est aussi le point de départ de la situation d’apprentissage, avec le cœur isolé de batracien en milieu de culture.",
+          "paragraphText": "Un cœur de grenouille isolé par section des vaisseaux sanguins et plongé dans un liquide physiologique, la solution de Ringer, continue de battre.\nUn cœur isolé de batracien placé en milieu de culture se comporte de la même façon.",
           "exercise": {
             "id": "terminale_d_svt_l04_fonctionnement_coeur_p01_q1",
             "type": "mcq",
@@ -477,14 +477,14 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
       "keyRule": "Onde P égale oreillettes, complexe QRS égale ventricules, onde T égale repolarisation ventriculaire et diastole générale.",
       "formulas": [],
       "workedExample": {
-        "title": "Relier l’électrocardiogramme au cardiogramme (exercice 2)",
+        "title": "Relier l’électrocardiogramme au cardiogramme",
         "statement": "Relie chaque élément de l’électrocardiogramme à la phase du cardiogramme qui convient : onde P, complexe QRS et onde T, face à systole auriculaire, systole ventriculaire et diastole générale.",
         "methodSteps": [
           "L’onde P précède et traduit la dépolarisation des oreillettes : elle correspond à la systole auriculaire.",
           "Le complexe QRS précède et traduit la dépolarisation des ventricules : il correspond à la systole ventriculaire.",
           "L’onde T correspond à la repolarisation des ventricules : elle entraîne la diastole générale."
         ],
-        "conclusion": "Ce sont les correspondances de l’interprétation des documents 3 et 4 et de l’exercice 2."
+        "conclusion": "L’onde P (dépolarisation des oreillettes) précède la systole auriculaire ; le complexe QRS (dépolarisation des ventricules) précède la systole ventriculaire ; l’onde T (repolarisation des ventricules) annonce la diastole générale."
       },
       "structuredSteps": [
         {
@@ -505,7 +505,7 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
               "Un myographe"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Analyse des documents 3 et 4."
+            "explanation": "Le cardiographe enregistre mécaniquement les mouvements du cœur grâce à un stylet relié au cœur par un fil ; le tracé obtenu est le cardiogramme. L’électrocardiographe, lui, enregistre l’activité électrique."
           }
         },
         {
@@ -526,7 +526,7 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
               "La diastole générale"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Lecture du cardiogramme dans l’analyse des documents."
+            "explanation": "Sur le cardiogramme, AB est la contraction des oreillettes, BC leur relâchement, CD la contraction des ventricules (systole ventriculaire) et DE le relâchement général."
           }
         },
         {
@@ -610,7 +610,7 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
               "La diastole générale"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ligne consacrée à PQ dans l’interprétation des documents."
+            "explanation": "Entre l’onde P et le complexe QRS, le segment PQ correspond au passage du courant de dépolarisation des oreillettes vers les ventricules, à travers la zone auriculo-ventriculaire (nœud septal)."
           }
         }
       ],
@@ -626,7 +626,7 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
             "Un myographe"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Analyse des documents 3 et 4."
+          "explanation": "Le cardiographe enregistre mécaniquement les mouvements du cœur grâce à un stylet relié au cœur par un fil ; le tracé obtenu est le cardiogramme. L’électrocardiographe, lui, enregistre l’activité électrique."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p03_q2",
@@ -639,7 +639,7 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
             "La diastole générale"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Lecture du cardiogramme dans l’analyse des documents."
+          "explanation": "Sur le cardiogramme, AB est la contraction des oreillettes, BC leur relâchement, CD la contraction des ventricules (systole ventriculaire) et DE le relâchement général."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p03_q3",
@@ -691,7 +691,7 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
             "La diastole générale"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ligne consacrée à PQ dans l’interprétation des documents."
+          "explanation": "Entre l’onde P et le complexe QRS, le segment PQ correspond au passage du courant de dépolarisation des oreillettes vers les ventricules, à travers la zone auriculo-ventriculaire (nœud septal)."
         }
       ]
     },
@@ -704,14 +704,14 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
       "keyRule": "Nerf vague stimulé égale bradycardie, nerf vague coupé égale accélération ; orthosympathique stimulé égale tachycardie, coupé égale ralentissement.",
       "formulas": [],
       "workedExample": {
-        "title": "Déduire le rôle du nerf X et du nerf de Cyon (exercice 3)",
-        "statement": "Dans l’exercice 3, la section du nerf X augmente la fréquence cardiaque et l’excitation de son bout périphérique la diminue, tandis que l’excitation du bout central est sans effet. Déduis le rôle du nerf X.",
+        "title": "Déduire le rôle du nerf X et du nerf de Cyon",
+        "statement": "Chez un animal, on réalise des expériences sur le nerf X (nerf vague) : sa section augmente la fréquence cardiaque, l’excitation de son bout périphérique la diminue, tandis que l’excitation de son bout central est sans effet. Déduis le rôle du nerf X.",
         "methodSteps": [
           "La section supprime un frein permanent : la fréquence augmente, donc le nerf X ralentit normalement le cœur.",
           "L’excitation du bout périphérique, relié au cœur, diminue la fréquence : le nerf X transmet bien des influx modérateurs au cœur.",
           "L’excitation du bout central, relié au centre nerveux, est sans effet sur le cœur : le nerf X est un nerf moteur du cœur."
         ],
-        "conclusion": "C’est la déduction attendue dans l’exercice 3 pour un nerf moteur cardiomodérateur."
+        "conclusion": "La section accélère le cœur : le nerf X freine en permanence le cœur. Seul le bout périphérique (relié au cœur) est efficace : le nerf X est un nerf moteur cardiomodérateur."
       },
       "structuredSteps": [
         {
@@ -1032,11 +1032,11 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           "stepTitle": "Confondre nerf de Cyon et nerf vague",
           "stepTheme": "Confondre nerf de Cyon et nerf vague",
           "stepBadge": "Confondre nerf de Cyon et nerf vague",
-          "paragraphText": "Piège de l’exercice 3 : les deux nerfs sectionnés n’ont pas le même type.\nLe nerf de Cyon est sensitif, son bout central excité diminue la fréquence par les centres ; le nerf X est moteur, c’est son bout périphérique excité qui diminue directement la fréquence cardiaque.",
+          "paragraphText": "Piège : le nerf de Cyon et le nerf X (nerf vague) n’ont pas le même type.\nLe nerf de Cyon est sensitif, son bout central excité diminue la fréquence par les centres ; le nerf X est moteur, c’est son bout périphérique excité qui diminue directement la fréquence cardiaque.",
           "exercise": {
             "id": "terminale_d_svt_l04_fonctionnement_coeur_p05_q5",
             "type": "mcq",
-            "prompt": "Dans l’exercice 3, l’excitation du bout central diminue la fréquence pour :",
+            "prompt": "On sectionne le nerf de Cyon et le nerf X, puis on excite séparément le bout central de chaque nerf. L’excitation du bout central diminue la fréquence cardiaque pour :",
             "options": [
               "Le nerf X seulement",
               "Le nerf de Cyon, nerf sensitif qui informe les centres",
@@ -1044,7 +1044,7 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
               "Le faisceau de His"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Tableau de l’exercice 3 : bout central efficace pour le nerf de Cyon, sans effet pour le nerf X."
+            "explanation": "Le nerf de Cyon est sensitif : excité, son bout central informe les centres nerveux qui ralentissent le cœur. Le bout central du nerf X, nerf moteur, est sans effet."
           }
         },
         {
@@ -1125,7 +1125,7 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p05_q5",
           "type": "mcq",
-          "prompt": "Dans l’exercice 3, l’excitation du bout central diminue la fréquence pour :",
+          "prompt": "On sectionne le nerf de Cyon et le nerf X, puis on excite séparément le bout central de chaque nerf. L’excitation du bout central diminue la fréquence cardiaque pour :",
           "options": [
             "Le nerf X seulement",
             "Le nerf de Cyon, nerf sensitif qui informe les centres",
@@ -1133,7 +1133,7 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
             "Le faisceau de His"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Tableau de l’exercice 3 : bout central efficace pour le nerf de Cyon, sans effet pour le nerf X."
+          "explanation": "Le nerf de Cyon est sensitif : excité, son bout central informe les centres nerveux qui ralentissent le cœur. Le bout central du nerf X, nerf moteur, est sans effet."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p05_q6",

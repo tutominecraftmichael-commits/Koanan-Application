@@ -9,7 +9,7 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
   "alsoForGrades": [],
   "order": 1,
   "title": "Leçon 1 : Équations et inéquations du second degré",
-  "summary": "La leçon définit le discriminant d'un polynôme du second degré, la résolution algébrique et graphique des équations, la somme et le produit des solutions, le signe d'un polynôme, les inéquations, puis les équations bicarrées et irrationnelles qui s'y ramènent.",
+  "summary": "La leçon définit le discriminant d'un polynôme du second degré, montre comment résoudre les équations par le calcul et par le graphique, puis étudie la somme et le produit des solutions, le signe d'un polynôme, les inéquations, et les équations bicarrées et irrationnelles qui s'y ramènent.",
   "contentVersion": 2,
   "source": "ecole-ci.org — « Équations et inéquations du second degré » (document PDF officiel, Mathématiques 1ère C, lot P10)",
   "points": [
@@ -31,7 +31,7 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         }
       ],
       "workedExample": {
-        "title": "Zéros et factorisation de trois polynômes (exercice de fixation)",
+        "title": "Zéros et factorisation de trois polynômes",
         "statement": "Calcule les zéros éventuels de $P(x) = -2x^2 + x - 3$, $Q(x) = x^2 - 4x + 4$ et $R(x) = 2x^2 + 3x - 5$, puis factorise si possible chacun d'eux.",
         "methodSteps": [
           "Pour $P$ : $\\Delta = -23 < 0$, donc $P$ n'admet pas de zéro et n'est pas factorisable.",
@@ -128,9 +128,9 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         {
           "stepNumber": 5,
           "stepKind": "methode",
-          "stepTitle": "Factoriser le polynôme R de l'exercice",
-          "stepTheme": "Factoriser le polynôme R de l'exercice",
-          "stepBadge": "Factoriser le polynôme R de l'exercice",
+          "stepTitle": "Factoriser le polynôme $R(x) = 2x^2 + 3x - 5$",
+          "stepTheme": "Factoriser le polynôme $R(x) = 2x^2 + 3x - 5$",
+          "stepBadge": "Factoriser le polynôme $R(x) = 2x^2 + 3x - 5$",
           "paragraphText": "• Méthode : pour $R(x) = 2x^2 + 3x - 5$, le discriminant vaut $49$.\nLes zéros sont $-\\frac{5}{2}$ et $1$, d'où la factorisation avec le coefficient $a = 2$ devant.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p01_q5",
@@ -263,7 +263,7 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         }
       ],
       "workedExample": {
-        "title": "Résoudre une équation par le discriminant (exercice de fixation)",
+        "title": "Résoudre une équation par le discriminant",
         "statement": "Résous dans $\\mathbb{R}$ l'équation $-x^2 + x + 2 = 0$.",
         "methodSteps": [
           "Le discriminant est $\\Delta = 9$, qui est strictement positif : l'équation admet deux solutions distinctes.",
@@ -296,9 +296,9 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         {
           "stepNumber": 2,
           "stepKind": "methode",
-          "stepTitle": "La résolution algébrique",
-          "stepTheme": "La résolution algébrique",
-          "stepBadge": "La résolution algébrique",
+          "stepTitle": "Résoudre par le calcul",
+          "stepTheme": "Résoudre par le calcul",
+          "stepBadge": "Résoudre par le calcul",
           "paragraphText": "• Méthode : résoudre $ax^2 + bx + c = 0$ revient à déterminer les zéros éventuels du polynôme $P(x) = ax^2 + bx + c$.\nOn calcule donc le discriminant, puis les zéros selon son signe.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p02_q2",
@@ -317,10 +317,10 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "L'équation de l'exercice de fixation",
-          "stepTheme": "L'équation de l'exercice de fixation",
-          "stepBadge": "L'équation de l'exercice de fixation",
-          "paragraphText": "• Exercice de fixation : pour $-x^2 + x + 2 = 0$, le discriminant vaut $9$.\nL'équation admet deux solutions distinctes, $-1$ et $2$.",
+          "stepTitle": "Résoudre $-x^2 + x + 2 = 0$",
+          "stepTheme": "Résoudre $-x^2 + x + 2 = 0$",
+          "stepBadge": "Résoudre $-x^2 + x + 2 = 0$",
+          "paragraphText": "• Exemple : pour $-x^2 + x + 2 = 0$, le discriminant vaut $9$.\nL'équation admet deux solutions distinctes, $-1$ et $2$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p02_q3",
             "type": "mcq",
@@ -341,7 +341,7 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "stepTitle": "La lecture graphique des solutions",
           "stepTheme": "La lecture graphique des solutions",
           "stepBadge": "La lecture graphique des solutions",
-          "paragraphText": "• Résolution graphique : les solutions de $f(x) = 0$ sont les abscisses des points où la courbe coupe l'axe des abscisses.\nDans l'exercice de la leçon, la courbe de $f$ coupe l'axe en $3$, celle de $g$ ne le coupe pas et celle de $h$ le coupe en $-1$ et $2$.",
+          "paragraphText": "• Résolution graphique : les solutions de $f(x) = 0$ sont les abscisses des points où la courbe coupe l'axe des abscisses.\nPar exemple, une courbe qui coupe l'axe en $-1$ et $2$ donne deux solutions ; une courbe qui ne le coupe pas n'en donne aucune.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p02_q4",
             "type": "mcq",
@@ -498,7 +498,7 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         }
       ],
       "workedExample": {
-        "title": "Retrouver l'autre solution (exercice de fixation)",
+        "title": "Retrouver l'autre solution",
         "statement": "L'équation $x^2 + 5x + 4 = 0$ admet deux solutions dont l'une est $-1$. Détermine l'autre solution.",
         "methodSteps": [
           "Par la somme : $x_1 + x_2 = -5$, donc $-1 + x_2 = -5$, d'où $x_2 = -4$.",
@@ -555,11 +555,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "stepTitle": "Retrouver une solution par la somme",
           "stepTheme": "Retrouver une solution par la somme",
           "stepBadge": "Retrouver une solution par la somme",
-          "paragraphText": "• Exercice de fixation : pour $x^2 + 5x + 4 = 0$, la somme des solutions vaut $-5$.\nSi l'une des solutions est $-1$, l'autre s'obtient par $-1 + x_2 = -5$.",
+          "paragraphText": "• Exemple : pour $x^2 + 5x + 4 = 0$, la somme des solutions vaut $-5$.\nSi l'une des solutions est $-1$, l'autre s'obtient par $-1 + x_2 = -5$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p03_q3",
             "type": "mcq",
-            "prompt": "Dans cet exercice, l'autre solution est :",
+            "prompt": "L'équation $x^2 + 5x + 4 = 0$ a pour solution $-1$. Sachant que la somme des solutions vaut $-5$, l'autre solution est :",
             "options": [
               "$-5$",
               "$4$",
@@ -597,7 +597,7 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "stepTitle": "Somme -3 et produit -4",
           "stepTheme": "Somme -3 et produit -4",
           "stepBadge": "Somme -3 et produit -4",
-          "paragraphText": "• Exercice de fixation : pour $S = -3$ et $P = -4$, on a $S^2 - 4P = 25 \\geq 0$.\nLes deux nombres sont les solutions de $x^2 + 3x - 4 = 0$, de discriminant $25$.",
+          "paragraphText": "• Exemple : pour $S = -3$ et $P = -4$, on a $S^2 - 4P = 25 \\geq 0$.\nLes deux nombres sont les solutions de $x^2 + 3x - 4 = 0$, de discriminant $25$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p03_q5",
             "type": "mcq",
@@ -664,7 +664,7 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p03_q3",
           "type": "mcq",
-          "prompt": "Dans cet exercice, l'autre solution est :",
+          "prompt": "L'équation $x^2 + 5x + 4 = 0$ a pour solution $-1$. Sachant que la somme des solutions vaut $-5$, l'autre solution est :",
           "options": [
             "$-5$",
             "$4$",
@@ -729,7 +729,7 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         }
       ],
       "workedExample": {
-        "title": "Signe de trois polynômes (exercice de fixation)",
+        "title": "Signe de trois polynômes",
         "statement": "Étudie le signe de $P(x) = 2x^2 - 8x + 6$ de zéros $1$ et $3$, de $Q(x) = -2x^2 - 8x - 11$ sans zéro, et de $R(x) = -x^2 + 10x - 25$ de zéro $5$.",
         "methodSteps": [
           "Pour $P$, $a = 2 > 0$ et $\\Delta > 0$ : $P(x) > 0$ hors de l'intervalle fermé des zéros, $P(x) < 0$ entre $1$ et $3$, et $P$ s'annule en $1$ et $3$.",
@@ -961,7 +961,7 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         }
       ],
       "workedExample": {
-        "title": "Trois inéquations résolues (exercice de fixation)",
+        "title": "Trois inéquations du second degré",
         "statement": "Résous dans $\\mathbb{R}$ les inéquations $2x^2 - 5x + 3 < 0$, $-x^2 - 4x - 4 \\geq 0$ et $x^2 + x + 2 > 0$.",
         "methodSteps": [
           "Pour la première, $\\Delta = 1$, les zéros sont $1$ et $\\frac{3}{2}$, et le polynôme est négatif entre eux : l'ensemble solution est l'intervalle ouvert de bornes $1$ et $\\frac{3}{2}$.",
@@ -1019,7 +1019,7 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "stepTitle": "Une inéquation à discriminant positif",
           "stepTheme": "Une inéquation à discriminant positif",
           "stepBadge": "Une inéquation à discriminant positif",
-          "paragraphText": "• Exercice de fixation : $2x^2 - 5x + 3 < 0$ a pour discriminant $1$ et pour zéros $1$ et $\\frac{3}{2}$.\nLe polynôme est négatif entre ses zéros.",
+          "paragraphText": "• Exemple : $2x^2 - 5x + 3 < 0$ a pour discriminant $1$ et pour zéros $1$ et $\\frac{3}{2}$.\nLe polynôme est négatif entre ses zéros.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p05_q3",
             "type": "mcq",
@@ -1040,7 +1040,7 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "stepTitle": "Une inéquation à discriminant nul",
           "stepTheme": "Une inéquation à discriminant nul",
           "stepBadge": "Une inéquation à discriminant nul",
-          "paragraphText": "• Exercice de fixation : $-x^2 - 4x - 4 \\geq 0$ a un discriminant nul et un zéro double $-2$.\nLe polynôme est négatif partout ailleurs, donc seule la valeur $-2$ convient.",
+          "paragraphText": "• Exemple : $-x^2 - 4x - 4 \\geq 0$ a un discriminant nul et un zéro double $-2$.\nLe polynôme est négatif partout ailleurs, donc seule la valeur $-2$ convient.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p05_q4",
             "type": "mcq",
@@ -1061,7 +1061,7 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "stepTitle": "Une inéquation à discriminant négatif",
           "stepTheme": "Une inéquation à discriminant négatif",
           "stepBadge": "Une inéquation à discriminant négatif",
-          "paragraphText": "• Exercice de fixation : $x^2 + x + 2 > 0$ a pour discriminant $-7$.\nLe polynôme, de coefficient dominant positif, est strictement positif pour tout réel.",
+          "paragraphText": "• Exemple : $x^2 + x + 2 > 0$ a pour discriminant $-7$.\nLe polynôme, de coefficient dominant positif, est strictement positif pour tout réel.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p05_q5",
             "type": "mcq",
@@ -1197,7 +1197,7 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         }
       ],
       "workedExample": {
-        "title": "Résoudre une équation bicarrée (exercice de fixation)",
+        "title": "Résoudre une équation bicarrée",
         "statement": "Résous dans $\\mathbb{R}$ l'équation $2x^4 - 3x^2 + 1 = 0$.",
         "methodSteps": [
           "On pose $X = x^2$ : l'équation devient $2X^2 - 3X + 1 = 0$.",
@@ -1273,10 +1273,10 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "Les solutions en X de l'exercice",
-          "stepTheme": "Les solutions en X de l'exercice",
-          "stepBadge": "Les solutions en X de l'exercice",
-          "paragraphText": "• Exercice de fixation : $2x^4 - 3x^2 + 1 = 0$ devient $2X^2 - 3X + 1 = 0$, de discriminant $1$.\nLes solutions en $X$ sont $\\frac{1}{2}$ et $1$.",
+          "stepTitle": "Les solutions en $X$ de $2X^2 - 3X + 1 = 0$",
+          "stepTheme": "Les solutions en $X$ de $2X^2 - 3X + 1 = 0$",
+          "stepBadge": "Les solutions en $X$ de $2X^2 - 3X + 1 = 0$",
+          "paragraphText": "• Exemple : $2x^4 - 3x^2 + 1 = 0$ devient, en posant $X = x^2$, $2X^2 - 3X + 1 = 0$, de discriminant $1$.\nLes solutions en $X$ sont $\\frac{1}{2}$ et $1$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p06_q4",
             "type": "mcq",
@@ -1294,10 +1294,10 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Les solutions finales de l'exercice",
-          "stepTheme": "Les solutions finales de l'exercice",
-          "stepBadge": "Les solutions finales de l'exercice",
-          "paragraphText": "• Fin de l'exercice : $x^2 = 1$ donne $-1$ et $1$, et $x^2 = \\frac{1}{2}$ donne $-\\frac{\\sqrt{2}}{2}$ et $\\frac{\\sqrt{2}}{2}$.\nL'équation bicarrée admet donc quatre solutions.",
+          "stepTitle": "Revenir à l'inconnue $x$",
+          "stepTheme": "Revenir à l'inconnue $x$",
+          "stepBadge": "Revenir à l'inconnue $x$",
+          "paragraphText": "• Dernière étape : $x^2 = 1$ donne $-1$ et $1$, et $x^2 = \\frac{1}{2}$ donne $-\\frac{\\sqrt{2}}{2}$ et $\\frac{\\sqrt{2}}{2}$.\nL'équation bicarrée $2x^4 - 3x^2 + 1 = 0$ admet donc quatre solutions.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p06_q5",
             "type": "mcq",
@@ -1429,7 +1429,7 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         }
       ],
       "workedExample": {
-        "title": "Résoudre une équation irrationnelle (exercice de fixation)",
+        "title": "Résoudre une équation irrationnelle",
         "statement": "Résous dans $\\mathbb{R}$ l'équation $\\sqrt{x^2 - 1} = x + 2$.",
         "methodSteps": [
           "L'équivalence impose $x + 2 \\geq 0$, c'est-à-dire $x$ dans l'intervalle fermé commençant en $-2$.",
@@ -1463,10 +1463,10 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         {
           "stepNumber": 2,
           "stepKind": "exemple",
-          "stepTitle": "La solution de l'équation de l'exercice",
-          "stepTheme": "La solution de l'équation de l'exercice",
-          "stepBadge": "La solution de l'équation de l'exercice",
-          "paragraphText": "• Exercice de fixation : $\\sqrt{x^2 - 1} = x + 2$ conduit, après élévation au carré, à $x = -\\frac{5}{4}$.\nCette valeur vérifie bien la condition $x + 2 \\geq 0$.",
+          "stepTitle": "La solution de $\\sqrt{x^2 - 1} = x + 2$",
+          "stepTheme": "La solution de $\\sqrt{x^2 - 1} = x + 2$",
+          "stepBadge": "La solution de $\\sqrt{x^2 - 1} = x + 2$",
+          "paragraphText": "• Exemple : $\\sqrt{x^2 - 1} = x + 2$ conduit, après élévation au carré, à $x^2 - 1 = x^2 + 4x + 4$, soit $x = -\\frac{5}{4}$.\nCette valeur vérifie bien la condition $x + 2 \\geq 0$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p07_q2",
             "type": "mcq",
@@ -1505,14 +1505,14 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "L'inéquation irrationnelle de l'exercice",
-          "stepTheme": "L'inéquation irrationnelle de l'exercice",
-          "stepBadge": "L'inéquation irrationnelle de l'exercice",
-          "paragraphText": "• Exercice de fixation : l'inéquation portant sur $\\sqrt{x^2 + 5x + 3}$ comparé à $2x + 1$ se résout par le système équivalent.\nL'intersection des conditions donne les réels strictement supérieurs à $1$.",
+          "stepTitle": "Une inéquation irrationnelle",
+          "stepTheme": "Une inéquation irrationnelle",
+          "stepBadge": "Une inéquation irrationnelle",
+          "paragraphText": "• Exemple : l'inéquation $\\sqrt{x^2 + 5x + 3} < 2x + 1$ se résout par le système équivalent : $2x + 1 > 0$, $x^2 + 5x + 3 \\geq 0$ et $x^2 + 5x + 3 < (2x + 1)^2$.\nL'intersection des conditions donne les réels strictement supérieurs à $1$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p07_q4",
             "type": "mcq",
-            "prompt": "L'ensemble des solutions de cette inéquation irrationnelle est :",
+            "prompt": "L'ensemble des solutions de l'inéquation $\\sqrt{x^2 + 5x + 3} < 2x + 1$ est :",
             "options": [
               "L'intervalle des réels inférieurs à $1$",
               "$\\mathbb{R}$",
@@ -1520,7 +1520,7 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
               "$\\{1\\}$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La résolution du système de la leçon aboutit aux réels strictement supérieurs à $1$."
+            "explanation": "Le système donne $x > -\\frac{1}{2}$ et $3x^2 - x - 2 > 0$, soit $(3x + 2)(x - 1) > 0$ : il reste les réels strictement supérieurs à $1$."
           }
         },
         {
@@ -1609,7 +1609,7 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p07_q4",
           "type": "mcq",
-          "prompt": "L'ensemble des solutions de cette inéquation irrationnelle est :",
+          "prompt": "L'ensemble des solutions de l'inéquation $\\sqrt{x^2 + 5x + 3} < 2x + 1$ est :",
           "options": [
             "L'intervalle des réels inférieurs à $1$",
             "$\\mathbb{R}$",
@@ -1617,7 +1617,7 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
             "$\\{1\\}$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La résolution du système de la leçon aboutit aux réels strictement supérieurs à $1$."
+          "explanation": "Le système donne $x > -\\frac{1}{2}$ et $3x^2 - x - 2 > 0$, soit $(3x + 2)(x - 1) > 0$ : il reste les réels strictement supérieurs à $1$."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p07_q5",

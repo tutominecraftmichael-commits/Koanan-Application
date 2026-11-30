@@ -26,8 +26,8 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
       "keyRule": "Repère toujours le mode de raisonnement : il révèle la stratégie argumentative du locuteur.",
       "formulas": [],
       "workedExample": {
-        "title": "Repérer la logique d’un texte support",
-        "statement": "Dans le texte 3 des supports, la thèse « Les hommes sont supérieurs aux animaux » est placée au début du texte. Quelle est la logique du locuteur, selon la correction de la leçon ?",
+        "title": "Repérer la logique d’un texte",
+        "statement": "Un texte s’ouvre sur la thèse « Les hommes sont supérieurs aux animaux », puis la justifie par des arguments. Quelle est la logique du locuteur ?",
         "methodSteps": [
           "Thèse identifiée : les hommes sont supérieurs aux animaux.",
           "Logique relevée : le locuteur oppose les hommes aux animaux.",
@@ -84,7 +84,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "stepTitle": "Identifier thèse, logique et position",
           "stepTheme": "Identifier thèse, logique et position",
           "stepBadge": "Identifier thèse, logique et position",
-          "paragraphText": "Méthode d’analyse proposée dans les exercices : identifier la thèse de l’auteur, retracer la logique empruntée pour la démonstration, puis situer la place de la thèse dans le texte.\nLa thèse peut être au début ou à la fin du texte.",
+          "paragraphText": "Méthode d’analyse d’un texte argumentatif : identifier la thèse de l’auteur, retracer la logique empruntée pour la démonstration, puis situer la place de la thèse dans le texte.\nLa thèse peut être au début ou à la fin du texte.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p01_q3",
             "type": "mcq",
@@ -96,7 +96,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
               "Les rimes et les strophes"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les trois tâches de l’exercice 2 de la leçon."
+            "explanation": "On repère d’abord ce que l’auteur défend (la thèse), puis le chemin suivi pour le démontrer, enfin l’endroit où la thèse apparaît (début ou fin du texte)."
           }
         },
         {
@@ -126,11 +126,11 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "stepTitle": "La thèse en début ou en fin de texte",
           "stepTheme": "La thèse en début ou en fin de texte",
           "stepBadge": "La thèse en début ou en fin de texte",
-          "paragraphText": "Exemple : dans le texte 1 des supports, la thèse « Tous les artisans sont des personnes manuelles » se trouve à la fin du texte.\nDans le texte 3, la thèse « Les hommes sont supérieurs aux animaux » est au début du texte.",
+          "paragraphText": "Exemple : un texte qui présente d’abord des cas d’artisans travaillant de leurs mains place à la fin la thèse « Tous les artisans sont des personnes manuelles ».\nUn autre texte pose d’emblée la thèse « Les hommes sont supérieurs aux animaux » : elle est au début du texte.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p01_q5",
             "type": "mcq",
-            "prompt": "Dans le texte 1 des supports, la thèse se trouve :",
+            "prompt": "Un texte présente d’abord plusieurs artisans qui travaillent de leurs mains, puis conclut : « Tous les artisans sont des personnes manuelles ». La thèse se trouve :",
             "options": [
               "Au début du texte",
               "Au milieu du texte",
@@ -138,7 +138,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
               "Hors du texte"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La correction de la leçon situe la thèse du texte 1 à la fin."
+            "explanation": "La thèse vient après les cas particuliers qui la préparent : elle est à la fin du texte."
           }
         }
       ],
@@ -180,7 +180,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
             "Les rimes et les strophes"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les trois tâches de l’exercice 2 de la leçon."
+          "explanation": "On repère d’abord ce que l’auteur défend (la thèse), puis le chemin suivi pour le démontrer, enfin l’endroit où la thèse apparaît (début ou fin du texte)."
         },
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p01_q4",
@@ -198,7 +198,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p01_q5",
           "type": "mcq",
-          "prompt": "Dans le texte 1 des supports, la thèse se trouve :",
+          "prompt": "Un texte présente d’abord plusieurs artisans qui travaillent de leurs mains, puis conclut : « Tous les artisans sont des personnes manuelles ». La thèse se trouve :",
           "options": [
             "Au début du texte",
             "Au milieu du texte",
@@ -206,7 +206,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
             "Hors du texte"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La correction de la leçon situe la thèse du texte 1 à la fin."
+          "explanation": "La thèse vient après les cas particuliers qui la préparent : elle est à la fin du texte."
         }
       ]
     },
@@ -220,7 +220,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "L’induction des baigneurs",
-        "statement": "Texte support : Akissi, Gnagne et Wassia se sont jetés à la mer et en sont sortis mouillés. Quelle conclusion générale le raisonnement tire-t-il ?",
+        "statement": "Akissi, Gnagne et Wassia se sont jetés à la mer et en sont sortis mouillés. Quelle conclusion générale le raisonnement tire-t-il ?",
         "methodSteps": [
           "Cas particuliers : trois personnes se jettent à la mer.",
           "Point commun observé : chacune en sort mouillée.",
@@ -793,12 +793,12 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
       "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p05",
       "order": 5,
       "title": "Identifier le mode de raisonnement d’un extrait",
-      "summary": "Appliquer la grille d’identification aux extraits des exercices et de l’évaluation.",
-      "conceptExplanation": "Les exercices de la leçon demandent d’identifier, dans des extraits, les types de raisonnement utilisés, puis la thèse, la logique et la place de la thèse.\nDans l’évaluation, l’extrait sur les sources d’eau accumule un constat répété — toutes les fois où l’on a découvert une source d’eau, on a découvert une existence humaine — avant d’affirmer que les hommes aiment s’installer au bord des cours d’eau et que les cours d’eau sont des sources de vie : le départ par des constats répétés relève de la démarche inductive.\nDans l’exercice sur la classe, les cas particuliers (Inès dort en cours, Affiba ne fait plus rien, Yacouba n’a plus ses affaires) débouchent sur la conclusion générale : c’est la catastrophe dans cette classe.",
+      "summary": "Appliquer la grille d’identification à des extraits argumentatifs.",
+      "conceptExplanation": "Pour identifier le type de raisonnement d’un extrait, on cherche son point de départ et sa conclusion, puis on dégage la thèse, la logique et la place de la thèse.\nExemple : un extrait sur les sources d’eau accumule un constat répété — toutes les fois où l’on a découvert une source d’eau, on a découvert une existence humaine — avant d’affirmer que les hommes aiment s’installer au bord des cours d’eau et que les cours d’eau sont des sources de vie : le départ par des constats répétés relève de la démarche inductive.\nAutre exemple, sur une classe : les cas particuliers (Inès dort en cours, Affiba ne fait plus rien, Yacouba n’a plus ses affaires) débouchent sur la conclusion générale : c’est la catastrophe dans cette classe.",
       "keyRule": "Pour identifier un mode : cherche le point de départ (particulier, général ou comparaison), puis la conclusion.",
       "formulas": [],
       "workedExample": {
-        "title": "Identifier le raisonnement de l’évaluation",
+        "title": "Identifier un raisonnement",
         "statement": "Évaluation : « Toutes les fois où l’on a découvert l’existence d’une source d’eau, on a découvert une existence humaine. Les hommes aiment s’installer au bord des cours d’eau. » Détermine le mode de raisonnement et justifie.",
         "methodSteps": [
           "Point de départ : un constat répété sur des cas observés, chaque découverte d’eau accompagne une présence humaine.",
@@ -856,11 +856,11 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "stepTitle": "La catastrophe dans la classe",
           "stepTheme": "La catastrophe dans la classe",
           "stepBadge": "La catastrophe dans la classe",
-          "paragraphText": "Propriété de l’exercice : Inès dort en cours, Affiba ne fait plus rien, Yacouba n’a plus ses affaires.\nCes trois cas particuliers conduisent à la conclusion générale : c’est la catastrophe dans cette classe.",
+          "paragraphText": "Exemple : « Inès dort en cours, Affiba ne fait plus rien, Yacouba n’a plus ses affaires. C’est la catastrophe dans cette classe. »\nCes trois cas particuliers conduisent à la conclusion générale : c’est la catastrophe dans cette classe.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p05_q3",
             "type": "mcq",
-            "prompt": "Dans cet extrait d’exercice, la phrase « C’est la catastrophe dans cette classe » est :",
+            "prompt": "Dans l’extrait « Inès dort en cours, Affiba ne fait plus rien, Yacouba n’a plus ses affaires. C’est la catastrophe dans cette classe. », la phrase « C’est la catastrophe dans cette classe » est :",
             "options": [
               "Un cas particulier",
               "La conclusion générale tirée de trois cas particuliers",
@@ -944,7 +944,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p05_q3",
           "type": "mcq",
-          "prompt": "Dans cet extrait d’exercice, la phrase « C’est la catastrophe dans cette classe » est :",
+          "prompt": "Dans l’extrait « Inès dort en cours, Affiba ne fait plus rien, Yacouba n’a plus ses affaires. C’est la catastrophe dans cette classe. », la phrase « C’est la catastrophe dans cette classe » est :",
           "options": [
             "Un cas particulier",
             "La conclusion générale tirée de trois cas particuliers",

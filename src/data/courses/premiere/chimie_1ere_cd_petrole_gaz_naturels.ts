@@ -31,7 +31,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
       ],
       "workedExample": {
         "title": "De la matière organique au pétrole",
-        "statement": "Résume, dans l'ordre, les étapes de formation du pétrole décrites dans le document.",
+        "statement": "Résume, dans l'ordre, les étapes de formation du pétrole, depuis les débris d'êtres vivants jusqu'aux hydrocarbures.",
         "methodSteps": [
           "Des débris de matières organiques animales ou végétales se déposent au fond des océans, des mers et des lacs.",
           "Ces sédiments organiques s'enfouissent progressivement lors des plissements de l'écorce terrestre.",
@@ -58,7 +58,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
               "La synthèse en laboratoire"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le document attribue leur formation à la décomposition lente de matières organiques enfouies."
+            "explanation": "Le pétrole et les gaz naturels viennent de la décomposition lente de matières organiques (animales ou végétales) enfouies."
           }
         },
         {
@@ -79,7 +79,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
               "Par combustion dans les profondeurs"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Les deux conditions du document sont l'absence d'oxygène de l'air et l'action des bactéries, sur une très longue durée."
+            "explanation": "La transformation se fait très lentement, à l'abri de l'oxygène de l'air et sous l'action des bactéries."
           }
         },
         {
@@ -100,7 +100,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
               "D'eau et de sels minéraux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document précise : surtout des alcanes, souvent des aromatiques, rarement des insaturés."
+            "explanation": "Le pétrole contient surtout des alcanes (hydrocarbures saturés), souvent des aromatiques, rarement des insaturés."
           }
         },
         {
@@ -121,7 +121,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
               "Méthane"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est le chiffre du document : 90 % de méthane dans les gaz naturels."
+            "explanation": "Les gaz naturels sont constitués à 90 % de méthane CH₄."
           }
         },
         {
@@ -130,11 +130,11 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           "stepTitle": "Pétrole liquide, gaz naturels gazeux",
           "stepTheme": "Pétrole liquide, gaz naturels gazeux",
           "stepBadge": "Pétrole liquide, gaz naturels gazeux",
-          "paragraphText": "Piège : pétrole et gaz naturels ont la même origine, mais pas le même état.\nLe document distingue les hydrocarbures à l'état gazeux, les gaz naturels, de ceux à l'état liquide, le pétrole.",
+          "paragraphText": "Piège : pétrole et gaz naturels ont la même origine, mais pas le même état.\nOn distingue les hydrocarbures à l'état gazeux, les gaz naturels, de ceux à l'état liquide, le pétrole.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p01_q5",
             "type": "mcq",
-            "prompt": "Dans le document, le pétrole correspond aux hydrocarbures à l'état :",
+            "prompt": "Le pétrole et les gaz naturels ont la même origine. Le pétrole correspond aux hydrocarbures à l'état :",
             "options": [
               "Gazeux",
               "Liquide",
@@ -151,7 +151,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           "stepTitle": "Les sédiments organiques",
           "stepTheme": "Les sédiments organiques",
           "stepBadge": "Les sédiments organiques",
-          "paragraphText": "Les débris organiques se déposent au fond des océans, des mers et des lacs.\nIls y constituent ce que le document appelle les sédiments organiques, point de départ de la formation.",
+          "paragraphText": "Les débris organiques se déposent au fond des océans, des mers et des lacs.\nIls y constituent ce que l'on appelle les sédiments organiques, point de départ de la formation.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p01_q6",
             "type": "mcq",
@@ -163,7 +163,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
               "Les produits dérivés du pétrole"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition donnée au début du document."
+            "explanation": "Les sédiments organiques sont les débris de matières organiques déposés au fond des océans, des mers et des lacs."
           }
         }
       ],
@@ -179,7 +179,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "La synthèse en laboratoire"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le document attribue leur formation à la décomposition lente de matières organiques enfouies."
+          "explanation": "Le pétrole et les gaz naturels viennent de la décomposition lente de matières organiques (animales ou végétales) enfouies."
         },
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p01_q2",
@@ -192,7 +192,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "Par combustion dans les profondeurs"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Les deux conditions du document sont l'absence d'oxygène de l'air et l'action des bactéries, sur une très longue durée."
+          "explanation": "La transformation se fait très lentement, à l'abri de l'oxygène de l'air et sous l'action des bactéries."
         },
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p01_q3",
@@ -205,7 +205,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "D'eau et de sels minéraux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document précise : surtout des alcanes, souvent des aromatiques, rarement des insaturés."
+          "explanation": "Le pétrole contient surtout des alcanes (hydrocarbures saturés), souvent des aromatiques, rarement des insaturés."
         },
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p01_q4",
@@ -218,12 +218,12 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "Méthane"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est le chiffre du document : 90 % de méthane dans les gaz naturels."
+          "explanation": "Les gaz naturels sont constitués à 90 % de méthane CH₄."
         },
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p01_q5",
           "type": "mcq",
-          "prompt": "Dans le document, le pétrole correspond aux hydrocarbures à l'état :",
+          "prompt": "Le pétrole et les gaz naturels ont la même origine. Le pétrole correspond aux hydrocarbures à l'état :",
           "options": [
             "Gazeux",
             "Liquide",
@@ -244,7 +244,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "Les produits dérivés du pétrole"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition donnée au début du document."
+          "explanation": "Les sédiments organiques sont les débris de matières organiques déposés au fond des océans, des mers et des lacs."
         }
       ]
     },
@@ -253,12 +253,12 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
       "order": 2,
       "title": "Le raffinage et le fractionnement du pétrole",
       "summary": "Le pétrole brut, inutilisable tel quel, est séparé par distillation fractionnée dans une colonne à plateaux.",
-      "conceptExplanation": "Le pétrole est un mélange inutilisable à l'état brut. Il faut donc le fractionner par distillation et traiter chimiquement les fractions obtenues par les opérations de craquage et de reformage pour obtenir les produits recherchés.\nL'ensemble de ces opérations est appelé raffinage.\nLe fractionnement du pétrole, ou distillation fractionnée, consiste à séparer les différents constituants du pétrole selon leurs températures d'ébullition, dans une tour appelée colonne à plateaux.\nC'est l'exercice 1 du document qui le rappelle : le fractionnement a pour but de transformer le pétrole brut en produits utilisables.",
+      "conceptExplanation": "Le pétrole est un mélange inutilisable à l'état brut. Il faut donc le fractionner par distillation et traiter chimiquement les fractions obtenues par les opérations de craquage et de reformage pour obtenir les produits recherchés.\nL'ensemble de ces opérations est appelé raffinage.\nLe fractionnement du pétrole, ou distillation fractionnée, consiste à séparer les différents constituants du pétrole selon leurs températures d'ébullition, dans une tour appelée colonne à plateaux.\nLe fractionnement a pour but de transformer le pétrole brut en produits utilisables.",
       "keyRule": "Raffinage = fractionnement + craquage + reformage ; le fractionnement trie les constituants selon leur température d'ébullition dans une colonne à plateaux.",
       "formulas": [],
       "workedExample": {
-        "title": "Expliquer le fractionnement (exercice 1)",
-        "statement": "Explique le fractionnement du pétrole brut et dis pourquoi cette opération doit avoir lieu, comme dans l'exercice 1 du document.",
+        "title": "Expliquer le fractionnement",
+        "statement": "Explique en quoi consiste le fractionnement du pétrole brut et dis pourquoi cette opération est nécessaire.",
         "methodSteps": [
           "Le pétrole brut est chauffé et introduit dans une colonne à plateaux.",
           "Ses constituants se séparent selon leurs températures d'ébullition.",
@@ -285,7 +285,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
               "L'ensemble des opérations de fractionnement et de traitement chimique du pétrole brut"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le document définit le raffinage comme l'ensemble fractionnement, craquage et reformage."
+            "explanation": "Le raffinage regroupe le fractionnement et les traitements chimiques des fractions : craquage et reformage."
           }
         },
         {
@@ -327,7 +327,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
               "Une cuve de fermentation"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document nomme la tour de distillation « colonne à plateaux »."
+            "explanation": "La tour de distillation fractionnée s'appelle une colonne à plateaux."
           }
         },
         {
@@ -336,7 +336,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           "stepTitle": "Pourquoi fractionner ?",
           "stepTheme": "Pourquoi fractionner ?",
           "stepBadge": "Pourquoi fractionner ?",
-          "paragraphText": "Le pétrole est un mélange inutilisable à l'état brut.\nLe fractionnement a pour but de le transformer en produits utilisables, comme le demande l'exercice 1 du document.",
+          "paragraphText": "Le pétrole est un mélange inutilisable à l'état brut.\nLe fractionnement a pour but de le transformer en produits utilisables.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p02_q4",
             "type": "mcq",
@@ -348,7 +348,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
               "Les alcanes sont absents du pétrole"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la réponse de l'exercice 1 : à l'état brut, le mélange ne peut pas être utilisé tel quel."
+            "explanation": "À l'état brut, le mélange ne peut pas être utilisé tel quel : il faut séparer ses constituants."
           }
         },
         {
@@ -375,14 +375,14 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Les trois opérations de la situation d'évaluation",
-          "stepTheme": "Les trois opérations de la situation d'évaluation",
-          "stepBadge": "Les trois opérations de la situation d'évaluation",
-          "paragraphText": "La situation d'évaluation du document demande trois opérations effectuées au cours du raffinage du pétrole brut.\nSon corrigé cite le fractionnement, le craquage et le reformage.",
+          "stepTitle": "Les trois opérations du raffinage",
+          "stepTheme": "Les trois opérations du raffinage",
+          "stepBadge": "Les trois opérations du raffinage",
+          "paragraphText": "Au cours du raffinage du pétrole brut, on effectue trois opérations.\nCe sont le fractionnement, le craquage et le reformage.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p02_q6",
             "type": "mcq",
-            "prompt": "D'après le corrigé de la situation d'évaluation, les trois opérations du raffinage sont :",
+            "prompt": "Les trois opérations effectuées au cours du raffinage du pétrole brut sont :",
             "options": [
               "Le fractionnement, le craquage et le reformage",
               "Le forage, le transport et la vente",
@@ -390,7 +390,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
               "La polymérisation, la distillation et la fermentation"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Ce sont les trois opérations étudiées dans la leçon et reprises par le corrigé."
+            "explanation": "Le raffinage associe le fractionnement (séparation) et deux traitements chimiques : le craquage et le reformage."
           }
         }
       ],
@@ -406,7 +406,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "L'ensemble des opérations de fractionnement et de traitement chimique du pétrole brut"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le document définit le raffinage comme l'ensemble fractionnement, craquage et reformage."
+          "explanation": "Le raffinage regroupe le fractionnement et les traitements chimiques des fractions : craquage et reformage."
         },
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p02_q2",
@@ -432,7 +432,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "Une cuve de fermentation"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document nomme la tour de distillation « colonne à plateaux »."
+          "explanation": "La tour de distillation fractionnée s'appelle une colonne à plateaux."
         },
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p02_q4",
@@ -445,7 +445,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "Les alcanes sont absents du pétrole"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la réponse de l'exercice 1 : à l'état brut, le mélange ne peut pas être utilisé tel quel."
+          "explanation": "À l'état brut, le mélange ne peut pas être utilisé tel quel : il faut séparer ses constituants."
         },
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p02_q5",
@@ -463,7 +463,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p02_q6",
           "type": "mcq",
-          "prompt": "D'après le corrigé de la situation d'évaluation, les trois opérations du raffinage sont :",
+          "prompt": "Les trois opérations effectuées au cours du raffinage du pétrole brut sont :",
           "options": [
             "Le fractionnement, le craquage et le reformage",
             "Le forage, le transport et la vente",
@@ -471,7 +471,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "La polymérisation, la distillation et la fermentation"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Ce sont les trois opérations étudiées dans la leçon et reprises par le corrigé."
+          "explanation": "Le raffinage associe le fractionnement (séparation) et deux traitements chimiques : le craquage et le reformage."
         }
       ]
     },
@@ -480,7 +480,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
       "order": 3,
       "title": "Le craquage et le reformage",
       "summary": "Transformer les hydrocarbures lourds en légers, ou modifier une structure sans changer le nombre de carbones.",
-      "conceptExplanation": "Le craquage permet de transformer des hydrocarbures lourds en hydrocarbures légers.\nLe reformage consiste à modifier la structure d'un hydrocarbure sans modifier son nombre d'atomes de carbone. Cette opération se pratique sur les alcanes des essences légères afin d'améliorer leur indice d'octane.\nL'indice d'octane mesure la résistance à l'auto-allumage d'un carburant, c'est-à-dire l'allumage sans l'intervention de la bougie.\nL'exercice 4 du document applique le craquage au butane : une première réaction, pour 60 %, donne le méthylpropène et le dihydrogène ; une seconde, pour 40 %, donne le propène et le méthane.",
+      "conceptExplanation": "Le craquage permet de transformer des hydrocarbures lourds en hydrocarbures légers.\nLe reformage consiste à modifier la structure d'un hydrocarbure sans modifier son nombre d'atomes de carbone. Cette opération se pratique sur les alcanes des essences légères afin d'améliorer leur indice d'octane.\nL'indice d'octane mesure la résistance à l'auto-allumage d'un carburant, c'est-à-dire l'allumage sans l'intervention de la bougie.\nExemple de craquage, celui du butane : une première réaction, pour 60 %, donne le méthylpropène et le dihydrogène ; une seconde, pour 40 %, donne le propène et le méthane.",
       "keyRule": "Craquage : lourds deviennent légers, le nombre de carbones diminue ; reformage : la structure change, mais le nombre de carbones reste le même.",
       "formulas": [
         {
@@ -495,8 +495,8 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Pourcentages en masse des produits du craquage du butane (exercice 4)",
-        "statement": "Le craquage du butane donne, pour 60 %, du méthylpropène et du dihydrogène, et pour 40 %, du propène et du méthane. Détermine le pourcentage en masse du méthylpropène parmi les produits, comme dans la solution du document.",
+        "title": "Pourcentages en masse des produits du craquage du butane",
+        "statement": "Le craquage du butane C₄H₁₀ donne, pour 60 %, du méthylpropène C₄H₈ et du dihydrogène H₂, et pour 40 %, du propène C₃H₆ et du méthane CH₄. Détermine le pourcentage en masse du méthylpropène parmi les produits (M en g/mol : C₄H₁₀ = 58 ; C₄H₈ = 56 ; H₂ = 2 ; C₃H₆ = 42 ; CH₄ = 16).",
         "methodSteps": [
           "La masse molaire du butane $\\mathrm{C_4H_{10}}$ vaut $58\\ \\mathrm{g/mol}$ et celle du méthylpropène $\\mathrm{C_4H_8}$ vaut $56\\ \\mathrm{g/mol}$.",
           "Pour la première réaction, la masse de méthylpropène rapportée à la masse de butane transformé selon cette voie fait intervenir la proportion de 60 %.",
@@ -523,7 +523,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
               "Du pétrole en gaz naturels uniquement"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du document, reprise dans la solution de l'exercice 4."
+            "explanation": "Le craquage casse des molécules lourdes en molécules plus légères."
           }
         },
         {
@@ -565,7 +565,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
               "Sa masse volumique"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document définit l'auto-allumage comme l'allumage sans l'intervention de la bougie."
+            "explanation": "L'indice d'octane mesure la résistance à l'auto-allumage, c'est-à-dire à l'allumage sans l'intervention de la bougie."
           }
         },
         {
@@ -574,11 +574,11 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           "stepTitle": "Les deux réactions de craquage du butane",
           "stepTheme": "Les deux réactions de craquage du butane",
           "stepBadge": "Les deux réactions de craquage du butane",
-          "paragraphText": "Dans l'exercice 4, le craquage du butane donne lieu à deux réactions.\nLa première, pour 60 %, conduit au méthylpropène et au dihydrogène ; la seconde, pour 40 %, au propène et au méthane.",
+          "paragraphText": "Le craquage du butane donne lieu à deux réactions.\nLa première, pour 60 %, conduit au méthylpropène et au dihydrogène ; la seconde, pour 40 %, au propène et au méthane.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p03_q4",
             "type": "mcq",
-            "prompt": "La seconde réaction de craquage du butane de l'exercice 4 donne :",
+            "prompt": "Le craquage du butane C₄H₁₀ se fait selon deux réactions. La seconde, C₄H₁₀ → C₃H₆ + CH₄, donne :",
             "options": [
               "Du méthylpropène et du dihydrogène",
               "De l'éthylène et de l'éthane",
@@ -613,14 +613,14 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Le résultat chiffré de l'exercice 4",
-          "stepTheme": "Le résultat chiffré de l'exercice 4",
-          "stepBadge": "Le résultat chiffré de l'exercice 4",
-          "paragraphText": "La solution de l'exercice 4 donne les pourcentages en masse des quatre produits du craquage du butane.\nLe produit majoritaire est le méthylpropène, avec $57{,}93\\ \\%$.",
+          "stepTitle": "Le résultat chiffré du craquage du butane",
+          "stepTheme": "Le résultat chiffré du craquage du butane",
+          "stepBadge": "Le résultat chiffré du craquage du butane",
+          "paragraphText": "Pour 1 mol de butane (58 g) : 0,6 mol donne 33,6 g de méthylpropène et 1,2 g de dihydrogène ; 0,4 mol donne 16,8 g de propène et 6,4 g de méthane.\nLe produit majoritaire est le méthylpropène, avec 33,6/58 ≈ $57{,}93\\ \\%$ de la masse des produits.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p03_q6",
             "type": "mcq",
-            "prompt": "D'après la solution de l'exercice 4, le pourcentage en masse du méthylpropène est de :",
+            "prompt": "Le craquage de 1 mol de butane (58 g) donne 0,6 mol de méthylpropène (M = 56 g/mol) et des produits secondaires. Le pourcentage en masse du méthylpropène parmi les produits est de :",
             "options": [
               "$11{,}03\\ \\%$",
               "$28{,}96\\ \\%$",
@@ -644,7 +644,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "Du pétrole en gaz naturels uniquement"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du document, reprise dans la solution de l'exercice 4."
+          "explanation": "Le craquage casse des molécules lourdes en molécules plus légères."
         },
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p03_q2",
@@ -670,12 +670,12 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "Sa masse volumique"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document définit l'auto-allumage comme l'allumage sans l'intervention de la bougie."
+          "explanation": "L'indice d'octane mesure la résistance à l'auto-allumage, c'est-à-dire à l'allumage sans l'intervention de la bougie."
         },
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p03_q4",
           "type": "mcq",
-          "prompt": "La seconde réaction de craquage du butane de l'exercice 4 donne :",
+          "prompt": "Le craquage du butane C₄H₁₀ se fait selon deux réactions. La seconde, C₄H₁₀ → C₃H₆ + CH₄, donne :",
           "options": [
             "Du méthylpropène et du dihydrogène",
             "De l'éthylène et de l'éthane",
@@ -701,7 +701,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p03_q6",
           "type": "mcq",
-          "prompt": "D'après la solution de l'exercice 4, le pourcentage en masse du méthylpropène est de :",
+          "prompt": "Le craquage de 1 mol de butane (58 g) donne 0,6 mol de méthylpropène (M = 56 g/mol) et des produits secondaires. Le pourcentage en masse du méthylpropène parmi les produits est de :",
           "options": [
             "$11{,}03\\ \\%$",
             "$28{,}96\\ \\%$",
@@ -718,12 +718,12 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
       "order": 4,
       "title": "L'utilité de quelques produits dérivés du pétrole",
       "summary": "Carburants, solvants, bitumes et huiles à la base de médicaments, plastiques, détergents et fibres synthétiques.",
-      "conceptExplanation": "Des produits tels que les carburants, les solvants, les bitumes et les huiles de graissage sont utilisés pour le fonctionnement des moteurs, la fabrication de médicaments, de produits agrochimiques, de matières plastiques, de détergents et de fibres synthétiques.\nLa situation d'évaluation précise l'importance de quelques produits : les carburants fournissent l'énergie nécessaire au fonctionnement des moteurs, les produits de dégraissage des métaux permettent d'éliminer les graisses, et les matières plastiques sont largement utilisées comme mobilier domestique, emballages et tuyauteries.\nLa partie documentation ajoute que les gaz de pétrole liquéfiés, butane et propane, servent à la cuisson et au chauffage domestique, que le bitume sert surtout à la construction routière et que la pétrochimie fournit plastiques, détergents, caoutchoucs, adhésifs et médicaments.",
+      "conceptExplanation": "Des produits tels que les carburants, les solvants, les bitumes et les huiles de graissage sont utilisés pour le fonctionnement des moteurs, la fabrication de médicaments, de produits agrochimiques, de matières plastiques, de détergents et de fibres synthétiques.\nQuelques exemples d'importance : les carburants fournissent l'énergie nécessaire au fonctionnement des moteurs, les produits de dégraissage des métaux permettent d'éliminer les graisses, et les matières plastiques sont largement utilisées comme mobilier domestique, emballages et tuyauteries.\nDe plus, les gaz de pétrole liquéfiés, butane et propane, servent à la cuisson et au chauffage domestique, le bitume sert surtout à la construction routière et la pétrochimie fournit plastiques, détergents, caoutchoucs, adhésifs et médicaments.",
       "keyRule": "Un produit dérivé ne sert pas qu'à brûler : carburants pour les moteurs, mais aussi plastiques, médicaments, détergents, fibres synthétiques et bitumes pour les routes.",
       "formulas": [],
       "workedExample": {
-        "title": "Importance de trois produits dérivés (situation d'évaluation)",
-        "statement": "Cite trois produits dérivés du pétrole et montre l'importance de chacun pour les consommateurs, comme dans le corrigé de la situation d'évaluation.",
+        "title": "Importance de trois produits dérivés",
+        "statement": "Cite trois produits dérivés du pétrole et montre l'importance de chacun pour les consommateurs.",
         "methodSteps": [
           "Premier produit : les carburants, qui fournissent l'énergie nécessaire au fonctionnement des moteurs.",
           "Deuxième produit : les produits de dégraissage des métaux, qui permettent d'éliminer les graisses.",
@@ -738,11 +738,11 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           "stepTitle": "Les produits dérivés du pétrole",
           "stepTheme": "Les produits dérivés du pétrole",
           "stepBadge": "Les produits dérivés du pétrole",
-          "paragraphText": "• Produits dérivés du pétrole : produits obtenus à partir du pétrole brut après raffinage.\nLe document cite les carburants, les solvants, les bitumes et les huiles de graissage.",
+          "paragraphText": "• Produits dérivés du pétrole : produits obtenus à partir du pétrole brut après raffinage.\nExemples : les carburants, les solvants, les bitumes et les huiles de graissage.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p04_q1",
             "type": "mcq",
-            "prompt": "Parmi les produits suivants, lequel est cité dans le document comme dérivé du pétrole ?",
+            "prompt": "Parmi les produits suivants, lequel est un dérivé du pétrole ?",
             "options": [
               "Les bitumes",
               "Le sucre de canne",
@@ -750,7 +750,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
               "Le verre"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Les bitumes figurent dans la liste du document, avec les carburants, les solvants et les huiles de graissage."
+            "explanation": "Les bitumes sont des dérivés du pétrole, comme les carburants, les solvants et les huiles de graissage."
           }
         },
         {
@@ -759,11 +759,11 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           "stepTitle": "À quoi servent ces produits ?",
           "stepTheme": "À quoi servent ces produits ?",
           "stepBadge": "À quoi servent ces produits ?",
-          "paragraphText": "Les produits dérivés servent au fonctionnement des moteurs et à la fabrication de nombreux objets.\nLe document cite les médicaments, les produits agrochimiques, les matières plastiques, les détergents et les fibres synthétiques.",
+          "paragraphText": "Les produits dérivés servent au fonctionnement des moteurs et à la fabrication de nombreux objets.\nExemples : les médicaments, les produits agrochimiques, les matières plastiques, les détergents et les fibres synthétiques.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p04_q2",
             "type": "mcq",
-            "prompt": "D'après le document, les produits dérivés du pétrole servent notamment à fabriquer :",
+            "prompt": "Les produits dérivés du pétrole servent notamment à fabriquer :",
             "options": [
               "Uniquement des carburants",
               "Des médicaments, des matières plastiques et des détergents",
@@ -780,11 +780,11 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           "stepTitle": "Le rôle des carburants",
           "stepTheme": "Le rôle des carburants",
           "stepBadge": "Le rôle des carburants",
-          "paragraphText": "Les carburants fournissent l'énergie nécessaire au fonctionnement des moteurs.\nC'est l'importance retenue par le corrigé de la situation d'évaluation.",
+          "paragraphText": "Les carburants fournissent l'énergie nécessaire au fonctionnement des moteurs.\nC'est leur principale importance pour les consommateurs.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p04_q3",
             "type": "mcq",
-            "prompt": "D'après le corrigé de la situation d'évaluation, les carburants sont importants parce qu'ils :",
+            "prompt": "Pour les consommateurs, les carburants sont importants parce qu'ils :",
             "options": [
               "Éliminent les graisses des métaux",
               "Servent d'emballages",
@@ -801,11 +801,11 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           "stepTitle": "Les matières plastiques au quotidien",
           "stepTheme": "Les matières plastiques au quotidien",
           "stepBadge": "Les matières plastiques au quotidien",
-          "paragraphText": "Les matières plastiques sont largement utilisées comme mobilier domestique, emballages et tuyauteries.\nLa documentation ajoute que le plastique est omniprésent, par exemple dans les emballages, le numérique et les jouets.",
+          "paragraphText": "Les matières plastiques sont largement utilisées comme mobilier domestique, emballages et tuyauteries.\nLe plastique est omniprésent, par exemple dans les emballages, le numérique et les jouets.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p04_q4",
             "type": "mcq",
-            "prompt": "Les matières plastiques issues du pétrole sont utilisées, d'après le document, comme :",
+            "prompt": "Les matières plastiques issues du pétrole sont utilisées notamment comme :",
             "options": [
               "Carburants pour avions uniquement",
               "Engrais uniquement",
@@ -813,20 +813,20 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
               "Mobilier domestique, emballages et tuyauteries"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Ce sont les trois usages cités dans le corrigé de la situation d'évaluation."
+            "explanation": "Les matières plastiques servent de mobilier domestique, d'emballages et de tuyauteries."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "piege",
-          "stepTitle": "Reconnaître les dérivés dans l'exercice 3",
-          "stepTheme": "Reconnaître les dérivés dans l'exercice 3",
-          "stepBadge": "Reconnaître les dérivés dans l'exercice 3",
-          "paragraphText": "Piège : tous les produits chimiques ne sont pas des dérivés du pétrole.\nDans l'exercice 3, le corrigé range le bitume, le gasoil et l'essence parmi les dérivés, mais l'acide sulfurique, l'acide nitrique et l'alcool éthylique parmi les autres produits.",
+          "stepTitle": "Reconnaître les dérivés du pétrole",
+          "stepTheme": "Reconnaître les dérivés du pétrole",
+          "stepBadge": "Reconnaître les dérivés du pétrole",
+          "paragraphText": "Piège : tous les produits chimiques ne sont pas des dérivés du pétrole.\nLe bitume, le gasoil et l'essence sont des dérivés ; l'acide sulfurique, l'acide nitrique et l'alcool éthylique n'en sont pas.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p04_q5",
             "type": "mcq",
-            "prompt": "D'après le corrigé de l'exercice 3, lequel de ces produits n'est pas un dérivé du pétrole ?",
+            "prompt": "Lequel de ces produits n'est pas un dérivé du pétrole ?",
             "options": [
               "Le gasoil",
               "L'acide sulfurique",
@@ -843,11 +843,11 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           "stepTitle": "Les gaz de pétrole liquéfiés",
           "stepTheme": "Les gaz de pétrole liquéfiés",
           "stepBadge": "Les gaz de pétrole liquéfiés",
-          "paragraphText": "La documentation explique que les GPL, gaz de pétrole liquéfiés comme le butane et le propane, sont issus du raffinage.\nIls sont utilisés en bouteilles pour la cuisson des aliments et le chauffage domestique.",
+          "paragraphText": "Les GPL, gaz de pétrole liquéfiés comme le butane et le propane, sont issus du raffinage.\nIls sont utilisés en bouteilles pour la cuisson des aliments et le chauffage domestique.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p04_q6",
             "type": "mcq",
-            "prompt": "Les gaz de pétrole liquéfiés, butane et propane, sont utilisés d'après la documentation pour :",
+            "prompt": "Les gaz de pétrole liquéfiés, butane et propane, sont utilisés en bouteilles pour :",
             "options": [
               "La cuisson des aliments et le chauffage domestique",
               "La fabrication du verre",
@@ -855,7 +855,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
               "La soudure au chalumeau"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Ce sont les usages domestiques cités dans la partie documentation du document."
+            "explanation": "Les GPL (butane, propane) sont utilisés en bouteilles pour la cuisson des aliments et le chauffage domestique."
           }
         }
       ],
@@ -863,7 +863,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p04_q1",
           "type": "mcq",
-          "prompt": "Parmi les produits suivants, lequel est cité dans le document comme dérivé du pétrole ?",
+          "prompt": "Parmi les produits suivants, lequel est un dérivé du pétrole ?",
           "options": [
             "Les bitumes",
             "Le sucre de canne",
@@ -871,12 +871,12 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "Le verre"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Les bitumes figurent dans la liste du document, avec les carburants, les solvants et les huiles de graissage."
+          "explanation": "Les bitumes sont des dérivés du pétrole, comme les carburants, les solvants et les huiles de graissage."
         },
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p04_q2",
           "type": "mcq",
-          "prompt": "D'après le document, les produits dérivés du pétrole servent notamment à fabriquer :",
+          "prompt": "Les produits dérivés du pétrole servent notamment à fabriquer :",
           "options": [
             "Uniquement des carburants",
             "Des médicaments, des matières plastiques et des détergents",
@@ -889,7 +889,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p04_q3",
           "type": "mcq",
-          "prompt": "D'après le corrigé de la situation d'évaluation, les carburants sont importants parce qu'ils :",
+          "prompt": "Pour les consommateurs, les carburants sont importants parce qu'ils :",
           "options": [
             "Éliminent les graisses des métaux",
             "Servent d'emballages",
@@ -902,7 +902,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p04_q4",
           "type": "mcq",
-          "prompt": "Les matières plastiques issues du pétrole sont utilisées, d'après le document, comme :",
+          "prompt": "Les matières plastiques issues du pétrole sont utilisées notamment comme :",
           "options": [
             "Carburants pour avions uniquement",
             "Engrais uniquement",
@@ -910,12 +910,12 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "Mobilier domestique, emballages et tuyauteries"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Ce sont les trois usages cités dans le corrigé de la situation d'évaluation."
+          "explanation": "Les matières plastiques servent de mobilier domestique, d'emballages et de tuyauteries."
         },
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p04_q5",
           "type": "mcq",
-          "prompt": "D'après le corrigé de l'exercice 3, lequel de ces produits n'est pas un dérivé du pétrole ?",
+          "prompt": "Lequel de ces produits n'est pas un dérivé du pétrole ?",
           "options": [
             "Le gasoil",
             "L'acide sulfurique",
@@ -928,7 +928,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p04_q6",
           "type": "mcq",
-          "prompt": "Les gaz de pétrole liquéfiés, butane et propane, sont utilisés d'après la documentation pour :",
+          "prompt": "Les gaz de pétrole liquéfiés, butane et propane, sont utilisés en bouteilles pour :",
           "options": [
             "La cuisson des aliments et le chauffage domestique",
             "La fabrication du verre",
@@ -936,7 +936,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "La soudure au chalumeau"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Ce sont les usages domestiques cités dans la partie documentation du document."
+          "explanation": "Les GPL (butane, propane) sont utilisés en bouteilles pour la cuisson des aliments et le chauffage domestique."
         }
       ]
     },
@@ -945,12 +945,12 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
       "order": 5,
       "title": "L'impact environnemental des produits pétroliers",
       "summary": "Marées noires, pollutions liées aux combustibles et caractère non renouvelable du pétrole.",
-      "conceptExplanation": "Le mauvais transport des produits pétroliers entraîne souvent des pollutions écologiques telles que des marées noires.\nL'exercice 2 du document ajoute un impact des produits dérivés : les combustibles produisent du dioxyde de carbone, tandis que les insecticides et les produits phytosanitaires polluent l'environnement et appauvrissent les sols.\nLa partie documentation rappelle enfin que le pétrole est une ressource non renouvelable : il met plusieurs millions d'années à se former, alors que sa consommation actuelle est supérieure à sa production et que les réserves mondiales ne sont pas illimitées.",
+      "conceptExplanation": "Le mauvais transport des produits pétroliers entraîne souvent des pollutions écologiques telles que des marées noires.\nLes produits dérivés ont aussi un impact : les combustibles produisent du dioxyde de carbone, tandis que les insecticides et les produits phytosanitaires polluent l'environnement et appauvrissent les sols.\nEnfin, le pétrole est une ressource non renouvelable : il met plusieurs millions d'années à se former, alors que sa consommation actuelle est supérieure à sa production et que les réserves mondiales ne sont pas illimitées.",
       "keyRule": "Le pétrole pollue quand il se répand (marées noires), quand il brûle (dioxyde de carbone) et il s'épuise : c'est une ressource non renouvelable.",
       "formulas": [],
       "workedExample": {
-        "title": "Impact de quelques produits dérivés (exercice 2)",
-        "statement": "Indique l'impact sur l'environnement de quelques produits dérivés du pétrole, comme dans l'exercice 2 du document.",
+        "title": "Impact de quelques produits dérivés",
+        "statement": "Indique l'impact sur l'environnement de quelques produits dérivés du pétrole : les combustibles, les insecticides et les produits phytosanitaires.",
         "methodSteps": [
           "On cite d'abord un produit transporté : un accident de transport peut provoquer une marée noire.",
           "On cite ensuite les combustibles, dont l'utilisation produit du dioxyde de carbone.",
@@ -969,7 +969,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p05_q1",
             "type": "mcq",
-            "prompt": "D'après le document, le mauvais transport des produits pétroliers entraîne souvent :",
+            "prompt": "Le mauvais transport des produits pétroliers entraîne souvent :",
             "options": [
               "Des pluies acides uniquement",
               "La formation de nouveau pétrole",
@@ -986,11 +986,11 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           "stepTitle": "L'impact des produits phytosanitaires",
           "stepTheme": "L'impact des produits phytosanitaires",
           "stepBadge": "L'impact des produits phytosanitaires",
-          "paragraphText": "L'exercice 2 attribue un impact précis aux insecticides et aux produits phytosanitaires.\nD'après sa solution, ils polluent l'environnement et appauvrissent les sols.",
+          "paragraphText": "Les insecticides et les produits phytosanitaires ont un impact précis.\nIls polluent l'environnement et appauvrissent les sols.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p05_q2",
             "type": "mcq",
-            "prompt": "D'après la solution de l'exercice 2, les insecticides et les produits phytosanitaires :",
+            "prompt": "Les insecticides et les produits phytosanitaires, dérivés du pétrole :",
             "options": [
               "Enrichissent durablement les sols",
               "Ne polluent pas",
@@ -998,7 +998,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
               "Provoquent des marées noires"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est l'impact retenu par le corrigé de l'exercice 2 pour ces produits dérivés."
+            "explanation": "Ces produits polluent l'environnement et appauvrissent les sols."
           }
         },
         {
@@ -1007,11 +1007,11 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           "stepTitle": "Une ressource non renouvelable",
           "stepTheme": "Une ressource non renouvelable",
           "stepBadge": "Une ressource non renouvelable",
-          "paragraphText": "La documentation rappelle que le pétrole met plusieurs millions d'années à se former.\nC'est pour cela qu'elle le présente comme une ressource non renouvelable.",
+          "paragraphText": "Le pétrole met plusieurs millions d'années à se former.\nC'est pour cela qu'on le présente comme une ressource non renouvelable.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p05_q3",
             "type": "mcq",
-            "prompt": "Le pétrole est qualifié de ressource non renouvelable dans la documentation parce que :",
+            "prompt": "Le pétrole est qualifié de ressource non renouvelable parce que :",
             "options": [
               "Il ne peut pas être transporté",
               "Il met plusieurs millions d'années à se former",
@@ -1028,11 +1028,11 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           "stepTitle": "Consommation et réserves",
           "stepTheme": "Consommation et réserves",
           "stepBadge": "Consommation et réserves",
-          "paragraphText": "Toujours d'après la documentation, la consommation de pétrole est aujourd'hui supérieure à la production.\nLes hommes puisent dans les réserves mondiales, qui ne sont pas illimitées et se vident progressivement.",
+          "paragraphText": "La consommation de pétrole est aujourd'hui supérieure à la production.\nLes hommes puisent dans les réserves mondiales, qui ne sont pas illimitées et se vident progressivement.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p05_q4",
             "type": "mcq",
-            "prompt": "D'après la documentation, les réserves mondiales de pétrole :",
+            "prompt": "Comme la consommation de pétrole dépasse la production, les réserves mondiales de pétrole :",
             "options": [
               "Sont illimitées",
               "Augmentent chaque année",
@@ -1040,7 +1040,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
               "Ont déjà disparu depuis longtemps"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le document insiste sur des réserves limitées, compensant un déficit de production, mais en voie d'épuisement."
+            "explanation": "Les réserves de pétrole sont limitées et se vident, car la consommation dépasse la production."
           }
         },
         {
@@ -1049,11 +1049,11 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           "stepTitle": "Brûler un combustible a aussi un impact",
           "stepTheme": "Brûler un combustible a aussi un impact",
           "stepBadge": "Brûler un combustible a aussi un impact",
-          "paragraphText": "Piège : limiter l'impact du pétrole aux accidents de transport oublie l'usage normal des produits.\nL'exercice 2 signale aussi la production de dioxyde de carbone par les combustibles.",
+          "paragraphText": "Piège : limiter l'impact du pétrole aux accidents de transport oublie l'usage normal des produits.\nLes combustibles produisent aussi du dioxyde de carbone en brûlant.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p05_q5",
             "type": "mcq",
-            "prompt": "D'après l'exercice 2, les combustibles ont pour impact la production de :",
+            "prompt": "En brûlant, les combustibles dérivés du pétrole ont pour impact la production de :",
             "options": [
               "Dioxygène",
               "Dioxyde de carbone",
@@ -1061,7 +1061,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
               "Vapeur d'eau uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La solution de l'exercice 2 cite la production de dioxyde de carbone par les combustibles."
+            "explanation": "La combustion des produits pétroliers produit du dioxyde de carbone, un gaz à effet de serre."
           }
         },
         {
@@ -1070,11 +1070,11 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           "stepTitle": "Le pétrole omniprésent au quotidien",
           "stepTheme": "Le pétrole omniprésent au quotidien",
           "stepBadge": "Le pétrole omniprésent au quotidien",
-          "paragraphText": "La documentation conclut que le pétrole est omniprésent dans nos vies, souvent sous forme transformée.\nElle cite les transports, les plastiques, le chauffage, l'électricité au fioul et la construction routière au bitume.",
+          "paragraphText": "Le pétrole est omniprésent dans nos vies, souvent sous forme transformée.\nOn le retrouve dans les transports, les plastiques, le chauffage, l'électricité au fioul et la construction routière au bitume.",
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p05_q6",
             "type": "mcq",
-            "prompt": "D'après la documentation, quel secteur utilise le bitume issu du pétrole ?",
+            "prompt": "Quel secteur utilise le bitume issu du pétrole ?",
             "options": [
               "La construction routière",
               "La médecine uniquement",
@@ -1082,7 +1082,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
               "L'alimentation humaine"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La documentation précise que le secteur de la construction routière utilise l'essentiel de la production mondiale de bitume."
+            "explanation": "Le secteur de la construction routière utilise l'essentiel de la production mondiale de bitume."
           }
         }
       ],
@@ -1090,7 +1090,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p05_q1",
           "type": "mcq",
-          "prompt": "D'après le document, le mauvais transport des produits pétroliers entraîne souvent :",
+          "prompt": "Le mauvais transport des produits pétroliers entraîne souvent :",
           "options": [
             "Des pluies acides uniquement",
             "La formation de nouveau pétrole",
@@ -1103,7 +1103,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p05_q2",
           "type": "mcq",
-          "prompt": "D'après la solution de l'exercice 2, les insecticides et les produits phytosanitaires :",
+          "prompt": "Les insecticides et les produits phytosanitaires, dérivés du pétrole :",
           "options": [
             "Enrichissent durablement les sols",
             "Ne polluent pas",
@@ -1111,12 +1111,12 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "Provoquent des marées noires"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est l'impact retenu par le corrigé de l'exercice 2 pour ces produits dérivés."
+          "explanation": "Ces produits polluent l'environnement et appauvrissent les sols."
         },
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p05_q3",
           "type": "mcq",
-          "prompt": "Le pétrole est qualifié de ressource non renouvelable dans la documentation parce que :",
+          "prompt": "Le pétrole est qualifié de ressource non renouvelable parce que :",
           "options": [
             "Il ne peut pas être transporté",
             "Il met plusieurs millions d'années à se former",
@@ -1129,7 +1129,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p05_q4",
           "type": "mcq",
-          "prompt": "D'après la documentation, les réserves mondiales de pétrole :",
+          "prompt": "Comme la consommation de pétrole dépasse la production, les réserves mondiales de pétrole :",
           "options": [
             "Sont illimitées",
             "Augmentent chaque année",
@@ -1137,12 +1137,12 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "Ont déjà disparu depuis longtemps"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le document insiste sur des réserves limitées, compensant un déficit de production, mais en voie d'épuisement."
+          "explanation": "Les réserves de pétrole sont limitées et se vident, car la consommation dépasse la production."
         },
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p05_q5",
           "type": "mcq",
-          "prompt": "D'après l'exercice 2, les combustibles ont pour impact la production de :",
+          "prompt": "En brûlant, les combustibles dérivés du pétrole ont pour impact la production de :",
           "options": [
             "Dioxygène",
             "Dioxyde de carbone",
@@ -1150,12 +1150,12 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "Vapeur d'eau uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La solution de l'exercice 2 cite la production de dioxyde de carbone par les combustibles."
+          "explanation": "La combustion des produits pétroliers produit du dioxyde de carbone, un gaz à effet de serre."
         },
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p05_q6",
           "type": "mcq",
-          "prompt": "D'après la documentation, quel secteur utilise le bitume issu du pétrole ?",
+          "prompt": "Quel secteur utilise le bitume issu du pétrole ?",
           "options": [
             "La construction routière",
             "La médecine uniquement",
@@ -1163,7 +1163,7 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "L'alimentation humaine"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La documentation précise que le secteur de la construction routière utilise l'essentiel de la production mondiale de bitume."
+          "explanation": "Le secteur de la construction routière utilise l'essentiel de la production mondiale de bitume."
         }
       ]
     }

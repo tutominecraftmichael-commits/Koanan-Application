@@ -22,15 +22,15 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
       "keyRule": "Son seul au départ : pas de salivation ; son répété avec la viande, puis son seul : salivation — la répétition de l’association crée le réflexe.",
       "formulas": [],
       "workedExample": {
-        "title": "Compléter le texte de l’activité d’application sur la mise en place d’un réflexe acquis",
-        "statement": "Un chien salive à la vue de la viande, mais ne salive pas au son du métronome. Après association répétée des deux stimuli, le son seul déclenche la salivation. Complète le texte de l’activité avec les mots : absolu, inné, sans saliver, neutre, associe, seul, réflexe acquis, stimulus conditionnel.",
+        "title": "Compléter un texte sur la mise en place d'un réflexe acquis",
+        "statement": "Un chien salive à la vue de la viande, mais ne salive pas au son du métronome. Après association répétée des deux stimuli, le son seul déclenche la salivation. Complète le texte avec les mots : absolu, inné, sans saliver, neutre, associe, seul, réflexe acquis, stimulus conditionnel.",
         "methodSteps": [
           "La viande déclenche naturellement la salivation : c’est un stimulus absolu et le réflexe correspondant est inné.",
           "Le son, au départ, laisse le chien sans saliver : c’est un stimulus neutre.",
           "On associe les deux stimuli, le son précédant le don de viande, plusieurs fois.",
           "À la longue, le son seul déclenche la salivation : le réflexe obtenu est un réflexe acquis et le son est devenu un stimulus conditionnel."
         ],
-        "conclusion": "Le corrigé de l’activité donne : 1 absolu, 2 inné, 3 sans saliver, 4 neutre, 5 associe, 6 seul, 7 réflexe acquis, 8 stimulus conditionnel."
+        "conclusion": "La viande est un stimulus absolu : elle déclenche un réflexe inné. Le chien entend le métronome sans saliver : le son est un stimulus neutre. Si l'on associe plusieurs fois le son et la viande, le son seul finit par faire saliver : c'est un réflexe acquis, et le son est devenu un stimulus conditionnel."
       },
       "structuredSteps": [
         {
@@ -141,14 +141,14 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Les comportements cités dans la situation d’apprentissage",
-          "stepTheme": "Les comportements cités dans la situation d’apprentissage",
-          "stepBadge": "Les comportements cités dans la situation d’apprentissage",
-          "paragraphText": "Le film de la situation d’apprentissage cite des activités réussies comme la conduite, la nage, l’écriture et la lecture.\nCes comportements, qui apparaissent avec le temps, sont qualifiés de réflexes conditionnels dans le film.",
+          "stepTitle": "Des comportements appris avec le temps",
+          "stepTheme": "Des comportements appris avec le temps",
+          "stepBadge": "Des comportements appris avec le temps",
+          "paragraphText": "Des activités réussies comme la conduite, la nage, l'écriture et la lecture apparaissent avec le temps, par apprentissage.\nCes comportements sont des réflexes conditionnels.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p01_q6",
             "type": "mcq",
-            "prompt": "D’après la situation d’apprentissage, quel comportement est donné comme exemple de réflexe conditionnel ?",
+            "prompt": "Quel comportement est un exemple de réflexe conditionnel, acquis avec le temps ?",
             "options": [
               "La salivation devant la viande",
               "Le retrait de la main devant une flamme",
@@ -229,7 +229,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p01_q6",
           "type": "mcq",
-          "prompt": "D’après la situation d’apprentissage, quel comportement est donné comme exemple de réflexe conditionnel ?",
+          "prompt": "Quel comportement est un exemple de réflexe conditionnel, acquis avec le temps ?",
           "options": [
             "La salivation devant la viande",
             "Le retrait de la main devant une flamme",
@@ -250,14 +250,14 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
       "keyRule": "Neutre au départ, absolu par nature, conditionnel après apprentissage : le statut d’un stimulus se lit dans la réponse qu’il déclenche.",
       "formulas": [],
       "workedExample": {
-        "title": "Définir stimulus conditionnel et réflexe conditionnel (exercice 2, question 1)",
-        "statement": "Définis les notions de stimulus conditionnel et de réflexe conditionnel, comme le demande l’exercice 2 de la leçon.",
+        "title": "Définir stimulus conditionnel et réflexe conditionnel",
+        "statement": "Définis les notions de stimulus conditionnel et de réflexe conditionnel.",
         "methodSteps": [
           "Un stimulus conditionnel est un stimulus qui, neutre au départ, provoque une réaction réflexe après apprentissage.",
           "Un réflexe conditionnel ou réflexe acquis est une réaction déclenchée par un stimulus qui n’a habituellement pas d’action sur la fonction considérée, par exemple la salivation.",
           "Les deux notions supposent donc un apprentissage préalable."
         ],
-        "conclusion": "Ce sont les définitions données par le corrigé de l’exercice 2 de la leçon."
+        "conclusion": "Un stimulus conditionnel est un stimulus d'abord neutre qui, après avoir été associé plusieurs fois à un stimulus absolu, déclenche seul la réponse. Un réflexe conditionnel est une réaction acquise par apprentissage, déclenchée par ce stimulus conditionnel."
       },
       "structuredSteps": [
         {
@@ -477,7 +477,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
       "keyRule": "Le cœur du mécanisme est la nouvelle liaison nerveuse entre l’aire du stimulus neutre et l’aire du stimulus absolu, dans les hémisphères cérébraux.",
       "formulas": [],
       "workedExample": {
-        "title": "Classer les structures du trajet de l’influx (activité d’application du mécanisme)",
+        "title": "Classer les structures du trajet de l'influx",
         "statement": "Classe les éléments suivants dans le tableau de l’activité : oreille interne, neurone d’association, nouvelle liaison nerveuse, neurone moteur, neurone sensitif, aire auditive, bulbe rachidien, aire gustative, glandes salivaires.",
         "methodSteps": [
           "Récepteur : l’oreille interne capte le son.",
@@ -485,7 +485,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "Centres nerveux : aire auditive, bulbe rachidien et aire gustative traitent le message.",
           "Effecteur : les glandes salivaires produisent la réponse, la salive."
         ],
-        "conclusion": "C’est le classement du corrigé de l’activité : récepteur i, structures a, e, f, h, centres c, b, d, effecteur g."
+        "conclusion": "Récepteur : l'oreille interne. Conducteurs : le neurone sensitif, la nouvelle liaison nerveuse, le neurone d'association et le neurone moteur. Centres : l'aire auditive, l'aire gustative et le bulbe rachidien. Effecteur : les glandes salivaires."
       },
       "structuredSteps": [
         {
@@ -578,11 +578,11 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "stepTitle": "Le centre salivaire est dans le bulbe",
           "stepTheme": "Le centre salivaire est dans le bulbe",
           "stepBadge": "Le centre salivaire est dans le bulbe",
-          "paragraphText": "Piège : confondre le lieu de la nouvelle liaison et le centre de salivation.\nLa nouvelle liaison se forme dans les hémisphères cérébraux, entre les aires, tandis que le centre salivaire cité dans la situation d’évaluation est situé dans le bulbe.",
+          "paragraphText": "Piège : confondre le lieu de la nouvelle liaison et le centre de salivation.\nLa nouvelle liaison se forme dans les hémisphères cérébraux, entre les aires, tandis que le centre salivaire est situé dans le bulbe rachidien.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p03_q5",
             "type": "mcq",
-            "prompt": "D’après le corrigé de la situation d’évaluation, le centre salivaire est situé :",
+            "prompt": "Le centre nerveux de la salivation, par lequel la nourriture agit sur les glandes salivaires, est situé :",
             "options": [
               "Dans l’oreille",
               "Dans la glande salivaire",
@@ -590,20 +590,20 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
               "Dans la langue"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé précise que la nourriture agit sur les glandes salivaires par le biais du centre salivaire situé dans le bulbe."
+            "explanation": "La nourriture agit sur les glandes salivaires par l'intermédiaire du centre salivaire, situé dans le bulbe rachidien."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Le cas du sifflet dans la situation d’évaluation",
-          "stepTheme": "Le cas du sifflet dans la situation d’évaluation",
-          "stepBadge": "Le cas du sifflet dans la situation d’évaluation",
-          "paragraphText": "Dans la situation d’évaluation, la nourriture est un stimulus absolu et le sifflet un stimulus neutre.\nAprès association, le sifflet seul fait saliver le chien grâce à la nouvelle liaison devenue fonctionnelle.",
+          "stepTitle": "Le cas du sifflet",
+          "stepTheme": "Le cas du sifflet",
+          "stepBadge": "Le cas du sifflet",
+          "paragraphText": "Exemple : pour un chien, la nourriture est un stimulus absolu et un sifflet un stimulus neutre.\nAprès association répétée, le sifflet seul fait saliver le chien grâce à la nouvelle liaison devenue fonctionnelle.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p03_q6",
             "type": "mcq",
-            "prompt": "Dans la situation d’évaluation, quand le sifflet seul fait saliver le chien (figure D), cela signifie que :",
+            "prompt": "Un chien a été conditionné en associant plusieurs fois un sifflet (stimulus neutre) à la nourriture. Désormais, le sifflet seul le fait saliver. Cela signifie que :",
             "options": [
               "Le sifflet est devenu un stimulus absolu",
               "La nouvelle liaison entre l’aire auditive et l’aire gustative est fonctionnelle",
@@ -611,7 +611,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
               "Les glandes salivaires fonctionnent seules"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé explique la figure D par la nouvelle liaison nerveuse devenue fonctionnelle entre l’aire auditive et l’aire gustative."
+            "explanation": "Le sifflet seul fait saliver car une nouvelle liaison nerveuse, entre l'aire auditive et l'aire gustative, est devenue fonctionnelle."
           }
         }
       ],
@@ -671,7 +671,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p03_q5",
           "type": "mcq",
-          "prompt": "D’après le corrigé de la situation d’évaluation, le centre salivaire est situé :",
+          "prompt": "Le centre nerveux de la salivation, par lequel la nourriture agit sur les glandes salivaires, est situé :",
           "options": [
             "Dans l’oreille",
             "Dans la glande salivaire",
@@ -679,12 +679,12 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "Dans la langue"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé précise que la nourriture agit sur les glandes salivaires par le biais du centre salivaire situé dans le bulbe."
+          "explanation": "La nourriture agit sur les glandes salivaires par l'intermédiaire du centre salivaire, situé dans le bulbe rachidien."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p03_q6",
           "type": "mcq",
-          "prompt": "Dans la situation d’évaluation, quand le sifflet seul fait saliver le chien (figure D), cela signifie que :",
+          "prompt": "Un chien a été conditionné en associant plusieurs fois un sifflet (stimulus neutre) à la nourriture. Désormais, le sifflet seul le fait saliver. Cela signifie que :",
           "options": [
             "Le sifflet est devenu un stimulus absolu",
             "La nouvelle liaison entre l’aire auditive et l’aire gustative est fonctionnelle",
@@ -692,7 +692,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "Les glandes salivaires fonctionnent seules"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé explique la figure D par la nouvelle liaison nerveuse devenue fonctionnelle entre l’aire auditive et l’aire gustative."
+          "explanation": "Le sifflet seul fait saliver car une nouvelle liaison nerveuse, entre l'aire auditive et l'aire gustative, est devenue fonctionnelle."
         }
       ]
     },
@@ -705,14 +705,14 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
       "keyRule": "Sans cerveau fonctionnel, sans organes intègres et sans ordre neutre puis absolu, pas de conditionnement durable.",
       "formulas": [],
       "workedExample": {
-        "title": "Choisir les bonnes propositions sur les conditions (activité d’application 1 et 2)",
-        "statement": "Parmi les propositions des activités : un stimulus neutre n’apporte pas naturellement la réponse attendue ; le réflexe conditionnel est toujours obtenu à la suite d’un apprentissage ; la mise en place du réflexe conditionnel nécessite obligatoirement le cerveau. Vérifie ces trois affirmations.",
+        "title": "Vrai ou faux sur les conditions du réflexe conditionnel",
+        "statement": "Vérifie ces trois affirmations : un stimulus neutre n'apporte pas naturellement la réponse attendue ; le réflexe conditionnel est toujours obtenu à la suite d'un apprentissage ; la mise en place du réflexe conditionnel nécessite obligatoirement le cerveau.",
         "methodSteps": [
-          "Un stimulus neutre n’apporte pas naturellement la réponse que l’on attend : proposition retenue dans le corrigé.",
+          "Un stimulus neutre n’apporte pas naturellement la réponse que l’on attend .",
           "Le réflexe conditionnel est toujours obtenu à la suite d’un apprentissage : proposition retenue.",
           "La mise en place du réflexe conditionnel nécessite obligatoirement le cerveau et ses aires sont dans les hémisphères cérébraux : propositions retenues."
         ],
-        "conclusion": "Corrigés des activités : activité 1, 1-b, 3-b, 4-c ; activité 2, 1-a, 2-c, 4-b."
+        "conclusion": "Les trois affirmations sont vraies : un stimulus neutre ne provoque pas seul la réponse ; le réflexe conditionnel est acquis par apprentissage ; sa mise en place exige les hémisphères cérébraux, où se forme la nouvelle liaison."
       },
       "structuredSteps": [
         {
@@ -733,7 +733,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
               "Uniquement les glandes salivaires"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé de l’activité 2 retient que la mise en place du réflexe conditionnel nécessite obligatoirement le cerveau."
+            "explanation": "La nouvelle liaison se forme entre des aires des hémisphères cérébraux : le cerveau est indispensable."
           }
         },
         {
@@ -784,7 +784,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "stepTitle": "L’efficacité des stimuli",
           "stepTheme": "L’efficacité des stimuli",
           "stepBadge": "L’efficacité des stimuli",
-          "paragraphText": "Les stimuli utilisés doivent être efficaces : intéressants, précis et doux.\nUn stimulus absolu provoque toujours une réaction, quelle que soit la période d’apprentissage, d’après le corrigé de l’activité 1.",
+          "paragraphText": "Les stimuli utilisés doivent être efficaces : intéressants, précis et doux.\nUn stimulus absolu provoque toujours une réaction, quelle que soit la période d'apprentissage.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p04_q4",
             "type": "mcq",
@@ -805,7 +805,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "stepTitle": "Le stimulus neutre ne doit pas suivre l’absolu",
           "stepTheme": "Le stimulus neutre ne doit pas suivre l’absolu",
           "stepBadge": "Le stimulus neutre ne doit pas suivre l’absolu",
-          "paragraphText": "Piège repris de l’activité 1 : affirmer que le stimulus neutre doit toujours suivre le stimulus absolu pendant le conditionnement.\nC’est faux : il doit le précéder, sinon l’association ne se fait pas dans le bon sens.",
+          "paragraphText": "Piège : affirmer que le stimulus neutre doit toujours suivre le stimulus absolu pendant le conditionnement.\nC'est faux : il doit le précéder, sinon l'association ne se fait pas dans le bon sens.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p04_q5",
             "type": "mcq",
@@ -817,7 +817,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
               "Sans rapport avec le conditionnement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé de l’activité 1 ne retient pas cette proposition : l’ordre correct est neutre d’abord, absolu ensuite."
+            "explanation": "L'ordre correct est : stimulus neutre d'abord, stimulus absolu ensuite."
           }
         },
         {
@@ -826,7 +826,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "stepTitle": "Les organes sensoriels du conditionnement de Pavlov",
           "stepTheme": "Les organes sensoriels du conditionnement de Pavlov",
           "stepBadge": "Les organes sensoriels du conditionnement de Pavlov",
-          "paragraphText": "Dans le conditionnement de salivation de Pavlov, deux organes sensoriels interviennent.\nLa langue perçoit la viande et l’oreille perçoit le son : le corrigé de l’activité 2 retient « la langue et l’oreille ».",
+          "paragraphText": "Dans le conditionnement de salivation de Pavlov, deux organes sensoriels interviennent.\nLa langue perçoit la viande et l'oreille perçoit le son.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p04_q6",
             "type": "mcq",
@@ -838,7 +838,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
               "Les yeux et la langue"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Corrigé de l’activité 2, question 3 : réponse c, la langue et l’oreille."
+            "explanation": "La viande agit sur la langue (goût) et le son sur l'oreille : ce sont les deux organes sensoriels mis en jeu."
           }
         }
       ],
@@ -854,7 +854,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "Uniquement les glandes salivaires"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé de l’activité 2 retient que la mise en place du réflexe conditionnel nécessite obligatoirement le cerveau."
+          "explanation": "La nouvelle liaison se forme entre des aires des hémisphères cérébraux : le cerveau est indispensable."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p04_q2",
@@ -906,7 +906,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "Sans rapport avec le conditionnement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé de l’activité 1 ne retient pas cette proposition : l’ordre correct est neutre d’abord, absolu ensuite."
+          "explanation": "L'ordre correct est : stimulus neutre d'abord, stimulus absolu ensuite."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p04_q6",
@@ -919,7 +919,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "Les yeux et la langue"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Corrigé de l’activité 2, question 3 : réponse c, la langue et l’oreille."
+          "explanation": "La viande agit sur la langue (goût) et le son sur l'oreille : ce sont les deux organes sensoriels mis en jeu."
         }
       ]
     },
@@ -928,11 +928,11 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
       "order": 5,
       "title": "Extinction et caractéristiques du réflexe conditionnel",
       "summary": "Montrer, avec l’expérience de la souris, que le réflexe acquis est temporaire et non stéréotypé.",
-      "conceptExplanation": "Dans la situation d’évaluation 1, une souris fléchit la patte sous l’effet d’un courant électrique, stimulus absolu, tandis que la lumière est un stimulus neutre.\nDu 5e au 9e essai, la lumière suivie du courant provoque la flexion : c’est la phase d’apprentissage, avec création d’une nouvelle liaison entre l’aire optique et l’aire motrice.\nDu 10e au 13e essai, la lumière seule provoque la flexion : la lumière est devenue un stimulus conditionnel.\nÀ partir du 14e essai, il n’y a plus de flexion car la liaison n’est pas entretenue et disparaît : c’est l’extinction.\nLe corrigé dégage deux caractéristiques : le réflexe conditionnel est temporaire et il n’est pas stéréotypé.",
+      "conceptExplanation": "Exemple : une souris fléchit la patte sous l'effet d'un courant électrique, stimulus absolu, tandis que la lumière est un stimulus neutre.\nDu 5e au 9e essai, la lumière suivie du courant provoque la flexion : c'est la phase d'apprentissage, avec création d'une nouvelle liaison entre l'aire optique et l'aire motrice.\nDu 10e au 13e essai, la lumière seule provoque la flexion : la lumière est devenue un stimulus conditionnel.\nÀ partir du 14e essai, il n'y a plus de flexion car la liaison n'est pas entretenue et disparaît : c'est l'extinction.\nOn en dégage deux caractéristiques : le réflexe conditionnel est temporaire et il n'est pas stéréotypé.",
       "keyRule": "Un réflexe acquis non entretenu s’éteint : temporaire et non stéréotypé, voilà ses deux caractéristiques à retenir.",
       "formulas": [],
       "workedExample": {
-        "title": "Analyser les essais de la souris (situation d’évaluation 1)",
+        "title": "Analyser les essais de la souris",
         "statement": "Une souris fléchit la patte sous l’effet du courant électrique. Après des essais associant lumière puis courant, la lumière seule provoque la flexion, puis, aux derniers essais, ne la provoque plus. Explique la disparition finale de la réponse.",
         "methodSteps": [
           "La lumière est au départ un stimulus neutre et le courant un stimulus absolu.",
@@ -940,7 +940,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "La lumière seule devient alors efficace : c’est le réflexe conditionnel installé.",
           "Aux essais 14 et 15, la liaison non entretenue disparaît : c’est l’extinction."
         ],
-        "conclusion": "Le corrigé conclut que le réflexe conditionnel est temporaire et n’est pas stéréotypé."
+        "conclusion": "Sans renforcement par le courant, la nouvelle liaison entre l'aire optique et l'aire motrice n'est plus entretenue et disparaît : c'est l'extinction. Le réflexe conditionnel est donc temporaire et n'est pas stéréotypé."
       },
       "structuredSteps": [
         {
@@ -961,7 +961,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
               "La destruction de l’effecteur"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé explique l’absence de flexion aux derniers essais par la disparition de la liaison non entretenue : c’est l’extinction."
+            "explanation": "Aux derniers essais, la liaison non entretenue disparaît : la réponse s'éteint, c'est l'extinction."
           }
         },
         {
@@ -982,7 +982,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
               "Toujours stéréotypé"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Caractéristique dégagée par les corrigés : le réflexe conditionnel est temporaire et doit être entretenu."
+            "explanation": "Le réflexe conditionnel est temporaire : s'il n'est pas entretenu, il disparaît."
           }
         },
         {
@@ -991,11 +991,11 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "stepTitle": "Un réflexe non stéréotypé",
           "stepTheme": "Un réflexe non stéréotypé",
           "stepBadge": "Un réflexe non stéréotypé",
-          "paragraphText": "Deuxième caractéristique dégagée par le corrigé de la situation 1 : le réflexe conditionnel n’est pas stéréotypé.\nIl varie selon l’apprentissage et l’entretien, contrairement à une réponse toujours identique.",
+          "paragraphText": "Deuxième caractéristique : le réflexe conditionnel n'est pas stéréotypé.\nIl varie selon l'apprentissage et l'entretien, contrairement à une réponse toujours identique.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p05_q3",
             "type": "mcq",
-            "prompt": "D’après le corrigé, les deux caractéristiques de la réaction installée chez la souris sont :",
+            "prompt": "Une souris a appris à fléchir la patte à la lumière seule, puis cette réaction a disparu aux derniers essais faute de renforcement. Les deux caractéristiques de cette réaction acquise sont :",
             "options": [
               "Permanente et stéréotypée",
               "Temporaire et non stéréotypée",
@@ -1003,16 +1003,16 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
               "Rapide et involontaire au sens inné"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé répond exactement : le réflexe conditionnel est temporaire et il n’est pas stéréotypé."
+            "explanation": "La réaction a disparu (temporaire) et dépend de l'apprentissage (non stéréotypée)."
           }
         },
         {
           "stepNumber": 4,
           "stepKind": "methode",
-          "stepTitle": "Associer phases et réactions (activité 3)",
-          "stepTheme": "Associer phases et réactions (activité 3)",
-          "stepBadge": "Associer phases et réactions (activité 3)",
-          "paragraphText": "L’activité 3 associe chaque phase à la réaction de l’animal.\nAcquisition : l’animal réagit au stimulus neutre devenu conditionnel ; extinction : la réaction diminue et finit par disparaître ; début d’expérience : l’animal est indifférent au stimulus neutre ; apprentissage : l’animal réagit à toutes les répétitions de l’association.",
+          "stepTitle": "Associer phases et réactions",
+          "stepTheme": "Associer phases et réactions",
+          "stepBadge": "Associer phases et réactions",
+          "paragraphText": "Chaque phase d'un conditionnement correspond à une réaction de l'animal.\nAcquisition : l'animal réagit au stimulus neutre devenu conditionnel ; extinction : la réaction diminue et finit par disparaître ; début d'expérience : l'animal est indifférent au stimulus neutre ; apprentissage : l'animal réagit à toutes les répétitions de l'association.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p05_q4",
             "type": "mcq",
@@ -1024,7 +1024,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
               "Apparaît pour la première fois"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Corrigé de l’activité 3 : l’extinction correspond à la réaction qui diminue et finit par disparaître (2-D)."
+            "explanation": "Pendant l'extinction, la réaction diminue puis disparaît."
           }
         },
         {
@@ -1033,7 +1033,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "stepTitle": "Confondre acquisition et début d’expérience",
           "stepTheme": "Confondre acquisition et début d’expérience",
           "stepBadge": "Confondre acquisition et début d’expérience",
-          "paragraphText": "Piège de l’activité 3 : au début de l’expérience, l’animal est indifférent au stimulus neutre.\nCe n’est qu’à l’acquisition qu’il réagit au stimulus neutre devenu conditionnel.",
+          "paragraphText": "Piège : au début de l'expérience, l'animal est indifférent au stimulus neutre.\nCe n'est qu'à l'acquisition qu'il réagit au stimulus neutre devenu conditionnel.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p05_q5",
             "type": "mcq",
@@ -1045,20 +1045,20 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
               "En train de saliver au stimulus seul"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Corrigé de l’activité 3 : début d’expérience égale animal indifférent au stimulus neutre (3-C)."
+            "explanation": "Au début de l'expérience, le stimulus est encore neutre : l'animal y est indifférent."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "La baisse des gouttes de salive (situation 2)",
-          "stepTheme": "La baisse des gouttes de salive (situation 2)",
-          "stepBadge": "La baisse des gouttes de salive (situation 2)",
-          "paragraphText": "Dans la situation d’évaluation 2, après l’association lumière blanche et viande, la lumière seule donne d’abord 15 gouttes de salive.\nPuis le nombre de gouttes diminue progressivement jusqu’à 0 lorsque la lumière est présentée seule de façon répétée sans viande.",
+          "stepTitle": "La baisse des gouttes de salive",
+          "stepTheme": "La baisse des gouttes de salive",
+          "stepBadge": "La baisse des gouttes de salive",
+          "paragraphText": "Exemple : après l'association lumière blanche et viande, la lumière seule donne d'abord 15 gouttes de salive chez un chien.\nPuis le nombre de gouttes diminue progressivement jusqu'à 0 lorsque la lumière est présentée seule de façon répétée sans viande.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p05_q6",
             "type": "mcq",
-            "prompt": "Dans la situation 2, la diminution des gouttes de salive jusqu’à 0, quand la lumière seule est répétée, illustre :",
+            "prompt": "Un chien conditionné à la lumière blanche donne 15 gouttes de salive à la lumière seule ; si l'on répète la lumière sans jamais donner de viande, le nombre de gouttes diminue jusqu'à 0. Cette diminution illustre :",
             "options": [
               "L’apprentissage initial",
               "Le caractère temporaire du réflexe conditionnel, qui s’éteint",
@@ -1066,7 +1066,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
               "L’action d’un nouveau stimulus absolu"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé interprète la baisse par le caractère temporaire du réflexe conditionnel, qui disparaît sans entretien."
+            "explanation": "Sans entretien (pas de viande), le réflexe conditionnel s'éteint : il est temporaire."
           }
         }
       ],
@@ -1082,7 +1082,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "La destruction de l’effecteur"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé explique l’absence de flexion aux derniers essais par la disparition de la liaison non entretenue : c’est l’extinction."
+          "explanation": "Aux derniers essais, la liaison non entretenue disparaît : la réponse s'éteint, c'est l'extinction."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p05_q2",
@@ -1095,12 +1095,12 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "Toujours stéréotypé"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Caractéristique dégagée par les corrigés : le réflexe conditionnel est temporaire et doit être entretenu."
+          "explanation": "Le réflexe conditionnel est temporaire : s'il n'est pas entretenu, il disparaît."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p05_q3",
           "type": "mcq",
-          "prompt": "D’après le corrigé, les deux caractéristiques de la réaction installée chez la souris sont :",
+          "prompt": "Une souris a appris à fléchir la patte à la lumière seule, puis cette réaction a disparu aux derniers essais faute de renforcement. Les deux caractéristiques de cette réaction acquise sont :",
           "options": [
             "Permanente et stéréotypée",
             "Temporaire et non stéréotypée",
@@ -1108,7 +1108,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "Rapide et involontaire au sens inné"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé répond exactement : le réflexe conditionnel est temporaire et il n’est pas stéréotypé."
+          "explanation": "La réaction a disparu (temporaire) et dépend de l'apprentissage (non stéréotypée)."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p05_q4",
@@ -1121,7 +1121,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "Apparaît pour la première fois"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Corrigé de l’activité 3 : l’extinction correspond à la réaction qui diminue et finit par disparaître (2-D)."
+          "explanation": "Pendant l'extinction, la réaction diminue puis disparaît."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p05_q5",
@@ -1134,12 +1134,12 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "En train de saliver au stimulus seul"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Corrigé de l’activité 3 : début d’expérience égale animal indifférent au stimulus neutre (3-C)."
+          "explanation": "Au début de l'expérience, le stimulus est encore neutre : l'animal y est indifférent."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p05_q6",
           "type": "mcq",
-          "prompt": "Dans la situation 2, la diminution des gouttes de salive jusqu’à 0, quand la lumière seule est répétée, illustre :",
+          "prompt": "Un chien conditionné à la lumière blanche donne 15 gouttes de salive à la lumière seule ; si l'on répète la lumière sans jamais donner de viande, le nombre de gouttes diminue jusqu'à 0. Cette diminution illustre :",
           "options": [
             "L’apprentissage initial",
             "Le caractère temporaire du réflexe conditionnel, qui s’éteint",
@@ -1147,7 +1147,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "L’action d’un nouveau stimulus absolu"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé interprète la baisse par le caractère temporaire du réflexe conditionnel, qui disparaît sans entretien."
+          "explanation": "Sans entretien (pas de viande), le réflexe conditionnel s'éteint : il est temporaire."
         }
       ]
     },
@@ -1156,31 +1156,31 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
       "order": 6,
       "title": "Précision du conditionnement : le chien et le chimpanzé",
       "summary": "Comparer la réponse généralisée du chien et la réponse précise du chimpanzé aux éclairs de couleurs différentes.",
-      "conceptExplanation": "Dans l’exercice 2, un chien conditionné à saliver à un éclair de lumière blanche salive ensuite de la même façon, 10 gouttes par 30 secondes, quelle que soit la couleur de l’éclair : blanche, bleue, verte ou rouge.\nUn chimpanzé conditionné par le même stimulus de départ ne réagit qu’à la lumière blanche, avec 10 gouttes, et donne 0 goutte pour les lumières bleue, verte et rouge.\nLe trajet du réflexe mis en jeu passe par les yeux, le nerf optique, l’aire visuelle, la nouvelle liaison nerveuse, l’aire gustative, les fibres gustatives, le centre salivaire du bulbe rachidien, puis les glandes salivaires.",
+      "conceptExplanation": "Exemple : un chien conditionné à saliver à un éclair de lumière blanche salive ensuite de la même façon, 10 gouttes par 30 secondes, quelle que soit la couleur de l'éclair : blanche, bleue, verte ou rouge.\nUn chimpanzé conditionné par le même stimulus de départ ne réagit qu'à la lumière blanche, avec 10 gouttes, et donne 0 goutte pour les lumières bleue, verte et rouge.\nLe trajet du réflexe mis en jeu passe par les yeux, le nerf optique, l'aire visuelle, la nouvelle liaison nerveuse, l'aire gustative, les fibres gustatives, le centre salivaire du bulbe rachidien, puis les glandes salivaires.",
       "keyRule": "Même conditionnement au départ, précision différente ensuite : le chimpanzé ne répond qu’au stimulus exact du dressage.",
       "formulas": [],
       "workedExample": {
-        "title": "Analyser les deux expériences de l’exercice 2",
-        "statement": "Un chien et un chimpanzé sont conditionnés à la lumière blanche. On leur présente ensuite des éclairs bleus, verts et rouges. Analyse les résultats du tableau de l’exercice 2.",
+        "title": "Comparer un chien et un chimpanzé conditionnés",
+        "statement": "Un chien et un chimpanzé sont conditionnés à saliver à un éclair de lumière blanche. On leur présente ensuite des éclairs blancs, bleus, verts et rouges : le chien donne 10 gouttes de salive pour chaque couleur ; le chimpanzé donne 10 gouttes pour le blanc et 0 pour les autres couleurs. Analyse ces résultats.",
         "methodSteps": [
           "Chez le chien, le nombre de gouttes de salive reste de 10 par 30 secondes quelle que soit la couleur présentée.",
           "Chez le chimpanzé, seules les présentations de lumière blanche donnent 10 gouttes ; les autres couleurs donnent 0 goutte.",
           "Le chien répond donc à tous les éclairs, tandis que le chimpanzé ne réagit qu’au stimulus utilisé lors du dressage."
         ],
-        "conclusion": "C’est l’analyse du corrigé de l’exercice 2 : même réaction chez le chien, réaction limitée à la lumière blanche chez le chimpanzé."
+        "conclusion": "Le chien réagit de la même façon à toutes les couleurs : son conditionnement est généralisé. Le chimpanzé ne réagit qu'à la lumière blanche, le stimulus exact du dressage : son conditionnement est plus précis."
       },
       "structuredSteps": [
         {
           "stepNumber": 1,
           "stepKind": "definition",
-          "stepTitle": "Le stimulus conditionnel de l’exercice 2",
-          "stepTheme": "Le stimulus conditionnel de l’exercice 2",
-          "stepBadge": "Le stimulus conditionnel de l’exercice 2",
-          "paragraphText": "Dans l’exercice 2, le stimulus conditionnel de départ est un éclair de lumière blanche, d’une durée de 1 seconde.\nC’est à ce stimulus que le chien et le chimpanzé ont été conditionnés.",
+          "stepTitle": "Le stimulus conditionnel de départ",
+          "stepTheme": "Le stimulus conditionnel de départ",
+          "stepBadge": "Le stimulus conditionnel de départ",
+          "paragraphText": "Exemple : on conditionne un chien et un chimpanzé avec un éclair de lumière blanche d'une durée de 1 seconde, associé à la nourriture.\nC'est à ce stimulus que les deux animaux ont été conditionnés.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p06_q1",
             "type": "mcq",
-            "prompt": "Le stimulus utilisé pour conditionner les deux animaux de l’exercice 2 est :",
+            "prompt": "Pour conditionner un chien et un chimpanzé à saliver, on associe à la nourriture un éclair de lumière blanche d'une seconde. Le stimulus utilisé pour conditionner les deux animaux est :",
             "options": [
               "Un son de métronome",
               "Un éclair de lumière blanche",
@@ -1251,7 +1251,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
               "Le chimpanzé répond à toutes les couleurs, le chien seulement à la blanche"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est l’analyse du corrigé : même réaction réflexe chez le chien quelle que soit la couleur ; réaction limitée au stimulus de dressage chez le chimpanzé."
+            "explanation": "Le chien salive de la même façon pour toutes les couleurs ; le chimpanzé ne salive qu'au stimulus du dressage, la lumière blanche."
           }
         },
         {
@@ -1269,7 +1269,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
               "Vrai pour le chien et pour le chimpanzé",
               "Vrai pour le chien, faux pour le chimpanzé d’après les tableaux",
               "Faux pour les deux animaux",
-              "Impossible à vérifier dans l’exercice"
+              "Impossible à vérifier avec ces résultats"
             ],
             "correctAnswerIndex": 1,
             "explanation": "Les tableaux montrent la réponse à toutes les couleurs chez le chien seulement ; le chimpanzé ne répond qu’à la lumière blanche."
@@ -1281,7 +1281,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "stepTitle": "Le trajet visuel du réflexe de salivation",
           "stepTheme": "Le trajet visuel du réflexe de salivation",
           "stepBadge": "Le trajet visuel du réflexe de salivation",
-          "paragraphText": "Le schéma du corrigé fait passer l’influx par les yeux, récepteurs, puis le nerf optique et l’aire visuelle du cortex cérébral.\nLa nouvelle liaison nerveuse relie ensuite l’aire visuelle à l’aire gustative, avant le centre salivaire du bulbe rachidien et les glandes salivaires, effecteurs.",
+          "paragraphText": "Dans un réflexe conditionné à la lumière, l'influx passe par les yeux, récepteurs, puis le nerf optique et l'aire visuelle du cortex cérébral.\nLa nouvelle liaison nerveuse relie ensuite l'aire visuelle à l'aire gustative, avant le centre salivaire du bulbe rachidien et les glandes salivaires, effecteurs.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p06_q6",
             "type": "mcq",
@@ -1293,7 +1293,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
               "Les glandes salivaires"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le schéma du corrigé indique les yeux comme récepteurs du stimulus conditionnel lumineux, les glandes salivaires étant les effecteurs."
+            "explanation": "Le stimulus est lumineux : il est capté par les yeux, récepteurs ; les glandes salivaires sont les effecteurs."
           }
         }
       ],
@@ -1301,7 +1301,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p06_q1",
           "type": "mcq",
-          "prompt": "Le stimulus utilisé pour conditionner les deux animaux de l’exercice 2 est :",
+          "prompt": "Pour conditionner un chien et un chimpanzé à saliver, on associe à la nourriture un éclair de lumière blanche d'une seconde. Le stimulus utilisé pour conditionner les deux animaux est :",
           "options": [
             "Un son de métronome",
             "Un éclair de lumière blanche",
@@ -1348,7 +1348,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "Le chimpanzé répond à toutes les couleurs, le chien seulement à la blanche"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est l’analyse du corrigé : même réaction réflexe chez le chien quelle que soit la couleur ; réaction limitée au stimulus de dressage chez le chimpanzé."
+          "explanation": "Le chien salive de la même façon pour toutes les couleurs ; le chimpanzé ne salive qu'au stimulus du dressage, la lumière blanche."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p06_q5",
@@ -1358,7 +1358,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "Vrai pour le chien et pour le chimpanzé",
             "Vrai pour le chien, faux pour le chimpanzé d’après les tableaux",
             "Faux pour les deux animaux",
-            "Impossible à vérifier dans l’exercice"
+            "Impossible à vérifier avec ces résultats"
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les tableaux montrent la réponse à toutes les couleurs chez le chien seulement ; le chimpanzé ne répond qu’à la lumière blanche."
@@ -1374,7 +1374,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "Les glandes salivaires"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le schéma du corrigé indique les yeux comme récepteurs du stimulus conditionnel lumineux, les glandes salivaires étant les effecteurs."
+          "explanation": "Le stimulus est lumineux : il est capté par les yeux, récepteurs ; les glandes salivaires sont les effecteurs."
         }
       ]
     }

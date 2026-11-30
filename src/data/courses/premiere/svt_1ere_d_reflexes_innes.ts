@@ -123,7 +123,7 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           "stepTitle": "Le cerveau n’intervient pas dans le réflexe inné",
           "stepTheme": "Le cerveau n’intervient pas dans le réflexe inné",
           "stepBadge": "Le cerveau n’intervient pas dans le réflexe inné",
-          "paragraphText": "Piège : l’affirmation « le cerveau intervient dans la mise en place du réflexe inné » est fausse.\nDans l’exercice 1 de la leçon, les affirmations justes sont que le stimulus absolu fait toujours réagir l’animal et que la peau est un récepteur.",
+          "paragraphText": "Piège : l’affirmation « le cerveau intervient dans la mise en place du réflexe inné » est fausse.\nEn revanche, il est juste que le stimulus absolu fait toujours réagir l’animal et que la peau est un récepteur.",
           "exercise": {
             "id": "premiere_d_svt_l01_reflexes_innes_p01_q5",
             "type": "mcq",
@@ -600,7 +600,7 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
       "order": 4,
       "title": "L’arc réflexe : le trajet de l’influx nerveux",
       "summary": "Ordonner le trajet de l’influx nerveux du récepteur à l’effecteur et préciser le rôle de chaque conducteur.",
-      "conceptExplanation": "Lorsqu’on porte une stimulation efficace sur un récepteur, il y a naissance du message nerveux, ou influx nerveux.\nLe nerf sensitif transmet le message nerveux du récepteur au centre nerveux ; le nerf moteur transmet le message nerveux du centre nerveux à l’effecteur.\nLe trajet suivi par l’influx nerveux — récepteur, conducteur sensitif, centre nerveux, conducteur moteur, effecteur — est appelé arc réflexe.\nDans le texte de l’exercice 3, l’influx sensitif prend naissance au niveau des terminaisons nerveuses des organes sensoriels, emprunte le neurone sensitif jusqu’à la moelle épinière où il est transformé en influx moteur, puis est convoyé par le neurone moteur jusqu’à l’organe effecteur, le muscle ; un influx nerveux est un signal électrique parcourant les neurones, ou cellules nerveuses, à la suite d’une excitation.",
+      "conceptExplanation": "Lorsqu’on porte une stimulation efficace sur un récepteur, il y a naissance du message nerveux, ou influx nerveux.\nLe nerf sensitif transmet le message nerveux du récepteur au centre nerveux ; le nerf moteur transmet le message nerveux du centre nerveux à l’effecteur.\nLe trajet suivi par l’influx nerveux — récepteur, conducteur sensitif, centre nerveux, conducteur moteur, effecteur — est appelé arc réflexe.\nAinsi, l’influx sensitif prend naissance au niveau des terminaisons nerveuses des organes sensoriels, emprunte le neurone sensitif jusqu’à la moelle épinière où il est transformé en influx moteur, puis est convoyé par le neurone moteur jusqu’à l’organe effecteur, le muscle ; un influx nerveux est un signal électrique parcourant les neurones, ou cellules nerveuses, à la suite d’une excitation.",
       "keyRule": "Arc réflexe : récepteur, conducteur sensitif, centre nerveux, conducteur moteur, effecteur — dans cet ordre, toujours.",
       "formulas": [],
       "workedExample": {
@@ -794,7 +794,7 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
       "order": 5,
       "title": "Applications : réflexe rotulien et évaluation du réflexe inné",
       "summary": "Reconnaître un réflexe inné dans une situation nouvelle et mobiliser ses caractéristiques et ses organes.",
-      "conceptExplanation": "La situation d’évaluation de la leçon décrit le retrait du bras lorsqu’on touche de la main un objet causant de la douleur : c’est un réflexe inné, réponse involontaire à un stimulus particulier, toujours la même à la suite du stimulus qui la déclenche.\nL’exercice d’évaluation du réflexe rotulien montre la même organisation : un choc sous la rotule, appliqué au marteau, projette la jambe en avant.\nDans les deux cas, on retrouve les caractéristiques du réflexe inné et les organes de l’arc réflexe : récepteur, nerf sensitif, moelle épinière, nerf moteur, muscle effecteur.\nL’organisme effectue donc les mouvements réflexes innés de manière inconsciente grâce à l’intervention de certains organes : c’est la conclusion générale de la leçon.",
+      "conceptExplanation": "Le retrait du bras lorsqu’on touche de la main un objet causant de la douleur est un réflexe inné : une réponse involontaire à un stimulus particulier, toujours la même à la suite du stimulus qui la déclenche.\nLe réflexe rotulien montre la même organisation : un choc sous la rotule, appliqué au marteau, projette la jambe en avant.\nDans les deux cas, on retrouve les caractéristiques du réflexe inné et les organes de l’arc réflexe : récepteur, nerf sensitif, moelle épinière, nerf moteur, muscle effecteur.\nL’organisme effectue donc les mouvements réflexes innés de manière inconsciente grâce à l’intervention de certains organes.",
       "keyRule": "Devant toute situation nouvelle : nomme le réflexe, cite ses caractères, identifie les organes, puis décris l’arc réflexe.",
       "formulas": [],
       "workedExample": {
@@ -827,7 +827,7 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
               "Une décision du cerveau"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’exercice d’évaluation présente ce phénomène comme un mouvement réflexe inné."
+            "explanation": "La jambe est projetée en avant de façon involontaire et toujours identique après le choc : c’est un mouvement réflexe inné."
           }
         },
         {
@@ -836,11 +836,11 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           "stepTitle": "Une réponse involontaire et toujours la même",
           "stepTheme": "Une réponse involontaire et toujours la même",
           "stepBadge": "Une réponse involontaire et toujours la même",
-          "paragraphText": "La situation d’évaluation définit le réflexe inné comme une réponse involontaire à un stimulus particulier.\nCette réponse est toujours la même à la suite du stimulus qui la déclenche.",
+          "paragraphText": "Le réflexe inné se définit comme une réponse involontaire à un stimulus particulier.\nCette réponse est toujours la même à la suite du stimulus qui la déclenche.",
           "exercise": {
             "id": "premiere_d_svt_l01_reflexes_innes_p05_q2",
             "type": "mcq",
-            "prompt": "D’après la situation d’évaluation, le réflexe inné est une réponse :",
+            "prompt": "Le réflexe inné est une réponse :",
             "options": [
               "Volontaire et variable",
               "Involontaire, toujours la même à la suite du stimulus qui la déclenche",
@@ -857,7 +857,7 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           "stepTitle": "Expliquer un réflexe en quatre temps",
           "stepTheme": "Expliquer un réflexe en quatre temps",
           "stepBadge": "Expliquer un réflexe en quatre temps",
-          "paragraphText": "Méthode : nommer la réaction, citer ses caractéristiques, identifier les organes, puis décrire le trajet de l’influx.\nC’est la démarche demandée dans les situations d’évaluation de la leçon.",
+          "paragraphText": "Méthode : nommer la réaction, citer ses caractéristiques, identifier les organes, puis décrire le trajet de l’influx.\nC’est la démarche à suivre pour expliquer tout réflexe inné dans une situation nouvelle.",
           "exercise": {
             "id": "premiere_d_svt_l01_reflexes_innes_p05_q3",
             "type": "mcq",
@@ -927,12 +927,12 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
             "Une décision du cerveau"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’exercice d’évaluation présente ce phénomène comme un mouvement réflexe inné."
+          "explanation": "La jambe est projetée en avant de façon involontaire et toujours identique après le choc : c’est un mouvement réflexe inné."
         },
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p05_q2",
           "type": "mcq",
-          "prompt": "D’après la situation d’évaluation, le réflexe inné est une réponse :",
+          "prompt": "Le réflexe inné est une réponse :",
           "options": [
             "Volontaire et variable",
             "Involontaire, toujours la même à la suite du stimulus qui la déclenche",

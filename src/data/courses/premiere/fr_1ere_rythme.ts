@@ -145,14 +145,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Le vers de Corneille, texte support",
-          "stepTheme": "Le vers de Corneille, texte support",
-          "stepBadge": "Le vers de Corneille, texte support",
+          "stepTitle": "Le vers de Corneille",
+          "stepTheme": "Le vers de Corneille",
+          "stepBadge": "Le vers de Corneille",
           "paragraphText": "Exemple : « Ô rage ! Ô désespoir ! Ô vieillesse ennemie ! » (Pierre Corneille, Le Cid).\nChaque groupe — « rage », « désespoir », « vieillesse ennemie » — reçoit un accent tonique, et leur retour scande le vers.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p01_q6",
             "type": "mcq",
-            "prompt": "Le texte 1 de la situation d’apprentissage, support de l’étude du rythme, est extrait :",
+            "prompt": "Le vers « Ô rage ! Ô désespoir ! Ô vieillesse ennemie ! », exemple classique d’étude du rythme, est extrait :",
             "options": [
               "Des Oraisons funèbres de Bossuet",
               "Du Nœud de vipères de Mauriac",
@@ -160,7 +160,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
               "Des Nuits de Musset"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le texte 1 est signé Pierre Corneille, Le Cid, avec les vers « Ô rage ! Ô désespoir ! »."
+            "explanation": "Ce vers, que prononce Don Diègue, est tiré du Cid de Pierre Corneille."
           }
         }
       ],
@@ -233,7 +233,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p01_q6",
           "type": "mcq",
-          "prompt": "Le texte 1 de la situation d’apprentissage, support de l’étude du rythme, est extrait :",
+          "prompt": "Le vers « Ô rage ! Ô désespoir ! Ô vieillesse ennemie ! », exemple classique d’étude du rythme, est extrait :",
           "options": [
             "Des Oraisons funèbres de Bossuet",
             "Du Nœud de vipères de Mauriac",
@@ -241,7 +241,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
             "Des Nuits de Musset"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le texte 1 est signé Pierre Corneille, Le Cid, avec les vers « Ô rage ! Ô désespoir ! »."
+          "explanation": "Ce vers, que prononce Don Diègue, est tiré du Cid de Pierre Corneille."
         }
       ]
     },
@@ -255,7 +255,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Mesurer le vers « N’ai-je donc tant vécu que pour cette infamie ? »",
-        "statement": "Délimite les coupes, la césure et les hémistiches de ce vers de douze syllabes tiré du texte support.",
+        "statement": "Délimite les coupes, la césure et les hémistiches de ce vers de douze syllabes tiré du Cid de Corneille.",
         "methodSteps": [
           "Le vers est un alexandrin : il compte douze syllabes.",
           "On place des coupes après les syllabes accentuées à l’intérieur de chaque partie du vers.",
@@ -332,14 +332,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "methode",
-          "stepTitle": "Mesurer un vers : l’exercice de la leçon",
-          "stepTheme": "Mesurer un vers : l’exercice de la leçon",
-          "stepBadge": "Mesurer un vers : l’exercice de la leçon",
-          "paragraphText": "Méthode : pour mesurer un vers, on compte ses syllabes, on place les coupes après les syllabes accentuées, puis on délimite la césure et les hémistiches.\nL’évaluation demande exactement cela pour : « Plus l’offenseur m’est cher et plus grande est l’offense. »",
+          "stepTitle": "Mesurer un vers",
+          "stepTheme": "Mesurer un vers",
+          "stepBadge": "Mesurer un vers",
+          "paragraphText": "Méthode : pour mesurer un vers, on compte ses syllabes, on place les coupes après les syllabes accentuées, puis on délimite la césure et les hémistiches.\nOn peut s’entraîner sur : « Plus l’offenseur m’est cher et plus grande est l’offense. »",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p02_q4",
             "type": "mcq",
-            "prompt": "L’évaluation de la leçon demande, pour le vers « Plus l’offenseur m’est cher… », de :",
+            "prompt": "Pour étudier le rythme du vers « Plus l’offenseur m’est cher et plus grande est l’offense », il faut :",
             "options": [
               "Traduire le vers en prose",
               "Mesurer le vers et délimiter la coupe et les hémistiches",
@@ -347,7 +347,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
               "Compter les mots du vers seulement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les questions a et b de l’exercice sont : mesurer le vers, puis délimiter la coupe et les hémistiches."
+            "explanation": "On mesure le vers (douze syllabes), puis on délimite la coupe et les deux hémistiches."
           }
         },
         {
@@ -436,7 +436,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p02_q4",
           "type": "mcq",
-          "prompt": "L’évaluation de la leçon demande, pour le vers « Plus l’offenseur m’est cher… », de :",
+          "prompt": "Pour étudier le rythme du vers « Plus l’offenseur m’est cher et plus grande est l’offense », il faut :",
           "options": [
             "Traduire le vers en prose",
             "Mesurer le vers et délimiter la coupe et les hémistiches",
@@ -444,7 +444,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
             "Compter les mots du vers seulement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les questions a et b de l’exercice sont : mesurer le vers, puis délimiter la coupe et les hémistiches."
+          "explanation": "On mesure le vers (douze syllabes), puis on délimite la coupe et les deux hémistiches."
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p02_q5",
@@ -483,8 +483,8 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
       "keyRule": "Enjambement : le vers déborde ; rejet : élément court rejeté au vers suivant ; contre-rejet : élément court qui annonce le vers suivant.",
       "formulas": [],
       "workedExample": {
-        "title": "Identifier l’enjambement dans les extraits d’évaluation",
-        "statement": "L’évaluation demande : quel est l’enjambement présent dans « Et dès lors, je me suis baigné dans le poème / De la mer, infusée d’astres et lactescent » et dans l’extrait des « pieds dans les glaïeuls » ?",
+        "title": "Identifier un enjambement",
+        "statement": "Dans ces vers d’Arthur Rimbaud : « Et dès lors, je me suis baigné dans le poème / De la mer, infusée d’astres et lactescent », où se trouve l’enjambement ?",
         "methodSteps": [
           "Dans le premier extrait, la phrase commencée au premier vers ne s’arrête pas à sa fin : elle déborde au vers suivant avec « De la mer… », qui complète « le poème ».",
           "Dans le second extrait, « il dort – souriant comme sourirait un enfant malade… » prolonge le mouvement au-delà du point d’arrêt attendu.",
@@ -935,19 +935,19 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
       "order": 5,
       "title": "Les rimes et leurs dispositions",
       "summary": "Définir la rime et reconnaître les rimes plates, croisées et embrassées d’après leur schéma.",
-      "conceptExplanation": "En poésie, la rime est la répétition de sonorités identiques en fin de vers. Pour que deux vers riment, la dernière voyelle accentuée et tout ce qui suit doit se prononcer de la même manière.\nDans la versification classique, les rimes se disposent de différentes manières :\n• Rimes plates ou suivies : A A B B — exemple, le texte 1 de Corneille, Le Cid : « ennemie » et « infamie » (A), « guerriers » et « lauriers » (B).\n• Rimes croisées ou alternées : A B A B — exemple, Alfred de Musset, « Les Nuits » : « misère » et « amère » (A), « douleur » et « malheur » (B).\n• Rimes embrassées : A B B A — exemple, Charles Baudelaire, « L’Horloge » : « avide » et « vide » (A) encadrent « loi » et « souviens-toi » (B).",
+      "conceptExplanation": "En poésie, la rime est la répétition de sonorités identiques en fin de vers. Pour que deux vers riment, la dernière voyelle accentuée et tout ce qui suit doit se prononcer de la même manière.\nDans la versification classique, les rimes se disposent de différentes manières :\n• Rimes plates ou suivies : A A B B — exemple, Corneille, Le Cid : « ennemie » et « infamie » (A), « guerriers » et « lauriers » (B).\n• Rimes croisées ou alternées : A B A B — exemple, Alfred de Musset, « Les Nuits » : « misère » et « amère » (A), « douleur » et « malheur » (B).\n• Rimes embrassées : A B B A — exemple, Charles Baudelaire, « L’Horloge » : « avide » et « vide » (A) encadrent « loi » et « souviens-toi » (B).",
       "keyRule": "Rime : même sonorité en fin de vers ; schéma AABB : plates, ABAB : croisées, ABBA : embrassées.",
       "formulas": [],
       "workedExample": {
-        "title": "Schématiser les rimes du texte 1 de Corneille",
-        "statement": "Détermine la disposition des rimes des quatre vers du texte 1 : « ennemie », « infamie », « guerriers », « lauriers ».",
+        "title": "Schématiser les rimes d’un passage du Cid",
+        "statement": "Quatre vers du Cid de Corneille se terminent successivement par « ennemie », « infamie », « guerriers », « lauriers ». Détermine la disposition des rimes.",
         "methodSteps": [
           "« Ennemie » et « infamie » ont la même sonorité finale : on leur donne la lettre A.",
           "« Guerriers » et « lauriers » ont une autre sonorité commune : on leur donne la lettre B.",
           "L’ordre obtenu est A A B B : les rimes se suivent deux à deux.",
           "Cette disposition est celle des rimes plates ou suivies."
         ],
-        "conclusion": "Le schéma AABB correspond aux rimes plates ou suivies du texte support."
+        "conclusion": "Le schéma AABB correspond aux rimes plates ou suivies."
       },
       "structuredSteps": [
         {
@@ -977,7 +977,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "stepTitle": "Les rimes plates ou suivies",
           "stepTheme": "Les rimes plates ou suivies",
           "stepBadge": "Les rimes plates ou suivies",
-          "paragraphText": "• Rimes plates ou suivies : disposition A A B B.\nExemple : le texte 1 de Corneille, où « ennemie » rime avec « infamie », puis « guerriers » avec « lauriers ».",
+          "paragraphText": "• Rimes plates ou suivies : disposition A A B B.\nExemple : dans Le Cid de Corneille, « ennemie » rime avec « infamie », puis « guerriers » avec « lauriers ».",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p05_q2",
             "type": "mcq",
@@ -1163,11 +1163,11 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
       "order": 6,
       "title": "Le rythme dans le texte en prose : unités et types de rythme",
       "summary": "Repérer accent et pause en prose, puis distinguer les rythmes binaire, ternaire, croissant et décroissant.",
-      "conceptExplanation": "Séance 2 : le rythme dans le texte en prose, à partir de Bossuet (Oraisons funèbres) et de François Mauriac (Le Nœud de vipères).\nLes unités métriques : l’accent d’intensité est celui qui frappe la dernière syllabe accentuée du mot ou du groupe de mots — exemple : « les trompettes…, fifres ». La pause, également appelée coupe, se place après la dernière syllabe accentuée : « Les trompet/tes, les fifres/, les hautbois/, les tambours/, les canons… »\nLes types de rythme : le rythme binaire, lorsque les deux propositions de la phrase ont la même construction — symétrie qui permet le parallélisme ou l’opposition des idées (« Elle a vu ta blessure / et n’a pas pu la fermer »). Le rythme ternaire, quand les trois propositions ont la même construction — effet de parallélisme ou de simultanéité. Le rythme croissant, quand les propositions d’abord courtes deviennent de plus en plus longues — effet d’amplitude (« Va-t’en, chétif insecte, excrément de la terre »). Le rythme décroissant, quand les groupes de mots deviennent de plus en plus courts (« Vous aviez demandé à me voir, / vous m’avez vu, / je m’en vais, / adieu »).\nL’évaluation corrigée classe « C’est là qu’il faut aller vivre, / c’est là qu’il faut aller mourir ! » en rythme binaire (deux temps) et « C’est là qu’il faut aller respirer, / rêver et / allonger les heures… » en rythme ternaire (trois temps). L’exercice 7 de la séance 1 classe de même « J’ai dit à mon cœur, à mon faible cœur » en rythme binaire et « Cette nuit, comme les autres, j’ai pleuré » en rythme ternaire.",
+      "conceptExplanation": "Le rythme existe aussi en prose, par exemple chez Bossuet (Oraisons funèbres) et chez François Mauriac (Le Nœud de vipères).\nLes unités métriques : l’accent d’intensité est celui qui frappe la dernière syllabe accentuée du mot ou du groupe de mots — exemple : « les trompettes…, fifres ». La pause, également appelée coupe, se place après la dernière syllabe accentuée : « Les trompet/tes, les fifres/, les hautbois/, les tambours/, les canons… »\nLes types de rythme : le rythme binaire, lorsque les deux propositions de la phrase ont la même construction — symétrie qui permet le parallélisme ou l’opposition des idées (« Elle a vu ta blessure / et n’a pas pu la fermer »). Le rythme ternaire, quand les trois propositions ont la même construction — effet de parallélisme ou de simultanéité. Le rythme croissant, quand les propositions d’abord courtes deviennent de plus en plus longues — effet d’amplitude (« Va-t’en, chétif insecte, excrément de la terre »). Le rythme décroissant, quand les groupes de mots deviennent de plus en plus courts (« Vous aviez demandé à me voir, / vous m’avez vu, / je m’en vais, / adieu »).\nAutres exemples : « C’est là qu’il faut aller vivre, / c’est là qu’il faut aller mourir ! » est un rythme binaire (deux temps) et « C’est là qu’il faut aller respirer, / rêver et / allonger les heures… » un rythme ternaire (trois temps). De même, « J’ai dit à mon cœur, à mon faible cœur » est binaire et « Cette nuit, comme les autres, j’ai pleuré » est ternaire.",
       "keyRule": "En prose : accent d’intensité et pause découpent la phrase ; compte les temps — deux : binaire, trois : ternaire, groupes qui grandissent : croissant, qui raccourcissent : décroissant.",
       "formulas": [],
       "workedExample": {
-        "title": "Classer deux phrases de l’évaluation corrigée",
+        "title": "Classer deux phrases selon leur rythme",
         "statement": "Détermine le rythme de : P1 « C’est là qu’il faut aller vivre, c’est là qu’il faut aller mourir ! » et P2 « C’est là qu’il faut aller respirer, rêver et allonger les heures par l’infini des sensations ».",
         "methodSteps": [
           "P1 se découpe en deux propositions de même construction : « aller vivre » et « aller mourir » — deux temps.",
@@ -1175,7 +1175,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "P2 se découpe en trois temps : « respirer », « rêver », « allonger les heures… ».",
           "Trois propositions de même construction donnent un rythme ternaire."
         ],
-        "conclusion": "P1 est binaire et P2 ternaire : c’est le corrigé donné par la leçon."
+        "conclusion": "P1 est binaire (deux temps : vivre / mourir) et P2 ternaire (trois temps : respirer / rêver / allonger)."
       },
       "structuredSteps": [
         {
@@ -1184,7 +1184,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "stepTitle": "L’accent d’intensité en prose",
           "stepTheme": "L’accent d’intensité en prose",
           "stepBadge": "L’accent d’intensité en prose",
-          "paragraphText": "• Accent d’intensité : accent qui frappe la dernière syllabe accentuée du mot ou du groupe de mots.\nExemple de la séance 2 : « les trompettes…, fifres ».",
+          "paragraphText": "• Accent d’intensité : accent qui frappe la dernière syllabe accentuée du mot ou du groupe de mots.\nExemple : « les trompettes…, fifres ».",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p06_q1",
             "type": "mcq",
@@ -1196,7 +1196,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
               "Toutes les syllabes également"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La séance 2 définit l’accent d’intensité par la dernière syllabe accentuée du mot ou du groupe de mots."
+            "explanation": "L’accent d’intensité frappe la dernière syllabe accentuée du mot ou du groupe de mots."
           }
         },
         {
@@ -1289,11 +1289,11 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "stepTitle": "Compter les temps avant de nommer le rythme",
           "stepTheme": "Compter les temps avant de nommer le rythme",
           "stepBadge": "Compter les temps avant de nommer le rythme",
-          "paragraphText": "Piège : nommer le rythme d’après l’impression générale sans découper la phrase aux pauses.\nLe corrigé de l’évaluation compte les temps : deux temps pour « aller vivre / aller mourir » (binaire), trois temps pour « respirer / rêver / allonger » (ternaire).",
+          "paragraphText": "Piège : nommer le rythme d’après l’impression générale sans découper la phrase aux pauses.\nIl faut compter les temps : deux temps pour « aller vivre / aller mourir » (binaire), trois temps pour « respirer / rêver / allonger » (ternaire).",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p06_q6",
             "type": "mcq",
-            "prompt": "D’après le corrigé de la leçon, « C’est là qu’il faut aller vivre, / c’est là qu’il faut aller mourir ! » est un rythme :",
+            "prompt": "La phrase « C’est là qu’il faut aller vivre, / c’est là qu’il faut aller mourir ! » a un rythme :",
             "options": [
               "Ternaire, en trois temps",
               "Croissant",
@@ -1301,7 +1301,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
               "Décroissant"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé compte deux temps de même construction, avec opposition vivre / mourir : rythme binaire."
+            "explanation": "Deux temps de même construction, avec opposition vivre / mourir : rythme binaire."
           }
         }
       ],
@@ -1317,7 +1317,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
             "Toutes les syllabes également"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La séance 2 définit l’accent d’intensité par la dernière syllabe accentuée du mot ou du groupe de mots."
+          "explanation": "L’accent d’intensité frappe la dernière syllabe accentuée du mot ou du groupe de mots."
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p06_q2",
@@ -1374,7 +1374,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p06_q6",
           "type": "mcq",
-          "prompt": "D’après le corrigé de la leçon, « C’est là qu’il faut aller vivre, / c’est là qu’il faut aller mourir ! » est un rythme :",
+          "prompt": "La phrase « C’est là qu’il faut aller vivre, / c’est là qu’il faut aller mourir ! » a un rythme :",
           "options": [
             "Ternaire, en trois temps",
             "Croissant",
@@ -1382,7 +1382,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
             "Décroissant"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé compte deux temps de même construction, avec opposition vivre / mourir : rythme binaire."
+          "explanation": "Deux temps de même construction, avec opposition vivre / mourir : rythme binaire."
         }
       ]
     }

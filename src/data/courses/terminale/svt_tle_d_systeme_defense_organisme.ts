@@ -22,14 +22,14 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
       "keyRule": "Peau et muqueuses égale première ligne : barrières mécaniques, chimiques et biologiques avant toute infection.",
       "formulas": [],
       "workedExample": {
-        "title": "Classer les exemples du document sur les barrières",
-        "statement": "Classe les exemples des documents 2 et 3 : couche cornée de la peau, sueur acide, lysozyme des larmes, acide gastrique, sécrétions du duodénum et bactéries du tube digestif, en barrières mécaniques, chimiques ou biologiques.",
+        "title": "Classer les exemples de barrières naturelles",
+        "statement": "Classe les exemples suivants en barrières mécaniques, chimiques ou biologiques : couche cornée de la peau, sueur acide (pH 3,5), lysozyme des larmes, acide gastrique (pH 1 à 2), sécrétions alcalines du duodénum et bactéries du tube digestif.",
         "methodSteps": [
           "La peau constamment renouvelée et imperméable grâce à sa couche cornée est une barrière mécanique.",
           "La sueur de pH 3,5, le lysozyme des larmes et de la salive, l’acide gastrique de pH 1 à 2 et les sécrétions alcalines de pH 8 sont des barrières chimiques.",
           "Les bactéries non pathogènes du tube digestif forment la barrière biologique."
         ],
-        "conclusion": "C’est le classement des exemples détaillés dans les documents de la leçon."
+        "conclusion": "Barrière mécanique : la couche cornée de la peau. Barrières chimiques : la sueur acide, le lysozyme des larmes, l’acide gastrique et les sécrétions du duodénum. Barrière biologique : les bactéries du tube digestif (flore), qui gênent l’installation des microbes."
       },
       "structuredSteps": [
         {
@@ -92,7 +92,7 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "8 et 9"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Valeur donnée dans la liste des barrières chimiques et dans le document 2."
+            "explanation": "L’estomac sécrète de l’acide chlorhydrique : son pH, compris entre 1 et 2, détruit de nombreux microbes avalés."
           }
         },
         {
@@ -134,7 +134,7 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "Ganglionnaires"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document 2 précise que le lysozyme provoque la mort de certaines bactéries en dégradant leur paroi externe."
+            "explanation": "Le lysozyme des larmes et de la salive est une enzyme qui dégrade la paroi externe de certaines bactéries et provoque leur mort : c’est une action chimique."
           }
         },
         {
@@ -197,7 +197,7 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "8 et 9"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Valeur donnée dans la liste des barrières chimiques et dans le document 2."
+          "explanation": "L’estomac sécrète de l’acide chlorhydrique : son pH, compris entre 1 et 2, détruit de nombreux microbes avalés."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p01_q4",
@@ -223,7 +223,7 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "Ganglionnaires"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document 2 précise que le lysozyme provoque la mort de certaines bactéries en dégradant leur paroi externe."
+          "explanation": "Le lysozyme des larmes et de la salive est une enzyme qui dégrade la paroi externe de certaines bactéries et provoque leur mort : c’est une action chimique."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p01_q6",
@@ -249,7 +249,7 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
       "keyRule": "Inflammation puis phagocytose en trois étapes ; ganglions égale deuxième barrière, septicémie égale invasion généralisée.",
       "formulas": [],
       "workedExample": {
-        "title": "Compléter le texte sur la défense non spécifique (activité d’application)",
+        "title": "Compléter le texte sur la défense non spécifique",
         "statement": "Complète le texte de l’activité : la défense non spécifique comporte la réaction inflammatoire, la phagocytose et la réparation tissulaire ; au cours de la phagocytose, le phagocyte fixe l’antigène par adhésion, l’enveloppe dans une vésicule par absorption, puis le détruit par digestion grâce aux enzymes lytiques.",
         "methodSteps": [
           "Les trois phases sont : réaction inflammatoire, phagocytose et réparation tissulaire.",
@@ -257,7 +257,7 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "Les trois étapes de la phagocytose sont l’adhésion, l’absorption et la digestion par les enzymes lytiques des lysosomes.",
           "Le tissu endommagé se régénère ensuite grâce au collagène sécrété par les fibroblastes : réparation tissulaire."
         ],
-        "conclusion": "C’est le corrigé complet de l’activité d’application sur la défense non spécifique."
+        "conclusion": "La défense non spécifique comporte la réaction inflammatoire, la phagocytose et la réparation tissulaire ; la phagocytose se déroule en trois étapes : adhésion, absorption, digestion."
       },
       "structuredSteps": [
         {
@@ -308,7 +308,7 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "stepTitle": "Les trois étapes de la phagocytose",
           "stepTheme": "Les trois étapes de la phagocytose",
           "stepBadge": "Les trois étapes de la phagocytose",
-          "paragraphText": "La phagocytose se déroule en trois étapes selon l’activité corrigée.\n• L’adhésion : le phagocyte fixe l’antigène.\n• L’absorption : la membrane enveloppe l’antigène et forme une vésicule de phagocytose.\n• La digestion : les enzymes lytiques des lysosomes inactivent ou détruisent l’antigène.",
+          "paragraphText": "La phagocytose se déroule en trois étapes.\n• L’adhésion : le phagocyte fixe l’antigène.\n• L’absorption : la membrane enveloppe l’antigène et forme une vésicule de phagocytose.\n• La digestion : les enzymes lytiques des lysosomes inactivent ou détruisent l’antigène.",
           "exercise": {
             "id": "terminale_d_svt_l06_systeme_defense_organisme_p02_q3",
             "type": "mcq",
@@ -320,7 +320,7 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "La réparation tissulaire"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Corrigé de l’activité sur la défense non spécifique, numéros 6, 7 et 10."
+            "explanation": "Après l’adhésion, la membrane du phagocyte entoure l’antigène et l’enferme dans une vésicule : c’est l’absorption. La digestion vient ensuite."
           }
         },
         {
@@ -425,7 +425,7 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "La réparation tissulaire"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Corrigé de l’activité sur la défense non spécifique, numéros 6, 7 et 10."
+          "explanation": "Après l’adhésion, la membrane du phagocyte entoure l’antigène et l’enferme dans une vésicule : c’est l’absorption. La digestion vient ensuite."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p02_q4",
@@ -754,7 +754,7 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "Le lysozyme"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Passage sur le document d’activation du complément dans la leçon."
+            "explanation": "Les IgG fixées sur l’antigène forment un complexe antigène-anticorps qui active les protéines du complément ; celles-ci perforent alors la membrane des bactéries et provoquent leur lyse."
           }
         },
         {
@@ -867,7 +867,7 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "Le lysozyme"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Passage sur le document d’activation du complément dans la leçon."
+          "explanation": "Les IgG fixées sur l’antigène forment un complexe antigène-anticorps qui active les protéines du complément ; celles-ci perforent alors la membrane des bactéries et provoquent leur lyse."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p04_q3",
@@ -932,14 +932,14 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
       "keyRule": "Même CMH égale intégration du greffon, CMH différent égale rejet : le soi se reconnaît, le non soi se combat.",
       "formulas": [],
       "workedExample": {
-        "title": "Analyser les greffes de la situation d’évaluation",
-        "statement": "Dans le document de la situation d’évaluation, l’autogreffe et l’isogreffe sont intégrées sans rejet, tandis que l’allogreffe et la xénogreffe sont rejetées. Interprète ces résultats et déduis le type de réaction mis en jeu.",
+        "title": "Analyser les résultats de différentes greffes",
+        "statement": "On réalise quatre types de greffes de peau : l’autogreffe (sur le même individu) et l’isogreffe (entre vrais jumeaux) sont intégrées sans rejet, tandis que l’allogreffe (entre individus de même espèce non jumeaux) et la xénogreffe (entre espèces différentes) sont rejetées. Interprète ces résultats et déduis le type de réaction mis en jeu.",
         "methodSteps": [
           "L’acceptation du greffon est due à sa reconnaissance par le CMH du receveur, quand donneur et receveur portent le même CMH.",
           "Le rejet s’explique par la non-reconnaissance du greffon par le CMH : le greffon est du non soi et n’est pas toléré.",
           "Le type de réaction mis en jeu dans l’acceptation ou le rejet de greffe est une réaction immunitaire à médiation cellulaire."
         ],
-        "conclusion": "Ce sont l’analyse, l’interprétation et la déduction du corrigé de la situation d’évaluation."
+        "conclusion": "Le greffon est intégré quand il porte les mêmes marqueurs du soi (CMH) que le receveur ; il est rejeté quand il porte des marqueurs du non soi. Le rejet est une réaction immunitaire spécifique, à médiation cellulaire (lymphocytes T)."
       },
       "structuredSteps": [
         {
@@ -981,7 +981,7 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "Aucune greffe n’est jamais rejetée"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Analyse des résultats du document sur les différents types de greffes."
+            "explanation": "Seules les greffes entre individus génétiquement différents sont rejetées : l’allogreffe (même espèce, non jumeaux) et la xénogreffe ou hétérogreffe (espèces différentes)."
           }
         },
         {
@@ -1015,7 +1015,7 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "exercise": {
             "id": "terminale_d_svt_l06_systeme_defense_organisme_p05_q4",
             "type": "mcq",
-            "prompt": "D’après le texte à compléter corrigé, les molécules étrangères à un organisme donné constituent le :",
+            "prompt": "Les molécules étrangères à un organisme donné constituent le :",
             "options": [
               "Soi",
               "Non soi",
@@ -1023,7 +1023,7 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "Groupe sanguin ABO"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Corrigé de l’activité sur la reconnaissance du soi et du non soi, numéro 2."
+            "explanation": "Le non soi désigne tout ce qui est étranger à l’organisme et n’est pas toléré : il déclenche une réaction immunitaire."
           }
         },
         {
@@ -1032,7 +1032,7 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "stepTitle": "Les antigènes des hématies",
           "stepTheme": "Les antigènes des hématies",
           "stepBadge": "Les antigènes des hématies",
-          "paragraphText": "Piège du texte à compléter : confondre les antigènes du CMH et ceux des globules rouges.\nLes antigènes portés par les hématies sont appelés agglutinogènes, tandis que les antigènes du CMH ou système HLA sont présents sur toutes les cellules sanguines à part les hématies.",
+          "paragraphText": "Piège : confondre les antigènes du CMH et ceux des globules rouges.\nLes antigènes portés par les hématies sont appelés agglutinogènes, tandis que les antigènes du CMH ou système HLA sont présents sur toutes les cellules sanguines à part les hématies.",
           "exercise": {
             "id": "terminale_d_svt_l06_systeme_defense_organisme_p05_q5",
             "type": "mcq",
@@ -1044,7 +1044,7 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "Interleukines"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Corrigé de l’activité sur le soi et le non soi, numéro 6."
+            "explanation": "Les antigènes des hématies (comme A et B du système ABO) sont appelés agglutinogènes, car ils provoquent l’agglutination des hématies en présence des anticorps correspondants (agglutinines)."
           }
         },
         {
@@ -1094,7 +1094,7 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "Aucune greffe n’est jamais rejetée"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Analyse des résultats du document sur les différents types de greffes."
+          "explanation": "Seules les greffes entre individus génétiquement différents sont rejetées : l’allogreffe (même espèce, non jumeaux) et la xénogreffe ou hétérogreffe (espèces différentes)."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p05_q3",
@@ -1112,7 +1112,7 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p05_q4",
           "type": "mcq",
-          "prompt": "D’après le texte à compléter corrigé, les molécules étrangères à un organisme donné constituent le :",
+          "prompt": "Les molécules étrangères à un organisme donné constituent le :",
           "options": [
             "Soi",
             "Non soi",
@@ -1120,7 +1120,7 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "Groupe sanguin ABO"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Corrigé de l’activité sur la reconnaissance du soi et du non soi, numéro 2."
+          "explanation": "Le non soi désigne tout ce qui est étranger à l’organisme et n’est pas toléré : il déclenche une réaction immunitaire."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p05_q5",
@@ -1133,7 +1133,7 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "Interleukines"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Corrigé de l’activité sur le soi et le non soi, numéro 6."
+          "explanation": "Les antigènes des hématies (comme A et B du système ABO) sont appelés agglutinogènes, car ils provoquent l’agglutination des hématies en présence des anticorps correspondants (agglutinines)."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p05_q6",
@@ -1159,15 +1159,15 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
       "keyRule": "Trois phases à retenir : induction par présentation de l’antigène, amplification par division et différenciation, phase effectrice humorale ou cellulaire.",
       "formulas": [],
       "workedExample": {
-        "title": "Choisir les affirmations justes sur le mécanisme (activité d’application)",
-        "statement": "Parmi les affirmations de l’activité : les plasmocytes produisent des anticorps ; les plasmocytes sécrètent des immunoglobulines ; la réponse humorale part des lymphocytes B et a pour effecteurs les anticorps circulants ; la réponse cellulaire a pour supports les lymphocytes T8 cytotoxiques et mémoires. Vérifie-les.",
+        "title": "Choisir les affirmations justes sur le mécanisme de l’immunité",
+        "statement": "Vérifie les affirmations suivantes : les plasmocytes produisent des anticorps ; les plasmocytes sécrètent des immunoglobulines ; la réponse humorale part des lymphocytes B et a pour effecteurs les anticorps circulants ; la réponse cellulaire a pour supports les lymphocytes T8 cytotoxiques et mémoires.",
         "methodSteps": [
           "Les lymphocytes B eux-mêmes ne sécrètent pas directement les anticorps dans la formulation retenue : ce sont les plasmocytes qui les produisent.",
           "Les plasmocytes produisent bien des anticorps, qui sont des immunoglobulines.",
           "La réponse humorale part des lymphocytes B et ses effecteurs sont les anticorps circulants ; la réponse cellulaire repose sur les lymphocytes T8 cytotoxiques et mémoires.",
-          "Le corrigé retient donc les affirmations 1, 3, 4, 5 et 7, la présence de l’antigène étant détectée par les lymphocytes B selon l’affirmation 1."
+          "Les affirmations exactes sont donc 1, 3, 4, 5 et 7, la présence de l’antigène étant détectée par les lymphocytes B selon l’affirmation 1."
         ],
-        "conclusion": "Ce sont les réponses retenues par le corrigé de l’activité : 1, 3, 4, 5 et 7."
+        "conclusion": "Ces affirmations sont justes : les plasmocytes, issus des lymphocytes B, sécrètent les anticorps (immunoglobulines) qui circulent dans le sang ; la réponse cellulaire repose sur les lymphocytes T8 cytotoxiques et mémoires."
       },
       "structuredSteps": [
         {

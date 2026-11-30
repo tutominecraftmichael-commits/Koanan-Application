@@ -28,7 +28,7 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         }
       ],
       "workedExample": {
-        "title": "Zéros et factorisation de trois polynômes (exercice de fixation)",
+        "title": "Zéros et factorisation de trois polynômes",
         "statement": "Calcule les zéros éventuels des polynômes $P(x) = -2x^2 + x - 3$, $Q(x) = x^2 - 4x + 4$ et $R(x) = 2x^2 + 3x - 5$, puis factorise chacun d’eux si possible.",
         "methodSteps": [
           "Pour $P$ : $\\Delta = -23 < 0$, donc $P$ n’admet pas de zéro et n’est pas factorisable.",
@@ -296,7 +296,7 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         }
       ],
       "workedExample": {
-        "title": "Résoudre $-x^2 + x + 2 = 0$ (exercice de fixation)",
+        "title": "Résoudre $-x^2 + x + 2 = 0$",
         "statement": "Résous dans $\\mathbb{R}$ l’équation $-x^2 + x + 2 = 0$.",
         "methodSteps": [
           "On calcule le discriminant : $\\Delta = 1^2 - 4 \\times (-1) \\times 2 = 9$.",
@@ -396,7 +396,7 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "stepTitle": "La résolution graphique",
           "stepTheme": "La résolution graphique",
           "stepBadge": "La résolution graphique",
-          "paragraphText": "• Méthode graphique : les solutions de l’équation $f(x) = 0$ sont les abscisses des points où la courbe de $f$ coupe l’axe des abscisses.\nDans l’exercice de la leçon, la courbe de $f$ coupe l’axe en $3$, celle de $g$ ne le coupe pas, et celle de $h$ le coupe en $-1$ et $2$.",
+          "paragraphText": "• Méthode graphique : les solutions de l’équation $f(x) = 0$ sont les abscisses des points où la courbe de $f$ coupe l’axe des abscisses.\nExemple : la courbe de $f$ coupe l’axe en $3$, celle de $g$ ne le coupe pas, et celle de $h$ le coupe en $-1$ et $2$. Donc $f(x) = 0$ a pour solution $3$, $g(x) = 0$ n’a pas de solution et $h(x) = 0$ a pour solutions $-1$ et $2$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p02_q5",
             "type": "mcq",
@@ -417,7 +417,7 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "stepTitle": "Une courbe qui ne coupe pas l’axe",
           "stepTheme": "Une courbe qui ne coupe pas l’axe",
           "stepBadge": "Une courbe qui ne coupe pas l’axe",
-          "paragraphText": "• Piège : si la courbe ne coupe pas l’axe des abscisses, l’équation n’a aucune solution, comme pour $g$ dans l’exercice de la leçon.\nIl ne faut pas inventer de solution : $S = \\emptyset$.",
+          "paragraphText": "• Piège : si la courbe ne coupe pas l’axe des abscisses, l’équation n’a aucune solution, comme pour une fonction $g$ dont la courbe reste entièrement au-dessus (ou au-dessous) de l’axe.\nIl ne faut pas inventer de solution : $S = \\emptyset$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p02_q6",
             "type": "mcq",
@@ -1059,7 +1059,7 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "stepTitle": "Résoudre par le signe du polynôme",
           "stepTheme": "Résoudre par le signe du polynôme",
           "stepBadge": "Résoudre par le signe du polynôme",
-          "paragraphText": "• Méthode de la leçon : résoudre une inéquation du second degré revient à étudier le signe du polynôme, puis à trouver l’intervalle ou les intervalles correspondant aux solutions.\nLe tableau de signes est donc l’outil central de la résolution.",
+          "paragraphText": "• Méthode : résoudre une inéquation du second degré revient à étudier le signe du polynôme, puis à trouver l’intervalle ou les intervalles correspondant aux solutions.\nLe tableau de signes est donc l’outil central de la résolution.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p05_q2",
             "type": "mcq",
@@ -1255,7 +1255,7 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         }
       ],
       "workedExample": {
-        "title": "Résoudre $2x^4 - 3x^2 + 1 = 0$ (exercice de fixation)",
+        "title": "Résoudre $2x^4 - 3x^2 + 1 = 0$",
         "statement": "Résous dans $\\mathbb{R}$ l’équation $2x^4 - 3x^2 + 1 = 0$.",
         "methodSteps": [
           "On pose $X = x^2$ : l’équation devient $2X^2 - 3X + 1 = 0$.",
@@ -1494,7 +1494,7 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         }
       ],
       "workedExample": {
-        "title": "Résoudre $\\sqrt{x^2 - 1} = x + 2$ (exercice de fixation)",
+        "title": "Résoudre $\\sqrt{x^2 - 1} = x + 2$",
         "statement": "Résous dans $\\mathbb{R}$ l’équation $\\sqrt{x^2 - 1} = x + 2$.",
         "methodSteps": [
           "L’équation équivaut au système : $x + 2 \\geq 0$ et $x^2 - 1 = (x + 2)^2$.",
@@ -1594,7 +1594,7 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "stepTitle": "L’inéquation irrationnelle stricte",
           "stepTheme": "L’inéquation irrationnelle stricte",
           "stepBadge": "L’inéquation irrationnelle stricte",
-          "paragraphText": "• Point méthode de la leçon : $\\sqrt{P(x)} < Q(x)$ équivaut au système $P(x) \\geq 0$, $Q(x) \\geq 0$ et $P(x) < (Q(x))^2$.\nExemple de la leçon : $\\sqrt{x^2 + 5x + 3} < 2x + 1$ a pour ensemble de solutions $]1 ; +\\infty[$.",
+          "paragraphText": "• Méthode : $\\sqrt{P(x)} < Q(x)$ équivaut au système $P(x) \\geq 0$, $Q(x) \\geq 0$ et $P(x) < (Q(x))^2$.\nExemple : $\\sqrt{x^2 + 5x + 3} < 2x + 1$ a pour ensemble de solutions $]1 ; +\\infty[$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p07_q5",
             "type": "mcq",
@@ -1606,7 +1606,7 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
               "$\\emptyset$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La résolution du système de la leçon donne $]1 ; +\\infty[$."
+            "explanation": "Avec $2x + 1 \\geq 0$, l’inégalité $x^2 + 5x + 3 < (2x + 1)^2$ devient $3x^2 - x - 2 > 0$, soit $(3x + 2)(x - 1) > 0$ : il reste $x > 1$, où $x^2 + 5x + 3 \\geq 0$ est vérifié."
           }
         },
         {
@@ -1716,7 +1716,7 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
             "$\\emptyset$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La résolution du système de la leçon donne $]1 ; +\\infty[$."
+          "explanation": "Avec $2x + 1 \\geq 0$, l’inégalité $x^2 + 5x + 3 < (2x + 1)^2$ devient $3x^2 - x - 2 > 0$, soit $(3x + 2)(x - 1) > 0$ : il reste $x > 1$, où $x^2 + 5x + 3 \\geq 0$ est vérifié."
         },
         {
           "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p07_q6",

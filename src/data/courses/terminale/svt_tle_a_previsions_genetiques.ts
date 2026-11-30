@@ -20,19 +20,19 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
       "order": 1,
       "title": "La drépanocytose : une électrophorèse qui révèle les génotypes",
       "summary": "Lire l'électrophorèse des hémoglobines A et S d'un couple et de ses enfants.",
-      "conceptExplanation": "Le document 1 présente une électrophorèse, qui consiste à faire migrer des substances ionisées sous l'action d'un champ électrique. Elle permet notamment le dosage de protéines du sérum. Ici, l'on dose les hémoglobines A et S, responsables de la drépanocytose.\nRésultats : le père et la mère possèdent les deux types d'hémoglobine, HbA et HbS ; le premier enfant possède uniquement l'hémoglobine A ; le fœtus possède uniquement l'hémoglobine S.\nLe père et la mère ont les deux types d'hémoglobine : la maladie se rencontre chez l'Homme et la femme, et sa transmission se fait par des autosomes et non par les chromosomes sexuels.\nChoix des symboles de la leçon : normal HbA, malade HbS, le couple d'allèles est donc HbA et HbS. Le génotype des deux parents est HbA double barre HbS ; le génotype du premier enfant est HbA double barre HbA ; le génotype de l'enfant à naître est HbS double barre HbS.",
+      "conceptExplanation": "Une électrophorèse consiste à faire migrer des substances ionisées sous l'action d'un champ électrique. Elle permet notamment le dosage de protéines du sérum. Ici, l'on dose les hémoglobines A et S, responsables de la drépanocytose, chez un couple et ses enfants.\nRésultats : le père et la mère possèdent les deux types d'hémoglobine, HbA et HbS ; le premier enfant possède uniquement l'hémoglobine A ; le fœtus possède uniquement l'hémoglobine S.\nLe père et la mère ont les deux types d'hémoglobine : la maladie se rencontre chez l'Homme et la femme, et sa transmission se fait par des autosomes et non par les chromosomes sexuels.\nChoix des symboles de la leçon : normal HbA, malade HbS, le couple d'allèles est donc HbA et HbS. Le génotype des deux parents est HbA double barre HbS ; le génotype du premier enfant est HbA double barre HbA ; le génotype de l'enfant à naître est HbS double barre HbS.",
       "keyRule": "Sur l'électrophorèse, deux bandes (A et S) chez chaque parent, une seule bande A chez l'enfant sain, une seule bande S chez le fœtus malade : les génotypes se lisent directement.",
       "formulas": [],
       "workedExample": {
-        "title": "Lire l'électrophorèse du document 1",
-        "statement": "Un couple et ses enfants passent une électrophorèse des hémoglobines. Comment écrit-on leurs génotypes ?",
+        "title": "Lire une électrophorèse des hémoglobines",
+        "statement": "Une électrophorèse des hémoglobines montre deux bandes (HbA et HbS) chez le père et chez la mère, une seule bande HbA chez le premier enfant et une seule bande HbS chez le fœtus. Comment écrit-on leurs génotypes ?",
         "methodSteps": [
           "Les deux parents présentent HbA et HbS : leur génotype est HbA double barre HbS.",
           "Le premier enfant ne présente que HbA : son génotype est HbA double barre HbA.",
           "Le fœtus ne présente que HbS : son génotype est HbS double barre HbS.",
           "La présence des deux sexes atteints et de parents porteurs des deux hémoglobines oriente vers une transmission autosomale."
         ],
-        "conclusion": "Parents HbA double barre HbS, premier enfant HbA double barre HbA, fœtus HbS double barre HbS, selon le document 1."
+        "conclusion": "Deux bandes : les deux allèles sont présents, d'où parents HbA double barre HbS. Une seule bande : un seul type d'allèle, en double, d'où premier enfant HbA double barre HbA et fœtus HbS double barre HbS."
       },
       "structuredSteps": [
         {
@@ -53,7 +53,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Mesurer uniquement le groupe sanguin"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition donnée à la présentation du document 1."
+            "explanation": "L'électrophorèse fait migrer des substances ionisées (ici les hémoglobines) sous l'action d'un champ électrique."
           }
         },
         {
@@ -66,7 +66,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p01_q2",
             "type": "mcq",
-            "prompt": "Sur le document 1, le fœtus possède :",
+            "prompt": "Une électrophorèse des hémoglobines d'une famille donne : parents HbA et HbS ; premier enfant HbA seulement ; fœtus une seule bande, celle de HbS. Le fœtus possède :",
             "options": [
               "Les deux hémoglobines A et S",
               "Uniquement l'hémoglobine A",
@@ -74,7 +74,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Aucune hémoglobine"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Résultats du document 1 : fœtus HbS uniquement."
+            "explanation": "Le fœtus ne présente que la bande de l'hémoglobine S."
           }
         },
         {
@@ -87,7 +87,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p01_q3",
             "type": "mcq",
-            "prompt": "Le génotype des deux parents du document 1 est :",
+            "prompt": "L'électrophorèse du père et de la mère montre les deux bandes HbA et HbS. Le génotype des deux parents est :",
             "options": [
               "HbA double barre HbA",
               "HbS double barre HbS",
@@ -116,7 +116,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Uniquement chez les parents"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Interprétation du document 1."
+            "explanation": "La maladie existe chez le père et chez la mère : elle touche les deux sexes et se transmet par des autosomes."
           }
         },
         {
@@ -158,7 +158,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Impossible à déterminer selon la leçon"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Interprétation du document 1 pour le premier enfant."
+            "explanation": "Une seule bande, celle de HbA : l'enfant a reçu l'allèle normal de chaque parent, il est HbA double barre HbA."
           }
         }
       ],
@@ -174,12 +174,12 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Mesurer uniquement le groupe sanguin"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition donnée à la présentation du document 1."
+          "explanation": "L'électrophorèse fait migrer des substances ionisées (ici les hémoglobines) sous l'action d'un champ électrique."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p01_q2",
           "type": "mcq",
-          "prompt": "Sur le document 1, le fœtus possède :",
+          "prompt": "Une électrophorèse des hémoglobines d'une famille donne : parents HbA et HbS ; premier enfant HbA seulement ; fœtus une seule bande, celle de HbS. Le fœtus possède :",
           "options": [
             "Les deux hémoglobines A et S",
             "Uniquement l'hémoglobine A",
@@ -187,12 +187,12 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Aucune hémoglobine"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Résultats du document 1 : fœtus HbS uniquement."
+          "explanation": "Le fœtus ne présente que la bande de l'hémoglobine S."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p01_q3",
           "type": "mcq",
-          "prompt": "Le génotype des deux parents du document 1 est :",
+          "prompt": "L'électrophorèse du père et de la mère montre les deux bandes HbA et HbS. Le génotype des deux parents est :",
           "options": [
             "HbA double barre HbA",
             "HbS double barre HbS",
@@ -213,7 +213,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Uniquement chez les parents"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Interprétation du document 1."
+          "explanation": "La maladie existe chez le père et chez la mère : elle touche les deux sexes et se transmet par des autosomes."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p01_q5",
@@ -239,7 +239,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Impossible à déterminer selon la leçon"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Interprétation du document 1 pour le premier enfant."
+          "explanation": "Une seule bande, celle de HbA : l'enfant a reçu l'allèle normal de chaque parent, il est HbA double barre HbA."
         }
       ]
     },
@@ -248,11 +248,11 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
       "order": 2,
       "title": "Codominance et risque d'un enfant drépanocytaire",
       "summary": "Conclure que les allèles de la drépanocytose sont codominants et calculer le bilan d'un couple HbA double barre HbS.",
-      "conceptExplanation": "Les deux types d'hémoglobine existent en même temps chez les parents. Cela veut dire que les deux allèles responsables de ces protéines s'expriment en même temps : l'allèle de l'hémoglobine A ne domine pas celui de l'allèle S. Les deux allèles sont donc codominants.\nLe gène responsable de la drépanocytose est porté par un autosome.\nDans l'exercice 3, deux parents C1 et C2 possèdent chacun les deux allèles S et A, et le fœtus F uniquement l'allèle S. Leurs génotypes s'écrivent : C1 A double barre S, C2 A double barre S, F S double barre S.\nL'échiquier de croisement de deux parents A double barre S donne le bilan : un quart [A], une moitié [AS], un quart [S]. La conclusion de l'exercice est que ce couple a 25 pour cent de chances d'avoir un enfant drépanocytaire.",
+      "conceptExplanation": "Les deux types d'hémoglobine existent en même temps chez les parents. Cela veut dire que les deux allèles responsables de ces protéines s'expriment en même temps : l'allèle de l'hémoglobine A ne domine pas celui de l'allèle S. Les deux allèles sont donc codominants.\nLe gène responsable de la drépanocytose est porté par un autosome.\nExemple : deux parents C1 et C2 possèdent chacun les deux allèles S et A, et le fœtus F uniquement l'allèle S. Leurs génotypes s'écrivent : C1 A double barre S, C2 A double barre S, F S double barre S.\nL'échiquier de croisement de deux parents A double barre S donne le bilan : un quart [A], une moitié [AS], un quart [S]. Ce couple a donc 25 pour cent de chances d'avoir un enfant drépanocytaire.",
       "keyRule": "Deux parents porteurs A double barre S : un quart d'enfants [A], une moitié [AS], un quart [S], soit 25 pour cent de risques d'un enfant drépanocytaire à chaque naissance.",
       "formulas": [],
       "workedExample": {
-        "title": "Justifier le génotype du fœtus par un échiquier (exercice 3)",
+        "title": "Justifier le génotype du fœtus par un échiquier",
         "statement": "Deux parents C1 et C2 sont A double barre S et leur fœtus est S double barre S. Justifie ce génotype et donne le bilan du croisement.",
         "methodSteps": [
           "Chaque parent A double barre S produit deux types de gamètes, porteurs de A ou de S.",
@@ -260,7 +260,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "Le fœtus S double barre S correspond à la rencontre de deux gamètes porteurs de S.",
           "Bilan : un quart [A], une moitié [AS], un quart [S]."
         ],
-        "conclusion": "Corrigé de l'exercice 3 : ce couple a 25 pour cent de chances d'avoir un enfant drépanocytaire."
+        "conclusion": "Chaque parent A double barre S produit deux types de gamètes, A et S, en proportions égales. L'échiquier donne un quart A double barre A, une moitié A double barre S et un quart S double barre S : le fœtus S double barre S a reçu un allèle S de chaque parent. Ce couple a 25 pour cent de chances d'avoir un enfant drépanocytaire."
       },
       "structuredSteps": [
         {
@@ -281,7 +281,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Ils sont portés par le chromosome X"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Interprétation du document 1."
+            "explanation": "La maladie existe chez le père et chez la mère : elle touche les deux sexes et se transmet par des autosomes."
           }
         },
         {
@@ -311,7 +311,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "stepTitle": "Le bilan un quart, une moitié, un quart",
           "stepTheme": "Le bilan un quart, une moitié, un quart",
           "stepBadge": "Le bilan un quart, une moitié, un quart",
-          "paragraphText": "L'échiquier de deux parents A double barre S donne trois catégories d'enfants.\nUn quart [A], une moitié [AS] et un quart [S] : c'est le bilan écrit dans le corrigé de l'exercice 3.",
+          "paragraphText": "L'échiquier de deux parents A double barre S donne trois catégories d'enfants.\nUn quart [A], une moitié [AS] et un quart [S].",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p02_q3",
             "type": "mcq",
@@ -323,7 +323,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Uniquement des enfants [AS]"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Bilan du corrigé de l'exercice 3."
+            "explanation": "Gamètes A et S chez chaque parent : l'échiquier donne un quart [A], une moitié [AS] et un quart [S]."
           }
         },
         {
@@ -344,7 +344,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "100 pour cent"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Conclusion chiffrée du corrigé de l'exercice 3."
+            "explanation": "Un quart des enfants sont S double barre S : le risque est de 25 pour cent à chaque naissance."
           }
         },
         {
@@ -353,7 +353,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "stepTitle": "Un allèle hétérosomal n'est pas un autosome",
           "stepTheme": "Un allèle hétérosomal n'est pas un autosome",
           "stepBadge": "Un allèle hétérosomal n'est pas un autosome",
-          "paragraphText": "Piège de l'exercice 1 : « un allèle est dit hétérosomal lorsqu'il est porté par un autosome » est faux.\nHétérosomal renvoie aux chromosomes sexuels (hétérochromosomes), tandis que le gène de la drépanocytose, lui, est bien autosomal.",
+          "paragraphText": "Piège : « un allèle est dit hétérosomal lorsqu'il est porté par un autosome » est faux.\nHétérosomal renvoie aux chromosomes sexuels (hétérochromosomes), tandis que le gène de la drépanocytose, lui, est bien autosomal.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p02_q5",
             "type": "mcq",
@@ -362,23 +362,23 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Vraie",
               "Fausse",
               "Vraie pour la drépanocytose uniquement",
-              "Non corrigée dans la leçon"
+              "Impossible à juger"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Corrigé de l'exercice 1 : a faux, b faux, c vrai."
+            "explanation": "Un allèle hétérosomal est porté par un chromosome sexuel (hétérochromosome), pas par un autosome : l'affirmation est fausse."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Le fœtus F de l'exercice 3",
-          "stepTheme": "Le fœtus F de l'exercice 3",
-          "stepBadge": "Le fœtus F de l'exercice 3",
-          "paragraphText": "Dans l'exercice 3, le fœtus F ne possède qu'un seul type d'allèle visible sur l'électrophorèse : l'allèle S.\nSon génotype s'écrit donc S double barre S, alors que ses deux parents sont A double barre S.",
+          "stepTitle": "Le fœtus S double barre S",
+          "stepTheme": "Le fœtus S double barre S",
+          "stepBadge": "Le fœtus S double barre S",
+          "paragraphText": "Exemple : un fœtus F ne possède qu'un seul type d'allèle visible sur l'électrophorèse : l'allèle S.\nSon génotype s'écrit donc S double barre S, alors que ses deux parents sont A double barre S.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p02_q6",
             "type": "mcq",
-            "prompt": "Le génotype du fœtus F de l'exercice 3 est :",
+            "prompt": "Deux parents A double barre S attendent un enfant ; l'électrophorèse du fœtus F ne montre que l'hémoglobine S. Le génotype du fœtus F est :",
             "options": [
               "A double barre A",
               "A double barre S",
@@ -386,7 +386,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Impossible à écrire"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Corrigé de l'exercice 3, question 2."
+            "explanation": "Une seule bande S : le fœtus a reçu l'allèle S de chacun de ses deux parents, il est S double barre S."
           }
         }
       ],
@@ -402,7 +402,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Ils sont portés par le chromosome X"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Interprétation du document 1."
+          "explanation": "La maladie existe chez le père et chez la mère : elle touche les deux sexes et se transmet par des autosomes."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p02_q2",
@@ -428,7 +428,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Uniquement des enfants [AS]"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Bilan du corrigé de l'exercice 3."
+          "explanation": "Gamètes A et S chez chaque parent : l'échiquier donne un quart [A], une moitié [AS] et un quart [S]."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p02_q4",
@@ -441,7 +441,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "100 pour cent"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Conclusion chiffrée du corrigé de l'exercice 3."
+          "explanation": "Un quart des enfants sont S double barre S : le risque est de 25 pour cent à chaque naissance."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p02_q5",
@@ -451,15 +451,15 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Vraie",
             "Fausse",
             "Vraie pour la drépanocytose uniquement",
-            "Non corrigée dans la leçon"
+            "Impossible à juger"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Corrigé de l'exercice 1 : a faux, b faux, c vrai."
+          "explanation": "Un allèle hétérosomal est porté par un chromosome sexuel (hétérochromosome), pas par un autosome : l'affirmation est fausse."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p02_q6",
           "type": "mcq",
-          "prompt": "Le génotype du fœtus F de l'exercice 3 est :",
+          "prompt": "Deux parents A double barre S attendent un enfant ; l'électrophorèse du fœtus F ne montre que l'hémoglobine S. Le génotype du fœtus F est :",
           "options": [
             "A double barre A",
             "A double barre S",
@@ -467,7 +467,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Impossible à écrire"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Corrigé de l'exercice 3, question 2."
+          "explanation": "Une seule bande S : le fœtus a reçu l'allèle S de chacun de ses deux parents, il est S double barre S."
         }
       ]
     },
@@ -476,11 +476,11 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
       "order": 3,
       "title": "L'hémophilie : une maladie récessive qui n'atteint que les hommes",
       "summary": "Lire le pédigrée de l'hémophilie et déduire un allèle récessif porté par le chromosome X.",
-      "conceptExplanation": "Le document 2 présente l'hémophilie, une anomalie héréditaire caractérisée par un sang incoagulable, et le pédigrée d'une famille dont certains membres sont hémophiles.\nRésultats : la maladie n'est pas présente dans toutes les générations et elle n'affecte que les hommes.\nLes parents I1 et I2, apparemment sains, ont dans leur descendance un enfant malade. Les parents portent donc l'allèle de l'anomalie, mais sous forme masquée : l'allèle de la maladie est récessif et l'allèle normal est dominant.\nChoix des symboles : normal H, maladie h, le couple d'allèles est donc H et h.\nLa maladie atteignant seulement les hommes, on peut supposer que le gène est porté par le chromosome sexuel X. La conclusion de la partie précise que le gène responsable de l'hémophilie est porté par un hétérochromosome.",
+      "conceptExplanation": "L'hémophilie est une anomalie héréditaire caractérisée par un sang incoagulable. On étudie le pédigrée d'une famille dont certains membres sont hémophiles.\nRésultats : la maladie n'est pas présente dans toutes les générations et elle n'affecte que les hommes.\nLes parents I1 et I2, apparemment sains, ont dans leur descendance un enfant malade. Les parents portent donc l'allèle de l'anomalie, mais sous forme masquée : l'allèle de la maladie est récessif et l'allèle normal est dominant.\nChoix des symboles : normal H, maladie h, le couple d'allèles est donc H et h.\nLa maladie atteignant seulement les hommes, on peut supposer que le gène est porté par le chromosome sexuel X. Conclusion : le gène responsable de l'hémophilie est porté par un hétérochromosome.",
       "keyRule": "Parents sains avec un enfant malade et seuls des hommes atteints : l'allèle de l'hémophilie est récessif et porté par le chromosome X.",
       "formulas": [],
       "workedExample": {
-        "title": "Déduire le mode de transmission du pédigrée (document 2)",
+        "title": "Déduire le mode de transmission d'un pédigrée",
         "statement": "À partir du pédigrée d'une famille d'hémophiles, déduis deux propriétés de l'allèle de la maladie.",
         "methodSteps": [
           "La maladie n'est pas présente dans toutes les générations et des parents apparemment sains ont un enfant malade.",
@@ -509,7 +509,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Une absence de chromosomes X"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Définition donnée à la présentation du document 2."
+            "explanation": "L'hémophilie est une maladie héréditaire où le sang ne coagule pas."
           }
         },
         {
@@ -530,7 +530,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Disparaît définitivement après une génération"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Résultats et analyse du document 2."
+            "explanation": "Sur le pédigrée, des générations n'ont aucun malade : la maladie « saute » des générations, signe d'un allèle récessif."
           }
         },
         {
@@ -551,7 +551,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Normal X, maladie Y"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Choix des symboles du document 2 : normal H, maladie h."
+            "explanation": "Pour l'hémophilie, on note H l'allèle normal (dominant) et h l'allèle de la maladie (récessif)."
           }
         },
         {
@@ -572,7 +572,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Les deux chromosomes sexuels également"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Analyse du document 2."
+            "explanation": "Seuls des hommes sont atteints : on suppose que le gène est porté par le chromosome sexuel X."
           }
         },
         {
@@ -593,7 +593,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Seulement pour la drépanocytose"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Analyse du document 2 pour les parents I1 et I2."
+            "explanation": "Les parents I1 et I2 sont sains mais ont un enfant malade : ils portent l'allèle de l'anomalie sous forme masquée."
           }
         },
         {
@@ -602,11 +602,11 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "stepTitle": "Que des hommes atteints",
           "stepTheme": "Que des hommes atteints",
           "stepBadge": "Que des hommes atteints",
-          "paragraphText": "Dans toute la famille du document 2, seuls des hommes sont hémophiles.\nC'est l'indice visuel le plus frappant du pédigrée, avant même l'analyse des générations.",
+          "paragraphText": "Dans toute la famille étudiée, seuls des hommes sont hémophiles.\nC'est l'indice visuel le plus frappant du pédigrée, avant même l'analyse des générations.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p03_q6",
             "type": "mcq",
-            "prompt": "Sur le pédigrée du document 2, la maladie affecte :",
+            "prompt": "Sur le pédigrée d'une famille d'hémophiles, tous les malades sont des garçons ou des hommes. La maladie affecte donc :",
             "options": [
               "Les hommes et les femmes également",
               "Uniquement les femmes",
@@ -614,7 +614,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Uniquement les grands-parents"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Résultats du document 2."
+            "explanation": "Tous les individus malades du pédigrée sont de sexe masculin."
           }
         }
       ],
@@ -630,7 +630,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Une absence de chromosomes X"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Définition donnée à la présentation du document 2."
+          "explanation": "L'hémophilie est une maladie héréditaire où le sang ne coagule pas."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p03_q2",
@@ -643,7 +643,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Disparaît définitivement après une génération"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Résultats et analyse du document 2."
+          "explanation": "Sur le pédigrée, des générations n'ont aucun malade : la maladie « saute » des générations, signe d'un allèle récessif."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p03_q3",
@@ -656,7 +656,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Normal X, maladie Y"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Choix des symboles du document 2 : normal H, maladie h."
+          "explanation": "Pour l'hémophilie, on note H l'allèle normal (dominant) et h l'allèle de la maladie (récessif)."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p03_q4",
@@ -669,7 +669,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Les deux chromosomes sexuels également"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Analyse du document 2."
+          "explanation": "Seuls des hommes sont atteints : on suppose que le gène est porté par le chromosome sexuel X."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p03_q5",
@@ -682,12 +682,12 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Seulement pour la drépanocytose"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Analyse du document 2 pour les parents I1 et I2."
+          "explanation": "Les parents I1 et I2 sont sains mais ont un enfant malade : ils portent l'allèle de l'anomalie sous forme masquée."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p03_q6",
           "type": "mcq",
-          "prompt": "Sur le pédigrée du document 2, la maladie affecte :",
+          "prompt": "Sur le pédigrée d'une famille d'hémophiles, tous les malades sont des garçons ou des hommes. La maladie affecte donc :",
           "options": [
             "Les hommes et les femmes également",
             "Uniquement les femmes",
@@ -695,7 +695,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Uniquement les grands-parents"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Résultats du document 2."
+          "explanation": "Tous les individus malades du pédigrée sont de sexe masculin."
         }
       ]
     },
@@ -708,7 +708,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
       "keyRule": "Bilan à retenir : moitié de filles [H], quart de garçons [H], quart de garçons [h] ; aucune fille hémophile, un garçon sur deux hémophile.",
       "formulas": [],
       "workedExample": {
-        "title": "Vérifier le pédigrée par le bilan théorique (document 2, suite)",
+        "title": "Vérifier le pédigrée par le bilan théorique",
         "statement": "Donne le bilan de l'interprétation chromosomique et sa conclusion pour l'hémophilie.",
         "methodSteps": [
           "On croise les gamètes en suivant l'allèle porté par le chromosome X.",
@@ -800,7 +800,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Le gène est finalement autosomal"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Phrase de conclusion du bilan du document 2."
+            "explanation": "Les résultats théoriques de l'échiquier (gène sur X) sont conformes aux résultats observés : l'hypothèse est validée."
           }
         },
         {
@@ -897,7 +897,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Le gène est finalement autosomal"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Phrase de conclusion du bilan du document 2."
+          "explanation": "Les résultats théoriques de l'échiquier (gène sur X) sont conformes aux résultats observés : l'hypothèse est validée."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p04_q5",
@@ -932,19 +932,19 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
       "order": 5,
       "title": "La consultation génétique et le conseil génétique",
       "summary": "Présenter la consultation prénuptiale et les examens des parents : hémophilie, facteur rhésus et drépanocytose.",
-      "conceptExplanation": "Le document 1 présente des moyens pour éviter d'avoir des enfants malades : la consultation génétique, qui apporte l'information aux parents et respecte leur choix, et le conseil génétique, où des couples demandent l'avis du corps médical pour des raisons très variables, par exemple la crainte dans le cas de certains antécédents familiaux.\nLa consultation peut se faire chez les parents : on parle de consultation prénuptiale. Elle permet par exemple de rechercher l'hémophilie en mesurant le taux sanguin, le facteur rhésus par groupage sanguin à partir du sérum test, et la drépanocytose par l'électrophorèse.\nLa consultation peut aussi se faire chez le fœtus : on parle alors d'examens prénataux.\nLa situation d'évaluation oppose ainsi le groupe d'examens faits par les parents, qualifié dans le corrigé de consolidation prénuptiale (pour consultation prénuptiale), et celui des examens faits sur l'enfant à naître, l'examen prénatal. Le bien-fondé de ces examens est d'éviter les maladies héréditaires graves.",
+      "conceptExplanation": "Il existe des moyens pour éviter d'avoir des enfants malades : la consultation génétique, qui apporte l'information aux parents et respecte leur choix, et le conseil génétique, où des couples demandent l'avis du corps médical pour des raisons très variables, par exemple la crainte dans le cas de certains antécédents familiaux.\nLa consultation peut se faire chez les parents : on parle de consultation prénuptiale. Elle permet par exemple de rechercher l'hémophilie en mesurant le taux sanguin, le facteur rhésus par groupage sanguin à partir du sérum test, et la drépanocytose par l'électrophorèse.\nLa consultation peut aussi se faire chez le fœtus : on parle alors d'examens prénataux.\nOn distingue ainsi le groupe d'examens faits par les parents, la consultation prénuptiale, et celui des examens faits sur l'enfant à naître, l'examen prénatal. Le bien-fondé de ces examens est d'éviter les maladies héréditaires graves.",
       "keyRule": "Avant le mariage ou la conception : consultation et conseil génétiques, avec trois recherches citées, taux sanguin pour l'hémophilie, groupage pour le rhésus, électrophorèse pour la drépanocytose.",
       "formulas": [],
       "workedExample": {
-        "title": "Qualifier les deux groupes d'examens (situation d'évaluation)",
+        "title": "Qualifier deux groupes d'examens",
         "statement": "Le père et la mère font des examens portant sur l'hémoglobine, et la mère suit pendant sa grossesse des examens de dépistage sur l'enfant à naître. Comment qualifier ces deux groupes d'examens ?",
         "methodSteps": [
           "L'examen portant sur les types d'hémoglobine recherche la drépanocytose.",
-          "Les examens faits par les parents relèvent de la consultation prénuptiale (le corrigé écrit consolidation prénuptiale).",
+          "Les examens faits par les parents relèvent de la consultation prénuptiale.",
           "Les examens faits sur l'enfant à naître relèvent de l'examen prénatal.",
           "Leur bien-fondé : éviter les maladies héréditaires graves."
         ],
-        "conclusion": "Corrigé de la situation d'évaluation : consultation des parents d'un côté, examens prénataux de l'autre, pour prévenir les maladies graves."
+        "conclusion": "Les examens des parents relèvent de la consultation prénuptiale ; ceux faits sur l'enfant à naître sont des examens prénataux. Les deux servent à prévenir les maladies héréditaires graves."
       },
       "structuredSteps": [
         {
@@ -965,7 +965,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Un traitement de l'hémophilie"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Texte du document 1 de la partie II."
+            "explanation": "La consultation génétique informe les parents et respecte leur choix."
           }
         },
         {
@@ -986,7 +986,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Échographie"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Analyse du document 1 de la partie II."
+            "explanation": "La consultation génétique faite chez les parents, avant l'union ou la conception, est la consultation prénuptiale."
           }
         },
         {
@@ -1028,7 +1028,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "L'embryoscopie"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Analyse du document 1 : groupage sanguin à partir du sérum test."
+            "explanation": "Le facteur rhésus se recherche par groupage sanguin à partir du sérum test."
           }
         },
         {
@@ -1037,7 +1037,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "stepTitle": "Le dépistage ne se fait pas uniquement chez les parents",
           "stepTheme": "Le dépistage ne se fait pas uniquement chez les parents",
           "stepBadge": "Le dépistage ne se fait pas uniquement chez les parents",
-          "paragraphText": "Piège de l'exercice 1 : « la prévision des anomalies héréditaires se fait par un dépistage uniquement chez les parents » est faux.\nLe dépistage concerne aussi le fœtus, par les examens prénataux de la partie suivante.",
+          "paragraphText": "Piège : « la prévision des anomalies héréditaires se fait par un dépistage uniquement chez les parents » est faux.\nLe dépistage concerne aussi le fœtus, par les examens prénataux.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p05_q5",
             "type": "mcq",
@@ -1046,10 +1046,10 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Vraie",
               "Vraie pour l'hémophilie seulement",
               "Fausse",
-              "Non corrigée"
+              "Impossible à juger"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Corrigé de l'exercice 1 : a faux, b faux, c vrai (l'Homme peut prévoir l'apparition des maladies héréditaires)."
+            "explanation": "Le dépistage se fait aussi chez le fœtus (examens prénataux) : l'affirmation est fausse. L'Homme peut ainsi prévoir l'apparition des maladies héréditaires."
           }
         },
         {
@@ -1070,7 +1070,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Le groupage sanguin des voisins"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Texte du document 1 : raisons très variables, par exemple la crainte en cas d'antécédents familiaux."
+            "explanation": "Les couples demandent un conseil génétique pour des raisons variées, par exemple la crainte liée à des antécédents familiaux."
           }
         }
       ],
@@ -1086,7 +1086,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Un traitement de l'hémophilie"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Texte du document 1 de la partie II."
+          "explanation": "La consultation génétique informe les parents et respecte leur choix."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p05_q2",
@@ -1099,7 +1099,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Échographie"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Analyse du document 1 de la partie II."
+          "explanation": "La consultation génétique faite chez les parents, avant l'union ou la conception, est la consultation prénuptiale."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p05_q3",
@@ -1125,7 +1125,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "L'embryoscopie"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Analyse du document 1 : groupage sanguin à partir du sérum test."
+          "explanation": "Le facteur rhésus se recherche par groupage sanguin à partir du sérum test."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p05_q5",
@@ -1135,10 +1135,10 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Vraie",
             "Vraie pour l'hémophilie seulement",
             "Fausse",
-            "Non corrigée"
+            "Impossible à juger"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Corrigé de l'exercice 1 : a faux, b faux, c vrai (l'Homme peut prévoir l'apparition des maladies héréditaires)."
+          "explanation": "Le dépistage se fait aussi chez le fœtus (examens prénataux) : l'affirmation est fausse. L'Homme peut ainsi prévoir l'apparition des maladies héréditaires."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p05_q6",
@@ -1151,7 +1151,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Le groupage sanguin des voisins"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Texte du document 1 : raisons très variables, par exemple la crainte en cas d'antécédents familiaux."
+          "explanation": "Les couples demandent un conseil génétique pour des raisons variées, par exemple la crainte liée à des antécédents familiaux."
         }
       ]
     },
@@ -1160,11 +1160,11 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
       "order": 6,
       "title": "Le diagnostic prénatal : biopsie, amniocentèse et autres techniques",
       "summary": "Décrire les prélèvements sur le fœtus, leurs dates et les techniques de dépistage prénatal.",
-      "conceptExplanation": "Le document 2 présente le dépistage de certaines maladies chez le fœtus à partir des villosités choriales ou du liquide amniotique.\nLa biopsie fœtale : à l'aide d'une pince à biopsie introduite dans l'utérus, on prélève des cellules d'origine fœtale du placenta. Ce prélèvement se fait à partir de la 9e semaine, sous contrôle échographique. C'est la biopsie des villosités choriales.\nL'amniocentèse : à l'aide d'une seringue introduite dans l'abdomen, on prélève le liquide amniotique contenant des cellules fœtales ou du sang fœtal. Ce prélèvement se fait à partir de la 17e semaine, sous contrôle échographique.\nDans les deux cas, les cellules prélevées sont mises en culture et le diagnostic se fait soit par analyse chromosomique, soit par une analyse biochimique, à partir de la 20e semaine.\nLes techniques de dépistage prénatal citées sont l'échographie, la biopsie des villosités choriales, l'amniocentèse et l'embryoscopie. Il est donc possible de prévoir la transmission des maladies héréditaires.",
+      "conceptExplanation": "On peut dépister certaines maladies chez le fœtus à partir des villosités choriales ou du liquide amniotique.\nLa biopsie fœtale : à l'aide d'une pince à biopsie introduite dans l'utérus, on prélève des cellules d'origine fœtale du placenta. Ce prélèvement se fait à partir de la 9e semaine, sous contrôle échographique. C'est la biopsie des villosités choriales.\nL'amniocentèse : à l'aide d'une seringue introduite dans l'abdomen, on prélève le liquide amniotique contenant des cellules fœtales ou du sang fœtal. Ce prélèvement se fait à partir de la 17e semaine, sous contrôle échographique.\nDans les deux cas, les cellules prélevées sont mises en culture et le diagnostic se fait soit par analyse chromosomique, soit par une analyse biochimique, à partir de la 20e semaine.\nLes techniques de dépistage prénatal sont l'échographie, la biopsie des villosités choriales, l'amniocentèse et l'embryoscopie. Il est donc possible de prévoir la transmission des maladies héréditaires.",
       "keyRule": "Deux prélèvements à dater sans les inverser : biopsie des villosités choriales dès la 9e semaine, amniocentèse dès la 17e semaine, diagnostic à partir de la 20e semaine.",
       "formulas": [],
       "workedExample": {
-        "title": "Les examens de la mère à la PMI (situation d'évaluation, suite)",
+        "title": "Les examens de la mère pendant la grossesse",
         "statement": "Pendant sa grossesse, une mère fait des examens dont les techniques sont l'échographie, la biopsie des villosités choriales, l'amniocentèse et l'embryoscopie. À quel groupe d'examens appartiennent-ils ?",
         "methodSteps": [
           "Ces techniques portent sur l'enfant à naître, le fœtus, et non sur les parents avant conception.",
@@ -1192,7 +1192,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "La naissance"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Analyse du document 2 : prélèvement à partir de la 9e semaine."
+            "explanation": "La biopsie des villosités choriales se fait à partir de la 9e semaine de grossesse."
           }
         },
         {
@@ -1213,7 +1213,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Des cellules de la peau du fœtus"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Analyse du document 2 pour l'amniocentèse."
+            "explanation": "L'amniocentèse prélève le liquide amniotique à l'aide d'une seringue introduite dans l'abdomen."
           }
         },
         {
@@ -1234,7 +1234,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "La 40e semaine uniquement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Analyse du document 2 : diagnostic à partir de la 20e semaine."
+            "explanation": "Après la mise en culture des cellules, le diagnostic se fait à partir de la 20e semaine."
           }
         },
         {
@@ -1276,7 +1276,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "L'embryoscopie selon la leçon"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Analyse du document 2 : la biopsie se fait à partir de la 9e semaine, l'amniocentèse à partir de la 17e."
+            "explanation": "La biopsie des villosités choriales se fait dès la 9e semaine, l'amniocentèse à partir de la 17e."
           }
         },
         {
@@ -1285,11 +1285,11 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "stepTitle": "Prélever à partir des villosités choriales ou du liquide amniotique",
           "stepTheme": "Prélever à partir des villosités choriales ou du liquide amniotique",
           "stepBadge": "Prélever à partir des villosités choriales ou du liquide amniotique",
-          "paragraphText": "Le document 2 est présenté comme le dépistage de certaines maladies chez le fœtus.\nLes deux matériaux de départ sont les villosités choriales, pour la biopsie, et le liquide amniotique, pour l'amniocentèse.",
+          "paragraphText": "On peut dépister certaines maladies directement chez le fœtus.\nLes deux matériaux de départ sont les villosités choriales, pour la biopsie, et le liquide amniotique, pour l'amniocentèse.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p06_q6",
             "type": "mcq",
-            "prompt": "Le dépistage du document 2 se fait à partir :",
+            "prompt": "Le dépistage prénatal de certaines maladies chez le fœtus se fait à partir :",
             "options": [
               "Du sang des deux parents uniquement",
               "Des villosités choriales ou du liquide amniotique",
@@ -1297,7 +1297,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
               "Des hémoglobines A et S uniquement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Présentation du document 2 de la partie II."
+            "explanation": "Le dépistage prénatal utilise les villosités choriales (biopsie) ou le liquide amniotique (amniocentèse)."
           }
         }
       ],
@@ -1313,7 +1313,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "La naissance"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Analyse du document 2 : prélèvement à partir de la 9e semaine."
+          "explanation": "La biopsie des villosités choriales se fait à partir de la 9e semaine de grossesse."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p06_q2",
@@ -1326,7 +1326,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Des cellules de la peau du fœtus"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Analyse du document 2 pour l'amniocentèse."
+          "explanation": "L'amniocentèse prélève le liquide amniotique à l'aide d'une seringue introduite dans l'abdomen."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p06_q3",
@@ -1339,7 +1339,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "La 40e semaine uniquement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Analyse du document 2 : diagnostic à partir de la 20e semaine."
+          "explanation": "Après la mise en culture des cellules, le diagnostic se fait à partir de la 20e semaine."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p06_q4",
@@ -1365,12 +1365,12 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "L'embryoscopie selon la leçon"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Analyse du document 2 : la biopsie se fait à partir de la 9e semaine, l'amniocentèse à partir de la 17e."
+          "explanation": "La biopsie des villosités choriales se fait dès la 9e semaine, l'amniocentèse à partir de la 17e."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p06_q6",
           "type": "mcq",
-          "prompt": "Le dépistage du document 2 se fait à partir :",
+          "prompt": "Le dépistage prénatal de certaines maladies chez le fœtus se fait à partir :",
           "options": [
             "Du sang des deux parents uniquement",
             "Des villosités choriales ou du liquide amniotique",
@@ -1378,7 +1378,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "Des hémoglobines A et S uniquement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Présentation du document 2 de la partie II."
+          "explanation": "Le dépistage prénatal utilise les villosités choriales (biopsie) ou le liquide amniotique (amniocentèse)."
         }
       ]
     }

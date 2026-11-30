@@ -27,7 +27,7 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Une application homographique injective (exercice de fixation)",
+        "title": "Une application homographique injective",
         "statement": "On considère l'application $f$ de $\\mathbb{R} \\setminus \\{1\\}$ vers $\\mathbb{R}$ définie par $f(x) = \\frac{2x + 1}{x - 1}$. Justifie que $f$ est injective.",
         "methodSteps": [
           "On prend $a$ et $b$ dans $\\mathbb{R} \\setminus \\{1\\}$ et on suppose $f(a) = f(b)$.",
@@ -127,7 +127,7 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "La propriété caractéristique de l'injection",
           "stepTheme": "La propriété caractéristique de l'injection",
           "stepBadge": "La propriété caractéristique de l'injection",
-          "paragraphText": "• Propriété : $f$ est une injection si et seulement si $f(a) = f(b)$ implique $a = b$ pour tous $a$ et $b$ de $E$.\nC'est la forme utilisée dans l'exercice de fixation.",
+          "paragraphText": "• Propriété : $f$ est une injection si et seulement si $f(a) = f(b)$ implique $a = b$ pour tous $a$ et $b$ de $E$.\nC'est la forme la plus pratique pour démontrer une injectivité.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p01_q5",
             "type": "mcq",
@@ -259,7 +259,7 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Une application carrée surjective (exercice de fixation)",
+        "title": "Une application carrée surjective",
         "statement": "On considère l'application $f$ de $\\mathbb{R}$ vers $[1 ; +\\infty[$ définie par $f(x) = x^2 + 1$. Justifie que $f$ est surjective.",
         "methodSteps": [
           "Soit $y$ un élément de $[1 ; +\\infty[$ : l'équation $x^2 + 1 = y$ donne $x^2 = y - 1$.",
@@ -295,7 +295,7 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Démontrer une surjectivité",
           "stepTheme": "Démontrer une surjectivité",
           "stepBadge": "Démontrer une surjectivité",
-          "paragraphText": "• Point méthode : on montre que pour tout $b$ dans $F$, l'équation $f(x) = b$ admet au moins une solution dans $E$.\nDans l'exercice de fixation, $x^2 = y - 1$ avec $y \\geq 1$ fournit toujours une solution.",
+          "paragraphText": "• Point méthode : on montre que pour tout $b$ dans $F$, l'équation $f(x) = b$ admet au moins une solution dans $E$.\nPour $f(x) = x^2 + 1$ de $\\mathbb{R}$ vers $[1 ; +\\infty[$, l'équation $x^2 = y - 1$ avec $y \\geq 1$ fournit toujours une solution.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p02_q2",
             "type": "mcq",
@@ -358,11 +358,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Une bijection sur un intervalle négatif",
           "stepTheme": "Une bijection sur un intervalle négatif",
           "stepBadge": "Une bijection sur un intervalle négatif",
-          "paragraphText": "• Exercice de fixation : $f$ de $]-\\infty ; 0]$ vers $[0 ; +\\infty[$, définie par $f(x) = x^2$, est bijective.\nPour $y \\geq 0$, l'unique antécédent retenu est $-\\sqrt{y}$, car $x$ doit être négatif ou nul.",
+          "paragraphText": "• Exemple : $f$ de $]-\\infty ; 0]$ vers $[0 ; +\\infty[$, définie par $f(x) = x^2$, est bijective.\nPour $y \\geq 0$, l'unique antécédent retenu est $-\\sqrt{y}$, car $x$ doit être négatif ou nul.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p02_q5",
             "type": "mcq",
-            "prompt": "Pour cette application, l'unique antécédent de $y \\geq 0$ est :",
+            "prompt": "L'application $f$ de $]-\\infty ; 0]$ vers $[0 ; +\\infty[$ est définie par $f(x) = x^2$. L'unique antécédent de $y \\geq 0$ est :",
             "options": [
               "$\\sqrt{y}$",
               "$y^2$",
@@ -451,7 +451,7 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p02_q5",
           "type": "mcq",
-          "prompt": "Pour cette application, l'unique antécédent de $y \\geq 0$ est :",
+          "prompt": "L'application $f$ de $]-\\infty ; 0]$ vers $[0 ; +\\infty[$ est définie par $f(x) = x^2$. L'unique antécédent de $y \\geq 0$ est :",
           "options": [
             "$\\sqrt{y}$",
             "$y^2$",
@@ -490,7 +490,7 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Réciproque de la racine carrée (exercice de fixation)",
+        "title": "Réciproque de la racine carrée",
         "statement": "Soit l'application bijective $f$ de $\\mathbb{R}_+$ vers $\\mathbb{R}_+$ définie par $f(x) = \\sqrt{x}$. Détermine sa bijection réciproque.",
         "methodSteps": [
           "Pour $b$ dans $\\mathbb{R}_+$, l'équation $\\sqrt{x} = b$ donne $x = b^2$.",
@@ -568,7 +568,7 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Réciproque de la racine carrée",
           "stepTheme": "Réciproque de la racine carrée",
           "stepBadge": "Réciproque de la racine carrée",
-          "paragraphText": "• Exercice de fixation : la réciproque de $f(x) = \\sqrt{x}$ sur $\\mathbb{R}_+$ est la fonction carré.\nEn effet, l'unique antécédent de $b \\geq 0$ est $b^2$.",
+          "paragraphText": "• Exemple : la réciproque de $f(x) = \\sqrt{x}$ sur $\\mathbb{R}_+$ est la fonction carré.\nEn effet, l'unique antécédent de $b \\geq 0$ est $b^2$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p03_q4",
             "type": "mcq",
@@ -956,7 +956,7 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Comparer un carré et une expression du premier degré (exercice de fixation)",
+        "title": "Comparer un carré et une expression du premier degré",
         "statement": "Justifie que, pour tout réel $x$, $x^2 + 1 \\geq 2x$.",
         "methodSteps": [
           "On forme la différence : $x^2 + 1 - 2x = x^2 - 2x + 1$.",
@@ -1032,14 +1032,14 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "La comparaison de l'exercice de fixation",
-          "stepTheme": "La comparaison de l'exercice de fixation",
-          "stepBadge": "La comparaison de l'exercice de fixation",
-          "paragraphText": "• Exercice de fixation : $x^2 + 1 - 2x$ se factorise en un carré, donc est positif ou nul.\nOn en déduit la comparaison cherchée pour tout réel $x$.",
+          "stepTitle": "Comparer $x^2 + 1$ et $2x$",
+          "stepTheme": "Comparer $x^2 + 1$ et $2x$",
+          "stepBadge": "Comparer $x^2 + 1$ et $2x$",
+          "paragraphText": "• Exemple : $x^2 + 1 - 2x$ se factorise en $(x - 1)^2$, un carré, donc est positif ou nul.\nOn en déduit la comparaison cherchée pour tout réel $x$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p05_q4",
             "type": "mcq",
-            "prompt": "Pour tout réel $x$, la comparaison démontrée dans l'exercice est :",
+            "prompt": "Sachant que $x^2 + 1 - 2x = (x - 1)^2$, pour tout réel $x$ on a :",
             "options": [
               "$x^2 + 1 \\leq 2x$",
               "$x^2 + 1 = 2x$",
@@ -1136,7 +1136,7 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p05_q4",
           "type": "mcq",
-          "prompt": "Pour tout réel $x$, la comparaison démontrée dans l'exercice est :",
+          "prompt": "Sachant que $x^2 + 1 - 2x = (x - 1)^2$, pour tout réel $x$ on a :",
           "options": [
             "$x^2 + 1 \\leq 2x$",
             "$x^2 + 1 = 2x$",
@@ -1192,7 +1192,7 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Composer deux fonctions rationnelles (exercice de fixation)",
+        "title": "Composer deux fonctions rationnelles",
         "statement": "Soient $f(x) = \\frac{1}{x^2}$ et $g(x) = \\frac{x + 2}{x - 1}$. Détermine l'ensemble de définition de $g \\circ f$ et explicite $g \\circ f(x)$.",
         "methodSteps": [
           "Les domaines sont $D_f = \\mathbb{R} \\setminus \\{0\\}$ et $D_g = \\mathbb{R} \\setminus \\{1\\}$.",
@@ -1247,14 +1247,14 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "Le domaine de la composée de l'exercice",
-          "stepTheme": "Le domaine de la composée de l'exercice",
-          "stepBadge": "Le domaine de la composée de l'exercice",
-          "paragraphText": "• Exercice de fixation : avec $f(x) = \\frac{1}{x^2}$ et $g(x) = \\frac{x + 2}{x - 1}$, il faut $x \\neq 0$ et $f(x) \\neq 1$.\nLa seconde condition exclut de plus $-1$ et $1$.",
+          "stepTitle": "Le domaine de la composée $g \\circ f$",
+          "stepTheme": "Le domaine de la composée $g \\circ f$",
+          "stepBadge": "Le domaine de la composée $g \\circ f$",
+          "paragraphText": "• Exemple : avec $f(x) = \\frac{1}{x^2}$ et $g(x) = \\frac{x + 2}{x - 1}$, il faut $x \\neq 0$ et $f(x) \\neq 1$.\nLa seconde condition exclut de plus $-1$ et $1$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p06_q3",
             "type": "mcq",
-            "prompt": "Le domaine de cette composée est $\\mathbb{R}$ privé de :",
+            "prompt": "Pour $f(x) = \\frac{1}{x^2}$ et $g(x) = \\frac{x + 2}{x - 1}$, le domaine de $g \\circ f$ est $\\mathbb{R}$ privé de :",
             "options": [
               "$0$ seulement",
               "$1$ seulement",
@@ -1268,14 +1268,14 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "L'expression de la composée de l'exercice",
-          "stepTheme": "L'expression de la composée de l'exercice",
-          "stepBadge": "L'expression de la composée de l'exercice",
-          "paragraphText": "• Calcul de l'exercice : en remplaçant $x$ par $\\frac{1}{x^2}$ dans $g$, puis en réduisant au même dénominateur, on obtient une fraction en $x^2$.\nLe résultat donné par la leçon est $\\frac{1 + 2x^2}{1 - x^2}$, sous une forme équivalente.",
+          "stepTitle": "L'expression de la composée $g \\circ f$",
+          "stepTheme": "L'expression de la composée $g \\circ f$",
+          "stepBadge": "L'expression de la composée $g \\circ f$",
+          "paragraphText": "• Calcul : en remplaçant $x$ par $\\frac{1}{x^2}$ dans $g(x) = \\frac{x + 2}{x - 1}$, puis en réduisant au même dénominateur, on obtient une fraction en $x^2$.\nLe résultat est $\\frac{1 + 2x^2}{1 - x^2}$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p06_q4",
             "type": "mcq",
-            "prompt": "Pour cet exercice, $g \\circ f(x)$ est égal à :",
+            "prompt": "Pour $f(x) = \\frac{1}{x^2}$ et $g(x) = \\frac{x + 2}{x - 1}$, $g \\circ f(x)$ est égal à :",
             "options": [
               "$\\frac{1 + 2x^2}{1 - x^2}$",
               "$\\frac{x + 2}{x - 1}$",
@@ -1283,7 +1283,7 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
               "$\\frac{2x^2}{x^2 + 1}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le résultat de la substitution et de la réduction effectuées dans la correction de la leçon."
+            "explanation": "$g\\left(\\frac{1}{x^2}\\right) = \\frac{\\frac{1}{x^2} + 2}{\\frac{1}{x^2} - 1}$ ; en multipliant par $x^2$, on obtient $\\frac{1 + 2x^2}{1 - x^2}$."
           }
         },
         {
@@ -1359,7 +1359,7 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p06_q3",
           "type": "mcq",
-          "prompt": "Le domaine de cette composée est $\\mathbb{R}$ privé de :",
+          "prompt": "Pour $f(x) = \\frac{1}{x^2}$ et $g(x) = \\frac{x + 2}{x - 1}$, le domaine de $g \\circ f$ est $\\mathbb{R}$ privé de :",
           "options": [
             "$0$ seulement",
             "$1$ seulement",
@@ -1372,7 +1372,7 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p06_q4",
           "type": "mcq",
-          "prompt": "Pour cet exercice, $g \\circ f(x)$ est égal à :",
+          "prompt": "Pour $f(x) = \\frac{1}{x^2}$ et $g(x) = \\frac{x + 2}{x - 1}$, $g \\circ f(x)$ est égal à :",
           "options": [
             "$\\frac{1 + 2x^2}{1 - x^2}$",
             "$\\frac{x + 2}{x - 1}$",
@@ -1380,7 +1380,7 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
             "$\\frac{2x^2}{x^2 + 1}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le résultat de la substitution et de la réduction effectuées dans la correction de la leçon."
+          "explanation": "$g\\left(\\frac{1}{x^2}\\right) = \\frac{\\frac{1}{x^2} + 2}{\\frac{1}{x^2} - 1}$ ; en multipliant par $x^2$, on obtient $\\frac{1 + 2x^2}{1 - x^2}$."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p06_q5",
@@ -1428,8 +1428,8 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Construire la courbe d'une fonction translatée (exercice de fixation)",
-        "statement": "On donne la courbe d'une fonction $f$ définie sur $[1 ; 4]$ et la fonction $g$ définie par $g(x) = f(x - 3) + 1$. Construis la courbe de $g$ à partir de celle de $f$.",
+        "title": "Construire la courbe d'une fonction translatée",
+        "statement": "Une fonction $f$ est définie sur $[1 ; 4]$, et $g$ est définie par $g(x) = f(x - 3) + 1$. Explique comment construire la courbe de $g$ à partir de celle de $f$.",
         "methodSteps": [
           "L'écriture $f(x - 3) + 1$ combine un décalage de $3$ dans le terme en $x$ et un décalage de $1$ sur les valeurs.",
           "La courbe de $g$ est donc l'image de celle de $f$ par la translation de vecteur de coordonnées $3$ et $1$.",
@@ -1483,10 +1483,10 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "La translation de l'exercice de fixation",
-          "stepTheme": "La translation de l'exercice de fixation",
-          "stepBadge": "La translation de l'exercice de fixation",
-          "paragraphText": "• Exercice de fixation : $g(x) = f(x - 3) + 1$ combine les deux décalages $3$ et $1$.\nLa courbe de $g$ est l'image de celle de $f$ par la translation de vecteur de coordonnées $3$ et $1$.",
+          "stepTitle": "La translation associée à $f(x - 3) + 1$",
+          "stepTheme": "La translation associée à $f(x - 3) + 1$",
+          "stepBadge": "La translation associée à $f(x - 3) + 1$",
+          "paragraphText": "• Exemple : $g(x) = f(x - 3) + 1$ combine les deux décalages $3$ et $1$.\nLa courbe de $g$ est l'image de celle de $f$ par la translation de vecteur de coordonnées $3$ et $1$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p07_q3",
             "type": "mcq",

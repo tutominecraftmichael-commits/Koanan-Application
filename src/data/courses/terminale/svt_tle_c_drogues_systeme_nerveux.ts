@@ -71,7 +71,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "Une libération continue de dopamine"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé interprète la baisse d’amplitude et de fréquence comme une inhibition."
+            "explanation": "Le diazépam diminue l’amplitude et la fréquence des potentiels d’action : c’est une inhibition de l’activité des ganglions nerveux."
           }
         },
         {
@@ -113,7 +113,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "Nulles définitivement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est le résultat de l’expérience 3 du résumé."
+            "explanation": "Le diazépam, drogue psychodépressive, donne des potentiels d’action d’amplitude et de fréquence faibles."
           }
         },
         {
@@ -134,7 +134,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "Sans effet nerveux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La situation d’apprentissage relie l’agitation au type de drogue consommée."
+            "explanation": "L’agitation traduit une excitation du système nerveux : elle est liée à une drogue excitatrice."
           }
         },
         {
@@ -143,11 +143,11 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
           "stepTitle": "Les comportements au centre de désintoxication",
           "stepTheme": "Les comportements au centre de désintoxication",
           "stepBadge": "Les comportements au centre de désintoxication",
-          "paragraphText": "Exemple de la situation d’apprentissage : certains drogués sont très agités, d’autres très calmes ou ont l’air absent.\nLe guide explique que leur comportement dépend du type de drogues consommées.",
+          "paragraphText": "Exemple : dans un centre de désintoxication, certains drogués sont très agités, d’autres très calmes ou ont l’air absent.\nLeur comportement dépend du type de drogues consommées.",
           "exercise": {
             "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p01_q6",
             "type": "mcq",
-            "prompt": "La diversité des comportements observés s’explique par :",
+            "prompt": "Dans un centre de désintoxication, certains drogués sont très agités, d’autres très calmes ou absents. Cette diversité des comportements s’explique par :",
             "options": [
               "L’heure de la visite",
               "Le type de drogues consommées",
@@ -155,7 +155,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "Le nombre d’élèves"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la réponse du guide dans la situation d’apprentissage."
+            "explanation": "Les drogues excitatrices agitent, les drogues psychodépressives calment : le comportement dépend du type de drogue consommée."
           }
         }
       ],
@@ -184,7 +184,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "Une libération continue de dopamine"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé interprète la baisse d’amplitude et de fréquence comme une inhibition."
+          "explanation": "Le diazépam diminue l’amplitude et la fréquence des potentiels d’action : c’est une inhibition de l’activité des ganglions nerveux."
         },
         {
           "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p01_q3",
@@ -210,7 +210,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "Nulles définitivement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est le résultat de l’expérience 3 du résumé."
+          "explanation": "Le diazépam, drogue psychodépressive, donne des potentiels d’action d’amplitude et de fréquence faibles."
         },
         {
           "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p01_q5",
@@ -223,12 +223,12 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "Sans effet nerveux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La situation d’apprentissage relie l’agitation au type de drogue consommée."
+          "explanation": "L’agitation traduit une excitation du système nerveux : elle est liée à une drogue excitatrice."
         },
         {
           "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p01_q6",
           "type": "mcq",
-          "prompt": "La diversité des comportements observés s’explique par :",
+          "prompt": "Dans un centre de désintoxication, certains drogués sont très agités, d’autres très calmes ou absents. Cette diversité des comportements s’explique par :",
           "options": [
             "L’heure de la visite",
             "Le type de drogues consommées",
@@ -236,7 +236,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "Le nombre d’élèves"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la réponse du guide dans la situation d’apprentissage."
+          "explanation": "Les drogues excitatrices agitent, les drogues psychodépressives calment : le comportement dépend du type de drogue consommée."
         }
       ]
     },
@@ -249,7 +249,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
       "keyRule": "Excitation prolongée = plus de neuromédiateur disponible dans la fente, par libération continue ou par blocage de la recapture.",
       "formulas": [],
       "workedExample": {
-        "title": "Amphétamine et cocaïne (situation d’évaluation corrigée)",
+        "title": "Amphétamine et cocaïne",
         "statement": "Relève le site d’action de l’amphétamine et de la cocaïne et explique l’action de chacune.",
         "methodSteps": [
           "Le site d’action des deux drogues est la synapse, au niveau du neurone présynaptique.",
@@ -277,7 +277,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "Détruisant la dopamine"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est le premier mode d’action excitateur du document 1."
+            "explanation": "C’est le premier mode d’action excitateur : la libération continue du neuromédiateur."
           }
         },
         {
@@ -298,7 +298,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "L’enképhaline"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé nomme explicitement la dopamine pour la cocaïne."
+            "explanation": "La cocaïne s’oppose à la recapture de la dopamine par le neurone présynaptique."
           }
         },
         {
@@ -319,7 +319,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "Une insensibilité"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est le classement de l’exercice 1 corrigé pour les drogues excitatrices."
+            "explanation": "Plus de neuromédiateur dans la fente, plus de récepteurs activés : le PPSE est très élevé, signe d’une drogue excitatrice."
           }
         },
         {
@@ -367,9 +367,9 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "La cocaïne chez le rat (exercice 3 corrigé)",
-          "stepTheme": "La cocaïne chez le rat (exercice 3 corrigé)",
-          "stepBadge": "La cocaïne chez le rat (exercice 3 corrigé)",
+          "stepTitle": "La cocaïne chez le rat",
+          "stepTheme": "La cocaïne chez le rat",
+          "stepBadge": "La cocaïne chez le rat",
           "paragraphText": "Exemple : chez les rats ayant reçu de la cocaïne, la concentration de dopamine dans la fente augmente de 30 pour cent à 230 pour cent 40 minutes après l’injection, puis chute jusqu’à environ 30 pour cent à la 140e minute.\nChez les rats sans injection, elle reste constante à environ 30 pour cent.",
           "exercise": {
             "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p02_q6",
@@ -382,7 +382,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "En chute continue"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est l’analyse du document 2 de l’exercice 3 corrigé."
+            "explanation": "Sans injection, la concentration de dopamine dans la fente reste constante à environ 30 pour cent."
           }
         }
       ],
@@ -398,7 +398,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "Détruisant la dopamine"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est le premier mode d’action excitateur du document 1."
+          "explanation": "C’est le premier mode d’action excitateur : la libération continue du neuromédiateur."
         },
         {
           "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p02_q2",
@@ -411,7 +411,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "L’enképhaline"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé nomme explicitement la dopamine pour la cocaïne."
+          "explanation": "La cocaïne s’oppose à la recapture de la dopamine par le neurone présynaptique."
         },
         {
           "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p02_q3",
@@ -424,7 +424,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "Une insensibilité"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est le classement de l’exercice 1 corrigé pour les drogues excitatrices."
+          "explanation": "Plus de neuromédiateur dans la fente, plus de récepteurs activés : le PPSE est très élevé, signe d’une drogue excitatrice."
         },
         {
           "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p02_q4",
@@ -463,7 +463,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "En chute continue"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est l’analyse du document 2 de l’exercice 3 corrigé."
+          "explanation": "Sans injection, la concentration de dopamine dans la fente reste constante à environ 30 pour cent."
         }
       ]
     },
@@ -472,12 +472,12 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
       "order": 3,
       "title": "Les modes d’action des drogues inhibitrices",
       "summary": "Les drogues inhibitrices ralentissent le système nerveux en bloquant la libération du neuromédiateur ou sa fixation sur les récepteurs.",
-      "conceptExplanation": "Les drogues à effet inhibiteur ont deux modes d’action au niveau d’une synapse : certaines bloquent la libération du neuromédiateur dans la fente synaptique, tandis que d’autres empêchent la fixation du neuromédiateur sur son site.\nLa morphine bloque au niveau de la membrane présynaptique la libération de la substance P, présentée dans le résumé avec l’enképhaline, responsable de la douleur : il en résulte une insensibilité.\nD’autres drogues se fixent sur les récepteurs de la membrane postsynaptique pour empêcher la fixation du neuromédiateur : l’influx nerveux n’est donc pas transmis, d’où l’état dépressif de l’individu. Le LSD inhibe l’action de la sérotonine et les tranquillisants bloquent la transmission des messages.\nLes effets inhibiteurs regroupent donc l’insensibilité, les récepteurs bloqués et l’absence de message postsynaptique.",
+      "conceptExplanation": "Les drogues à effet inhibiteur ont deux modes d’action au niveau d’une synapse : certaines bloquent la libération du neuromédiateur dans la fente synaptique, tandis que d’autres empêchent la fixation du neuromédiateur sur son site.\nLa morphine bloque au niveau de la membrane présynaptique la libération de la substance P, neuromédiateur responsable de la douleur : il en résulte une insensibilité.\nD’autres drogues se fixent sur les récepteurs de la membrane postsynaptique pour empêcher la fixation du neuromédiateur : l’influx nerveux n’est donc pas transmis, d’où l’état dépressif de l’individu. Le LSD inhibe l’action de la sérotonine et les tranquillisants bloquent la transmission des messages.\nLes effets inhibiteurs regroupent donc l’insensibilité, les récepteurs bloqués et l’absence de message postsynaptique.",
       "keyRule": "Inhibition = le message ne passe plus : libération bloquée présynaptiquement ou récepteurs bloqués postsynaptiquement.",
       "formulas": [],
       "workedExample": {
         "title": "La morphine et la douleur",
-        "statement": "Explique comment la morphine produit une insensibilité à la douleur d’après le résumé.",
+        "statement": "La morphine bloque, au niveau de la membrane présynaptique, la libération de la substance P, neuromédiateur de la douleur. Explique comment elle produit une insensibilité à la douleur.",
         "methodSteps": [
           "La morphine agit au niveau de la membrane présynaptique.",
           "Elle bloque la libération de la substance P, neuromédiateur lié à la douleur.",
@@ -525,7 +525,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "Libère plus de dopamine"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé relie ce blocage à l’état dépressif de l’individu."
+            "explanation": "Les récepteurs bloqués empêchent la transmission de l’influx : c’est ce qui explique l’état dépressif de l’individu."
           }
         },
         {
@@ -546,7 +546,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "La substance P"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est la phrase exacte du résumé sur le LSD."
+            "explanation": "Le LSD inhibe l’action de la sérotonine."
           }
         },
         {
@@ -555,7 +555,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
           "stepTitle": "Les effets inhibiteurs à reconnaître",
           "stepTheme": "Les effets inhibiteurs à reconnaître",
           "stepBadge": "Les effets inhibiteurs à reconnaître",
-          "paragraphText": "L’exercice 1 corrigé classe du côté inhibiteur : l’insensibilité, les récepteurs bloqués et l’absence de message postsynaptique.\nCes trois signes s’opposent à l’hyperexcitabilité des drogues excitatrices.",
+          "paragraphText": "Du côté inhibiteur, on classe : l’insensibilité, les récepteurs bloqués et l’absence de message postsynaptique.\nCes trois signes s’opposent à l’hyperexcitabilité des drogues excitatrices.",
           "exercise": {
             "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p03_q4",
             "type": "mcq",
@@ -567,7 +567,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "Le nombre élevé de complexes récepteur-neurotransmetteur"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé de l’exercice 1 place l’absence de message postsynaptique chez les inhibitrices."
+            "explanation": "L’absence de message postsynaptique est un effet des drogues inhibitrices ; les trois autres effets sont excitateurs."
           }
         },
         {
@@ -576,7 +576,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
           "stepTitle": "Opiacées et récepteurs des enképhalines",
           "stepTheme": "Opiacées et récepteurs des enképhalines",
           "stepBadge": "Opiacées et récepteurs des enképhalines",
-          "paragraphText": "Piège de l’exercice 2 : les drogues opiacées comme l’opium, la morphine et l’héroïne sont de puissants analgésiques.\nGrâce à une conformation spatiale très proche de celle des neurotransmetteurs comme les enképhalines, elles se fixent sur les mêmes récepteurs.",
+          "paragraphText": "Piège : les drogues opiacées comme l’opium, la morphine et l’héroïne sont de puissants analgésiques.\nGrâce à une conformation spatiale très proche de celle des neurotransmetteurs comme les enképhalines, elles se fixent sur les mêmes récepteurs.",
           "exercise": {
             "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p03_q5",
             "type": "mcq",
@@ -588,7 +588,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "L’acétylcholine"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est le texte complété de l’exercice 2 corrigé."
+            "explanation": "Leur forme spatiale proche de celle des enképhalines leur permet de se fixer sur les mêmes récepteurs."
           }
         },
         {
@@ -601,7 +601,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p03_q6",
             "type": "mcq",
-            "prompt": "L’insensibilité dans le résumé résulte :",
+            "prompt": "L’insensibilité à la douleur produite par la morphine résulte :",
             "options": [
               "D’une libération continue de dopamine",
               "D’un blocage de la libération du neuromédiateur de la douleur",
@@ -638,7 +638,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "Libère plus de dopamine"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé relie ce blocage à l’état dépressif de l’individu."
+          "explanation": "Les récepteurs bloqués empêchent la transmission de l’influx : c’est ce qui explique l’état dépressif de l’individu."
         },
         {
           "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p03_q3",
@@ -651,7 +651,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "La substance P"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est la phrase exacte du résumé sur le LSD."
+          "explanation": "Le LSD inhibe l’action de la sérotonine."
         },
         {
           "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p03_q4",
@@ -664,7 +664,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "Le nombre élevé de complexes récepteur-neurotransmetteur"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé de l’exercice 1 place l’absence de message postsynaptique chez les inhibitrices."
+          "explanation": "L’absence de message postsynaptique est un effet des drogues inhibitrices ; les trois autres effets sont excitateurs."
         },
         {
           "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p03_q5",
@@ -677,12 +677,12 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "L’acétylcholine"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est le texte complété de l’exercice 2 corrigé."
+          "explanation": "Leur forme spatiale proche de celle des enképhalines leur permet de se fixer sur les mêmes récepteurs."
         },
         {
           "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p03_q6",
           "type": "mcq",
-          "prompt": "L’insensibilité dans le résumé résulte :",
+          "prompt": "L’insensibilité à la douleur produite par la morphine résulte :",
           "options": [
             "D’une libération continue de dopamine",
             "D’un blocage de la libération du neuromédiateur de la douleur",
@@ -699,12 +699,12 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
       "order": 4,
       "title": "Les conséquences des drogues sur l’organisme",
       "summary": "La consommation régulière de drogue dégrade l’organisme du consommateur, notamment ses neurones.",
-      "conceptExplanation": "Le texte du résumé indique que la consommation de drogue a un effet à la fois sur le fonctionnement de l’organisme de l’intéressé et sur la société toute entière.\nAu niveau de l’organisme du consommateur, elle entraîne la dégénérescence des neurones et l’amaigrissement du sujet.\nLa dégénérescence des neurones se traduit notamment par la perte de mémoire, la crise de nerfs et la folie, cités dans l’analyse du texte.\nLa consommation des drogues a donc effectivement des conséquences sur l’homme, au-delà de l’effet immédiat sur le système nerveux.",
+      "conceptExplanation": "La consommation de drogue a un effet à la fois sur le fonctionnement de l’organisme de l’intéressé et sur la société tout entière.\nAu niveau de l’organisme du consommateur, elle entraîne la dégénérescence des neurones et l’amaigrissement du sujet.\nLa dégénérescence des neurones se traduit notamment par la perte de mémoire, la crise de nerfs et la folie.\nLa consommation des drogues a donc effectivement des conséquences sur l’homme, au-delà de l’effet immédiat sur le système nerveux.",
       "keyRule": "Sur l’organisme, la drogue entraîne dégénérescence des neurones et amaigrissement du sujet.",
       "formulas": [],
       "workedExample": {
         "title": "Exploiter le texte sur les conséquences",
-        "statement": "À partir du texte du résumé, relève les conséquences de la consommation régulière de drogue sur l’organisme du consommateur.",
+        "statement": "La consommation régulière de drogue entraîne, chez le consommateur, la dégénérescence des neurones (perte de mémoire, crise de nerfs, folie) et l’amaigrissement ; dans la société, la délinquance et l’éclatement de la famille. Relève les conséquences sur l’organisme du consommateur.",
         "methodSteps": [
           "On repère d’abord la phrase sur le fonctionnement de l’organisme de l’intéressé.",
           "On relève la dégénérescence des neurones et l’amaigrissement du sujet.",
@@ -773,7 +773,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "Uniquement scolaire"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé le classe au niveau de l’organisme du consommateur."
+            "explanation": "L’amaigrissement touche le corps du consommateur : c’est une conséquence sur l’organisme."
           }
         },
         {
@@ -782,7 +782,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
           "stepTitle": "Séparer conséquences organiques et sociales",
           "stepTheme": "Séparer conséquences organiques et sociales",
           "stepBadge": "Séparer conséquences organiques et sociales",
-          "paragraphText": "Méthode : dans le texte, on trie les conséquences en deux groupes, celles qui touchent l’organisme et celles qui touchent la société.\nCe tri est celui de l’analyse du résumé et évite les confusions dans une réponse.",
+          "paragraphText": "Méthode : on trie les conséquences en deux groupes, celles qui touchent l’organisme et celles qui touchent la société.\nCe tri évite les confusions dans une réponse.",
           "exercise": {
             "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p04_q4",
             "type": "mcq",
@@ -803,11 +803,11 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
           "stepTitle": "L’effet immédiat ne résume pas les conséquences",
           "stepTheme": "L’effet immédiat ne résume pas les conséquences",
           "stepBadge": "L’effet immédiat ne résume pas les conséquences",
-          "paragraphText": "Piège : l’excitation ou le calme ressentis juste après la prise ne sont pas les seules conséquences.\nLe résumé insiste sur les effets durables de la consommation régulière sur l’organisme et la société.",
+          "paragraphText": "Piège : l’excitation ou le calme ressentis juste après la prise ne sont pas les seules conséquences.\nLa consommation régulière a des effets durables sur l’organisme et sur la société.",
           "exercise": {
             "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p04_q5",
             "type": "mcq",
-            "prompt": "Le texte du résumé porte sur les conséquences de la consommation :",
+            "prompt": "Les conséquences durables de la drogue sur l’organisme (neurones, amaigrissement) et sur la société sont celles de la consommation :",
             "options": [
               "D’une seule prise exceptionnelle",
               "Régulière de la drogue",
@@ -815,7 +815,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "Sans lien avec le système nerveux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’introduction du texte précise la consommation régulière."
+            "explanation": "Ce sont les prises répétées qui dégradent durablement l’organisme et la vie sociale."
           }
         },
         {
@@ -878,7 +878,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "Uniquement scolaire"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé le classe au niveau de l’organisme du consommateur."
+          "explanation": "L’amaigrissement touche le corps du consommateur : c’est une conséquence sur l’organisme."
         },
         {
           "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p04_q4",
@@ -896,7 +896,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p04_q5",
           "type": "mcq",
-          "prompt": "Le texte du résumé porte sur les conséquences de la consommation :",
+          "prompt": "Les conséquences durables de la drogue sur l’organisme (neurones, amaigrissement) et sur la société sont celles de la consommation :",
           "options": [
             "D’une seule prise exceptionnelle",
             "Régulière de la drogue",
@@ -904,7 +904,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "Sans lien avec le système nerveux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’introduction du texte précise la consommation régulière."
+          "explanation": "Ce sont les prises répétées qui dégradent durablement l’organisme et la vie sociale."
         },
         {
           "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p04_q6",
@@ -926,12 +926,12 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
       "order": 5,
       "title": "Les conséquences sociales et la lutte contre la drogue",
       "summary": "La drogue dégrade aussi la vie sociale, mais on peut lutter par des mesures préventives et curatives.",
-      "conceptExplanation": "Sur le plan social, la consommation de drogue provoque la délinquance, la dégradation des mœurs, l’insécurité sociale et l’éclatement de la famille.\nLa conclusion générale du résumé propose de lutter contre la consommation de la drogue en adoptant certaines mesures.\nLes mesures préventives sont : faire une large sensibilisation sur les méfaits de la drogue et préconiser une vie sans drogue.\nLes mesures curatives sont : procéder à une cure de désintoxication et faire une rééducation.\nLa visite du club santé dans un centre de désintoxication s’inscrit dans cette logique de sensibilisation et de prise en charge.",
+      "conceptExplanation": "Sur le plan social, la consommation de drogue provoque la délinquance, la dégradation des mœurs, l’insécurité sociale et l’éclatement de la famille.\nPour lutter contre la consommation de la drogue, on peut adopter deux types de mesures.\nLes mesures préventives sont : faire une large sensibilisation sur les méfaits de la drogue et préconiser une vie sans drogue.\nLes mesures curatives sont : procéder à une cure de désintoxication et faire une rééducation.\nLa visite d’un centre de désintoxication par un club santé s’inscrit dans cette logique de sensibilisation et de prise en charge.",
       "keyRule": "Prévenir par la sensibilisation et une vie sans drogue ; guérir par la désintoxication et la rééducation.",
       "formulas": [],
       "workedExample": {
         "title": "Proposer des moyens pour éviter la consommation",
-        "statement": "Les élèves du club santé cherchent des moyens pour éviter la consommation de drogue. Propose les mesures du résumé en les classant.",
+        "statement": "Les élèves d’un club santé cherchent des moyens pour éviter la consommation de drogue. Propose des mesures préventives et curatives, en les classant.",
         "methodSteps": [
           "On distingue d’abord les mesures qui empêchent la consommation : ce sont les mesures préventives.",
           "On cite la large sensibilisation sur les méfaits de la drogue et la préconisation d’une vie sans drogue.",
@@ -946,7 +946,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
           "stepTitle": "Les conséquences sociales de la drogue",
           "stepTheme": "Les conséquences sociales de la drogue",
           "stepBadge": "Les conséquences sociales de la drogue",
-          "paragraphText": "Au niveau social, le résumé cite la délinquance, la dégradation des mœurs, l’insécurité sociale et l’éclatement de la famille.\nCes conséquences touchent la société toute entière, pas seulement le consommateur.",
+          "paragraphText": "Au niveau social, la drogue provoque la délinquance, la dégradation des mœurs, l’insécurité sociale et l’éclatement de la famille.\nCes conséquences touchent la société tout entière, pas seulement le consommateur.",
           "exercise": {
             "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p05_q1",
             "type": "mcq",
@@ -1021,7 +1021,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "Analgésiques"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la seconde mesure préventive citée dans le résumé."
+            "explanation": "Préconiser une vie sans drogue empêche de commencer : c’est une mesure préventive, comme la sensibilisation."
           }
         },
         {
@@ -1051,11 +1051,11 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
           "stepTitle": "Le rôle du club santé",
           "stepTheme": "Le rôle du club santé",
           "stepBadge": "Le rôle du club santé",
-          "paragraphText": "Exemple de la situation d’apprentissage : le club santé de l’établissement organise une sortie dans un centre de désintoxication.\nCette démarche informe les élèves et les prépare à proposer des moyens pour éviter la consommation.",
+          "paragraphText": "Exemple : le club santé d’un établissement organise une sortie dans un centre de désintoxication.\nCette démarche informe les élèves et les prépare à proposer des moyens pour éviter la consommation.",
           "exercise": {
             "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p05_q6",
             "type": "mcq",
-            "prompt": "La sortie du club santé vise d’abord à :",
+            "prompt": "Un club santé d’établissement organise une sortie dans un centre de désintoxication. Cette sortie vise d’abord à :",
             "options": [
               "Consommer des drogues sous contrôle",
               "S’informer sur les drogues et proposer des moyens d’éviter leur consommation",
@@ -1063,7 +1063,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "Tester la nicotine"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est l’objectif énoncé dans la situation d’apprentissage."
+            "explanation": "La sortie sert à informer les élèves et à les préparer à proposer des moyens d’éviter la consommation."
           }
         }
       ],
@@ -1118,7 +1118,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "Analgésiques"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la seconde mesure préventive citée dans le résumé."
+          "explanation": "Préconiser une vie sans drogue empêche de commencer : c’est une mesure préventive, comme la sensibilisation."
         },
         {
           "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p05_q5",
@@ -1136,7 +1136,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p05_q6",
           "type": "mcq",
-          "prompt": "La sortie du club santé vise d’abord à :",
+          "prompt": "Un club santé d’établissement organise une sortie dans un centre de désintoxication. Cette sortie vise d’abord à :",
           "options": [
             "Consommer des drogues sous contrôle",
             "S’informer sur les drogues et proposer des moyens d’éviter leur consommation",
@@ -1144,7 +1144,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "Tester la nicotine"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est l’objectif énoncé dans la situation d’apprentissage."
+          "explanation": "La sortie sert à informer les élèves et à les préparer à proposer des moyens d’éviter la consommation."
         }
       ]
     },
@@ -1152,12 +1152,12 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
       "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p06",
       "order": 6,
       "title": "Amphétamine et cocaïne : deux excitateurs à distinguer",
-      "summary": "La situation d’évaluation et l’exercice 3 demandent de distinguer précisément l’action de l’amphétamine et celle de la cocaïne.",
-      "conceptExplanation": "Le corrigé de la situation d’évaluation indique que l’amphétamine et la cocaïne agissent au niveau de la synapse.\nL’amphétamine agit au niveau du neurone présynaptique en favorisant la libération du neuromédiateur dans la fente synaptique : la concentration élevée du neuromédiateur exerce une stimulation permanente du neurone postsynaptique.\nLa cocaïne agit également au niveau du neurone présynaptique en empêchant la réabsorption du neuromédiateur, ce qui a pour conséquence une stimulation anormalement prolongée du neurone postsynaptique.\nOn en déduit que l’amphétamine et la cocaïne ont des effets excitateurs ou psychostimulants, même si leurs mécanismes diffèrent. L’exercice 3 ajoute que, dans son corrigé, les molécules de cocaïne provoquent la libération continue de la dopamine dans la fente selon l’interprétation du document 2.",
+      "summary": "Il faut distinguer précisément l’action de l’amphétamine et celle de la cocaïne, deux drogues excitatrices.",
+      "conceptExplanation": "L’amphétamine et la cocaïne agissent au niveau de la synapse.\nL’amphétamine agit au niveau du neurone présynaptique en favorisant la libération du neuromédiateur dans la fente synaptique : la concentration élevée du neuromédiateur exerce une stimulation permanente du neurone postsynaptique.\nLa cocaïne agit également au niveau du neurone présynaptique en empêchant la réabsorption du neuromédiateur, ce qui a pour conséquence une stimulation anormalement prolongée du neurone postsynaptique.\nOn en déduit que l’amphétamine et la cocaïne ont des effets excitateurs ou psychostimulants, même si leurs mécanismes diffèrent. Chez le rat, l’injection de cocaïne fait passer la concentration de dopamine dans la fente d’environ 30 pour cent à 230 pour cent en 40 minutes : la dopamine non recapturée s’accumule.",
       "keyRule": "Même effet psychostimulant, deux mécanismes : l’amphétamine libère plus, la cocaïne empêche la recapture.",
       "formulas": [],
       "workedExample": {
-        "title": "Expliquer l’effet de l’amphétamine et de la cocaïne (situation d’évaluation)",
+        "title": "Expliquer l’effet de l’amphétamine et de la cocaïne",
         "statement": "Le professeur affirme que les deux drogues ont les mêmes effets. Explique l’action de chacune puis déduis leur effet commun.",
         "methodSteps": [
           "Le site d’action des deux drogues est la synapse, au niveau présynaptique.",
@@ -1173,7 +1173,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
           "stepTitle": "Le site d’action commun : la synapse",
           "stepTheme": "Le site d’action commun : la synapse",
           "stepBadge": "Le site d’action commun : la synapse",
-          "paragraphText": "Le corrigé relève que l’amphétamine et la cocaïne agissent au niveau de la synapse.\nC’est le site où se joue la transmission du message nerveux entre neurones.",
+          "paragraphText": "L’amphétamine et la cocaïne agissent au niveau de la synapse.\nC’est le site où se joue la transmission du message nerveux entre neurones.",
           "exercise": {
             "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p06_q1",
             "type": "mcq",
@@ -1185,7 +1185,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "Le noyau du neurone"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la réponse à la première question de la situation d’évaluation corrigée."
+            "explanation": "Les deux drogues agissent sur la transmission entre neurones, au niveau de la synapse."
           }
         },
         {
@@ -1206,7 +1206,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "Bloquant la libération"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est l’explication du corrigé pour l’amphétamine."
+            "explanation": "L’amphétamine favorise la libération du neuromédiateur, d’où une stimulation permanente du neurone postsynaptique."
           }
         },
         {
@@ -1227,20 +1227,20 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "Bloquant la substance P"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est l’explication du corrigé pour la cocaïne."
+            "explanation": "La cocaïne empêche la réabsorption du neuromédiateur, d’où une stimulation anormalement prolongée."
           }
         },
         {
           "stepNumber": 4,
           "stepKind": "methode",
-          "stepTitle": "Répondre en trois temps à la situation",
-          "stepTheme": "Répondre en trois temps à la situation",
-          "stepBadge": "Répondre en trois temps à la situation",
-          "paragraphText": "Méthode du corrigé : relever d’abord le site d’action, expliquer ensuite l’action de chaque drogue séparément, puis déduire l’effet commun.\nCette progression évite de confondre mécanisme et effet.",
+          "stepTitle": "Répondre en trois temps",
+          "stepTheme": "Répondre en trois temps",
+          "stepBadge": "Répondre en trois temps",
+          "paragraphText": "Méthode : relever d’abord le site d’action, expliquer ensuite l’action de chaque drogue séparément, puis déduire l’effet commun.\nCette progression évite de confondre mécanisme et effet.",
           "exercise": {
             "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p06_q4",
             "type": "mcq",
-            "prompt": "La déduction finale de la situation d’évaluation est que les deux drogues sont :",
+            "prompt": "L’amphétamine favorise la libération du neuromédiateur et la cocaïne empêche sa réabsorption. On en déduit que ces deux drogues sont :",
             "options": [
               "Inhibitrices",
               "Psychodépressives",
@@ -1248,7 +1248,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "Analgésiques"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé conclut à des effets excitateurs ou psychostimulants."
+            "explanation": "Dans les deux cas, le neurone postsynaptique est stimulé plus fort ou plus longtemps : les effets sont excitateurs ou psychostimulants."
           }
         },
         {
@@ -1269,16 +1269,16 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "Leur absence d’effet nerveux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé distingue les deux mécanismes pour un même effet excitateur."
+            "explanation": "Même effet excitateur, mais deux mécanismes : libération favorisée pour l’amphétamine, recapture empêchée pour la cocaïne."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Le fonctionnement normal rappelé par l’exercice 3",
-          "stepTheme": "Le fonctionnement normal rappelé par l’exercice 3",
-          "stepBadge": "Le fonctionnement normal rappelé par l’exercice 3",
-          "paragraphText": "Exemple : le corrigé de l’exercice 3 rappelle qu’en fonctionnement normal, l’arrivée du message ouvre les canaux calciques, l’entrée de Ca2+ provoque la libération par exocytose, puis les neuromédiateurs libérés sont réabsorbés par le bouton présynaptique.\nC’est cette réabsorption que la cocaïne perturbe.",
+          "stepTitle": "Le fonctionnement normal d’une synapse",
+          "stepTheme": "Le fonctionnement normal d’une synapse",
+          "stepBadge": "Le fonctionnement normal d’une synapse",
+          "paragraphText": "Exemple : en fonctionnement normal, l’arrivée du message ouvre les canaux calciques, l’entrée de Ca²⁺ provoque la libération par exocytose, puis les neuromédiateurs libérés sont réabsorbés par le bouton présynaptique.\nC’est cette réabsorption que la cocaïne perturbe.",
           "exercise": {
             "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p06_q6",
             "type": "mcq",
@@ -1290,7 +1290,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
               "Stockés dans le muscle"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la fin du rappel du fonctionnement normal dans le corrigé de l’exercice 3."
+            "explanation": "Normalement, les neuromédiateurs sont réabsorbés par le bouton présynaptique : c’est l’étape que la cocaïne bloque."
           }
         }
       ],
@@ -1306,7 +1306,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "Le noyau du neurone"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la réponse à la première question de la situation d’évaluation corrigée."
+          "explanation": "Les deux drogues agissent sur la transmission entre neurones, au niveau de la synapse."
         },
         {
           "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p06_q2",
@@ -1319,7 +1319,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "Bloquant la libération"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est l’explication du corrigé pour l’amphétamine."
+          "explanation": "L’amphétamine favorise la libération du neuromédiateur, d’où une stimulation permanente du neurone postsynaptique."
         },
         {
           "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p06_q3",
@@ -1332,12 +1332,12 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "Bloquant la substance P"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est l’explication du corrigé pour la cocaïne."
+          "explanation": "La cocaïne empêche la réabsorption du neuromédiateur, d’où une stimulation anormalement prolongée."
         },
         {
           "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p06_q4",
           "type": "mcq",
-          "prompt": "La déduction finale de la situation d’évaluation est que les deux drogues sont :",
+          "prompt": "L’amphétamine favorise la libération du neuromédiateur et la cocaïne empêche sa réabsorption. On en déduit que ces deux drogues sont :",
           "options": [
             "Inhibitrices",
             "Psychodépressives",
@@ -1345,7 +1345,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "Analgésiques"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé conclut à des effets excitateurs ou psychostimulants."
+          "explanation": "Dans les deux cas, le neurone postsynaptique est stimulé plus fort ou plus longtemps : les effets sont excitateurs ou psychostimulants."
         },
         {
           "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p06_q5",
@@ -1358,7 +1358,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "Leur absence d’effet nerveux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé distingue les deux mécanismes pour un même effet excitateur."
+          "explanation": "Même effet excitateur, mais deux mécanismes : libération favorisée pour l’amphétamine, recapture empêchée pour la cocaïne."
         },
         {
           "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p06_q6",
@@ -1371,7 +1371,7 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "Stockés dans le muscle"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la fin du rappel du fonctionnement normal dans le corrigé de l’exercice 3."
+          "explanation": "Normalement, les neuromédiateurs sont réabsorbés par le bouton présynaptique : c’est l’étape que la cocaïne bloque."
         }
       ]
     }

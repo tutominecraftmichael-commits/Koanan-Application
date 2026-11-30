@@ -1324,11 +1324,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "stepTheme": "La covariance des exploitations d'hévéa : $5{,}37$",
           "stepBadge": "La covariance des exploitations d'hévéa : $5{,}37$",
           "paragraphText": "• Pour les huit exploitations d'hévéa, $\\sum x_i y_i = 2 \\times 3 + 4 \\times 5 + 4 \\times 6 + 5 \\times 7 + 7 \\times 10 + 7 \\times 11 + 8 \\times 8 + 8 \\times 12 = 392$.\nAvec $\\bar{X} = 5{,}63$ et $\\bar{Y} = 7{,}75$, on a $COV(X, Y) = \\frac{392}{8} - 5{,}63 \\times 7{,}75 = 49 - 43{,}6325 = 5{,}3675$.\nDonc $COV(X, Y) \\approx 5{,}37$.",
-          "konanTip": "La covariance de l'approfondissement vaut 5,37 (le document de contenu indiquait 5,57 par erreur de transcription).",
+          "konanTip": "Attention au calcul final : 392/8 − 5,63 × 7,75 = 49 − 43,6325 ≈ 5,37 (et non 5,57).",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q4",
             "type": "mcq",
-            "prompt": "Pour les exploitations d'hévéa, que vaut la covariance $COV(X, Y)$ ?",
+            "prompt": "Pour huit exploitations d'hévéa, on a $\\sum x_i y_i = 392$, $\\bar{X} = 5{,}63$ et $\\bar{Y} = 7{,}75$. Que vaut la covariance $COV(X, Y)$ ?",
             "options": [
               "$5{,}37$",
               "$5{,}57$",
@@ -1368,11 +1368,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "stepTheme": "La droite d'ajustement des exploitations d'hévéa : $y = 1{,}28x + 0{,}54$",
           "stepBadge": "La droite d'ajustement des exploitations d'hévéa : $y = 1{,}28x + 0{,}54$",
           "paragraphText": "• Pour les exploitations d'hévéa, $a = \\frac{COV(X, Y)}{V(X)} = \\frac{5{,}37}{4{,}18} = 1{,}28$ et $b = \\bar{Y} - a\\bar{X} = 7{,}75 - 1{,}28 \\times 5{,}63 = 0{,}54$.\nDonc la droite d'ajustement de $Y$ en $X$ est $(D) : y = 1{,}28x + 0{,}54$.",
-          "konanTip": "La question 5a demande de justifier « y = 1,33x + 0,54 » alors que la solution donne « y = 1,28x + 0,54 ». L'estimation de la question 6 n'est pas convertie en QCM : l'ajustement à utiliser pour estimer X à partir de Y est ambigu dans le PDF.",
+          "konanTip": "Calcule la pente toi-même : a = COV(X, Y)/V(X) = 5,37/4,18 ≈ 1,28. La droite est donc y = 1,28x + 0,54, et non y = 1,33x + 0,54.",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q6",
             "type": "mcq",
-            "prompt": "Pour les exploitations d'hévéa, quelle est l'équation de la droite d'ajustement de $Y$ en $X$ ?",
+            "prompt": "Pour huit exploitations d'hévéa, $COV(X, Y) = 5{,}37$, $V(X) = 4{,}18$, $\\bar{X} = 5{,}63$ et $\\bar{Y} = 7{,}75$. Quelle est l'équation de la droite d'ajustement de $Y$ en $X$ ?",
             "options": [
               "$y = 1{,}28x + 0{,}54$",
               "$y = 1{,}33x + 0{,}54$",
@@ -1427,7 +1427,7 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q4",
           "type": "mcq",
-          "prompt": "Pour les exploitations d'hévéa, que vaut la covariance $COV(X, Y)$ ?",
+          "prompt": "Pour huit exploitations d'hévéa, on a $\\sum x_i y_i = 392$, $\\bar{X} = 5{,}63$ et $\\bar{Y} = 7{,}75$. Que vaut la covariance $COV(X, Y)$ ?",
           "options": [
             "$5{,}37$",
             "$5{,}57$",
@@ -1453,7 +1453,7 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q6",
           "type": "mcq",
-          "prompt": "Pour les exploitations d'hévéa, quelle est l'équation de la droite d'ajustement de $Y$ en $X$ ?",
+          "prompt": "Pour huit exploitations d'hévéa, $COV(X, Y) = 5{,}37$, $V(X) = 4{,}18$, $\\bar{X} = 5{,}63$ et $\\bar{Y} = 7{,}75$. Quelle est l'équation de la droite d'ajustement de $Y$ en $X$ ?",
           "options": [
             "$y = 1{,}28x + 0{,}54$",
             "$y = 1{,}33x + 0{,}54$",

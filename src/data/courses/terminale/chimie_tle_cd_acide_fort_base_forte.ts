@@ -355,7 +355,7 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           "stepTheme": "Les 3 caractères de l'ionisation",
           "stepBadge": "Les 3 caractères de l'ionisation",
           "paragraphText": "La réaction d'un acide fort avec l'eau a trois caractéristiques :\n• Exothermique : elle libère de la chaleur.\n• Rapide : elle se fait presque instantanément.\n• Totale : tout l'acide HA réagit.",
-          "konanTip": "Retiens le trio « exothermique, rapide, totale » : c'est une question classique de situation d'évaluation.",
+          "konanTip": "Retiens le trio « exothermique, rapide, totale » : c'est une question classique des devoirs et des examens.",
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p02_q2",
             "type": "mcq",
@@ -600,7 +600,7 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Exercice 1 : la solution de bromure d'hydrogène",
+        "title": "Montrer que le bromure d'hydrogène est un acide fort",
         "statement": "Une solution de bromure d'hydrogène HBr de concentration $C = 10^{-2}$ mol·L⁻¹ a un pH = 2 à 25 °C. On donne $K_e = 10^{-14}$. Montre que HBr est un acide fort, puis calcule les concentrations des espèces chimiques présentes.",
         "methodSteps": [
           "On calcule $-\\log C = -\\log(10^{-2}) = 2$. C'est égal au pH mesuré : $pH = -\\log C$, donc HBr est un acide fort.",
@@ -1496,7 +1496,7 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Situation d'évaluation : mélange de deux acides forts",
+        "title": "Mélange de deux acides forts",
         "statement": "On mélange $V_1 = 100$ mL d'acide chlorhydrique S₁ de pH₁ = 2 et $V_2 = 200$ mL d'acide nitrique S₂ de pH₂ = 4, à 25 °C ($K_e = 10^{-14}$). Calcule la concentration de chaque ion présent dans le mélange, puis son pH.",
         "methodSteps": [
           "Concentrations des acides : $C_1 = 10^{-2}$ mol·L⁻¹ et $C_2 = 10^{-4}$ mol·L⁻¹.",

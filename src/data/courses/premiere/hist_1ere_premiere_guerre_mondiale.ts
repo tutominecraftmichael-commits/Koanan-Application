@@ -27,7 +27,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Classer les rivalités territoriales avant 1914",
-        "statement": "À partir de la situation d’apprentissage sur le grand-père ayant participé à la guerre de 1914, classe les rivalités territoriales citées par la leçon selon les puissances qu’elles opposent.",
+        "statement": "Avant 1914, plusieurs rivalités territoriales opposent les puissances européennes. Classe-les selon les puissances qu’elles opposent.",
         "methodSteps": [
           "France contre Allemagne : le contrôle de la colonie du Maroc entre 1905 et 1911, pour maîtriser le commerce dans la Méditerranée.",
           "Russie contre Autriche-Hongrie : les Balkans, après le départ des Turcs de l’Empire ottoman.",
@@ -482,7 +482,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Composer les deux blocs d’alliances",
-        "statement": "En utilisant le texte à trous de l’activité d’application de la leçon, compose les deux alliances d’avant-guerre et précise leur objectif commun.",
+        "statement": "Compose les deux alliances d’avant-guerre, la Triple Alliance et la Triple Entente, et précise leur objectif commun.",
         "methodSteps": [
           "Triple Alliance : Allemagne, Italie et Autriche-Hongrie.",
           "Triple Entente : France, Angleterre et Russie.",
@@ -710,7 +710,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Expliquer le mécontentement serbe dans l’Empire austro-hongrois",
-        "statement": "À partir du résumé, explique pourquoi la fusion de l’Autriche-Hongrie de 1867 provoque des agitations nationalistes, en prenant l’exemple des Serbes.",
+        "statement": "Explique pourquoi la fusion de l’Autriche-Hongrie de 1867 provoque des agitations nationalistes, en prenant l’exemple des Serbes.",
         "methodSteps": [
           "La fusion de 1867 rassemble des peuples d’origines diverses dans un même ensemble austro-hongrois.",
           "Les Serbes vivent donc sous la tutelle austro-hongroise alors qu’ils veulent s’en affranchir.",
@@ -933,14 +933,14 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
       "order": 5,
       "title": "L’attentat de Sarajevo et la généralisation de la guerre",
       "summary": "Raconter l’assassinat de François Ferdinand, l’ultimatum à la Serbie et l’engrenage des alliances qui généralise la guerre.",
-      "conceptExplanation": "Le 28 juin 1914, le prince héritier d’Autriche-Hongrie, l’archiduc François Ferdinand, et son épouse sont assassinés à Sarajevo par un étudiant bosniaque. Il s’agit d’un étudiant de 19 ans du nom de Princip Gavrilo, membre d’une organisation secrète, la Main noire, un groupe de nationalistes serbes.\nL’Autriche-Hongrie adresse alors un ultimatum à la Serbie, demandant la participation de policiers autrichiens à l’enquête. Le refus de la Serbie amène l’Autriche-Hongrie à lui déclarer la guerre le 28 juin 1914, selon le résumé de la leçon. Le gouvernement autrichien reproche au gouvernement serbe une complicité directe dans l’assassinat.\nPar le jeu des alliances, la Russie déclare la guerre à l’Autriche-Hongrie, l’Allemagne déclare la guerre à la France le 3 août et au Royaume-Uni le 4 août 1914, après avoir violé la neutralité de la Belgique. Par le jeu des alliances, la guerre se généralise.",
+      "conceptExplanation": "Le 28 juin 1914, le prince héritier d’Autriche-Hongrie, l’archiduc François Ferdinand, et son épouse sont assassinés à Sarajevo par un étudiant bosniaque. Il s’agit d’un étudiant de 19 ans du nom de Gavrilo Princip, lié à une organisation secrète, la Main noire, un groupe de nationalistes serbes.\nL’Autriche-Hongrie adresse alors un ultimatum à la Serbie, demandant la participation de policiers autrichiens à l’enquête. Le refus de la Serbie amène l’Autriche-Hongrie à lui déclarer la guerre le 28 juillet 1914. Le gouvernement autrichien reproche au gouvernement serbe une complicité directe dans l’assassinat.\nPar le jeu des alliances, la Russie mobilise pour soutenir la Serbie ; l’Allemagne déclare la guerre à la Russie le 1er août, puis à la France le 3 août, et le Royaume-Uni entre en guerre contre l’Allemagne le 4 août 1914, après la violation de la neutralité de la Belgique. Par le jeu des alliances, la guerre se généralise.",
       "keyRule": "L’attentat déclenche la crise, mais c’est le jeu des alliances qui transforme un conflit austro-serbe en guerre généralisée.",
       "formulas": [],
       "workedExample": {
         "title": "Ordonner les événements de l’été 1914",
-        "statement": "Remets dans l’ordre les événements de l’été 1914 tels que le résumé les présente, de l’attentat à la généralisation de la guerre.",
+        "statement": "Remets dans l’ordre les événements de l’été 1914 : déclaration de guerre de l’Autriche-Hongrie à la Serbie, attentat de Sarajevo, entrée en guerre des alliés, ultimatum à la Serbie, refus de la Serbie.",
         "methodSteps": [
-          "Le 28 juin 1914, l’archiduc François Ferdinand et son épouse sont assassinés à Sarajevo par Princip Gavrilo, membre de la Main noire.",
+          "Le 28 juin 1914, l’archiduc François Ferdinand et son épouse sont assassinés à Sarajevo par Gavrilo Princip, membre de la Main noire.",
           "L’Autriche-Hongrie adresse un ultimatum à la Serbie demandant la participation de policiers autrichiens à l’enquête.",
           "La Serbie refuse et l’Autriche-Hongrie lui déclare la guerre, en lui reprochant une complicité directe dans l’assassinat.",
           "Par le jeu des alliances, la Russie, l’Allemagne, la France et le Royaume-Uni entrent en guerre début août 1914 et la guerre se généralise."
@@ -954,7 +954,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "stepTitle": "L’attentat de Sarajevo",
           "stepTheme": "L’attentat de Sarajevo",
           "stepBadge": "L’attentat de Sarajevo",
-          "paragraphText": "• Attentat de Sarajevo : assassinat, le 28 juin 1914, de l’archiduc François Ferdinand, prince héritier d’Autriche-Hongrie, et de son épouse.\nL’auteur est un étudiant bosniaque de 19 ans, Princip Gavrilo, membre de la Main noire.",
+          "paragraphText": "• Attentat de Sarajevo : assassinat, le 28 juin 1914, de l’archiduc François Ferdinand, prince héritier d’Autriche-Hongrie, et de son épouse.\nL’auteur est un étudiant bosniaque de 19 ans, Gavrilo Princip, membre de la Main noire.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p05_q1",
             "type": "mcq",
@@ -975,7 +975,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "stepTitle": "La Main noire",
           "stepTheme": "La Main noire",
           "stepBadge": "La Main noire",
-          "paragraphText": "• Main noire : organisation secrète dont Princip Gavrilo était membre.\nLa leçon la présente comme un groupe de nationalistes serbes.",
+          "paragraphText": "• Main noire : organisation secrète dont Gavrilo Princip était membre.\nLa leçon la présente comme un groupe de nationalistes serbes.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p05_q2",
             "type": "mcq",
@@ -1017,11 +1017,11 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "stepTitle": "Suivre le jeu des alliances en août 1914",
           "stepTheme": "Suivre le jeu des alliances en août 1914",
           "stepBadge": "Suivre le jeu des alliances en août 1914",
-          "paragraphText": "Méthode : suivre la chaîne des déclarations de guerre début août 1914.\nLa Russie déclare la guerre à l’Autriche-Hongrie, l’Allemagne déclare la guerre à la France le 3 août puis au Royaume-Uni le 4 août, après avoir violé la neutralité de la Belgique.",
+          "paragraphText": "Méthode : suivre la chaîne des déclarations de guerre début août 1914.\nLa Russie mobilise pour soutenir la Serbie ; l’Allemagne déclare la guerre à la Russie le 1er août puis à la France le 3 août ; le Royaume-Uni entre en guerre le 4 août, après la violation de la neutralité de la Belgique par l’Allemagne.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p05_q4",
             "type": "mcq",
-            "prompt": "L’Allemagne déclare la guerre au Royaume-Uni le 4 août 1914 après avoir :",
+            "prompt": "Le Royaume-Uni entre en guerre contre l’Allemagne le 4 août 1914, après que celle-ci a :",
             "options": [
               "Signé le traité de Versailles",
               "Violé la neutralité de la Belgique",
@@ -1029,7 +1029,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
               "Créé la Triple Entente"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La violation de la neutralité de la Belgique précède, dans le récit de la leçon, la déclaration au Royaume-Uni."
+            "explanation": "L’invasion de la Belgique neutre par l’Allemagne pousse le Royaume-Uni à entrer en guerre le 4 août."
           }
         },
         {
@@ -1056,22 +1056,22 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Princip Gavrilo, étudiant de 19 ans",
-          "stepTheme": "Princip Gavrilo, étudiant de 19 ans",
-          "stepBadge": "Princip Gavrilo, étudiant de 19 ans",
-          "paragraphText": "Exemple précis donné par la leçon : l’auteur de l’attentat est un étudiant de 19 ans.\nIl s’appelle Princip Gavrilo et appartient à la Main noire.",
+          "stepTitle": "Gavrilo Princip, étudiant de 19 ans",
+          "stepTheme": "Gavrilo Princip, étudiant de 19 ans",
+          "stepBadge": "Gavrilo Princip, étudiant de 19 ans",
+          "paragraphText": "Exemple précis : l’auteur de l’attentat est un étudiant de 19 ans.\nIl s’appelle Gavrilo Princip et appartient à la Main noire.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p05_q6",
             "type": "mcq",
             "prompt": "L’auteur de l’attentat de Sarajevo, selon la leçon, est :",
             "options": [
               "Un policier autrichien",
-              "Princip Gavrilo, étudiant bosniaque de 19 ans",
+              "Gavrilo Princip, étudiant bosniaque de 19 ans",
               "Un soldat allemand",
               "Un ministre serbe"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Princip Gavrilo, étudiant bosniaque de 19 ans, membre de la Main noire."
+            "explanation": "Gavrilo Princip, étudiant bosniaque de 19 ans, membre de la Main noire."
           }
         }
       ],
@@ -1118,7 +1118,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p05_q4",
           "type": "mcq",
-          "prompt": "L’Allemagne déclare la guerre au Royaume-Uni le 4 août 1914 après avoir :",
+          "prompt": "Le Royaume-Uni entre en guerre contre l’Allemagne le 4 août 1914, après que celle-ci a :",
           "options": [
             "Signé le traité de Versailles",
             "Violé la neutralité de la Belgique",
@@ -1126,7 +1126,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
             "Créé la Triple Entente"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La violation de la neutralité de la Belgique précède, dans le récit de la leçon, la déclaration au Royaume-Uni."
+          "explanation": "L’invasion de la Belgique neutre par l’Allemagne pousse le Royaume-Uni à entrer en guerre le 4 août."
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p05_q5",
@@ -1147,12 +1147,12 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "prompt": "L’auteur de l’attentat de Sarajevo, selon la leçon, est :",
           "options": [
             "Un policier autrichien",
-            "Princip Gavrilo, étudiant bosniaque de 19 ans",
+            "Gavrilo Princip, étudiant bosniaque de 19 ans",
             "Un soldat allemand",
             "Un ministre serbe"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Princip Gavrilo, étudiant bosniaque de 19 ans, membre de la Main noire."
+          "explanation": "Gavrilo Princip, étudiant bosniaque de 19 ans, membre de la Main noire."
         }
       ]
     },
@@ -1166,7 +1166,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Présenter le bilan humain et économique",
-        "statement": "En t’appuyant sur la situation d’évaluation du club Les amis de la Paix, présente le caractère long et dévastateur de la guerre sur les plans humain et économique.",
+        "statement": "Présente le caractère long et dévastateur de la Première Guerre mondiale sur les plans humain et économique.",
         "methodSteps": [
           "Plan humain : 8,5 millions de morts en Europe et 20 millions de mutilés et de blessés.",
           "Population la plus touchée : la population active masculine, avec de nombreuses veuves, des orphelins et des traumatisés.",
@@ -1215,7 +1215,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
               "Uniquement des pertes militaires légères"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "8,5 millions de morts et 20 millions de mutilés et blessés : ce sont les chiffres du résumé."
+            "explanation": "8,5 millions de morts et 20 millions de mutilés et blessés en Europe."
           }
         },
         {
@@ -1328,7 +1328,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
             "Uniquement des pertes militaires légères"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "8,5 millions de morts et 20 millions de mutilés et blessés : ce sont les chiffres du résumé."
+          "explanation": "8,5 millions de morts et 20 millions de mutilés et blessés en Europe."
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p06_q3",
@@ -1394,7 +1394,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Analyser le traité de Versailles comme un diktat",
-        "statement": "À partir du résumé, explique pourquoi l’Allemagne considère le traité de Versailles comme un diktat.",
+        "statement": "Explique pourquoi l’Allemagne considère le traité de Versailles comme un diktat.",
         "methodSteps": [
           "Le traité est signé le 28 juin 1919 à la Conférence de Paris.",
           "Il désigne l’Allemagne comme responsable de la guerre.",

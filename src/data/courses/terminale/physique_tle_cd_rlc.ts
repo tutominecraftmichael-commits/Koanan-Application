@@ -35,14 +35,14 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'activité d'application : la tension du secteur",
+        "title": "Les caractéristiques de la tension du secteur",
         "statement": "Soit la tension uAB = 311·cos(314,2t − π/2) (volts, secondes). Donne sa valeur maximale, sa pulsation, sa phase à l'origine, puis sa valeur efficace, sa période et sa fréquence.",
         "methodSteps": [
           "Par identification : Um = 311 V, ω = 314,2 rad/s et φ = −π/2 rad.",
           "Valeur efficace : U = 311/√2 = 220 V.",
           "Période T = 2π/ω = 0,02 s, donc fréquence N = 50 Hz."
         ],
-        "conclusion": "Ce sont les six résultats de la solution de l'activité d'application."
+        "conclusion": "Um = 311 V ; ω = 314,2 rad/s ; φ = −π/2 rad ; U = Um/√2 ≈ 220 V ; T = 2π/ω ≈ 0,02 s ; N = 1/T = 50 Hz."
       },
       "structuredSteps": [
         {
@@ -63,7 +63,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "La phase à l'origine"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §1.2 : la valeur efficace vaudrait Im/√2."
+            "explanation": "Im est l'amplitude (valeur maximale) du courant ; la valeur efficace vaudrait Im/√2."
           }
         },
         {
@@ -84,7 +84,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "Circule dans le même sens"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition du §1.3 du résumé."
+            "explanation": "La valeur efficace est définie par l'énergie : c'est l'intensité du courant continu qui dissiperait la même énergie par effet Joule, dans le même conducteur, pendant une période."
           }
         },
         {
@@ -105,7 +105,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "110 V"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "U = Um/√2 = 220 V : c'est le calcul de l'activité d'application."
+            "explanation": "U = Um/√2 = 311/1,414 ≈ 220 V."
           }
         },
         {
@@ -126,16 +126,16 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "D'un oscilloscope"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la seconde remarque du §1.3 ; le multimètre donne la valeur efficace."
+            "explanation": "La valeur maximale se lit sur l'oscilloscope ; le multimètre (voltmètre, ampèremètre) donne la valeur efficace."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Les caractéristiques de l'activité : 50 Hz",
-          "stepTheme": "Les caractéristiques de l'activité : 50 Hz",
-          "stepBadge": "Les caractéristiques de l'activité : 50 Hz",
-          "paragraphText": "Pour uAB = 311·cos(314,2t − π/2), la pulsation vaut ω = 314,2 rad/s et la phase à l'origine φ = −π/2 rad.\nLa solution en déduit T = 0,02 s et N = 50 Hz : ce sont les caractéristiques du courant du secteur.",
+          "stepTitle": "Un exemple : la tension du secteur à 50 Hz",
+          "stepTheme": "Un exemple : la tension du secteur à 50 Hz",
+          "stepBadge": "Un exemple : la tension du secteur à 50 Hz",
+          "paragraphText": "Pour uAB = 311·cos(314,2t − π/2), la pulsation vaut ω = 314,2 rad/s et la phase à l'origine φ = −π/2 rad.\nOn en déduit T = 0,02 s et N = 50 Hz : ce sont les caractéristiques du courant du secteur.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p01_q5",
             "type": "mcq",
@@ -147,7 +147,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "ω = 628 rad/s et N = 100 Hz"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "ω se lit devant t ; N = ω/(2π) = 50 Hz (activité d'application ; l'exercice 1, avec 628 rad/s, donne 100 Hz)."
+            "explanation": "ω se lit devant t : 314,2 rad/s ; N = ω/(2π) = 50 Hz. (Une pulsation de 628 rad/s donnerait 100 Hz.)"
           }
         },
         {
@@ -156,7 +156,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "stepTitle": "« 220 V » du secteur : une valeur efficace",
           "stepTheme": "« 220 V » du secteur : une valeur efficace",
           "stepBadge": "« 220 V » du secteur : une valeur efficace",
-          "paragraphText": "L'exercice 3 classe Vrai l'affirmation : lorsqu'on dit que la tension du secteur est de 220 V, c'est d'une grandeur efficace qu'il s'agit.\nLa tension réelle oscille en fait entre −311 V et +311 V, cent fois par seconde... cinquante fois par seconde en valeur de fréquence : 50 Hz.",
+          "paragraphText": "Lorsqu'on dit que la tension du secteur est de 220 V, il s'agit d'une valeur efficace.\nLa tension réelle oscille entre −311 V et +311 V, avec une fréquence de 50 Hz.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p01_q6",
             "type": "mcq",
@@ -168,7 +168,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "Instantanée"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Réponse 4 (Vrai) de l'exercice 3 : la valeur maximale correspondante est 311 V."
+            "explanation": "Les 220 V du secteur sont une valeur efficace ; la valeur maximale correspondante est 220 × √2 ≈ 311 V."
           }
         }
       ],
@@ -184,7 +184,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "La phase à l'origine"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §1.2 : la valeur efficace vaudrait Im/√2."
+          "explanation": "Im est l'amplitude (valeur maximale) du courant ; la valeur efficace vaudrait Im/√2."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p01_q2",
@@ -197,7 +197,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "Circule dans le même sens"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition du §1.3 du résumé."
+          "explanation": "La valeur efficace est définie par l'énergie : c'est l'intensité du courant continu qui dissiperait la même énergie par effet Joule, dans le même conducteur, pendant une période."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p01_q3",
@@ -210,7 +210,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "110 V"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "U = Um/√2 = 220 V : c'est le calcul de l'activité d'application."
+          "explanation": "U = Um/√2 = 311/1,414 ≈ 220 V."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p01_q4",
@@ -223,7 +223,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "D'un oscilloscope"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la seconde remarque du §1.3 ; le multimètre donne la valeur efficace."
+          "explanation": "La valeur maximale se lit sur l'oscilloscope ; le multimètre (voltmètre, ampèremètre) donne la valeur efficace."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p01_q5",
@@ -236,7 +236,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "ω = 628 rad/s et N = 100 Hz"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "ω se lit devant t ; N = ω/(2π) = 50 Hz (activité d'application ; l'exercice 1, avec 628 rad/s, donne 100 Hz)."
+          "explanation": "ω se lit devant t : 314,2 rad/s ; N = ω/(2π) = 50 Hz. (Une pulsation de 628 rad/s donnerait 100 Hz.)"
         },
         {
           "id": "terminale_c_physique_l13_rlc_p01_q6",
@@ -249,7 +249,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "Instantanée"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Réponse 4 (Vrai) de l'exercice 3 : la valeur maximale correspondante est 311 V."
+          "explanation": "Les 220 V du secteur sont une valeur efficace ; la valeur maximale correspondante est 220 × √2 ≈ 311 V."
         }
       ]
     },
@@ -258,7 +258,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
       "order": 2,
       "title": "Impédance expérimentale et oscillations forcées",
       "summary": "U est proportionnelle à I : Z = U/I, mais Z dépend de la fréquence ; le générateur impose sa pulsation au circuit (oscillations forcées).",
-      "conceptExplanation": "En relevant U et I pour différentes valeurs, on obtient pour chaque fréquence une droite U = f(I) passant par l'origine : la tension efficace est proportionnelle à l'intensité efficace.\nLe coefficient de proportionnalité est l'impédance du circuit RLC : Z = U/I, en ohms (Ω) ; mais l'expérience, menée à 100 Hz puis à 700 Hz, donne deux droites de pentes différentes : Z dépend de la fréquence.\nÀ l'oscilloscope, u(t) et i(t) sont des fonctions sinusoïdales de même période mais décalées : le circuit RLC est le siège d'oscillations forcées, car le générateur impose sa fréquence.\nLe déphasage se mesure au décalage horaire τ entre les deux courbes : |φ| = 2π·τ/T — dans l'exemple du résumé, T occupe 8 divisions et τ 2 divisions, d'où |φ| = π/2 rad.",
+      "conceptExplanation": "En relevant U et I pour différentes valeurs, on obtient pour chaque fréquence une droite U = f(I) passant par l'origine : la tension efficace est proportionnelle à l'intensité efficace.\nLe coefficient de proportionnalité est l'impédance du circuit RLC : Z = U/I, en ohms (Ω) ; mais l'expérience, menée à 100 Hz puis à 700 Hz, donne deux droites de pentes différentes : Z dépend de la fréquence.\nÀ l'oscilloscope, u(t) et i(t) sont des fonctions sinusoïdales de même période mais décalées : le circuit RLC est le siège d'oscillations forcées, car le générateur impose sa fréquence.\nLe déphasage se mesure au décalage horaire τ entre les deux courbes : |φ| = 2π·τ/T — par exemple, si T occupe 8 divisions et τ 2 divisions, |φ| = π/2 rad.",
       "keyRule": "Z = U/I se mesure comme une pente ; Z dépend de ω — on ne la mesure pas à l'ohmmètre.",
       "formulas": [
         {
@@ -274,13 +274,13 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
       ],
       "workedExample": {
         "title": "Le déphasage de l'exemple : π/2 rad",
-        "statement": "Sur l'oscillogramme du résumé, la période occupe 8 divisions et le décalage entre u et i en occupe 2. Détermine la valeur absolue du déphasage, sachant que i atteint son maximum en premier.",
+        "statement": "Sur un oscillogramme, la période occupe 8 divisions et le décalage entre u et i en occupe 2. Détermine la valeur absolue du déphasage, sachant que i atteint son maximum en premier.",
         "methodSteps": [
           "Le rapport τ/T vaut 2 divisions sur 8, soit un quart de période.",
           "|φ| = 2π × (1/4) = π/2 rad.",
           "i est en avance sur u : la phase de u par rapport à i est donc φu/i = −π/2 rad."
         ],
-        "conclusion": "C'est l'exemple traité au §2.2.3 du résumé."
+        "conclusion": "|φ| = 2π·τ/T = 2π × 2/8 = π/2 rad. Comme i atteint son maximum en premier, u est en retard sur i : φ = −π/2 rad."
       },
       "structuredSteps": [
         {
@@ -301,7 +301,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "Z = Um − Im"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §2.1.2, lue comme la pente de la droite U = f(I)."
+            "explanation": "L'impédance est le rapport des valeurs efficaces Z = U/I : c'est la pente de la droite U = f(I)."
           }
         },
         {
@@ -310,7 +310,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "stepTitle": "Z dépend de la pulsation",
           "stepTheme": "Z dépend de la pulsation",
           "stepBadge": "Z dépend de la pulsation",
-          "paragraphText": "Les mesures à 100 Hz et à 700 Hz donnent deux droites de pentes différentes pour le même circuit.\nL'exercice 3 le confirme (Vrai) : en courant alternatif sinusoïdal, l'impédance du dipôle dépend de la pulsation du courant.",
+          "paragraphText": "Des mesures à 100 Hz et à 700 Hz donnent deux droites de pentes différentes pour le même circuit.\nEn courant alternatif sinusoïdal, l'impédance du dipôle dépend donc de la pulsation du courant.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p02_q2",
             "type": "mcq",
@@ -322,7 +322,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "Infinie à 100 Hz"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les deux séries de mesures du tableau du §2.1.1."
+            "explanation": "Les droites U = f(I) obtenues à 100 Hz et à 700 Hz n'ont pas la même pente : Z dépend de la fréquence."
           }
         },
         {
@@ -331,7 +331,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "stepTitle": "L'impédance ne se mesure pas à l'ohmmètre",
           "stepTheme": "L'impédance ne se mesure pas à l'ohmmètre",
           "stepBadge": "L'impédance ne se mesure pas à l'ohmmètre",
-          "paragraphText": "L'exercice 3 classe Faux l'affirmation « l'impédance d'un circuit RLC se mesure à l'aide d'un ohmmètre ».\nUn ohmmètre travaille en courant continu, où la bobine et le condensateur n'ont pas le comportement étudié ici : Z se détermine par le rapport U/I en alternatif.",
+          "paragraphText": "Peut-on mesurer l'impédance d'un circuit RLC à l'aide d'un ohmmètre ? Non.\nUn ohmmètre travaille en courant continu, où la bobine et le condensateur n'ont pas le comportement étudié ici : Z se détermine par le rapport U/I en alternatif.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p02_q3",
             "type": "mcq",
@@ -343,7 +343,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "En comptant les spires"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Réponse 2 (Faux) de l'exercice 3 : l'ohmmètre ne convient pas."
+            "explanation": "L'ohmmètre fonctionne en continu : il ne donne pas l'impédance, qui se mesure par U/I en régime sinusoïdal."
           }
         },
         {
@@ -352,7 +352,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "stepTitle": "Les oscillations forcées",
           "stepTheme": "Les oscillations forcées",
           "stepBadge": "Les oscillations forcées",
-          "paragraphText": "En régime établi, le courant dans le circuit RLC a la même période que la tension du générateur.\nLe résumé conclut que le circuit est le siège d'oscillations forcées : le générateur impose sa fréquence, différente en général de la fréquence propre du circuit.",
+          "paragraphText": "En régime établi, le courant dans le circuit RLC a la même période que la tension du générateur.\nLe circuit est le siège d'oscillations forcées : le générateur impose sa fréquence, différente en général de la fréquence propre du circuit.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p02_q4",
             "type": "mcq",
@@ -364,7 +364,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "Le générateur impose sa fréquence au circuit"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la conclusion du §2.2.2 : u et i ont la période du GBF."
+            "explanation": "u et i ont la période du générateur (GBF) : c'est lui qui impose sa fréquence, d'où le nom d'oscillations forcées."
           }
         },
         {
@@ -385,7 +385,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "Des signaux en créneaux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la première conclusion du §2.2.2 du résumé."
+            "explanation": "À l'oscilloscope, u(t) et i(t) ont la même période, celle du générateur, mais elles sont en général décalées."
           }
         },
         {
@@ -406,7 +406,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "|φ| = 2π·T/τ"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la relation du §2.2.3 : une période complète correspond à 2π radians."
+            "explanation": "Une période complète correspond à 2π radians : |φ| = 2π·τ/T."
           }
         }
       ],
@@ -422,7 +422,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "Z = Um − Im"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §2.1.2, lue comme la pente de la droite U = f(I)."
+          "explanation": "L'impédance est le rapport des valeurs efficaces Z = U/I : c'est la pente de la droite U = f(I)."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p02_q2",
@@ -435,7 +435,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "Infinie à 100 Hz"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les deux séries de mesures du tableau du §2.1.1."
+          "explanation": "Les droites U = f(I) obtenues à 100 Hz et à 700 Hz n'ont pas la même pente : Z dépend de la fréquence."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p02_q3",
@@ -448,7 +448,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "En comptant les spires"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Réponse 2 (Faux) de l'exercice 3 : l'ohmmètre ne convient pas."
+          "explanation": "L'ohmmètre fonctionne en continu : il ne donne pas l'impédance, qui se mesure par U/I en régime sinusoïdal."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p02_q4",
@@ -461,7 +461,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "Le générateur impose sa fréquence au circuit"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la conclusion du §2.2.2 : u et i ont la période du GBF."
+          "explanation": "u et i ont la période du générateur (GBF) : c'est lui qui impose sa fréquence, d'où le nom d'oscillations forcées."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p02_q5",
@@ -474,7 +474,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "Des signaux en créneaux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la première conclusion du §2.2.2 du résumé."
+          "explanation": "À l'oscilloscope, u(t) et i(t) ont la même période, celle du générateur, mais elles sont en général décalées."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p02_q6",
@@ -487,7 +487,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "|φ| = 2π·T/τ"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la relation du §2.2.3 : une période complète correspond à 2π radians."
+          "explanation": "Une période complète correspond à 2π radians : |φ| = 2π·τ/T."
         }
       ]
     },
@@ -502,7 +502,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
         {
           "name": "Équation du circuit RLC série",
           "formula": "u = Ri + L\\frac{di}{dt} + \\frac{1}{C} \\int i \\, dt",
-          "note": "Loi des mailles : u = uR + uL + uC (§3.1)."
+          "note": "Loi des mailles : u = uR + uL + uC."
         },
         {
           "name": "Déphasages élémentaires",
@@ -518,7 +518,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "Le vecteur de uL, de norme L·ω·I, est tourné de +π/2 ; celui de uC, de norme I/(C·ω), de −π/2 : ils sont sur le même axe vertical, en sens opposés.",
           "La somme des trois vecteurs donne le vecteur de la tension totale, de norme Um, incliné de φ par rapport à l'axe des intensités."
         ],
-        "conclusion": "C'est la construction du §3.2.2, dont le triangle rectangle donne Z et φ au point suivant."
+        "conclusion": "Le vecteur de uR (norme R·Im) est sur l'axe des intensités ; celui de uL (norme LωIm) est tourné de +π/2 ; celui de uC (norme Im/(Cω)) est tourné de −π/2. Le vecteur de u est leur somme : le triangle rectangle obtenu donne Z et φ."
       },
       "structuredSteps": [
         {
@@ -539,7 +539,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "u = (uR + uL)/uC"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le point de départ du §3.1 : les tensions des dipôles en série s'ajoutent."
+            "explanation": "Pour des dipôles en série, les tensions instantanées s'ajoutent : u = uR + uL + uC."
           }
         },
         {
@@ -560,7 +560,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "φ et Xm, échangés"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les trois caractéristiques du §3.2.1 (on peut aussi travailler en valeurs efficaces, à condition d'être cohérent)."
+            "explanation": "Le vecteur de Fresnel a pour norme l'amplitude Xm et pour angle la phase à l'origine φ (on peut aussi travailler en valeurs efficaces, à condition d'être cohérent)."
           }
         },
         {
@@ -581,7 +581,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "π rad"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la première ligne du tableau de construction du §3.2.2."
+            "explanation": "uR = R·i : la tension et le courant varient ensemble, le déphasage est nul."
           }
         },
         {
@@ -602,7 +602,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "En avance de π/2"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Deuxième ligne du §3.2.2 : uL = LωI·cos(ωt + π/2)."
+            "explanation": "uL = L·di/dt = LωIm·cos(ωt + π/2) : la tension est en avance de π/2 sur le courant."
           }
         },
         {
@@ -623,7 +623,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "En avance de π"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Troisième ligne du §3.2.2 : uC = (I/(Cω))·cos(ωt − π/2)."
+            "explanation": "uC = (Im/(Cω))·cos(ωt − π/2) : la tension est en retard de π/2 sur le courant."
           }
         },
         {
@@ -632,7 +632,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "stepTitle": "L'origine des phases : l'axe des intensités",
           "stepTheme": "L'origine des phases : l'axe des intensités",
           "stepBadge": "L'origine des phases : l'axe des intensités",
-          "paragraphText": "La remarque du résumé fixe la convention : dans tout circuit RLC, on prend comme origine des phases l'axe des intensités.\nTous les déphasages sont alors mesurés par rapport au courant, unique dans un circuit série.",
+          "paragraphText": "Convention : dans tout circuit RLC, on prend comme origine des phases l'axe des intensités.\nTous les déphasages sont alors mesurés par rapport au courant, unique dans un circuit série.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p03_q6",
             "type": "mcq",
@@ -644,7 +644,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "Un axe vertical quelconque"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la remarque qui suit le tableau du §3.2.2."
+            "explanation": "Le courant est le même dans tout le circuit série : on prend donc l'axe des intensités comme origine des phases."
           }
         }
       ],
@@ -660,7 +660,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "u = (uR + uL)/uC"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le point de départ du §3.1 : les tensions des dipôles en série s'ajoutent."
+          "explanation": "Pour des dipôles en série, les tensions instantanées s'ajoutent : u = uR + uL + uC."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p03_q2",
@@ -673,7 +673,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "φ et Xm, échangés"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les trois caractéristiques du §3.2.1 (on peut aussi travailler en valeurs efficaces, à condition d'être cohérent)."
+          "explanation": "Le vecteur de Fresnel a pour norme l'amplitude Xm et pour angle la phase à l'origine φ (on peut aussi travailler en valeurs efficaces, à condition d'être cohérent)."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p03_q3",
@@ -686,7 +686,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "π rad"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la première ligne du tableau de construction du §3.2.2."
+          "explanation": "uR = R·i : la tension et le courant varient ensemble, le déphasage est nul."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p03_q4",
@@ -699,7 +699,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "En avance de π/2"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Deuxième ligne du §3.2.2 : uL = LωI·cos(ωt + π/2)."
+          "explanation": "uL = L·di/dt = LωIm·cos(ωt + π/2) : la tension est en avance de π/2 sur le courant."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p03_q5",
@@ -712,7 +712,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "En avance de π"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Troisième ligne du §3.2.2 : uC = (I/(Cω))·cos(ωt − π/2)."
+          "explanation": "uC = (Im/(Cω))·cos(ωt − π/2) : la tension est en retard de π/2 sur le courant."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p03_q6",
@@ -725,7 +725,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "Un axe vertical quelconque"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la remarque qui suit le tableau du §3.2.2."
+          "explanation": "Le courant est le même dans tout le circuit série : on prend donc l'axe des intensités comme origine des phases."
         }
       ]
     },
@@ -734,7 +734,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
       "order": 4,
       "title": "Impédance et phase du dipôle RLC",
       "summary": "Pythagore dans le diagramme de Fresnel : Z = √(R² + (Lω − 1/(Cω))²), tan φ = (Lω − 1/(Cω))/R, cos φ = R/Z.",
-      "conceptExplanation": "Dans le diagramme de Fresnel, les vecteurs de uL et uC, opposés, se réduisent à leur différence (Lω − 1/(Cω))·I, perpendiculaire au vecteur R·I.\nLe théorème de Pythagore dans ce triangle rectangle donne Um² = R²I² + (Lω − 1/(Cω))²I², d'où l'impédance Z = √(R² + (Lω − 1/(Cω))²).\nLa phase de u par rapport à i vérifie tan φ = (Lω − 1/(Cω))/R, cos φ = R/Z et sin φ = (Lω − 1/(Cω))/Z.\nSi la résistance interne r de la bobine n'est pas négligeable, R est remplacé par (R + r) ; pour les dipôles seuls (exercice 2), on retrouve Z = R pour le résistor, Z = Lω pour la bobine pure (0,63 Ω pour 2 mH à 100π rad/s) et Z = 1/(Cω) pour le condensateur (3183 Ω pour 1 µF à la même pulsation).",
+      "conceptExplanation": "Dans le diagramme de Fresnel, les vecteurs de uL et uC, opposés, se réduisent à leur différence (Lω − 1/(Cω))·I, perpendiculaire au vecteur R·I.\nLe théorème de Pythagore dans ce triangle rectangle donne Um² = R²I² + (Lω − 1/(Cω))²I², d'où l'impédance Z = √(R² + (Lω − 1/(Cω))²).\nLa phase de u par rapport à i vérifie tan φ = (Lω − 1/(Cω))/R, cos φ = R/Z et sin φ = (Lω − 1/(Cω))/Z.\nSi la résistance interne r de la bobine n'est pas négligeable, R est remplacé par (R + r) ; pour les dipôles seuls, on retrouve Z = R pour le résistor, Z = Lω pour la bobine pure (0,63 Ω pour 2 mH à 100π rad/s) et Z = 1/(Cω) pour le condensateur (3183 Ω pour 1 µF à la même pulsation).",
       "keyRule": "Z = √(R² + X²) avec X = Lω − 1/(Cω) ; le signe de X donne le signe de φ.",
       "formulas": [
         {
@@ -749,14 +749,14 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'exercice 2 : les impédances des dipôles seuls",
+        "title": "Les impédances des dipôles seuls",
         "statement": "Avec ω = 100π rad/s, calcule l'impédance d'un résistor de 50 Ω, d'un condensateur de 1 µF et d'une bobine pure de 2 mH.",
         "methodSteps": [
           "Résistor : Z = R = 50 Ω, indépendante de la pulsation.",
           "Condensateur : Z = 1/(C·ω) = 3183 Ω.",
           "Bobine pure : Z = L·ω = 0,63 Ω."
         ],
-        "conclusion": "Ce sont les trois valeurs de la solution de l'exercice 2."
+        "conclusion": "Résistor : Z = R = 50 Ω. Condensateur : Z = 1/(Cω) = 1/(10⁻⁶ × 100π) ≈ 3183 Ω. Bobine pure : Z = Lω = 2 × 10⁻³ × 100π ≈ 0,63 Ω."
       },
       "structuredSteps": [
         {
@@ -777,7 +777,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "$Z = (L\\omega - 1/(C\\omega))/R$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la formule du §3.3.1, issue du triangle de Fresnel."
+            "explanation": "Par Pythagore dans le triangle de Fresnel : Z = √(R² + (Lω − 1/(Cω))²)."
           }
         },
         {
@@ -798,7 +798,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "tan φ = Lω × Cω"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la première relation du §3.3.2."
+            "explanation": "Dans le triangle de Fresnel, tan φ = côté opposé / côté adjacent = (Lω − 1/(Cω))/R."
           }
         },
         {
@@ -807,7 +807,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "stepTitle": "La résistance interne de la bobine s'ajoute à R",
           "stepTheme": "La résistance interne de la bobine s'ajoute à R",
           "stepBadge": "La résistance interne de la bobine s'ajoute à R",
-          "paragraphText": "La remarque du §3.3.1 traite le cas réaliste d'une bobine de résistance interne r non négligeable.\nL'impédance devient Z = √((R + r)² + (Lω − 1/(Cω))²) : seule la partie résistive est modifiée.",
+          "paragraphText": "Cas réaliste : une bobine de résistance interne r non négligeable.\nL'impédance devient Z = √((R + r)² + (Lω − 1/(Cω))²) : seule la partie résistive est modifiée.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p04_q3",
             "type": "mcq",
@@ -819,7 +819,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "Elle ne change pas"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la remarque du §3.3.1 : les résistances en série s'ajoutent."
+            "explanation": "R et r sont en série : leurs résistances s'ajoutent, et (R + r) remplace R dans la formule."
           }
         },
         {
@@ -828,7 +828,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "stepTitle": "L'impédance d'un condensateur seul décroît avec ω",
           "stepTheme": "L'impédance d'un condensateur seul décroît avec ω",
           "stepBadge": "L'impédance d'un condensateur seul décroît avec ω",
-          "paragraphText": "Pour un condensateur seul, Z = 1/(Cω) : elle vaut 3183 Ω à 100π rad/s pour 1 µF (exercice 2).\nÀ pulsation double, elle serait deux fois plus faible : le condensateur « laisse passer » d'autant mieux que la fréquence est élevée.",
+          "paragraphText": "Pour un condensateur seul, Z = 1/(Cω) : elle vaut 3183 Ω à 100π rad/s pour 1 µF.\nÀ pulsation double, elle serait deux fois plus faible : le condensateur « laisse passer » d'autant mieux que la fréquence est élevée.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p04_q4",
             "type": "mcq",
@@ -840,7 +840,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "Z = 1/(C·ω)"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est l'expression de l'exercice 2 (cas b), norme du vecteur de uC divisée par I."
+            "explanation": "Pour un condensateur, Uc = I/(Cω), donc Z = Uc/I = 1/(Cω)."
           }
         },
         {
@@ -849,7 +849,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "stepTitle": "L'impédance d'une bobine pure croît avec ω",
           "stepTheme": "L'impédance d'une bobine pure croît avec ω",
           "stepBadge": "L'impédance d'une bobine pure croît avec ω",
-          "paragraphText": "Pour une bobine pure, Z = L·ω : elle vaut seulement 0,63 Ω pour 2 mH à 100π rad/s (exercice 2).\nÀ l'inverse du condensateur, la bobine s'oppose d'autant plus que la fréquence est élevée.",
+          "paragraphText": "Pour une bobine pure, Z = L·ω : elle vaut seulement 0,63 Ω pour 2 mH à 100π rad/s.\nÀ l'inverse du condensateur, la bobine s'oppose d'autant plus que la fréquence est élevée.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p04_q5",
             "type": "mcq",
@@ -861,7 +861,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "Z = L²·ω"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'expression de l'exercice 2 (cas c) : norme du vecteur de uL divisée par I."
+            "explanation": "Pour une bobine pure, UL = LωI, donc Z = UL/I = Lω."
           }
         },
         {
@@ -898,7 +898,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "$Z = (L\\omega - 1/(C\\omega))/R$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la formule du §3.3.1, issue du triangle de Fresnel."
+          "explanation": "Par Pythagore dans le triangle de Fresnel : Z = √(R² + (Lω − 1/(Cω))²)."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p04_q2",
@@ -911,7 +911,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "tan φ = Lω × Cω"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la première relation du §3.3.2."
+          "explanation": "Dans le triangle de Fresnel, tan φ = côté opposé / côté adjacent = (Lω − 1/(Cω))/R."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p04_q3",
@@ -924,7 +924,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "Elle ne change pas"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la remarque du §3.3.1 : les résistances en série s'ajoutent."
+          "explanation": "R et r sont en série : leurs résistances s'ajoutent, et (R + r) remplace R dans la formule."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p04_q4",
@@ -937,7 +937,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "Z = 1/(C·ω)"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est l'expression de l'exercice 2 (cas b), norme du vecteur de uC divisée par I."
+          "explanation": "Pour un condensateur, Uc = I/(Cω), donc Z = Uc/I = 1/(Cω)."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p04_q5",
@@ -950,7 +950,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "Z = L²·ω"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'expression de l'exercice 2 (cas c) : norme du vecteur de uL divisée par I."
+          "explanation": "Pour une bobine pure, UL = LωI, donc Z = UL/I = Lω."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p04_q6",
@@ -972,7 +972,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
       "order": 5,
       "title": "La nature du circuit selon le signe de φ",
       "summary": "φ > 0 : circuit inductif (u en avance) ; φ < 0 : capacitif (u en retard) ; φ = 0 : résonance d'intensité, circuit résistif.",
-      "conceptExplanation": "Le signe de φ est celui de (Lω − 1/(Cω)) et classe le circuit en trois natures.\nSi φ > 0, c'est-à-dire Lω > 1/(Cω), u est en avance sur i : le circuit est inductif, la bobine « domine ».\nSi φ < 0, c'est-à-dire Lω < 1/(Cω), u est en retard sur i : le circuit est capacitif.\nSi φ = 0, c'est-à-dire Lω₀ = 1/(Cω₀), u et i sont en phase : on est à la résonance d'intensité et le circuit est dit résistif — cas étudié en détail dans la leçon suivante.\nDans la situation d'évaluation (R = 1000 Ω, L = 0,5 H, C = 2 µF, ω = 1000π rad/s), Lω = 1570 Ω dépasse nettement 1/(Cω) = 159 Ω : Z = 1729 Ω, I = 5,8 mA, UR = 5,8 V, UL = 9 V, UC = 0,9 V, et le diagramme de Fresnel montre un circuit inductif.",
+      "conceptExplanation": "Le signe de φ est celui de (Lω − 1/(Cω)) et classe le circuit en trois natures.\nSi φ > 0, c'est-à-dire Lω > 1/(Cω), u est en avance sur i : le circuit est inductif, la bobine « domine ».\nSi φ < 0, c'est-à-dire Lω < 1/(Cω), u est en retard sur i : le circuit est capacitif.\nSi φ = 0, c'est-à-dire Lω₀ = 1/(Cω₀), u et i sont en phase : on est à la résonance d'intensité et le circuit est dit résistif — cas étudié en détail dans la leçon suivante.\nExemple : pour R = 1000 Ω, L = 0,5 H, C = 2 µF et ω = 1000π rad/s, Lω = 1570 Ω dépasse nettement 1/(Cω) = 159 Ω : Z = 1729 Ω, I = 5,8 mA (pour U = 10 V), UR = 5,8 V, UL = 9 V, UC = 0,9 V, et le diagramme de Fresnel montre un circuit inductif.",
       "keyRule": "Comparer Lω et 1/(Cω) suffit à conclure : plus grand ⇒ inductif ; plus petit ⇒ capacitif ; égaux ⇒ résonance.",
       "formulas": [
         {
@@ -982,14 +982,14 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La situation d'évaluation : un circuit inductif",
+        "title": "Un circuit RLC inductif",
         "statement": "Un GBF délivre u(t) = 10√2·cos(10³πt) à un circuit série R = 1000 Ω, C = 2 µF, L = 0,5 H (bobine de résistance négligeable). Calcule Z, I, les tensions efficaces aux bornes de chaque dipôle, et conclus sur la nature du circuit.",
         "methodSteps": [
           "À ω = 1000π rad/s : Lω = 1570 Ω et 1/(Cω) = 159 Ω, d'où Z = 1729 Ω.",
           "Intensité efficace : I = U/Z = 5,8 mA, avec U = 10 V.",
           "UR = 5,8 V, UL = 9 V, UC = 0,9 V ; comme Lω > 1/(Cω), φ > 0 : le circuit est inductif."
         ],
-        "conclusion": "Ce sont les résultats des questions 1, 2 et 4 de la situation d'évaluation."
+        "conclusion": "Lω = 0,5 × 1000π ≈ 1570 Ω et 1/(Cω) ≈ 159 Ω : Z = √(1000² + 1411²) ≈ 1729 Ω. U = 10 V, donc I = U/Z ≈ 5,8 mA ; UR = R·I ≈ 5,8 V, UL = Lω·I ≈ 9 V, UC = I/(Cω) ≈ 0,9 V. Lω > 1/(Cω) : le circuit est inductif."
       },
       "structuredSteps": [
         {
@@ -1010,7 +1010,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "Lω = 1/(Cω)"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le premier cas du §3.3.3 du résumé."
+            "explanation": "Lω > 1/(Cω) donne φ > 0 : la tension est en avance sur le courant, le circuit est inductif."
           }
         },
         {
@@ -1031,7 +1031,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "Lω = 1/(Cω)"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le troisième cas du §3.3.3 du résumé."
+            "explanation": "Lω < 1/(Cω) donne φ < 0 : la tension est en retard sur le courant, le circuit est capacitif."
           }
         },
         {
@@ -1040,7 +1040,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "stepTitle": "φ = 0 : la résonance d'intensité",
           "stepTheme": "φ = 0 : la résonance d'intensité",
           "stepBadge": "φ = 0 : la résonance d'intensité",
-          "paragraphText": "Lorsque Lω₀ = 1/(Cω₀), les effets de la bobine et du condensateur se compensent exactement : u et i sont en phase.\nLe résumé nomme ce cas la résonance d'intensité : le circuit est dit résistif, et Z se réduit à R.",
+          "paragraphText": "Lorsque Lω₀ = 1/(Cω₀), les effets de la bobine et du condensateur se compensent exactement : u et i sont en phase.\nC'est la résonance d'intensité : le circuit est dit résistif, et Z se réduit à R.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p05_q3",
             "type": "mcq",
@@ -1052,20 +1052,20 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "Le circuit est toujours capacitif"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le deuxième cas du §3.3.3, développé dans la leçon sur la résonance."
+            "explanation": "Si Lω₀ = 1/(Cω₀), le terme réactif s'annule : φ = 0 et Z = R. C'est la résonance d'intensité."
           }
         },
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "La situation : Z = 1729 Ω et I = 5,8 mA",
-          "stepTheme": "La situation : Z = 1729 Ω et I = 5,8 mA",
-          "stepBadge": "La situation : Z = 1729 Ω et I = 5,8 mA",
-          "paragraphText": "Avec R = 1000 Ω et un écart réactif de 1411 Ω, l'impédance de la situation dépasse largement R.\nLa solution obtient Z = 1729 Ω, puis I = U/Z = 5,8 mA pour U = 10 V.",
+          "stepTitle": "Un exemple : Z = 1729 Ω et I = 5,8 mA",
+          "stepTheme": "Un exemple : Z = 1729 Ω et I = 5,8 mA",
+          "stepBadge": "Un exemple : Z = 1729 Ω et I = 5,8 mA",
+          "paragraphText": "Exemple : avec R = 1000 Ω et un écart réactif Lω − 1/(Cω) = 1411 Ω, l'impédance dépasse largement R.\nOn obtient Z = √(1000² + 1411²) = 1729 Ω, puis I = U/Z = 5,8 mA pour U = 10 V.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p05_q4",
             "type": "mcq",
-            "prompt": "L'impédance et l'intensité efficace dans la situation d'évaluation valent :",
+            "prompt": "Un circuit RLC série a pour résistance R = 1000 Ω et pour écart réactif Lω − 1/(Cω) = 1411 Ω ; il est alimenté sous U = 10 V efficaces. L'impédance et l'intensité efficace valent :",
             "options": [
               "Z = 1000 Ω et I = 10 mA",
               "Z = 1411 Ω et I = 7,1 mA",
@@ -1073,7 +1073,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "Z = 1729 Ω et I = 5,8 mA"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Z = √(1000² + 1411²) = 1729 Ω et I = 10/1729 ≈ 5,8 mA (questions 1.1 et 1.2)."
+            "explanation": "Z = √(1000² + 1411²) = 1729 Ω et I = 10/1729 ≈ 5,8 mA."
           }
         },
         {
@@ -1082,11 +1082,11 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "stepTitle": "Des tensions partielles supérieures à la tension totale",
           "stepTheme": "Des tensions partielles supérieures à la tension totale",
           "stepBadge": "Des tensions partielles supérieures à la tension totale",
-          "paragraphText": "Dans la situation, UL = 9 V et UC = 0,9 V : la tension aux bornes de la bobine approche la tension totale (10 V).\nPrès de la résonance, UL et UC peuvent même dépasser U : elles se compensent vectoriellement, sans violer la loi des mailles.",
+          "paragraphText": "Pour un circuit où I = 5,8 mA, Lω = 1570 Ω et 1/(Cω) = 159 Ω, on trouve UL = 9 V et UC = 0,9 V : la tension aux bornes de la bobine approche la tension totale (10 V).\nPrès de la résonance, UL et UC peuvent même dépasser U : elles se compensent vectoriellement, sans violer la loi des mailles.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p05_q5",
             "type": "mcq",
-            "prompt": "Dans la situation d'évaluation, les tensions efficaces aux bornes de la bobine et du condensateur valent :",
+            "prompt": "Dans un circuit RLC série parcouru par I = 5,8 mA, on a Lω = 1570 Ω et 1/(Cω) = 159 Ω. Les tensions efficaces aux bornes de la bobine et du condensateur valent :",
             "options": [
               "UL = 9 V et UC = 0,9 V",
               "UL = 0,9 V et UC = 9 V",
@@ -1094,7 +1094,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "UL = UC = 10 V"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "UL = Lω·I = 9 V et UC = I/(Cω) = 0,9 V (questions 2.1 et 2.2) ; UR vaut 5,8 V."
+            "explanation": "UL = Lω·I = 1570 × 0,0058 ≈ 9 V et UC = I/(Cω) = 159 × 0,0058 ≈ 0,9 V ; UR vaut 5,8 V."
           }
         },
         {
@@ -1103,7 +1103,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "stepTitle": "Les tensions efficaces ne s'ajoutent pas arithmétiquement",
           "stepTheme": "Les tensions efficaces ne s'ajoutent pas arithmétiquement",
           "stepBadge": "Les tensions efficaces ne s'ajoutent pas arithmétiquement",
-          "paragraphText": "Piège : dans la situation, 5,8 + 9 + 0,9 ne donne pas 10 V.\nLes tensions sont déphasées : elles s'ajoutent vectoriellement (Fresnel), et U² = UR² + (UL − UC)², relation bien vérifiée par les valeurs obtenues.",
+          "paragraphText": "Piège : avec UR = 5,8 V, UL = 9 V et UC = 0,9 V sous U = 10 V, la somme 5,8 + 9 + 0,9 ne donne pas 10 V.\nLes tensions sont déphasées : elles s'ajoutent vectoriellement (Fresnel), et U² = UR² + (UL − UC)², relation bien vérifiée par les valeurs obtenues.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p05_q6",
             "type": "mcq",
@@ -1115,7 +1115,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "U = UL − UC seulement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est Pythagore dans le diagramme de Fresnel (§3.3.1) : 5,8² + (9 − 0,9)² ≈ 10²."
+            "explanation": "Pythagore dans le diagramme de Fresnel : U² = UR² + (UL − UC)², par exemple 5,8² + (9 − 0,9)² ≈ 10²."
           }
         }
       ],
@@ -1131,7 +1131,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "Lω = 1/(Cω)"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le premier cas du §3.3.3 du résumé."
+          "explanation": "Lω > 1/(Cω) donne φ > 0 : la tension est en avance sur le courant, le circuit est inductif."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p05_q2",
@@ -1144,7 +1144,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "Lω = 1/(Cω)"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le troisième cas du §3.3.3 du résumé."
+          "explanation": "Lω < 1/(Cω) donne φ < 0 : la tension est en retard sur le courant, le circuit est capacitif."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p05_q3",
@@ -1157,12 +1157,12 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "Le circuit est toujours capacitif"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le deuxième cas du §3.3.3, développé dans la leçon sur la résonance."
+          "explanation": "Si Lω₀ = 1/(Cω₀), le terme réactif s'annule : φ = 0 et Z = R. C'est la résonance d'intensité."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p05_q4",
           "type": "mcq",
-          "prompt": "L'impédance et l'intensité efficace dans la situation d'évaluation valent :",
+          "prompt": "Un circuit RLC série a pour résistance R = 1000 Ω et pour écart réactif Lω − 1/(Cω) = 1411 Ω ; il est alimenté sous U = 10 V efficaces. L'impédance et l'intensité efficace valent :",
           "options": [
             "Z = 1000 Ω et I = 10 mA",
             "Z = 1411 Ω et I = 7,1 mA",
@@ -1170,12 +1170,12 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "Z = 1729 Ω et I = 5,8 mA"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Z = √(1000² + 1411²) = 1729 Ω et I = 10/1729 ≈ 5,8 mA (questions 1.1 et 1.2)."
+          "explanation": "Z = √(1000² + 1411²) = 1729 Ω et I = 10/1729 ≈ 5,8 mA."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p05_q5",
           "type": "mcq",
-          "prompt": "Dans la situation d'évaluation, les tensions efficaces aux bornes de la bobine et du condensateur valent :",
+          "prompt": "Dans un circuit RLC série parcouru par I = 5,8 mA, on a Lω = 1570 Ω et 1/(Cω) = 159 Ω. Les tensions efficaces aux bornes de la bobine et du condensateur valent :",
           "options": [
             "UL = 9 V et UC = 0,9 V",
             "UL = 0,9 V et UC = 9 V",
@@ -1183,7 +1183,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "UL = UC = 10 V"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "UL = Lω·I = 9 V et UC = I/(Cω) = 0,9 V (questions 2.1 et 2.2) ; UR vaut 5,8 V."
+          "explanation": "UL = Lω·I = 1570 × 0,0058 ≈ 9 V et UC = I/(Cω) = 159 × 0,0058 ≈ 0,9 V ; UR vaut 5,8 V."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p05_q6",
@@ -1196,7 +1196,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "U = UL − UC seulement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est Pythagore dans le diagramme de Fresnel (§3.3.1) : 5,8² + (9 − 0,9)² ≈ 10²."
+          "explanation": "Pythagore dans le diagramme de Fresnel : U² = UR² + (UL − UC)², par exemple 5,8² + (9 − 0,9)² ≈ 10²."
         }
       ]
     },
@@ -1205,29 +1205,29 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
       "order": 6,
       "title": "Exploiter un oscillogramme ; applications des circuits RLC",
       "summary": "De deux sinusoïdes on tire T, ω, Um, Im et φ ; les circuits RLC servent de filtres de fréquence et de transformateurs d'impédance.",
-      "conceptExplanation": "L'exercice 4 montre la méthode complète : sur l'oscillogramme d'un dipôle série (R1 = 40 Ω pour lire le courant), la période occupe 10 divisions à 1 ms/div, soit T = 10 ms et ω = 628,3 rad/s.\nLes amplitudes se lisent en divisions : Um = 3 V pour la tension, U1m = 2 V pour la tension image du courant, d'où Im = 2/40 = 0,05 A.\nLe décalage d'une division donne |φ| = π/5 ; la tension atteignant son maximum avant le courant, u est en avance : φ = +π/5, et i = 0,05·cos(628,3t − π/5).\nLa même démarche, appliquée à un dipôle RC dans l'exercice 5, donne Z = 100 Ω et une capacité C = 2,73 × 10⁻⁵ F ; la documentation rappelle enfin que les circuits RLC sont utilisés comme filtres de fréquence et transformateurs d'impédance, le circuit parallèle étant le « circuit bouchon » des récepteurs.",
+      "conceptExplanation": "Méthode complète sur un exemple : sur l'oscillogramme d'un dipôle série (R1 = 40 Ω pour lire le courant), la période occupe 10 divisions à 1 ms/div, soit T = 10 ms et ω = 628,3 rad/s.\nLes amplitudes se lisent en divisions : Um = 3 V pour la tension, U1m = 2 V pour la tension image du courant, d'où Im = 2/40 = 0,05 A.\nLe décalage d'une division donne |φ| = π/5 ; la tension atteignant son maximum avant le courant, u est en avance : φ = +π/5, et i = 0,05·cos(628,3t − π/5).\nLa même démarche, appliquée à un dipôle RC (R = 40 Ω, U = 7,1 V, I = 0,071 A, ω ≈ 400 rad/s), donne Z = 100 Ω et une capacité C = 2,73 × 10⁻⁵ F ; enfin, les circuits RLC sont utilisés comme filtres de fréquence et transformateurs d'impédance, le circuit parallèle étant le « circuit bouchon » des récepteurs.",
       "keyRule": "Oscillogramme : T en divisions × balayage, amplitudes en divisions × sensibilité, φ = 2π × décalage/période.",
       "formulas": [
         {
           "name": "Intensité maximale par la tension image",
           "formula": "I_m = \\frac{U_{1m}}{R_1}",
-          "note": "La tension aux bornes d'un résistor connu donne le courant (exercice 4)."
+          "note": "La tension aux bornes d'un résistor connu donne le courant."
         },
         {
           "name": "Capacité tirée de l'impédance (dipôle RC)",
           "formula": "C = \\frac{1}{\\omega \\sqrt{Z^2 - R^2}}",
-          "note": "Application de l'exercice 5 : C = 2,73 × 10⁻⁵ F."
+          "note": "Exemple : Z = 100 Ω, R = 40 Ω et ω ≈ 400 rad/s donnent C ≈ 2,73 × 10⁻⁵ F."
         }
       ],
       "workedExample": {
-        "title": "L'exercice 4 : écrire i(t) à partir de l'oscillogramme",
+        "title": "Écrire i(t) à partir d'un oscillogramme",
         "statement": "Un dipôle série contenant R1 = 40 Ω est alimenté par u = Um·cos(ωt). L'oscillogramme (1 ms/div ; 1 V/div) montre une période de 10 div, Um = 3 div, U1m = 2 div et un décalage de 1 div, u atteignant son maximum avant i. Établis l'expression de i(t).",
         "methodSteps": [
           "T = 10 ms donne ω = 2π/T = 628,3 rad/s.",
           "Im = U1m/R1 = 2/40 = 0,05 A.",
           "Décalage d'un dixième de période : |φ| = π/5, et u est en avance, donc i = 0,05·cos(628,3t − π/5)."
         ],
-        "conclusion": "C'est l'expression finale de la solution de l'exercice 4."
+        "conclusion": "T = 10 ms donc ω = 2π/T ≈ 628,3 rad/s ; Um = 3 V ; Im = U1m/R1 = 2/40 = 0,05 A ; |φ| = 2π × 1/10 = π/5, et u est en avance. D'où i(t) = 0,05·cos(628,3t − π/5) (en ampères)."
       },
       "structuredSteps": [
         {
@@ -1236,7 +1236,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "stepTitle": "Lire la période et la pulsation",
           "stepTheme": "Lire la période et la pulsation",
           "stepBadge": "Lire la période et la pulsation",
-          "paragraphText": "La période se lit en nombre de divisions multiplié par le balayage (vitesse de balayage horizontal).\nDans l'exercice 4 : 10 divisions à 1,0 ms/div donnent T = 10 ms, d'où ω = 628,3 rad/s.",
+          "paragraphText": "La période se lit en nombre de divisions multiplié par le balayage (vitesse de balayage horizontal).\nExemple : 10 divisions à 1,0 ms/div donnent T = 10 ms, d'où ω = 628,3 rad/s.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p06_q1",
             "type": "mcq",
@@ -1248,7 +1248,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "T = 10 ms et ω = 100 rad/s"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Questions 1.1 et 1.2 de l'exercice 4 : ω = 2π/T."
+            "explanation": "T = 10 × 1,0 ms = 10 ms, puis ω = 2π/T = 2π/0,01 ≈ 628,3 rad/s."
           }
         },
         {
@@ -1257,7 +1257,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "stepTitle": "Lire les valeurs maximales",
           "stepTheme": "Lire les valeurs maximales",
           "stepBadge": "Lire les valeurs maximales",
-          "paragraphText": "Les amplitudes se lisent en divisions verticales multipliées par la sensibilité de chaque voie.\nDans l'exercice 4 : Um = 3 div × 1 V/div = 3 V, et la tension aux bornes de R1 atteint U1m = 2 V.",
+          "paragraphText": "Les amplitudes se lisent en divisions verticales multipliées par la sensibilité de chaque voie.\nExemple : Um = 3 div × 1 V/div = 3 V, et la tension aux bornes de R1 atteint U1m = 2 div × 1 V/div = 2 V.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p06_q2",
             "type": "mcq",
@@ -1269,7 +1269,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "1 V"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Question 2.1 de l'exercice 4 : amplitude = nombre de divisions × sensibilité verticale."
+            "explanation": "Amplitude = nombre de divisions × sensibilité verticale = 3 × 1,0 = 3 V."
           }
         },
         {
@@ -1278,7 +1278,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "stepTitle": "Le courant par la tension aux bornes d'un résistor",
           "stepTheme": "Le courant par la tension aux bornes d'un résistor",
           "stepBadge": "Le courant par la tension aux bornes d'un résistor",
-          "paragraphText": "On ne visualise pas directement un courant : on utilise la tension aux bornes d'un résistor connu du circuit série.\nComme u1 = R1·i, on en déduit Im = U1m/R1 = 0,05 A dans l'exercice 4.",
+          "paragraphText": "On ne visualise pas directement un courant : on utilise la tension aux bornes d'un résistor connu du circuit série.\nComme u1 = R1·i, on en déduit Im = U1m/R1, par exemple 2 V / 40 Ω = 0,05 A.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p06_q3",
             "type": "mcq",
@@ -1290,7 +1290,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "20 A"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Im = U1m/R1 : question 2.2 de l'exercice 4."
+            "explanation": "Im = U1m/R1 = 2/40 = 0,05 A."
           }
         },
         {
@@ -1299,7 +1299,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "stepTitle": "Le signe de φ : qui atteint son maximum en premier ?",
           "stepTheme": "Le signe de φ : qui atteint son maximum en premier ?",
           "stepBadge": "Le signe de φ : qui atteint son maximum en premier ?",
-          "paragraphText": "Dans l'exercice 4, la sinusoïde de la tension atteint son maximum avant celle du courant : u est en avance sur i.\nLe déphasage est donc positif, φ = +π/5, et le courant s'écrit avec un retard : i = Im·cos(ωt − φ).",
+          "paragraphText": "Exemple : la sinusoïde de la tension atteint son maximum avant celle du courant : u est en avance sur i.\nLe déphasage est donc positif, par exemple φ = +π/5, et le courant s'écrit avec un retard : i = Im·cos(ωt − φ).",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p06_q4",
             "type": "mcq",
@@ -1311,20 +1311,20 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "φ > 0 : u est en avance sur i"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est le raisonnement de la question 3 de l'exercice 4, donnant φ = +π/5."
+            "explanation": "Si u atteint son maximum en premier, u est en avance sur i : φ > 0."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice 5 : retrouver une capacité par l'impédance",
-          "stepTheme": "L'exercice 5 : retrouver une capacité par l'impédance",
-          "stepBadge": "L'exercice 5 : retrouver une capacité par l'impédance",
-          "paragraphText": "Pour le dipôle RC de l'exercice 5 (R = 40 Ω), les mesures donnent U = 7,1 V et I = 0,071 A, soit Z = 100 Ω.\nEn isolant le terme capacitif dans Z² = R² + (1/(Cω))², la solution obtient C = 2,73 × 10⁻⁵ F.",
+          "stepTitle": "Retrouver une capacité par l'impédance",
+          "stepTheme": "Retrouver une capacité par l'impédance",
+          "stepBadge": "Retrouver une capacité par l'impédance",
+          "paragraphText": "Exemple : pour un dipôle RC (R = 40 Ω) alimenté à la pulsation ω ≈ 400 rad/s, les mesures donnent U = 7,1 V et I = 0,071 A, soit Z = 100 Ω.\nEn isolant le terme capacitif dans Z² = R² + (1/(Cω))², on obtient C = 2,73 × 10⁻⁵ F.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p06_q5",
             "type": "mcq",
-            "prompt": "La capacité du condensateur déterminée dans l'exercice 5 vaut environ :",
+            "prompt": "Un dipôle RC série (R = 40 Ω), alimenté à la pulsation ω = 400 rad/s, a une impédance Z = 100 Ω. La capacité du condensateur vaut environ :",
             "options": [
               "2,73 × 10⁻⁵ F",
               "5,0 µF",
@@ -1332,20 +1332,20 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "100 µF"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le résultat de la question 4 de l'exercice 5 ; 5,0 µF est la capacité de l'exercice 4, déjà connue."
+            "explanation": "1/(Cω) = √(Z² − R²) = √(100² − 40²) ≈ 91,7 Ω, donc C = 1/(400 × 91,7) ≈ 2,73 × 10⁻⁵ F."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "propriete",
-          "stepTitle": "Les circuits RLC comme filtres (documentation)",
-          "stepTheme": "Les circuits RLC comme filtres (documentation)",
-          "stepBadge": "Les circuits RLC comme filtres (documentation)",
-          "paragraphText": "La documentation indique que les circuits RLC sont généralement utilisés pour réaliser des filtres de fréquence ou des transformateurs d'impédance.\nLe circuit RLC parallèle, appelé « circuit bouchon », réduit à zéro certaines fréquences indésirables, par exemple pour éliminer les parasites dans un récepteur.",
+          "stepTitle": "Les circuits RLC comme filtres",
+          "stepTheme": "Les circuits RLC comme filtres",
+          "stepBadge": "Les circuits RLC comme filtres",
+          "paragraphText": "Les circuits RLC sont généralement utilisés pour réaliser des filtres de fréquence ou des transformateurs d'impédance.\nLe circuit RLC parallèle, appelé « circuit bouchon », réduit à zéro certaines fréquences indésirables, par exemple pour éliminer les parasites dans un récepteur.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p06_q6",
             "type": "mcq",
-            "prompt": "D'après la documentation, le circuit RLC parallèle est appelé « circuit bouchon » car il :",
+            "prompt": "Le circuit RLC parallèle est appelé « circuit bouchon » car il :",
             "options": [
               "Amplifie toutes les fréquences",
               "Réduit à zéro certaines fréquences souvent indésirables",
@@ -1353,7 +1353,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "Transforme le courant en chaleur"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'application citée dans la documentation (Wikipédia, circuit RLC)."
+            "explanation": "Le circuit bouchon « bouche » le passage de certaines fréquences : il sert à éliminer des parasites dans un récepteur."
           }
         }
       ],
@@ -1369,7 +1369,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "T = 10 ms et ω = 100 rad/s"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Questions 1.1 et 1.2 de l'exercice 4 : ω = 2π/T."
+          "explanation": "T = 10 × 1,0 ms = 10 ms, puis ω = 2π/T = 2π/0,01 ≈ 628,3 rad/s."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p06_q2",
@@ -1382,7 +1382,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "1 V"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Question 2.1 de l'exercice 4 : amplitude = nombre de divisions × sensibilité verticale."
+          "explanation": "Amplitude = nombre de divisions × sensibilité verticale = 3 × 1,0 = 3 V."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p06_q3",
@@ -1395,7 +1395,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "20 A"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Im = U1m/R1 : question 2.2 de l'exercice 4."
+          "explanation": "Im = U1m/R1 = 2/40 = 0,05 A."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p06_q4",
@@ -1408,12 +1408,12 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "φ > 0 : u est en avance sur i"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est le raisonnement de la question 3 de l'exercice 4, donnant φ = +π/5."
+          "explanation": "Si u atteint son maximum en premier, u est en avance sur i : φ > 0."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p06_q5",
           "type": "mcq",
-          "prompt": "La capacité du condensateur déterminée dans l'exercice 5 vaut environ :",
+          "prompt": "Un dipôle RC série (R = 40 Ω), alimenté à la pulsation ω = 400 rad/s, a une impédance Z = 100 Ω. La capacité du condensateur vaut environ :",
           "options": [
             "2,73 × 10⁻⁵ F",
             "5,0 µF",
@@ -1421,12 +1421,12 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "100 µF"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le résultat de la question 4 de l'exercice 5 ; 5,0 µF est la capacité de l'exercice 4, déjà connue."
+          "explanation": "1/(Cω) = √(Z² − R²) = √(100² − 40²) ≈ 91,7 Ω, donc C = 1/(400 × 91,7) ≈ 2,73 × 10⁻⁵ F."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p06_q6",
           "type": "mcq",
-          "prompt": "D'après la documentation, le circuit RLC parallèle est appelé « circuit bouchon » car il :",
+          "prompt": "Le circuit RLC parallèle est appelé « circuit bouchon » car il :",
           "options": [
             "Amplifie toutes les fréquences",
             "Réduit à zéro certaines fréquences souvent indésirables",
@@ -1434,7 +1434,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "Transforme le courant en chaleur"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'application citée dans la documentation (Wikipédia, circuit RLC)."
+          "explanation": "Le circuit bouchon « bouche » le passage de certaines fréquences : il sert à éliminer des parasites dans un récepteur."
         }
       ]
     }

@@ -133,7 +133,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_q5",
             "type": "mcq",
-            "prompt": "Dans l'exemple de la leçon, les deux caractères étudiés sur les 100 ménages sont :",
+            "prompt": "Une étude porte sur $100$ ménages : on relève pour chacun le nombre d'enfants $X$ et le nombre de pièces $Y$ de l'appartement occupé. Les deux caractères étudiés sont :",
             "options": [
               "Le nombre d'enfants et le nombre de pièces de l'appartement",
               "Le nombre d'enfants et le loyer de l'appartement",
@@ -141,7 +141,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
               "Le nombre d'enfants et l'âge des parents"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'énoncé de l'exemple le dit : $X$ est le nombre d'enfants et $Y$ le nombre de pièces de l'appartement occupé."
+            "explanation": "$X$ est le nombre d'enfants et $Y$ le nombre de pièces de l'appartement occupé : deux caractères quantitatifs."
           }
         },
         {
@@ -222,7 +222,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_q5",
           "type": "mcq",
-          "prompt": "Dans l'exemple de la leçon, les deux caractères étudiés sur les 100 ménages sont :",
+          "prompt": "Une étude porte sur $100$ ménages : on relève pour chacun le nombre d'enfants $X$ et le nombre de pièces $Y$ de l'appartement occupé. Les deux caractères étudiés sont :",
           "options": [
             "Le nombre d'enfants et le nombre de pièces de l'appartement",
             "Le nombre d'enfants et le loyer de l'appartement",
@@ -230,7 +230,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
             "Le nombre d'enfants et l'âge des parents"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'énoncé de l'exemple le dit : $X$ est le nombre d'enfants et $Y$ le nombre de pièces de l'appartement occupé."
+          "explanation": "$X$ est le nombre d'enfants et $Y$ le nombre de pièces de l'appartement occupé : deux caractères quantitatifs."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_q6",
@@ -590,14 +590,14 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "methode",
-          "stepTitle": "Le point moyen de l'exercice de maison",
-          "stepTheme": "Le point moyen de l'exercice de maison",
-          "stepBadge": "Le point moyen de l'exercice de maison",
-          "paragraphText": "• Exercice de maison de la leçon : $x_i$ prend les valeurs $0, 1, 2, 3, 4, 5, 6, 7, 8$ et $y_i$ les valeurs $160, 110, 100, 72, 36, 29, 20, 10, 3$.\nLa série compte $9$ couples.\nOn applique la définition du point moyen aux deux listes de valeurs.",
+          "stepTitle": "Calculer un point moyen",
+          "stepTheme": "Calculer un point moyen",
+          "stepBadge": "Calculer un point moyen",
+          "paragraphText": "• Exemple : $x_i$ prend les valeurs $0, 1, 2, 3, 4, 5, 6, 7, 8$ et $y_i$ les valeurs $160, 110, 100, 72, 36, 29, 20, 10, 3$.\nLa série compte $9$ couples.\nOn applique la définition du point moyen aux deux listes de valeurs.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p03_q5",
             "type": "mcq",
-            "prompt": "Pour la série de l'exercice de maison ($x_i$ de $0$ à $8$ ; $y_i$ : $160, 110, 100, 72, 36, 29, 20, 10, 3$), le point moyen est :",
+            "prompt": "Pour la série ($x_i$ de $0$ à $8$ ; $y_i$ : $160, 110, 100, 72, 36, 29, 20, 10, 3$), le point moyen est :",
             "options": [
               "$G(4 ; 60)$",
               "$G(60 ; 4)$",
@@ -686,7 +686,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p03_q5",
           "type": "mcq",
-          "prompt": "Pour la série de l'exercice de maison ($x_i$ de $0$ à $8$ ; $y_i$ : $160, 110, 100, 72, 36, 29, 20, 10, 3$), le point moyen est :",
+          "prompt": "Pour la série ($x_i$ de $0$ à $8$ ; $y_i$ : $160, 110, 100, 72, 36, 29, 20, 10, 3$), le point moyen est :",
           "options": [
             "$G(4 ; 60)$",
             "$G(60 ; 4)$",
@@ -869,14 +869,14 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         {
           "stepNumber": 7,
           "stepKind": "exemple",
-          "stepTitle": "La droite de Mayer des nouveau-nés (exercice 1 de renforcement)",
-          "stepTheme": "La droite de Mayer des nouveau-nés (exercice 1 de renforcement)",
-          "stepBadge": "La droite de Mayer des nouveau-nés (exercice 1 de renforcement)",
-          "paragraphText": "• L'exercice 1 de renforcement donne la taille moyenne des nouveau-nés selon l'âge gestationnel, en $16$ points.\nLe partage en deux sous-nuages de $8$ points donne $G_1(33{,}5 ; 49{,}65)$ et $G_2(41{,}5 ; 52{,}625)$.\nLe coefficient directeur vaut $a = \\frac{52{,}625 - 49{,}65}{41{,}5 - 33{,}5} = 0{,}372$ et $b = 49{,}65 - 0{,}372 \\times 33{,}5 = 37{,}188$.",
+          "stepTitle": "La droite de Mayer de la taille des nouveau-nés",
+          "stepTheme": "La droite de Mayer de la taille des nouveau-nés",
+          "stepBadge": "La droite de Mayer de la taille des nouveau-nés",
+          "paragraphText": "• Exemple : on relève la taille moyenne des nouveau-nés selon l'âge gestationnel, en $16$ points.\nLe partage en deux sous-nuages de $8$ points donne $G_1(33{,}5 ; 49{,}65)$ et $G_2(41{,}5 ; 52{,}625)$.\nLe coefficient directeur vaut $a = \\frac{52{,}625 - 49{,}65}{41{,}5 - 33{,}5} = 0{,}372$ et $b = 49{,}65 - 0{,}372 \\times 33{,}5 = 37{,}188$.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p04_q7",
             "type": "mcq",
-            "prompt": "Dans l'exercice 1 de renforcement (nouveau-nés), une équation de la droite d'ajustement $(G_1G_2)$ est :",
+            "prompt": "Pour la taille des nouveau-nés selon l'âge gestationnel, les points moyens des deux sous-nuages sont $G_1(33{,}5 ; 49{,}65)$ et $G_2(41{,}5 ; 52{,}625)$. Une équation de la droite $(G_1G_2)$ est :",
             "options": [
               "$y = 0{,}372x + 37{,}188$",
               "$y = 37{,}188x + 0{,}372$",
@@ -884,7 +884,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
               "$y = 2{,}975x + 8$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $a = 0{,}372$ et $b = 37{,}188$, la droite $(G_1G_2)$ a pour équation $y = 0{,}372x + 37{,}188$, comme dans la solution de l'exercice."
+            "explanation": "Avec $a = 0{,}372$ et $b = 37{,}188$, la droite $(G_1G_2)$ a pour équation $y = 0{,}372x + 37{,}188$."
           }
         }
       ],
@@ -970,7 +970,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p04_q7",
           "type": "mcq",
-          "prompt": "Dans l'exercice 1 de renforcement (nouveau-nés), une équation de la droite d'ajustement $(G_1G_2)$ est :",
+          "prompt": "Pour la taille des nouveau-nés selon l'âge gestationnel, les points moyens des deux sous-nuages sont $G_1(33{,}5 ; 49{,}65)$ et $G_2(41{,}5 ; 52{,}625)$. Une équation de la droite $(G_1G_2)$ est :",
           "options": [
             "$y = 0{,}372x + 37{,}188$",
             "$y = 37{,}188x + 0{,}372$",
@@ -978,7 +978,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
             "$y = 2{,}975x + 8$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $a = 0{,}372$ et $b = 37{,}188$, la droite $(G_1G_2)$ a pour équation $y = 0{,}372x + 37{,}188$, comme dans la solution de l'exercice."
+          "explanation": "Avec $a = 0{,}372$ et $b = 37{,}188$, la droite $(G_1G_2)$ a pour équation $y = 0{,}372x + 37{,}188$."
         }
       ]
     },
@@ -1045,7 +1045,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p05_q2",
             "type": "mcq",
-            "prompt": "La covariance de la série des exploitations agricoles vaut :",
+            "prompt": "Pour $8$ exploitations agricoles, la somme des produits $x_i y_i$ vaut $1507$ et le point moyen est $G(4{,}575 ; 36)$. La covariance vaut :",
             "options": [
               "$164{,}7$",
               "$23{,}675$",
@@ -1053,7 +1053,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
               "$353{,}075$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "$\\mathrm{Cov}(X, Y) = 188{,}375 - 164{,}7 = 23{,}675$, comme dans la solution de l'exercice de fixation de la leçon."
+            "explanation": "$\\mathrm{Cov}(X, Y) = 188{,}375 - 164{,}7 = 23{,}675$."
           }
         },
         {
@@ -1108,7 +1108,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p05_q5",
             "type": "mcq",
-            "prompt": "Le coefficient de corrélation linéaire de la série des exploitations agricoles vaut environ :",
+            "prompt": "Pour une série d'exploitations agricoles, $\\mathrm{Cov}(X, Y) = 23{,}675$, $V(X) \\approx 4{,}16$ et $V(Y) = 157{,}25$. Le coefficient de corrélation linéaire vaut environ :",
             "options": [
               "$0{,}92$",
               "$0{,}50$",
@@ -1116,7 +1116,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
               "$23{,}675$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$r = \\frac{23{,}675}{\\sqrt{4{,}16 \\times 157{,}25}} \\approx 0{,}92$, comme dans la solution de l'exercice de fixation. La valeur $23{,}675$ est la covariance, pas $r$."
+            "explanation": "$r = \\frac{23{,}675}{\\sqrt{4{,}16 \\times 157{,}25}} \\approx 0{,}92$. La valeur $23{,}675$ est la covariance, pas $r$."
           }
         },
         {
@@ -1158,7 +1158,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p05_q2",
           "type": "mcq",
-          "prompt": "La covariance de la série des exploitations agricoles vaut :",
+          "prompt": "Pour $8$ exploitations agricoles, la somme des produits $x_i y_i$ vaut $1507$ et le point moyen est $G(4{,}575 ; 36)$. La covariance vaut :",
           "options": [
             "$164{,}7$",
             "$23{,}675$",
@@ -1166,7 +1166,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
             "$353{,}075$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "$\\mathrm{Cov}(X, Y) = 188{,}375 - 164{,}7 = 23{,}675$, comme dans la solution de l'exercice de fixation de la leçon."
+          "explanation": "$\\mathrm{Cov}(X, Y) = 188{,}375 - 164{,}7 = 23{,}675$."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p05_q3",
@@ -1197,7 +1197,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p05_q5",
           "type": "mcq",
-          "prompt": "Le coefficient de corrélation linéaire de la série des exploitations agricoles vaut environ :",
+          "prompt": "Pour une série d'exploitations agricoles, $\\mathrm{Cov}(X, Y) = 23{,}675$, $V(X) \\approx 4{,}16$ et $V(Y) = 157{,}25$. Le coefficient de corrélation linéaire vaut environ :",
           "options": [
             "$0{,}92$",
             "$0{,}50$",
@@ -1205,7 +1205,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
             "$23{,}675$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$r = \\frac{23{,}675}{\\sqrt{4{,}16 \\times 157{,}25}} \\approx 0{,}92$, comme dans la solution de l'exercice de fixation. La valeur $23{,}675$ est la covariance, pas $r$."
+          "explanation": "$r = \\frac{23{,}675}{\\sqrt{4{,}16 \\times 157{,}25}} \\approx 0{,}92$. La valeur $23{,}675$ est la covariance, pas $r$."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p05_q6",
@@ -1227,7 +1227,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
       "order": 6,
       "title": "Les droites de régression et l'estimation",
       "summary": "Déterminer les droites de régression de Y en X et de X en Y par les moindres carrés, puis estimer une valeur inconnue.",
-      "conceptExplanation": "On suppose qu'il y a une forte corrélation entre les caractères $X$ et $Y$. La droite de régression de $Y$ en $X$ par la méthode des moindres carrés est la droite $(D)$ d'équation $y = ax + b$ avec $a = \\frac{\\mathrm{Cov}(X, Y)}{V(X)}$ et $b = \\bar{y} - a\\bar{x}$. La droite de régression de $X$ en $Y$ est la droite $(D')$ d'équation $x = a'y + b'$ avec $a' = \\frac{\\mathrm{Cov}(X, Y)}{V(Y)}$ et $b' = \\bar{x} - a'\\bar{y}$. Les deux droites passent par le point moyen $G$ du nuage, et leurs coefficients vérifient $aa' = r^2$.\nPour la série des exploitations : $(D) : y = 5{,}69x + 9{,}97$ et $(D') : x = 0{,}15y - 0{,}83$.\nEstimation : la droite d'ajustement tracée permet graphiquement une estimation de $y$ connaissant $x$ (ou de $x$ connaissant $y$), et son équation permet de la calculer. Pour le site de vente en ligne de l'exercice 2 de la leçon, la droite de régression de $Y$ en $X$ est $y = 0{,}027x + 87{,}63$, ce qui estime le chiffre d'affaires à $492{,}63$ pour $15000$ commandes.",
+      "conceptExplanation": "On suppose qu'il y a une forte corrélation entre les caractères $X$ et $Y$. La droite de régression de $Y$ en $X$ par la méthode des moindres carrés est la droite $(D)$ d'équation $y = ax + b$ avec $a = \\frac{\\mathrm{Cov}(X, Y)}{V(X)}$ et $b = \\bar{y} - a\\bar{x}$. La droite de régression de $X$ en $Y$ est la droite $(D')$ d'équation $x = a'y + b'$ avec $a' = \\frac{\\mathrm{Cov}(X, Y)}{V(Y)}$ et $b' = \\bar{x} - a'\\bar{y}$. Les deux droites passent par le point moyen $G$ du nuage, et leurs coefficients vérifient $aa' = r^2$.\nPour une série d'exploitations agricoles : $(D) : y = 5{,}69x + 9{,}97$ et $(D') : x = 0{,}15y - 0{,}83$.\nEstimation : la droite d'ajustement tracée permet graphiquement une estimation de $y$ connaissant $x$ (ou de $x$ connaissant $y$), et son équation permet de la calculer. Pour un site de vente en ligne, la droite de régression de $Y$ en $X$ est $y = 0{,}027x + 87{,}63$, ce qui estime le chiffre d'affaires à $492{,}63$ pour $15000$ commandes.",
       "keyRule": "Régression de Y en X : $a = \\frac{\\mathrm{Cov}(X, Y)}{V(X)}$ ; l'équation de la droite donne ensuite l'estimation cherchée.",
       "formulas": [
         {
@@ -1244,8 +1244,8 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Les deux droites de régression du site de vente en ligne (exercice 2, partie B)",
-        "statement": "Pour le site de vente en ligne de l'exercice 2 (X = nombre de commandes, Y = chiffre d'affaires mensuel), on a $\\bar{x} = 9254{,}17$, $\\bar{y} = 337{,}5$, $\\mathrm{Cov}(X, Y) = 77947{,}9$, $V(X) = 2878824{,}824$ et $V(Y) = 2181{,}254$, avec $r = 0{,}98$. Détermine une équation de la droite de régression de Y en X et une équation de la droite de régression de X en Y par la méthode des moindres carrés.",
+        "title": "Les deux droites de régression d'un site de vente en ligne",
+        "statement": "Pour un site de vente en ligne (X = nombre de commandes, Y = chiffre d'affaires mensuel), on a $\\bar{x} = 9254{,}17$, $\\bar{y} = 337{,}5$, $\\mathrm{Cov}(X, Y) = 77947{,}9$, $V(X) = 2878824{,}824$ et $V(Y) = 2181{,}254$, avec $r = 0{,}98$. Détermine une équation de la droite de régression de Y en X et une équation de la droite de régression de X en Y par la méthode des moindres carrés.",
         "methodSteps": [
           "Il y a une forte corrélation ($r = 0{,}98$) : les droites de régression ont un sens.",
           "Droite de $Y$ en $X$ : $a = \\frac{77947{,}9}{2878824{,}824} = 0{,}027$ et $b = 337{,}5 - 0{,}027 \\times 9254{,}17 = 87{,}63$.",
@@ -1302,11 +1302,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "stepTitle": "La droite de régression de Y en X des exploitations",
           "stepTheme": "La droite de régression de Y en X des exploitations",
           "stepBadge": "La droite de régression de Y en X des exploitations",
-          "paragraphText": "• Pour la série des exploitations : $\\mathrm{Cov}(X, Y) = 23{,}675$ et $V(X) = 4{,}16$ (valeur utilisée dans le calcul de la leçon).\nDonc $a = \\frac{23{,}675}{4{,}16} = 5{,}69$ et $b = 36 - 5{,}69 \\times 4{,}575 = 9{,}97$.\nLa droite $(D)$ est ainsi entièrement déterminée.",
+          "paragraphText": "• Pour la série des exploitations : $\\mathrm{Cov}(X, Y) = 23{,}675$ et $V(X) = 4{,}16$, avec le point moyen $G(4{,}575 ; 36)$.\nDonc $a = \\frac{23{,}675}{4{,}16} = 5{,}69$ et $b = 36 - 5{,}69 \\times 4{,}575 = 9{,}97$.\nLa droite $(D)$ est ainsi entièrement déterminée.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p06_q3",
             "type": "mcq",
-            "prompt": "Une équation de la droite de régression de $Y$ en $X$ de la série des exploitations est :",
+            "prompt": "Pour une série de point moyen $G(4{,}575 ; 36)$, avec $\\mathrm{Cov}(X, Y) = 23{,}675$ et $V(X) = 4{,}16$, une équation de la droite de régression de $Y$ en $X$ est :",
             "options": [
               "$y = 0{,}15x - 0{,}83$",
               "$y = 5{,}69x + 36$",
@@ -1314,7 +1314,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
               "$y = 5{,}69x + 9{,}97$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Avec $a = 5{,}69$ et $b = 9{,}97$, on obtient $(D) : y = 5{,}69x + 9{,}97$, comme dans la solution de l'exercice de fixation."
+            "explanation": "Avec $a = 5{,}69$ et $b = 9{,}97$, on obtient $(D) : y = 5{,}69x + 9{,}97$."
           }
         },
         {
@@ -1365,7 +1365,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "stepTitle": "Estimer le chiffre d'affaires pour 15 000 commandes (moindres carrés)",
           "stepTheme": "Estimer le chiffre d'affaires pour 15 000 commandes (moindres carrés)",
           "stepBadge": "Estimer le chiffre d'affaires pour 15 000 commandes (moindres carrés)",
-          "paragraphText": "• Exercice 2 de la leçon : la droite de régression de $Y$ en $X$ du site de vente en ligne est $y = 0{,}027x + 87{,}63$.\nPour $15000$ commandes, on remplace $x$ par $15000$ dans cette équation.\nPar la méthode de Mayer, la même estimation donnait $y = 0{,}028 \\times 15000 + 78 = 498$.",
+          "paragraphText": "• Exemple : la droite de régression de $Y$ en $X$ d'un site de vente en ligne est $y = 0{,}027x + 87{,}63$.\nPour $15000$ commandes, on remplace $x$ par $15000$ dans cette équation.\nPar la méthode de Mayer, la même estimation donnait $y = 0{,}028 \\times 15000 + 78 = 498$.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p06_q6",
             "type": "mcq",
@@ -1377,20 +1377,20 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
               "$87630$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "$y = 0{,}027 \\times 15000 + 87{,}63 = 405 + 87{,}63 = 492{,}63$, soit un chiffre d'affaires d'environ $492630000$ francs d'après la solution de l'exercice."
+            "explanation": "$y = 0{,}027 \\times 15000 + 87{,}63 = 405 + 87{,}63 = 492{,}63$ (en millions de francs, soit environ $492630000$ francs)."
           }
         },
         {
           "stepNumber": 7,
           "stepKind": "exemple",
-          "stepTitle": "La pluviométrie est-elle liée à la température ? (situation complexe)",
-          "stepTheme": "La pluviométrie est-elle liée à la température ? (situation complexe)",
-          "stepBadge": "La pluviométrie est-elle liée à la température ? (situation complexe)",
-          "paragraphText": "• Situation d'apprentissage traitée en situation complexe : $X$ est la pluviométrie et $Y$ la température, relevées sur $12$ mois.\nLe point moyen est $G(36{,}333 ; 17{,}333)$, la covariance vaut $-127{,}26$ et le coefficient de corrélation $r = -0{,}884$ : comme $0{,}87 \\leq |r| < 1$, il y a une bonne corrélation linéaire, la pluviométrie est donc liée à la température.\nLa droite de régression de $Y$ en $X$ est $y = -0{,}233x + 25{,}798$ ; pour la température d'octobre 2019, $y = 32$, on obtient $x = \\frac{32 - 25{,}798}{-0{,}233} \\approx -26{,}62$, valeur impossible pour une pluviométrie.",
+          "stepTitle": "La pluviométrie est-elle liée à la température ?",
+          "stepTheme": "La pluviométrie est-elle liée à la température ?",
+          "stepBadge": "La pluviométrie est-elle liée à la température ?",
+          "paragraphText": "• Exemple : $X$ est la pluviométrie et $Y$ la température, relevées sur $12$ mois.\nLe point moyen est $G(36{,}333 ; 17{,}333)$, la covariance vaut $-127{,}26$ et le coefficient de corrélation $r = -0{,}884$ : comme $0{,}87 \\leq |r| < 1$, il y a une bonne corrélation linéaire, la pluviométrie est donc liée à la température.\nLa droite de régression de $Y$ en $X$ est $y = -0{,}233x + 25{,}798$ ; pour une température de $32$ °C, on obtient $x = \\frac{32 - 25{,}798}{-0{,}233} \\approx -26{,}62$, valeur impossible pour une pluviométrie.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p06_q7",
             "type": "mcq",
-            "prompt": "Pour une température moyenne de $32$ °C en octobre 2019, l'estimation de la pluviométrie obtenue par la leçon est :",
+            "prompt": "La droite de régression de la température $Y$ en la pluviométrie $X$ est $y = -0{,}233x + 25{,}798$. Pour une température moyenne de $32$ °C, l'estimation de la pluviométrie est :",
             "options": [
               "Environ $79$ mm",
               "Environ $26{,}62$ mm",
@@ -1398,7 +1398,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
               "Environ $32$ mm"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La bonne corrélation ($r = -0{,}884$) justifie l'estimation par la droite de régression, mais le calcul donne $x \\approx -26{,}62$, impossible pour une pluviométrie : la conclusion de la situation complexe est qu'elle est quasi-nulle."
+            "explanation": "La bonne corrélation ($r = -0{,}884$) justifie l'estimation, mais le calcul donne $x \\approx -26{,}62$, impossible pour une pluviométrie : on conclut qu'elle est quasi-nulle."
           }
         },
         {
@@ -1407,11 +1407,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "stepTitle": "Le don du club littéraire : la date estimée par les moindres carrés",
           "stepTheme": "Le don du club littéraire : la date estimée par les moindres carrés",
           "stepBadge": "Le don du club littéraire : la date estimée par les moindres carrés",
-          "paragraphText": "• Situation complexe de la leçon : le nombre d'adhérents du club littéraire suit les rangs des mois de 2020, et une ONG promet une aide si le nombre d'adhérents dépasse $3000$.\nPar les moindres carrés (classes de TA1) : $\\bar{x} = 6{,}5$, $\\bar{y} = 1574{,}167$, $V(X) = 11{,}917$ et $\\mathrm{Cov}(X, Y) = 1025{,}4145$.\nLa droite de régression de $Y$ en $X$ est $y = 86{,}046x + 1014{,}868$ ; pour $y = 3000$, on obtient $x \\approx 23{,}07$, soit le rang $24$.",
+          "paragraphText": "• Exemple : le nombre d'adhérents d'un club littéraire suit les rangs des mois depuis janvier 2020, et une ONG promet une aide si le nombre d'adhérents dépasse $3000$.\nPar les moindres carrés : $\\bar{x} = 6{,}5$, $\\bar{y} = 1574{,}167$, $V(X) = 11{,}917$ et $\\mathrm{Cov}(X, Y) = 1025{,}4145$.\nLa droite de régression de $Y$ en $X$ est $y = 86{,}046x + 1014{,}868$ ; pour $y = 3000$, on obtient $x \\approx 23{,}07$, soit le rang $24$.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p06_q8",
             "type": "mcq",
-            "prompt": "D'après la résolution par les moindres carrés de la situation complexe, la date probable de réception du don (seuil de $3000$ adhérents) est :",
+            "prompt": "Le nombre d'adhérents d'un club, selon le rang $x$ du mois depuis janvier 2020, suit la droite $y = 86{,}046x + 1014{,}868$. Une aide est promise au-delà de $3000$ adhérents. La date probable de réception de l'aide est :",
             "options": [
               "Mars 2022",
               "Décembre 2021",
@@ -1419,7 +1419,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
               "Juin 2022"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le rang cherché est sensiblement égal à $24$ : le 24e mois à partir de janvier 2020 est décembre 2021. C'est la conclusion de la résolution par les moindres carrés, celle des classes de TA1."
+            "explanation": "Le rang cherché est sensiblement égal à $24$ : le 24e mois à partir de janvier 2020 est décembre 2021."
           }
         }
       ],
@@ -1453,7 +1453,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p06_q3",
           "type": "mcq",
-          "prompt": "Une équation de la droite de régression de $Y$ en $X$ de la série des exploitations est :",
+          "prompt": "Pour une série de point moyen $G(4{,}575 ; 36)$, avec $\\mathrm{Cov}(X, Y) = 23{,}675$ et $V(X) = 4{,}16$, une équation de la droite de régression de $Y$ en $X$ est :",
           "options": [
             "$y = 0{,}15x - 0{,}83$",
             "$y = 5{,}69x + 36$",
@@ -1461,7 +1461,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
             "$y = 5{,}69x + 9{,}97$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Avec $a = 5{,}69$ et $b = 9{,}97$, on obtient $(D) : y = 5{,}69x + 9{,}97$, comme dans la solution de l'exercice de fixation."
+          "explanation": "Avec $a = 5{,}69$ et $b = 9{,}97$, on obtient $(D) : y = 5{,}69x + 9{,}97$."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p06_q4",
@@ -1500,12 +1500,12 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
             "$87630$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "$y = 0{,}027 \\times 15000 + 87{,}63 = 405 + 87{,}63 = 492{,}63$, soit un chiffre d'affaires d'environ $492630000$ francs d'après la solution de l'exercice."
+          "explanation": "$y = 0{,}027 \\times 15000 + 87{,}63 = 405 + 87{,}63 = 492{,}63$ (en millions de francs, soit environ $492630000$ francs)."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p06_q7",
           "type": "mcq",
-          "prompt": "Pour une température moyenne de $32$ °C en octobre 2019, l'estimation de la pluviométrie obtenue par la leçon est :",
+          "prompt": "La droite de régression de la température $Y$ en la pluviométrie $X$ est $y = -0{,}233x + 25{,}798$. Pour une température moyenne de $32$ °C, l'estimation de la pluviométrie est :",
           "options": [
             "Environ $79$ mm",
             "Environ $26{,}62$ mm",
@@ -1513,12 +1513,12 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
             "Environ $32$ mm"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La bonne corrélation ($r = -0{,}884$) justifie l'estimation par la droite de régression, mais le calcul donne $x \\approx -26{,}62$, impossible pour une pluviométrie : la conclusion de la situation complexe est qu'elle est quasi-nulle."
+          "explanation": "La bonne corrélation ($r = -0{,}884$) justifie l'estimation, mais le calcul donne $x \\approx -26{,}62$, impossible pour une pluviométrie : on conclut qu'elle est quasi-nulle."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p06_q8",
           "type": "mcq",
-          "prompt": "D'après la résolution par les moindres carrés de la situation complexe, la date probable de réception du don (seuil de $3000$ adhérents) est :",
+          "prompt": "Le nombre d'adhérents d'un club, selon le rang $x$ du mois depuis janvier 2020, suit la droite $y = 86{,}046x + 1014{,}868$. Une aide est promise au-delà de $3000$ adhérents. La date probable de réception de l'aide est :",
           "options": [
             "Mars 2022",
             "Décembre 2021",
@@ -1526,7 +1526,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
             "Juin 2022"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le rang cherché est sensiblement égal à $24$ : le 24e mois à partir de janvier 2020 est décembre 2021. C'est la conclusion de la résolution par les moindres carrés, celle des classes de TA1."
+          "explanation": "Le rang cherché est sensiblement égal à $24$ : le 24e mois à partir de janvier 2020 est décembre 2021."
         }
       ]
     }

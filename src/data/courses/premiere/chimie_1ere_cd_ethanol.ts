@@ -35,14 +35,14 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Identifier les composés d'une chaîne de réactions (exercice 1)",
+        "title": "Identifier les composés d'une chaîne de réactions",
         "statement": "On donne la suite : A réagit avec le dihydrogène et donne l'éthylène ; l'éthylène réagit avec l'eau et donne B ; B réagit avec le dioxygène et donne C et de l'eau ; C donne ensuite D, l'acide éthanoïque. Identifie B et C.",
         "methodSteps": [
           "B est le produit de l'hydratation de l'éthylène : c'est donc l'éthanol, $\\mathrm{CH_3-CH_2-OH}$.",
           "C est le premier produit de l'oxydation de l'éthanol, avant l'acide éthanoïque : c'est l'éthanal.",
           "A, qui donne l'éthylène par hydrogénation, est l'acétylène (éthyne), $\\mathrm{CH \\equiv CH}$."
         ],
-        "conclusion": "B est l'éthanol et C est l'éthanal, comme dans la solution de l'exercice 1 du document."
+        "conclusion": "L'hydratation de l'éthylène donne l'alcool B, l'éthanol $\\mathrm{CH_3-CH_2-OH}$ ; son oxydation ménagée par le dioxygène donne C et de l'eau : C est l'éthanal $\\mathrm{CH_3-CHO}$, qui s'oxyde ensuite en acide éthanoïque D."
       },
       "structuredSteps": [
         {
@@ -63,7 +63,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
               "Du dioxygène de l'air"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document indique que le glucose se transforme en éthanol sous l'action des enzymes. L'acide sulfurique est le catalyseur de l'hydratation de l'éthylène, et le cuivre celui de l'oxydation ménagée."
+            "explanation": "Dans la fermentation, ce sont des enzymes (produites par les levures) qui transforment le glucose en éthanol. L'acide sulfurique est le catalyseur de l'hydratation de l'éthylène, et le cuivre celui de l'oxydation ménagée."
           }
         },
         {
@@ -126,7 +126,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
               "De solvant de l'éthanol"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le document précise que l'hydratation a lieu en présence d'acide sulfurique comme catalyseur."
+            "explanation": "L'acide sulfurique accélère l'hydratation de l'éthylène sans être consommé : il est écrit au-dessus de la flèche, c'est un catalyseur."
           }
         },
         {
@@ -156,7 +156,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           "stepTitle": "Le koutoukou, boisson au vin de palme",
           "stepTheme": "Le koutoukou, boisson au vin de palme",
           "stepBadge": "Le koutoukou, boisson au vin de palme",
-          "paragraphText": "Dans la situation d'apprentissage, les élèves visitent un chantier de fabrication du « koutoukou », boisson traditionnelle obtenue à partir du vin de palme.\nIls apprennent que cette boisson contient une dose importante d'éthanol, issu de la fermentation des jus sucrés.",
+          "paragraphText": "Exemple : des élèves visitent un chantier de fabrication du « koutoukou », boisson traditionnelle obtenue à partir du vin de palme.\nIls apprennent que cette boisson contient une dose importante d'éthanol, issu de la fermentation des jus sucrés.",
           "exercise": {
             "id": "premiere_c_chimie_l06_ethanol_p01_q6",
             "type": "mcq",
@@ -168,7 +168,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
               "De la fermentation des jus sucrés"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le vin de palme est un jus sucré : son éthanol vient de la fermentation, comme le montre la situation d'apprentissage du document."
+            "explanation": "Le vin de palme est un jus sucré : son glucose est transformé en éthanol par fermentation, sous l'action des enzymes."
           }
         }
       ],
@@ -184,7 +184,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "Du dioxygène de l'air"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document indique que le glucose se transforme en éthanol sous l'action des enzymes. L'acide sulfurique est le catalyseur de l'hydratation de l'éthylène, et le cuivre celui de l'oxydation ménagée."
+          "explanation": "Dans la fermentation, ce sont des enzymes (produites par les levures) qui transforment le glucose en éthanol. L'acide sulfurique est le catalyseur de l'hydratation de l'éthylène, et le cuivre celui de l'oxydation ménagée."
         },
         {
           "id": "premiere_c_chimie_l06_ethanol_p01_q2",
@@ -223,7 +223,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "De solvant de l'éthanol"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le document précise que l'hydratation a lieu en présence d'acide sulfurique comme catalyseur."
+          "explanation": "L'acide sulfurique accélère l'hydratation de l'éthylène sans être consommé : il est écrit au-dessus de la flèche, c'est un catalyseur."
         },
         {
           "id": "premiere_c_chimie_l06_ethanol_p01_q5",
@@ -249,7 +249,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "De la fermentation des jus sucrés"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le vin de palme est un jus sucré : son éthanol vient de la fermentation, comme le montre la situation d'apprentissage du document."
+          "explanation": "Le vin de palme est un jus sucré : son glucose est transformé en éthanol par fermentation, sous l'action des enzymes."
         }
       ]
     },
@@ -268,7 +268,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Combustion complète de 4,5 g d'éthanol (exercice 5)",
+        "title": "Combustion complète de 4,5 g d'éthanol",
         "statement": "On réalise la combustion complète de $4{,}5$ g d'éthanol dans le dioxygène. Le volume molaire gazeux vaut $22{,}4$ L par mol et la masse molaire de l'éthanol vaut $46$ g par mol. Détermine le volume de dioxygène nécessaire et les masses des produits.",
         "methodSteps": [
           "La quantité d'éthanol vaut $n = \\frac{4{,}5}{46}$ mol, soit environ $0{,}098$ mol.",
@@ -276,7 +276,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           "Masse de dioxyde de carbone : 2 mol par mole d'éthanol, soit $m = 2 \\times n \\times 44$, donc $8{,}61$ g.",
           "Masse d'eau : 3 mol par mole d'éthanol, soit $m = 3 \\times n \\times 18$, donc $5{,}28$ g."
         ],
-        "conclusion": "On retrouve les résultats du corrigé de l'exercice 5 : $6{,}57$ L de dioxygène, $8{,}61$ g de dioxyde de carbone et $5{,}28$ g d'eau."
+        "conclusion": "L'équation est $\\mathrm{C_2H_6O + 3\\,O_2 \\longrightarrow 2\\,CO_2 + 3\\,H_2O}$ et $n = \\frac{4{,}5}{46} \\approx 0{,}098$ mol : il faut $3n \\times 22{,}4 \\approx 6{,}57$ L de dioxygène ; on obtient $2n \\times 44 \\approx 8{,}61$ g de dioxyde de carbone et $3n \\times 18 \\approx 5{,}28$ g d'eau."
       },
       "structuredSteps": [
         {
@@ -297,7 +297,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
               "Le carbone et le dihydrogène"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document indique que la combustion de l'éthanol dans le dioxygène donne de l'eau et du dioxyde de carbone. Le monoxyde de carbone correspondrait à une combustion incomplète."
+            "explanation": "Avec assez de dioxygène, le carbone de l'éthanol devient du dioxyde de carbone et son hydrogène de l'eau : $\\mathrm{C_2H_6O + 3\\,O_2 \\longrightarrow 2\\,CO_2 + 3\\,H_2O}$. Le monoxyde de carbone correspondrait à une combustion incomplète."
           }
         },
         {
@@ -348,11 +348,11 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           "stepTitle": "La chaîne carbonée est détruite",
           "stepTheme": "La chaîne carbonée est détruite",
           "stepBadge": "La chaîne carbonée est détruite",
-          "paragraphText": "Contrairement à l'oxydation ménagée, la combustion complète détruit la chaîne carbonée de l'éthanol.\nC'est pour cela que ses produits sont des molécules minérales simples : le dioxyde de carbone et l'eau (exercice 3 du document).",
+          "paragraphText": "Contrairement à l'oxydation ménagée, la combustion complète détruit la chaîne carbonée de l'éthanol.\nC'est pour cela que ses produits sont des molécules minérales simples : le dioxyde de carbone et l'eau.",
           "exercise": {
             "id": "premiere_c_chimie_l06_ethanol_p02_q4",
             "type": "mcq",
-            "prompt": "D'après l'exercice 3 du document, la combustion complète de l'éthanol permet de :",
+            "prompt": "La combustion complète de l'éthanol permet de :",
             "options": [
               "Conserver sa chaîne carbonée",
               "Détruire sa chaîne carbonée",
@@ -360,7 +360,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
               "Former un aldéhyde"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La solution de l'exercice 3 distingue les deux réactions : l'oxydation ménagée conserve la chaîne carbonée, la combustion complète la détruit."
+            "explanation": "Les produits $\\mathrm{CO_2}$ et $\\mathrm{H_2O}$ ne contiennent plus de liaison carbone-carbone : la combustion détruit la chaîne, alors que l'oxydation ménagée la conserve."
           }
         },
         {
@@ -369,7 +369,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           "stepTitle": "Le monoxyde de carbone n'est pas le produit",
           "stepTheme": "Le monoxyde de carbone n'est pas le produit",
           "stepBadge": "Le monoxyde de carbone n'est pas le produit",
-          "paragraphText": "Piège proposé dans l'exercice 3 : dire que la combustion complète produit de l'eau et du monoxyde de carbone.\nC'est faux : en combustion complète, avec le dioxygène en quantité suffisante, le carbone donne du dioxyde de carbone $\\mathrm{CO_2}$.",
+          "paragraphText": "Piège : dire que la combustion complète produit de l'eau et du monoxyde de carbone.\nC'est faux : en combustion complète, avec le dioxygène en quantité suffisante, le carbone donne du dioxyde de carbone $\\mathrm{CO_2}$.",
           "exercise": {
             "id": "premiere_c_chimie_l06_ethanol_p02_q5",
             "type": "mcq",
@@ -390,11 +390,11 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           "stepTitle": "Volume de dioxygène pour 4,5 g d'éthanol",
           "stepTheme": "Volume de dioxygène pour 4,5 g d'éthanol",
           "stepBadge": "Volume de dioxygène pour 4,5 g d'éthanol",
-          "paragraphText": "Dans l'exercice 5, les élèves brûlent $4{,}5$ g d'éthanol, soit environ $0{,}098$ mol.\nLe corrigé trouve un volume de dioxygène nécessaire de $6{,}57$ L, avec un volume molaire de $22{,}4$ L par mol.",
+          "paragraphText": "Exemple : on brûle complètement $4{,}5$ g d'éthanol ($M = 46$ g par mol), soit environ $0{,}098$ mol, avec un volume molaire de $22{,}4$ L par mol.\nL'équation $\\mathrm{C_2H_6O + 3\\,O_2 \\longrightarrow 2\\,CO_2 + 3\\,H_2O}$ donne un volume de dioxygène nécessaire de $6{,}57$ L.",
           "exercise": {
             "id": "premiere_c_chimie_l06_ethanol_p02_q6",
             "type": "mcq",
-            "prompt": "D'après le corrigé de l'exercice 5, le volume de dioxygène nécessaire pour brûler $4{,}5$ g d'éthanol est :",
+            "prompt": "On brûle complètement $4{,}5$ g d'éthanol ($M = 46$ g par mol) selon $\\mathrm{C_2H_6O + 3\\,O_2 \\longrightarrow 2\\,CO_2 + 3\\,H_2O}$. Avec un volume molaire de $22{,}4$ L par mol, le volume de dioxygène nécessaire est :",
             "options": [
               "$2{,}19$ L",
               "$4{,}38$ L",
@@ -418,7 +418,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "Le carbone et le dihydrogène"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document indique que la combustion de l'éthanol dans le dioxygène donne de l'eau et du dioxyde de carbone. Le monoxyde de carbone correspondrait à une combustion incomplète."
+          "explanation": "Avec assez de dioxygène, le carbone de l'éthanol devient du dioxyde de carbone et son hydrogène de l'eau : $\\mathrm{C_2H_6O + 3\\,O_2 \\longrightarrow 2\\,CO_2 + 3\\,H_2O}$. Le monoxyde de carbone correspondrait à une combustion incomplète."
         },
         {
           "id": "premiere_c_chimie_l06_ethanol_p02_q2",
@@ -449,7 +449,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l06_ethanol_p02_q4",
           "type": "mcq",
-          "prompt": "D'après l'exercice 3 du document, la combustion complète de l'éthanol permet de :",
+          "prompt": "La combustion complète de l'éthanol permet de :",
           "options": [
             "Conserver sa chaîne carbonée",
             "Détruire sa chaîne carbonée",
@@ -457,7 +457,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "Former un aldéhyde"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La solution de l'exercice 3 distingue les deux réactions : l'oxydation ménagée conserve la chaîne carbonée, la combustion complète la détruit."
+          "explanation": "Les produits $\\mathrm{CO_2}$ et $\\mathrm{H_2O}$ ne contiennent plus de liaison carbone-carbone : la combustion détruit la chaîne, alors que l'oxydation ménagée la conserve."
         },
         {
           "id": "premiere_c_chimie_l06_ethanol_p02_q5",
@@ -475,7 +475,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l06_ethanol_p02_q6",
           "type": "mcq",
-          "prompt": "D'après le corrigé de l'exercice 5, le volume de dioxygène nécessaire pour brûler $4{,}5$ g d'éthanol est :",
+          "prompt": "On brûle complètement $4{,}5$ g d'éthanol ($M = 46$ g par mol) selon $\\mathrm{C_2H_6O + 3\\,O_2 \\longrightarrow 2\\,CO_2 + 3\\,H_2O}$. Avec un volume molaire de $22{,}4$ L par mol, le volume de dioxygène nécessaire est :",
           "options": [
             "$2{,}19$ L",
             "$4{,}38$ L",
@@ -492,7 +492,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
       "order": 3,
       "title": "Oxydation ménagée : la lampe sans flamme",
       "summary": "Identifier les produits successifs de l'oxydation ménagée de l'éthanol : l'éthanal puis l'acide éthanoïque.",
-      "conceptExplanation": "Dans l'expérience de la lampe « sans flamme », l'éthanol gazeux réagit avec le dioxygène de l'air en présence d'un fil de cuivre porté à incandescence, qui sert de catalyseur.\nTrois observations guident l'interprétation : le cuivre reste incandescent, ce qui indique une réaction très exothermique ; le réactif de Schiff devient rose, ce qui révèle un aldéhyde, l'éthanal ; le papier pH devient rouge, ce qui révèle un composé acide, l'acide éthanoïque.\nL'éthanol s'oxyde donc d'abord en éthanal, puis l'éthanal s'oxyde en acide éthanoïque. Remarque du document : l'oxydation ménagée conserve la chaîne carbonée.",
+      "conceptExplanation": "Dans l'expérience de la lampe « sans flamme », l'éthanol gazeux réagit avec le dioxygène de l'air en présence d'un fil de cuivre porté à incandescence, qui sert de catalyseur.\nTrois observations guident l'interprétation : le cuivre reste incandescent, ce qui indique une réaction très exothermique ; le réactif de Schiff devient rose, ce qui révèle un aldéhyde, l'éthanal ; le papier pH devient rouge, ce qui révèle un composé acide, l'acide éthanoïque.\nL'éthanol s'oxyde donc d'abord en éthanal, puis l'éthanal s'oxyde en acide éthanoïque. Remarque : l'oxydation ménagée conserve la chaîne carbonée.",
       "keyRule": "Oxydation ménagée de l'éthanol : éthanal d'abord (réactif de Schiff rose), puis acide éthanoïque (papier pH rouge), avec conservation de la chaîne carbonée.",
       "formulas": [
         {
@@ -507,7 +507,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Identifier les composés B et C (situation d'évaluation)",
+        "title": "Identifier les composés B et C",
         "statement": "L'oxydation d'un alcool A dans le dioxygène de l'air, en présence de cuivre incandescent, donne un composé B qui rosit le réactif de Schiff, puis un composé C qui colore en rouge un papier indicateur de pH. Identifie B et C.",
         "methodSteps": [
           "Le réactif de Schiff qui rosit caractérise un aldéhyde : B est donc un aldéhyde.",
@@ -535,7 +535,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
               "La transformation de la chaîne en cycle"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la remarque du document et la réponse de l'exercice 3 : l'oxydation ménagée conserve la chaîne carbonée, contrairement à la combustion."
+            "explanation": "L'éthanol (2 carbones) donne l'éthanal puis l'acide éthanoïque, qui ont toujours 2 carbones : la chaîne carbonée est conservée, contrairement à la combustion."
           }
         },
         {
@@ -544,7 +544,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           "stepTitle": "Une réaction très exothermique",
           "stepTheme": "Une réaction très exothermique",
           "stepBadge": "Une réaction très exothermique",
-          "paragraphText": "Dans l'expérience, le fil de cuivre reste incandescent alors qu'on ne le chauffe plus : c'est la lampe « sans flamme ».\nLe document en déduit que la réaction est très exothermique : elle dégage assez de chaleur pour maintenir le cuivre incandescent.",
+          "paragraphText": "Dans l'expérience de la lampe « sans flamme », le fil de cuivre reste incandescent alors qu'on ne le chauffe plus.\nOn en déduit que la réaction est très exothermique : elle dégage assez de chaleur pour maintenir le cuivre incandescent.",
           "exercise": {
             "id": "premiere_c_chimie_l06_ethanol_p03_q2",
             "type": "mcq",
@@ -556,7 +556,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
               "Athermique"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "D'après l'interprétation du document, le cuivre incandescent (lampe sans flamme) indique que la réaction est très exothermique."
+            "explanation": "Personne ne chauffe plus le cuivre : s'il reste incandescent, c'est que la réaction elle-même dégage beaucoup de chaleur. Elle est donc très exothermique."
           }
         },
         {
@@ -577,7 +577,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
               "D'une cétone"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le document interprète le rosissement du réactif de Schiff comme la formation d'un aldéhyde : l'éthanal."
+            "explanation": "Le réactif de Schiff rosit en présence d'un aldéhyde : il révèle ici l'éthanal $\\mathrm{CH_3-CHO}$, premier produit de l'oxydation de l'éthanol."
           }
         },
         {
@@ -619,20 +619,20 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
               "Éthanal et acide éthanoïque en même temps"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'éthanol s'oxyde d'abord en éthanal, puis l'éthanal s'oxyde en acide éthanoïque, selon les deux équations-bilans du document."
+            "explanation": "D'abord $\\mathrm{CH_3-CH_2-OH + \\frac{1}{2}\\,O_2 \\longrightarrow CH_3-CHO + H_2O}$, puis $\\mathrm{CH_3-CHO + \\frac{1}{2}\\,O_2 \\longrightarrow CH_3-COOH}$ : l'éthanal est l'intermédiaire."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Retrouver le type d'oxydation (exercice 4)",
-          "stepTheme": "Retrouver le type d'oxydation (exercice 4)",
-          "stepBadge": "Retrouver le type d'oxydation (exercice 4)",
-          "paragraphText": "Dans l'exercice 4, l'oxydation d'un alcool par le dioxygène de l'air donne un composé de formule brute $\\mathrm{C_2H_4O_2}$.\nLa solution nomme ce composé : c'est l'acide éthanoïque, et l'alcool de départ est donc l'éthanol.",
+          "stepTitle": "Retrouver le type d'oxydation",
+          "stepTheme": "Retrouver le type d'oxydation",
+          "stepBadge": "Retrouver le type d'oxydation",
+          "paragraphText": "Exemple : l'oxydation d'un alcool par le dioxygène de l'air, en présence de cuivre, donne un composé de formule brute $\\mathrm{C_2H_4O_2}$.\nCe composé est l'acide éthanoïque $\\mathrm{CH_3-COOH}$, et l'alcool de départ est donc l'éthanol.",
           "exercise": {
             "id": "premiere_c_chimie_l06_ethanol_p03_q6",
             "type": "mcq",
-            "prompt": "D'après la solution de l'exercice 4, le type d'oxydation utilisé pour passer de l'éthanol à l'acide éthanoïque est :",
+            "prompt": "L'oxydation de l'éthanol par le dioxygène de l'air, en présence de cuivre, donne l'acide éthanoïque $\\mathrm{C_2H_4O_2}$. Ce type d'oxydation est :",
             "options": [
               "La combustion complète",
               "L'oxydation forte",
@@ -640,7 +640,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
               "L'oxydation ménagée"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "La solution de l'exercice 4 répond : type d'oxydation, oxydation ménagée. Elle conserve la chaîne à 2 carbones de l'éthanol."
+            "explanation": "L'éthanol et l'acide éthanoïque ont tous deux 2 atomes de carbone : la chaîne est conservée, c'est donc une oxydation ménagée."
           }
         }
       ],
@@ -656,7 +656,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "La transformation de la chaîne en cycle"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la remarque du document et la réponse de l'exercice 3 : l'oxydation ménagée conserve la chaîne carbonée, contrairement à la combustion."
+          "explanation": "L'éthanol (2 carbones) donne l'éthanal puis l'acide éthanoïque, qui ont toujours 2 carbones : la chaîne carbonée est conservée, contrairement à la combustion."
         },
         {
           "id": "premiere_c_chimie_l06_ethanol_p03_q2",
@@ -669,7 +669,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "Athermique"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "D'après l'interprétation du document, le cuivre incandescent (lampe sans flamme) indique que la réaction est très exothermique."
+          "explanation": "Personne ne chauffe plus le cuivre : s'il reste incandescent, c'est que la réaction elle-même dégage beaucoup de chaleur. Elle est donc très exothermique."
         },
         {
           "id": "premiere_c_chimie_l06_ethanol_p03_q3",
@@ -682,7 +682,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "D'une cétone"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le document interprète le rosissement du réactif de Schiff comme la formation d'un aldéhyde : l'éthanal."
+          "explanation": "Le réactif de Schiff rosit en présence d'un aldéhyde : il révèle ici l'éthanal $\\mathrm{CH_3-CHO}$, premier produit de l'oxydation de l'éthanol."
         },
         {
           "id": "premiere_c_chimie_l06_ethanol_p03_q4",
@@ -708,12 +708,12 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "Éthanal et acide éthanoïque en même temps"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'éthanol s'oxyde d'abord en éthanal, puis l'éthanal s'oxyde en acide éthanoïque, selon les deux équations-bilans du document."
+          "explanation": "D'abord $\\mathrm{CH_3-CH_2-OH + \\frac{1}{2}\\,O_2 \\longrightarrow CH_3-CHO + H_2O}$, puis $\\mathrm{CH_3-CHO + \\frac{1}{2}\\,O_2 \\longrightarrow CH_3-COOH}$ : l'éthanal est l'intermédiaire."
         },
         {
           "id": "premiere_c_chimie_l06_ethanol_p03_q6",
           "type": "mcq",
-          "prompt": "D'après la solution de l'exercice 4, le type d'oxydation utilisé pour passer de l'éthanol à l'acide éthanoïque est :",
+          "prompt": "L'oxydation de l'éthanol par le dioxygène de l'air, en présence de cuivre, donne l'acide éthanoïque $\\mathrm{C_2H_4O_2}$. Ce type d'oxydation est :",
           "options": [
             "La combustion complète",
             "L'oxydation forte",
@@ -721,7 +721,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "L'oxydation ménagée"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "La solution de l'exercice 4 répond : type d'oxydation, oxydation ménagée. Elle conserve la chaîne à 2 carbones de l'éthanol."
+          "explanation": "L'éthanol et l'acide éthanoïque ont tous deux 2 atomes de carbone : la chaîne est conservée, c'est donc une oxydation ménagée."
         }
       ]
     },
@@ -730,7 +730,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
       "order": 4,
       "title": "Identifier un alcool à partir de sa masse molaire",
       "summary": "Déterminer la formule brute d'un alcool ou d'un acide à partir de sa masse molaire.",
-      "conceptExplanation": "La formule brute générale d'un alcool à $n$ atomes de carbone est $\\mathrm{C_nH_{2n+2}O}$.\nSa masse molaire vaut donc $M = 14n + 18$ en grammes par mole, ce qui permet de retrouver $n$ quand on connaît $M$.\nLa même démarche sert pour les acides carboxyliques, de formule brute générale $\\mathrm{C_nH_{2n}O_2}$ et de masse molaire $M = 14n + 32$, comme dans l'exercice 2 du document.",
+      "conceptExplanation": "La formule brute générale d'un alcool à $n$ atomes de carbone est $\\mathrm{C_nH_{2n+2}O}$.\nSa masse molaire vaut donc $M = 14n + 18$ en grammes par mole, ce qui permet de retrouver $n$ quand on connaît $M$.\nLa même démarche sert pour les acides carboxyliques, de formule brute générale $\\mathrm{C_nH_{2n}O_2}$ et de masse molaire $M = 14n + 32$ : un acide de masse molaire 60 g par mol a $n = 2$.",
       "keyRule": "Pour un alcool, $M = 14n + 18$ : on isole $n$, on écrit la formule brute, puis la formule semi-développée et le nom.",
       "formulas": [
         {
@@ -750,14 +750,14 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "L'alcool A de masse molaire 46 g par mol (situation d'évaluation)",
+        "title": "L'alcool A de masse molaire 46 g par mol",
         "statement": "Un alcool A a une masse molaire $M_A = 46$ g par mol. Détermine sa formule brute, sa formule semi-développée et son nom, avec $M(C) = 12$, $M(H) = 1$ et $M(O) = 16$ g par mol.",
         "methodSteps": [
           "On écrit la masse molaire en fonction de n : $M_A = 14n + 18$.",
           "On isole n : $n = \\frac{46 - 18}{14}$, soit $n = 2$.",
           "La formule brute est donc $\\mathrm{C_2H_6O}$ et la formule semi-développée $\\mathrm{CH_3-CH_2-OH}$."
         ],
-        "conclusion": "L'alcool A est l'éthanol, comme dans le corrigé de la situation d'évaluation."
+        "conclusion": "$14n + 18 = 46$ donne $n = 2$ : la formule brute est $\\mathrm{C_2H_6O}$, la formule semi-développée $\\mathrm{CH_3-CH_2-OH}$, c'est l'éthanol."
       },
       "structuredSteps": [
         {
@@ -766,7 +766,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           "stepTitle": "La formule brute générale d'un alcool",
           "stepTheme": "La formule brute générale d'un alcool",
           "stepBadge": "La formule brute générale d'un alcool",
-          "paragraphText": "• Formule brute générale d'un alcool : $\\mathrm{C_nH_{2n+2}O}$, où n est le nombre d'atomes de carbone.\nC'est la réponse à la première question de la situation d'évaluation.",
+          "paragraphText": "• Formule brute générale d'un alcool : $\\mathrm{C_nH_{2n+2}O}$, où n est le nombre d'atomes de carbone.\nC'est le point de départ pour identifier un alcool à partir de sa masse molaire.",
           "exercise": {
             "id": "premiere_c_chimie_l06_ethanol_p04_q1",
             "type": "mcq",
@@ -826,14 +826,14 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "propriete",
-          "stepTitle": "Le cas des acides carboxyliques (exercice 2)",
-          "stepTheme": "Le cas des acides carboxyliques (exercice 2)",
-          "stepBadge": "Le cas des acides carboxyliques (exercice 2)",
-          "paragraphText": "Un acide carboxylique a pour formule brute générale $\\mathrm{C_nH_{2n}O_2}$, donc une masse molaire $M = 14n + 32$.\nDans l'exercice 2, l'acide C a une masse molaire de $60$ g par mole, ce qui donne $n = 2$.",
+          "stepTitle": "Le cas des acides carboxyliques",
+          "stepTheme": "Le cas des acides carboxyliques",
+          "stepBadge": "Le cas des acides carboxyliques",
+          "paragraphText": "Un acide carboxylique a pour formule brute générale $\\mathrm{C_nH_{2n}O_2}$, donc une masse molaire $M = 14n + 32$.\nExemple : un acide C a une masse molaire de $60$ g par mole, ce qui donne $n = 2$.",
           "exercise": {
             "id": "premiere_c_chimie_l06_ethanol_p04_q4",
             "type": "mcq",
-            "prompt": "D'après l'exercice 2, un acide carboxylique de masse molaire $60$ g par mole a pour formule brute :",
+            "prompt": "Un acide carboxylique de formule générale $\\mathrm{C_nH_{2n}O_2}$ ($M = 14n + 32$) a une masse molaire de $60$ g par mole. Sa formule brute est :",
             "options": [
               "$\\mathrm{C_2H_4O_2}$",
               "$\\mathrm{C_3H_6O_2}$",
@@ -850,11 +850,11 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           "stepTitle": "Ne pas confondre alcool et aldéhyde",
           "stepTheme": "Ne pas confondre alcool et aldéhyde",
           "stepBadge": "Ne pas confondre alcool et aldéhyde",
-          "paragraphText": "Piège : un aldéhyde a pour formule brute générale $\\mathrm{C_nH_{2n}O}$, avec deux hydrogènes de moins qu'un alcool.\nDans l'exercice 2, le corps A de formule $\\mathrm{C_nH_{2n}O}$ qui s'oxyde en acide est donc un aldéhyde : l'éthanal.",
+          "paragraphText": "Piège : un aldéhyde a pour formule brute générale $\\mathrm{C_nH_{2n}O}$, avec deux hydrogènes de moins qu'un alcool.\nExemple : un corps A de formule $\\mathrm{C_nH_{2n}O}$ qui s'oxyde en acide éthanoïque est donc un aldéhyde : l'éthanal.",
           "exercise": {
             "id": "premiere_c_chimie_l06_ethanol_p04_q5",
             "type": "mcq",
-            "prompt": "Dans l'exercice 2, le corps A de formule brute générale $\\mathrm{C_nH_{2n}O}$, qui s'oxyde en acide carboxylique, est :",
+            "prompt": "Un corps A de formule brute générale $\\mathrm{C_nH_{2n}O}$ s'oxyde en acide éthanoïque $\\mathrm{CH_3-COOH}$. Ce corps A est :",
             "options": [
               "Un alcool",
               "Une cétone",
@@ -862,7 +862,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
               "Un aldéhyde, l'éthanal"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "La formule $\\mathrm{C_nH_{2n}O}$ est celle des aldéhydes ; la solution de l'exercice 2 conclut que A est l'éthanal, $\\mathrm{CH_3-CHO}$."
+            "explanation": "La formule $\\mathrm{C_nH_{2n}O}$ est celle des aldéhydes ; comme A donne un acide à 2 carbones, $n = 2$ et A est l'éthanal, $\\mathrm{CH_3-CHO}$."
           }
         },
         {
@@ -930,7 +930,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l06_ethanol_p04_q4",
           "type": "mcq",
-          "prompt": "D'après l'exercice 2, un acide carboxylique de masse molaire $60$ g par mole a pour formule brute :",
+          "prompt": "Un acide carboxylique de formule générale $\\mathrm{C_nH_{2n}O_2}$ ($M = 14n + 32$) a une masse molaire de $60$ g par mole. Sa formule brute est :",
           "options": [
             "$\\mathrm{C_2H_4O_2}$",
             "$\\mathrm{C_3H_6O_2}$",
@@ -943,7 +943,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l06_ethanol_p04_q5",
           "type": "mcq",
-          "prompt": "Dans l'exercice 2, le corps A de formule brute générale $\\mathrm{C_nH_{2n}O}$, qui s'oxyde en acide carboxylique, est :",
+          "prompt": "Un corps A de formule brute générale $\\mathrm{C_nH_{2n}O}$ s'oxyde en acide éthanoïque $\\mathrm{CH_3-COOH}$. Ce corps A est :",
           "options": [
             "Un alcool",
             "Une cétone",
@@ -951,7 +951,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "Un aldéhyde, l'éthanal"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "La formule $\\mathrm{C_nH_{2n}O}$ est celle des aldéhydes ; la solution de l'exercice 2 conclut que A est l'éthanal, $\\mathrm{CH_3-CHO}$."
+          "explanation": "La formule $\\mathrm{C_nH_{2n}O}$ est celle des aldéhydes ; comme A donne un acide à 2 carbones, $n = 2$ et A est l'éthanal, $\\mathrm{CH_3-CHO}$."
         },
         {
           "id": "premiere_c_chimie_l06_ethanol_p04_q6",
@@ -973,12 +973,12 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
       "order": 5,
       "title": "Dangers liés à la consommation d'alcool",
       "summary": "Connaître les risques de l'éthanol pour la santé et le rôle de l'alcootest.",
-      "conceptExplanation": "L'éthanol contenu dans la plupart des boissons alcoolisées est dangereux à forte dose.\nD'après le document, une consommation excessive peut entraîner des troubles de la mémoire et certaines maladies, telles que le diabète et la cirrhose du foie.\nLa partie Documentation précise que l'éthanol est éliminé essentiellement par le foie (95 pour cent), qu'un verre standard contient environ 10 grammes d'alcool pur, et que les agents de surveillance de la circulation routière utilisent des tests appelés alcootests pour déceler l'excès d'éthanol chez certains conducteurs.",
+      "conceptExplanation": "L'éthanol contenu dans la plupart des boissons alcoolisées est dangereux à forte dose.\nUne consommation excessive peut entraîner des troubles de la mémoire et certaines maladies, telles que le diabète et la cirrhose du foie.\nÀ savoir aussi : l'éthanol est éliminé essentiellement par le foie (95 pour cent), un verre standard contient environ 10 grammes d'alcool pur, et les agents de surveillance de la circulation routière utilisent des tests appelés alcootests pour déceler l'excès d'éthanol chez certains conducteurs.",
       "keyRule": "L'éthanol est dangereux à forte dose : troubles de la mémoire, diabète et cirrhose du foie ; l'alcootest sert à déceler son excès chez les conducteurs.",
       "formulas": [],
       "workedExample": {
-        "title": "L'effet d'un repas sur l'absorption (Documentation)",
-        "statement": "D'après la Documentation du document, compare le temps d'atteinte de la concentration maximale d'éthanol dans le sang chez un sujet à jeun et chez un sujet qui mange.",
+        "title": "L'effet d'un repas sur l'absorption",
+        "statement": "Chez un sujet à jeun, la concentration d'éthanol dans le sang atteint son maximum environ 45 minutes après l'absorption d'alcool ; chez un sujet qui mange en même temps, ce maximum n'est atteint qu'au bout d'environ 90 minutes. Compare ces deux durées et conclus sur l'effet du repas.",
         "methodSteps": [
           "Après consommation, 70 à 80 pour cent de l'éthanol est absorbé au niveau du duodénum et du jéjunum.",
           "La nourriture ralentit la vidange gastrique et prolonge la présence de l'éthanol dans l'estomac.",
@@ -993,11 +993,11 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           "stepTitle": "Un produit dangereux à forte dose",
           "stepTheme": "Un produit dangereux à forte dose",
           "stepBadge": "Un produit dangereux à forte dose",
-          "paragraphText": "• Éthanol : alcool contenu dans la plupart des boissons alcoolisées, dangereux à forte dose.\nLe document le présente comme un produit psychoactif, dont les effets dépendent surtout de l'alcoolémie.",
+          "paragraphText": "• Éthanol : alcool contenu dans la plupart des boissons alcoolisées, dangereux à forte dose.\nC'est un produit psychoactif, dont les effets dépendent surtout de l'alcoolémie.",
           "exercise": {
             "id": "premiere_c_chimie_l06_ethanol_p05_q1",
             "type": "mcq",
-            "prompt": "D'après le document, l'éthanol des boissons alcoolisées est dangereux :",
+            "prompt": "L'éthanol des boissons alcoolisées est dangereux :",
             "options": [
               "Uniquement sous forme pure",
               "À forte dose",
@@ -1005,7 +1005,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
               "Seulement dans le koutoukou"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document affirme que l'éthanol contenu dans la plupart des boissons alcoolisées est dangereux à forte dose."
+            "explanation": "C'est la quantité qui compte : l'éthanol des boissons alcoolisées devient dangereux à forte dose, pour tout le monde."
           }
         },
         {
@@ -1014,11 +1014,11 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           "stepTitle": "Les maladies liées à l'excès d'alcool",
           "stepTheme": "Les maladies liées à l'excès d'alcool",
           "stepBadge": "Les maladies liées à l'excès d'alcool",
-          "paragraphText": "La consommation excessive d'alcool peut entraîner des troubles de la mémoire.\nElle peut aussi provoquer certaines maladies citées par le document : le diabète et la cirrhose du foie.",
+          "paragraphText": "La consommation excessive d'alcool peut entraîner des troubles de la mémoire.\nElle peut aussi provoquer certaines maladies : le diabète et la cirrhose du foie.",
           "exercise": {
             "id": "premiere_c_chimie_l06_ethanol_p05_q2",
             "type": "mcq",
-            "prompt": "Parmi les conséquences d'une consommation excessive d'alcool, le document cite :",
+            "prompt": "Parmi les conséquences possibles d'une consommation excessive d'alcool, on trouve :",
             "options": [
               "La myopie et l'asthme",
               "Les troubles de la mémoire, le diabète et la cirrhose du foie",
@@ -1026,7 +1026,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
               "L'amélioration des réflexes"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document cite les troubles de mémoire, le diabète et la cirrhose de foie comme conséquences d'une consommation excessive."
+            "explanation": "L'excès d'alcool abîme le cerveau (troubles de la mémoire) et le foie (cirrhose), et peut favoriser le diabète."
           }
         },
         {
@@ -1047,7 +1047,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
               "Vérifier la qualité des boissons vendues"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "D'après le document, les alcootests servent à déceler l'excès d'éthanol dans l'organisme de certains conducteurs."
+            "explanation": "L'alcootest mesure l'alcool dans l'air expiré : il permet aux agents de déceler l'excès d'éthanol dans l'organisme d'un conducteur."
           }
         },
         {
@@ -1056,11 +1056,11 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           "stepTitle": "L'élimination par le foie",
           "stepTheme": "L'élimination par le foie",
           "stepBadge": "L'élimination par le foie",
-          "paragraphText": "D'après la Documentation, l'alcool est éliminé essentiellement par le foie, à 95 pour cent.\nLes 5 pour cent restants sont éliminés par les reins, la peau, les poumons et la salive.",
+          "paragraphText": "L'alcool est éliminé essentiellement par le foie, à 95 pour cent.\nLes 5 pour cent restants sont éliminés par les reins, la peau, les poumons et la salive.",
           "exercise": {
             "id": "premiere_c_chimie_l06_ethanol_p05_q4",
             "type": "mcq",
-            "prompt": "D'après la Documentation, l'éthanol est éliminé essentiellement :",
+            "prompt": "L'éthanol consommé est éliminé essentiellement :",
             "options": [
               "Par les poumons, à 95 pour cent",
               "Par les reins, à 95 pour cent",
@@ -1068,7 +1068,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
               "Par le foie, à 95 pour cent"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "La Documentation indique une élimination essentiellement hépatique : 95 pour cent par le foie, 5 pour cent par les reins, la peau, les poumons et la salive."
+            "explanation": "L'élimination est essentiellement hépatique : 95 pour cent par le foie, 5 pour cent par les reins, la peau, les poumons et la salive."
           }
         },
         {
@@ -1077,7 +1077,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           "stepTitle": "Le verre standard",
           "stepTheme": "Le verre standard",
           "stepBadge": "Le verre standard",
-          "paragraphText": "Piège : croire qu'un verre de vin contient moins d'alcool pur qu'un verre d'alcool fort.\nLa Documentation précise qu'un verre standard contient approximativement 10 grammes d'alcool pur, quel que soit le type de boisson alcoolisée.",
+          "paragraphText": "Piège : croire qu'un verre de vin contient moins d'alcool pur qu'un verre d'alcool fort.\nUn verre standard contient approximativement 10 grammes d'alcool pur, quel que soit le type de boisson alcoolisée.",
           "exercise": {
             "id": "premiere_c_chimie_l06_ethanol_p05_q5",
             "type": "mcq",
@@ -1089,7 +1089,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
               "100 grammes d'alcool pur"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La Documentation donne environ 10 grammes d'alcool pur par verre standard, pour le vin, la bière, les apéritifs ou les alcools forts."
+            "explanation": "Environ 10 grammes d'alcool pur par verre standard, pour le vin, la bière, les apéritifs ou les alcools forts."
           }
         },
         {
@@ -1102,7 +1102,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l06_ethanol_p05_q6",
             "type": "mcq",
-            "prompt": "D'après la Documentation, l'éthanol franchit facilement la barrière placentaire, ce qui signifie que chez une femme enceinte :",
+            "prompt": "L'éthanol franchit facilement la barrière placentaire. Chez une femme enceinte, cela signifie que :",
             "options": [
               "L'éthanol ne peut pas atteindre le fœtus",
               "Les concentrations chez le fœtus sont proches de celles de la mère",
@@ -1110,7 +1110,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
               "L'éthanol reste uniquement dans l'estomac"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La Documentation précise que les concentrations dans le liquide amniotique et chez le fœtus sont proches des concentrations plasmatiques de la mère."
+            "explanation": "Les concentrations d'éthanol dans le liquide amniotique et chez le fœtus sont proches des concentrations plasmatiques de la mère."
           }
         }
       ],
@@ -1118,7 +1118,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l06_ethanol_p05_q1",
           "type": "mcq",
-          "prompt": "D'après le document, l'éthanol des boissons alcoolisées est dangereux :",
+          "prompt": "L'éthanol des boissons alcoolisées est dangereux :",
           "options": [
             "Uniquement sous forme pure",
             "À forte dose",
@@ -1126,12 +1126,12 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "Seulement dans le koutoukou"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document affirme que l'éthanol contenu dans la plupart des boissons alcoolisées est dangereux à forte dose."
+          "explanation": "C'est la quantité qui compte : l'éthanol des boissons alcoolisées devient dangereux à forte dose, pour tout le monde."
         },
         {
           "id": "premiere_c_chimie_l06_ethanol_p05_q2",
           "type": "mcq",
-          "prompt": "Parmi les conséquences d'une consommation excessive d'alcool, le document cite :",
+          "prompt": "Parmi les conséquences possibles d'une consommation excessive d'alcool, on trouve :",
           "options": [
             "La myopie et l'asthme",
             "Les troubles de la mémoire, le diabète et la cirrhose du foie",
@@ -1139,7 +1139,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "L'amélioration des réflexes"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document cite les troubles de mémoire, le diabète et la cirrhose de foie comme conséquences d'une consommation excessive."
+          "explanation": "L'excès d'alcool abîme le cerveau (troubles de la mémoire) et le foie (cirrhose), et peut favoriser le diabète."
         },
         {
           "id": "premiere_c_chimie_l06_ethanol_p05_q3",
@@ -1152,12 +1152,12 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "Vérifier la qualité des boissons vendues"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "D'après le document, les alcootests servent à déceler l'excès d'éthanol dans l'organisme de certains conducteurs."
+          "explanation": "L'alcootest mesure l'alcool dans l'air expiré : il permet aux agents de déceler l'excès d'éthanol dans l'organisme d'un conducteur."
         },
         {
           "id": "premiere_c_chimie_l06_ethanol_p05_q4",
           "type": "mcq",
-          "prompt": "D'après la Documentation, l'éthanol est éliminé essentiellement :",
+          "prompt": "L'éthanol consommé est éliminé essentiellement :",
           "options": [
             "Par les poumons, à 95 pour cent",
             "Par les reins, à 95 pour cent",
@@ -1165,7 +1165,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "Par le foie, à 95 pour cent"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "La Documentation indique une élimination essentiellement hépatique : 95 pour cent par le foie, 5 pour cent par les reins, la peau, les poumons et la salive."
+          "explanation": "L'élimination est essentiellement hépatique : 95 pour cent par le foie, 5 pour cent par les reins, la peau, les poumons et la salive."
         },
         {
           "id": "premiere_c_chimie_l06_ethanol_p05_q5",
@@ -1178,12 +1178,12 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "100 grammes d'alcool pur"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La Documentation donne environ 10 grammes d'alcool pur par verre standard, pour le vin, la bière, les apéritifs ou les alcools forts."
+          "explanation": "Environ 10 grammes d'alcool pur par verre standard, pour le vin, la bière, les apéritifs ou les alcools forts."
         },
         {
           "id": "premiere_c_chimie_l06_ethanol_p05_q6",
           "type": "mcq",
-          "prompt": "D'après la Documentation, l'éthanol franchit facilement la barrière placentaire, ce qui signifie que chez une femme enceinte :",
+          "prompt": "L'éthanol franchit facilement la barrière placentaire. Chez une femme enceinte, cela signifie que :",
           "options": [
             "L'éthanol ne peut pas atteindre le fœtus",
             "Les concentrations chez le fœtus sont proches de celles de la mère",
@@ -1191,7 +1191,7 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "L'éthanol reste uniquement dans l'estomac"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La Documentation précise que les concentrations dans le liquide amniotique et chez le fœtus sont proches des concentrations plasmatiques de la mère."
+          "explanation": "Les concentrations d'éthanol dans le liquide amniotique et chez le fœtus sont proches des concentrations plasmatiques de la mère."
         }
       ]
     }

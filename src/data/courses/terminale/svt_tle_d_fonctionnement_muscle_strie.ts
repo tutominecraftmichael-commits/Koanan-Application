@@ -29,7 +29,7 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "Il contient des filaments fins d’actine.",
           "Il contient aussi des filaments épais de myosine."
         ],
-        "conclusion": "Ce sont les définitions de l’analyse des documents sur la structure du muscle."
+        "conclusion": "La portion comprise entre deux stries Z est le sarcomère, unité de contraction ; elle contient des filaments fins d’actine et des filaments épais de myosine."
       },
       "structuredSteps": [
         {
@@ -249,15 +249,15 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
       "keyRule": "Calcium égale démasquage des sites, hydrolyse de l’ATP égale pivotement et glissement, nouvel ATP égale détachement.",
       "formulas": [],
       "workedExample": {
-        "title": "Compléter le texte sur la plaque motrice et la contraction (exercice 1 de consolidation)",
-        "statement": "Complète la fin du texte de l’exercice 1 : les ions calcium se fixent sur la troponine pour libérer le site d’attachement de la tête de myosine ; la tête fixe l’ATP et se lie à l’actine ; l’hydrolyse fournit l’énergie du pivotement ; une nouvelle molécule d’ATP provoque le détachement.",
+        "title": "Compléter le texte sur la plaque motrice et la contraction",
+        "statement": "Complète le texte suivant avec les mots : troponine, myosine, actine, ATP, détachement. « Les ions calcium se fixent sur la … pour libérer le site d’attachement de la tête de … ; la tête fixe l’… et se lie à l’… ; l’hydrolyse fournit l’énergie du pivotement ; une nouvelle molécule d’ATP provoque le … »",
         "methodSteps": [
           "Les ions calcium libérés dans le sarcoplasme se fixent sur les troponines et libèrent le site d’attachement.",
           "La tête de myosine fixe une molécule d’ATP et se fixe à l’actine : c’est la phase d’attachement, le pont actomyosine.",
           "L’hydrolyse de l’ATP fournit l’énergie du pivotement de la tête et du glissement des filaments fins entre les filaments épais.",
           "Une nouvelle molécule d’ATP se fixe : détachement, retour à l’état initial et repompage actif des ions calcium, c’est la relaxation."
         ],
-        "conclusion": "Ce sont les réponses attendues dans le texte à compléter de l’exercice 1, avec les mots fournis par l’énoncé."
+        "conclusion": "Les ions calcium se fixent sur la troponine pour libérer le site d’attachement de la tête de myosine ; la tête fixe l’ATP et se lie à l’actine ; l’hydrolyse de l’ATP fournit l’énergie du pivotement ; une nouvelle molécule d’ATP provoque le détachement."
       },
       "structuredSteps": [
         {
@@ -278,7 +278,7 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
               "L’augmentation de la bande sombre"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Liste des modifications donnée dans l’analyse des documents du mécanisme."
+            "explanation": "Les filaments d’actine glissent entre les filaments de myosine : la zone H se raccourcit et le sarcomère diminue, mais les filaments ne changent pas de longueur et la bande sombre reste constante."
           }
         },
         {
@@ -399,7 +399,7 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
             "L’augmentation de la bande sombre"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Liste des modifications donnée dans l’analyse des documents du mécanisme."
+          "explanation": "Les filaments d’actine glissent entre les filaments de myosine : la zone H se raccourcit et le sarcomère diminue, mais les filaments ne changent pas de longueur et la bande sombre reste constante."
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p02_q2",
@@ -704,14 +704,14 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
       "keyRule": "Dents de scie égale tétanos imparfait, plateau égale tétanos parfait ; muscle égale sommation, fibre égale tout ou rien.",
       "formulas": [],
       "workedExample": {
-        "title": "Associer les figures de réponses aux stimulations (exercice 2 de consolidation)",
+        "title": "Associer les types de réponses aux stimulations",
         "statement": "Fais correspondre les trois types de réponses aux stimulations efficaces : secousse isolée, tétanos imparfait en dents de scie et tétanos parfait en plateau.",
         "methodSteps": [
           "Une stimulation isolée donne une secousse isolée avec latence, contraction et relâchement.",
           "Des stimulations pendant les relâchements donnent une courbe en dents de scie : tétanos imparfait.",
           "Des stimulations pendant les contractions donnent une courbe en plateau : tétanos parfait."
         ],
-        "conclusion": "C’est la correspondance demandée dans l’exercice 2 de consolidation de la leçon."
+        "conclusion": "Une stimulation isolée donne une secousse isolée ; des stimulations rapprochées (chaque stimulation arrive pendant la phase de relâchement) donnent un tétanos imparfait en dents de scie ; des stimulations très rapprochées (pendant la phase de contraction) donnent un tétanos parfait en plateau."
       },
       "structuredSteps": [
         {

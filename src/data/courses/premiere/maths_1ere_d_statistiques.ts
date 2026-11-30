@@ -272,7 +272,7 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Calculer la moyenne des coopératives de cacao (exercice de fixation)",
+        "title": "Calculer la moyenne des coopératives de cacao",
         "statement": "La série des coopératives a pour classes $[0 ; 30[$, $[30 ; 45[$, $[45 ; 70[$, $[70 ; 80[$, $[80 ; 100[$ et pour effectifs $13$, $20$, $25$, $15$, $17$. Calcule sa moyenne.",
         "methodSteps": [
           "Les centres des classes sont $15$, $37{,}5$, $57{,}5$, $75$ et $90$.",
@@ -964,7 +964,7 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
       "keyRule": "Dans un histogramme, ce sont les aires qui comptent : hauteur égale densité, largeur égale amplitude.",
       "formulas": [],
       "workedExample": {
-        "title": "Compléter le tableau de l’exercice de fixation (histogramme des fréquences)",
+        "title": "Compléter un tableau pour l’histogramme des fréquences",
         "statement": "Pour les classes $[2 ; 3[$, $[3 ; 4{,}5[$, $[4{,}5 ; 5{,}5[$, $[5{,}5 ; 6[$, $[6 ; 8[$ de fréquences $0{,}15$, $0{,}35$, $0{,}25$, $0{,}1$, $0{,}15$, complète les amplitudes, les centres et les densités.",
         "methodSteps": [
           "Les amplitudes sont $1$, $1{,}5$, $1$, $0{,}5$ et $2$.",
@@ -1019,9 +1019,9 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "Le tableau de l’exercice de fixation",
-          "stepTheme": "Le tableau de l’exercice de fixation",
-          "stepBadge": "Le tableau de l’exercice de fixation",
+          "stepTitle": "Amplitudes, centres et densités d’une série",
+          "stepTheme": "Amplitudes, centres et densités d’une série",
+          "stepBadge": "Amplitudes, centres et densités d’une série",
           "paragraphText": "Pour les classes $[2 ; 3[$, $[3 ; 4{,}5[$, $[4{,}5 ; 5{,}5[$, $[5{,}5 ; 6[$, $[6 ; 8[$ de fréquences $0{,}15$, $0{,}35$, $0{,}25$, $0{,}1$, $0{,}15$, les amplitudes sont $1$, $1{,}5$, $1$, $0{,}5$, $2$.\nLes centres sont $2{,}5$, $3{,}75$, $5$, $5{,}75$, $7$ et les densités des fréquences environ $0{,}15$, $0{,}23$, $0{,}25$, $0{,}2$, $0{,}075$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p05_q3",
@@ -1034,7 +1034,7 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
               "$0{,}2$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le quotient de la fréquence par l’amplitude donne $0{,}2$, comme dans la solution de la leçon."
+            "explanation": "La densité est le quotient de la fréquence par l’amplitude : $\\frac{0{,}1}{0{,}5} = 0{,}2$."
           }
         },
         {
@@ -1082,10 +1082,10 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "piege",
-          "stepTitle": "Les fréquences cumulées de l’exercice",
-          "stepTheme": "Les fréquences cumulées de l’exercice",
-          "stepBadge": "Les fréquences cumulées de l’exercice",
-          "paragraphText": "Pour l’exercice de fixation, les fréquences $0{,}15$, $0{,}35$, $0{,}25$, $0{,}1$, $0{,}15$ donnent les fréquences cumulées croissantes $0{,}15$, $0{,}5$, $0{,}75$, $0{,}85$, $1$.\n• Piège : une courbe cumulative croissante ne descend jamais ; un cumul qui baisse signale une erreur de calcul.",
+          "stepTitle": "Les fréquences cumulées croissantes",
+          "stepTheme": "Les fréquences cumulées croissantes",
+          "stepBadge": "Les fréquences cumulées croissantes",
+          "paragraphText": "Pour les fréquences $0{,}15$, $0{,}35$, $0{,}25$, $0{,}1$, $0{,}15$, on additionne pas à pas : les fréquences cumulées croissantes sont $0{,}15$, $0{,}5$, $0{,}75$, $0{,}85$, $1$.\n• Piège : une courbe cumulative croissante ne descend jamais ; un cumul qui baisse signale une erreur de calcul.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p05_q6",
             "type": "mcq",
@@ -1139,7 +1139,7 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
             "$0{,}2$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le quotient de la fréquence par l’amplitude donne $0{,}2$, comme dans la solution de la leçon."
+          "explanation": "La densité est le quotient de la fréquence par l’amplitude : $\\frac{0{,}1}{0{,}5} = 0{,}2$."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p05_q4",
@@ -1200,7 +1200,7 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Variance et écart type du temps de sport (exercice de fixation)",
+        "title": "Variance et écart type du temps de sport",
         "statement": "Pour $125$ élèves, les temps de sport hebdomadaires sont regroupés en classes $[0 ; 20[$, $[20 ; 40[$, $[40 ; 60[$, $[60 ; 100[$, $[100 ; 140[$, $[140 ; 200[$, d’effectifs $35$, $41$, $30$, $12$, $5$, $2$. Justifie que la moyenne est $39{,}84$, puis calcule la variance et l’écart type.",
         "methodSteps": [
           "Les centres sont $10$, $30$, $50$, $80$, $120$, $170$ et la somme des $n_i c_i$ vaut $4980$ : la moyenne est $39{,}84$.",
@@ -1258,11 +1258,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "stepTitle": "La moyenne du temps de sport",
           "stepTheme": "La moyenne du temps de sport",
           "stepBadge": "La moyenne du temps de sport",
-          "paragraphText": "Pour le temps de sport hebdomadaire de $125$ élèves (classes $[0 ; 20[$, $[20 ; 40[$, $[40 ; 60[$, $[60 ; 100[$, $[100 ; 140[$, $[140 ; 200[$ et effectifs $35$, $41$, $30$, $12$, $5$, $2$), les centres sont $10$, $30$, $50$, $80$, $120$, $170$.\nLa somme des produits $n_i c_i$ vaut $4980$, ce qui donne la moyenne $39{,}84$ minutes, comme le demande la première question de l’exercice.",
+          "paragraphText": "Pour le temps de sport hebdomadaire de $125$ élèves (classes $[0 ; 20[$, $[20 ; 40[$, $[40 ; 60[$, $[60 ; 100[$, $[100 ; 140[$, $[140 ; 200[$ et effectifs $35$, $41$, $30$, $12$, $5$, $2$), les centres sont $10$, $30$, $50$, $80$, $120$, $170$.\nLa somme des produits $n_i c_i$ vaut $4980$, ce qui donne la moyenne $\\frac{4980}{125} = 39{,}84$ minutes.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p06_q3",
             "type": "mcq",
-            "prompt": "La moyenne du temps de sport des $125$ élèves est :",
+            "prompt": "Pour $125$ élèves, les temps de sport hebdomadaires sont regroupés en classes $[0 ; 20[$, $[20 ; 40[$, $[40 ; 60[$, $[60 ; 100[$, $[100 ; 140[$, $[140 ; 200[$, d’effectifs $35$, $41$, $30$, $12$, $5$, $2$. La moyenne du temps de sport est :",
             "options": [
               "$35{,}00$ minutes",
               "$49{,}80$ minutes",
@@ -1367,7 +1367,7 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p06_q3",
           "type": "mcq",
-          "prompt": "La moyenne du temps de sport des $125$ élèves est :",
+          "prompt": "Pour $125$ élèves, les temps de sport hebdomadaires sont regroupés en classes $[0 ; 20[$, $[20 ; 40[$, $[40 ; 60[$, $[60 ; 100[$, $[100 ; 140[$, $[140 ; 200[$, d’effectifs $35$, $41$, $30$, $12$, $5$, $2$. La moyenne du temps de sport est :",
           "options": [
             "$35{,}00$ minutes",
             "$49{,}80$ minutes",
@@ -1436,7 +1436,7 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Écart interquartile du temps de sport (exercice de fixation)",
+        "title": "Écart interquartile du temps de sport",
         "statement": "Pour la série du temps de sport (effectif total $125$, effectifs cumulés $35$, $76$, $106$, $118$, $123$, $125$), calcule l’écart interquartile et interprète le résultat.",
         "methodSteps": [
           "Le quart de l’effectif vaut $31{,}25$ : $Q_1$ est dans $[0 ; 20[$ et l’interpolation donne $Q_1 = 17{,}86$.",

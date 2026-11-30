@@ -56,7 +56,7 @@ export interface TutorStatus {
   plus: boolean;
   photoLimit: number;
   photoRemaining: number;
-  /** Batterie de KONÉ (0 à 100) lue sur le profil Firestore */
+  /** Batterie de KONÉ (0 à 100) : valeur de référence tenue par le serveur */
   koneBattery?: number;
 }
 
@@ -97,6 +97,35 @@ export async function getTutorStatus(): Promise<TutorStatus | null> {
       photoRemaining: Number(json.photoRemaining) || 0,
       ...(typeof json.koneBattery === 'number' ? { koneBattery: Math.max(0, Math.min(100, Math.round(json.koneBattery))) } : {}),
     };
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Batterie de KONÉ tenue par le serveur (2026-11-30) : l'appli ne fixe plus le chiffre elle-même, elle signale
+ * seulement les séances ratées (chacune comptée une fois) et les mini-leçons terminées (+25 %, au plus une
+ * par minute et 12 par jour). Chaque appel renvoie la valeur de référence, que l'appli affiche.
+ * null : élève non connecté ou serveur injoignable (l'appli garde alors sa valeur locale).
+ */
+export async function getServerKoneBattery(): Promise<number | null> {
+  return koneCall({ action: 'kone_status' });
+}
+
+export async function reportKoneMissedSessions(keys: string[]): Promise<number | null> {
+  if (!keys.length) return null;
+  return koneCall({ action: 'kone_drain', keys: keys.slice(-60) });
+}
+
+export async function rechargeKoneOnServer(): Promise<number | null> {
+  return koneCall({ action: 'kone_recharge' });
+}
+
+async function koneCall(body: Record<string, unknown>): Promise<number | null> {
+  try {
+    const { ok, json } = await call(body);
+    if (!ok || typeof json?.koneBattery !== 'number') return null;
+    return Math.max(0, Math.min(100, Math.round(json.koneBattery)));
   } catch {
     return null;
   }

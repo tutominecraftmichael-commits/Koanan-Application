@@ -341,7 +341,7 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
               "Une enveloppe protectrice"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est la description du document 3 sur la formation du complexe argilo-humique."
+            "explanation": "Les micelles d’humus entourent celles de l’argile d’une enveloppe protectrice ; le pont calcique, lui, les relie."
           }
         },
         {
@@ -438,7 +438,7 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
             "Une enveloppe protectrice"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est la description du document 3 sur la formation du complexe argilo-humique."
+          "explanation": "Les micelles d’humus entourent celles de l’argile d’une enveloppe protectrice ; le pont calcique, lui, les relie."
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p02_q5",
@@ -526,7 +526,7 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
               "Un équilibre seulement en présence d’engrais"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est le résultat de l’observation du document sur les échanges ioniques."
+            "explanation": "Les ions passent dans les deux sens entre la solution du sol et le complexe : c’est un équilibre permanent."
           }
         },
         {
@@ -598,7 +598,7 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
           "stepTitle": "Ne pas inverser déficit et excès",
           "stepTheme": "Ne pas inverser déficit et excès",
           "stepBadge": "Ne pas inverser déficit et excès",
-          "paragraphText": "Piège : c’est en cas d’excès d’ions que le complexe fixe des ions, et en cas de déficit qu’il en libère.\nInverser les deux sens est l’erreur visée par l’activité d’application de la leçon.",
+          "paragraphText": "Piège : c’est en cas d’excès d’ions que le complexe fixe des ions, et en cas de déficit qu’il en libère.\nInverser les deux sens est l’erreur la plus fréquente.",
           "exercise": {
             "id": "premiere_d_svt_l08_echanges_ions_sol_p03_q6",
             "type": "mcq",
@@ -639,7 +639,7 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
             "Un équilibre seulement en présence d’engrais"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est le résultat de l’observation du document sur les échanges ioniques."
+          "explanation": "Les ions passent dans les deux sens entre la solution du sol et le complexe : c’est un équilibre permanent."
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p03_q3",
@@ -826,7 +826,7 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
           "stepTitle": "Le complexe n’est pas constitué uniquement d’argile",
           "stepTheme": "Le complexe n’est pas constitué uniquement d’argile",
           "stepBadge": "Le complexe n’est pas constitué uniquement d’argile",
-          "paragraphText": "Piège : le complexe argilo-humique n’est constitué ni uniquement d’argile, ni uniquement d’humus, ni uniquement d’ions calcium.\nIl est formé d’argile et d’humus unis par les ions calcium, comme le rappelle l’exercice 1 de la leçon.",
+          "paragraphText": "Piège : le complexe argilo-humique n’est constitué ni uniquement d’argile, ni uniquement d’humus, ni uniquement d’ions calcium.\nIl est formé d’argile et d’humus unis par les ions calcium.",
           "exercise": {
             "id": "premiere_d_svt_l08_echanges_ions_sol_p04_q6",
             "type": "mcq",
@@ -838,7 +838,7 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
               "Uniquement d’ions calcium"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est la seule affirmation exacte de l’exercice 1 de la leçon sur la constitution du complexe."
+            "explanation": "Argile et humus sont unis par le pont calcique : les trois autres propositions sont incomplètes."
           }
         }
       ],
@@ -919,7 +919,7 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
             "Uniquement d’ions calcium"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est la seule affirmation exacte de l’exercice 1 de la leçon sur la constitution du complexe."
+          "explanation": "Argile et humus sont unis par le pont calcique : les trois autres propositions sont incomplètes."
         }
       ]
     }

@@ -31,7 +31,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Reconnaître les primitives de $2x + 5$ (exercice de fixation)",
+        "title": "Reconnaître les primitives de $2x + 5$",
         "statement": "Soit $f$ définie sur $\\mathbb{R}$ par $f(x) = 2x + 5$. On donne $F(x) = x^2$, $G(x) = x^2 + 5x - 7$, $H(x) = x^2 + 5x$ et $P(x) = x^2 + 5x + x^3$. Parmi ces fonctions, cite celles qui sont des primitives de $f$.",
         "methodSteps": [
           "On dérive chacune : $F'(x) = 2x$, $G'(x) = 2x + 5$, $H'(x) = 2x + 5$ et $P'(x) = 2x + 5 + 3x^2$.",
@@ -113,7 +113,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p01_q4",
             "type": "mcq",
-            "prompt": "Parmi les fonctions de l'exercice de fixation, lesquelles sont des primitives de $f(x) = 2x + 5$ ?",
+            "prompt": "Soit $f(x) = 2x + 5$. Parmi $F(x) = x^2$, $G(x) = x^2 + 5x - 7$, $H(x) = x^2 + 5x$ et $P(x) = x^2 + 5x + x^3$, lesquelles sont des primitives de $f$ ?",
             "options": [
               "$F$ et $G$",
               "$F$ et $H$",
@@ -210,7 +210,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p01_q4",
           "type": "mcq",
-          "prompt": "Parmi les fonctions de l'exercice de fixation, lesquelles sont des primitives de $f(x) = 2x + 5$ ?",
+          "prompt": "Soit $f(x) = 2x + 5$. Parmi $F(x) = x^2$, $G(x) = x^2 + 5x - 7$, $H(x) = x^2 + 5x$ et $P(x) = x^2 + 5x + x^3$, lesquelles sont des primitives de $f$ ?",
           "options": [
             "$F$ et $G$",
             "$F$ et $H$",
@@ -262,7 +262,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La primitive de $g$ qui vaut $5$ en $-1$ (exercice de fixation)",
+        "title": "La primitive de $g$ qui vaut $5$ en $-1$",
         "statement": "Soit $g$ une fonction définie sur $\\mathbb{R}$ dont une primitive est $G(x) = x^2 - x$. Détermine la primitive $H$ de $g$ qui prend la valeur $5$ en $-1$.",
         "methodSteps": [
           "Les primitives de $g$ sur $\\mathbb{R}$ sont de la forme $H(x) = G(x) + c = x^2 - x + c$.",
@@ -485,7 +485,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
       "order": 3,
       "title": "Les primitives des fonctions usuelles",
       "summary": "Le tableau des primitives usuelles : constante, puissances $x^n$, $\\frac{1}{x^n}$ et $x^r$.",
-      "conceptExplanation": "Tableau de la leçon (avec $c \\in \\mathbb{R}$) :\n• $x \\mapsto a$ (avec $a \\in \\mathbb{R}$) a pour primitives $x \\mapsto ax + c$, sur $\\mathbb{R}$.\n• $x \\mapsto x^n$ (avec $n \\in \\mathbb{N}$) a pour primitives $x \\mapsto \\frac{x^{n+1}}{n+1} + c$, sur $\\mathbb{R}$.\n• $x \\mapsto \\frac{1}{x^n}$ (avec $n \\in \\mathbb{N}^* \\setminus \\{1\\}$) a pour primitives $x \\mapsto -\\frac{1}{(n-1) x^{n-1}} + c$, sur $]-\\infty ; 0[$ ou $]0 ; +\\infty[$.\n• $x \\mapsto x^r$ (avec $r \\in \\mathbb{Q}^* \\setminus \\{-1\\}$) a pour primitives $x \\mapsto \\frac{x^{r+1}}{r+1} + c$, sur $[0 ; +\\infty[$ si $r > 0$ et sur $]0 ; +\\infty[$ si $r < 0$.\nExercice de fixation, sur $]0 ; +\\infty[$ : pour $f(x) = x^2$, $F(x) = \\frac{1}{3} x^3 + c$ ; pour $f(x) = \\frac{1}{x^5}$, $F(x) = -\\frac{1}{4 x^4} + c$ ; pour $f(x) = -3$, $F(x) = -3x + c$.",
+      "conceptExplanation": "Primitives des fonctions usuelles (avec $c \\in \\mathbb{R}$) :\n• $x \\mapsto a$ (avec $a \\in \\mathbb{R}$) a pour primitives $x \\mapsto ax + c$, sur $\\mathbb{R}$.\n• $x \\mapsto x^n$ (avec $n \\in \\mathbb{N}$) a pour primitives $x \\mapsto \\frac{x^{n+1}}{n+1} + c$, sur $\\mathbb{R}$.\n• $x \\mapsto \\frac{1}{x^n}$ (avec $n \\in \\mathbb{N}^* \\setminus \\{1\\}$) a pour primitives $x \\mapsto -\\frac{1}{(n-1) x^{n-1}} + c$, sur $]-\\infty ; 0[$ ou $]0 ; +\\infty[$.\n• $x \\mapsto x^r$ (avec $r \\in \\mathbb{Q}^* \\setminus \\{-1\\}$) a pour primitives $x \\mapsto \\frac{x^{r+1}}{r+1} + c$, sur $[0 ; +\\infty[$ si $r > 0$ et sur $]0 ; +\\infty[$ si $r < 0$.\nExemples, sur $]0 ; +\\infty[$ : pour $f(x) = x^2$, $F(x) = \\frac{1}{3} x^3 + c$ ; pour $f(x) = \\frac{1}{x^5}$, $F(x) = -\\frac{1}{4 x^4} + c$ ; pour $f(x) = -3$, $F(x) = -3x + c$.",
       "keyRule": "Puissance : augmenter l'exposant de $1$ et diviser par le nouvel exposant, sans oublier la constante $c$ ni l'intervalle.",
       "formulas": [
         {
@@ -506,7 +506,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Trois primitives usuelles sur $]0 ; +\\infty[$ (exercice de fixation)",
+        "title": "Trois primitives usuelles sur $]0 ; +\\infty[$",
         "statement": "Détermine toutes les primitives sur $]0 ; +\\infty[$ de chacune des fonctions : $f(x) = x^2$, $f(x) = \\frac{1}{x^5}$ et $f(x) = -3$.",
         "methodSteps": [
           "Pour $x^2$, on applique $x^n \\mapsto \\frac{x^{n+1}}{n+1}$ avec $n = 2$ : $F(x) = \\frac{1}{3} x^3 + c$.",
@@ -627,7 +627,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "stepTitle": "Les primitives de $x^2$ et de $-3$",
           "stepTheme": "Les primitives de $x^2$ et de $-3$",
           "stepBadge": "Les primitives de $x^2$ et de $-3$",
-          "paragraphText": "Exercice de fixation : sur $]0 ; +\\infty[$, la fonction $x \\mapsto x^2$ a pour primitives $x \\mapsto \\frac{1}{3} x^3 + c$.\nLa fonction constante $x \\mapsto -3$ a, elle, pour primitives $x \\mapsto -3x + c$.",
+          "paragraphText": "Exemple : sur $]0 ; +\\infty[$, la fonction $x \\mapsto x^2$ a pour primitives $x \\mapsto \\frac{1}{3} x^3 + c$.\nLa fonction constante $x \\mapsto -3$ a, elle, pour primitives $x \\mapsto -3x + c$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p03_q6",
             "type": "mcq",
@@ -742,7 +742,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Une primitive de $x^4 + x^3$ (exercice de fixation)",
+        "title": "Une primitive de $x^4 + x^3$",
         "statement": "Détermine une primitive sur $\\mathbb{R}$ de la fonction $f : x \\mapsto x^4 + x^3$.",
         "methodSteps": [
           "La fonction $f$ est la somme de $x \\mapsto x^4$ et de $x \\mapsto x^3$.",
@@ -833,7 +833,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
               "$x \\mapsto -\\frac{1}{x}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le produit de $-\\frac{5}{2}$ par $-\\frac{1}{x}$ donne $\\frac{5}{2x}$ : c'est la solution de l'exercice de fixation."
+            "explanation": "Le produit de $-\\frac{5}{2}$ par $-\\frac{1}{x}$ donne $\\frac{5}{2x}$."
           }
         },
         {
@@ -930,7 +930,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
             "$x \\mapsto -\\frac{1}{x}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le produit de $-\\frac{5}{2}$ par $-\\frac{1}{x}$ donne $\\frac{5}{2x}$ : c'est la solution de l'exercice de fixation."
+          "explanation": "Le produit de $-\\frac{5}{2}$ par $-\\frac{1}{x}$ donne $\\frac{5}{2x}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p04_q5",
@@ -978,7 +978,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Une primitive de $2x (x^2 + 1)^8$ (exercice de fixation)",
+        "title": "Une primitive de $2x (x^2 + 1)^8$",
         "statement": "Détermine une primitive sur $\\mathbb{R}$ de la fonction $f : x \\mapsto 2x (x^2 + 1)^8$.",
         "methodSteps": [
           "La dérivée de la fonction $x \\mapsto x^2 + 1$ est la fonction $x \\mapsto 2x$.",
@@ -1069,7 +1069,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
               "$x \\mapsto e^x + c$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le premier cas de l'exercice de fixation : $f$ est de la forme $\\frac{u'}{u}$ avec $u(x) = x$, d'où $x \\mapsto \\ln x + c$."
+            "explanation": "$f$ est de la forme $\\frac{u'}{u}$ avec $u(x) = x$, d'où $x \\mapsto \\ln x + c$."
           }
         },
         {
@@ -1090,7 +1090,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
               "$x \\mapsto \\ln(2x + 3) + c$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Troisième cas de l'exercice de fixation : $f = \\frac{u'}{u}$ avec $u$ positive, d'où $x \\mapsto \\ln(x^2 + 3x + 5) + c$."
+            "explanation": "$f = \\frac{u'}{u}$ avec $u$ strictement positive, d'où $x \\mapsto \\ln(x^2 + 3x + 5) + c$."
           }
         },
         {
@@ -1111,7 +1111,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
               "$x \\mapsto \\frac{5}{3 - x} + c$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Deuxième cas de l'exercice de fixation : $u$ négative et facteur $-5$, d'où $x \\mapsto -5 \\ln(-3 + x) + c$, c'est-à-dire $-5 \\ln(x - 3) + c$."
+            "explanation": "$u$ est négative et il y a un facteur $-5$, d'où $x \\mapsto -5 \\ln(-3 + x) + c$, c'est-à-dire $-5 \\ln(x - 3) + c$."
           }
         }
       ],
@@ -1166,7 +1166,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
             "$x \\mapsto e^x + c$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le premier cas de l'exercice de fixation : $f$ est de la forme $\\frac{u'}{u}$ avec $u(x) = x$, d'où $x \\mapsto \\ln x + c$."
+          "explanation": "$f$ est de la forme $\\frac{u'}{u}$ avec $u(x) = x$, d'où $x \\mapsto \\ln x + c$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p05_q5",
@@ -1179,7 +1179,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
             "$x \\mapsto \\ln(2x + 3) + c$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Troisième cas de l'exercice de fixation : $f = \\frac{u'}{u}$ avec $u$ positive, d'où $x \\mapsto \\ln(x^2 + 3x + 5) + c$."
+          "explanation": "$f = \\frac{u'}{u}$ avec $u$ strictement positive, d'où $x \\mapsto \\ln(x^2 + 3x + 5) + c$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p05_q6",
@@ -1192,7 +1192,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
             "$x \\mapsto \\frac{5}{3 - x} + c$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Deuxième cas de l'exercice de fixation : $u$ négative et facteur $-5$, d'où $x \\mapsto -5 \\ln(-3 + x) + c$, c'est-à-dire $-5 \\ln(x - 3) + c$."
+          "explanation": "$u$ est négative et il y a un facteur $-5$, d'où $x \\mapsto -5 \\ln(-3 + x) + c$, c'est-à-dire $-5 \\ln(x - 3) + c$."
         }
       ]
     },
@@ -1210,7 +1210,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Les primitives de $(2x + 3) e^{x^2 + 3x - 1}$ (exercice de fixation)",
+        "title": "Les primitives de $(2x + 3) e^{x^2 + 3x - 1}$",
         "statement": "Détermine les primitives sur $\\mathbb{R}$ de la fonction $f$ définie par $f(x) = (2x + 3) e^{x^2 + 3x - 1}$.",
         "methodSteps": [
           "La fonction $u : x \\mapsto x^2 + 3x - 1$ est dérivable sur $\\mathbb{R}$ et, pour tout $x \\in \\mathbb{R}$, $u'(x) = 2x + 3$.",
@@ -1280,7 +1280,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
               "$x \\mapsto \\ln x + c$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Premier cas de l'exercice de fixation : les primitives de $e^x$ sont $x \\mapsto e^x + c$."
+            "explanation": "Les primitives de $e^x$ sont $x \\mapsto e^x + c$ : l'exponentielle est sa propre primitive."
           }
         },
         {
@@ -1301,7 +1301,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
               "$x \\mapsto e^{4x} + c$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Troisième cas de l'exercice de fixation : comme le facteur $4$ est $u'$, une primitive est $e^{4x + 5}$, d'où $x \\mapsto e^{4x + 5} + c$."
+            "explanation": "Comme le facteur $4$ est $u'$, une primitive est $e^{4x + 5}$, d'où $x \\mapsto e^{4x + 5} + c$."
           }
         },
         {
@@ -1385,7 +1385,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
             "$x \\mapsto \\ln x + c$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Premier cas de l'exercice de fixation : les primitives de $e^x$ sont $x \\mapsto e^x + c$."
+          "explanation": "Les primitives de $e^x$ sont $x \\mapsto e^x + c$ : l'exponentielle est sa propre primitive."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p06_q4",
@@ -1398,7 +1398,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
             "$x \\mapsto e^{4x} + c$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Troisième cas de l'exercice de fixation : comme le facteur $4$ est $u'$, une primitive est $e^{4x + 5}$, d'où $x \\mapsto e^{4x + 5} + c$."
+          "explanation": "Comme le facteur $4$ est $u'$, une primitive est $e^{4x + 5}$, d'où $x \\mapsto e^{4x + 5} + c$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p06_q5",
@@ -1525,7 +1525,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "stepTitle": "La variable muette",
           "stepTheme": "La variable muette",
           "stepBadge": "La variable muette",
-          "paragraphText": "L'exercice de la leçon calcule aussi $P = \\int_0^1 z^2 \\, dz$.\nLe résultat est le même que pour $I = \\int_0^1 x^2 \\, dx$ : la lettre utilisée pour la variable ne change pas la valeur de l'intégrale, c'est une variable muette.",
+          "paragraphText": "Exemple : on calcule aussi $P = \\int_0^1 z^2 \\, dz$.\nLe résultat est le même que pour $I = \\int_0^1 x^2 \\, dx$ : la lettre utilisée pour la variable ne change pas la valeur de l'intégrale, c'est une variable muette.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p07_q4",
             "type": "mcq",
@@ -1537,7 +1537,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
               "$\\frac{1}{2}$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La solution de la leçon précise que $P = I$ car la variable $z$ est muette : $P = \\frac{1}{3}$."
+            "explanation": "$P = I$ car la variable $z$ est muette : $P = \\frac{1}{3}$."
           }
         },
         {
@@ -1634,7 +1634,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
             "$\\frac{1}{2}$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La solution de la leçon précise que $P = I$ car la variable $z$ est muette : $P = \\frac{1}{3}$."
+          "explanation": "$P = I$ car la variable $z$ est muette : $P = \\frac{1}{3}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p07_q5",
@@ -1748,7 +1748,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p08_q3",
             "type": "mcq",
-            "prompt": "L'aire cherchée dans cet exercice de fixation vaut :",
+            "prompt": "La fonction $f(x) = 2x + 1$ est continue et positive. L'aire sous sa courbe entre $x = 0$ et $x = 5$, avec une unité d'aire de $6$ cm², vaut :",
             "options": [
               "$30$ cm²",
               "$36$ cm²",
@@ -1756,7 +1756,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
               "$90$ cm²"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La solution de la leçon : $6 \\times (25 + 5) = 180$ cm²."
+            "explanation": "$6 \\times (25 + 5) = 180$ cm²."
           }
         },
         {
@@ -1769,7 +1769,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p08_q4",
             "type": "mcq",
-            "prompt": "L'aire cherchée dans cet exercice de fixation vaut :",
+            "prompt": "La fonction $f(x) = 2x + 1$ est continue et positive. L'aire sous sa courbe entre $x = 0$ et $x = 5$, avec une unité d'aire de $6$ cm², vaut :",
             "options": [
               "$\\frac{208}{3}$ cm²",
               "$\\frac{26}{3}$ cm²",
@@ -1807,11 +1807,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "stepTitle": "Confondre unités d'aire et centimètres carrés",
           "stepTheme": "Confondre unités d'aire et centimètres carrés",
           "stepBadge": "Confondre unités d'aire et centimètres carrés",
-          "paragraphText": "Piège : l'intégrale donne une aire en unités d'aire, pas directement en cm².\nDans l'exercice en $2x + 1$, répondre $30$ cm² serait faux : $30$ est le nombre d'unités d'aire, qu'il faut multiplier par $6$ cm² pour obtenir $180$ cm².",
+          "paragraphText": "Piège : l'intégrale donne une aire en unités d'aire, pas directement en cm².\nPour $f(x) = 2x + 1$ entre $0$ et $5$, répondre $30$ cm² serait faux : $30$ est le nombre d'unités d'aire, qu'il faut multiplier par $6$ cm² pour obtenir $180$ cm².",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p08_q6",
             "type": "mcq",
-            "prompt": "Dans l'exercice en $2x + 1$, le nombre $30$ représente :",
+            "prompt": "Pour $f(x) = 2x + 1$ entre $0$ et $5$, avec une unité d'aire de $6$ cm², l'intégrale vaut $30$. Ce nombre $30$ représente :",
             "options": [
               "L'aire en cm²",
               "L'aire en unités d'aire, à convertir par l'unité d'aire de $6$ cm²",
@@ -1874,7 +1874,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p08_q3",
           "type": "mcq",
-          "prompt": "L'aire cherchée dans cet exercice de fixation vaut :",
+          "prompt": "La fonction $f(x) = 2x + 1$ est continue et positive. L'aire sous sa courbe entre $x = 0$ et $x = 5$, avec une unité d'aire de $6$ cm², vaut :",
           "options": [
             "$30$ cm²",
             "$36$ cm²",
@@ -1882,12 +1882,12 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
             "$90$ cm²"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La solution de la leçon : $6 \\times (25 + 5) = 180$ cm²."
+          "explanation": "$6 \\times (25 + 5) = 180$ cm²."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p08_q4",
           "type": "mcq",
-          "prompt": "L'aire cherchée dans cet exercice de fixation vaut :",
+          "prompt": "La fonction $f(x) = 2x + 1$ est continue et positive. L'aire sous sa courbe entre $x = 0$ et $x = 5$, avec une unité d'aire de $6$ cm², vaut :",
           "options": [
             "$\\frac{208}{3}$ cm²",
             "$\\frac{26}{3}$ cm²",
@@ -1913,7 +1913,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p08_q6",
           "type": "mcq",
-          "prompt": "Dans l'exercice en $2x + 1$, le nombre $30$ représente :",
+          "prompt": "Pour $f(x) = 2x + 1$ entre $0$ et $5$, avec une unité d'aire de $6$ cm², l'intégrale vaut $30$. Ce nombre $30$ représente :",
           "options": [
             "L'aire en cm²",
             "L'aire en unités d'aire, à convertir par l'unité d'aire de $6$ cm²",

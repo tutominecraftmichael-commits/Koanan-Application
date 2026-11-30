@@ -256,7 +256,7 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           "Le lipide donne du glycérol et des acides gras.",
           "La protéine donne des acides aminés."
         ],
-        "conclusion": "C’est le corrigé de l’exercice d’application 1 de la leçon."
+        "conclusion": "Amidon : glucose ; lipide : glycérol et acides gras ; protéine : acides aminés."
       },
       "structuredSteps": [
         {
@@ -483,7 +483,7 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           "Tube C, pH acide : précipité au bout de trois minutes, la réaction est ralentie.",
           "Tube B, pH basique : pas de précipité, l’amylase est incapable d’agir."
         ],
-        "conclusion": "Ce sont les résultats du document 7 de la leçon."
+        "conclusion": "Le précipité apparaît le plus vite à pH neutre (tube A, une minute), plus lentement à pH acide (tube C) et jamais à pH basique (tube B)."
       },
       "structuredSteps": [
         {
@@ -504,7 +504,7 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
               "Il n’apparaît jamais"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est le résultat du tube A du document 7."
+            "explanation": "À pH neutre, le précipité apparaît en une minute : l’amylase y est la plus active."
           }
         },
         {
@@ -546,7 +546,7 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
               "Une coloration violette"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est le résultat du tube B du document 7."
+            "explanation": "À pH basique, l’amylase n’agit pas : aucun précipité rouge brique n’apparaît."
           }
         },
         {
@@ -576,11 +576,11 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           "stepTitle": "L’amylase salivaire et le milieu acide de l’estomac",
           "stepTheme": "L’amylase salivaire et le milieu acide de l’estomac",
           "stepBadge": "L’amylase salivaire et le milieu acide de l’estomac",
-          "paragraphText": "Piège : une enzyme gastrique comme la pepsine n’a pas le même pH optimal que l’amylase salivaire.\nL’exercice d’approfondissement de la leçon montre que l’amylase salivaire ne peut pas agir dans un milieu acide, alors que la pepsine n’agit que dans un milieu acide.",
+          "paragraphText": "Piège : une enzyme gastrique comme la pepsine n’a pas le même pH optimal que l’amylase salivaire.\nL’amylase salivaire ne peut pas agir dans un milieu acide, alors que la pepsine n’agit que dans un milieu acide.",
           "exercise": {
             "id": "premiere_d_svt_l11_digestion_aliments_p03_q5",
             "type": "mcq",
-            "prompt": "D’après l’exercice d’approfondissement, la pepsine agit :",
+            "prompt": "La pepsine, enzyme de l’estomac, agit :",
             "options": [
               "Uniquement dans un milieu neutre",
               "Uniquement dans un milieu basique",
@@ -588,7 +588,7 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
               "Dans tous les milieux également"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé oppose l’amylase salivaire, inactive en milieu acide, à la pepsine, qui n’agit qu’en milieu acide."
+            "explanation": "L’amylase salivaire est inactive en milieu acide, alors que la pepsine n’agit qu’en milieu acide, comme celui de l’estomac."
           }
         },
         {
@@ -625,7 +625,7 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
             "Il n’apparaît jamais"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est le résultat du tube A du document 7."
+          "explanation": "À pH neutre, le précipité apparaît en une minute : l’amylase y est la plus active."
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p03_q2",
@@ -651,7 +651,7 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
             "Une coloration violette"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est le résultat du tube B du document 7."
+          "explanation": "À pH basique, l’amylase n’agit pas : aucun précipité rouge brique n’apparaît."
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p03_q4",
@@ -669,7 +669,7 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p03_q5",
           "type": "mcq",
-          "prompt": "D’après l’exercice d’approfondissement, la pepsine agit :",
+          "prompt": "La pepsine, enzyme de l’estomac, agit :",
           "options": [
             "Uniquement dans un milieu neutre",
             "Uniquement dans un milieu basique",
@@ -677,7 +677,7 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
             "Dans tous les milieux également"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé oppose l’amylase salivaire, inactive en milieu acide, à la pepsine, qui n’agit qu’en milieu acide."
+          "explanation": "L’amylase salivaire est inactive en milieu acide, alors que la pepsine n’agit qu’en milieu acide, comme celui de l’estomac."
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p03_q6",
@@ -699,18 +699,18 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
       "order": 4,
       "title": "L’influence de la température sur l’activité enzymatique",
       "summary": "Lire l’expérience des trois bains-marie et expliquer inhibition par le froid et dénaturation par la chaleur.",
-      "conceptExplanation": "On dispose de trois tubes contenant chacun de l’empois d’amidon, placés dans des bains-marie à des températures différentes, puis on ajoute de l’amylase et on teste régulièrement à la liqueur de Fehling.\nÀ basse température, le précipité rouge brique apparaît au bout de quinze minutes ; à la température du corps, il apparaît au bout de six minutes ; à température élevée, il n’y a aucune apparition du précipité rouge brique, quel que soit le temps passé au bain-marie.\nL’amylase a donc une activité optimale à une température d’environ celle du corps humain, qui est la température corporelle normale.\nLes températures basses inactivent l’enzyme, tandis que les températures élevées la dénaturent ou la détruisent.\nLa situation d’évaluation confirme ce résultat : à température optimale, les tests montrent la disparition de l’amidon et la présence de sucre réducteur, alors qu’à température très basse ou après ébullition, l’amidon persiste et aucun sucre réducteur ne se forme.",
+      "conceptExplanation": "On dispose de trois tubes contenant chacun de l’empois d’amidon, placés dans des bains-marie à des températures différentes, puis on ajoute de l’amylase et on teste régulièrement à la liqueur de Fehling.\nÀ basse température, le précipité rouge brique apparaît au bout de quinze minutes ; à la température du corps, il apparaît au bout de six minutes ; à température élevée, il n’y a aucune apparition du précipité rouge brique, quel que soit le temps passé au bain-marie.\nL’amylase a donc une activité optimale à une température d’environ celle du corps humain, qui est la température corporelle normale.\nLes températures basses inactivent l’enzyme, tandis que les températures élevées la dénaturent ou la détruisent.\nAutre expérience : à température optimale, les tests montrent la disparition de l’amidon et la présence de sucre réducteur, alors qu’à température très basse ou après ébullition, l’amidon persiste et aucun sucre réducteur ne se forme.",
       "keyRule": "Activité enzymatique optimale vers la température du corps : le froid inactive, la chaleur dénature.",
       "formulas": [],
       "workedExample": {
-        "title": "Exploiter le tableau de la situation d’évaluation sur la température",
-        "statement": "Cinq tubes d’amidon cuit et d’amylase sont testés à l’eau iodée et à la liqueur de Fehling. Identifie les tubes où l’amidon a disparu.",
+        "title": "Lire des tests sur l’amidon à différentes températures",
+        "statement": "Des tubes d’amidon cuit et d’amylase sont placés à différentes températures (très basse, optimale, après ébullition…), puis testés à l’eau iodée et à la liqueur de Fehling. Dans quels tubes l’amidon a-t-il disparu ?",
         "methodSteps": [
           "Tube 1, à la température optimale : test à l’eau iodée négatif et liqueur de Fehling positive, l’amidon a disparu et un sucre réducteur s’est formé.",
           "Tube 4, avec de l’amylase congelée remise à température optimale : mêmes résultats, l’amidon a disparu.",
           "Tubes 2, 3 et 5, à température extrême ou avec une amylase bouillie : l’eau iodée reste positive et la liqueur de Fehling négative, l’amidon persiste."
         ],
-        "conclusion": "Ce sont les identifications demandées dans la situation d’évaluation de la leçon."
+        "conclusion": "L’amidon a disparu (eau iodée négative, liqueur de Fehling positive) seulement dans les tubes à température optimale ; à très basse température ou après ébullition, il persiste."
       },
       "structuredSteps": [
         {
@@ -731,7 +731,7 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
               "Quinze minutes"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est le résultat du premier tube de la deuxième série, document 8."
+            "explanation": "À basse température, la réaction est lente : le précipité n’apparaît qu’au bout de quinze minutes."
           }
         },
         {
@@ -752,7 +752,7 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
               "Température de congélation"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est le résultat du tube placé à la température corporelle dans le document 8."
+            "explanation": "Six minutes à la température du corps : c’est l’optimum de l’amylase."
           }
         },
         {
@@ -824,7 +824,7 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           "stepTitle": "Une enzyme bouillie ne retrouve pas son activité",
           "stepTheme": "Une enzyme bouillie ne retrouve pas son activité",
           "stepBadge": "Une enzyme bouillie ne retrouve pas son activité",
-          "paragraphText": "Piège : dans la situation d’évaluation, le tube contenant de l’amylase bouillie, replacé ensuite à température optimale, garde un test à l’eau iodée positif et une liqueur de Fehling négative.\nUne fois dénaturée par ébullition, l’enzyme ne digère plus l’amidon, contrairement à une enzyme seulement inactivée par le froid puis réchauffée.",
+          "paragraphText": "Piège : un tube contenant de l’amylase bouillie, replacé ensuite à température optimale, garde un test à l’eau iodée positif et une liqueur de Fehling négative.\nUne fois dénaturée par ébullition, l’enzyme ne digère plus l’amidon, contrairement à une enzyme seulement inactivée par le froid puis réchauffée.",
           "exercise": {
             "id": "premiere_d_svt_l11_digestion_aliments_p04_q6",
             "type": "mcq",
@@ -836,7 +836,7 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
               "Se transforme en glucose"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le tube 5 de la situation d’évaluation montre la persistance de l’amidon avec une amylase bouillie."
+            "explanation": "L’amidon persiste avec une amylase bouillie : la chaleur l’a dénaturée de façon définitive."
           }
         }
       ],
@@ -852,7 +852,7 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
             "Quinze minutes"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est le résultat du premier tube de la deuxième série, document 8."
+          "explanation": "À basse température, la réaction est lente : le précipité n’apparaît qu’au bout de quinze minutes."
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p04_q2",
@@ -865,7 +865,7 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
             "Température de congélation"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est le résultat du tube placé à la température corporelle dans le document 8."
+          "explanation": "Six minutes à la température du corps : c’est l’optimum de l’amylase."
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p04_q3",
@@ -917,7 +917,7 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
             "Se transforme en glucose"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le tube 5 de la situation d’évaluation montre la persistance de l’amidon avec une amylase bouillie."
+          "explanation": "L’amidon persiste avec une amylase bouillie : la chaleur l’a dénaturée de façon définitive."
         }
       ]
     },
@@ -931,13 +931,13 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Expliquer le mécanisme du complexe enzyme-substrat",
-        "statement": "Dans le document de l’exercice de consolidation, E désigne l’enzyme, S le substrat et P1 et P2 les produits. Explique le mécanisme de l’activité enzymatique.",
+        "statement": "Dans une réaction enzymatique, E désigne l’enzyme, S le substrat et P1 et P2 les produits. Explique le mécanisme de l’activité enzymatique.",
         "methodSteps": [
           "L’enzyme E possède un site dont les caractéristiques permettent à la molécule S de s’y fixer.",
           "La fixation du substrat sur l’enzyme permet la formation d’un complexe enzyme-substrat.",
           "Cette association permet à l’enzyme de découper le substrat en deux molécules plus petites, les produits P1 et P2."
         ],
-        "conclusion": "C’est le corrigé de l’exercice de consolidation sur le mécanisme enzymatique."
+        "conclusion": "E et S forment un complexe enzyme-substrat ; l’enzyme découpe S en P1 et P2, puis se libère intacte, prête à agir de nouveau."
       },
       "structuredSteps": [
         {
@@ -1042,7 +1042,7 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
               "D’un sucre réducteur"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est l’affirmation jugée vraie dans l’exercice d’application 2 de la leçon."
+            "explanation": "La catalyse commence par la fixation du substrat sur le site actif : c’est le complexe enzyme-substrat."
           }
         },
         {
@@ -1051,19 +1051,19 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           "stepTitle": "Les enzymes ne fournissent pas d’énergie",
           "stepTheme": "Les enzymes ne fournissent pas d’énergie",
           "stepBadge": "Les enzymes ne fournissent pas d’énergie",
-          "paragraphText": "Piège : les enzymes ne fournissent pas l’énergie nécessaire aux réactions chimiques dans l’organisme ; elles les accélèrent en les catalysant.\nL’exercice d’application 2 juge fausse l’affirmation selon laquelle elles fourniraient cette énergie, et vraie celle selon laquelle ce sont des molécules organiques dénaturées par la chaleur.",
+          "paragraphText": "Piège : les enzymes ne fournissent pas l’énergie nécessaire aux réactions chimiques dans l’organisme ; elles les accélèrent en les catalysant.\nCe sont des molécules organiques, dénaturées par la chaleur.",
           "exercise": {
             "id": "premiere_d_svt_l11_digestion_aliments_p05_q6",
             "type": "mcq",
             "prompt": "L’affirmation « les enzymes fournissent l’énergie nécessaire aux réactions » est :",
             "options": [
-              "Fausse, selon le corrigé de l’exercice",
-              "Vraie, selon le corrigé de l’exercice",
+              "Fausse",
+              "Vraie",
               "Vraie uniquement pour l’amylase",
               "Impossible à trancher"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le corrigé de l’exercice d’application 2 répond faux à cette affirmation."
+            "explanation": "Les enzymes accélèrent les réactions sans fournir d’énergie : l’affirmation est fausse."
           }
         }
       ],
@@ -1131,20 +1131,20 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
             "D’un sucre réducteur"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est l’affirmation jugée vraie dans l’exercice d’application 2 de la leçon."
+          "explanation": "La catalyse commence par la fixation du substrat sur le site actif : c’est le complexe enzyme-substrat."
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p05_q6",
           "type": "mcq",
           "prompt": "L’affirmation « les enzymes fournissent l’énergie nécessaire aux réactions » est :",
           "options": [
-            "Fausse, selon le corrigé de l’exercice",
-            "Vraie, selon le corrigé de l’exercice",
+            "Fausse",
+            "Vraie",
             "Vraie uniquement pour l’amylase",
             "Impossible à trancher"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le corrigé de l’exercice d’application 2 répond faux à cette affirmation."
+          "explanation": "Les enzymes accélèrent les réactions sans fournir d’énergie : l’affirmation est fausse."
         }
       ]
     }

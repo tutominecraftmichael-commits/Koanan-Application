@@ -52,7 +52,7 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
               "Utérin, vaginal et sanguin"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Résultats de l'observation des documents de la partie I."
+            "explanation": "Chez la femme, trois cycles sont synchronisés : ovarien, utérin et hormonal."
           }
         },
         {
@@ -173,7 +173,7 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
             "Utérin, vaginal et sanguin"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Résultats de l'observation des documents de la partie I."
+          "explanation": "Chez la femme, trois cycles sont synchronisés : ovarien, utérin et hormonal."
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p01_q2",
@@ -278,7 +278,7 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
               "La sécrétion de GnRH"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Analyse du cycle utérin et situation d'apprentissage."
+            "explanation": "Les menstrues correspondent à la desquamation de l'endomètre, avec écoulement de sang."
           }
         },
         {
@@ -368,10 +368,10 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Ranger les événements par phase (exercice 3)",
-          "stepTheme": "Ranger les événements par phase (exercice 3)",
-          "stepBadge": "Ranger les événements par phase (exercice 3)",
-          "paragraphText": "L'exercice 3 demande de classer les événements du cycle menstruel par phase.\nLa desquamation relève des menstrues, la formation du corps jaune de la phase lutéinique et l'expulsion de l'ovocyte II de la phase ovulatoire.",
+          "stepTitle": "Ranger les événements par phase",
+          "stepTheme": "Ranger les événements par phase",
+          "stepBadge": "Ranger les événements par phase",
+          "paragraphText": "On classe les événements du cycle menstruel par phase.\nLa desquamation relève des menstrues, la formation du corps jaune de la phase lutéinique et l'expulsion de l'ovocyte II de la phase ovulatoire.",
           "exercise": {
             "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p02_q6",
             "type": "mcq",
@@ -383,7 +383,7 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
               "La phase lutéinique"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le corps jaune se forme après l'ovulation, donc en phase lutéinique, comme le classement de l'exercice 3."
+            "explanation": "Le corps jaune se forme après l'ovulation, donc en phase lutéinique."
           }
         }
       ],
@@ -399,7 +399,7 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
             "La sécrétion de GnRH"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Analyse du cycle utérin et situation d'apprentissage."
+          "explanation": "Les menstrues correspondent à la desquamation de l'endomètre, avec écoulement de sang."
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p02_q2",
@@ -464,7 +464,7 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
             "La phase lutéinique"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le corps jaune se forme après l'ovulation, donc en phase lutéinique, comme le classement de l'exercice 3."
+          "explanation": "Le corps jaune se forme après l'ovulation, donc en phase lutéinique."
         }
       ]
     },
@@ -473,18 +473,18 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
       "order": 3,
       "title": "Le cycle hormonal : œstradiol, progestérone, FSH et LH",
       "summary": "Suivre l'évolution des hormones ovariennes et hypophysaires au cours du cycle et retenir le rôle déclencheur du pic de LH.",
-      "conceptExplanation": "Les hormones ovariennes sont l'œstradiol et la progestérone. Durant la phase folliculaire, le taux d'œstradiol, d'abord faible, augmente progressivement pour atteindre un pic au 12e jour puis diminue, tandis que le taux de progestérone est très faible et constant. Pendant la phase lutéinique, l'œstradiol atteint un second pic vers le 21e jour puis baisse ; la progestérone augmente pour atteindre un pic au 21e jour et baisse à partir du 23e jour.\nLes hormones hypophysaires sont la FSH et la LH. Pendant la phase folliculaire, la FSH atteint un pic vers le 10e jour, puis un second pic au 13e jour, juste avant l'ovulation ; la LH augmente brusquement pour atteindre un pic avant l'ovulation, au 13e jour, supérieur à celui de la FSH. Pendant la phase lutéinique, les taux de FSH et de LH sont faibles, celui de la LH restant supérieur.\nL'activité d'application retient que le pic de LH déclenche l'ovulation et que la FSH permet la maturation des follicules, et qu'il est faux de dire que la FSH et la LH sont des hormones ovariennes ou que la progestérone est élevée en phase folliculaire.",
+      "conceptExplanation": "Les hormones ovariennes sont l'œstradiol et la progestérone. Durant la phase folliculaire, le taux d'œstradiol, d'abord faible, augmente progressivement pour atteindre un pic au 12e jour puis diminue, tandis que le taux de progestérone est très faible et constant. Pendant la phase lutéinique, l'œstradiol atteint un second pic vers le 21e jour puis baisse ; la progestérone augmente pour atteindre un pic au 21e jour et baisse à partir du 23e jour.\nLes hormones hypophysaires sont la FSH et la LH. Pendant la phase folliculaire, la FSH atteint un pic vers le 10e jour, puis un second pic au 13e jour, juste avant l'ovulation ; la LH augmente brusquement pour atteindre un pic avant l'ovulation, au 13e jour, supérieur à celui de la FSH. Pendant la phase lutéinique, les taux de FSH et de LH sont faibles, celui de la LH restant supérieur.\nÀ retenir : le pic de LH déclenche l'ovulation et la FSH permet la maturation des follicules ; il est faux de dire que la FSH et la LH sont des hormones ovariennes ou que la progestérone est élevée en phase folliculaire.",
       "keyRule": "Œstradiol : pic au 12e jour puis second pic au 21e ; progestérone : pic au 21e jour ; FSH : maturation des follicules ; pic de LH au 13e jour : il déclenche l'ovulation.",
       "formulas": [],
       "workedExample": {
-        "title": "Vrai ou faux sur les hormones (activité d'application)",
+        "title": "Vrai ou faux sur les hormones",
         "statement": "Juge les affirmations : la FSH et la LH sont des hormones ovariennes ; le pic de LH déclenche l'ovulation ; la FSH permet la maturation des follicules ; le taux de progestérone est élevé pendant la phase folliculaire.",
         "methodSteps": [
           "Faux : la FSH et la LH sont des hormones hypophysaires.",
           "Vrai : le pic de LH déclenche l'ovulation et la FSH permet la maturation des follicules.",
           "Faux : la progestérone est très faible et constante pendant la phase folliculaire."
         ],
-        "conclusion": "Corrigé de l'activité d'application de la partie I : faux, vrai, vrai, faux."
+        "conclusion": "Faux (FSH et LH sont hypophysaires), vrai, vrai, faux (la progestérone est faible en phase folliculaire)."
       },
       "structuredSteps": [
         {
@@ -556,7 +556,7 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
           "stepTitle": "La FSH et la maturation des follicules",
           "stepTheme": "La FSH et la maturation des follicules",
           "stepBadge": "La FSH et la maturation des follicules",
-          "paragraphText": "La FSH est l'Hormone de Stimulation Folliculaire, une hormone hypophysaire.\nL'activité d'application retient qu'elle permet la maturation des follicules ; son taux atteint un pic vers le 10e jour, puis un second pic au 13e jour.",
+          "paragraphText": "La FSH est l'Hormone de Stimulation Folliculaire, une hormone hypophysaire.\nElle permet la maturation des follicules ; son taux atteint un pic vers le 10e jour, puis un second pic au 13e jour.",
           "exercise": {
             "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p03_q4",
             "type": "mcq",
@@ -568,7 +568,7 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
               "La sécrétion de GnRH"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Corrigé de l'activité d'application : affirmation 3 vraie."
+            "explanation": "La FSH, hormone de stimulation folliculaire, fait mûrir les follicules."
           }
         },
         {
@@ -589,7 +589,7 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
               "Bloquer la maturation des follicules"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Corrigé de l'activité d'application : affirmation 2 vraie."
+            "explanation": "Le pic de LH, au 13e jour, déclenche l'ovulation."
           }
         },
         {
@@ -598,7 +598,7 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
           "stepTitle": "La progestérone n'est pas élevée en phase folliculaire",
           "stepTheme": "La progestérone n'est pas élevée en phase folliculaire",
           "stepBadge": "La progestérone n'est pas élevée en phase folliculaire",
-          "paragraphText": "Piège corrigé par l'activité : affirmer que le taux de progestérone est élevé pendant la phase folliculaire est faux.\nPendant cette phase, son taux est très faible et constant ; il n'augmente qu'en phase lutéinique, grâce au corps jaune.",
+          "paragraphText": "Piège : affirmer que le taux de progestérone est élevé pendant la phase folliculaire est faux.\nPendant cette phase, son taux est très faible et constant ; il n'augmente qu'en phase lutéinique, grâce au corps jaune.",
           "exercise": {
             "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p03_q6",
             "type": "mcq",
@@ -610,7 +610,7 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
               "Très faible et constant"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Analyse du cycle hormonal et corrigé de l'activité (affirmation 4 fausse)."
+            "explanation": "La progestérone est sécrétée par le corps jaune : avant l'ovulation, son taux reste très faible et constant."
           }
         }
       ],
@@ -665,7 +665,7 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
             "La sécrétion de GnRH"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Corrigé de l'activité d'application : affirmation 3 vraie."
+          "explanation": "La FSH, hormone de stimulation folliculaire, fait mûrir les follicules."
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p03_q5",
@@ -678,7 +678,7 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
             "Bloquer la maturation des follicules"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Corrigé de l'activité d'application : affirmation 2 vraie."
+          "explanation": "Le pic de LH, au 13e jour, déclenche l'ovulation."
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p03_q6",
@@ -691,7 +691,7 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
             "Très faible et constant"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Analyse du cycle hormonal et corrigé de l'activité (affirmation 4 fausse)."
+          "explanation": "La progestérone est sécrétée par le corps jaune : avant l'ovulation, son taux reste très faible et constant."
         }
       ]
     },
@@ -704,14 +704,14 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
       "keyRule": "Chaîne de commande : GnRH hypothalamique, FSH et LH hypophysaires, hormones ovariennes, avec rétrocontrôles négatif et positif ; sans pics hormonaux, pas d'ovulation ni de nidation.",
       "formulas": [],
       "workedExample": {
-        "title": "Vrai ou faux sur la régulation (activité d'application)",
+        "title": "Vrai ou faux sur la régulation",
         "statement": "Juge : la FSH déclenche la sécrétion de GnRH ; les œstrogènes agissent par rétrocontrôle négatif ou positif ; la progestérone agit par rétrocontrôle positif ; la sécrétion de FSH et de LH est sous le contrôle de la GnRH.",
         "methodSteps": [
           "Faux : c'est la GnRH qui contrôle la sécrétion de FSH et de LH, pas l'inverse.",
           "Vrai : les œstrogènes agissent par rétrocontrôle négatif ou positif sur le complexe hypothalamo-hypophysaire.",
           "Faux pour la progestérone en rétrocontrôle positif ; vrai pour le contrôle par la GnRH."
         ],
-        "conclusion": "Corrigé de l'activité sur la régulation : faux, vrai, faux, vrai."
+        "conclusion": "Faux (c'est la GnRH qui commande la FSH), vrai, faux (la progestérone exerce un rétrocontrôle négatif), vrai."
       },
       "structuredSteps": [
         {
@@ -783,11 +783,11 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
           "stepTitle": "Le rétrocontrôle négatif et le rétrocontrôle positif",
           "stepTheme": "Le rétrocontrôle négatif et le rétrocontrôle positif",
           "stepBadge": "Le rétrocontrôle négatif et le rétrocontrôle positif",
-          "paragraphText": "L'injection de fortes quantités d'œstradiol et de progestérone donne une faible sécrétion de FSH et de LH : le feed-back est négatif.\nL'injection de fortes quantités d'œstradiol seul donne une sécrétion importante de FSH et de LH : les œstrogènes agissent donc aussi par rétrocontrôle positif, comme le retient l'activité d'application.",
+          "paragraphText": "L'injection de fortes quantités d'œstradiol et de progestérone donne une faible sécrétion de FSH et de LH : le feed-back est négatif.\nL'injection de fortes quantités d'œstradiol seul donne une sécrétion importante de FSH et de LH : les œstrogènes agissent donc aussi par rétrocontrôle positif.",
           "exercise": {
             "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p04_q4",
             "type": "mcq",
-            "prompt": "De fortes quantités d'œstradiol seul entraînent, selon l'expérience 6 :",
+            "prompt": "On injecte de fortes quantités d'œstradiol seul. Cette injection entraîne :",
             "options": [
               "Une faible sécrétion de FSH et de LH",
               "Une sécrétion importante de FSH et de LH, donc un rétrocontrôle positif",
@@ -795,7 +795,7 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
               "Aucun effet"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Résultat de l'expérience 6 et corrigé de l'activité sur la régulation (affirmation 2 vraie)."
+            "explanation": "Une forte dose d'œstradiol seul stimule la sécrétion de FSH et de LH : c'est un rétrocontrôle positif."
           }
         },
         {
@@ -804,7 +804,7 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
           "stepTitle": "Ce n'est pas la FSH qui déclenche la GnRH",
           "stepTheme": "Ce n'est pas la FSH qui déclenche la GnRH",
           "stepBadge": "Ce n'est pas la FSH qui déclenche la GnRH",
-          "paragraphText": "Piège corrigé par l'activité : la FSH ne déclenche pas la sécrétion de GnRH.\nLe sens de la commande est inverse : la sécrétion de FSH et de LH est sous le contrôle de la GnRH hypothalamique.",
+          "paragraphText": "Piège : croire que la FSH déclenche la sécrétion de GnRH.\nLe sens de la commande est inverse : la sécrétion de FSH et de LH est sous le contrôle de la GnRH hypothalamique.",
           "exercise": {
             "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p04_q5",
             "type": "mcq",
@@ -816,7 +816,7 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
               "Du corps blanc"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Corrigé de l'activité sur la régulation : affirmations 1 fausse et 4 vraie."
+            "explanation": "L'hypothalamus sécrète la GnRH, qui commande la sécrétion de FSH et de LH par l'hypophyse."
           }
         },
         {
@@ -884,7 +884,7 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p04_q4",
           "type": "mcq",
-          "prompt": "De fortes quantités d'œstradiol seul entraînent, selon l'expérience 6 :",
+          "prompt": "On injecte de fortes quantités d'œstradiol seul. Cette injection entraîne :",
           "options": [
             "Une faible sécrétion de FSH et de LH",
             "Une sécrétion importante de FSH et de LH, donc un rétrocontrôle positif",
@@ -892,7 +892,7 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
             "Aucun effet"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Résultat de l'expérience 6 et corrigé de l'activité sur la régulation (affirmation 2 vraie)."
+          "explanation": "Une forte dose d'œstradiol seul stimule la sécrétion de FSH et de LH : c'est un rétrocontrôle positif."
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p04_q5",
@@ -905,7 +905,7 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
             "Du corps blanc"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Corrigé de l'activité sur la régulation : affirmations 1 fausse et 4 vraie."
+          "explanation": "L'hypothalamus sécrète la GnRH, qui commande la sécrétion de FSH et de LH par l'hypophyse."
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p04_q6",

@@ -20,12 +20,12 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
       "order": 1,
       "title": "La force électrostatique",
       "summary": "Deux corps électrisés exercent l’un sur l’autre des forces à distance : répulsives entre charges de même signe, attractives entre charges de signes opposés.",
-      "conceptExplanation": "La situation d’apprentissage part des éclairs pendant la saison des pluies : des décharges entre des nuages chargés, entre lesquels il existe des champs électrostatiques.\nLe document commence par les interactions : deux corps électrisés exercent l’un sur l’autre des forces à distance appelées forces électrostatiques.\nDeux charges électriques de même signe se repoussent : les forces sont alors répulsives.\nDeux charges électriques de signes opposés s’attirent : les forces sont alors attractives.",
+      "conceptExplanation": "Les éclairs de la saison des pluies sont des décharges entre des nuages chargés, entre lesquels il existe des champs électrostatiques.\nTout commence par les interactions : deux corps électrisés exercent l’un sur l’autre des forces à distance appelées forces électrostatiques.\nDeux charges électriques de même signe se repoussent : les forces sont alors répulsives.\nDeux charges électriques de signes opposés s’attirent : les forces sont alors attractives.",
       "keyRule": "Même signe : répulsion ; signes opposés : attraction — ce sont des forces à distance, sans contact.",
       "formulas": [],
       "workedExample": {
-        "title": "Lire les schémas d’interaction du document",
-        "statement": "Le document schématise deux situations : deux charges positives placées face à face, puis une charge négative face à une charge positive. Indique dans chaque cas la nature de l’interaction.",
+        "title": "Lire un schéma d’interaction",
+        "statement": "On considère deux situations : deux charges positives placées face à face, puis une charge négative face à une charge positive. Indique dans chaque cas la nature de l’interaction.",
         "methodSteps": [
           "Premier schéma : les deux charges sont positives, donc de même signe ; les forces représentées s’éloignent l’une de l’autre.",
           "Second schéma : les charges sont de signes opposés ; les forces représentées se dirigent l’une vers l’autre.",
@@ -40,7 +40,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "Des forces à distance",
           "stepTheme": "Des forces à distance",
           "stepBadge": "Des forces à distance",
-          "paragraphText": "• Forces électrostatiques : forces à distance que deux corps électrisés exercent l’un sur l’autre.\nElles n’exigent aucun contact matériel entre les corps chargés, comme le montre la décharge entre nuages de la situation d’apprentissage.",
+          "paragraphText": "• Forces électrostatiques : forces à distance que deux corps électrisés exercent l’un sur l’autre.\nElles n’exigent aucun contact matériel entre les corps chargés, comme le montre la décharge entre nuages lors d’un orage.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p01_q1",
             "type": "mcq",
@@ -52,7 +52,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "Qui exigent un fil de liaison"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le §1 du document les définit comme des forces à distance exercées par des corps électrisés l’un sur l’autre."
+            "explanation": "Les forces électrostatiques s’exercent sans contact : ce sont des forces à distance entre corps électrisés."
           }
         },
         {
@@ -61,7 +61,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "Charges de même signe : répulsion",
           "stepTheme": "Charges de même signe : répulsion",
           "stepBadge": "Charges de même signe : répulsion",
-          "paragraphText": "Le document énonce la première règle d’interaction.\nDeux charges électriques de même signe se repoussent : les forces électrostatiques sont répulsives.",
+          "paragraphText": "Première règle d’interaction.\nDeux charges électriques de même signe se repoussent : les forces électrostatiques sont répulsives.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p01_q2",
             "type": "mcq",
@@ -73,7 +73,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "Se neutralisent toujours"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est la première règle du §1 : même signe, forces répulsives."
+            "explanation": "Deux charges de même signe se repoussent : les forces sont répulsives."
           }
         },
         {
@@ -94,20 +94,20 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "Tournent l’une autour de l’autre"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Signes opposés : les forces sont attractives, comme sur le second schéma du document."
+            "explanation": "Une charge positive et une charge négative sont de signes opposés : les forces sont attractives."
           }
         },
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "Les éclairs de la situation d’apprentissage",
-          "stepTheme": "Les éclairs de la situation d’apprentissage",
-          "stepBadge": "Les éclairs de la situation d’apprentissage",
-          "paragraphText": "Pendant la saison des pluies à Dabou, les éclairs qui illuminent le ciel sont attribués, dans la situation, à une décharge entre des nuages chargés.\nL’aîné d’Essoh explique qu’il existe des champs électrostatiques entre ces nuages : c’est la notion que la leçon va définir.",
+          "stepTitle": "Les éclairs d’un orage",
+          "stepTheme": "Les éclairs d’un orage",
+          "stepBadge": "Les éclairs d’un orage",
+          "paragraphText": "Pendant la saison des pluies, les éclairs qui illuminent le ciel sont dus à une décharge entre des nuages chargés.\nEntre ces nuages existent des champs électrostatiques : c’est la notion que l’on va définir.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p01_q4",
             "type": "mcq",
-            "prompt": "Dans la situation d’apprentissage, les éclairs sont dus, d’après l’aîné d’Essoh, à :",
+            "prompt": "Pendant un orage, les éclairs qui illuminent le ciel sont dus à :",
             "options": [
               "Une décharge entre des nuages chargés, entre lesquels existent des champs électrostatiques",
               "La rotation de la Terre",
@@ -115,7 +115,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "La chaleur du Soleil"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est l’explication rapportée dans la situation d’apprentissage, qui motive toute la leçon."
+            "explanation": "Les éclairs sont des décharges entre nuages chargés, entre lesquels existent des champs électrostatiques."
           }
         },
         {
@@ -136,7 +136,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "Perpendiculaires à la droite qui les joint"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Deux charges négatives sont de même signe : la règle du document donne des forces répulsives."
+            "explanation": "Deux charges négatives sont de même signe : elles se repoussent, les forces sont répulsives."
           }
         },
         {
@@ -145,7 +145,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "Une action réciproque",
           "stepTheme": "Une action réciproque",
           "stepBadge": "Une action réciproque",
-          "paragraphText": "Le document insiste sur la réciprocité : les deux corps électrisés exercent des forces l’un sur l’autre.\nSur les schémas, chaque charge porte donc sa propre flèche de force, dirigée selon la nature de l’interaction.",
+          "paragraphText": "L’interaction est réciproque : les deux corps électrisés exercent des forces l’un sur l’autre.\nSur un schéma, chaque charge porte donc sa propre flèche de force, dirigée selon la nature de l’interaction.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p01_q6",
             "type": "mcq",
@@ -157,7 +157,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "Par aucun des deux corps"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le document écrit que deux corps électrisés « exercent l’un sur l’autre » ces forces : l’action est réciproque."
+            "explanation": "Deux corps électrisés exercent ces forces « l’un sur l’autre » : chaque corps agit sur l’autre, l’action est réciproque."
           }
         }
       ],
@@ -173,7 +173,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "Qui exigent un fil de liaison"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le §1 du document les définit comme des forces à distance exercées par des corps électrisés l’un sur l’autre."
+          "explanation": "Les forces électrostatiques s’exercent sans contact : ce sont des forces à distance entre corps électrisés."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p01_q2",
@@ -186,7 +186,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "Se neutralisent toujours"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est la première règle du §1 : même signe, forces répulsives."
+          "explanation": "Deux charges de même signe se repoussent : les forces sont répulsives."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p01_q3",
@@ -199,12 +199,12 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "Tournent l’une autour de l’autre"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Signes opposés : les forces sont attractives, comme sur le second schéma du document."
+          "explanation": "Une charge positive et une charge négative sont de signes opposés : les forces sont attractives."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p01_q4",
           "type": "mcq",
-          "prompt": "Dans la situation d’apprentissage, les éclairs sont dus, d’après l’aîné d’Essoh, à :",
+          "prompt": "Pendant un orage, les éclairs qui illuminent le ciel sont dus à :",
           "options": [
             "Une décharge entre des nuages chargés, entre lesquels existent des champs électrostatiques",
             "La rotation de la Terre",
@@ -212,7 +212,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "La chaleur du Soleil"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est l’explication rapportée dans la situation d’apprentissage, qui motive toute la leçon."
+          "explanation": "Les éclairs sont des décharges entre nuages chargés, entre lesquels existent des champs électrostatiques."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p01_q5",
@@ -225,7 +225,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "Perpendiculaires à la droite qui les joint"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Deux charges négatives sont de même signe : la règle du document donne des forces répulsives."
+          "explanation": "Deux charges négatives sont de même signe : elles se repoussent, les forces sont répulsives."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p01_q6",
@@ -238,7 +238,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "Par aucun des deux corps"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le document écrit que deux corps électrisés « exercent l’un sur l’autre » ces forces : l’action est réciproque."
+          "explanation": "Deux corps électrisés exercent ces forces « l’un sur l’autre » : chaque corps agit sur l’autre, l’action est réciproque."
         }
       ]
     },
@@ -247,7 +247,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
       "order": 2,
       "title": "Mise en évidence et définition du champ électrostatique",
       "summary": "En un point M au voisinage d’un corps électrisé, les rapports entre la force subie et la charge sont tous égaux à un même vecteur, le champ électrostatique en M.",
-      "conceptExplanation": "On place en un point M, au voisinage d’un corps électrisé, différentes particules chargées $q_1$, $q_2$ et $q_3$, qui subissent des forces électriques différentes.\nPour une charge positive, la force subie a le même sens que le rapport de la force par la charge ; pour une charge négative, la force est de sens opposé à la charge, de sorte que les vecteurs obtenus en divisant chaque force par sa charge ont tous la même direction et le même sens, et on montre par ailleurs qu’ils ont la même valeur.\nCe vecteur commun, lié au point M et indépendant des charges électriques placées en M, est appelé vecteur champ électrostatique au point M, noté $\\vec{E}(M)$.\nDéfinition du document : en tout point M au voisinage d’un corps électrisé, il existe un vecteur champ électrostatique $\\vec{E}(M)$, et une particule de charge q placée en M subit la force $\\vec{F} = q \\times \\vec{E}(M)$.",
+      "conceptExplanation": "On place en un point M, au voisinage d’un corps électrisé, différentes particules chargées $q_1$, $q_2$ et $q_3$, qui subissent des forces électriques différentes.\nPour une charge positive, la force subie a le même sens que le rapport de la force par la charge ; pour une charge négative, la force est de sens opposé à la charge, de sorte que les vecteurs obtenus en divisant chaque force par sa charge ont tous la même direction et le même sens, et on montre par ailleurs qu’ils ont la même valeur.\nCe vecteur commun, lié au point M et indépendant des charges électriques placées en M, est appelé vecteur champ électrostatique au point M, noté $\\vec{E}(M)$.\nDéfinition : en tout point M au voisinage d’un corps électrisé, il existe un vecteur champ électrostatique $\\vec{E}(M)$, et une particule de charge q placée en M subit la force $\\vec{F} = q \\times \\vec{E}(M)$.",
       "keyRule": "$\\vec{E}(M)$ ne dépend pas de la charge d’épreuve : c’est le même vecteur pour toutes les charges placées en M.",
       "formulas": [
         {
@@ -262,14 +262,14 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Retrouver une charge dans un champ (activité d’application)",
+        "title": "Retrouver une charge dans un champ",
         "statement": "Une charge électrique q est placée dans un champ électrostatique de valeur E = $2 \\times 10^{3}$ V/m. Elle est soumise à une force de même sens que le champ et de valeur F = $6 \\times 10^{-3}$ N. Détermine la valeur de q.",
         "methodSteps": [
           "La force et le champ ont le même sens : la charge est donc positive.",
           "De $\\vec{F} = q \\times \\vec{E}$, on tire la valeur de la charge à partir de F et de E.",
           "Application numérique : le quotient de $6 \\times 10^{-3}$ par $2 \\times 10^{3}$ donne $3 \\times 10^{-6}$, donc q = $3 \\times 10^{-6}$ C."
         ],
-        "conclusion": "La charge vaut $3 \\times 10^{-6}$ C : c’est la réponse a) de l’activité d’application du document."
+        "conclusion": "|q| = F / E = $6 \\times 10^{-3}$ / $2 \\times 10^{3}$ = $3 \\times 10^{-6}$ C, et q est positive car la force a le même sens que le champ : q = $3 \\times 10^{-6}$ C."
       },
       "structuredSteps": [
         {
@@ -290,7 +290,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "Un vecteur toujours nul"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la conclusion de la mise en évidence du §2.1 : $\\vec{E}(M)$ est lié au point et indépendant des charges d’épreuve."
+            "explanation": "Les rapports force / charge sont les mêmes pour toutes les charges placées en M : $\\vec{E}(M)$ est donc lié au point et indépendant des charges d’épreuve."
           }
         },
         {
@@ -299,7 +299,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "Le même rapport pour toutes les charges",
           "stepTheme": "Le même rapport pour toutes les charges",
           "stepBadge": "Le même rapport pour toutes les charges",
-          "paragraphText": "En divisant chaque force subie par la charge correspondante, on obtient des vecteurs de même direction et de même sens.\nLe document ajoute qu’ils ont aussi la même valeur : les trois rapports sont donc égaux entre eux et égaux à $\\vec{E}(M)$.",
+          "paragraphText": "En divisant chaque force subie par la charge correspondante, on obtient des vecteurs de même direction et de même sens.\nIls ont aussi la même valeur : les trois rapports sont donc égaux entre eux et égaux à $\\vec{E}(M)$.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p02_q2",
             "type": "mcq",
@@ -332,7 +332,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "$\\vec{F} = \\frac{q}{\\vec{E}}$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est la relation de la définition du §2.2 du document."
+            "explanation": "Par définition du champ, une charge q placée en M subit la force $\\vec{F} = q \\times \\vec{E}(M)$."
           }
         },
         {
@@ -341,11 +341,11 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "Une charge de $3 \\times 10^{-6}$ C",
           "stepTheme": "Une charge de $3 \\times 10^{-6}$ C",
           "stepBadge": "Une charge de $3 \\times 10^{-6}$ C",
-          "paragraphText": "Dans l’activité d’application, une charge subit une force de $6 \\times 10^{-3}$ N dans un champ de $2 \\times 10^{3}$ V/m, dans le même sens que le champ.\nLa solution choisit la proposition a) : la charge vaut $3 \\times 10^{-6}$ C.",
+          "paragraphText": "Exemple : une charge subit une force de $6 \\times 10^{-3}$ N dans un champ de $2 \\times 10^{3}$ V/m, dans le même sens que le champ.\nLa charge vaut alors F / E = $3 \\times 10^{-6}$ C, positive.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p02_q4",
             "type": "mcq",
-            "prompt": "La charge de l’activité d’application (force de même sens que le champ) vaut :",
+            "prompt": "Une charge q placée dans un champ de valeur $2 \\times 10^{3}$ V/m subit une force de $6 \\times 10^{-3}$ N de même sens que le champ. La charge vaut :",
             "options": [
               "$-3 \\times 10^{-5}$ C",
               "$30 \\times 10^{-6}$ C",
@@ -362,7 +362,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "Une force de sens contraire : charge négative",
           "stepTheme": "Une force de sens contraire : charge négative",
           "stepBadge": "Une force de sens contraire : charge négative",
-          "paragraphText": "La seconde question de l’activité donne une force de $2 \\times 10^{-3}$ N de sens contraire au champ, dans le même champ de $2 \\times 10^{3}$ V/m.\nLa solution choisit la proposition c) : la charge est négative et vaut $-10 \\times 10^{-7}$ C, soit $-1 \\times 10^{-6}$ C.",
+          "paragraphText": "Exemple : dans le même champ de $2 \\times 10^{3}$ V/m, une autre charge subit une force de $2 \\times 10^{-3}$ N de sens contraire au champ.\nLa charge est alors négative et vaut $-\\frac{2 \\times 10^{-3}}{2 \\times 10^{3}}$, soit $-1 \\times 10^{-6}$ C.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p02_q5",
             "type": "mcq",
@@ -374,7 +374,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "Toujours égale à la charge élémentaire"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $\\vec{F} = q \\times \\vec{E}$, une force opposée au champ impose un signe négatif à q : c’est le cas de la question 2 de l’activité."
+            "explanation": "Avec $\\vec{F} = q \\times \\vec{E}$, une force opposée au champ impose un signe négatif à q."
           }
         },
         {
@@ -395,7 +395,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "Change de valeur selon la charge retirée"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document définit $\\vec{E}(M)$ comme indépendant des charges placées en M : il caractérise l’espace autour du corps électrisé."
+            "explanation": "$\\vec{E}(M)$ est créé par le corps électrisé et ne dépend pas des charges placées en M : il existe même sans charge d’épreuve."
           }
         }
       ],
@@ -411,7 +411,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "Un vecteur toujours nul"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la conclusion de la mise en évidence du §2.1 : $\\vec{E}(M)$ est lié au point et indépendant des charges d’épreuve."
+          "explanation": "Les rapports force / charge sont les mêmes pour toutes les charges placées en M : $\\vec{E}(M)$ est donc lié au point et indépendant des charges d’épreuve."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p02_q2",
@@ -437,12 +437,12 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "$\\vec{F} = \\frac{q}{\\vec{E}}$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est la relation de la définition du §2.2 du document."
+          "explanation": "Par définition du champ, une charge q placée en M subit la force $\\vec{F} = q \\times \\vec{E}(M)$."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p02_q4",
           "type": "mcq",
-          "prompt": "La charge de l’activité d’application (force de même sens que le champ) vaut :",
+          "prompt": "Une charge q placée dans un champ de valeur $2 \\times 10^{3}$ V/m subit une force de $6 \\times 10^{-3}$ N de même sens que le champ. La charge vaut :",
           "options": [
             "$-3 \\times 10^{-5}$ C",
             "$30 \\times 10^{-6}$ C",
@@ -463,7 +463,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "Toujours égale à la charge élémentaire"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $\\vec{F} = q \\times \\vec{E}$, une force opposée au champ impose un signe négatif à q : c’est le cas de la question 2 de l’activité."
+          "explanation": "Avec $\\vec{F} = q \\times \\vec{E}$, une force opposée au champ impose un signe négatif à q."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p02_q6",
@@ -476,7 +476,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "Change de valeur selon la charge retirée"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document définit $\\vec{E}(M)$ comme indépendant des charges placées en M : il caractérise l’espace autour du corps électrisé."
+          "explanation": "$\\vec{E}(M)$ est créé par le corps électrisé et ne dépend pas des charges placées en M : il existe même sans charge d’épreuve."
         }
       ]
     },
@@ -485,7 +485,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
       "order": 3,
       "title": "Caractéristiques du vecteur champ électrostatique",
       "summary": "Le vecteur champ en M a pour point d’application M, une direction colinéaire à la force, un sens qui dépend du signe de la charge, et une valeur égale au quotient de la force par la valeur absolue de la charge.",
-      "conceptExplanation": "Le document donne les caractéristiques de $\\vec{E}(M)$.\n• Point d’application : le point M.\n• Direction : colinéaire à la force $\\vec{F}$ subie par une charge placée en M.\n• Sens : si la charge est positive, le champ a le même sens que la force ; si la charge est négative, le champ est de sens opposé à la force.\n• Valeur : $E(M) = \\frac{F}{|q|}$, où F est la valeur de la force et q la charge.\nLe champ s’exprime en newtons par coulomb (N/C), unité équivalente au volt par mètre (V/m).",
+      "conceptExplanation": "Les caractéristiques de $\\vec{E}(M)$ sont les suivantes.\n• Point d’application : le point M.\n• Direction : colinéaire à la force $\\vec{F}$ subie par une charge placée en M.\n• Sens : si la charge est positive, le champ a le même sens que la force ; si la charge est négative, le champ est de sens opposé à la force.\n• Valeur : $E(M) = \\frac{F}{|q|}$, où F est la valeur de la force et q la charge.\nLe champ s’exprime en newtons par coulomb (N/C), unité équivalente au volt par mètre (V/m).",
       "keyRule": "Caractériser $\\vec{E}$ : point M, direction de la force, sens selon le signe de q, valeur $E = \\frac{F}{|q|}$ en N/C ou en V/m.",
       "formulas": [
         {
@@ -495,14 +495,14 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La force exercée sur l’électron (exercice 2)",
+        "title": "La force exercée sur un électron",
         "statement": "Calcule la valeur de la force électrostatique subie par un électron placé dans un champ électrostatique de valeur E = 100 V/m, puis compare-la à son poids (charge de l’électron : $-1{,}6 \\times 10^{-19}$ C ; masse : $9{,}1 \\times 10^{-31}$ kg ; g = 10 N/kg).",
         "methodSteps": [
           "Force : $F = |q| \\times E = 1{,}6 \\times 10^{-19} \\times 100 = 1{,}6 \\times 10^{-17}$ N.",
           "Poids : $P = m g = 9{,}1 \\times 10^{-30}$ N.",
           "Le rapport des deux valeurs montre que la force électrostatique est immensément plus grande que le poids."
         ],
-        "conclusion": "Le corrigé de l’exercice 2 conclut que le poids de l’électron est négligeable devant la force électrostatique."
+        "conclusion": "F = |q| × E = $1{,}6 \\times 10^{-19} \\times 100$ = $1{,}6 \\times 10^{-17}$ N, alors que P = m × g = $9{,}1 \\times 10^{-31} \\times 10$ = $9{,}1 \\times 10^{-30}$ N. Le poids de l’électron est négligeable devant la force électrostatique."
       },
       "structuredSteps": [
         {
@@ -511,7 +511,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "Les quatre caractéristiques du vecteur champ",
           "stepTheme": "Les quatre caractéristiques du vecteur champ",
           "stepBadge": "Les quatre caractéristiques du vecteur champ",
-          "paragraphText": "• Caractéristiques de $\\vec{E}(M)$ : point d’application, direction, sens et valeur.\nLe document les donne une à une au §2.3 : ce sont les éléments à citer quand on demande de déterminer les caractéristiques du champ.",
+          "paragraphText": "• Caractéristiques de $\\vec{E}(M)$ : point d’application, direction, sens et valeur.\nCe sont les quatre éléments à citer quand on demande de déterminer les caractéristiques du champ.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p03_q1",
             "type": "mcq",
@@ -523,7 +523,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "L’origine du repère"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la première caractéristique du §2.3 : le point d’application est le point M où le champ est défini."
+            "explanation": "Le vecteur champ $\\vec{E}(M)$ est défini au point M : c’est son point d’application."
           }
         },
         {
@@ -544,7 +544,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "Toujours horizontale"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le document indique une direction colinéaire à celle de $\\vec{F}$."
+            "explanation": "Comme $\\vec{F} = q \\times \\vec{E}$ avec q un nombre, $\\vec{E}$ a la même direction que $\\vec{F}$ : ils sont colinéaires."
           }
         },
         {
@@ -553,7 +553,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "Le sens dépend du signe de la charge",
           "stepTheme": "Le sens dépend du signe de la charge",
           "stepBadge": "Le sens dépend du signe de la charge",
-          "paragraphText": "Le document distingue deux cas pour le sens.\n• Si la charge est positive : le champ a le même sens que la force.\n• Si la charge est négative : le champ est de sens opposé à la force.",
+          "paragraphText": "Le sens du champ dépend du signe de la charge.\n• Si la charge est positive : le champ a le même sens que la force.\n• Si la charge est négative : le champ est de sens opposé à la force.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p03_q3",
             "type": "mcq",
@@ -565,7 +565,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "Toujours nul"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est le second cas du §2.3 : pour q négative, $\\vec{E}$ et $\\vec{F}$ sont de sens opposés."
+            "explanation": "Avec $\\vec{F} = q \\times \\vec{E}$ et q négative, $\\vec{E}$ et $\\vec{F}$ sont de sens opposés."
           }
         },
         {
@@ -574,7 +574,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "La valeur $E = \\frac{F}{|q|}$",
           "stepTheme": "La valeur $E = \\frac{F}{|q|}$",
           "stepBadge": "La valeur $E = \\frac{F}{|q|}$",
-          "paragraphText": "La valeur du champ se calcule en divisant la valeur de la force par la valeur absolue de la charge qui la subit.\nLe champ s’exprime en newtons par coulomb (N/C) ; le document rappelle l’équivalence avec le volt par mètre (V/m).",
+          "paragraphText": "La valeur du champ se calcule en divisant la valeur de la force par la valeur absolue de la charge qui la subit.\nLe champ s’exprime en newtons par coulomb (N/C), unité équivalente au volt par mètre (V/m).",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p03_q4",
             "type": "mcq",
@@ -586,7 +586,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "Joules (J)"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le document donne les deux unités équivalentes N/C et V/m pour le champ électrostatique."
+            "explanation": "E = F / |q| s’exprime en N/C, unité équivalente au V/m."
           }
         },
         {
@@ -595,11 +595,11 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "La force sur l’électron : $1{,}6 \\times 10^{-17}$ N",
           "stepTheme": "La force sur l’électron : $1{,}6 \\times 10^{-17}$ N",
           "stepBadge": "La force sur l’électron : $1{,}6 \\times 10^{-17}$ N",
-          "paragraphText": "L’exercice 2 place un électron, de charge $-1{,}6 \\times 10^{-19}$ C, dans un champ de 100 V/m.\nLe corrigé calcule une force de $1{,}6 \\times 10^{-17}$ N, très supérieure à son poids de $9{,}1 \\times 10^{-30}$ N.",
+          "paragraphText": "Exemple : un électron, de charge $-1{,}6 \\times 10^{-19}$ C et de masse $9{,}1 \\times 10^{-31}$ kg, est placé dans un champ de 100 V/m.\nLa force vaut $1{,}6 \\times 10^{-17}$ N, très supérieure à son poids de $9{,}1 \\times 10^{-30}$ N.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p03_q5",
             "type": "mcq",
-            "prompt": "La force électrostatique subie par l’électron de l’exercice 2 (champ de 100 V/m) vaut :",
+            "prompt": "Un électron (charge $-1{,}6 \\times 10^{-19}$ C) est placé dans un champ électrostatique de 100 V/m. La force électrostatique qu’il subit vaut :",
             "options": [
               "$1{,}6 \\times 10^{-19}$ N",
               "$1{,}6 \\times 10^{-21}$ N",
@@ -607,7 +607,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "$1{,}6 \\times 10^{-17}$ N"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "$F = |q| \\times E = 1{,}6 \\times 10^{-19} \\times 100 = 1{,}6 \\times 10^{-17}$ N : c’est le corrigé de l’exercice 2."
+            "explanation": "$F = |q| \\times E = 1{,}6 \\times 10^{-19} \\times 100 = 1{,}6 \\times 10^{-17}$ N."
           }
         },
         {
@@ -616,7 +616,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "Piège : utiliser la valeur absolue de la charge",
           "stepTheme": "Piège : utiliser la valeur absolue de la charge",
           "stepBadge": "Piège : utiliser la valeur absolue de la charge",
-          "paragraphText": "La valeur d’un champ est toujours positive : le document écrit la relation avec la valeur absolue de la charge.\nLe signe de la charge ne sert qu’à déterminer le sens relatif de la force et du champ, jamais à donner un champ négatif.",
+          "paragraphText": "La valeur d’un champ est toujours positive : on écrit la relation avec la valeur absolue de la charge.\nLe signe de la charge ne sert qu’à déterminer le sens relatif de la force et du champ, jamais à donner un champ négatif.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p03_q6",
             "type": "mcq",
@@ -628,7 +628,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "La masse de la particule"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La remarque du document écrit la force sous la forme valeur absolue de q multipliée par E : la valeur du champ est positive."
+            "explanation": "La valeur de la force s’écrit F = |q| × E : on utilise la valeur absolue de la charge, et la valeur du champ est positive."
           }
         }
       ],
@@ -644,7 +644,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "L’origine du repère"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la première caractéristique du §2.3 : le point d’application est le point M où le champ est défini."
+          "explanation": "Le vecteur champ $\\vec{E}(M)$ est défini au point M : c’est son point d’application."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p03_q2",
@@ -657,7 +657,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "Toujours horizontale"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le document indique une direction colinéaire à celle de $\\vec{F}$."
+          "explanation": "Comme $\\vec{F} = q \\times \\vec{E}$ avec q un nombre, $\\vec{E}$ a la même direction que $\\vec{F}$ : ils sont colinéaires."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p03_q3",
@@ -670,7 +670,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "Toujours nul"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est le second cas du §2.3 : pour q négative, $\\vec{E}$ et $\\vec{F}$ sont de sens opposés."
+          "explanation": "Avec $\\vec{F} = q \\times \\vec{E}$ et q négative, $\\vec{E}$ et $\\vec{F}$ sont de sens opposés."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p03_q4",
@@ -683,12 +683,12 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "Joules (J)"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le document donne les deux unités équivalentes N/C et V/m pour le champ électrostatique."
+          "explanation": "E = F / |q| s’exprime en N/C, unité équivalente au V/m."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p03_q5",
           "type": "mcq",
-          "prompt": "La force électrostatique subie par l’électron de l’exercice 2 (champ de 100 V/m) vaut :",
+          "prompt": "Un électron (charge $-1{,}6 \\times 10^{-19}$ C) est placé dans un champ électrostatique de 100 V/m. La force électrostatique qu’il subit vaut :",
           "options": [
             "$1{,}6 \\times 10^{-19}$ N",
             "$1{,}6 \\times 10^{-21}$ N",
@@ -696,7 +696,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "$1{,}6 \\times 10^{-17}$ N"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "$F = |q| \\times E = 1{,}6 \\times 10^{-19} \\times 100 = 1{,}6 \\times 10^{-17}$ N : c’est le corrigé de l’exercice 2."
+          "explanation": "$F = |q| \\times E = 1{,}6 \\times 10^{-19} \\times 100 = 1{,}6 \\times 10^{-17}$ N."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p03_q6",
@@ -709,7 +709,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "La masse de la particule"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La remarque du document écrit la force sous la forme valeur absolue de q multipliée par E : la valeur du champ est positive."
+          "explanation": "La valeur de la force s’écrit F = |q| × E : on utilise la valeur absolue de la charge, et la valeur du champ est positive."
         }
       ]
     },
@@ -718,7 +718,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
       "order": 4,
       "title": "Lignes de champ et spectres électrostatiques",
       "summary": "Les lignes de champ sont les lignes tangentes aux vecteurs champ, orientées dans leur sens : radiales divergentes pour une charge positive, convergentes pour une charge négative.",
-      "conceptExplanation": "Les lignes de champ électrostatique, qui forment le spectre électrostatique, sont l’ensemble des lignes tangentes aux vecteurs champ électrostatiques.\nEn chaque point de l’espace, ces lignes sont orientées dans le sens des vecteurs champ électrostatiques.\nLe document présente trois exemples décrits en mots : le spectre radial divergent, dont les lignes s’éloignent en rayons dans toutes les directions ; le spectre radial convergent, dont les lignes se dirigent vers un centre ; et le spectre de deux charges ponctuelles.\nPour une charge ponctuelle positive, le champ est dirigé vers l’extérieur : le spectre est divergent ; pour une charge négative, il est dirigé vers la charge : le spectre est convergent.",
+      "conceptExplanation": "Les lignes de champ électrostatique, qui forment le spectre électrostatique, sont l’ensemble des lignes tangentes aux vecteurs champ électrostatiques.\nEn chaque point de l’espace, ces lignes sont orientées dans le sens des vecteurs champ électrostatiques.\nTrois exemples sont à connaître : le spectre radial divergent, dont les lignes s’éloignent en rayons dans toutes les directions ; le spectre radial convergent, dont les lignes se dirigent vers un centre ; et le spectre de deux charges ponctuelles.\nPour une charge ponctuelle positive, le champ est dirigé vers l’extérieur : le spectre est divergent ; pour une charge négative, il est dirigé vers la charge : le spectre est convergent.",
       "keyRule": "Une ligne de champ est tangente au vecteur champ en chaque point et orientée dans le sens de ce vecteur.",
       "formulas": [],
       "workedExample": {
@@ -729,7 +729,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "Les flèches s’éloignent du corps : le spectre est divergent.",
           "Un spectre radial divergent correspond à une charge positive, dont le champ est dirigé vers l’extérieur."
         ],
-        "conclusion": "C’est le premier spectre présenté au §3.2 du document : le spectre radial divergent d’une charge positive."
+        "conclusion": "Des lignes droites qui partent du corps vers l’extérieur forment un spectre radial divergent : le champ pointe vers l’extérieur, la charge est donc positive."
       },
       "structuredSteps": [
         {
@@ -750,7 +750,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "Suivies par les charges en mouvement dans tous les cas"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la définition du §3.1 du document."
+            "explanation": "Par définition, les lignes de champ sont tangentes en chaque point au vecteur champ électrostatique."
           }
         },
         {
@@ -771,7 +771,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "Toujours vers le bas"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le §3.1 précise que les lignes sont orientées dans le sens des vecteurs champ."
+            "explanation": "Les lignes de champ sont orientées dans le sens des vecteurs champ : la flèche indique le sens du champ."
           }
         },
         {
@@ -780,7 +780,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "Le spectre radial divergent",
           "stepTheme": "Le spectre radial divergent",
           "stepBadge": "Le spectre radial divergent",
-          "paragraphText": "Premier exemple du document : le spectre radial divergent.\nSes lignes sont des demi-droites qui s’éloignent d’une charge dans toutes les directions, comme les rayons d’un cercle, car le champ d’une charge positive pointe vers l’extérieur.",
+          "paragraphText": "Premier exemple : le spectre radial divergent.\nSes lignes sont des demi-droites qui s’éloignent d’une charge dans toutes les directions, comme les rayons d’un cercle, car le champ d’une charge positive pointe vers l’extérieur.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p04_q3",
             "type": "mcq",
@@ -792,7 +792,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "De deux plaques parallèles"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le champ d’une charge positive est dirigé vers l’extérieur : ses lignes de champ divergent. C’est le premier spectre du §3.2."
+            "explanation": "Le champ d’une charge positive est dirigé vers l’extérieur : ses lignes de champ divergent."
           }
         },
         {
@@ -801,7 +801,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "Le spectre radial convergent",
           "stepTheme": "Le spectre radial convergent",
           "stepBadge": "Le spectre radial convergent",
-          "paragraphText": "Second exemple du document : le spectre radial convergent.\nSes lignes se dirigent toutes vers la charge centrale, car le champ d’une charge négative pointe vers cette charge.",
+          "paragraphText": "Deuxième exemple : le spectre radial convergent.\nSes lignes se dirigent toutes vers la charge centrale, car le champ d’une charge négative pointe vers cette charge.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p04_q4",
             "type": "mcq",
@@ -813,7 +813,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "D’un aimant"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le champ d’une charge négative est dirigé vers la charge : ses lignes de champ convergent. C’est le second spectre du §3.2."
+            "explanation": "Le champ d’une charge négative est dirigé vers la charge : ses lignes de champ convergent."
           }
         },
         {
@@ -822,11 +822,11 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "Le spectre de deux charges ponctuelles",
           "stepTheme": "Le spectre de deux charges ponctuelles",
           "stepBadge": "Le spectre de deux charges ponctuelles",
-          "paragraphText": "Troisième exemple du document : le spectre de deux charges ponctuelles.\nSes lignes, courbes, relient l’espace entre les deux charges et restent en chaque point tangentes au vecteur champ résultant.",
+          "paragraphText": "Troisième exemple : le spectre de deux charges ponctuelles.\nSes lignes, courbes, relient l’espace entre les deux charges et restent en chaque point tangentes au vecteur champ résultant.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p04_q5",
             "type": "mcq",
-            "prompt": "Le troisième spectre présenté par le document est celui :",
+            "prompt": "Autour d’une seule charge, le spectre est radial. Lorsque deux charges ponctuelles sont proches l’une de l’autre, les lignes de champ deviennent courbes. Ce spectre aux lignes courbes est celui :",
             "options": [
               "D’un condensateur plan",
               "D’une seule charge positive",
@@ -834,7 +834,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "De deux charges ponctuelles"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Après les spectres radiaux divergent et convergent, le §3.2 présente le spectre de deux charges ponctuelles."
+            "explanation": "Avec deux charges ponctuelles, le champ en chaque point est la somme des deux champs : les lignes, tangentes à ce champ résultant, deviennent courbes."
           }
         },
         {
@@ -843,7 +843,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "Piège : une ligne de champ n’est pas une trajectoire quelconque",
           "stepTheme": "Piège : une ligne de champ n’est pas une trajectoire quelconque",
           "stepBadge": "Piège : une ligne de champ n’est pas une trajectoire quelconque",
-          "paragraphText": "Une ligne de champ est définie uniquement par sa tangence au vecteur champ en chaque point et par son orientation.\nLa dessiner dans le mauvais sens, ou la faire couper le vecteur champ au lieu de lui être tangente, contredit la définition du document.",
+          "paragraphText": "Une ligne de champ est définie uniquement par sa tangence au vecteur champ en chaque point et par son orientation.\nLa dessiner dans le mauvais sens, ou la faire couper le vecteur champ au lieu de lui être tangente, contredit sa définition.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p04_q6",
             "type": "mcq",
@@ -855,7 +855,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "Toujours vertical"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la définition même des lignes de champ au §3.1 : elles sont tangentes aux vecteurs champ."
+            "explanation": "Par définition, une ligne de champ est tangente au vecteur champ en chacun de ses points."
           }
         }
       ],
@@ -871,7 +871,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "Suivies par les charges en mouvement dans tous les cas"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la définition du §3.1 du document."
+          "explanation": "Par définition, les lignes de champ sont tangentes en chaque point au vecteur champ électrostatique."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p04_q2",
@@ -884,7 +884,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "Toujours vers le bas"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le §3.1 précise que les lignes sont orientées dans le sens des vecteurs champ."
+          "explanation": "Les lignes de champ sont orientées dans le sens des vecteurs champ : la flèche indique le sens du champ."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p04_q3",
@@ -897,7 +897,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "De deux plaques parallèles"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le champ d’une charge positive est dirigé vers l’extérieur : ses lignes de champ divergent. C’est le premier spectre du §3.2."
+          "explanation": "Le champ d’une charge positive est dirigé vers l’extérieur : ses lignes de champ divergent."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p04_q4",
@@ -910,12 +910,12 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "D’un aimant"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le champ d’une charge négative est dirigé vers la charge : ses lignes de champ convergent. C’est le second spectre du §3.2."
+          "explanation": "Le champ d’une charge négative est dirigé vers la charge : ses lignes de champ convergent."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p04_q5",
           "type": "mcq",
-          "prompt": "Le troisième spectre présenté par le document est celui :",
+          "prompt": "Autour d’une seule charge, le spectre est radial. Lorsque deux charges ponctuelles sont proches l’une de l’autre, les lignes de champ deviennent courbes. Ce spectre aux lignes courbes est celui :",
           "options": [
             "D’un condensateur plan",
             "D’une seule charge positive",
@@ -923,7 +923,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "De deux charges ponctuelles"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Après les spectres radiaux divergent et convergent, le §3.2 présente le spectre de deux charges ponctuelles."
+          "explanation": "Avec deux charges ponctuelles, le champ en chaque point est la somme des deux champs : les lignes, tangentes à ce champ résultant, deviennent courbes."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p04_q6",
@@ -936,7 +936,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "Toujours vertical"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la définition même des lignes de champ au §3.1 : elles sont tangentes aux vecteurs champ."
+          "explanation": "Par définition, une ligne de champ est tangente au vecteur champ en chacun de ses points."
         }
       ]
     },
@@ -955,7 +955,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le pendule électrostatique de la situation d’évaluation",
+        "title": "Le pendule électrostatique dans un champ uniforme",
         "statement": "Un pendule porte une boule de masse m = 2,5 g, chargée positivement avec q = 1,44 µC, placée dans un champ électrostatique uniforme horizontal de valeur $10^{4}$ V/m. Le fil s’écarte d’un angle de 30° de la verticale (g = 10 N/kg). Détermine la valeur de la force électrostatique exercée sur la boule, puis celle de la tension du fil.",
         "methodSteps": [
           "Force électrostatique : $F = |q| \\times E = 1{,}44 \\times 10^{-6} \\times 10^{4} = 1{,}44 \\times 10^{-2}$ N.",
@@ -963,7 +963,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "Tension du fil : $T = \\frac{F}{\\sin 30°} = 0{,}0288$ N.",
           "Le champ est horizontal, dans le même sens que la force puisque la charge est positive, et sa valeur est $10^{4}$ V/m."
         ],
-        "conclusion": "La force vaut $1{,}44 \\times 10^{-2}$ N et la tension du fil 0,0288 N : ce sont les résultats de la situation d’évaluation."
+        "conclusion": "F = q × E = $1{,}44 \\times 10^{-6} \\times 10^{4}$ = $1{,}44 \\times 10^{-2}$ N. Le poids vaut P = 0,0025 × 10 = 0,025 N ; à l’équilibre, la tension vaut T = $\\sqrt{F^2 + P^2}$ ≈ 0,0288 N."
       },
       "structuredSteps": [
         {
@@ -984,7 +984,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "Uniquement dans le vide absolu"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est le mode d’obtention du §3.3 du document : une tension entre deux plaques métalliques parallèles."
+            "explanation": "On obtient un champ uniforme en appliquant une tension entre deux plaques métalliques parallèles."
           }
         },
         {
@@ -993,7 +993,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "Les lignes de champ entre les plaques",
           "stepTheme": "Les lignes de champ entre les plaques",
           "stepBadge": "Les lignes de champ entre les plaques",
-          "paragraphText": "Le document donne les trois propriétés des lignes de champ dans un champ uniforme.\n• Elles sont parallèles entre elles.\n• Elles sont perpendiculaires aux plaques.\n• Elles sont dirigées de la plaque positive vers la plaque négative.",
+          "paragraphText": "Dans un champ uniforme, les lignes de champ ont trois propriétés.\n• Elles sont parallèles entre elles.\n• Elles sont perpendiculaires aux plaques.\n• Elles sont dirigées de la plaque positive vers la plaque négative.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p05_q2",
             "type": "mcq",
@@ -1005,7 +1005,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "Radiales et divergentes"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les trois caractéristiques listées au §3.3 du document."
+            "explanation": "Entre deux plaques, les lignes de champ sont parallèles entre elles, perpendiculaires aux plaques et dirigées de la plaque positive vers la plaque négative."
           }
         },
         {
@@ -1026,16 +1026,16 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "$E = U^2 \\times d$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est la relation du §3.3, utilisée aussi dans l’exercice 4 avec une tension de 100 V et une distance de 5 cm."
+            "explanation": "Entre deux plaques, E = U / d, avec U en volts et d en mètres. Exemple : U = 100 V et d = 5 cm donnent 2 000 V/m."
           }
         },
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "2000 V/m dans l’exercice 4",
-          "stepTheme": "2000 V/m dans l’exercice 4",
-          "stepBadge": "2000 V/m dans l’exercice 4",
-          "paragraphText": "L’exercice 4 place une sphère électrisée entre deux plaques distantes de 5 cm, soumises à une différence de potentiel de 100 V.\nLe corrigé calcule la valeur du champ entre ces plaques : 2000 V/m.",
+          "stepTitle": "Un champ de 2 000 V/m entre deux plaques",
+          "stepTheme": "Un champ de 2 000 V/m entre deux plaques",
+          "stepBadge": "Un champ de 2 000 V/m entre deux plaques",
+          "paragraphText": "Exemple : une sphère électrisée est placée entre deux plaques distantes de 5 cm, soumises à une différence de potentiel de 100 V.\nLe champ entre ces plaques vaut E = U / d = 100 / 0,05 = 2 000 V/m.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p05_q4",
             "type": "mcq",
@@ -1047,7 +1047,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "2 000 V/m"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "$E = \\frac{U}{d}$ avec d converti en mètres ($0{,}05$ m) donne 2 000 V/m : c’est le corrigé de l’exercice 4."
+            "explanation": "$E = \\frac{U}{d}$ avec d converti en mètres ($0{,}05$ m) : 100 / 0,05 = 2 000 V/m."
           }
         },
         {
@@ -1056,7 +1056,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "Une force constante dans un champ uniforme",
           "stepTheme": "Une force constante dans un champ uniforme",
           "stepBadge": "Une force constante dans un champ uniforme",
-          "paragraphText": "L’activité d’application sur le champ uniforme fait juger plusieurs propositions.\nLe document retient comme vraies : la valeur de la force subie par une charge positive est constante dans le champ, et cette force est dirigée de la plaque positive vers la plaque négative ; la proposition disant que la force dépend de la position de la charge est fausse.",
+          "paragraphText": "Que peut-on dire de la force subie par une charge positive dans un champ uniforme ?\nSa valeur F = q × E est constante, puisque le champ est le même en tout point, et elle est dirigée de la plaque positive vers la plaque négative ; dire que la force dépend de la position de la charge est faux.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p05_q5",
             "type": "mcq",
@@ -1068,7 +1068,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "Change de direction selon sa position"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Ce sont les propositions 2 et 5, jugées vraies dans la résolution ; les propositions 1 et 4, sur la dépendance à la position, sont fausses car le champ est le même en tout point."
+            "explanation": "Le champ est le même en tout point : la force $F = q \\times E$ a une valeur constante et, pour une charge positive, elle est dirigée de la plaque positive vers la plaque négative ; elle ne dépend pas de la position."
           }
         },
         {
@@ -1077,11 +1077,11 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "Piège : convertir la distance en mètres",
           "stepTheme": "Piège : convertir la distance en mètres",
           "stepBadge": "Piège : convertir la distance en mètres",
-          "paragraphText": "Dans l’exercice 4, la distance entre les plaques est donnée en centimètres : 5 cm.\nLa saisir sans conversion dans la relation du champ donnerait une valeur cent fois trop faible ; il faut la convertir en $0{,}05$ m.",
+          "paragraphText": "Piège : la distance entre les plaques est souvent donnée en centimètres, par exemple 5 cm.\nLa saisir sans conversion dans la relation du champ donnerait une valeur cent fois trop faible ; il faut la convertir en $0{,}05$ m.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p05_q6",
             "type": "mcq",
-            "prompt": "Dans le calcul du champ de l’exercice 4, la distance de 5 cm entre les plaques doit être saisie comme :",
+            "prompt": "Pour calculer le champ E = U / d entre deux plaques distantes de 5 cm, la distance doit être saisie comme :",
             "options": [
               "5 m",
               "$0{,}05$ m",
@@ -1089,7 +1089,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "50 m"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "5 cm = $0{,}05$ m : c’est la conversion qui donne le champ de 2 000 V/m du corrigé."
+            "explanation": "5 cm = $0{,}05$ m ; avec U = 100 V, on obtient bien E = 100 / 0,05 = 2 000 V/m."
           }
         }
       ],
@@ -1105,7 +1105,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "Uniquement dans le vide absolu"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est le mode d’obtention du §3.3 du document : une tension entre deux plaques métalliques parallèles."
+          "explanation": "On obtient un champ uniforme en appliquant une tension entre deux plaques métalliques parallèles."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p05_q2",
@@ -1118,7 +1118,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "Radiales et divergentes"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les trois caractéristiques listées au §3.3 du document."
+          "explanation": "Entre deux plaques, les lignes de champ sont parallèles entre elles, perpendiculaires aux plaques et dirigées de la plaque positive vers la plaque négative."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p05_q3",
@@ -1131,7 +1131,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "$E = U^2 \\times d$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est la relation du §3.3, utilisée aussi dans l’exercice 4 avec une tension de 100 V et une distance de 5 cm."
+          "explanation": "Entre deux plaques, E = U / d, avec U en volts et d en mètres. Exemple : U = 100 V et d = 5 cm donnent 2 000 V/m."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p05_q4",
@@ -1144,7 +1144,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "2 000 V/m"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "$E = \\frac{U}{d}$ avec d converti en mètres ($0{,}05$ m) donne 2 000 V/m : c’est le corrigé de l’exercice 4."
+          "explanation": "$E = \\frac{U}{d}$ avec d converti en mètres ($0{,}05$ m) : 100 / 0,05 = 2 000 V/m."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p05_q5",
@@ -1157,12 +1157,12 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "Change de direction selon sa position"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Ce sont les propositions 2 et 5, jugées vraies dans la résolution ; les propositions 1 et 4, sur la dépendance à la position, sont fausses car le champ est le même en tout point."
+          "explanation": "Le champ est le même en tout point : la force $F = q \\times E$ a une valeur constante et, pour une charge positive, elle est dirigée de la plaque positive vers la plaque négative ; elle ne dépend pas de la position."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p05_q6",
           "type": "mcq",
-          "prompt": "Dans le calcul du champ de l’exercice 4, la distance de 5 cm entre les plaques doit être saisie comme :",
+          "prompt": "Pour calculer le champ E = U / d entre deux plaques distantes de 5 cm, la distance doit être saisie comme :",
           "options": [
             "5 m",
             "$0{,}05$ m",
@@ -1170,7 +1170,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "50 m"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "5 cm = $0{,}05$ m : c’est la conversion qui donne le champ de 2 000 V/m du corrigé."
+          "explanation": "5 cm = $0{,}05$ m ; avec U = 100 V, on obtient bien E = 100 / 0,05 = 2 000 V/m."
         }
       ]
     },
@@ -1178,8 +1178,8 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
       "id": "premiere_c_physique_l10_champ_electrostatique_p06",
       "order": 6,
       "title": "Applications : pendules électrostatiques et électron",
-      "summary": "Les exercices du document déterminent forces, charges et angles d’équilibre de pendules placés dans un champ uniforme, et montrent que le poids d’un électron est négligeable devant la force électrostatique.",
-      "conceptExplanation": "Dans l’exercice 4, une sphère métallique électrisée de masse 0,1 g, suspendue à un fil de soie entre deux plaques distantes de 5 cm sous 100 V, voit son fil s’incliner de 30° : l’équilibre donne la force électrostatique à partir du poids et de l’angle, le champ à partir de la tension et de la distance, puis la charge à partir de la force et du champ.\nDans l’exercice 5, un pendule portant une boule de masse 5 g et de charge $-5$ µC est placé dans un champ uniforme horizontal de $2 \\times 10^{3}$ V/m : la force vaut 0,01 N et l’angle d’équilibre vaut 11,31°.\nEnfin, les exercices sur l’oscillographe comparent, pour un électron dans un champ de 2000 V/m, la force électrostatique et le poids : le poids est négligeable devant la force électrostatique.",
+      "summary": "On détermine forces, charges et angles d’équilibre de pendules placés dans un champ uniforme, et on montre que le poids d’un électron est négligeable devant la force électrostatique.",
+      "conceptExplanation": "Exemple 1 : une sphère métallique électrisée de masse 0,1 g, suspendue à un fil de soie entre deux plaques distantes de 5 cm sous 100 V, voit son fil s’incliner de 30° : l’équilibre donne la force électrostatique à partir du poids et de l’angle, le champ à partir de la tension et de la distance, puis la charge à partir de la force et du champ.\nExemple 2 : un pendule portant une boule de masse 5 g et de charge $-5$ µC est placé dans un champ uniforme horizontal de $2 \\times 10^{3}$ V/m : la force vaut 0,01 N et l’angle d’équilibre vaut 11,31°.\nEnfin, pour un électron dans un champ de 2000 V/m, on compare la force électrostatique et le poids : le poids est négligeable devant la force électrostatique.",
       "keyRule": "Pendule en équilibre dans un champ : $F = m g \\tan\\alpha$, puis $E = \\frac{U}{d}$ et la charge par le quotient de F par E.",
       "formulas": [
         {
@@ -1188,13 +1188,13 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "note": "Obtenue par la condition d’équilibre du pendule électrostatique."
         },
         {
-          "name": "Charge de la sphère (exercice 4)",
+          "name": "Charge d’une sphère en équilibre",
           "formula": "|q| = \\frac{F}{E}",
           "note": "Le signe se déduit de la plaque vers laquelle la sphère est attirée."
         }
       ],
       "workedExample": {
-        "title": "La sphère entre les plaques (exercice 4)",
+        "title": "La sphère en équilibre entre deux plaques",
         "statement": "Une sphère métallique électrisée de masse m = 0,1 g est suspendue à un fil de soie entre deux plaques parallèles distantes de 5 cm, soumises à une différence de potentiel de 100 V ; le fil s’incline de 30° par rapport à la verticale (g = 10 N/kg). Détermine la force électrostatique, le champ entre les plaques et la charge de la sphère.",
         "methodSteps": [
           "L’espace champ électrostatique est la région de l’espace où tout corps chargé est soumis à une force électrostatique.",
@@ -1202,7 +1202,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "Champ entre les plaques : $E = \\frac{U}{d} = 2 000$ V/m.",
           "Charge : le quotient de F par E donne une valeur absolue de $2{,}88 \\times 10^{-7}$ C ; la sphère étant attirée par la plaque positive, sa charge est négative."
         ],
-        "conclusion": "La charge de la sphère vaut $-2{,}88 \\times 10^{-7}$ C : c’est la conclusion du corrigé de l’exercice 4."
+        "conclusion": "F = m g tan 30° = $10^{-4} \\times 10 \\times 0{,}577$ ≈ $5{,}77 \\times 10^{-4}$ N ; E = U / d = 100 / 0,05 = 2 000 V/m ; |q| = F / E ≈ $2{,}88 \\times 10^{-7}$ C. La sphère est attirée par la plaque positive : q ≈ $-2{,}88 \\times 10^{-7}$ C."
       },
       "structuredSteps": [
         {
@@ -1211,7 +1211,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "L’espace champ électrostatique",
           "stepTheme": "L’espace champ électrostatique",
           "stepBadge": "L’espace champ électrostatique",
-          "paragraphText": "• Espace champ électrostatique : région de l’espace où tout corps chargé est soumis à une force électrostatique.\nC’est la définition demandée au début de l’exercice 4 et reprise dans la situation d’évaluation.",
+          "paragraphText": "• Espace champ électrostatique : région de l’espace où tout corps chargé est soumis à une force électrostatique.\nC’est le cas de l’espace situé entre deux plaques parallèles soumises à une tension.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p06_q1",
             "type": "mcq",
@@ -1223,7 +1223,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "Le champ est toujours nul"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la définition donnée dans le corrigé de l’exercice 4."
+            "explanation": "Un espace champ électrostatique est une région où tout corps chargé subit une force électrostatique."
           }
         },
         {
@@ -1232,11 +1232,11 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "La force sur la sphère : $5{,}77 \\times 10^{-4}$ N",
           "stepTheme": "La force sur la sphère : $5{,}77 \\times 10^{-4}$ N",
           "stepBadge": "La force sur la sphère : $5{,}77 \\times 10^{-4}$ N",
-          "paragraphText": "La sphère de l’exercice 4 a une masse de 0,1 g et son fil s’incline de 30° à l’équilibre.\nLe corrigé obtient la force électrostatique à partir du poids et de la tangente de l’angle : $5{,}77 \\times 10^{-4}$ N.",
+          "paragraphText": "Exemple : une sphère de masse 0,1 g, suspendue à un fil entre deux plaques, est en équilibre lorsque son fil s’incline de 30° (g = 10 N/kg).\nLa force électrostatique s’obtient à partir du poids et de la tangente de l’angle : F = m g tan 30° ≈ $5{,}77 \\times 10^{-4}$ N.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p06_q2",
             "type": "mcq",
-            "prompt": "La force électrostatique exercée sur la sphère de l’exercice 4 vaut :",
+            "prompt": "Une sphère électrisée de masse 0,1 g, suspendue à un fil, est en équilibre dans un champ horizontal lorsque son fil s’incline de 30° par rapport à la verticale (g = 10 N/kg). La force électrostatique qu’elle subit vaut :",
             "options": [
               "$5{,}77 \\times 10^{-3}$ N",
               "$5{,}77 \\times 10^{-4}$ N",
@@ -1253,11 +1253,11 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "Une charge négative de $-2{,}88 \\times 10^{-7}$ C",
           "stepTheme": "Une charge négative de $-2{,}88 \\times 10^{-7}$ C",
           "stepBadge": "Une charge négative de $-2{,}88 \\times 10^{-7}$ C",
-          "paragraphText": "Le corrigé calcule d’abord la valeur absolue de la charge de la sphère à partir de la force et du champ de 2 000 V/m.\nIl déduit ensuite son signe : la sphère est attirée par la plaque chargée positivement, donc sa charge est négative.",
+          "paragraphText": "On calcule d’abord la valeur absolue de la charge à partir de la force ($5{,}77 \\times 10^{-4}$ N) et du champ de 2 000 V/m : |q| = F / E.\nOn déduit ensuite son signe : la sphère est attirée par la plaque chargée positivement, donc sa charge est négative.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p06_q3",
             "type": "mcq",
-            "prompt": "La charge électrique de la sphère de l’exercice 4 vaut :",
+            "prompt": "Une sphère subit une force électrostatique de $5{,}77 \\times 10^{-4}$ N dans un champ de 2 000 V/m entre deux plaques ; elle est attirée par la plaque positive. Sa charge vaut :",
             "options": [
               "$2{,}88 \\times 10^{-7}$ C",
               "$-2{,}88 \\times 10^{-4}$ C",
@@ -1271,14 +1271,14 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "Le pendule de l’exercice 5 : un angle de 11,31°",
-          "stepTheme": "Le pendule de l’exercice 5 : un angle de 11,31°",
-          "stepBadge": "Le pendule de l’exercice 5 : un angle de 11,31°",
-          "paragraphText": "L’exercice 5 place une boule de masse 5 g et de charge $-5$ µC dans un champ uniforme horizontal de $2 \\times 10^{3}$ V/m.\nLa force subie vaut 0,01 N, et la résolution obtient un angle d’écart du fil de 11,31° par rapport à la verticale.",
+          "stepTitle": "Le pendule dans un champ horizontal : un angle de 11,31°",
+          "stepTheme": "Le pendule dans un champ horizontal : un angle de 11,31°",
+          "stepBadge": "Le pendule dans un champ horizontal : un angle de 11,31°",
+          "paragraphText": "Exemple : une boule de masse 5 g et de charge $-5$ µC est placée dans un champ uniforme horizontal de $2 \\times 10^{3}$ V/m (g = 10 N/kg).\nLa force subie vaut 0,01 N, et l’angle d’écart du fil par rapport à la verticale vaut 11,31°.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p06_q4",
             "type": "mcq",
-            "prompt": "L’angle que fait le fil du pendule de l’exercice 5 avec la verticale vaut :",
+            "prompt": "Un pendule porte une boule de masse 5 g et de charge $-5$ µC, placée dans un champ uniforme horizontal de $2 \\times 10^{3}$ V/m (g = 10 N/kg). L’angle que fait le fil avec la verticale vaut :",
             "options": [
               "30°",
               "45°",
@@ -1295,11 +1295,11 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "stepTitle": "Doubler le champ double la force",
           "stepTheme": "Doubler le champ double la force",
           "stepBadge": "Doubler le champ double la force",
-          "paragraphText": "Dans la situation d’évaluation, la boule chargée positivement est en équilibre sous un champ de $10^{4}$ V/m, avec un écart de 30°.\nSi la valeur du champ est doublée, la force double aussi et la nouvelle tangente de l’angle double : la résolution obtient un angle de 49,10° et une tension de 0,038 N.",
+          "paragraphText": "Exemple : une boule de masse 2,5 g, chargée positivement (q = 1,44 µC), est en équilibre sous un champ horizontal de $10^{4}$ V/m, avec un écart de 30°.\nSi la valeur du champ est doublée, la force double aussi et la nouvelle tangente de l’angle double : on obtient un angle de 49,10° et une tension de 0,038 N.",
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p06_q5",
             "type": "mcq",
-            "prompt": "Si la valeur du champ de la situation d’évaluation est doublée, le fil du pendule s’écarte d’un angle de :",
+            "prompt": "Un pendule chargé (m = 2,5 g, q = 1,44 µC) s’écarte de 30° de la verticale dans un champ horizontal de $10^{4}$ V/m. Si la valeur du champ est doublée, le fil s’écarte d’un angle de :",
             "options": [
               "49,10°",
               "30°",
@@ -1307,7 +1307,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "15°"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La force double, donc la tangente de l’angle double aussi : la résolution obtient 49,10°."
+            "explanation": "La force double, donc la tangente de l’angle double aussi : $\\tan \\alpha = 2 \\tan 30° \\approx 1{,}155$, soit $\\alpha \\approx 49{,}10°$."
           }
         },
         {
@@ -1328,7 +1328,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
               "Toujours nul"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Après comparaison chiffrée des deux forces, les corrigés concluent que le poids de l’électron est négligeable devant la force électrostatique."
+            "explanation": "Dans un champ de 2 000 V/m, F = $1{,}6 \\times 10^{-19} \\times 2000$ = $3{,}2 \\times 10^{-16}$ N, alors que le poids vaut environ $9{,}1 \\times 10^{-30}$ N : le poids est négligeable devant la force électrostatique."
           }
         }
       ],
@@ -1344,12 +1344,12 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "Le champ est toujours nul"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la définition donnée dans le corrigé de l’exercice 4."
+          "explanation": "Un espace champ électrostatique est une région où tout corps chargé subit une force électrostatique."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p06_q2",
           "type": "mcq",
-          "prompt": "La force électrostatique exercée sur la sphère de l’exercice 4 vaut :",
+          "prompt": "Une sphère électrisée de masse 0,1 g, suspendue à un fil, est en équilibre dans un champ horizontal lorsque son fil s’incline de 30° par rapport à la verticale (g = 10 N/kg). La force électrostatique qu’elle subit vaut :",
           "options": [
             "$5{,}77 \\times 10^{-3}$ N",
             "$5{,}77 \\times 10^{-4}$ N",
@@ -1362,7 +1362,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p06_q3",
           "type": "mcq",
-          "prompt": "La charge électrique de la sphère de l’exercice 4 vaut :",
+          "prompt": "Une sphère subit une force électrostatique de $5{,}77 \\times 10^{-4}$ N dans un champ de 2 000 V/m entre deux plaques ; elle est attirée par la plaque positive. Sa charge vaut :",
           "options": [
             "$2{,}88 \\times 10^{-7}$ C",
             "$-2{,}88 \\times 10^{-4}$ C",
@@ -1375,7 +1375,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p06_q4",
           "type": "mcq",
-          "prompt": "L’angle que fait le fil du pendule de l’exercice 5 avec la verticale vaut :",
+          "prompt": "Un pendule porte une boule de masse 5 g et de charge $-5$ µC, placée dans un champ uniforme horizontal de $2 \\times 10^{3}$ V/m (g = 10 N/kg). L’angle que fait le fil avec la verticale vaut :",
           "options": [
             "30°",
             "45°",
@@ -1388,7 +1388,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p06_q5",
           "type": "mcq",
-          "prompt": "Si la valeur du champ de la situation d’évaluation est doublée, le fil du pendule s’écarte d’un angle de :",
+          "prompt": "Un pendule chargé (m = 2,5 g, q = 1,44 µC) s’écarte de 30° de la verticale dans un champ horizontal de $10^{4}$ V/m. Si la valeur du champ est doublée, le fil s’écarte d’un angle de :",
           "options": [
             "49,10°",
             "30°",
@@ -1396,7 +1396,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "15°"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La force double, donc la tangente de l’angle double aussi : la résolution obtient 49,10°."
+          "explanation": "La force double, donc la tangente de l’angle double aussi : $\\tan \\alpha = 2 \\tan 30° \\approx 1{,}155$, soit $\\alpha \\approx 49{,}10°$."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p06_q6",
@@ -1409,7 +1409,7 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "Toujours nul"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Après comparaison chiffrée des deux forces, les corrigés concluent que le poids de l’électron est négligeable devant la force électrostatique."
+          "explanation": "Dans un champ de 2 000 V/m, F = $1{,}6 \\times 10^{-19} \\times 2000$ = $3{,}2 \\times 10^{-16}$ N, alors que le poids vaut environ $9{,}1 \\times 10^{-30}$ N : le poids est négligeable devant la force électrostatique."
         }
       ]
     }

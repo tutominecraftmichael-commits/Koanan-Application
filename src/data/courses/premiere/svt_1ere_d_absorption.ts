@@ -245,7 +245,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
       "order": 2,
       "title": "Les deux voies d’absorption : voie sanguine et voie lymphatique",
       "summary": "Attribuer chaque nutriment à sa voie d’absorption, sanguine ou lymphatique.",
-      "conceptExplanation": "Les capillaires sanguins reçoivent l’eau, les sels minéraux, le glucose, les acides aminés et les vitamines hydrosolubles : c’est la voie sanguine.\nLes acides gras, le glycérol et les vitamines liposolubles passent dans le chylifère central : ils empruntent la voie lymphatique.\nLe passage des nutriments dans le sang se fait donc par des voies d’absorption, qui sont la voie sanguine et la voie lymphatique.\nL’activité d’application de la leçon associe en outre les oses, c’est-à-dire les sucres simples comme le glucose, à la voie sanguine.\nLe critère de partage est la nature du nutriment : les nutriments solubles dans l’eau, dits hydrosolubles, suivent le sang, tandis que les graisses et les vitamines liposolubles suivent la lymphe.",
+      "conceptExplanation": "Les capillaires sanguins reçoivent l’eau, les sels minéraux, le glucose, les acides aminés et les vitamines hydrosolubles : c’est la voie sanguine.\nLes acides gras, le glycérol et les vitamines liposolubles passent dans le chylifère central : ils empruntent la voie lymphatique.\nLe passage des nutriments dans le sang se fait donc par des voies d’absorption, qui sont la voie sanguine et la voie lymphatique.\nLes oses, c’est-à-dire les sucres simples comme le glucose, suivent eux aussi la voie sanguine.\nLe critère de partage est la nature du nutriment : les nutriments solubles dans l’eau, dits hydrosolubles, suivent le sang, tandis que les graisses et les vitamines liposolubles suivent la lymphe.",
       "keyRule": "Voie sanguine pour l’eau, les sels minéraux, le glucose, les acides aminés et les vitamines hydrosolubles ; voie lymphatique pour les acides gras, le glycérol et les vitamines liposolubles.",
       "formulas": [],
       "workedExample": {
@@ -255,7 +255,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
           "Voie sanguine : eau, oses, vitamines hydrosolubles, acides aminés et sels minéraux.",
           "Voie lymphatique : glycérol, vitamines liposolubles et acides gras."
         ],
-        "conclusion": "Ce sont les associations de l’activité d’application de la leçon."
+        "conclusion": "Voie sanguine : eau, oses, vitamines hydrosolubles, acides aminés, sels minéraux ; voie lymphatique : glycérol, vitamines liposolubles, acides gras."
       },
       "structuredSteps": [
         {
@@ -327,7 +327,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
           "stepTitle": "Le glucose, un ose de la voie sanguine",
           "stepTheme": "Le glucose, un ose de la voie sanguine",
           "stepBadge": "Le glucose, un ose de la voie sanguine",
-          "paragraphText": "Les oses, sucres simples issus de la digestion, figurent dans l’activité d’application parmi les nutriments à classer.\nLe glucose, cité dans l’interprétation, est reçu par les capillaires sanguins : il suit donc la voie sanguine.",
+          "paragraphText": "Les oses sont les sucres simples issus de la digestion, comme le glucose.\nLe glucose est reçu par les capillaires sanguins : il suit donc la voie sanguine.",
           "exercise": {
             "id": "premiere_d_svt_l12_absorption_nutriments_p02_q4",
             "type": "mcq",
@@ -339,7 +339,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
               "La voie sanguine"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "L’interprétation place le glucose parmi les nutriments reçus par les capillaires sanguins."
+            "explanation": "Le glucose fait partie des nutriments reçus par les capillaires sanguins."
           }
         },
         {
@@ -436,7 +436,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
             "La voie sanguine"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "L’interprétation place le glucose parmi les nutriments reçus par les capillaires sanguins."
+          "explanation": "Le glucose fait partie des nutriments reçus par les capillaires sanguins."
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p02_q5",
@@ -596,11 +596,11 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
           "stepTitle": "Transport passif ne veut pas dire absence de passage",
           "stepTheme": "Transport passif ne veut pas dire absence de passage",
           "stepBadge": "Transport passif ne veut pas dire absence de passage",
-          "paragraphText": "Piège : un transport passif laisse bien passer la substance, mais sans consommation d’énergie et dans le sens des concentrations.\nL’exercice 1 de la leçon retient que les transports passifs se font par osmose et par dialyse, et non par évaporation.",
+          "paragraphText": "Piège : un transport passif laisse bien passer la substance, mais sans consommation d’énergie et dans le sens des concentrations.\nLes transports passifs se font par osmose et par dialyse, et non par évaporation.",
           "exercise": {
             "id": "premiere_d_svt_l12_absorption_nutriments_p03_q6",
             "type": "mcq",
-            "prompt": "D’après l’exercice 1, le transport passif se fait par :",
+            "prompt": "Le transport passif des nutriments se fait par :",
             "options": [
               "Osmose et dialyse",
               "Évaporation uniquement",
@@ -608,7 +608,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
               "Mastication"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le corrigé de l’exercice 1 retient l’osmose et la dialyse pour le transport passif."
+            "explanation": "Osmose et dialyse sont des transports passifs : ils suivent le sens des concentrations sans dépense d’énergie."
           }
         }
       ],
@@ -681,7 +681,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p03_q6",
           "type": "mcq",
-          "prompt": "D’après l’exercice 1, le transport passif se fait par :",
+          "prompt": "Le transport passif des nutriments se fait par :",
           "options": [
             "Osmose et dialyse",
             "Évaporation uniquement",
@@ -689,7 +689,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
             "Mastication"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le corrigé de l’exercice 1 retient l’osmose et la dialyse pour le transport passif."
+          "explanation": "Osmose et dialyse sont des transports passifs : ils suivent le sens des concentrations sans dépense d’énergie."
         }
       ]
     },

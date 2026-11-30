@@ -27,7 +27,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Montrer le réarmement allemand après 1933",
-        "statement": "À partir du résumé, relève les décisions d’Hitler qui montrent que l’Allemagne rejette le traité de Versailles par les actes.",
+        "statement": "Relève les décisions d’Hitler qui montrent qu’à partir de 1933 l’Allemagne rejette dans les actes le traité de Versailles (réarmement, aviation militaire, service militaire…).",
         "methodSteps": [
           "En 1933, Hitler boycotte la conférence de désarmement.",
           "Il rétablit le service militaire obligatoire à deux ans.",
@@ -97,7 +97,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
               "1938"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "6600 avions en 1938, après plus de 4000 en 1936 : ce sont les chiffres du résumé."
+            "explanation": "6600 avions en 1938, après plus de 4000 en 1936."
           }
         },
         {
@@ -202,7 +202,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
             "1938"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "6600 avions en 1938, après plus de 4000 en 1936 : ce sont les chiffres du résumé."
+          "explanation": "6600 avions en 1938, après plus de 4000 en 1936."
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p01_q4",
@@ -255,7 +255,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Relier la crise de 1929 à l’arrivée d’Hitler au pouvoir",
-        "statement": "En suivant le résumé, construis la chaîne qui mène du crash de New York à l’arrivée d’Hitler au pouvoir.",
+        "statement": "Construis la chaîne qui mène du crash de la Bourse de New York en 1929 à l’arrivée d’Hitler au pouvoir en 1933.",
         "methodSteps": [
           "Le 24 octobre 1929, le crash boursier à New York déclenche la crise, qui gagne toute l’Europe.",
           "Les capitaux américains se retirent et l’Allemagne se retrouve en proie au chômage, avec 6 millions de chômeurs.",
@@ -483,7 +483,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Expliquer l’Anschluss et l’affaire des Sudètes",
-        "statement": "À partir du résumé, montre comment l’Anschluss et l’affaire des Sudètes appliquent le projet d’espace vital.",
+        "statement": "Montre comment l’Anschluss (annexion de l’Autriche, 1938) et l’affaire des Sudètes appliquent le projet nazi d’espace vital.",
         "methodSteps": [
           "Le projet : créer un espace vital pour les Allemands, présentés comme la race aryenne supérieure, et regrouper toutes les populations germanophones dans un même État.",
           "Le 12 mars 1938, l’Autriche est annexée et rattachée à l’Allemagne : c’est l’Anschluss.",
@@ -711,7 +711,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Justifier le rôle de la passivité des démocraties",
-        "statement": "En reprenant la situation d’évaluation de la leçon, justifie l’affirmation selon laquelle la guerre aurait pu être favorisée par la passivité des démocraties libérales.",
+        "statement": "Justifie l’affirmation selon laquelle la guerre aurait pu être favorisée par la passivité des démocraties libérales face aux agressions fascistes.",
         "methodSteps": [
           "Les démocraties européennes restent passives face aux agressions fascistes, préoccupées par leurs problèmes internes.",
           "Les États-Unis, depuis la crise de 1929, décident de ne plus intervenir dans les affaires du monde et n’adhèrent pas à la SDN.",
@@ -802,7 +802,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
               "Le retour de la SDN renforcée"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Absence de front uni : c’est la conclusion explicite du résumé."
+            "explanation": "Passivité européenne, repli américain et méfiance envers l’URSS : il n’y a pas de front uni contre les fascismes."
           }
         },
         {
@@ -899,7 +899,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
             "Le retour de la SDN renforcée"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Absence de front uni : c’est la conclusion explicite du résumé."
+          "explanation": "Passivité européenne, repli américain et méfiance envers l’URSS : il n’y a pas de front uni contre les fascismes."
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p04_q5",
@@ -939,7 +939,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Composer les deux camps de la guerre",
-        "statement": "À partir du résumé, compose les deux alliances qui vont s’affronter, avec le dirigeant associé à chaque pays.",
+        "statement": "Compose les deux alliances qui vont s’affronter en 1939, avec le dirigeant associé à chaque pays.",
         "methodSteps": [
           "Axe Rome-Berlin-Tokyo : Allemagne d’Adolf Hitler, Italie de Benito Mussolini, Japon de l’empereur Hirohito.",
           "Pactes de l’Axe : axe Rome-Berlin proclamé en novembre 1936, pacte Anti-Komintern entre le Japon et l’Allemagne, adhésion de l’Italie en 1937, pacte d’acier germano-italien le 22 mai 1939.",
@@ -1167,7 +1167,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Ordonner la crise polonaise de l’été 1939",
-        "statement": "Remets dans l’ordre les étapes de la crise polonaise telles que le résumé les présente, des exigences d’Hitler aux déclarations de guerre.",
+        "statement": "Remets dans l’ordre les étapes de la crise polonaise de l’été 1939, des exigences d’Hitler aux déclarations de guerre.",
         "methodSteps": [
           "Hitler prétexte que la minorité allemande de Dantzig est maltraitée et exige le retour de Dantzig ainsi qu’un libre passage par le corridor polonais.",
           "En août 1939, il signe un pacte de non-agression avec l’URSS qui prévoit aussi le partage de la Pologne.",
@@ -1288,7 +1288,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "stepTitle": "Une guerre qui devient mondiale",
           "stepTheme": "Une guerre qui devient mondiale",
           "stepBadge": "Une guerre qui devient mondiale",
-          "paragraphText": "Exemple d’élargissement donné par la conclusion du résumé : la guerre devient mondiale.\nCela se fait avec l’intervention des États-Unis et l’implication de l’Afrique.",
+          "paragraphText": "Exemple d’élargissement : la guerre devient mondiale.\nCela se fait avec l’intervention des États-Unis et l’implication de l’Afrique.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p06_q6",
             "type": "mcq",
@@ -1395,7 +1395,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Classer les victimes de la guerre",
-        "statement": "En utilisant l’activité d’application sur les conséquences, classe les éléments humains cités par la leçon dans la catégorie des conséquences démographiques et humaines.",
+        "statement": "Classe dans la catégorie des conséquences démographiques et humaines de la guerre les éléments suivants : morts, déplacés, victimes de génocide, survivants traumatisés.",
         "methodSteps": [
           "Morts : entre 50 et 60 millions, dont la moitié de civils morts par bombardement, privation, manque de médicaments ou froid.",
           "Populations déplacées : 30 millions de déplacés de guerre et des réfugiés.",
@@ -1423,7 +1423,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
               "1 et 2 millions"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Entre 50 et 60 millions de morts : c’est l’estimation du résumé."
+            "explanation": "La Deuxième Guerre mondiale a fait entre 50 et 60 millions de morts."
           }
         },
         {
@@ -1457,7 +1457,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p07_q3",
             "type": "mcq",
-            "prompt": "Selon les exemples du résumé, l’URSS compte :",
+            "prompt": "Parmi les bilans par pays de la Deuxième Guerre mondiale, l’URSS compte :",
             "options": [
               "1,4 million de morts",
               "2 millions de morts",
@@ -1465,7 +1465,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
               "60000 morts"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "20 millions pour l’URSS, contre 1,4 million pour la France et 2 millions pour l’Allemagne dans le résumé."
+            "explanation": "20 millions pour l’URSS, contre 1,4 million pour la France et 2 millions pour l’Allemagne."
           }
         },
         {
@@ -1544,7 +1544,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
             "1 et 2 millions"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Entre 50 et 60 millions de morts : c’est l’estimation du résumé."
+          "explanation": "La Deuxième Guerre mondiale a fait entre 50 et 60 millions de morts."
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p07_q2",
@@ -1562,7 +1562,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p07_q3",
           "type": "mcq",
-          "prompt": "Selon les exemples du résumé, l’URSS compte :",
+          "prompt": "Parmi les bilans par pays de la Deuxième Guerre mondiale, l’URSS compte :",
           "options": [
             "1,4 million de morts",
             "2 millions de morts",
@@ -1570,7 +1570,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
             "60000 morts"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "20 millions pour l’URSS, contre 1,4 million pour la France et 2 millions pour l’Allemagne dans le résumé."
+          "explanation": "20 millions pour l’URSS, contre 1,4 million pour la France et 2 millions pour l’Allemagne."
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p07_q4",
@@ -1623,7 +1623,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Présenter les destructions en France",
-        "statement": "À partir des chiffres du résumé, présente les destructions matérielles qui touchent la France pendant la guerre.",
+        "statement": "Présente les destructions matérielles qui touchent la France pendant la Deuxième Guerre mondiale : habitat, transports et finances.",
         "methodSteps": [
           "Logements : 300000 maisons complètement détruites et un million de maisons partiellement détruites.",
           "Transports : 37000 kilomètres de voies ferrées touchés.",
@@ -1672,7 +1672,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
               "37000 villes"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "1700 villes en URSS : c’est le chiffre du résumé pour les villes détruites."
+            "explanation": "1700 villes partiellement ou totalement détruites en URSS."
           }
         },
         {
@@ -1714,7 +1714,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
               "Les sièges du parti nazi"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Usines, chemins de fer et ponts sont les exemples d’infrastructures économiques du résumé."
+            "explanation": "Usines, chemins de fer et ponts sont des infrastructures économiques détruites par la guerre."
           }
         },
         {
@@ -1785,7 +1785,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
             "37000 villes"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "1700 villes en URSS : c’est le chiffre du résumé pour les villes détruites."
+          "explanation": "1700 villes partiellement ou totalement détruites en URSS."
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p08_q3",
@@ -1811,7 +1811,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
             "Les sièges du parti nazi"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Usines, chemins de fer et ponts sont les exemples d’infrastructures économiques du résumé."
+          "explanation": "Usines, chemins de fer et ponts sont des infrastructures économiques détruites par la guerre."
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p08_q5",

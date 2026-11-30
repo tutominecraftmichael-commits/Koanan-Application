@@ -33,7 +33,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Simplifier avec ln et exp (exercice 2 corrigé)",
+        "title": "Simplifier avec ln et exp",
         "statement": "Écris chacun des nombres $A = \\ln(e^8)$, $B = \\ln(e^{-5})$, $C = e^{\\ln 3}$ et $D = e^{-\\ln 2}$ sous forme de nombre rationnel.",
         "methodSteps": [
           "$A = \\ln(e^8) = 8$.",
@@ -104,7 +104,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
               "$51$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Pour tout réel $a$, $\\ln(e^a) = a$ : avec $a = 51$, on obtient $51$. C'est aussi la correction de l'exercice de fixation."
+            "explanation": "Pour tout réel $a$, $\\ln(e^a) = a$ : avec $a = 51$, on obtient $51$."
           }
         },
         {
@@ -125,7 +125,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
               "$e^{\\ln 12} = \\ln 12$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Pour tout réel $a$, $e^a > 0$ : $e^{-10}$ est strictement positif. Les autres affirmations sont celles que l'exercice de fixation corrige en faux."
+            "explanation": "Pour tout réel $a$, $e^a > 0$ : $e^{-10}$ est strictement positif. Les autres affirmations sont fausses : $e^0 = 1$ et $e^{\\ln 12} = 12$."
           }
         },
         {
@@ -134,7 +134,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           "stepTitle": "Confondre e puissance ln a et ln a",
           "stepTheme": "Confondre e puissance ln a et ln a",
           "stepBadge": "Confondre e puissance ln a et ln a",
-          "paragraphText": "Piège relevé dans l'exercice de fixation corrigé : affirmer que $e^{\\ln(12)}$ est égal à $\\ln 12$ est faux.\nComme $12$ est strictement positif, la simplification des fonctions réciproques donne le nombre lui-même.",
+          "paragraphText": "Piège : affirmer que $e^{\\ln(12)}$ est égal à $\\ln 12$ est faux.\nComme $12$ est strictement positif, la simplification des fonctions réciproques donne le nombre lui-même.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p01_q5",
             "type": "mcq",
@@ -155,7 +155,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           "stepTitle": "Un exposant négatif de logarithme",
           "stepTheme": "Un exposant négatif de logarithme",
           "stepBadge": "Un exposant négatif de logarithme",
-          "paragraphText": "Exemple de la leçon (exercice 2) : $D = e^{-\\ln 2}$.\nOn écrit d'abord $-\\ln 2 = \\ln\\left(\\frac{1}{2}\\right)$ grâce aux propriétés de $\\ln$, puis on simplifie $\\exp$ et $\\ln$.",
+          "paragraphText": "Exemple : $D = e^{-\\ln 2}$.\nOn écrit d'abord $-\\ln 2 = \\ln\\left(\\frac{1}{2}\\right)$ grâce aux propriétés de $\\ln$, puis on simplifie $\\exp$ et $\\ln$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p01_q6",
             "type": "mcq",
@@ -167,7 +167,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
               "$-2$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "$e^{-\\ln 2} = e^{\\ln\\left(\\frac{1}{2}\\right)} = \\frac{1}{2}$, d'après la solution de l'exercice 2."
+            "explanation": "$e^{-\\ln 2} = e^{\\ln\\left(\\frac{1}{2}\\right)} = \\frac{1}{2}$."
           }
         }
       ],
@@ -209,7 +209,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
             "$51$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Pour tout réel $a$, $\\ln(e^a) = a$ : avec $a = 51$, on obtient $51$. C'est aussi la correction de l'exercice de fixation."
+          "explanation": "Pour tout réel $a$, $\\ln(e^a) = a$ : avec $a = 51$, on obtient $51$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p01_q4",
@@ -222,7 +222,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
             "$e^{\\ln 12} = \\ln 12$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Pour tout réel $a$, $e^a > 0$ : $e^{-10}$ est strictement positif. Les autres affirmations sont celles que l'exercice de fixation corrige en faux."
+          "explanation": "Pour tout réel $a$, $e^a > 0$ : $e^{-10}$ est strictement positif. Les autres affirmations sont fausses : $e^0 = 1$ et $e^{\\ln 12} = 12$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p01_q5",
@@ -248,7 +248,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
             "$-2$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "$e^{-\\ln 2} = e^{\\ln\\left(\\frac{1}{2}\\right)} = \\frac{1}{2}$, d'après la solution de l'exercice 2."
+          "explanation": "$e^{-\\ln 2} = e^{\\ln\\left(\\frac{1}{2}\\right)} = \\frac{1}{2}$."
         }
       ]
     },
@@ -270,7 +270,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Écrire sous la forme e puissance k (exercice corrigé)",
+        "title": "Écrire sous la forme e puissance k",
         "statement": "Écris chacun des nombres $E = e^6 \\times e^{-4}$, $F = (e^{-2})^4$ et $G = \\frac{e^4}{e^{-5}}$ sous la forme $e^k$, avec $k \\in \\mathbb{R}$.",
         "methodSteps": [
           "$E = e^6 \\times e^{-4} = e^{6 + (-4)} = e^2$.",
@@ -340,7 +340,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
               "$e^{2}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "$(e^{-2})^4 = e^{-2 \\times 4} = e^{-8}$, d'après la solution de l'exercice de fixation."
+            "explanation": "$(e^{-2})^4 = e^{-2 \\times 4} = e^{-8}$."
           }
         },
         {
@@ -361,7 +361,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
               "$e^{2}$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "$E = e^{6 + (-4)} = e^2$, d'après la solution de l'exercice de fixation."
+            "explanation": "$E = e^{6 + (-4)} = e^2$."
           }
         },
         {
@@ -382,7 +382,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
               "$e^{20}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "$G = e^{4 - (-5)} = e^{4 + 5} = e^9$, d'après la solution de l'exercice de fixation."
+            "explanation": "$G = e^{4 - (-5)} = e^{4 + 5} = e^9$."
           }
         },
         {
@@ -445,7 +445,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
             "$e^{2}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "$(e^{-2})^4 = e^{-2 \\times 4} = e^{-8}$, d'après la solution de l'exercice de fixation."
+          "explanation": "$(e^{-2})^4 = e^{-2 \\times 4} = e^{-8}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p02_q4",
@@ -458,7 +458,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
             "$e^{2}$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "$E = e^{6 + (-4)} = e^2$, d'après la solution de l'exercice de fixation."
+          "explanation": "$E = e^{6 + (-4)} = e^2$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p02_q5",
@@ -471,7 +471,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
             "$e^{20}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "$G = e^{4 - (-5)} = e^{4 + 5} = e^9$, d'après la solution de l'exercice de fixation."
+          "explanation": "$G = e^{4 - (-5)} = e^{4 + 5} = e^9$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p02_q6",
@@ -510,7 +510,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La limite de 2x − 1 − e^x en plus l'infini (exercice corrigé)",
+        "title": "La limite de 2x − 1 − e^x en plus l'infini",
         "statement": "Calcule $\\lim_{x \\to +\\infty} (2x - 1 - e^x)$.",
         "methodSteps": [
           "On factorise par $x$ : $2x - 1 - e^x = x \\left(2 - \\frac{1}{x} - \\frac{e^x}{x}\\right)$.",
@@ -643,7 +643,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
               "$-\\infty$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "D'après la solution de la leçon : $e^x$ tend vers $0$ et $3$ reste $3$, donc la somme tend vers $3$."
+            "explanation": "$e^x$ tend vers $0$ en $-\\infty$ et $3$ reste $3$, donc la somme tend vers $3$."
           }
         },
         {
@@ -664,7 +664,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
               "$f'(x) = 2 - e^x$, donc $f$ est strictement décroissante sur $\\mathbb{R}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "D'après la solution de la leçon : $f'(x) = 2 + e^x$, qui est strictement positif pour tout réel $x$, donc $f$ est strictement croissante sur $\\mathbb{R}$."
+            "explanation": "$f'(x) = 2 + e^x$, qui est strictement positif pour tout réel $x$, donc $f$ est strictement croissante sur $\\mathbb{R}$."
           }
         }
       ],
@@ -745,7 +745,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
             "$-\\infty$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "D'après la solution de la leçon : $e^x$ tend vers $0$ et $3$ reste $3$, donc la somme tend vers $3$."
+          "explanation": "$e^x$ tend vers $0$ en $-\\infty$ et $3$ reste $3$, donc la somme tend vers $3$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p03_q7",
@@ -758,7 +758,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
             "$f'(x) = 2 - e^x$, donc $f$ est strictement décroissante sur $\\mathbb{R}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "D'après la solution de la leçon : $f'(x) = 2 + e^x$, qui est strictement positif pour tout réel $x$, donc $f$ est strictement croissante sur $\\mathbb{R}$."
+          "explanation": "$f'(x) = 2 + e^x$, qui est strictement positif pour tout réel $x$, donc $f$ est strictement croissante sur $\\mathbb{R}$."
         }
       ]
     },
@@ -776,7 +776,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Résoudre une équation en (e^x) au carré (exemple corrigé)",
+        "title": "Résoudre une équation en (e^x) au carré",
         "statement": "Résous dans $\\mathbb{R}$ l'équation $e^{2x} + e^x - 6 = 0$.",
         "methodSteps": [
           "L'ensemble de validité est $V = \\mathbb{R}$ et l'équation équivaut à $(e^x)^2 + e^x - 6 = 0$.",
@@ -881,7 +881,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p04_q5",
             "type": "mcq",
-            "prompt": "Dans la résolution de $e^{2x} + e^x - 6 = 0$, pourquoi la valeur $X = -3$ est-elle rejetée ?",
+            "prompt": "Pour résoudre $e^{2x} + e^x - 6 = 0$, on pose $X = e^x$ et on obtient $X = 2$ ou $X = -3$. Pourquoi la valeur $X = -3$ est-elle rejetée ?",
             "options": [
               "Parce que $e^x > 0$ pour tout réel $x$",
               "Parce que $X$ doit être un entier",
@@ -991,7 +991,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p04_q5",
           "type": "mcq",
-          "prompt": "Dans la résolution de $e^{2x} + e^x - 6 = 0$, pourquoi la valeur $X = -3$ est-elle rejetée ?",
+          "prompt": "Pour résoudre $e^{2x} + e^x - 6 = 0$, on pose $X = e^x$ et on obtient $X = 2$ ou $X = -3$. Pourquoi la valeur $X = -3$ est-elle rejetée ?",
           "options": [
             "Parce que $e^x > 0$ pour tout réel $x$",
             "Parce que $X$ doit être un entier",
@@ -1047,7 +1047,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Les primitives de x fois e puissance x au carré (exercice corrigé)",
+        "title": "Les primitives de x fois e puissance x au carré",
         "statement": "Détermine sur $\\mathbb{R}$ les primitives de la fonction $f$ définie par $f(x) = x e^{x^2}$.",
         "methodSteps": [
           "On pose $u(x) = x^2$ ; alors $u'(x) = 2x$.",
@@ -1096,7 +1096,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
               "$-4x e^{-4x + 3}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $u'(x) = -4$ : $f'(x) = u'(x) e^{u(x)} = -4 e^{-4x + 3}$, d'après la solution de la leçon."
+            "explanation": "Avec $u'(x) = -4$ : $f'(x) = u'(x) e^{u(x)} = -4 e^{-4x + 3}$."
           }
         },
         {
@@ -1117,7 +1117,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
               "$2x e^x$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "$f'(x) = 2 e^x + (2x + 1) e^x = (2x + 3) e^x$, d'après la solution de la leçon."
+            "explanation": "$f'(x) = 2 e^x + (2x + 1) e^x = (2x + 3) e^x$."
           }
         },
         {
@@ -1159,7 +1159,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
               "Les fonctions $x \\mapsto \\frac{1}{3} e^{-3x + 7} + \\alpha$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Avec $a = -3$, le point méthode donne le coefficient $\\frac{1}{a} = -\\frac{1}{3}$ : les primitives sont $x \\mapsto -\\frac{1}{3} e^{-3x + 7} + \\alpha$, d'après la solution de la leçon."
+            "explanation": "Avec $a = -3$, le coefficient est $\\frac{1}{a} = -\\frac{1}{3}$ : les primitives sont $x \\mapsto -\\frac{1}{3} e^{-3x + 7} + \\alpha$."
           }
         },
         {
@@ -1180,7 +1180,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
               "$x \\mapsto \\frac{1}{4} e^x$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Avec $a = 4$, le point méthode donne le coefficient $\\frac{1}{a} = \\frac{1}{4}$ : une primitive est $x \\mapsto \\frac{1}{4} e^{4x}$, ce que confirme l'exercice d'application corrigé de la leçon."
+            "explanation": "Avec $a = 4$, le coefficient est $\\frac{1}{a} = \\frac{1}{4}$ : une primitive est $x \\mapsto \\frac{1}{4} e^{4x}$ ; en dérivant, on retrouve bien $e^{4x}$."
           }
         }
       ],
@@ -1209,7 +1209,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
             "$-4x e^{-4x + 3}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $u'(x) = -4$ : $f'(x) = u'(x) e^{u(x)} = -4 e^{-4x + 3}$, d'après la solution de la leçon."
+          "explanation": "Avec $u'(x) = -4$ : $f'(x) = u'(x) e^{u(x)} = -4 e^{-4x + 3}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p05_q3",
@@ -1222,7 +1222,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
             "$2x e^x$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "$f'(x) = 2 e^x + (2x + 1) e^x = (2x + 3) e^x$, d'après la solution de la leçon."
+          "explanation": "$f'(x) = 2 e^x + (2x + 1) e^x = (2x + 3) e^x$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p05_q4",
@@ -1248,7 +1248,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
             "Les fonctions $x \\mapsto \\frac{1}{3} e^{-3x + 7} + \\alpha$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Avec $a = -3$, le point méthode donne le coefficient $\\frac{1}{a} = -\\frac{1}{3}$ : les primitives sont $x \\mapsto -\\frac{1}{3} e^{-3x + 7} + \\alpha$, d'après la solution de la leçon."
+          "explanation": "Avec $a = -3$, le coefficient est $\\frac{1}{a} = -\\frac{1}{3}$ : les primitives sont $x \\mapsto -\\frac{1}{3} e^{-3x + 7} + \\alpha$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p05_q6",
@@ -1261,7 +1261,7 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
             "$x \\mapsto \\frac{1}{4} e^x$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Avec $a = 4$, le point méthode donne le coefficient $\\frac{1}{a} = \\frac{1}{4}$ : une primitive est $x \\mapsto \\frac{1}{4} e^{4x}$, ce que confirme l'exercice d'application corrigé de la leçon."
+          "explanation": "Avec $a = 4$, le coefficient est $\\frac{1}{a} = \\frac{1}{4}$ : une primitive est $x \\mapsto \\frac{1}{4} e^{4x}$ ; en dérivant, on retrouve bien $e^{4x}$."
         }
       ]
     }

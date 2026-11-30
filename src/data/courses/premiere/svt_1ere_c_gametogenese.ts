@@ -113,7 +113,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
               "Les tubes séminifères"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé dit que les tubes séminifères sont le lieu de production des spermatozoïdes."
+            "explanation": "Les spermatozoïdes sont produits dans les tubes séminifères des testicules."
           }
         },
         {
@@ -155,7 +155,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
               "Le spermiducte"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L’activité d’application annote le follicule mûr avec granulosa, ovocyte, thèques, cumulus et liquide folliculaire."
+            "explanation": "Le liquide folliculaire remplit la cavité du follicule mûr, où l’ovocyte est entouré par la granulosa."
           }
         }
       ],
@@ -210,7 +210,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "Les tubes séminifères"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé dit que les tubes séminifères sont le lieu de production des spermatozoïdes."
+          "explanation": "Les spermatozoïdes sont produits dans les tubes séminifères des testicules."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p01_q5",
@@ -236,7 +236,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "Le spermiducte"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L’activité d’application annote le follicule mûr avec granulosa, ovocyte, thèques, cumulus et liquide folliculaire."
+          "explanation": "Le liquide folliculaire remplit la cavité du follicule mûr, où l’ovocyte est entouré par la granulosa."
         }
       ]
     },
@@ -277,7 +277,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
               "Diploïdes situées à la périphérie du tube séminifère"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé décrit les spermatogonies comme diploïdes, à la périphérie du tube séminifère."
+            "explanation": "Les spermatogonies sont diploïdes et situées à la périphérie du tube séminifère."
           }
         },
         {
@@ -298,7 +298,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
               "Haploïde"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé précise que les spermatocytes I obtenus par croissance sont également diploïdes."
+            "explanation": "Les spermatocytes I, obtenus par croissance des spermatogonies, sont également diploïdes."
           }
         },
         {
@@ -319,7 +319,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
               "Une spermatide unique"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est le déroulement de la phase de maturation décrit dans le résumé."
+            "explanation": "Le spermatocyte I, par la première division de méiose, donne deux spermatocytes II haploïdes."
           }
         },
         {
@@ -340,7 +340,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
               "L’ovulation"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé nomme spermiogenèse la différenciation de la spermatide en spermatozoïde."
+            "explanation": "La différenciation de la spermatide en spermatozoïde s’appelle la spermiogenèse."
           }
         },
         {
@@ -398,7 +398,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "Diploïdes situées à la périphérie du tube séminifère"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé décrit les spermatogonies comme diploïdes, à la périphérie du tube séminifère."
+          "explanation": "Les spermatogonies sont diploïdes et situées à la périphérie du tube séminifère."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p02_q2",
@@ -411,7 +411,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "Haploïde"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé précise que les spermatocytes I obtenus par croissance sont également diploïdes."
+          "explanation": "Les spermatocytes I, obtenus par croissance des spermatogonies, sont également diploïdes."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p02_q3",
@@ -424,7 +424,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "Une spermatide unique"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est le déroulement de la phase de maturation décrit dans le résumé."
+          "explanation": "Le spermatocyte I, par la première division de méiose, donne deux spermatocytes II haploïdes."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p02_q4",
@@ -437,7 +437,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "L’ovulation"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé nomme spermiogenèse la différenciation de la spermatide en spermatozoïde."
+          "explanation": "La différenciation de la spermatide en spermatozoïde s’appelle la spermiogenèse."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p02_q5",
@@ -504,7 +504,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
               "Après la fécondation"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé place la multiplication des ovogonies avant la naissance."
+            "explanation": "Les ovogonies se multiplient avant la naissance, chez le fœtus."
           }
         },
         {
@@ -525,7 +525,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
               "Une division réductionnelle"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé décrit l’accroissement important par accumulation de réserves nutritives."
+            "explanation": "L’ovogonie devient ovocyte I par un important accroissement, en accumulant des réserves nutritives."
           }
         },
         {
@@ -567,7 +567,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
               "Un follicule primordial"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé décrit cette division inégale et ses deux produits."
+            "explanation": "Cette division inégale donne une grosse cellule, l’ovocyte II, et un petit premier globule polaire."
           }
         },
         {
@@ -588,7 +588,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
               "La prophase I"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé précise le blocage à la métaphase (métaphase II)."
+            "explanation": "La deuxième division reste bloquée à la métaphase II jusqu’à la fécondation."
           }
         },
         {
@@ -625,7 +625,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "Après la fécondation"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé place la multiplication des ovogonies avant la naissance."
+          "explanation": "Les ovogonies se multiplient avant la naissance, chez le fœtus."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p03_q2",
@@ -638,7 +638,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "Une division réductionnelle"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé décrit l’accroissement important par accumulation de réserves nutritives."
+          "explanation": "L’ovogonie devient ovocyte I par un important accroissement, en accumulant des réserves nutritives."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p03_q3",
@@ -664,7 +664,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "Un follicule primordial"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé décrit cette division inégale et ses deux produits."
+          "explanation": "Cette division inégale donne une grosse cellule, l’ovocyte II, et un petit premier globule polaire."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p03_q5",
@@ -677,7 +677,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "La prophase I"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé précise le blocage à la métaphase (métaphase II)."
+          "explanation": "La deuxième division reste bloquée à la métaphase II jusqu’à la fécondation."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p03_q6",
@@ -752,7 +752,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
               "Elle réduit de moitié le nombre de chromosomes des cellules filles"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé explique la réduction par la répartition des homologues et la moitié des chromosomes."
+            "explanation": "Les homologues se répartissent entre les deux cellules filles : chacune n’a que la moitié des chromosomes."
           }
         },
         {
@@ -773,7 +773,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
               "Les globules polaires"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le résumé décrit l’éloignement des chromosomes homologues à l’anaphase I."
+            "explanation": "À l’anaphase I, les chromosomes homologues s’éloignent vers les pôles opposés."
           }
         },
         {
@@ -794,7 +794,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
               "La multiplication des spermatogonies"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le texte de l’exercice 2 place les chromosomes homologues disposés aléatoirement à la métaphase I."
+            "explanation": "À la métaphase I, les paires d’homologues se disposent au hasard : c’est le brassage interchromosomique."
           }
         },
         {
@@ -815,7 +815,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
               "La prophase I"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le résumé situe le crossing-over à la prophase I."
+            "explanation": "Le crossing-over a lieu à la prophase I, entre chromosomes homologues appariés."
           }
         },
         {
@@ -836,7 +836,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
               "La spermiogenèse"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé cite la trisomie 21 comme exemple d’anomalie liée à une méiose atypique."
+            "explanation": "Une mauvaise séparation des chromosomes peut donner des anomalies comme la trisomie 21."
           }
         }
       ],
@@ -865,7 +865,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "Elle réduit de moitié le nombre de chromosomes des cellules filles"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé explique la réduction par la répartition des homologues et la moitié des chromosomes."
+          "explanation": "Les homologues se répartissent entre les deux cellules filles : chacune n’a que la moitié des chromosomes."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p04_q3",
@@ -878,7 +878,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "Les globules polaires"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le résumé décrit l’éloignement des chromosomes homologues à l’anaphase I."
+          "explanation": "À l’anaphase I, les chromosomes homologues s’éloignent vers les pôles opposés."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p04_q4",
@@ -891,7 +891,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "La multiplication des spermatogonies"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le texte de l’exercice 2 place les chromosomes homologues disposés aléatoirement à la métaphase I."
+          "explanation": "À la métaphase I, les paires d’homologues se disposent au hasard : c’est le brassage interchromosomique."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p04_q5",
@@ -904,7 +904,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "La prophase I"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le résumé situe le crossing-over à la prophase I."
+          "explanation": "Le crossing-over a lieu à la prophase I, entre chromosomes homologues appariés."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p04_q6",
@@ -917,7 +917,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "La spermiogenèse"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé cite la trisomie 21 comme exemple d’anomalie liée à une méiose atypique."
+          "explanation": "Une mauvaise séparation des chromosomes peut donner des anomalies comme la trisomie 21."
         }
       ]
     },
@@ -926,12 +926,12 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
       "order": 5,
       "title": "Comparer la spermatogenèse et l’ovogenèse",
       "summary": "Les deux gamétogenèses partagent multiplication, accroissement et maturation par mitoses et méiose, mais diffèrent par la différenciation, le nombre de gamètes, le volume et le rythme dans le temps.",
-      "conceptExplanation": "Ressemblances : existence des phases de multiplication, d’accroissement et de maturation, et déroulement par mitose et méiose pour les deux gamétogenèses.\nDifférences : la spermatogenèse possède une phase de différenciation, absente dans l’ovogenèse ; à partir d’un spermatocyte I on obtient quatre cellules sexuelles (spermatozoïdes), alors qu’à partir d’un ovocyte I on n’obtient qu’une seule cellule sexuelle (ovocyte II ou ovotide).\nL’augmentation de volume lors de l’accroissement est moyenne dans la spermatogenèse et importante dans l’ovogenèse. La spermatogenèse débute à la puberté et est continue, alors que l’ovogenèse débute pendant la vie embryonnaire, est discontinue et s’arrête à la ménopause. La méiose donne des cellules identiques dans la spermatogenèse et des cellules différentes dans l’ovogenèse, selon le tableau du résumé.",
+      "conceptExplanation": "Ressemblances : existence des phases de multiplication, d’accroissement et de maturation, et déroulement par mitose et méiose pour les deux gamétogenèses.\nDifférences : la spermatogenèse possède une phase de différenciation, absente dans l’ovogenèse ; à partir d’un spermatocyte I on obtient quatre cellules sexuelles (spermatozoïdes), alors qu’à partir d’un ovocyte I on n’obtient qu’une seule cellule sexuelle (ovocyte II ou ovotide).\nL’augmentation de volume lors de l’accroissement est moyenne dans la spermatogenèse et importante dans l’ovogenèse. La spermatogenèse débute à la puberté et est continue, alors que l’ovogenèse débute pendant la vie embryonnaire, est discontinue et s’arrête à la ménopause. La méiose donne des cellules de même taille dans la spermatogenèse et des cellules de tailles différentes dans l’ovogenèse.",
       "keyRule": "Comparer, c’est opposer différenciation, nombre de gamètes, volume, début et continuité.",
       "formulas": [],
       "workedExample": {
         "title": "Réaliser le tableau de comparaison",
-        "statement": "Construis le tableau comparant les deux phénomènes demandés dans la situation d’évaluation.",
+        "statement": "Construis un tableau comparant la spermatogenèse et l’ovogenèse : phases, nombre de gamètes obtenus, accroissement, début et continuité.",
         "methodSteps": [
           "Ressemblances : multiplication, accroissement, maturation, mitoses et méiose.",
           "Différence majeure : différenciation présente chez le mâle, absente chez la femelle.",
@@ -1027,14 +1027,14 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Nommer les documents A et B",
-          "stepTheme": "Nommer les documents A et B",
-          "stepBadge": "Nommer les documents A et B",
-          "paragraphText": "Exemple de la situation d’évaluation : le document A présente la spermatogenèse et le document B l’ovogenèse.\nLes deux phénomènes sont ensuite comparés dans le corrigé.",
+          "stepTitle": "Reconnaître spermatogenèse et ovogenèse",
+          "stepTheme": "Reconnaître spermatogenèse et ovogenèse",
+          "stepBadge": "Reconnaître spermatogenèse et ovogenèse",
+          "paragraphText": "Exemple : un schéma montrant quatre spermatozoïdes issus d’un spermatocyte I présente la spermatogenèse ; un schéma montrant un ovocyte II et des globules polaires présente l’ovogenèse.\nOn peut ensuite comparer les deux phénomènes.",
           "exercise": {
             "id": "premiere_c_svt_l04_gametogenese_mammiferes_p05_q5",
             "type": "mcq",
-            "prompt": "Dans la situation d’évaluation, le phénomène de formation des gamètes femelles est :",
+            "prompt": "Le phénomène de formation des gamètes femelles est :",
             "options": [
               "La spermiogenèse",
               "La caryogamie",
@@ -1042,20 +1042,20 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
               "La spermatogenèse"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé nomme document B : l’ovogenèse."
+            "explanation": "La formation des gamètes femelles s’appelle l’ovogenèse."
           }
         },
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Les étapes cochées du tableau",
-          "stepTheme": "Les étapes cochées du tableau",
-          "stepBadge": "Les étapes cochées du tableau",
-          "paragraphText": "Dans l’exercice 1, la phase de différenciation n’est cochée que pour la spermatogenèse.\nMultiplication, accroissement et maturation sont cochés pour les deux.",
+          "stepTitle": "Les phases de chaque gamétogenèse",
+          "stepTheme": "Les phases de chaque gamétogenèse",
+          "stepBadge": "Les phases de chaque gamétogenèse",
+          "paragraphText": "Dans un tableau des phases, la différenciation n’est cochée que pour la spermatogenèse.\nMultiplication, accroissement et maturation sont cochés pour les deux.",
           "exercise": {
             "id": "premiere_c_svt_l04_gametogenese_mammiferes_p05_q6",
             "type": "mcq",
-            "prompt": "Selon le corrigé de l’exercice 1, la phase de différenciation concerne :",
+            "prompt": "La phase de différenciation, qui transforme une cellule en gamète, concerne :",
             "options": [
               "La spermatogenèse seulement",
               "Aucune",
@@ -1063,7 +1063,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
               "Les deux également"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le tableau corrigé place la différenciation uniquement du côté de la spermatogenèse."
+            "explanation": "Seule la spermatogenèse a une phase de différenciation : la spermiogenèse."
           }
         }
       ],
@@ -1123,7 +1123,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p05_q5",
           "type": "mcq",
-          "prompt": "Dans la situation d’évaluation, le phénomène de formation des gamètes femelles est :",
+          "prompt": "Le phénomène de formation des gamètes femelles est :",
           "options": [
             "La spermiogenèse",
             "La caryogamie",
@@ -1131,12 +1131,12 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "La spermatogenèse"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé nomme document B : l’ovogenèse."
+          "explanation": "La formation des gamètes femelles s’appelle l’ovogenèse."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p05_q6",
           "type": "mcq",
-          "prompt": "Selon le corrigé de l’exercice 1, la phase de différenciation concerne :",
+          "prompt": "La phase de différenciation, qui transforme une cellule en gamète, concerne :",
           "options": [
             "La spermatogenèse seulement",
             "Aucune",
@@ -1144,7 +1144,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "Les deux également"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le tableau corrigé place la différenciation uniquement du côté de la spermatogenèse."
+          "explanation": "Seule la spermatogenèse a une phase de différenciation : la spermiogenèse."
         }
       ]
     }

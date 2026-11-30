@@ -825,14 +825,14 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "L'exercice des trois droites",
-          "stepTheme": "L'exercice des trois droites",
-          "stepBadge": "L'exercice des trois droites",
-          "paragraphText": "• Exemple de la leçon : $(D)$ est strictement parallèle à $(D'')$, $(D')$ coupe $(D'')$ en $A(1 ; 0 ; 1)$, et $(D)$ et $(D')$ sont non coplanaires et orthogonales.\n• On a donc les trois cas en un seul exercice : parallèle, sécant, non coplanaire.",
+          "stepTitle": "Trois droites : parallèles, sécantes, non coplanaires",
+          "stepTheme": "Trois droites : parallèles, sécantes, non coplanaires",
+          "stepBadge": "Trois droites : parallèles, sécantes, non coplanaires",
+          "paragraphText": "• Exemple : $(D)$ est strictement parallèle à $(D'')$, $(D')$ coupe $(D'')$ en $A(1 ; 0 ; 1)$, et $(D)$ et $(D')$ sont non coplanaires et orthogonales.\n• On a donc les trois cas en un seul exemple : parallèle, sécant, non coplanaire.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p05_q6",
             "type": "mcq",
-            "prompt": "Dans l'exercice de la leçon, $(D')$ coupe $(D'')$ en $A(1 ; 0 ; 1)$. Que peut-on dire de $(D')$ et $(D'')$ ?",
+            "prompt": "Dans l'espace, les droites $(D')$ et $(D'')$ ont en commun le seul point $A(1 ; 0 ; 1)$. Que peut-on dire de $(D')$ et $(D'')$ ?",
             "options": ["Elles sont parallèles", "Elles sont sécantes en $A(1 ; 0 ; 1)$", "Elles sont non coplanaires", "Elles sont confondues"],
             "correctAnswerIndex": 1,
             "explanation": "Elles ont le point commun $A(1 ; 0 ; 1)$ : elles sont sécantes en $A$."
@@ -883,7 +883,7 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p05_q6",
           "type": "mcq",
-          "prompt": "Dans l'exercice de la leçon, $(D')$ coupe $(D'')$ en $A(1 ; 0 ; 1)$. Que peut-on dire de $(D')$ et $(D'')$ ?",
+          "prompt": "Dans l'espace, les droites $(D')$ et $(D'')$ ont en commun le seul point $A(1 ; 0 ; 1)$. Que peut-on dire de $(D')$ et $(D'')$ ?",
           "options": ["Elles sont parallèles", "Elles sont sécantes en $A(1 ; 0 ; 1)$", "Elles sont non coplanaires", "Elles sont confondues"],
           "correctAnswerIndex": 1,
           "explanation": "Elles ont le point commun $A(1 ; 0 ; 1)$ : elles sont sécantes en $A$."
