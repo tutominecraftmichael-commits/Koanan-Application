@@ -61,6 +61,7 @@ export function subscriptionErrorText(code?: string): string {
     case 'OTHER_TIER_ACTIVE': return 'Tu as déjà KONAN Plus en cours : tu pourras choisir une autre formule à sa fin.';
     case 'TOO_MANY': return 'Trop d’essais aujourd’hui. Réessaie demain.';
     case 'BAD_PROVIDER': return 'Choisis Wave ou Orange Money.';
+    case 'MANUAL_PAYMENT_CLOSED': return 'Le paiement se fait maintenant directement en ligne (Wave, Orange Money, MTN, Moov ou Djamo), sans numéro de transaction à recopier.';
     case 'PAYMENTS_DISABLED': return 'Le paiement n’est pas encore ouvert.';
     case 'SASPAY_NOT_CONFIGURED': return 'Le paiement en ligne n’est pas encore ouvert. Reviens bientôt.';
     case 'SASPAY_UNAVAILABLE': return 'Le service de paiement ne répond pas pour le moment. Réessaie dans quelques minutes : tu n’as rien payé.';
