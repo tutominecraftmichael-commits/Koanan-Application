@@ -50,7 +50,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
               "Uniquement d’ions calcium sans argile"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le corrigé de l’activité retient : d’argile et d’humus unis par les ions calcium, donc par des cations."
+            "explanation": "Le complexe associe argile et humus, unis par des cations comme les ions calcium."
           }
         },
         {
@@ -71,7 +71,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
               "Se dissolvent totalement"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "L’analyse du document 1 dit qu’en présence d’eau, l’argile et l’humus restent dispersés et sont des colloïdes."
+            "explanation": "En présence d’eau, l’argile et l’humus restent dispersés : ce sont des colloïdes."
           }
         },
         {
@@ -113,7 +113,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
               "Grumeleuse ou fragmentaire"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est la propriété énoncée dans l’interprétation du document 1."
+            "explanation": "Les flocons du complexe argilo-humique donnent au sol une structure grumeleuse ou fragmentaire."
           }
         },
         {
@@ -143,7 +143,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
           "stepTitle": "Un sol favorable à la plante",
           "stepTheme": "Un sol favorable à la plante",
           "stepBadge": "Un sol favorable à la plante",
-          "paragraphText": "Exemple du jardin potager de la situation : un bon complexe favorise un bon rendement.\nLa structure grumeleuse assure une bonne circulation d’eau et d’air, utile au développement de la plante.",
+          "paragraphText": "Exemple : dans un jardin potager, un sol riche en complexe argilo-humique favorise un bon rendement.\nLa structure grumeleuse assure une bonne circulation d’eau et d’air, utile au développement de la plante.",
           "exercise": {
             "id": "premiere_c_svt_l03_echanges_ions_sol_p01_q6",
             "type": "mcq",
@@ -155,7 +155,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
               "De supprimer les racines"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé relie la structure grumeleuse à une bonne circulation d’eau et d’air et au bon développement de la plante."
+            "explanation": "La structure grumeleuse laisse circuler l’eau et l’air, ce qui favorise le développement de la plante."
           }
         }
       ],
@@ -171,7 +171,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
             "Uniquement d’ions calcium sans argile"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le corrigé de l’activité retient : d’argile et d’humus unis par les ions calcium, donc par des cations."
+          "explanation": "Le complexe associe argile et humus, unis par des cations comme les ions calcium."
         },
         {
           "id": "premiere_c_svt_l03_echanges_ions_sol_p01_q2",
@@ -184,7 +184,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
             "Se dissolvent totalement"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "L’analyse du document 1 dit qu’en présence d’eau, l’argile et l’humus restent dispersés et sont des colloïdes."
+          "explanation": "En présence d’eau, l’argile et l’humus restent dispersés : ce sont des colloïdes."
         },
         {
           "id": "premiere_c_svt_l03_echanges_ions_sol_p01_q3",
@@ -210,7 +210,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
             "Grumeleuse ou fragmentaire"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est la propriété énoncée dans l’interprétation du document 1."
+          "explanation": "Les flocons du complexe argilo-humique donnent au sol une structure grumeleuse ou fragmentaire."
         },
         {
           "id": "premiere_c_svt_l03_echanges_ions_sol_p01_q5",
@@ -236,7 +236,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
             "De supprimer les racines"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé relie la structure grumeleuse à une bonne circulation d’eau et d’air et au bon développement de la plante."
+          "explanation": "La structure grumeleuse laisse circuler l’eau et l’air, ce qui favorise le développement de la plante."
         }
       ]
     },
@@ -249,7 +249,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
       "keyRule": "Les ions calcium provoquent la floculation et forment le pont calcique entre argile et humus.",
       "formulas": [],
       "workedExample": {
-        "title": "L’expérience de Way (situation d’évaluation)",
+        "title": "L’expérience de Way",
         "statement": "Après ajout d’une solution, le sol argileux libère des ions potassium et fixe des ions calcium, sans échanger les ions chlorure. Qu’en déduit-on ?",
         "methodSteps": [
           "Le sol argileux échange plus d’ions que le sol sableux dans le corrigé.",
@@ -319,7 +319,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
               "Sans aucune charge"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le résumé dit que ces particules sont électronégatives et que le cation forme un pont entre elles."
+            "explanation": "Argile et humus sont électronégatifs : un cation fait le pont entre eux."
           }
         },
         {
@@ -361,7 +361,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
               "Les anions d’abord"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé précise : les cations d’abord puis les anions."
+            "explanation": "Les charges négatives du complexe fixent d’abord les cations, puis les anions."
           }
         },
         {
@@ -370,11 +370,11 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
           "stepTitle": "L’expérience de Way et les anions",
           "stepTheme": "L’expérience de Way et les anions",
           "stepBadge": "L’expérience de Way et les anions",
-          "paragraphText": "Exemple corrigé : les ions chlorure ne sont pas échangés, leur nombre ne change pas.\nLes sols échangent des ions positifs car ils sont électronégatifs.",
+          "paragraphText": "Exemple : dans l’expérience de Way, les ions chlorure ne sont pas échangés, leur nombre ne change pas.\nLes sols échangent des ions positifs car ils sont électronégatifs.",
           "exercise": {
             "id": "premiere_c_svt_l03_echanges_ions_sol_p02_q6",
             "type": "mcq",
-            "prompt": "Dans l’expérience de Way, les ions non échangés sont les ions :",
+            "prompt": "Dans l’expérience de Way, un sol argileux libère des ions potassium et fixe des ions calcium. Les ions non échangés sont les ions :",
             "options": [
               "Magnésium",
               "Potassium",
@@ -382,7 +382,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
               "Chlorure"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le corrigé indique que les ions Cl- ne sont pas échangés."
+            "explanation": "Les ions chlorure, négatifs, ne sont pas échangés par le complexe électronégatif."
           }
         }
       ],
@@ -424,7 +424,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
             "Sans aucune charge"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le résumé dit que ces particules sont électronégatives et que le cation forme un pont entre elles."
+          "explanation": "Argile et humus sont électronégatifs : un cation fait le pont entre eux."
         },
         {
           "id": "premiere_c_svt_l03_echanges_ions_sol_p02_q4",
@@ -450,12 +450,12 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
             "Les anions d’abord"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé précise : les cations d’abord puis les anions."
+          "explanation": "Les charges négatives du complexe fixent d’abord les cations, puis les anions."
         },
         {
           "id": "premiere_c_svt_l03_echanges_ions_sol_p02_q6",
           "type": "mcq",
-          "prompt": "Dans l’expérience de Way, les ions non échangés sont les ions :",
+          "prompt": "Dans l’expérience de Way, un sol argileux libère des ions potassium et fixe des ions calcium. Les ions non échangés sont les ions :",
           "options": [
             "Magnésium",
             "Potassium",
@@ -463,7 +463,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
             "Chlorure"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le corrigé indique que les ions Cl- ne sont pas échangés."
+          "explanation": "Les ions chlorure, négatifs, ne sont pas échangés par le complexe électronégatif."
         }
       ]
     },
@@ -476,14 +476,14 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
       "keyRule": "Déficit dans la solution : le complexe libère ; excès dans la solution : le complexe fixe.",
       "formulas": [],
       "workedExample": {
-        "title": "Reconstituer le mécanisme (activité d’application)",
-        "statement": "Range les phénomènes dans l’ordre logique du mécanisme d’échanges.",
+        "title": "Reconstituer le mécanisme des échanges",
+        "statement": "Range dans l’ordre logique du mécanisme : libération des ions en cas de déficit ; mise à disposition des ions pour les plantes ; échanges d’ions entre le complexe et la solution du sol ; fixation des ions en excès.",
         "methodSteps": [
           "Des échanges de cations ont lieu entre la solution du sol et le complexe.",
           "En cas d’excès, le complexe fixe les ions ; en cas de déficit, il les libère.",
           "Les ions sont ainsi mis à la disposition des plantes."
         ],
-        "conclusion": "L’ordre retenu dans le corrigé enchaîne échanges, fixation en excès, libération en déficit, puis mise à disposition des plantes."
+        "conclusion": "L’ordre enchaîne échanges, fixation en excès, libération en déficit, puis mise à disposition des plantes."
       },
       "structuredSteps": [
         {
@@ -567,7 +567,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
               "Devient du sable"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le résumé indique que le complexe fixe les ions apportés à la solution du sol."
+            "explanation": "Le complexe fixe les ions en excès apportés à la solution du sol."
           }
         },
         {
@@ -588,7 +588,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
               "La fixation des ions par les plantes seules"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le corrigé de l’activité 4 retient la fixation des ions à la surface du complexe."
+            "explanation": "L’adsorption est la fixation des ions à la surface du complexe ; la désorption est leur libération."
           }
         },
         {
@@ -609,7 +609,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
               "La formation du complexe"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé de l’activité 4 retient l’absorption par les plantes et l’important lessivage."
+            "explanation": "L’absorption par les plantes et un important lessivage appauvrissent la solution du sol en ions."
           }
         }
       ],
@@ -664,7 +664,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
             "Devient du sable"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le résumé indique que le complexe fixe les ions apportés à la solution du sol."
+          "explanation": "Le complexe fixe les ions en excès apportés à la solution du sol."
         },
         {
           "id": "premiere_c_svt_l03_echanges_ions_sol_p03_q5",
@@ -677,7 +677,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
             "La fixation des ions par les plantes seules"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le corrigé de l’activité 4 retient la fixation des ions à la surface du complexe."
+          "explanation": "L’adsorption est la fixation des ions à la surface du complexe ; la désorption est leur libération."
         },
         {
           "id": "premiere_c_svt_l03_echanges_ions_sol_p03_q6",
@@ -690,7 +690,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
             "La formation du complexe"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé de l’activité 4 retient l’absorption par les plantes et l’important lessivage."
+          "explanation": "L’absorption par les plantes et un important lessivage appauvrissent la solution du sol en ions."
         }
       ]
     },
@@ -703,7 +703,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
       "keyRule": "Le complexe est un réservoir d’ions échangeables au service des plantes.",
       "formulas": [],
       "workedExample": {
-        "title": "Définir et expliquer le rôle (situation d’évaluation)",
+        "title": "Définir le complexe et expliquer son rôle",
         "statement": "Un élève entend qu’un sol fertile est riche en complexe argilo-humique. Définis le complexe et indique son rôle quand il est riche ou pauvre en ions.",
         "methodSteps": [
           "Le complexe est l’association de colloïdes humiques et d’argile retenant les ions du sol.",
@@ -719,7 +719,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
           "stepTitle": "Définition attendue du complexe",
           "stepTheme": "Définition attendue du complexe",
           "stepBadge": "Définition attendue du complexe",
-          "paragraphText": "• Complexe argilo-humique : association de colloïdes humiques et d’argile, retenant les ions du sol.\nC’est la définition du corrigé de la situation d’évaluation.",
+          "paragraphText": "• Complexe argilo-humique : association de colloïdes humiques et d’argile, retenant les ions du sol.\nIl échange ces ions avec la solution du sol.",
           "exercise": {
             "id": "premiere_c_svt_l03_echanges_ions_sol_p04_q1",
             "type": "mcq",
@@ -731,7 +731,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
               "De racines et de feuilles"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le corrigé définit le complexe comme l’association de colloïdes humiques et d’argile retenant les ions."
+            "explanation": "Le complexe argilo-humique est l’association de colloïdes humiques et d’argile retenant les ions."
           }
         },
         {
@@ -752,7 +752,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
               "Libère des ions dans la solution du sol"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le corrigé de la situation d’évaluation 1 donne ce rôle pour le cas riche en ions."
+            "explanation": "Riche en ions, le complexe en libère dans la solution du sol, qui alimente les plantes."
           }
         },
         {
@@ -773,7 +773,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
               "Repousse les cations"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le corrigé donne la fixation pour le cas pauvre en ions."
+            "explanation": "Pauvre en ions, le complexe fixe des ions de la solution du sol pour reconstituer sa réserve."
           }
         },
         {
@@ -803,7 +803,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
           "stepTitle": "En cas de déficit, le complexe libère des ions",
           "stepTheme": "En cas de déficit, le complexe libère des ions",
           "stepBadge": "En cas de déficit, le complexe libère des ions",
-          "paragraphText": "Piège des affirmations : dire que le complexe fixe des ions en cas de déficit dans la solution du sol est faux, d’après le corrigé de l’activité d’application.\nEn cas de déficit, il libère des ions ; c’est en cas d’excès d’ions dans la solution qu’il en fixe, pour rétablir l’équilibre.",
+          "paragraphText": "Piège : dire que le complexe fixe des ions en cas de déficit dans la solution du sol est faux.\nEn cas de déficit, il libère des ions ; c’est en cas d’excès d’ions dans la solution qu’il en fixe, pour rétablir l’équilibre.",
           "exercise": {
             "id": "premiere_c_svt_l03_echanges_ions_sol_p04_q5",
             "type": "mcq",
@@ -824,7 +824,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
           "stepTitle": "L’importance pour le rendement",
           "stepTheme": "L’importance pour le rendement",
           "stepBadge": "L’importance pour le rendement",
-          "paragraphText": "Exemple de la sortie ANADER : l’importance du complexe peut favoriser un bon rendement au jardin potager.\nIl met à la disposition des plantes les ions échangés avec la solution du sol.",
+          "paragraphText": "Exemple : dans un jardin potager, un bon complexe argilo-humique favorise un bon rendement.\nIl met à la disposition des plantes les ions échangés avec la solution du sol.",
           "exercise": {
             "id": "premiere_c_svt_l03_echanges_ions_sol_p04_q6",
             "type": "mcq",
@@ -836,7 +836,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
               "Supprime le besoin d’eau"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La conclusion de la situation d’évaluation relie le complexe à la mise à disposition des ions pour les plantes."
+            "explanation": "Grâce aux échanges, le complexe met les ions à la disposition des plantes."
           }
         }
       ],
@@ -852,7 +852,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
             "De racines et de feuilles"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le corrigé définit le complexe comme l’association de colloïdes humiques et d’argile retenant les ions."
+          "explanation": "Le complexe argilo-humique est l’association de colloïdes humiques et d’argile retenant les ions."
         },
         {
           "id": "premiere_c_svt_l03_echanges_ions_sol_p04_q2",
@@ -865,7 +865,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
             "Libère des ions dans la solution du sol"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le corrigé de la situation d’évaluation 1 donne ce rôle pour le cas riche en ions."
+          "explanation": "Riche en ions, le complexe en libère dans la solution du sol, qui alimente les plantes."
         },
         {
           "id": "premiere_c_svt_l03_echanges_ions_sol_p04_q3",
@@ -878,7 +878,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
             "Repousse les cations"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le corrigé donne la fixation pour le cas pauvre en ions."
+          "explanation": "Pauvre en ions, le complexe fixe des ions de la solution du sol pour reconstituer sa réserve."
         },
         {
           "id": "premiere_c_svt_l03_echanges_ions_sol_p04_q4",
@@ -917,7 +917,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
             "Supprime le besoin d’eau"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La conclusion de la situation d’évaluation relie le complexe à la mise à disposition des ions pour les plantes."
+          "explanation": "Grâce aux échanges, le complexe met les ions à la disposition des plantes."
         }
       ]
     }
