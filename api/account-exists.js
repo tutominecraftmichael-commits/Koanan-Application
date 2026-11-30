@@ -10,6 +10,7 @@
  * aucune autre information renvoyée que « existe / n'existe pas » et le mode de connexion (email ou Google).
  */
 import { loadLocalEnvIfPresent } from './_env.js';
+import { verifyFirebaseIdToken } from './_firebaseToken.js';
 
 // Beaucoup d'élèves partagent la même adresse IP (réseau mobile de l'opérateur, Wi-Fi de l'école) :
 // la limite reste anti-abus mais ne doit pas bloquer une classe entière qui s'inscrit en même temps.
@@ -100,7 +101,28 @@ export async function lookupAccount(email) {
   return { exists: true, providers, disabled: Boolean(user.disabled) };
 }
 
-const EMAIL_RE = /^[^\s@]{1,64}@[^\s@]{1,190}\.[^\s@]{2,24}$/;
+async function handleDelete(req, res) {
+  const authHeader = String(req.headers.authorization || '');
+  const token = authHeader.startsWith('Bearer ') ? authHeader.slice(7).trim() : '';
+  let payload;
+  try {
+    payload = await verifyFirebaseIdToken(token);
+  } catch (e) {
+    return send(res, 401, { success: false, error: e?.message === 'TOKEN_EXPIRED' ? 'TOKEN_EXPIRED' : 'UNAUTHORIZED' });
+  }
+  // Chargé seulement ici : la vérification d'e-mail (connexion) reste légère
+  const { deleteAccountData, isRecentLogin } = await import('./_deleteAccount.js');
+  if (!isRecentLogin(payload)) return send(res, 403, { success: false, error: 'REAUTH_REQUIRED' });
+  try {
+    await deleteAccountData(payload.sub);
+    return send(res, 200, { success: true });
+  } catch (err) {
+    console.error('[account-delete]', String(err?.message || err).slice(0, 160));
+    return send(res, 500, { success: false, error: 'DELETE_FAILED' });
+  }
+}
+
+const EMAIL_RE =/^[^\s@]{1,64}@[^\s@]{1,190}\.[^\s@]{2,24}$/;
 
 export default async function handler(req, res) {
   if (req.method !== 'POST') {
@@ -113,12 +135,17 @@ export default async function handler(req, res) {
   }
   loadLocalEnvIfPresent();
 
-  let email = '';
+  let body;
   try {
-    email = String((await readBody(req))?.email || '').trim().toLowerCase();
+    body = (await readBody(req)) || {};
   } catch {
     return send(res, 400, { error: 'BAD_BODY' });
   }
+
+  // « Supprimer mon compte » (Paramètres) : jeton de l'élève + connexion récente obligatoires
+  if (body.action === 'delete') return handleDelete(req, res);
+
+  const email = String(body.email || '').trim().toLowerCase();
   if (!EMAIL_RE.test(email)) return send(res, 400, { error: 'BAD_EMAIL' });
 
   try {

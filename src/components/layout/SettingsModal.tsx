@@ -19,6 +19,7 @@ import { AnimatedAvatar } from '../../features/avatar/AnimatedAvatar';
 import type { AvatarConfig } from '../../lib/avatar/avatarCatalog';
 import type { UserAccount, AcademicGoal } from '../../types';
 import { Button } from '../ui/Button';
+import { DeleteAccountSection } from './DeleteAccountSection';
 import { useLanguage, t } from '../../lib/i18n';
 import { soundFX } from '../../lib/audioEffects';
 import { useTheme } from '../../context/ThemeContext';
@@ -49,7 +50,9 @@ interface SettingsModalProps {
   academicLevel?: string;
   isDemoMode?: boolean;
   onLogout?: () => void;
-  onUpdateProfile?: (updated: { 
+  /** « Supprimer mon compte » : efface tout (absent = bouton caché : invité, démo) */
+  onDeleteAccount?: (password?: string) => Promise<void>;
+  onUpdateProfile?: (updated: {
     name: string; 
     academicLevel: string; 
     phoneNumber?: string;
@@ -103,6 +106,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
   academicLevel,
   isDemoMode,
   onLogout,
+  onDeleteAccount,
   onUpdateProfile,
   avatarConfig,
   hasCustomizedAvatar = false,
@@ -737,6 +741,8 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                   <span className="text-[10px] text-emerald-600 dark:text-emerald-400 font-semibold">Consultée</span>
                 </button>
               )}
+
+              {onDeleteAccount && <DeleteAccountSection onDeleteAccount={onDeleteAccount} />}
             </div>
           </div>
 

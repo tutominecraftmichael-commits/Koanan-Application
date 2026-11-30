@@ -28,6 +28,8 @@ import { harmonizeAndDeduplicateSlots } from './services/pdfParserService';
 import {
   onFirebaseAuthStateChange,
   signOutReal,
+  deleteMyAccountReal,
+  setCloudSyncBlocked,
   checkGoogleRedirectResult,
   fetchCloudInvitationsForUser,
   syncUserStateToCloud,
@@ -2144,7 +2146,42 @@ export function App() {
     await detachDeviceFromAccount().catch(() => { });
     await signOutReal();
     setActiveSession(null);
+    resetToGuestState('Session terminée.');
+  };
 
+  /**
+   * « Supprimer mon compte » (Paramètres) : l'élève se reconnecte (mot de passe ou Google), le serveur efface
+   * toutes ses données et son compte, puis ce téléphone revient à l'écran d'accueil sans rien garder.
+   * En cas d'échec, l'erreur remonte à la fenêtre de confirmation et rien n'est changé ici.
+   */
+  const handleDeleteAccount = async (password?: string) => {
+    const uid = state.userAccount?.googleId;
+    setCloudSyncBlocked(true); // plus aucune copie vers le cloud pendant la suppression
+    try {
+      const { cancelPendingLearningPush } = await import('./lib/curriculum/learningCloudSync');
+      cancelPendingLearningPush();
+      await deleteMyAccountReal(password);
+    } catch (err) {
+      setCloudSyncBlocked(false);
+      throw err;
+    }
+    hasGreetedAuthRef.current = '';
+    setCloudReady(false);
+    setCloudGaveUp(false);
+    lastRescheduledSignature.current = '';
+    await signOutReal();
+    setActiveSession(null);
+    if (uid && uid !== 'guest') {
+      try {
+        Object.keys(localStorage).filter((k) => k.includes(uid)).forEach((k) => localStorage.removeItem(k));
+      } catch { /* stockage indisponible */ }
+    }
+    resetToGuestState('Ton compte et toutes tes données ont été supprimés.');
+    setCloudSyncBlocked(false);
+  };
+
+  /** Retour à l'écran d'accueil avec un état invité vide (déconnexion ou compte supprimé). */
+  const resetToGuestState = (message: string) => {
     let deviceStudentId = '';
     try {
       deviceStudentId = localStorage.getItem('konan_device_student_id') || '';
@@ -2177,7 +2214,7 @@ export function App() {
 
     setState(emptyGuestState);
 
-    showToast('Session terminée.');
+    showToast(message);
     setActiveView('landing');
   };
 
@@ -3606,6 +3643,13 @@ export function App() {
         planTier={effectivePlanTier}
         isDemoMode={state.isDemoMode}
         onLogout={() => { setProfileScreen(null); handleLogout(); }}
+        onDeleteAccount={!state.isDemoMode && state.userAccount?.isLoggedIn && state.userAccount?.googleId && state.userAccount.googleId !== 'guest'
+          ? async (password?: string) => {
+            await handleDeleteAccount(password);
+            setIsSettingsOpen(false);
+            setProfileScreen(null);
+          }
+          : undefined}
 
         onUpdateProfile={handleUpdateProfile}
         country={studentCountry}

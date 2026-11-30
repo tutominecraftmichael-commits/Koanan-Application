@@ -14,6 +14,9 @@ import {
   sendEmailVerification,
   signOut as firebaseSignOut, 
   onAuthStateChanged,
+  reauthenticateWithCredential,
+  reauthenticateWithPopup,
+  EmailAuthProvider,
   type User as FirebaseUser
 } from 'firebase/auth';
 import { checkAccountExists } from '../services/accountCheck';
@@ -625,6 +628,54 @@ export async function signOutReal(): Promise<void> {
   }
 }
 
+/** Mode de connexion du compte ouvert : 'password' (e-mail), 'google', ou null (pas connecté). */
+export function currentSignInMethod(): 'password' | 'google' | null {
+  const user = auth?.currentUser;
+  if (!user) return null;
+  const ids = user.providerData.map((p) => p.providerId);
+  if (ids.includes('password')) return 'password';
+  if (ids.includes('google.com')) return 'google';
+  return null;
+}
+
+/**
+ * « Supprimer mon compte » : l'élève prouve d'abord que c'est bien lui (mot de passe ou Google),
+ * puis le serveur efface toutes ses données et son compte. Codes d'erreur : NOT_SIGNED_IN,
+ * WRONG_PASSWORD, REAUTH_CANCELLED, REAUTH_REQUIRED, DELETE_FAILED, NETWORK.
+ */
+export async function deleteMyAccountReal(password?: string): Promise<void> {
+  const user = auth?.currentUser;
+  if (!user) throw new Error('NOT_SIGNED_IN');
+  try {
+    if (currentSignInMethod() === 'password') {
+      if (!password || !user.email) throw new Error('WRONG_PASSWORD');
+      await reauthenticateWithCredential(user, EmailAuthProvider.credential(user.email, password));
+    } else {
+      await reauthenticateWithPopup(user, googleProvider);
+    }
+  } catch (e: any) {
+    const code = String(e?.code || e?.message || '');
+    if (/wrong-password|invalid-credential|invalid-login|WRONG_PASSWORD/.test(code)) throw new Error('WRONG_PASSWORD');
+    if (/too-many-requests/.test(code)) throw new Error('TOO_MANY_ATTEMPTS');
+    if (/popup|cancelled|user-mismatch/.test(code)) throw new Error('REAUTH_CANCELLED');
+    if (/network/.test(code)) throw new Error('NETWORK');
+    throw new Error('REAUTH_CANCELLED');
+  }
+  let res: Response;
+  try {
+    const token = await user.getIdToken(true); // jeton neuf : il porte l'heure de la nouvelle connexion
+    res = await fetch('/api/account-exists', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
+      body: JSON.stringify({ action: 'delete' }),
+    });
+  } catch {
+    throw new Error('NETWORK');
+  }
+  const json = await res.json().catch(() => null);
+  if (!res.ok || !json?.success) throw new Error(json?.error === 'REAUTH_REQUIRED' ? 'REAUTH_REQUIRED' : 'DELETE_FAILED');
+}
+
 /**
  * Listen to real Firebase auth state changes
  */
@@ -721,7 +772,17 @@ export async function checkCloudSyncStatus(uid?: string): Promise<CloudStatusInf
  * Persists user state directly to Cloud Firestore so all devices (PC, mobile, tablet)
  * share the exact same schedule, subjects, and study plans.
  */
+/** Compte en cours de suppression : plus aucune copie vers le cloud (sinon la fiche effacée renaîtrait). */
+let cloudSyncBlocked = false;
+export function setCloudSyncBlocked(blocked: boolean): void {
+  cloudSyncBlocked = blocked;
+}
+export function isCloudSyncBlocked(): boolean {
+  return cloudSyncBlocked;
+}
+
 export async function syncUserStateToCloud(uid: string, data: any): Promise<{ success: boolean; error?: string }> {
+  if (cloudSyncBlocked) return { success: false, error: 'ACCOUNT_DELETION' };
   if (!db || !uid || isFirestoreQuotaBlocked()) return { success: false, error: 'Database or UID missing or quota protected' };
 
   try {
