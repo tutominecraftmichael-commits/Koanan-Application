@@ -20,7 +20,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
       "order": 1,
       "title": "Le défaut de masse d'un noyau",
       "summary": "La masse d'un noyau est toujours inférieure à la somme des masses de ses nucléons séparés : la différence est le défaut de masse Δm.",
-      "conceptExplanation": "La masse mX d'un noyau X est inférieure à la somme des masses de ses constituants.\nOn appelle défaut de masse Δm la différence entre la masse des nucléons séparés et la masse du noyau : Δm = [Z·mp + (A − Z)·mn − mX].\nCe « manque » de masse n'est pas une erreur de mesure : il correspond à l'énergie de liaison du point suivant, par l'équivalence masse-énergie.\nDans l'activité 1, le noyau d'uranium 235 (mU = 235,0439 u, avec mp = 1,0073 u et mn = 1,0087 u) présente un défaut de masse de 1,8718 u.",
+      "conceptExplanation": "La masse mX d'un noyau X est inférieure à la somme des masses de ses constituants.\nOn appelle défaut de masse Δm la différence entre la masse des nucléons séparés et la masse du noyau : Δm = [Z·mp + (A − Z)·mn − mX].\nCe « manque » de masse n'est pas une erreur de mesure : il correspond à l'énergie de liaison du point suivant, par l'équivalence masse-énergie.\nExemple : le noyau d'uranium 235 (mU = 235,0439 u, avec mp = 1,0073 u et mn = 1,0087 u) présente un défaut de masse de 1,8718 u.",
       "keyRule": "Δm = Z·mp + (A − Z)·mn − m(noyau) > 0 : le noyau lié « pèse » moins que ses parties.",
       "formulas": [
         {
@@ -92,7 +92,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p01_q3",
             "type": "mcq",
-            "prompt": "Le défaut de masse du noyau d'uranium 235 calculé dans l'activité 1 vaut :",
+            "prompt": "Le noyau d'uranium 235 (92 protons, 143 neutrons) a pour masse 235,0439 u, avec mp = 1,0073 u et mn = 1,0087 u. Son défaut de masse vaut :",
             "options": [
               "0,18898 u",
               "235,0439 u",
@@ -100,7 +100,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
               "7,4195 u"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la réponse à la question 1 de l'activité 1 ; 235,0439 u est la masse du noyau."
+            "explanation": "Δm = 92 × 1,0073 + 143 × 1,0087 − 235,0439 = 1,8718 u ; 235,0439 u est la masse du noyau."
           }
         },
         {
@@ -197,7 +197,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p01_q3",
           "type": "mcq",
-          "prompt": "Le défaut de masse du noyau d'uranium 235 calculé dans l'activité 1 vaut :",
+          "prompt": "Le noyau d'uranium 235 (92 protons, 143 neutrons) a pour masse 235,0439 u, avec mp = 1,0073 u et mn = 1,0087 u. Son défaut de masse vaut :",
           "options": [
             "0,18898 u",
             "235,0439 u",
@@ -205,7 +205,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
             "7,4195 u"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la réponse à la question 1 de l'activité 1 ; 235,0439 u est la masse du noyau."
+          "explanation": "Δm = 92 × 1,0073 + 143 × 1,0087 − 235,0439 = 1,8718 u ; 235,0439 u est la masse du noyau."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p01_q4",
@@ -351,7 +351,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p02_q4",
             "type": "mcq",
-            "prompt": "L'énergie de liaison et l'énergie par nucléon de l'uranium 235 (activité 1) valent :",
+            "prompt": "L'uranium 235 a un défaut de masse de 1,8718 u (1 u = 931,5 MeV/c²). Son énergie de liaison et son énergie par nucléon valent :",
             "options": [
               "EL = 66,98 MeV et 5,58 MeV/nucléon",
               "EL = 1743,58 MeV et 1743,58 MeV/nucléon",
@@ -359,7 +359,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
               "EL = 1743,58 MeV et 7,4195 MeV/nucléon"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Ce sont les réponses aux questions 2 et 3 de l'activité 1 ; 66,98 MeV est l'énergie de liaison du carbone 12."
+            "explanation": "EL = 1,8718 × 931,5 ≈ 1743,58 MeV, puis 1743,58 / 235 ≈ 7,4195 MeV par nucléon ; 66,98 MeV est l'énergie de liaison du carbone 12."
           }
         },
         {
@@ -448,7 +448,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p02_q4",
           "type": "mcq",
-          "prompt": "L'énergie de liaison et l'énergie par nucléon de l'uranium 235 (activité 1) valent :",
+          "prompt": "L'uranium 235 a un défaut de masse de 1,8718 u (1 u = 931,5 MeV/c²). Son énergie de liaison et son énergie par nucléon valent :",
           "options": [
             "EL = 66,98 MeV et 5,58 MeV/nucléon",
             "EL = 1743,58 MeV et 1743,58 MeV/nucléon",
@@ -456,7 +456,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
             "EL = 1743,58 MeV et 7,4195 MeV/nucléon"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Ce sont les réponses aux questions 2 et 3 de l'activité 1 ; 66,98 MeV est l'énergie de liaison du carbone 12."
+          "explanation": "EL = 1,8718 × 931,5 ≈ 1743,58 MeV, puis 1743,58 / 235 ≈ 7,4195 MeV par nucléon ; 66,98 MeV est l'énergie de liaison du carbone 12."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p02_q5",
@@ -616,7 +616,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "stepTitle": "La fission est provoquée, pas spontanée",
           "stepTheme": "La fission est provoquée, pas spontanée",
           "stepBadge": "La fission est provoquée, pas spontanée",
-          "paragraphText": "Piège : contrairement aux radioactivités de la leçon 18, la fission exige un projectile — le neutron incident.\nC'est pour cela qu'elle appartient aux réactions nucléaires provoquées : sans neutron lent, l'uranium 235 attend (sa radioactivité α propre est extrêmement lente).",
+          "paragraphText": "Piège : contrairement aux radioactivités naturelles, qui sont spontanées, la fission exige un projectile — le neutron incident.\nC'est pour cela qu'elle appartient aux réactions nucléaires provoquées : sans neutron lent, l'uranium 235 attend (sa radioactivité α propre est extrêmement lente).",
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p03_q6",
             "type": "mcq",
@@ -722,7 +722,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
       "keyRule": "Fusion : légers + légers → plus lourd + énergie ; il faut des températures d'étoile pour l'amorcer.",
       "formulas": [],
       "workedExample": {
-        "title": "L'activité 2 : classer trois réactions",
+        "title": "Classer trois réactions nucléaires",
         "statement": "Complète puis classe : (a) ²³⁵₉₂U + ¹₀n → Sr + Xe + 2 ¹₀n ; (b) ²₁H + ²₁H → …He + ¹₀n ; (c) …K + ⁴₂He → ⁴²₂₀Ca + ¹₁H.",
         "methodSteps": [
           "Par conservation de A et Z : (a) ⁹⁴₃₈Sr et ¹⁴⁰₅₄Xe — un noyau lourd éclate : fission.",
@@ -944,7 +944,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
       "id": "terminale_c_physique_l19_nucleaires_provoquees_p05",
       "order": 5,
       "title": "L'énergie libérée par une fission : le bilan des énergies de liaison",
-      "summary": "La situation chiffre une fission en réacteur : produits plus liés que l'uranium (8,7 et 8,37 contre 7,59 MeV/nucléon), énergie libérée 196,59 MeV, soit 3,15 × 10⁻¹¹ J par fission.",
+      "summary": "Une fission en réacteur, chiffrée : produits plus liés que l'uranium (8,7 et 8,37 contre 7,59 MeV/nucléon), énergie libérée 196,59 MeV, soit 3,15 × 10⁻¹¹ J par fission.",
       "conceptExplanation": "Exemple : une fission en réacteur à eau sous pression s'écrit ²³⁵₉₂U + ¹₀n → ⁹¹Zr + Ce + 3 ¹₀n + 6 ⁰₋₁e, complétée par les conservations en ⁹¹₄₀Zr et ¹⁴²₅₈Ce (a = 142, b = 40).\nL'énergie libérée se calcule comme l'excès d'énergie de liaison des produits sur celle de l'uranium : les noyaux formés sont plus liés par nucléon (8,7 et 8,37 MeV) que l'uranium (7,59 MeV par nucléon).\nLe bilan donne E = 91 × 8,7 + 142 × 8,37 − 235 × 7,59 = 196,59 MeV, soit 3,15 × 10⁻¹¹ J pour une seule fission.\nÀ l'échelle macroscopique, l'énergie libérée par un kilogramme d'uranium est de l'ordre de 8,23 × 10¹³ J : c'est l'immensité de ce chiffre qui explique l'intérêt — et le danger — de l'énergie nucléaire.",
       "keyRule": "E libérée = somme des EL des produits − EL des réactifs : positive si les produits sont plus liés par nucléon.",
       "formulas": [
@@ -955,7 +955,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "La situation : compléter puis chiffrer la fission",
+        "title": "Compléter puis chiffrer une fission",
         "statement": "La fission du réacteur s'écrit ²³⁵₉₂U + ¹₀n → ⁹¹_bZr + ᵃ₅₈Ce + 3 ¹₀n + 6 ⁰₋₁e. Détermine a et b, puis l'énergie libérée à partir des énergies par nucléon (U : 7,59 ; Zr : 8,7 ; Ce : 8,37 MeV).",
         "methodSteps": [
           "Conservation de A : 235 + 1 = 91 + a + 3, donc a = 142 ; conservation de Z : 92 = b + 58 − 6, donc b = 40.",
@@ -975,7 +975,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p05_q1",
             "type": "mcq",
-            "prompt": "Dans la fission de la situation, les valeurs qui complètent l'équation (⁹¹_bZr et ᵃ₅₈Ce) sont :",
+            "prompt": "Dans la fission ²³⁵₉₂U + ¹₀n → ⁹¹_bZr + ᵃ₅₈Ce + 3 ¹₀n + 6 ⁰₋₁e, les valeurs qui complètent l'équation sont :",
             "options": [
               "a = 142 et b = 40",
               "a = 140 et b = 38",
@@ -983,7 +983,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
               "a = 91 et b = 58"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Conservation de A : a = 142 ; conservation de Z en comptant les 6 β⁻ : b = 40 (question 2)."
+            "explanation": "Conservation de A : 236 = 91 + a + 3, donc a = 142 ; conservation de Z en comptant les 6 β⁻ : 92 = b + 58 − 6, donc b = 40."
           }
         },
         {
@@ -1004,7 +1004,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
               "La différence des nombres de masse"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la méthode de la question 3.2 de la situation."
+            "explanation": "On compare les énergies de liaison totales : celle des produits moins celle des réactifs donne l'énergie libérée."
           }
         },
         {
@@ -1013,11 +1013,11 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "stepTitle": "196,59 MeV par fission, soit 3,15 × 10⁻¹¹ J",
           "stepTheme": "196,59 MeV par fission, soit 3,15 × 10⁻¹¹ J",
           "stepBadge": "196,59 MeV par fission, soit 3,15 × 10⁻¹¹ J",
-          "paragraphText": "Le bilan de la situation surpasse de loin les énergies chimiques, qui sont de l'ordre de l'électron-volt par atome.\nConverti avec 1 MeV = 1,6 × 10⁻¹³ J, il donne 3,15 × 10⁻¹¹ J pour un seul noyau fissionné.",
+          "paragraphText": "Le bilan de cette fission surpasse de loin les énergies chimiques, qui sont de l'ordre de l'électron-volt par atome.\nConverti avec 1 MeV = 1,6 × 10⁻¹³ J, il donne 3,15 × 10⁻¹¹ J pour un seul noyau fissionné.",
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p05_q3",
             "type": "mcq",
-            "prompt": "L'énergie libérée par la fission étudiée dans la situation vaut :",
+            "prompt": "Pour la fission ²³⁵₉₂U + ¹₀n → ⁹¹₄₀Zr + ¹⁴²₅₈Ce + 3 ¹₀n + 6 ⁰₋₁e, avec les énergies par nucléon U : 7,59 MeV, Zr : 8,7 MeV et Ce : 8,37 MeV, l'énergie libérée vaut :",
             "options": [
               "7,59 MeV",
               "66,98 MeV",
@@ -1025,7 +1025,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
               "1743,58 MeV"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est le résultat de la question 3.2 ; 1743,58 MeV est l'énergie de liaison totale de l'uranium, pas l'énergie libérée."
+            "explanation": "91 × 8,7 + 142 × 8,37 − 235 × 7,59 = 196,59 MeV ; 1743,58 MeV est l'énergie de liaison totale de l'uranium, pas l'énergie libérée."
           }
         },
         {
@@ -1034,7 +1034,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "stepTitle": "Les produits sont plus liés que l'uranium",
           "stepTheme": "Les produits sont plus liés que l'uranium",
           "stepBadge": "Les produits sont plus liés que l'uranium",
-          "paragraphText": "Le tableau des données donne 8,7 MeV par nucléon pour le zirconium 91 et 8,37 pour le cérium 142, contre 7,59 pour l'uranium 235.\nCe gain d'environ 1 MeV par nucléon, multiplié par 235 nucléons, est la source de l'énergie de fission.",
+          "paragraphText": "Les données indiquent 8,7 MeV par nucléon pour le zirconium 91 et 8,37 pour le cérium 142, contre 7,59 pour l'uranium 235.\nCe gain d'environ 1 MeV par nucléon, multiplié par 235 nucléons, est la source de l'énergie de fission.",
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p05_q4",
             "type": "mcq",
@@ -1046,7 +1046,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
               "Plus liés par nucléon que l'uranium (7,59 MeV/nucléon)"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la lecture du tableau des données de la situation."
+            "explanation": "8,7 et 8,37 MeV par nucléon contre 7,59 : les produits sont plus liés par nucléon que l'uranium."
           }
         },
         {
@@ -1067,7 +1067,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
               "1,6 × 10⁻¹³ J"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "3,15 × 10⁻¹¹ J est l'énergie d'une seule fission (situation) ; le kilogramme en contient un nombre d'Avogadro d'atomes."
+            "explanation": "3,15 × 10⁻¹¹ J est l'énergie d'une seule fission ; le kilogramme en contient un nombre d'Avogadro d'atomes."
           }
         },
         {
@@ -1096,7 +1096,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p05_q1",
           "type": "mcq",
-          "prompt": "Dans la fission de la situation, les valeurs qui complètent l'équation (⁹¹_bZr et ᵃ₅₈Ce) sont :",
+          "prompt": "Dans la fission ²³⁵₉₂U + ¹₀n → ⁹¹_bZr + ᵃ₅₈Ce + 3 ¹₀n + 6 ⁰₋₁e, les valeurs qui complètent l'équation sont :",
           "options": [
             "a = 142 et b = 40",
             "a = 140 et b = 38",
@@ -1104,7 +1104,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
             "a = 91 et b = 58"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Conservation de A : a = 142 ; conservation de Z en comptant les 6 β⁻ : b = 40 (question 2)."
+          "explanation": "Conservation de A : 236 = 91 + a + 3, donc a = 142 ; conservation de Z en comptant les 6 β⁻ : 92 = b + 58 − 6, donc b = 40."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p05_q2",
@@ -1117,12 +1117,12 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
             "La différence des nombres de masse"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la méthode de la question 3.2 de la situation."
+          "explanation": "On compare les énergies de liaison totales : celle des produits moins celle des réactifs donne l'énergie libérée."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p05_q3",
           "type": "mcq",
-          "prompt": "L'énergie libérée par la fission étudiée dans la situation vaut :",
+          "prompt": "Pour la fission ²³⁵₉₂U + ¹₀n → ⁹¹₄₀Zr + ¹⁴²₅₈Ce + 3 ¹₀n + 6 ⁰₋₁e, avec les énergies par nucléon U : 7,59 MeV, Zr : 8,7 MeV et Ce : 8,37 MeV, l'énergie libérée vaut :",
           "options": [
             "7,59 MeV",
             "66,98 MeV",
@@ -1130,7 +1130,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
             "1743,58 MeV"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est le résultat de la question 3.2 ; 1743,58 MeV est l'énergie de liaison totale de l'uranium, pas l'énergie libérée."
+          "explanation": "91 × 8,7 + 142 × 8,37 − 235 × 7,59 = 196,59 MeV ; 1743,58 MeV est l'énergie de liaison totale de l'uranium, pas l'énergie libérée."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p05_q4",
@@ -1143,7 +1143,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
             "Plus liés par nucléon que l'uranium (7,59 MeV/nucléon)"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la lecture du tableau des données de la situation."
+          "explanation": "8,7 et 8,37 MeV par nucléon contre 7,59 : les produits sont plus liés par nucléon que l'uranium."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p05_q5",
@@ -1156,7 +1156,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
             "1,6 × 10⁻¹³ J"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "3,15 × 10⁻¹¹ J est l'énergie d'une seule fission (situation) ; le kilogramme en contient un nombre d'Avogadro d'atomes."
+          "explanation": "3,15 × 10⁻¹¹ J est l'énergie d'une seule fission ; le kilogramme en contient un nombre d'Avogadro d'atomes."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p05_q6",
@@ -1182,14 +1182,14 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
       "keyRule": "La radioactivité sert partout où un rayonnement pénétrant ou un traceur est utile — et se paie en risques d'irradiation à maîtriser.",
       "formulas": [],
       "workedExample": {
-        "title": "Les activités du quotidien (documentation)",
-        "statement": "Donne l'ordre de grandeur de l'activité d'un litre d'eau de mer, d'un homme de 70 kg et d'un minerai d'uranium, d'après le tableau de la documentation.",
+        "title": "Les activités du quotidien",
+        "statement": "Donne l'ordre de grandeur de l'activité d'un litre d'eau de mer, d'un homme de 70 kg et d'un minerai d'uranium.",
         "methodSteps": [
           "Eau de mer : environ 10 Bq par litre ; lait : 80 Bq par litre.",
           "Homme de 70 kg : 7000 Bq au total, soit 100 Bq par kilogramme.",
           "Minerai d'uranium : 25 millions de Bq — sans commune mesure avec les objets quotidiens."
         ],
-        "conclusion": "Ce sont les valeurs du tableau du Laboratoire Souterrain de Modane reproduit dans la documentation."
+        "conclusion": "Eau de mer : environ 10 Bq par litre ; homme de 70 kg : environ 7000 Bq ; minerai d'uranium : environ 25 millions de Bq."
       },
       "structuredSteps": [
         {

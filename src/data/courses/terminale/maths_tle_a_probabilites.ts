@@ -35,7 +35,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Deux lancers d'une pièce (exercices de fixation)",
+        "title": "Deux lancers d'une pièce",
         "statement": "On lance deux fois de suite une pièce de monnaie. Écris en extension l'univers $\\Omega$ et l'événement $B$ « obtenir face au premier lancer ».",
         "methodSteps": [
           "Chaque lancer donne pile, noté $P$, ou face, noté $F$ : il y a quatre couples possibles.",
@@ -378,7 +378,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "stepTitle": "Incompatibles ne veut pas dire contraires",
           "stepTheme": "Incompatibles ne veut pas dire contraires",
           "stepBadge": "Incompatibles ne veut pas dire contraires",
-          "paragraphText": "• Piège de l'exercice de fixation : affirmer que deux événements incompatibles sont contraires est faux.\nEn revanche, deux événements contraires sont bien incompatibles : c'est l'affirmation vraie du même exercice.",
+          "paragraphText": "• Piège : affirmer que deux événements incompatibles sont contraires est faux.\nEn revanche, deux événements contraires sont bien incompatibles.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p02_q5",
             "type": "mcq",
@@ -390,7 +390,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
               "Fausse"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la correction de l'exercice de fixation : incompatibles n'implique pas contraires, alors que contraires implique incompatibles."
+            "explanation": "Incompatibles n'implique pas contraires, alors que contraires implique incompatibles : l'affirmation est fausse."
           }
         },
         {
@@ -479,7 +479,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
             "Fausse"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la correction de l'exercice de fixation : incompatibles n'implique pas contraires, alors que contraires implique incompatibles."
+          "explanation": "Incompatibles n'implique pas contraires, alors que contraires implique incompatibles : l'affirmation est fausse."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p02_q6",
@@ -521,7 +521,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Réunion et contraires (exercice de fixation)",
+        "title": "Réunion et contraires",
         "statement": "Deux événements $A$ et $B$ vérifient $P(A) = 0{,}3$, $P(B) = 0{,}5$ et $P(A \\cap B) = 0{,}1$. Calcule $P(A \\cup B)$, $P(\\bar{A})$, $P(\\bar{B})$ et la probabilité du contraire de $A \\cup B$.",
         "methodSteps": [
           "Réunion : $P(A \\cup B) = 0{,}3 + 0{,}5 - 0{,}1 = 0{,}7$.",
@@ -600,7 +600,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "stepTitle": "Retrouver une probabilité manquante",
           "stepTheme": "Retrouver une probabilité manquante",
           "stepBadge": "Retrouver une probabilité manquante",
-          "paragraphText": "• Méthode de l'exercice de fixation : on utilise que la somme des probabilités des faces vaut $1$.\nPour le dé pipé de la leçon, trois faces ont pour probabilité $\\frac{1}{8}$ et deux faces $\\frac{1}{4}$ : il reste une seule inconnue, $P(5)$.",
+          "paragraphText": "• Méthode : on utilise que la somme des probabilités des faces vaut $1$.\nPour un dé pipé dont trois faces ont pour probabilité $\\frac{1}{8}$ et deux faces $\\frac{1}{4}$, il reste une seule inconnue, $P(5)$.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p03_q4",
             "type": "mcq",
@@ -642,7 +642,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "stepTitle": "Le contraire d'une réunion",
           "stepTheme": "Le contraire d'une réunion",
           "stepBadge": "Le contraire d'une réunion",
-          "paragraphText": "• Exemple de l'exercice de fixation : une fois la réunion calculée, son contraire s'obtient par la même propriété $P(\\bar{A}) = 1 - P(A)$.\nIci la réunion $A \\cup B$ a pour probabilité $0{,}7$.",
+          "paragraphText": "• Exemple : une fois la réunion calculée, son contraire s'obtient par la même propriété $P(\\bar{A}) = 1 - P(A)$.\nPar exemple, si la réunion $A \\cup B$ a pour probabilité $0{,}7$, son contraire a pour probabilité $0{,}3$.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p03_q6",
             "type": "mcq",
@@ -744,7 +744,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
       "order": 4,
       "title": "L'équiprobabilité",
       "summary": "Quand toutes les éventualités ont la même probabilité, compter les cas favorables et les cas possibles.",
-      "conceptExplanation": "Lorsque tous les événements élémentaires d'un univers ont la même probabilité, on dit qu'il y a équiprobabilité. Dans ce cas, chaque éventualité a pour probabilité $\\frac{1}{\\text{card}(\\Omega)}$, et pour tout événement $A$ : $P(A) = \\frac{\\text{card}(A)}{\\text{card}(\\Omega)}$, c'est-à-dire le nombre de cas favorables divisé par le nombre de cas possibles.\nLes expressions « dé parfait ou équilibré », « boule tirée de l'urne au hasard » ou « boules indiscernables au toucher » indiquent que le modèle associé est l'équiprobabilité.\nLe cardinal d'un ensemble fini est le nombre de ses éléments, une notion rappelée dans l'exercice de fixation du vocabulaire.",
+      "conceptExplanation": "Lorsque tous les événements élémentaires d'un univers ont la même probabilité, on dit qu'il y a équiprobabilité. Dans ce cas, chaque éventualité a pour probabilité $\\frac{1}{\\text{card}(\\Omega)}$, et pour tout événement $A$ : $P(A) = \\frac{\\text{card}(A)}{\\text{card}(\\Omega)}$, c'est-à-dire le nombre de cas favorables divisé par le nombre de cas possibles.\nLes expressions « dé parfait ou équilibré », « boule tirée de l'urne au hasard » ou « boules indiscernables au toucher » indiquent que le modèle associé est l'équiprobabilité.\nLe cardinal d'un ensemble fini est le nombre de ses éléments.",
       "keyRule": "Équiprobabilité : cas favorables sur cas possibles. Les mots « au hasard » et « indiscernables au toucher » sont le signal.",
       "formulas": [
         {
@@ -759,7 +759,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le tirage de pièces (exercice de fixation)",
+        "title": "Un tirage de pièces",
         "statement": "Un sac contient $5$ pièces de $500$ F, $10$ pièces de $250$ F et $15$ pièces de $25$ F, indiscernables au toucher. On tire simultanément $4$ pièces. Calcule la probabilité de n'avoir aucune pièce de $25$ F, puis celle d'avoir uniquement des pièces de $250$ F.",
         "methodSteps": [
           "L'univers compte $C_{30}^{4} = 27405$ tirages possibles.",
@@ -838,7 +838,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "stepTitle": "Compter avec les combinaisons",
           "stepTheme": "Compter avec les combinaisons",
           "stepBadge": "Compter avec les combinaisons",
-          "paragraphText": "• Méthode de l'exercice des pièces : pour un tirage simultané, le nombre de cas se compte avec les combinaisons.\nL'univers des tirages de $4$ pièces parmi $30$ compte $C_{30}^{4} = 27405$ cas possibles.",
+          "paragraphText": "• Méthode : pour un tirage simultané, le nombre de cas se compte avec les combinaisons.\nPar exemple, l'univers des tirages de $4$ pièces parmi $30$ compte $C_{30}^{4} = 27405$ cas possibles.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p04_q4",
             "type": "mcq",
@@ -850,7 +850,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
               "$657720$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le nombre de cas possibles est $C_{30}^{4} = 27405$, comme dans la correction de la leçon."
+            "explanation": "Le nombre de cas possibles est $C_{30}^{4} = 27405$."
           }
         },
         {
@@ -880,11 +880,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "stepTitle": "Au moins une pièce de 500 F",
           "stepTheme": "Au moins une pièce de 500 F",
           "stepBadge": "Au moins une pièce de 500 F",
-          "paragraphText": "• Exemple de l'exercice de fixation : l'événement $E$ « avoir obtenu au moins une pièce de $500$ F » se calcule par son contraire, aucune pièce de $500$ F.\nLe contraire correspond à choisir les $4$ pièces parmi les $25$ autres, soit $C_{25}^{4} = 12650$ cas sur $27405$.",
+          "paragraphText": "• Exemple : un sac contient $5$ pièces de $500$ F parmi $30$ pièces, et on en tire simultanément $4$. L'événement $E$ « avoir obtenu au moins une pièce de $500$ F » se calcule par son contraire, aucune pièce de $500$ F.\nLe contraire correspond à choisir les $4$ pièces parmi les $25$ autres, soit $C_{25}^{4} = 12650$ cas sur $27405$.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p04_q6",
             "type": "mcq",
-            "prompt": "Quelle est la probabilité d'avoir obtenu au moins une pièce de $500$ F ?",
+            "prompt": "Un sac contient $30$ pièces dont $5$ de $500$ F ; on en tire simultanément $4$. Quelle est la probabilité d'avoir obtenu au moins une pièce de $500$ F ?",
             "options": [
               "$\\frac{12650}{27405}$",
               "$\\frac{13}{261}$",
@@ -947,7 +947,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
             "$657720$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le nombre de cas possibles est $C_{30}^{4} = 27405$, comme dans la correction de la leçon."
+          "explanation": "Le nombre de cas possibles est $C_{30}^{4} = 27405$."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p04_q5",
@@ -965,7 +965,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p04_q6",
           "type": "mcq",
-          "prompt": "Quelle est la probabilité d'avoir obtenu au moins une pièce de $500$ F ?",
+          "prompt": "Un sac contient $30$ pièces dont $5$ de $500$ F ; on en tire simultanément $4$. Quelle est la probabilité d'avoir obtenu au moins une pièce de $500$ F ?",
           "options": [
             "$\\frac{12650}{27405}$",
             "$\\frac{13}{261}$",
@@ -997,7 +997,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le nombre de boules noires tirées (exercice de fixation)",
+        "title": "Le nombre de boules noires tirées",
         "statement": "Une urne contient $5$ boules : $2$ noires et $3$ rouges. On tire simultanément $2$ boules et $X$ est le nombre de boules noires tirées. Détermine la loi de probabilité de $X$.",
         "methodSteps": [
           "On peut tirer $0$, $1$ ou $2$ boules noires : $\\Omega' = \\{0 ; 1 ; 2\\}$.",
@@ -1077,11 +1077,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "stepTitle": "Construire une loi par dénombrement",
           "stepTheme": "Construire une loi par dénombrement",
           "stepBadge": "Construire une loi par dénombrement",
-          "paragraphText": "• Méthode de l'exercice des boules : on compte les tirages avec les combinaisons, valeur par valeur.\nPour $X$ nombre de boules noires parmi $2$ tirées d'une urne de $2$ noires et $3$ rouges, l'univers compte $C_{5}^{2} = 10$ tirages.",
+          "paragraphText": "• Méthode : on compte les tirages avec les combinaisons, valeur par valeur.\nPour $X$ nombre de boules noires parmi $2$ tirées d'une urne de $2$ noires et $3$ rouges, l'univers compte $C_{5}^{2} = 10$ tirages.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p05_q4",
             "type": "mcq",
-            "prompt": "Dans cet exercice, que vaut $P(X = 1)$ ?",
+            "prompt": "On tire simultanément $2$ boules d'une urne de $2$ noires et $3$ rouges ; $X$ est le nombre de boules noires tirées. Que vaut $P(X = 1)$ ?",
             "options": [
               "$\\frac{1}{10}$",
               "$\\frac{3}{10}$",
@@ -1178,7 +1178,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p05_q4",
           "type": "mcq",
-          "prompt": "Dans cet exercice, que vaut $P(X = 1)$ ?",
+          "prompt": "On tire simultanément $2$ boules d'une urne de $2$ noires et $3$ rouges ; $X$ est le nombre de boules noires tirées. Que vaut $P(X = 1)$ ?",
           "options": [
             "$\\frac{1}{10}$",
             "$\\frac{3}{10}$",
@@ -1241,7 +1241,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Espérance et dispersion du nombre de boules noires (exercice de fixation)",
+        "title": "Espérance et dispersion du nombre de boules noires",
         "statement": "Pour la loi $P(X = 0) = \\frac{3}{10}$, $P(X = 1) = \\frac{6}{10}$ et $P(X = 2) = \\frac{1}{10}$, calcule l'espérance, la variance et l'écart type de $X$.",
         "methodSteps": [
           "Espérance : on pondère chaque valeur par sa probabilité, ce qui donne $\\frac{8}{10} = \\frac{4}{5}$.",
@@ -1321,11 +1321,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "stepTitle": "Calculer une espérance à partir d'un tableau",
           "stepTheme": "Calculer une espérance à partir d'un tableau",
           "stepBadge": "Calculer une espérance à partir d'un tableau",
-          "paragraphText": "• Méthode de l'exercice d'application 2 : on multiplie chaque valeur par sa probabilité, puis on additionne.\nPour les valeurs $-15$, $0$, $15$ et $30$ de probabilités $\\frac{1}{8}$, $\\frac{3}{8}$, $\\frac{3}{8}$ et $\\frac{1}{8}$, les produits se compensent partiellement.",
+          "paragraphText": "• Méthode : on multiplie chaque valeur par sa probabilité, puis on additionne.\nPour les valeurs $-15$, $0$, $15$ et $30$ de probabilités $\\frac{1}{8}$, $\\frac{3}{8}$, $\\frac{3}{8}$ et $\\frac{1}{8}$, les produits se compensent partiellement.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p06_q4",
             "type": "mcq",
-            "prompt": "Pour cette loi, que vaut $E(X)$ ?",
+            "prompt": "$X$ prend les valeurs $-15$, $0$, $15$ et $30$ avec les probabilités $\\frac{1}{8}$, $\\frac{3}{8}$, $\\frac{3}{8}$ et $\\frac{1}{8}$. Que vaut $E(X)$ ?",
             "options": [
               "$0$",
               "$15$",
@@ -1422,7 +1422,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p06_q4",
           "type": "mcq",
-          "prompt": "Pour cette loi, que vaut $E(X)$ ?",
+          "prompt": "$X$ prend les valeurs $-15$, $0$, $15$ et $30$ avec les probabilités $\\frac{1}{8}$, $\\frac{3}{8}$, $\\frac{3}{8}$ et $\\frac{1}{8}$. Que vaut $E(X)$ ?",
           "options": [
             "$0$",
             "$15$",

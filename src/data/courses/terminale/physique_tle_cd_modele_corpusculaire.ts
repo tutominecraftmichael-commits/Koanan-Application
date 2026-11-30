@@ -103,7 +103,7 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "stepTitle": "Le phénomène qui fonde le modèle corpusculaire",
           "stepTheme": "Le phénomène qui fonde le modèle corpusculaire",
           "stepBadge": "Le phénomène qui fonde le modèle corpusculaire",
-          "paragraphText": "La documentation rappelle le débat historique : la diffraction plaidait pour l'onde, mais au début du XXe siècle on découvrit aussi que la lumière est constituée de corpuscules.\nConclusion de la documentation : les deux camps ont raison, la lumière est à la fois une onde et un ensemble de corpuscules.",
+          "paragraphText": "Le débat historique sur la nature de la lumière : la diffraction plaidait pour l'onde, mais au début du XXe siècle on découvrit aussi que la lumière est constituée de corpuscules.\nConclusion : les deux camps ont raison, la lumière est à la fois une onde et un ensemble de corpuscules.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p01_q4",
             "type": "mcq",
@@ -115,7 +115,7 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
               "La dualité : la lumière est à la fois une onde et un ensemble de corpuscules"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la conclusion de l'introduction de la documentation."
+            "explanation": "Le débat s'est conclu par la dualité onde-corpuscule : aucun des deux modèles ne suffit seul."
           }
         },
         {
@@ -212,7 +212,7 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
             "La dualité : la lumière est à la fois une onde et un ensemble de corpuscules"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la conclusion de l'introduction de la documentation."
+          "explanation": "Le débat s'est conclu par la dualité onde-corpuscule : aucun des deux modèles ne suffit seul."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p01_q5",
@@ -247,7 +247,7 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
       "order": 2,
       "title": "Le photon et la relation de Planck-Einstein E = hν",
       "summary": "La lumière est constituée de photons : masse nulle, pas de charge, vitesse c, chacun porteur d'un quantum d'énergie E = hν = hc/λ.",
-      "conceptExplanation": "Une lumière de fréquence ν est constituée de grains d'énergie appelés photons.\nUn photon est une particule qui possède une masse nulle, qui n'a pas de charge électrique et qui se déplace en permanence à la vitesse de la lumière.\nL'augmentation de l'intensité de la source lumineuse ne change pas l'énergie des photons, mais seulement leur nombre.\nSelon la théorie des quanta, chaque photon possède un paquet d'énergie appelé quantum ; la relation de Planck-Einstein donne E = hν, avec h = 6,626 × 10⁻³⁴ J·s et ν = c/λ — donc E = hc/λ : l'énergie d'un photon est inversement proportionnelle à sa longueur d'onde (documentation).",
+      "conceptExplanation": "Une lumière de fréquence ν est constituée de grains d'énergie appelés photons.\nUn photon est une particule qui possède une masse nulle, qui n'a pas de charge électrique et qui se déplace en permanence à la vitesse de la lumière.\nL'augmentation de l'intensité de la source lumineuse ne change pas l'énergie des photons, mais seulement leur nombre.\nSelon la théorie des quanta, chaque photon possède un paquet d'énergie appelé quantum ; la relation de Planck-Einstein donne E = hν, avec h = 6,626 × 10⁻³⁴ J·s et ν = c/λ — donc E = hc/λ : l'énergie d'un photon est inversement proportionnelle à sa longueur d'onde.",
       "keyRule": "Photon : m = 0, q = 0, v = c, E = hν = hc/λ ; l'intensité compte les photons, la fréquence fixe leur énergie.",
       "formulas": [
         {
@@ -257,14 +257,14 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Photons gamma contre photons radio (documentation)",
-        "statement": "Compare, d'après la documentation, l'énergie des photons des rayons gamma (λ de l'ordre de 0,001 nm) et celle des photons des ondes radio (λ de l'ordre de 10 cm).",
+        "title": "Photons gamma contre photons radio",
+        "statement": "Compare l'énergie des photons des rayons gamma (λ de l'ordre de 0,001 nm) et celle des photons des ondes radio (λ de l'ordre de 10 cm).",
         "methodSteps": [
           "L'énergie d'un photon est inversement proportionnelle à sa longueur d'onde.",
           "Les rayons gamma ont une très petite longueur d'onde : leurs photons sont extrêmement énergétiques.",
           "Les ondes radio ont une grande longueur d'onde : leurs photons ont une faible énergie."
         ],
-        "conclusion": "C'est la comparaison faite dans la partie « Aspect corpusculaire » de la documentation."
+        "conclusion": "Avec E = hc/λ, la longueur d'onde des rayons gamma (10⁻¹² m) est environ 10¹¹ fois plus petite que celle des ondes radio (10⁻¹ m) : leurs photons sont environ 10¹¹ fois plus énergétiques."
       },
       "structuredSteps": [
         {
@@ -348,7 +348,7 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
               "Des rayons gamma et ultraviolets, de très petite longueur d'onde"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est l'exemple de la documentation : gamma (λ ≈ 0,001 nm) très énergétiques, radio (λ ≈ 10 cm) peu énergétiques."
+            "explanation": "Gamma (λ ≈ 0,001 nm) : photons très énergétiques ; radio (λ ≈ 10 cm) : photons peu énergétiques."
           }
         },
         {
@@ -378,7 +378,7 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "stepTitle": "La lumière visible : entre 400 et 700 nm",
           "stepTheme": "La lumière visible : entre 400 et 700 nm",
           "stepBadge": "La lumière visible : entre 400 et 700 nm",
-          "paragraphText": "D'après la documentation, la lumière visible ne couvre qu'une toute petite portion du spectre, entre 400 nm (violet) et 700 nm (rouge).\nInfrarouge, ultraviolets, rayons X et ondes radio sont des rayonnements de même nature, hors du visible.",
+          "paragraphText": "La lumière visible ne couvre qu'une toute petite portion du spectre, entre 400 nm (violet) et 700 nm (rouge).\nInfrarouge, ultraviolets, rayons X et ondes radio sont des rayonnements de même nature, hors du visible.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p02_q6",
             "type": "mcq",
@@ -390,7 +390,7 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
               "700 nm et 1 mm"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la précision de la documentation, partie « Aspect ondulatoire »."
+            "explanation": "Le visible s'étend d'environ 400 nm (violet) à 700 nm (rouge)."
           }
         }
       ],
@@ -445,7 +445,7 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
             "Des rayons gamma et ultraviolets, de très petite longueur d'onde"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est l'exemple de la documentation : gamma (λ ≈ 0,001 nm) très énergétiques, radio (λ ≈ 10 cm) peu énergétiques."
+          "explanation": "Gamma (λ ≈ 0,001 nm) : photons très énergétiques ; radio (λ ≈ 10 cm) : photons peu énergétiques."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p02_q5",
@@ -471,7 +471,7 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
             "700 nm et 1 mm"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la précision de la documentation, partie « Aspect ondulatoire »."
+          "explanation": "Le visible s'étend d'environ 400 nm (violet) à 700 nm (rouge)."
         }
       ]
     },
@@ -1046,7 +1046,7 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
               "+13,6 eV"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la réponse (b) de la question 3 de l'activité 2 : une énergie à fournir, donc positive, en eV."
+            "explanation": "Ei = E∞ − E₁ = 0 − (−13,6) = 13,6 eV : c'est une énergie à fournir, donc positive, en eV."
           }
         },
         {
@@ -1143,7 +1143,7 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
             "+13,6 eV"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la réponse (b) de la question 3 de l'activité 2 : une énergie à fournir, donc positive, en eV."
+          "explanation": "Ei = E∞ − E₁ = 0 − (−13,6) = 13,6 eV : c'est une énergie à fournir, donc positive, en eV."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p05_q5",
@@ -1204,11 +1204,11 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "stepTitle": "Identifier l'atome X : le sodium",
           "stepTheme": "Identifier l'atome X : le sodium",
           "stepBadge": "Identifier l'atome X : le sodium",
-          "paragraphText": "L'énergie d'ionisation se lit sur le diagramme : c'est l'écart entre le fondamental (−5,14 eV) et l'état ionisé (0).\nComparée au tableau (13,6 ; 5,39 ; 5,14 eV), elle désigne le sodium.",
+          "paragraphText": "L'énergie d'ionisation se lit sur le diagramme : c'est l'écart entre le fondamental (−5,14 eV) et l'état ionisé (0).\nComparée aux valeurs de référence (hydrogène 13,6 eV, lithium 5,39 eV, sodium 5,14 eV), elle désigne le sodium.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p06_q1",
             "type": "mcq",
-            "prompt": "L'atome X de la situation, d'énergie d'ionisation 5,14 eV, est :",
+            "prompt": "Un atome X a pour énergie d'ionisation 5,14 eV. Sachant que l'hydrogène a 13,6 eV, le lithium 5,39 eV et le sodium 5,14 eV, l'atome X est :",
             "options": [
               "Le sodium",
               "L'hydrogène",
@@ -1216,7 +1216,7 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
               "Un atome inconnu"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Ei = 5,14 eV correspond au sodium dans le tableau des données (question 1.3)."
+            "explanation": "Ei = 5,14 eV correspond au sodium parmi les valeurs de référence."
           }
         },
         {
@@ -1237,7 +1237,7 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
               "−1,93 eV et −3,03 eV"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la réponse à la question 2.2 de la situation : l'écart vaut bien 2,11 eV."
+            "explanation": "−3,03 − (−5,14) = 2,11 eV : c'est bien l'énergie du photon de 589 nm."
           }
         },
         {
@@ -1279,7 +1279,7 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
               "0,86 eV"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Ec = E − Ei = 0,86 eV (question 3.3 de la situation)."
+            "explanation": "Ec = E − Ei = 6 − 5,14 = 0,86 eV."
           }
         },
         {
@@ -1329,7 +1329,7 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p06_q1",
           "type": "mcq",
-          "prompt": "L'atome X de la situation, d'énergie d'ionisation 5,14 eV, est :",
+          "prompt": "Un atome X a pour énergie d'ionisation 5,14 eV. Sachant que l'hydrogène a 13,6 eV, le lithium 5,39 eV et le sodium 5,14 eV, l'atome X est :",
           "options": [
             "Le sodium",
             "L'hydrogène",
@@ -1337,7 +1337,7 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
             "Un atome inconnu"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Ei = 5,14 eV correspond au sodium dans le tableau des données (question 1.3)."
+          "explanation": "Ei = 5,14 eV correspond au sodium parmi les valeurs de référence."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p06_q2",
@@ -1350,7 +1350,7 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
             "−1,93 eV et −3,03 eV"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la réponse à la question 2.2 de la situation : l'écart vaut bien 2,11 eV."
+          "explanation": "−3,03 − (−5,14) = 2,11 eV : c'est bien l'énergie du photon de 589 nm."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p06_q3",
@@ -1376,7 +1376,7 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
             "0,86 eV"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Ec = E − Ei = 0,86 eV (question 3.3 de la situation)."
+          "explanation": "Ec = E − Ei = 6 − 5,14 = 0,86 eV."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p06_q5",

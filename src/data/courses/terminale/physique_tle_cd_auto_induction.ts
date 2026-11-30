@@ -621,7 +621,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "stepTitle": "Une variation brutale donne une grande f.é.m.",
           "stepTheme": "Une variation brutale donne une grande f.é.m.",
           "stepBadge": "Une variation brutale donne une grande f.é.m.",
-          "paragraphText": "La f.é.m. est proportionnelle à la pente di/dt : une rupture brusque du courant la rend très grande.\nC'est l'origine de l'étincelle de rupture décrite dans la documentation de fin de leçon.",
+          "paragraphText": "La f.é.m. est proportionnelle à la pente di/dt : une rupture brusque du courant la rend très grande.\nC'est l'origine de l'étincelle de rupture qu'on observe en débranchant un appareil à bobines.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p03_q6",
             "type": "mcq",
@@ -809,14 +809,14 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "L'activité 4 : u = 18,75 V à t = 1 s",
-          "stepTheme": "L'activité 4 : u = 18,75 V à t = 1 s",
-          "stepBadge": "L'activité 4 : u = 18,75 V à t = 1 s",
-          "paragraphText": "Avec i = 5 − 2,5t, la tension calculée dans l'activité 4 est u = 38,75 − 20t.\nÀ la date t = 1 s, elle vaut donc u = 18,75 V.",
+          "stepTitle": "Un exemple : u = 18,75 V à t = 1 s",
+          "stepTheme": "Un exemple : u = 18,75 V à t = 1 s",
+          "stepBadge": "Un exemple : u = 18,75 V à t = 1 s",
+          "paragraphText": "Pour une bobine d'inductance L = 0,5 H et de résistance r = 8 Ω parcourue par i = 5 − 2,5t, la tension u = r·i + L·di/dt vaut u = 38,75 − 20t.\nÀ la date t = 1 s, elle vaut donc u = 18,75 V.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p04_q4",
             "type": "mcq",
-            "prompt": "La tension aux bornes de la bobine de l'activité 4 (L = 0,5 H ; r = 8 Ω ; i = 5 − 2,5t) à t = 1 s vaut :",
+            "prompt": "La tension aux bornes d'une bobine (L = 0,5 H ; r = 8 Ω) parcourue par i = 5 − 2,5t, à t = 1 s, vaut :",
             "options": [
               "38,75 V",
               "20 V",
@@ -913,7 +913,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l10_auto_induction_p04_q4",
           "type": "mcq",
-          "prompt": "La tension aux bornes de la bobine de l'activité 4 (L = 0,5 H ; r = 8 Ω ; i = 5 − 2,5t) à t = 1 s vaut :",
+          "prompt": "La tension aux bornes d'une bobine (L = 0,5 H ; r = 8 Ω) parcourue par i = 5 − 2,5t, à t = 1 s, vaut :",
           "options": [
             "38,75 V",
             "20 V",
@@ -1047,9 +1047,9 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "L'activité 6 : E = 3 J",
-          "stepTheme": "L'activité 6 : E = 3 J",
-          "stepBadge": "L'activité 6 : E = 3 J",
+          "stepTitle": "Un exemple : E = 3 J",
+          "stepTheme": "Un exemple : E = 3 J",
+          "stepBadge": "Un exemple : E = 3 J",
           "paragraphText": "Pour une inductance de 1,5 H et un courant de 2 A, l'énergie stockée est déjà de quelques joules.\nOn calcule E = ½ × 1,5 × 2² = 3 J : c'est l'énergie que la bobine restituera si le courant s'annule.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p05_q4",
@@ -1104,7 +1104,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "Reste stockée indéfiniment"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le mécanisme derrière le retard à l'extinction de L2 et l'étincelle de rupture de la documentation."
+            "explanation": "L'énergie stockée est rendue au circuit quand le courant s'annule : c'est elle qui entretient brièvement le courant après l'ouverture et peut produire une étincelle de rupture."
           }
         }
       ],
@@ -1185,7 +1185,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "Reste stockée indéfiniment"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le mécanisme derrière le retard à l'extinction de L2 et l'étincelle de rupture de la documentation."
+          "explanation": "L'énergie stockée est rendue au circuit quand le courant s'annule : c'est elle qui entretient brièvement le courant après l'ouverture et peut produire une étincelle de rupture."
         }
       ]
     },
@@ -1193,7 +1193,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
       "id": "terminale_c_physique_l10_auto_induction_p06",
       "order": 6,
       "title": "Déterminations pratiques et étincelle de rupture",
-      "summary": "On détermine L par le flux propre ou par la tension u = L·di/dt ; la documentation explique l'étincelle de rupture et ses remèdes.",
+      "summary": "On détermine L par le flux propre ou par la tension u = L·di/dt ; à la rupture du courant, la bobine peut produire une étincelle, que l'on sait atténuer.",
       "conceptExplanation": "Plusieurs voies mènent à l'inductance : par le flux propre (L = Φp/i ; par exemple Φp = L·i = 10⁻³ Wb pour L = 5 mH et i = 0,2 A), ou par la géométrie du solénoïde.\nExemple : un solénoïde de N = 400 spires et de longueur ℓ = 41,2 cm, parcouru par 5 A, crée un champ B = 6,1 × 10⁻³ T ; de résistance négligeable, sa tension est u = L·di/dt : avec L = 10⁻³ H, elle vaut 0,05 V quand le courant croît à 50 A/s et −0,2 V quand il décroît à −200 A/s.\nL'étincelle de rupture : en débranchant brusquement un appareil à bobines, de fortes étincelles apparaissent à la prise — utilisées dans les allumeurs, mais parasites pour la radio.\nOn y remédie en plaçant en parallèle aux bornes de la bobine une résistance et une diode, ou un condensateur aux bornes de l'interrupteur.",
       "keyRule": "L se mesure par Φp/i ou par u/(di/dt) ; à la rupture, la bobine restitue son énergie — parfois en étincelle.",
       "formulas": [
@@ -1222,14 +1222,14 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         {
           "stepNumber": 1,
           "stepKind": "exemple",
-          "stepTitle": "Le flux propre de la situation : 10⁻³ Wb",
-          "stepTheme": "Le flux propre de la situation : 10⁻³ Wb",
-          "stepBadge": "Le flux propre de la situation : 10⁻³ Wb",
+          "stepTitle": "Un exemple de flux propre : 10⁻³ Wb",
+          "stepTheme": "Un exemple de flux propre : 10⁻³ Wb",
+          "stepBadge": "Un exemple de flux propre : 10⁻³ Wb",
           "paragraphText": "Exemple : une bobine sans noyau a une inductance de 5 mH.\nParcourue par 0,2 A, son flux propre vaut Φp = L·i = 10⁻³ Wb.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p06_q1",
             "type": "mcq",
-            "prompt": "Le flux propre de la bobine de la situation (L = 5 mH ; i = 0,2 A) vaut :",
+            "prompt": "Le flux propre d'une bobine d'inductance L = 5 mH parcourue par i = 0,2 A vaut :",
             "options": [
               "10⁻³ Wb",
               "1 Wb",
@@ -1237,7 +1237,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "0,2 Wb"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Φp = L·i = 5 × 10⁻³ × 0,2 = 10⁻³ Wb (question 2 de la situation)."
+            "explanation": "Φp = L·i = 5 × 10⁻³ × 0,2 = 10⁻³ Wb."
           }
         },
         {
@@ -1285,9 +1285,9 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "definition",
-          "stepTitle": "L'étincelle de rupture (documentation)",
-          "stepTheme": "L'étincelle de rupture (documentation)",
-          "stepBadge": "L'étincelle de rupture (documentation)",
+          "stepTitle": "L'étincelle de rupture",
+          "stepTheme": "L'étincelle de rupture",
+          "stepBadge": "L'étincelle de rupture",
           "paragraphText": "• Étincelle de rupture : forte étincelle qui apparaît lorsqu'on débranche brusquement des appareils comportant des moteurs, donc des bobines.\nElle provient de la très grande f.é.m. d'auto-induction créée par l'annulation rapide du courant.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p06_q4",
@@ -1309,11 +1309,11 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "stepTitle": "Les remèdes contre les étincelles parasites",
           "stepTheme": "Les remèdes contre les étincelles parasites",
           "stepBadge": "Les remèdes contre les étincelles parasites",
-          "paragraphText": "La documentation indique comment atténuer le phénomène, gênant pour les moteurs et les récepteurs radio.\nOn place en parallèle aux bornes de la bobine une résistance et une diode, ou un condensateur aux bornes de l'interrupteur.",
+          "paragraphText": "On peut atténuer le phénomène, gênant pour les moteurs et les récepteurs radio.\nOn place en parallèle aux bornes de la bobine une résistance et une diode, ou un condensateur aux bornes de l'interrupteur.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p06_q5",
             "type": "mcq",
-            "prompt": "Pour supprimer les étincelles de rupture parasites, la documentation propose de placer :",
+            "prompt": "Pour supprimer les étincelles de rupture parasites, on peut placer :",
             "options": [
               "Une résistance et une diode en parallèle aux bornes de la bobine, ou un condensateur aux bornes de l'interrupteur",
               "Un fusible plus gros",
@@ -1321,7 +1321,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
               "Rien : le phénomène est inévitable"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Ce sont les deux remèdes cités dans la documentation (source : Eurin, Terminales C, E)."
+            "explanation": "La diode et la résistance offrent un chemin au courant de la bobine ; le condensateur absorbe l'énergie restituée au lieu de laisser jaillir l'étincelle."
           }
         },
         {
@@ -1350,7 +1350,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l10_auto_induction_p06_q1",
           "type": "mcq",
-          "prompt": "Le flux propre de la bobine de la situation (L = 5 mH ; i = 0,2 A) vaut :",
+          "prompt": "Le flux propre d'une bobine d'inductance L = 5 mH parcourue par i = 0,2 A vaut :",
           "options": [
             "10⁻³ Wb",
             "1 Wb",
@@ -1358,7 +1358,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "0,2 Wb"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Φp = L·i = 5 × 10⁻³ × 0,2 = 10⁻³ Wb (question 2 de la situation)."
+          "explanation": "Φp = L·i = 5 × 10⁻³ × 0,2 = 10⁻³ Wb."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p06_q2",
@@ -1402,7 +1402,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l10_auto_induction_p06_q5",
           "type": "mcq",
-          "prompt": "Pour supprimer les étincelles de rupture parasites, la documentation propose de placer :",
+          "prompt": "Pour supprimer les étincelles de rupture parasites, on peut placer :",
           "options": [
             "Une résistance et une diode en parallèle aux bornes de la bobine, ou un condensateur aux bornes de l'interrupteur",
             "Un fusible plus gros",
@@ -1410,7 +1410,7 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "Rien : le phénomène est inévitable"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Ce sont les deux remèdes cités dans la documentation (source : Eurin, Terminales C, E)."
+          "explanation": "La diode et la résistance offrent un chemin au courant de la bobine ; le condensateur absorbe l'énergie restituée au lieu de laisser jaillir l'étincelle."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p06_q6",

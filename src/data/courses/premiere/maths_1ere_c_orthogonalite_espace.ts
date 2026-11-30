@@ -23,7 +23,7 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Les droites $(IJ)$ et $(AC)$ dans le cube",
-        "statement": "Dans le cube $ABCDEFGH$, $I$ est le milieu de $[DG]$ et $J$ le milieu de $[BG]$. Démontre que les droites $(IJ)$ et $(AC)$ sont orthogonales (exercice de fixation).",
+        "statement": "Dans le cube $ABCDEFGH$, $I$ est le milieu de $[DG]$ et $J$ le milieu de $[BG]$. Démontre que les droites $(IJ)$ et $(AC)$ sont orthogonales.",
         "methodSteps": [
           "Dans le triangle $BDG$, le théorème des milieux donne $(IJ)$ parallèle à $(DB)$.",
           "$ABCD$ est un carré, donc ses diagonales $(AC)$ et $(BD)$ sont perpendiculaires.",
@@ -328,7 +328,7 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "stepTitle": "Appliquer la propriété fondamentale",
           "stepTheme": "Appliquer la propriété fondamentale",
           "stepBadge": "Appliquer la propriété fondamentale",
-          "paragraphText": "• Exercice de fixation : $(DH)$ est perpendiculaire au plan $(EGH)$ et $(EG)$ est incluse dans ce plan.\nOn en déduit directement que $(DH) \\perp (EG)$.",
+          "paragraphText": "• Exemple : dans le cube $ABCDEFGH$, $(DH)$ est perpendiculaire au plan $(EGH)$ et $(EG)$ est incluse dans ce plan.\nOn en déduit directement que $(DH) \\perp (EG)$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p02_q4",
             "type": "mcq",
@@ -382,7 +382,7 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
               "Le plan $(ACD)$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la réponse de l’exercice de fixation associé à la propriété 3."
+            "explanation": "Par le point $A$ passe un seul plan perpendiculaire à $(AD)$ : c’est le plan $(ABE)$, car $(AD)$ est orthogonale à $(AB)$ et à $(AE)$."
           }
         }
       ],
@@ -463,7 +463,7 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
             "Le plan $(ACD)$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la réponse de l’exercice de fixation associé à la propriété 3."
+          "explanation": "Par le point $A$ passe un seul plan perpendiculaire à $(AD)$ : c’est le plan $(ABE)$, car $(AD)$ est orthogonale à $(AB)$ et à $(AE)$."
         }
       ]
     },
@@ -477,7 +477,7 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Transmettre une perpendicularité entre plans parallèles",
-        "statement": "Dans le cube, une droite $(D)$ est perpendiculaire au plan $(FGH)$ et les plans $(ABD)$ et $(FGH)$ sont parallèles. Justifie que $(D)$ est perpendiculaire au plan $(ABD)$ (exercice de fixation).",
+        "statement": "Dans le cube $ABCDEFGH$, une droite $(D)$ est perpendiculaire au plan $(FGH)$ et les plans $(ABD)$ et $(FGH)$ sont parallèles. Justifie que $(D)$ est perpendiculaire au plan $(ABD)$.",
         "methodSteps": [
           "On part de la donnée : $(D)$ est perpendiculaire au plan $(FGH)$, car orthogonale à $(FH)$ et à $(EG)$ en leur point commun.",
           "On note que les plans $(ABD)$ et $(FGH)$ sont parallèles dans le cube.",
@@ -492,11 +492,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "stepTitle": "Un plan perpendiculaire à une parallèle",
           "stepTheme": "Un plan perpendiculaire à une parallèle",
           "stepBadge": "Un plan perpendiculaire à une parallèle",
-          "paragraphText": "• Propriété 4 de la leçon : si deux droites sont parallèles, tout plan perpendiculaire à l’une est perpendiculaire à l’autre.\nSon exercice d’application montre aussi, par parallélisme avec $(DH)$, que $(AE)$ est perpendiculaire au plan $(FGH)$.",
+          "paragraphText": "• Propriété : si deux droites sont parallèles, tout plan perpendiculaire à l’une est perpendiculaire à l’autre.\nDans le cube $ABCDEFGH$, $(AE)$ est parallèle à $(DH)$, qui est perpendiculaire au plan $(FGH)$ : $(AE)$ est donc perpendiculaire au plan $(FGH)$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p03_q1",
             "type": "mcq",
-            "prompt": "D’après l’exercice de la leçon, la droite $(AE)$ est perpendiculaire au plan $(FGH)$ car :",
+            "prompt": "Dans le cube $ABCDEFGH$, la droite $(AE)$ est perpendiculaire au plan $(FGH)$ car :",
             "options": [
               "Elle est incluse dans ce plan",
               "Elle est orthogonale à $(FG)$ seulement",
@@ -534,7 +534,7 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "stepTitle": "Les droites $(DH)$ et $(BF)$",
           "stepTheme": "Les droites $(DH)$ et $(BF)$",
           "stepBadge": "Les droites $(DH)$ et $(BF)$",
-          "paragraphText": "• Exercice de fixation : $(DH)$ est perpendiculaire au plan $(FGH)$, et on montre de même que $(BF)$ lui est perpendiculaire.\nLes deux droites sont donc parallèles.",
+          "paragraphText": "• Exemple : dans le cube $ABCDEFGH$, $(DH)$ est perpendiculaire au plan $(FGH)$, et on montre de même que $(BF)$ lui est perpendiculaire.\nLes deux droites sont donc parallèles.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p03_q3",
             "type": "mcq",
@@ -555,7 +555,7 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "stepTitle": "Une droite perpendiculaire à l’un de deux plans parallèles",
           "stepTheme": "Une droite perpendiculaire à l’un de deux plans parallèles",
           "stepBadge": "Une droite perpendiculaire à l’un de deux plans parallèles",
-          "paragraphText": "• Propriété 6 : si deux plans sont parallèles, alors toute droite perpendiculaire à l’un est perpendiculaire à l’autre.\nL’exercice l’applique aux plans parallèles $(ABD)$ et $(FGH)$ du cube.",
+          "paragraphText": "• Propriété : si deux plans sont parallèles, alors toute droite perpendiculaire à l’un est perpendiculaire à l’autre.\nPar exemple, dans le cube, une droite perpendiculaire au plan $(FGH)$ est aussi perpendiculaire au plan parallèle $(ABD)$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p03_q4",
             "type": "mcq",
@@ -617,7 +617,7 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p03_q1",
           "type": "mcq",
-          "prompt": "D’après l’exercice de la leçon, la droite $(AE)$ est perpendiculaire au plan $(FGH)$ car :",
+          "prompt": "Dans le cube $ABCDEFGH$, la droite $(AE)$ est perpendiculaire au plan $(FGH)$ car :",
           "options": [
             "Elle est incluse dans ce plan",
             "Elle est orthogonale à $(FG)$ seulement",
@@ -704,7 +704,7 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Plans perpendiculaires au plan $(ABC)$ dans le cube",
-        "statement": "Dans le cube $ABCDEFGH$, démontre que les plans $(ACE)$ et $(DEH)$ sont perpendiculaires au plan $(ABC)$ (exercice de fixation).",
+        "statement": "Dans le cube $ABCDEFGH$, démontre que les plans $(ACE)$ et $(DEH)$ sont perpendiculaires au plan $(ABC)$.",
         "methodSteps": [
           "Les plans $(ACE)$ et $(DEH)$ sont sécants et leur droite d’intersection est la droite $(AE)$.",
           "$(AE) \\perp (AD)$ et $(AE) \\perp (AB)$, deux droites sécantes incluses dans le plan $(ABC)$, donc $(AE) \\perp (ABC)$.",
@@ -824,11 +824,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "stepTitle": "Les plans $(ACE)$ et $(DEH)$ face au plan $(ABC)$",
           "stepTheme": "Les plans $(ACE)$ et $(DEH)$ face au plan $(ABC)$",
           "stepBadge": "Les plans $(ACE)$ et $(DEH)$ face au plan $(ABC)$",
-          "paragraphText": "• Exercice de fixation : les plans $(ACE)$ et $(DEH)$ sont sécants suivant la droite $(AE)$, et $(AE) \\perp (ABC)$ car $(AE)$ est orthogonale à $(AD)$ et à $(AB)$ incluses dans $(ABC)$.\nLes deux plans sont donc perpendiculaires au plan $(ABC)$.",
+          "paragraphText": "• Exemple : dans le cube $ABCDEFGH$, les plans $(ACE)$ et $(DEH)$ sont sécants suivant la droite $(AE)$, et $(AE) \\perp (ABC)$ car $(AE)$ est orthogonale à $(AD)$ et à $(AB)$ incluses dans $(ABC)$.\nLes deux plans sont donc perpendiculaires au plan $(ABC)$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p04_q6",
             "type": "mcq",
-            "prompt": "La droite d’intersection des plans $(ACE)$ et $(DEH)$ dans cet exercice est :",
+            "prompt": "Dans le cube $ABCDEFGH$, la droite d’intersection des plans $(ACE)$ et $(DEH)$ est :",
             "options": [
               "$(AC)$",
               "$(EH)$",
@@ -909,7 +909,7 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p04_q6",
           "type": "mcq",
-          "prompt": "La droite d’intersection des plans $(ACE)$ et $(DEH)$ dans cet exercice est :",
+          "prompt": "Dans le cube $ABCDEFGH$, la droite d’intersection des plans $(ACE)$ et $(DEH)$ est :",
           "options": [
             "$(AC)$",
             "$(EH)$",
@@ -931,7 +931,7 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Projeté orthogonal du centre $I$ sur le plan $(ABC)$",
-        "statement": "Dans le cube, $J$ est le centre du carré $ABCD$ et $I$ le centre du carré $EFGH$. Détermine le projeté orthogonal de $I$ sur le plan $(ABC)$ (exercice de fixation).",
+        "statement": "Dans le cube $ABCDEFGH$, $J$ est le centre du carré $ABCD$ et $I$ le centre du carré $EFGH$. Détermine le projeté orthogonal de $I$ sur le plan $(ABC)$.",
         "methodSteps": [
           "$I$ est le milieu du segment $[HF]$.",
           "Le projeté orthogonal du segment $[HF]$ sur le plan $(ABC)$ est le segment $[DB]$.",
@@ -1030,7 +1030,7 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "stepTitle": "Le projeté du centre $I$ sur le plan $(ABC)$",
           "stepTheme": "Le projeté du centre $I$ sur le plan $(ABC)$",
           "stepBadge": "Le projeté du centre $I$ sur le plan $(ABC)$",
-          "paragraphText": "• Exercice de fixation : $I$ est le centre du carré $EFGH$ et $J$ le centre du carré $ABCD$.\nLe projeté orthogonal de $I$ sur le plan $(ABC)$ est le point $J$.",
+          "paragraphText": "• Exemple : dans le cube $ABCDEFGH$, $I$ est le centre du carré $EFGH$ et $J$ le centre du carré $ABCD$.\nLe projeté orthogonal de $I$ sur le plan $(ABC)$ est le point $J$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p05_q5",
             "type": "mcq",
@@ -1042,7 +1042,7 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
               "Le point $I$ lui-même"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le corrigé montre que $I$, milieu de $[HF]$, se projette sur le milieu $J$ de $[DB]$."
+            "explanation": "$I$, milieu de $[HF]$, se projette orthogonalement sur le milieu $J$ de $[DB]$, car $(IJ)$ est parallèle à $(DH)$, perpendiculaire au plan $(ABC)$."
           }
         },
         {
@@ -1131,7 +1131,7 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
             "Le point $I$ lui-même"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le corrigé montre que $I$, milieu de $[HF]$, se projette sur le milieu $J$ de $[DB]$."
+          "explanation": "$I$, milieu de $[HF]$, se projette orthogonalement sur le milieu $J$ de $[DB]$, car $(IJ)$ est parallèle à $(DH)$, perpendiculaire au plan $(ABC)$."
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p05_q6",

@@ -380,7 +380,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "La fréquence est nulle"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "cos φ = 1 pour φ = 0 : cas du conducteur ohmique et de la résonance (leçon 14)."
+            "explanation": "cos φ = 1 pour φ = 0 : cas du conducteur ohmique et du circuit RLC à la résonance."
           }
         },
         {
@@ -469,7 +469,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "La fréquence est nulle"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "cos φ = 1 pour φ = 0 : cas du conducteur ohmique et de la résonance (leçon 14)."
+          "explanation": "cos φ = 1 pour φ = 0 : cas du conducteur ohmique et du circuit RLC à la résonance."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p02_q6",
@@ -728,7 +728,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
       "id": "terminale_c_physique_l15_puissance_p04",
       "order": 4,
       "title": "Le facteur de puissance : relever cos φ pour limiter les pertes",
-      "summary": "À puissance utile fixée, un cos φ faible impose un courant plus fort, donc des pertes Joule en I² plus élevées (×2,25 entre 0,6 et 0,9 dans l'activité).",
+      "summary": "À puissance utile fixée, un cos φ faible impose un courant plus fort, donc des pertes Joule en I² plus élevées (×2,25 entre cos φ = 0,6 et cos φ = 0,9).",
       "conceptExplanation": "La règle : le facteur de puissance cos φ doit être proche de 1 pour réduire ou minimiser les pertes par effet Joule dans les lignes.\nExemple chiffré : pour fournir 10 kW sous 220 V, il faut 50,50 A si cos φ = 0,9, mais 75,76 A si cos φ = 0,6.\nLes pertes dans les lignes valent R·I² : elles sont donc proportionnelles au carré du courant, et le rapport des pertes entre les deux cas vaut 2,25.\nConclusion : un facteur de puissance élevé permet de réduire les pertes de puissance par effet Joule — c'est pourquoi on relève le facteur de puissance des installations, par exemple en ajoutant un condensateur.",
       "keyRule": "À P et U fixés, I = P/(U·cos φ) : relever cos φ fait baisser I, et les pertes en R·I² chutent.",
       "formulas": [
@@ -778,9 +778,9 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
         {
           "stepNumber": 2,
           "stepKind": "exemple",
-          "stepTitle": "L'activité : 50,50 A contre 75,76 A pour 10 kW",
-          "stepTheme": "L'activité : 50,50 A contre 75,76 A pour 10 kW",
-          "stepBadge": "L'activité : 50,50 A contre 75,76 A pour 10 kW",
+          "stepTitle": "Un exemple : 50,50 A contre 75,76 A pour 10 kW",
+          "stepTheme": "Un exemple : 50,50 A contre 75,76 A pour 10 kW",
+          "stepBadge": "Un exemple : 50,50 A contre 75,76 A pour 10 kW",
           "paragraphText": "Pour fournir la même puissance de 10 kW sous 220 V, le courant dépend du facteur de puissance.\nIl passe de 50,50 A (cos φ = 0,9) à 75,76 A (cos φ = 0,6) : un courant moitié plus fort pour la même puissance utile.",
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p04_q2",
@@ -793,7 +793,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "10 A et 22 A"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "I = P/(U·cos φ) : ce sont les deux calculs de la question 1 de l'activité."
+            "explanation": "I = P/(U·cos φ) : 10 000/(220 × 0,9) ≈ 50,50 A et 10 000/(220 × 0,6) ≈ 75,76 A."
           }
         },
         {
@@ -906,7 +906,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "10 A et 22 A"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "I = P/(U·cos φ) : ce sont les deux calculs de la question 1 de l'activité."
+          "explanation": "I = P/(U·cos φ) : 10 000/(220 × 0,9) ≈ 50,50 A et 10 000/(220 × 0,6) ≈ 75,76 A."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p04_q3",
@@ -1056,7 +1056,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           "stepTitle": "Les transformateurs rendent l'opération possible",
           "stepTheme": "Les transformateurs rendent l'opération possible",
           "stepBadge": "Les transformateurs rendent l'opération possible",
-          "paragraphText": "Élever puis abaisser la tension n'est possible qu'en courant alternatif, grâce aux transformateurs (leçon 9).\nC'est une des raisons historiques du choix du courant alternatif pour les réseaux de distribution.",
+          "paragraphText": "Élever puis abaisser la tension n'est possible qu'en courant alternatif, grâce aux transformateurs.\nC'est une des raisons historiques du choix du courant alternatif pour les réseaux de distribution.",
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p05_q4",
             "type": "mcq",
@@ -1074,14 +1074,14 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "propriete",
-          "stepTitle": "Le réseau : THT, HT, MT, BT (documentation)",
-          "stepTheme": "Le réseau : THT, HT, MT, BT (documentation)",
-          "stepBadge": "Le réseau : THT, HT, MT, BT (documentation)",
-          "paragraphText": "La documentation ENGIE décrit le réseau de grand transport : très haute tension entre 225 000 et 400 000 V, haute tension entre 63 000 et 90 000 V.\nLa distribution descend ensuite à la moyenne tension (20 000 V) puis à la basse tension (230 à 400 V) chez l'usager.",
+          "stepTitle": "Le réseau : THT, HT, MT, BT",
+          "stepTheme": "Le réseau : THT, HT, MT, BT",
+          "stepBadge": "Le réseau : THT, HT, MT, BT",
+          "paragraphText": "Le réseau de grand transport utilise la très haute tension, entre 225 000 et 400 000 V, et la haute tension, entre 63 000 et 90 000 V.\nLa distribution descend ensuite à la moyenne tension (20 000 V) puis à la basse tension (230 à 400 V) chez l'usager.",
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p05_q5",
             "type": "mcq",
-            "prompt": "D'après la documentation, le réseau de grand transport utilise des tensions de :",
+            "prompt": "Le réseau de grand transport de l'électricité utilise des tensions de :",
             "options": [
               "225 000 à 400 000 V (très haute tension)",
               "230 à 400 V",
@@ -1089,7 +1089,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "20 000 V exactement"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Ce sont les ordres de grandeur de la documentation ; 20 000 V est la moyenne tension de distribution."
+            "explanation": "Le grand transport se fait en très haute tension, de 225 000 à 400 000 V ; 20 000 V est la moyenne tension de distribution."
           }
         },
         {
@@ -1098,7 +1098,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           "stepTitle": "Transporter loin grâce à la haute tension",
           "stepTheme": "Transporter loin grâce à la haute tension",
           "stepBadge": "Transporter loin grâce à la haute tension",
-          "paragraphText": "La documentation conclut : la haute et la très haute tension permettent de transporter l'énergie sur de très longues distances.\nLe réseau de grand transport français représente environ 100 000 kilomètres de câbles.",
+          "paragraphText": "Conclusion : la haute et la très haute tension permettent de transporter l'énergie sur de très longues distances.\nUn réseau national de grand transport peut représenter environ 100 000 kilomètres de câbles.",
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p05_q6",
             "type": "mcq",
@@ -1110,7 +1110,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "Rendre le courant continu"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la réponse de la documentation à la question « Pourquoi sont-elles utilisées ? »."
+            "explanation": "À puissance égale, une tension élevée réduit l'intensité, donc les pertes par effet Joule le long des lignes."
           }
         }
       ],
@@ -1170,7 +1170,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l15_puissance_p05_q5",
           "type": "mcq",
-          "prompt": "D'après la documentation, le réseau de grand transport utilise des tensions de :",
+          "prompt": "Le réseau de grand transport de l'électricité utilise des tensions de :",
           "options": [
             "225 000 à 400 000 V (très haute tension)",
             "230 à 400 V",
@@ -1178,7 +1178,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "20 000 V exactement"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Ce sont les ordres de grandeur de la documentation ; 20 000 V est la moyenne tension de distribution."
+          "explanation": "Le grand transport se fait en très haute tension, de 225 000 à 400 000 V ; 20 000 V est la moyenne tension de distribution."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p05_q6",
@@ -1191,7 +1191,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "Rendre le courant continu"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la réponse de la documentation à la question « Pourquoi sont-elles utilisées ? »."
+          "explanation": "À puissance égale, une tension élevée réduit l'intensité, donc les pertes par effet Joule le long des lignes."
         }
       ]
     },
@@ -1243,20 +1243,20 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "Quand cos φ = 0"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le raisonnement de la question 2.1 de la situation : Z minimale ⇒ P maximale."
+            "explanation": "Z est minimale à la résonance, donc l'intensité et P = R·I² sont maximales."
           }
         },
         {
           "stepNumber": 2,
           "stepKind": "exemple",
-          "stepTitle": "La situation : f₀ = 79,6 Hz et P₀ = 96,8 W",
-          "stepTheme": "La situation : f₀ = 79,6 Hz et P₀ = 96,8 W",
-          "stepBadge": "La situation : f₀ = 79,6 Hz et P₀ = 96,8 W",
+          "stepTitle": "Exemple : f₀ = 79,6 Hz et P₀ = 96,8 W",
+          "stepTheme": "Exemple : f₀ = 79,6 Hz et P₀ = 96,8 W",
+          "stepBadge": "Exemple : f₀ = 79,6 Hz et P₀ = 96,8 W",
           "paragraphText": "Pour L = 1 H et C = 4 µF, la pulsation propre vaut 500 rad/s, soit une fréquence de 79,6 Hz.\nLa puissance maximale, pour U = 220 V et R = 500 Ω, vaut 96,8 W, et la phase y est nulle.",
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p06_q2",
             "type": "mcq",
-            "prompt": "La puissance maximale du circuit de la situation (U = 220 V ; R = 500 Ω) et sa fréquence valent :",
+            "prompt": "Un circuit RLC série a L = 1 H, C = 4 µF et R = 500 Ω, sous U = 220 V. Sa puissance maximale et la fréquence correspondante valent :",
             "options": [
               "P₀ = 96,8 W à 50 Hz",
               "P₀ = 96,8 W à 79,6 Hz, avec φ = 0",
@@ -1264,7 +1264,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "P₀ = 48 W à 129 Hz"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "P₀ = U²/R = 96,8 W à la résonance f₀ = 79,6 Hz (question 2.1 de la situation)."
+            "explanation": "ω₀ = 1/√(LC) = 500 rad/s, soit f₀ ≈ 79,6 Hz ; à la résonance, P₀ = U²/R = 220²/500 = 96,8 W et φ = 0."
           }
         },
         {
@@ -1277,7 +1277,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p06_q3",
             "type": "mcq",
-            "prompt": "Les fréquences où la puissance vaut la moitié de son maximum, dans la situation, sont :",
+            "prompt": "Un circuit RLC série a L = 1 H, C = 4 µF et R = 500 Ω. Les fréquences où la puissance vaut la moitié de son maximum sont :",
             "options": [
               "79,6 Hz et 79,6 Hz",
               "500 Hz et 309 Hz",
@@ -1285,16 +1285,16 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "180 Hz et 240 Hz"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Ce sont les réponses de la question 2.2 de la situation ; 180 et 240 Hz étaient les coupures de la leçon 14."
+            "explanation": "R² = (Lω − 1/(Cω))² donne ω ≈ 809 rad/s et ω ≈ 309 rad/s, soit 129 Hz et 49,2 Hz."
           }
         },
         {
           "stepNumber": 4,
           "stepKind": "propriete",
-          "stepTitle": "Le pont avec la bande passante de la leçon 14",
-          "stepTheme": "Le pont avec la bande passante de la leçon 14",
-          "stepBadge": "Le pont avec la bande passante de la leçon 14",
-          "paragraphText": "L'écart entre les deux fréquences à mi-puissance (79,8 Hz) égale la bande passante Δf = R/(2πL) = 79,6 Hz, aux arrondis près.\nConclusion : la bande passante est l'intervalle des fréquences où la puissance consommée est la moitié de la puissance maximale — cohérent avec le seuil I₀/√2 de la leçon 14, puisque P varie comme I².",
+          "stepTitle": "Le lien avec la bande passante",
+          "stepTheme": "Le lien avec la bande passante",
+          "stepBadge": "Le lien avec la bande passante",
+          "paragraphText": "L'écart entre les deux fréquences à mi-puissance (79,8 Hz) égale la bande passante Δf = R/(2πL) = 79,6 Hz, aux arrondis près.\nConclusion : la bande passante est l'intervalle des fréquences où la puissance consommée est au moins la moitié de la puissance maximale — cohérent avec le seuil I₀/√2 de la résonance d'intensité, puisque P varie comme I².",
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p06_q4",
             "type": "mcq",
@@ -1327,7 +1327,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
               "Zéro"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "P = R·I² : diviser P par 2 revient à diviser I par √2 — le seuil à 3 dB de la leçon 14."
+            "explanation": "P = R·I² : diviser P par 2 revient à diviser I par √2 — c'est le seuil à 3 dB de la bande passante."
           }
         },
         {
@@ -1364,12 +1364,12 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "Quand cos φ = 0"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le raisonnement de la question 2.1 de la situation : Z minimale ⇒ P maximale."
+          "explanation": "Z est minimale à la résonance, donc l'intensité et P = R·I² sont maximales."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p06_q2",
           "type": "mcq",
-          "prompt": "La puissance maximale du circuit de la situation (U = 220 V ; R = 500 Ω) et sa fréquence valent :",
+          "prompt": "Un circuit RLC série a L = 1 H, C = 4 µF et R = 500 Ω, sous U = 220 V. Sa puissance maximale et la fréquence correspondante valent :",
           "options": [
             "P₀ = 96,8 W à 50 Hz",
             "P₀ = 96,8 W à 79,6 Hz, avec φ = 0",
@@ -1377,12 +1377,12 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "P₀ = 48 W à 129 Hz"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "P₀ = U²/R = 96,8 W à la résonance f₀ = 79,6 Hz (question 2.1 de la situation)."
+          "explanation": "ω₀ = 1/√(LC) = 500 rad/s, soit f₀ ≈ 79,6 Hz ; à la résonance, P₀ = U²/R = 220²/500 = 96,8 W et φ = 0."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p06_q3",
           "type": "mcq",
-          "prompt": "Les fréquences où la puissance vaut la moitié de son maximum, dans la situation, sont :",
+          "prompt": "Un circuit RLC série a L = 1 H, C = 4 µF et R = 500 Ω. Les fréquences où la puissance vaut la moitié de son maximum sont :",
           "options": [
             "79,6 Hz et 79,6 Hz",
             "500 Hz et 309 Hz",
@@ -1390,7 +1390,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "180 Hz et 240 Hz"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Ce sont les réponses de la question 2.2 de la situation ; 180 et 240 Hz étaient les coupures de la leçon 14."
+          "explanation": "R² = (Lω − 1/(Cω))² donne ω ≈ 809 rad/s et ω ≈ 309 rad/s, soit 129 Hz et 49,2 Hz."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p06_q4",
@@ -1416,7 +1416,7 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "Zéro"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "P = R·I² : diviser P par 2 revient à diviser I par √2 — le seuil à 3 dB de la leçon 14."
+          "explanation": "P = R·I² : diviser P par 2 revient à diviser I par √2 — c'est le seuil à 3 dB de la bande passante."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p06_q6",

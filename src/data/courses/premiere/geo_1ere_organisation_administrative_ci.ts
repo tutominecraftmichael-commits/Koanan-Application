@@ -26,7 +26,7 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
       "keyRule": "Déconcentration égale pouvoir délégué à des agents nommés de l'État, dans des circonscriptions hiérarchisées.",
       "formulas": [],
       "workedExample": {
-        "title": "Départager les deux opinions de la situation d'apprentissage",
+        "title": "Départager deux opinions sur la déconcentration",
         "statement": "Le groupe d'AYA soutient que la déconcentration a montré son efficacité ; le groupe de SILUE affirme qu'elle a montré ses limites et qu'il faut évoluer vers une véritable décentralisation. Pour les départager, définis l'organisation administrative et la déconcentration.",
         "methodSteps": [
           "L'organisation administrative est le mode de structuration et de fonctionnement d'un État.",
@@ -148,11 +148,11 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "stepTitle": "Le débat AYA contre SILUE",
           "stepTheme": "Le débat AYA contre SILUE",
           "stepBadge": "Le débat AYA contre SILUE",
-          "paragraphText": "Exemple : la situation d'apprentissage oppose deux opinions sur la déconcentration en Côte d'Ivoire.\nLe groupe d'AYA soutient son efficacité et son apport au développement ; le groupe de SILUE souligne ses limites et plaide pour une véritable décentralisation.",
+          "paragraphText": "Exemple : deux groupes d'élèves s'opposent sur la déconcentration en Côte d'Ivoire.\nLe groupe d'AYA soutient son efficacité et son apport au développement ; le groupe de SILUE souligne ses limites et plaide pour une véritable décentralisation.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p01_q6",
             "type": "mcq",
-            "prompt": "Dans la situation d'apprentissage, le groupe de SILUE affirme que :",
+            "prompt": "Deux groupes d'élèves débattent : celui d'AYA soutient l'efficacité de la déconcentration, celui de SILUE s'y oppose. Le groupe de SILUE affirme que :",
             "options": [
               "La déconcentration doit être supprimée sans remplacement",
               "Il faut évoluer vers une véritable décentralisation pour plus d'efficacité",
@@ -233,7 +233,7 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p01_q6",
           "type": "mcq",
-          "prompt": "Dans la situation d'apprentissage, le groupe de SILUE affirme que :",
+          "prompt": "Deux groupes d'élèves débattent : celui d'AYA soutient l'efficacité de la déconcentration, celui de SILUE s'y oppose. Le groupe de SILUE affirme que :",
           "options": [
             "La déconcentration doit être supprimée sans remplacement",
             "Il faut évoluer vers une véritable décentralisation pour plus d'efficacité",
@@ -482,7 +482,7 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
       "keyRule": "District, région, département, sous-préfecture, village : chaque échelon a son responsable nommé, du préfet de région au chef de village.",
       "formulas": [],
       "workedExample": {
-        "title": "Relier chaque administrateur à sa circonscription (activité 1)",
+        "title": "Relier chaque administrateur à sa circonscription",
         "statement": "Relie : chef de village, préfet de région, sous-préfet, préfet de département, à région, département, sous-préfecture et village.",
         "methodSteps": [
           "Le chef de village administre le village, circonscription de base.",
@@ -604,11 +604,11 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "stepTitle": "Le préfet, représentant du pouvoir central",
           "stepTheme": "Le préfet, représentant du pouvoir central",
           "stepBadge": "Le préfet, représentant du pouvoir central",
-          "paragraphText": "Exemple tiré de la documentation : chaque département est administré par un préfet nommé par décret présidentiel sur proposition du ministre de l'intérieur.\nAu plan politique, il est l'intermédiaire entre le gouvernement et les administrés ; au plan administratif, il dirige et contrôle les services de l'État dans le département.",
+          "paragraphText": "Exemple : chaque département est administré par un préfet nommé par décret présidentiel sur proposition du ministre de l'intérieur.\nAu plan politique, il est l'intermédiaire entre le gouvernement et les administrés ; au plan administratif, il dirige et contrôle les services de l'État dans le département.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p03_q6",
             "type": "mcq",
-            "prompt": "D'après le document de la leçon, le préfet de département est nommé :",
+            "prompt": "Le préfet de département est nommé :",
             "options": [
               "Par les conseillers municipaux",
               "Par le président du conseil régional",
@@ -616,7 +616,7 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
               "Par les chefs de villages"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la précision apportée par le document 1, tiré de René Dégni-Ségui."
+            "explanation": "Le préfet est nommé par décret présidentiel, sur proposition du ministre de l'intérieur : c'est une autorité nommée, propre à la déconcentration."
           }
         }
       ],
@@ -689,7 +689,7 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p03_q6",
           "type": "mcq",
-          "prompt": "D'après le document de la leçon, le préfet de département est nommé :",
+          "prompt": "Le préfet de département est nommé :",
           "options": [
             "Par les conseillers municipaux",
             "Par le président du conseil régional",
@@ -697,7 +697,7 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
             "Par les chefs de villages"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la précision apportée par le document 1, tiré de René Dégni-Ségui."
+          "explanation": "Le préfet est nommé par décret présidentiel, sur proposition du ministre de l'intérieur : c'est une autorité nommée, propre à la déconcentration."
         }
       ]
     },
@@ -710,7 +710,7 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
       "keyRule": "Décentralisation égale compétences transférées à des collectivités dotées de la personnalité juridique, pour un développement local participatif.",
       "formulas": [],
       "workedExample": {
-        "title": "Classer des éléments entre décentralisation et déconcentration (exercice 1)",
+        "title": "Classer des éléments entre décentralisation et déconcentration",
         "statement": "Classe : autorités nommées, subventions de l'État, collectivités territoriales, autorités élues, circonscriptions territoriales, autonomie financière, représentation du pouvoir central.",
         "methodSteps": [
           "Déconcentration : autorités nommées, circonscriptions territoriales, représentation du pouvoir central.",
@@ -822,7 +822,7 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
               "Dans leurs compétences, les collectivités se substituent à l'État"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Les articles cités en documentation maintiennent le contrôle et le concours de l'État."
+            "explanation": "Les collectivités sont autonomes, mais restent sous le contrôle du pouvoir central, qui leur apporte aussi son concours."
           }
         },
         {
@@ -911,7 +911,7 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
             "Dans leurs compétences, les collectivités se substituent à l'État"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Les articles cités en documentation maintiennent le contrôle et le concours de l'État."
+          "explanation": "Les collectivités sont autonomes, mais restent sous le contrôle du pouvoir central, qui leur apporte aussi son concours."
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p04_q6",
@@ -937,7 +937,7 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
       "keyRule": "Régions et communes, administrées par des élus, sont librement administrées, avec conseils délibérants et exécutifs propres.",
       "formulas": [],
       "workedExample": {
-        "title": "Vérifier des affirmations sur les collectivités (activité 2)",
+        "title": "Vérifier des affirmations sur les collectivités",
         "statement": "Juge : 1) En Côte d'Ivoire, les collectivités territoriales sont la région et le département. 2) Dans la déconcentration, l'État transfère des pouvoirs à des agents. 3) Les régions sont des circonscriptions administratives.",
         "methodSteps": [
           "Affirmation 1 : fausse, les collectivités sont les régions et les communes ; le département est une circonscription.",
@@ -1392,8 +1392,8 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
       "keyRule": "Des deux côtés, les insuffisances portent sur les disparités persistantes, les mandats et cumuls, et les transferts inachevés.",
       "formulas": [],
       "workedExample": {
-        "title": "Apprécier la politique administrative (situation d'évaluation)",
-        "statement": "Certains élèves soutiennent l'efficacité de la déconcentration, d'autres ses limites et la nécessité d'une véritable décentralisation. Appuie chaque position sur une insuffisance ou un apport de la leçon.",
+        "title": "Apprécier la politique administrative",
+        "statement": "Certains élèves soutiennent l'efficacité de la déconcentration, d'autres ses limites et la nécessité d'une véritable décentralisation. Appuie chaque position sur un apport ou une insuffisance de ces deux politiques.",
         "methodSteps": [
           "Apport : la déconcentration rapproche l'administration et vise un développement équilibré.",
           "Limite côté déconcentration : persistance des disparités régionales et sous-préfectures non fonctionnelles.",

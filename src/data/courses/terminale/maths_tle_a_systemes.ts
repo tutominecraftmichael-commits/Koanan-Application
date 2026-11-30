@@ -20,11 +20,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
       "order": 1,
       "title": "Résoudre un système par substitution",
       "summary": "Exprimer une inconnue en fonction de l'autre, la remplacer dans la seconde équation et conclure par un couple solution.",
-      "conceptExplanation": "Un système de deux équations linéaires à deux inconnues $x$ et $y$ se résout dans $\\mathbb{R} \\times \\mathbb{R}$ : on cherche les couples $(x ; y)$ de nombres réels qui vérifient les deux équations en même temps.\nMéthode de substitution, sur l'exemple de la leçon : dans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, on exprime $x$ en fonction de $y$ à l'aide de la première équation, soit $x = 3 + 2y$.\nOn remplace $x$ par cette expression dans la deuxième équation : $3 + 2y + y = -3$, c'est-à-dire $3y = -6$, donc $y = -2$.\nOn calcule ensuite $x$ : $x = 3 + 2 \\times (-2) = -1$. L'ensemble des solutions est $S_{\\mathbb{R} \\times \\mathbb{R}} = \\{(-1 ; -2)\\}$.",
+      "conceptExplanation": "Un système de deux équations linéaires à deux inconnues $x$ et $y$ se résout dans $\\mathbb{R} \\times \\mathbb{R}$ : on cherche les couples $(x ; y)$ de nombres réels qui vérifient les deux équations en même temps.\nMéthode de substitution, sur un exemple : dans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, on exprime $x$ en fonction de $y$ à l'aide de la première équation, soit $x = 3 + 2y$.\nOn remplace $x$ par cette expression dans la deuxième équation : $3 + 2y + y = -3$, c'est-à-dire $3y = -6$, donc $y = -2$.\nOn calcule ensuite $x$ : $x = 3 + 2 \\times (-2) = -1$. L'ensemble des solutions est $S_{\\mathbb{R} \\times \\mathbb{R}} = \\{(-1 ; -2)\\}$.",
       "keyRule": "Substitution : j'exprime une inconnue dans une équation, je la remplace dans l'autre, je résous, puis je calcule la seconde inconnue.",
       "formulas": [
         {
-          "name": "Le système de la leçon",
+          "name": "Le système étudié",
           "formula": "\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}",
           "note": "Deux équations, deux inconnues."
         },
@@ -34,7 +34,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le système de la leçon, par substitution",
+        "title": "Un système résolu par substitution",
         "statement": "Résous dans $\\mathbb{R} \\times \\mathbb{R}$ le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$.",
         "methodSteps": [
           "De la première équation, on tire $x = 3 + 2y$.",
@@ -75,7 +75,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p01_q2",
             "type": "mcq",
-            "prompt": "Dans le système de la leçon, la première équation donne :",
+            "prompt": "Dans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, la première équation donne :",
             "options": [
               "$x = 3 - 2y$",
               "$x = 2y - 3$",
@@ -96,7 +96,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p01_q3",
             "type": "mcq",
-            "prompt": "Après substitution, quelle valeur de $y$ obtient-on ?",
+            "prompt": "Dans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, on remplace $x$ par $3 + 2y$ dans la deuxième équation. Quelle valeur de $y$ obtient-on ?",
             "options": [
               "$y = 2$",
               "$y = -1$",
@@ -117,7 +117,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p01_q4",
             "type": "mcq",
-            "prompt": "Avec $y = -2$, la valeur de $x$ est :",
+            "prompt": "Dans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, avec $y = -2$, la valeur de $x$ est :",
             "options": [
               "$x = -1$",
               "$x = 7$",
@@ -138,7 +138,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p01_q5",
             "type": "mcq",
-            "prompt": "Le couple solution du système de la leçon est :",
+            "prompt": "Le couple solution du système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$ est :",
             "options": [
               "$(-2 ; -1)$",
               "$(-1 ; 2)$",
@@ -188,7 +188,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p01_q2",
           "type": "mcq",
-          "prompt": "Dans le système de la leçon, la première équation donne :",
+          "prompt": "Dans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, la première équation donne :",
           "options": [
             "$x = 3 - 2y$",
             "$x = 2y - 3$",
@@ -201,7 +201,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p01_q3",
           "type": "mcq",
-          "prompt": "Après substitution, quelle valeur de $y$ obtient-on ?",
+          "prompt": "Dans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, on remplace $x$ par $3 + 2y$ dans la deuxième équation. Quelle valeur de $y$ obtient-on ?",
           "options": [
             "$y = 2$",
             "$y = -1$",
@@ -214,7 +214,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p01_q4",
           "type": "mcq",
-          "prompt": "Avec $y = -2$, la valeur de $x$ est :",
+          "prompt": "Dans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, avec $y = -2$, la valeur de $x$ est :",
           "options": [
             "$x = -1$",
             "$x = 7$",
@@ -227,7 +227,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p01_q5",
           "type": "mcq",
-          "prompt": "Le couple solution du système de la leçon est :",
+          "prompt": "Le couple solution du système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$ est :",
           "options": [
             "$(-2 ; -1)$",
             "$(-1 ; 2)$",
@@ -257,7 +257,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
       "order": 2,
       "title": "Résoudre un système par combinaison",
       "summary": "Multiplier une équation par un nombre puis additionner membre à membre pour éliminer une inconnue.",
-      "conceptExplanation": "Méthode de combinaison, sur le même système de la leçon : $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$.\nOn multiplie la première équation par $-1$ : elle devient $-x + 2y = -3$. En l'ajoutant membre à membre à la deuxième équation, l'inconnue $x$ disparaît et il reste $3y = -6$, d'où $y = -2$.\nOn remplace ensuite $y$ par sa valeur dans la deuxième équation : $x + (-2) = -3$, donc $x = -1$.\nOn retrouve $S_{\\mathbb{R} \\times \\mathbb{R}} = \\{(-1 ; -2)\\}$, comme par substitution : les deux méthodes donnent le même couple solution.",
+      "conceptExplanation": "Méthode de combinaison, sur le même système : $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$.\nOn multiplie la première équation par $-1$ : elle devient $-x + 2y = -3$. En l'ajoutant membre à membre à la deuxième équation, l'inconnue $x$ disparaît et il reste $3y = -6$, d'où $y = -2$.\nOn remplace ensuite $y$ par sa valeur dans la deuxième équation : $x + (-2) = -3$, donc $x = -1$.\nOn retrouve $S_{\\mathbb{R} \\times \\mathbb{R}} = \\{(-1 ; -2)\\}$, comme par substitution : les deux méthodes donnent le même couple solution.",
       "keyRule": "Combinaison : je multiplie une équation par un nombre bien choisi, j'additionne membre à membre pour éliminer une inconnue, puis je calcule l'autre.",
       "formulas": [
         {
@@ -267,7 +267,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le système de la leçon, par combinaison",
+        "title": "Le même système, par combinaison",
         "statement": "Résous dans $\\mathbb{R} \\times \\mathbb{R}$ le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$ par la méthode de combinaison.",
         "methodSteps": [
           "On multiplie la première équation par $-1$ : $-x + 2y = -3$.",
@@ -304,11 +304,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "stepTitle": "Multiplier une équation",
           "stepTheme": "Multiplier une équation",
           "stepBadge": "Multiplier une équation",
-          "paragraphText": "Multiplier les deux membres d'une équation par un même nombre non nul donne une équation équivalente : le système garde les mêmes solutions.\nDans la leçon, la première équation est multipliée par $-1$.",
+          "paragraphText": "Multiplier les deux membres d'une équation par un même nombre non nul donne une équation équivalente : le système garde les mêmes solutions.\nDans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, la première équation est multipliée par $-1$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p02_q2",
             "type": "mcq",
-            "prompt": "Dans la leçon, par quel nombre multiplie-t-on la première équation pour éliminer $x$ ?",
+            "prompt": "Dans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, par quel nombre multiplie-t-on la première équation pour éliminer $x$ par addition ?",
             "options": [
               "Par $2$",
               "Par $0$",
@@ -329,7 +329,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p02_q3",
             "type": "mcq",
-            "prompt": "L'addition membre à membre donne :",
+            "prompt": "L'addition membre à membre de $-x + 2y = -3$ et de $x + y = -3$ donne :",
             "options": [
               "$3y = -6$",
               "$3y = 6$",
@@ -350,7 +350,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p02_q4",
             "type": "mcq",
-            "prompt": "Après avoir trouvé $y = -2$, on obtient $x$ égal à :",
+            "prompt": "Après avoir trouvé $y = -2$, l'équation $x + y = -3$ donne $x$ égal à :",
             "options": [
               "$-1$",
               "$-2$",
@@ -371,7 +371,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p02_q5",
             "type": "mcq",
-            "prompt": "Quand on multiplie la première équation par $-1$, elle devient :",
+            "prompt": "Quand on multiplie l'équation $x - 2y = 3$ par $-1$, elle devient :",
             "options": [
               "$-x - 2y = 3$",
               "$-x + 2y = 3$",
@@ -388,11 +388,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "stepTitle": "Deux méthodes, un même couple",
           "stepTheme": "Deux méthodes, un même couple",
           "stepBadge": "Deux méthodes, un même couple",
-          "paragraphText": "La substitution et la combinaison, appliquées au système de la leçon, donnent le même résultat.\nCe contrôle croisé est une bonne façon de vérifier son calcul le jour de l'examen.",
+          "paragraphText": "La substitution et la combinaison, appliquées au système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, donnent le même résultat.\nCe contrôle croisé est une bonne façon de vérifier son calcul le jour de l'examen.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p02_q6",
             "type": "mcq",
-            "prompt": "Par combinaison, le couple solution du système de la leçon est :",
+            "prompt": "Par combinaison, le couple solution du système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$ est :",
             "options": [
               "$(-1 ; -2)$",
               "$(1 ; -2)$",
@@ -421,7 +421,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p02_q2",
           "type": "mcq",
-          "prompt": "Dans la leçon, par quel nombre multiplie-t-on la première équation pour éliminer $x$ ?",
+          "prompt": "Dans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, par quel nombre multiplie-t-on la première équation pour éliminer $x$ par addition ?",
           "options": [
             "Par $2$",
             "Par $0$",
@@ -434,7 +434,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p02_q3",
           "type": "mcq",
-          "prompt": "L'addition membre à membre donne :",
+          "prompt": "L'addition membre à membre de $-x + 2y = -3$ et de $x + y = -3$ donne :",
           "options": [
             "$3y = -6$",
             "$3y = 6$",
@@ -447,7 +447,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p02_q4",
           "type": "mcq",
-          "prompt": "Après avoir trouvé $y = -2$, on obtient $x$ égal à :",
+          "prompt": "Après avoir trouvé $y = -2$, l'équation $x + y = -3$ donne $x$ égal à :",
           "options": [
             "$-1$",
             "$-2$",
@@ -460,7 +460,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p02_q5",
           "type": "mcq",
-          "prompt": "Quand on multiplie la première équation par $-1$, elle devient :",
+          "prompt": "Quand on multiplie l'équation $x - 2y = 3$ par $-1$, elle devient :",
           "options": [
             "$-x - 2y = 3$",
             "$-x + 2y = 3$",
@@ -473,7 +473,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p02_q6",
           "type": "mcq",
-          "prompt": "Par combinaison, le couple solution du système de la leçon est :",
+          "prompt": "Par combinaison, le couple solution du système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$ est :",
           "options": [
             "$(-1 ; -2)$",
             "$(1 ; -2)$",
@@ -524,7 +524,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p03_q1",
             "type": "mcq",
-            "prompt": "Pour résoudre $(S_1)$, le changement de variables de la leçon est :",
+            "prompt": "Pour résoudre $(S_1) : \\begin{cases} 2 \\ln x - \\ln y = -2 \\\\ 4 \\ln x + \\ln y = 5 \\end{cases}$, le changement de variables adapté est :",
             "options": [
               "$X = e^x$ et $Y = e^y$",
               "$X = \\frac{1}{x}$ et $Y = \\frac{1}{y}$",
@@ -541,11 +541,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "stepTitle": "Les contraintes sur $x$ et $y$",
           "stepTheme": "Les contraintes sur $x$ et $y$",
           "stepBadge": "Les contraintes sur $x$ et $y$",
-          "paragraphText": "Le logarithme népérien n'est défini que pour les nombres strictement positifs.\nLa leçon commence donc par les contraintes : $x > 0$ et $y > 0$.",
+          "paragraphText": "Le logarithme népérien n'est défini que pour les nombres strictement positifs.\nOn commence donc par les contraintes : $x > 0$ et $y > 0$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p03_q2",
             "type": "mcq",
-            "prompt": "Pour $(S_1)$, les contraintes sur $x$ et $y$ sont :",
+            "prompt": "Pour $(S_1) : \\begin{cases} 2 \\ln x - \\ln y = -2 \\\\ 4 \\ln x + \\ln y = 5 \\end{cases}$, les contraintes sur $x$ et $y$ sont :",
             "options": [
               "$x > 0$ et $y > 0$",
               "$x \\geq 0$ et $y \\geq 0$",
@@ -566,7 +566,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p03_q3",
             "type": "mcq",
-            "prompt": "Le système transformé de $(S_1)$ est :",
+            "prompt": "Avec $X = \\ln x$ et $Y = \\ln y$, le système $(S_1) : \\begin{cases} 2 \\ln x - \\ln y = -2 \\\\ 4 \\ln x + \\ln y = 5 \\end{cases}$ devient :",
             "options": [
               "$\\begin{cases} 2X - Y = -2 \\\\ 4X + Y = 5 \\end{cases}$",
               "$\\begin{cases} 2X + Y = -2 \\\\ 4X - Y = 5 \\end{cases}$",
@@ -587,7 +587,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p03_q4",
             "type": "mcq",
-            "prompt": "La résolution du système transformé donne :",
+            "prompt": "Le système $\\begin{cases} 2X - Y = -2 \\\\ 4X + Y = 5 \\end{cases}$ a pour solution :",
             "options": [
               "$X = 3$ et $Y = \\frac{1}{2}$",
               "$X = \\frac{1}{2}$ et $Y = -3$",
@@ -629,7 +629,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p03_q6",
             "type": "mcq",
-            "prompt": "Le couple solution de $(S_1)$ est :",
+            "prompt": "Le couple solution de $(S_1) : \\begin{cases} 2 \\ln x - \\ln y = -2 \\\\ 4 \\ln x + \\ln y = 5 \\end{cases}$ est :",
             "options": [
               "$(\\frac{1}{2} ; 3)$",
               "$(e^3 ; e^{\\frac{1}{2}})$",
@@ -645,7 +645,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p03_q1",
           "type": "mcq",
-          "prompt": "Pour résoudre $(S_1)$, le changement de variables de la leçon est :",
+          "prompt": "Pour résoudre $(S_1) : \\begin{cases} 2 \\ln x - \\ln y = -2 \\\\ 4 \\ln x + \\ln y = 5 \\end{cases}$, le changement de variables adapté est :",
           "options": [
             "$X = e^x$ et $Y = e^y$",
             "$X = \\frac{1}{x}$ et $Y = \\frac{1}{y}$",
@@ -658,7 +658,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p03_q2",
           "type": "mcq",
-          "prompt": "Pour $(S_1)$, les contraintes sur $x$ et $y$ sont :",
+          "prompt": "Pour $(S_1) : \\begin{cases} 2 \\ln x - \\ln y = -2 \\\\ 4 \\ln x + \\ln y = 5 \\end{cases}$, les contraintes sur $x$ et $y$ sont :",
           "options": [
             "$x > 0$ et $y > 0$",
             "$x \\geq 0$ et $y \\geq 0$",
@@ -671,7 +671,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p03_q3",
           "type": "mcq",
-          "prompt": "Le système transformé de $(S_1)$ est :",
+          "prompt": "Avec $X = \\ln x$ et $Y = \\ln y$, le système $(S_1) : \\begin{cases} 2 \\ln x - \\ln y = -2 \\\\ 4 \\ln x + \\ln y = 5 \\end{cases}$ devient :",
           "options": [
             "$\\begin{cases} 2X - Y = -2 \\\\ 4X + Y = 5 \\end{cases}$",
             "$\\begin{cases} 2X + Y = -2 \\\\ 4X - Y = 5 \\end{cases}$",
@@ -684,7 +684,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p03_q4",
           "type": "mcq",
-          "prompt": "La résolution du système transformé donne :",
+          "prompt": "Le système $\\begin{cases} 2X - Y = -2 \\\\ 4X + Y = 5 \\end{cases}$ a pour solution :",
           "options": [
             "$X = 3$ et $Y = \\frac{1}{2}$",
             "$X = \\frac{1}{2}$ et $Y = -3$",
@@ -710,7 +710,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p03_q6",
           "type": "mcq",
-          "prompt": "Le couple solution de $(S_1)$ est :",
+          "prompt": "Le couple solution de $(S_1) : \\begin{cases} 2 \\ln x - \\ln y = -2 \\\\ 4 \\ln x + \\ln y = 5 \\end{cases}$ est :",
           "options": [
             "$(\\frac{1}{2} ; 3)$",
             "$(e^3 ; e^{\\frac{1}{2}})$",
@@ -727,7 +727,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
       "order": 4,
       "title": "Systèmes avec exponentielles : changement de variables",
       "summary": "Poser $X = e^x$ et $Y = e^y$ pour ramener le système à un système linéaire en $X$ et $Y$.",
-      "conceptExplanation": "Le deuxième exemple de la leçon est $(S_2) : \\begin{cases} e^x + 3 e^y = 5 \\\\ 2 e^x - e^y = 3 \\end{cases}$.\nOn pose $X = e^x$ et $Y = e^y$, avec $X > 0$ et $Y > 0$ car une exponentielle est toujours strictement positive. Le système devient $\\begin{cases} X + 3Y = 5 \\\\ 2X - Y = 3 \\end{cases}$, que la leçon résout par combinaison.\nEn multipliant la première équation par $-2$ puis en additionnant, on obtient $-7Y = -7$, donc $Y = 1$. En multipliant la deuxième équation par $3$ puis en additionnant, on obtient $7X = 14$, donc $X = 2$.\nRetour : $e^x = 2$ donne $x = \\ln 2$ et $e^y = 1$ donne $y = \\ln 1 = 0$.",
+      "conceptExplanation": "On considère le système $(S_2) : \\begin{cases} e^x + 3 e^y = 5 \\\\ 2 e^x - e^y = 3 \\end{cases}$.\nOn pose $X = e^x$ et $Y = e^y$, avec $X > 0$ et $Y > 0$ car une exponentielle est toujours strictement positive. Le système devient $\\begin{cases} X + 3Y = 5 \\\\ 2X - Y = 3 \\end{cases}$, que l'on résout par combinaison.\nEn multipliant la première équation par $-2$ puis en additionnant, on obtient $-7Y = -7$, donc $Y = 1$. En multipliant la deuxième équation par $3$ puis en additionnant, on obtient $7X = 14$, donc $X = 2$.\nRetour : $e^x = 2$ donne $x = \\ln 2$ et $e^y = 1$ donne $y = \\ln 1 = 0$.",
       "keyRule": "Devant un système en $e^x$ et $e^y$ : poser $X = e^x$ et $Y = e^y$ (strictement positifs), résoudre le système linéaire, puis revenir par le logarithme.",
       "formulas": [
         {
@@ -757,11 +757,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "stepTitle": "Le changement de variables",
           "stepTheme": "Le changement de variables",
           "stepBadge": "Le changement de variables",
-          "paragraphText": "• Pour un système où apparaissent $e^x$ et $e^y$, la leçon pose $X = e^x$ et $Y = e^y$.\nLe système devient alors un système linéaire en $X$ et $Y$.",
+          "paragraphText": "• Pour un système où apparaissent $e^x$ et $e^y$, on pose $X = e^x$ et $Y = e^y$.\nLe système devient alors un système linéaire en $X$ et $Y$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p04_q1",
             "type": "mcq",
-            "prompt": "Pour $(S_2)$, le changement de variables de la leçon est :",
+            "prompt": "Pour $(S_2) : \\begin{cases} e^x + 3 e^y = 5 \\\\ 2 e^x - e^y = 3 \\end{cases}$, le changement de variables adapté est :",
             "options": [
               "$X = \\ln x$ et $Y = \\ln y$",
               "$X = e^x$ et $Y = e^y$",
@@ -778,7 +778,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "stepTitle": "Des nouvelles inconnues positives",
           "stepTheme": "Des nouvelles inconnues positives",
           "stepBadge": "Des nouvelles inconnues positives",
-          "paragraphText": "Une exponentielle est toujours strictement positive.\nLa leçon précise donc $X > 0$ et $Y > 0$ : une valeur négative ou nulle trouvée pour $X$ ou $Y$ serait à rejeter.",
+          "paragraphText": "Une exponentielle est toujours strictement positive.\nOn précise donc $X > 0$ et $Y > 0$ : une valeur négative ou nulle trouvée pour $X$ ou $Y$ serait à rejeter.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p04_q2",
             "type": "mcq",
@@ -799,11 +799,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "stepTitle": "Le système transformé",
           "stepTheme": "Le système transformé",
           "stepBadge": "Le système transformé",
-          "paragraphText": "En remplaçant $e^x$ par $X$ et $e^y$ par $Y$, le système $(S_2)$ devient linéaire.\nLa leçon le résout ensuite par la méthode de combinaison.",
+          "paragraphText": "En remplaçant $e^x$ par $X$ et $e^y$ par $Y$, le système $(S_2)$ devient linéaire.\nOn le résout ensuite par la méthode de combinaison.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p04_q3",
             "type": "mcq",
-            "prompt": "Le système transformé de $(S_2)$ est :",
+            "prompt": "Avec $X = e^x$ et $Y = e^y$, le système $(S_2) : \\begin{cases} e^x + 3 e^y = 5 \\\\ 2 e^x - e^y = 3 \\end{cases}$ devient :",
             "options": [
               "$\\begin{cases} X + 3Y = 5 \\\\ 2X - Y = 3 \\end{cases}$",
               "$\\begin{cases} 3X + Y = 5 \\\\ X - 2Y = 3 \\end{cases}$",
@@ -824,7 +824,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p04_q4",
             "type": "mcq",
-            "prompt": "La combinaison de la leçon donne pour $Y$ :",
+            "prompt": "Dans $\\begin{cases} X + 3Y = 5 \\\\ 2X - Y = 3 \\end{cases}$, on multiplie la première équation par $-2$ puis on additionne. On obtient pour $Y$ :",
             "options": [
               "$Y = -1$",
               "$Y = 2$",
@@ -866,7 +866,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p04_q6",
             "type": "mcq",
-            "prompt": "Le couple solution de $(S_2)$ est :",
+            "prompt": "Le couple solution de $(S_2) : \\begin{cases} e^x + 3 e^y = 5 \\\\ 2 e^x - e^y = 3 \\end{cases}$ est :",
             "options": [
               "$(2 ; 1)$",
               "$(0 ; \\ln 2)$",
@@ -874,7 +874,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
               "$(1 ; 2)$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "$x = \\ln 2$ et $y = 0$ : le couple solution est $(\\ln 2 ; 0)$, réponse C de l'exercice 2 d'application de la leçon pour un système voisin."
+            "explanation": "$x = \\ln 2$ et $y = 0$ : le couple solution est $(\\ln 2 ; 0)$."
           }
         }
       ],
@@ -882,7 +882,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p04_q1",
           "type": "mcq",
-          "prompt": "Pour $(S_2)$, le changement de variables de la leçon est :",
+          "prompt": "Pour $(S_2) : \\begin{cases} e^x + 3 e^y = 5 \\\\ 2 e^x - e^y = 3 \\end{cases}$, le changement de variables adapté est :",
           "options": [
             "$X = \\ln x$ et $Y = \\ln y$",
             "$X = e^x$ et $Y = e^y$",
@@ -908,7 +908,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p04_q3",
           "type": "mcq",
-          "prompt": "Le système transformé de $(S_2)$ est :",
+          "prompt": "Avec $X = e^x$ et $Y = e^y$, le système $(S_2) : \\begin{cases} e^x + 3 e^y = 5 \\\\ 2 e^x - e^y = 3 \\end{cases}$ devient :",
           "options": [
             "$\\begin{cases} X + 3Y = 5 \\\\ 2X - Y = 3 \\end{cases}$",
             "$\\begin{cases} 3X + Y = 5 \\\\ X - 2Y = 3 \\end{cases}$",
@@ -921,7 +921,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p04_q4",
           "type": "mcq",
-          "prompt": "La combinaison de la leçon donne pour $Y$ :",
+          "prompt": "Dans $\\begin{cases} X + 3Y = 5 \\\\ 2X - Y = 3 \\end{cases}$, on multiplie la première équation par $-2$ puis on additionne. On obtient pour $Y$ :",
           "options": [
             "$Y = -1$",
             "$Y = 2$",
@@ -947,7 +947,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p04_q6",
           "type": "mcq",
-          "prompt": "Le couple solution de $(S_2)$ est :",
+          "prompt": "Le couple solution de $(S_2) : \\begin{cases} e^x + 3 e^y = 5 \\\\ 2 e^x - e^y = 3 \\end{cases}$ est :",
           "options": [
             "$(2 ; 1)$",
             "$(0 ; \\ln 2)$",
@@ -955,7 +955,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
             "$(1 ; 2)$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "$x = \\ln 2$ et $y = 0$ : le couple solution est $(\\ln 2 ; 0)$, réponse C de l'exercice 2 d'application de la leçon pour un système voisin."
+          "explanation": "$x = \\ln 2$ et $y = 0$ : le couple solution est $(\\ln 2 ; 0)$."
         }
       ]
     },
@@ -978,7 +978,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Résoudre $x + y + 1 > 0$ (exercice de fixation)",
+        "title": "Résoudre $x + y + 1 > 0$",
         "statement": "Le plan est muni d'un repère $(O, I, J)$. Résous dans $\\mathbb{R} \\times \\mathbb{R}$ l'inéquation $(I) : x + y + 1 > 0$.",
         "methodSteps": [
           "Soit $(D)$ la droite d'équation $x + y + 1 = 0$ : on la trace dans le repère.",
@@ -1048,7 +1048,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
               "Le plan entier"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La remarque de la leçon : avec $\\geq 0$, le demi-plan est fermé, c'est-à-dire qu'il contient la droite $(D)$."
+            "explanation": "Remarque : avec $\\geq 0$, le demi-plan est fermé, c'est-à-dire qu'il contient la droite $(D)$."
           }
         },
         {
@@ -1153,7 +1153,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
             "Le plan entier"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La remarque de la leçon : avec $\\geq 0$, le demi-plan est fermé, c'est-à-dire qu'il contient la droite $(D)$."
+          "explanation": "Remarque : avec $\\geq 0$, le demi-plan est fermé, c'est-à-dire qu'il contient la droite $(D)$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p05_q4",
@@ -1214,7 +1214,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Le système de l'exercice de fixation",
+        "title": "Résoudre un système de deux inéquations",
         "statement": "Le plan est muni d'un repère $(O, I, J)$. Résous dans $\\mathbb{R} \\times \\mathbb{R}$ le système $(S) : \\begin{cases} 2x - y + 1 < 0 \\\\ x - 2y + 4 \\geq 0 \\end{cases}$.",
         "methodSteps": [
           "Pour $(I_1) : 2x - y + 1 < 0$, droite $(D_1)$ d'équation $2x - y + 1 = 0$ : le test de l'origine donne $1$, et $1 > 0$, donc l'ensemble $(H_1)$ est le demi-plan ouvert de frontière $(D_1)$ ne contenant pas $O$.",
@@ -1263,7 +1263,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
               "Tracer une seule droite au hasard"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La méthode de la leçon désigne $(S_1)$ et $(S_2)$ les ensembles de solutions de chaque inéquation, avant de les combiner."
+            "explanation": "La méthode désigne $(S_1)$ et $(S_2)$ les ensembles de solutions de chaque inéquation, avant de les combiner."
           }
         },
         {
@@ -1284,15 +1284,15 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
               "L'intersection de $(S_1)$ et de $(S_2)$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est la méthode énoncée dans la leçon : l'ensemble des solutions du système est l'intersection des ensembles de solutions des inéquations."
+            "explanation": "C'est la méthode : l'ensemble des solutions du système est l'intersection des ensembles de solutions des inéquations."
           }
         },
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "La première inéquation du système de fixation",
-          "stepTheme": "La première inéquation du système de fixation",
-          "stepBadge": "La première inéquation du système de fixation",
+          "stepTitle": "La première inéquation du système",
+          "stepTheme": "La première inéquation du système",
+          "stepBadge": "La première inéquation du système",
           "paragraphText": "Pour $(I_1) : 2x - y + 1 < 0$, le test de l'origine donne $2 \\times 0 - 0 + 1 = 1$, et $1 > 0$.\nL'origine n'est donc pas solution de $(I_1)$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p06_q4",
@@ -1311,9 +1311,9 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "La deuxième inéquation du système de fixation",
-          "stepTheme": "La deuxième inéquation du système de fixation",
-          "stepBadge": "La deuxième inéquation du système de fixation",
+          "stepTitle": "La deuxième inéquation du système",
+          "stepTheme": "La deuxième inéquation du système",
+          "stepBadge": "La deuxième inéquation du système",
           "paragraphText": "Pour $(I_2) : x - 2y + 4 \\geq 0$, le test de l'origine donne $0 - 2 \\times 0 + 4 = 4$, et $4 > 0$.\nL'origine est donc solution de $(I_2)$, et l'inégalité est large.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p06_q5",
@@ -1339,7 +1339,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p06_q6",
             "type": "mcq",
-            "prompt": "Pour le système de fixation, l'ensemble des solutions $(H)$ est :",
+            "prompt": "Pour le système $\\begin{cases} 2x - y + 1 < 0 \\\\ x - 2y + 4 \\geq 0 \\end{cases}$, l'ensemble des solutions $(H)$ est :",
             "options": [
               "$(H_1)$ seulement",
               "$(H_2)$ seulement",
@@ -1347,7 +1347,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
               "La réunion de $(H_1)$ et de $(H_2)$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La solution du système est l'intersection $(H)$ de $(H_1)$ et de $(H_2)$, comme le conclut la correction de la leçon."
+            "explanation": "La solution du système est l'intersection $(H)$ de $(H_1)$ et de $(H_2)$."
           }
         }
       ],
@@ -1376,7 +1376,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
             "Tracer une seule droite au hasard"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La méthode de la leçon désigne $(S_1)$ et $(S_2)$ les ensembles de solutions de chaque inéquation, avant de les combiner."
+          "explanation": "La méthode désigne $(S_1)$ et $(S_2)$ les ensembles de solutions de chaque inéquation, avant de les combiner."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p06_q3",
@@ -1389,7 +1389,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
             "L'intersection de $(S_1)$ et de $(S_2)$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est la méthode énoncée dans la leçon : l'ensemble des solutions du système est l'intersection des ensembles de solutions des inéquations."
+          "explanation": "C'est la méthode : l'ensemble des solutions du système est l'intersection des ensembles de solutions des inéquations."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p06_q4",
@@ -1420,7 +1420,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p06_q6",
           "type": "mcq",
-          "prompt": "Pour le système de fixation, l'ensemble des solutions $(H)$ est :",
+          "prompt": "Pour le système $\\begin{cases} 2x - y + 1 < 0 \\\\ x - 2y + 4 \\geq 0 \\end{cases}$, l'ensemble des solutions $(H)$ est :",
           "options": [
             "$(H_1)$ seulement",
             "$(H_2)$ seulement",
@@ -1428,7 +1428,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
             "La réunion de $(H_1)$ et de $(H_2)$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La solution du système est l'intersection $(H)$ de $(H_1)$ et de $(H_2)$, comme le conclut la correction de la leçon."
+          "explanation": "La solution du système est l'intersection $(H)$ de $(H_1)$ et de $(H_2)$."
         }
       ]
     },
@@ -1437,7 +1437,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
       "order": 7,
       "title": "Modéliser un problème par un système : le jeu d'awalé",
       "summary": "Traduire un énoncé en système de deux équations, le résoudre et conclure dans le contexte du problème.",
-      "conceptExplanation": "Situation complexe de la leçon : Willy et Kévin jouent 26 matchs d'awalé, sans match nul. Quand Willy gagne une partie, il marque 5 points ; quand Kévin gagne une partie, il marque 8 points. Ils terminent avec le même nombre de points.\nModélisation : soit $x$ le nombre de parties gagnées par Willy et $y$ celui de Kévin ; $x$ et $y$ sont des entiers naturels non nuls. Le nombre total de matchs donne $x + y = 26$ et l'égalité des points donne $5x = 8y$, c'est-à-dire $5x - 8y = 0$.\nRésolution par combinaison : on multiplie la première équation par $-5$ et on additionne, ce qui donne $-13y = -130$, donc $y = 10$ ; puis $x + 10 = 26$ donne $x = 16$.",
+      "conceptExplanation": "Problème : Willy et Kévin jouent 26 matchs d'awalé, sans match nul. Quand Willy gagne une partie, il marque 5 points ; quand Kévin gagne une partie, il marque 8 points. Ils terminent avec le même nombre de points.\nModélisation : soit $x$ le nombre de parties gagnées par Willy et $y$ celui de Kévin ; $x$ et $y$ sont des entiers naturels non nuls. Le nombre total de matchs donne $x + y = 26$ et l'égalité des points donne $5x = 8y$, c'est-à-dire $5x - 8y = 0$.\nRésolution par combinaison : on multiplie la première équation par $-5$ et on additionne, ce qui donne $-13y = -130$, donc $y = 10$ ; puis $x + 10 = 26$ donne $x = 16$.",
       "keyRule": "Face à un problème concret : choisir les inconnues, traduire chaque information par une équation, résoudre le système, puis répondre par une phrase dans le contexte.",
       "formulas": [
         {
@@ -1447,7 +1447,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         }
       ],
       "workedExample": {
-        "title": "Les parties gagnées par Willy et Kévin (situation complexe)",
+        "title": "Les parties gagnées par Willy et Kévin",
         "statement": "Willy et Kévin livrent 26 matchs sans nul. Une partie gagnée rapporte 5 points à Willy et 8 points à Kévin. Ils terminent à égalité de points. Détermine le nombre de parties gagnées par chacun.",
         "methodSteps": [
           "On modélise : $x$ parties gagnées par Willy, $y$ par Kévin, avec $x + y = 26$ et $5x = 8y$.",
@@ -1467,7 +1467,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p07_q1",
             "type": "mcq",
-            "prompt": "Dans la modélisation de la leçon, $x$ et $y$ représentent :",
+            "prompt": "Willy et Kévin jouent 26 matchs d'awalé sans nul ; une victoire rapporte 5 points à Willy et 8 points à Kévin, et ils finissent à égalité. Dans la modélisation, $x$ et $y$ représentent :",
             "options": [
               "Les points marqués par Willy et Kévin",
               "Le nombre de parties gagnées par Willy et par Kévin",
@@ -1475,7 +1475,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
               "Les points par partie de chaque joueur"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon pose : $x$ le nombre de jeux gagnés par Willy et $y$ le nombre de jeux gagnés par Kévin, entiers naturels non nuls."
+            "explanation": "On pose : $x$ le nombre de jeux gagnés par Willy et $y$ le nombre de jeux gagnés par Kévin, entiers naturels non nuls."
           }
         },
         {
@@ -1488,7 +1488,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p07_q2",
             "type": "mcq",
-            "prompt": "Le nombre total de matchs se traduit par :",
+            "prompt": "Willy gagne $x$ parties et Kévin $y$ parties, sur 26 matchs sans nul. Le nombre total de matchs se traduit par :",
             "options": [
               "$x - y = 26$",
               "$5x + 8y = 26$",
@@ -1509,7 +1509,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p07_q3",
             "type": "mcq",
-            "prompt": "L'égalité des points se traduit par :",
+            "prompt": "Willy gagne $x$ parties à 5 points chacune et Kévin $y$ parties à 8 points chacune ; ils finissent à égalité. Cette égalité se traduit par :",
             "options": [
               "$5x = 8y$",
               "$x = y$",
@@ -1530,7 +1530,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p07_q4",
             "type": "mcq",
-            "prompt": "La combinaison donne pour $y$ :",
+            "prompt": "Pour le système $\\begin{cases} x + y = 26 \\\\ 5x - 8y = 0 \\end{cases}$, la combinaison donne pour $y$ :",
             "options": [
               "$y = 16$",
               "$y = 13$",
@@ -1568,11 +1568,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "stepTitle": "Conclure dans le contexte",
           "stepTheme": "Conclure dans le contexte",
           "stepBadge": "Conclure dans le contexte",
-          "paragraphText": "La résolution ne suffit pas : il faut répondre à la question posée, avec les noms des joueurs.\nWilly a gagné 16 parties et Kévin en a gagné 10 ; contrôle : 16 parties à 5 points et 10 parties à 8 points donnent bien le même total.",
+          "paragraphText": "La résolution ne suffit pas : il faut répondre à la question posée, avec les noms des joueurs.\nSur 26 matchs sans nul, à 5 points par victoire pour Willy et 8 pour Kévin avec égalité finale, Willy a gagné 16 parties et Kévin en a gagné 10 ; contrôle : 16 parties à 5 points et 10 parties à 8 points donnent bien le même total, 80 points.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p07_q6",
             "type": "mcq",
-            "prompt": "La conclusion correcte de la situation complexe est :",
+            "prompt": "Willy et Kévin jouent 26 matchs sans nul ; une victoire rapporte 5 points à Willy et 8 points à Kévin, et ils finissent à égalité. La conclusion correcte est :",
             "options": [
               "Willy a gagné 10 parties et Kévin 16",
               "Willy a gagné 16 parties et Kévin 10",
@@ -1580,7 +1580,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
               "Willy a gagné 26 parties et Kévin 0"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon conclut : Willy a gagné 16 parties et Kévin en a gagné 10."
+            "explanation": "Conclusion : Willy a gagné 16 parties et Kévin en a gagné 10."
           }
         }
       ],
@@ -1588,7 +1588,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p07_q1",
           "type": "mcq",
-          "prompt": "Dans la modélisation de la leçon, $x$ et $y$ représentent :",
+          "prompt": "Willy et Kévin jouent 26 matchs d'awalé sans nul ; une victoire rapporte 5 points à Willy et 8 points à Kévin, et ils finissent à égalité. Dans la modélisation, $x$ et $y$ représentent :",
           "options": [
             "Les points marqués par Willy et Kévin",
             "Le nombre de parties gagnées par Willy et par Kévin",
@@ -1596,12 +1596,12 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
             "Les points par partie de chaque joueur"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon pose : $x$ le nombre de jeux gagnés par Willy et $y$ le nombre de jeux gagnés par Kévin, entiers naturels non nuls."
+          "explanation": "On pose : $x$ le nombre de jeux gagnés par Willy et $y$ le nombre de jeux gagnés par Kévin, entiers naturels non nuls."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p07_q2",
           "type": "mcq",
-          "prompt": "Le nombre total de matchs se traduit par :",
+          "prompt": "Willy gagne $x$ parties et Kévin $y$ parties, sur 26 matchs sans nul. Le nombre total de matchs se traduit par :",
           "options": [
             "$x - y = 26$",
             "$5x + 8y = 26$",
@@ -1614,7 +1614,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p07_q3",
           "type": "mcq",
-          "prompt": "L'égalité des points se traduit par :",
+          "prompt": "Willy gagne $x$ parties à 5 points chacune et Kévin $y$ parties à 8 points chacune ; ils finissent à égalité. Cette égalité se traduit par :",
           "options": [
             "$5x = 8y$",
             "$x = y$",
@@ -1627,7 +1627,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p07_q4",
           "type": "mcq",
-          "prompt": "La combinaison donne pour $y$ :",
+          "prompt": "Pour le système $\\begin{cases} x + y = 26 \\\\ 5x - 8y = 0 \\end{cases}$, la combinaison donne pour $y$ :",
           "options": [
             "$y = 16$",
             "$y = 13$",
@@ -1653,7 +1653,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p07_q6",
           "type": "mcq",
-          "prompt": "La conclusion correcte de la situation complexe est :",
+          "prompt": "Willy et Kévin jouent 26 matchs sans nul ; une victoire rapporte 5 points à Willy et 8 points à Kévin, et ils finissent à égalité. La conclusion correcte est :",
           "options": [
             "Willy a gagné 10 parties et Kévin 16",
             "Willy a gagné 16 parties et Kévin 10",
@@ -1661,29 +1661,29 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
             "Willy a gagné 26 parties et Kévin 0"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon conclut : Willy a gagné 16 parties et Kévin en a gagné 10."
+          "explanation": "Conclusion : Willy a gagné 16 parties et Kévin en a gagné 10."
         }
       ]
     },
     {
       "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08",
       "order": 8,
-      "title": "Exercices corrigés : systèmes particuliers",
+      "title": "Systèmes particuliers : somme, logarithmes, exponentielles",
       "summary": "Appliquer le changement de variables à des systèmes d'exercices, en gérant les contraintes et les solutions multiples.",
-      "conceptExplanation": "Les exercices de la leçon appliquent les mêmes méthodes à des systèmes particuliers.\nSystème avec somme et logarithmes : $\\begin{cases} x + y = 2 \\\\ \\ln x + \\ln y = 0 \\end{cases}$ a pour solution $(1 ; 1)$ (réponse A de l'exercice 2 d'application). Système en logarithmes seul : $\\begin{cases} \\ln x + \\ln y = 3 \\\\ 2 \\ln x - \\ln y = 0 \\end{cases}$ a pour solution $(e ; e^2)$ (réponse B).\nExercice de renforcement : $\\begin{cases} -x + y = 1 \\\\ e^x + e^y = 1 \\end{cases}$. De la première équation, $y = x + 1$ ; en remplaçant dans la deuxième, $e^x + e^{x+1} = 1$, c'est-à-dire $e^x (1 + e) = 1$, d'où $x = -\\ln(1 + e)$ et $y = 1 - \\ln(1 + e)$.\nExercice d'approfondissement : $\\begin{cases} \\ln x^2 + 3 \\ln y^2 = 4 \\\\ \\ln x^2 - \\ln y^2 = 4 \\end{cases}$, avec $x \\neq 0$ et $y \\neq 0$, admet quatre couples solutions car $x^2$ et $y^2$ donnent chacun deux signes possibles.",
+      "conceptExplanation": "Les mêmes méthodes s'appliquent à des systèmes particuliers.\nSystème avec somme et logarithmes : $\\begin{cases} x + y = 2 \\\\ \\ln x + \\ln y = 0 \\end{cases}$ a pour solution $(1 ; 1)$. Système en logarithmes seul : $\\begin{cases} \\ln x + \\ln y = 3 \\\\ 2 \\ln x - \\ln y = 0 \\end{cases}$ a pour solution $(e ; e^2)$.\nSystème mêlant une équation ordinaire et des exponentielles : $\\begin{cases} -x + y = 1 \\\\ e^x + e^y = 1 \\end{cases}$. De la première équation, $y = x + 1$ ; en remplaçant dans la deuxième, $e^x + e^{x+1} = 1$, c'est-à-dire $e^x (1 + e) = 1$, d'où $x = -\\ln(1 + e)$ et $y = 1 - \\ln(1 + e)$.\nSystème en $\\ln x^2$ et $\\ln y^2$ : $\\begin{cases} \\ln x^2 + 3 \\ln y^2 = 4 \\\\ \\ln x^2 - \\ln y^2 = 4 \\end{cases}$, avec $x \\neq 0$ et $y \\neq 0$, admet quatre couples solutions car $x^2$ et $y^2$ donnent chacun deux signes possibles.",
       "keyRule": "Les exercices mélangent souvent une équation ordinaire et une équation en $\\ln$ ou en $e$ : traiter les contraintes, substituer, et penser aux deux signes quand l'inconnue est au carré.",
       "formulas": [
         {
-          "name": "Renforcement : équation clé",
+          "name": "Système exponentiel : équation clé",
           "formula": "e^x (1 + e) = 1"
         },
         {
-          "name": "Approfondissement : changement de variables",
+          "name": "Système en $\\ln x^2$ : changement de variables",
           "formula": "X = \\ln x^2 \\text{ et } Y = \\ln y^2 \\text{ , avec } x \\neq 0 \\text{ et } y \\neq 0"
         }
       ],
       "workedExample": {
-        "title": "Le système en $\\ln x^2$ et $\\ln y^2$ (approfondissement)",
+        "title": "Le système en $\\ln x^2$ et $\\ln y^2$",
         "statement": "Résous dans $\\mathbb{R} \\times \\mathbb{R}$ le système $(S) : \\begin{cases} \\ln x^2 + 3 \\ln y^2 = 4 \\\\ \\ln x^2 - \\ln y^2 = 4 \\end{cases}$.",
         "methodSteps": [
           "Contraintes : $x \\neq 0$ et $y \\neq 0$. On pose $X = \\ln x^2$ et $Y = \\ln y^2$ : le système devient $X + 3Y = 4$ et $X - Y = 4$.",
@@ -1699,7 +1699,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "stepTitle": "Des contraintes différentes selon la forme",
           "stepTheme": "Des contraintes différentes selon la forme",
           "stepBadge": "Des contraintes différentes selon la forme",
-          "paragraphText": "Pour $\\ln x$, il faut $x > 0$ ; pour $\\ln x^2$, il suffit que $x \\neq 0$, car $x^2$ est alors strictement positif.\nLa leçon donne, pour le système en $\\ln x^2$ et $\\ln y^2$, les contraintes $x \\neq 0$ et $y \\neq 0$.",
+          "paragraphText": "Pour $\\ln x$, il faut $x > 0$ ; pour $\\ln x^2$, il suffit que $x \\neq 0$, car $x^2$ est alors strictement positif.\nPour un système en $\\ln x^2$ et $\\ln y^2$, on a donc les contraintes $x \\neq 0$ et $y \\neq 0$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_q1",
             "type": "mcq",
@@ -1720,7 +1720,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "stepTitle": "Le système somme et logarithmes",
           "stepTheme": "Le système somme et logarithmes",
           "stepBadge": "Le système somme et logarithmes",
-          "paragraphText": "Exercice 2 d'application : le système $\\begin{cases} x + y = 2 \\\\ \\ln x + \\ln y = 0 \\end{cases}$.\nLe couple $(1 ; 1)$ vérifie les deux équations : la somme vaut $2$ et $\\ln 1 + \\ln 1 = 0$.",
+          "paragraphText": "Exemple : le système $\\begin{cases} x + y = 2 \\\\ \\ln x + \\ln y = 0 \\end{cases}$.\nLe couple $(1 ; 1)$ vérifie les deux équations : la somme vaut $2$ et $\\ln 1 + \\ln 1 = 0$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_q2",
             "type": "mcq",
@@ -1732,20 +1732,20 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
               "$(2 ; 0)$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la réponse A de l'exercice 2 d'application : $(1 ; 1)$."
+            "explanation": "Le couple $(1 ; 1)$ vérifie $1 + 1 = 2$ et $\\ln 1 + \\ln 1 = 0$ ; les autres couples ne respectent pas $x > 0$ et $y > 0$ ou la deuxième équation."
           }
         },
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "Le système en logarithmes de l'exercice 2",
-          "stepTheme": "Le système en logarithmes de l'exercice 2",
-          "stepBadge": "Le système en logarithmes de l'exercice 2",
-          "paragraphText": "Exercice 2 d'application : $\\begin{cases} \\ln x + \\ln y = 3 \\\\ 2 \\ln x - \\ln y = 0 \\end{cases}$.\nLa deuxième équation donne $\\ln y = 2 \\ln x$ ; en reportant dans la première, $3 \\ln x = 3$, donc $\\ln x = 1$ et $\\ln y = 2$.",
+          "stepTitle": "Un système en logarithmes seul",
+          "stepTheme": "Un système en logarithmes seul",
+          "stepBadge": "Un système en logarithmes seul",
+          "paragraphText": "Exemple : $\\begin{cases} \\ln x + \\ln y = 3 \\\\ 2 \\ln x - \\ln y = 0 \\end{cases}$.\nLa deuxième équation donne $\\ln y = 2 \\ln x$ ; en reportant dans la première, $3 \\ln x = 3$, donc $\\ln x = 1$ et $\\ln y = 2$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_q3",
             "type": "mcq",
-            "prompt": "La solution de ce système est :",
+            "prompt": "La solution du système $\\begin{cases} \\ln x + \\ln y = 3 \\\\ 2 \\ln x - \\ln y = 0 \\end{cases}$ est :",
             "options": [
               "$(1 ; 2)$",
               "$(e ; e^2)$",
@@ -1753,20 +1753,20 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
               "$(e^3 ; 1)$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "On obtient $x = e$ et $y = e^2$ : c'est la réponse B de l'exercice 2 d'application."
+            "explanation": "On obtient $\\ln x = 1$ et $\\ln y = 2$, donc $x = e$ et $y = e^2$."
           }
         },
         {
           "stepNumber": 4,
           "stepKind": "methode",
-          "stepTitle": "Le renforcement : tirer $y$ de la première équation",
-          "stepTheme": "Le renforcement : tirer $y$ de la première équation",
-          "stepBadge": "Le renforcement : tirer $y$ de la première équation",
-          "paragraphText": "Dans le système de renforcement, la première équation $-x + y = 1$ donne $y = x + 1$.\nOn remplace $y$ par $x + 1$ dans $e^x + e^y = 1$ : on obtient $e^x + e^{x+1} = 1$, et comme $e^{x+1} = e \\times e^x$, cela donne $e^x (1 + e) = 1$.",
+          "stepTitle": "Tirer $y$ de la première équation",
+          "stepTheme": "Tirer $y$ de la première équation",
+          "stepBadge": "Tirer $y$ de la première équation",
+          "paragraphText": "Dans le système $\\begin{cases} -x + y = 1 \\\\ e^x + e^y = 1 \\end{cases}$, la première équation $-x + y = 1$ donne $y = x + 1$.\nOn remplace $y$ par $x + 1$ dans $e^x + e^y = 1$ : on obtient $e^x + e^{x+1} = 1$, et comme $e^{x+1} = e \\times e^x$, cela donne $e^x (1 + e) = 1$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_q4",
             "type": "mcq",
-            "prompt": "En utilisant les deux équations du renforcement, on justifie que :",
+            "prompt": "Pour le système $\\begin{cases} -x + y = 1 \\\\ e^x + e^y = 1 \\end{cases}$, en utilisant les deux équations, on justifie que :",
             "options": [
               "$e^x (1 + e) = 1$",
               "$e^x (1 - e) = 1$",
@@ -1774,20 +1774,20 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
               "$e^x + e = 1$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la question 1 de l'exercice de renforcement : $e^x + e \\times e^x = 1$ se factorise en $e^x (1 + e) = 1$."
+            "explanation": "En remplaçant $y$ par $x + 1$ : $e^x + e \\times e^x = 1$ se factorise en $e^x (1 + e) = 1$."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Le couple solution du renforcement",
-          "stepTheme": "Le couple solution du renforcement",
-          "stepBadge": "Le couple solution du renforcement",
+          "stepTitle": "Le couple solution du système exponentiel",
+          "stepTheme": "Le couple solution du système exponentiel",
+          "stepBadge": "Le couple solution du système exponentiel",
           "paragraphText": "De $e^x (1 + e) = 1$, on tire, en passant au logarithme, $x = -\\ln(1 + e)$.\nComme $y = x + 1$, on obtient $y = 1 - \\ln(1 + e)$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_q5",
             "type": "mcq",
-            "prompt": "Le couple solution du système de renforcement est :",
+            "prompt": "Le couple solution du système $\\begin{cases} -x + y = 1 \\\\ e^x + e^y = 1 \\end{cases}$ est :",
             "options": [
               "$(-\\ln(1 + e) ; 1 - \\ln(1 + e))$",
               "$(\\ln(1 + e) ; 1 + \\ln(1 + e))$",
@@ -1795,7 +1795,7 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
               "$(1 - \\ln(1 + e) ; -\\ln(1 + e))$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La correction donne la solution $(-\\ln(1 + e) ; 1 - \\ln(1 + e))$, dans l'ordre $(x ; y)$."
+            "explanation": "On obtient la solution $(-\\ln(1 + e) ; 1 - \\ln(1 + e))$, dans l'ordre $(x ; y)$."
           }
         },
         {
@@ -1804,11 +1804,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "stepTitle": "Oublier les solutions négatives",
           "stepTheme": "Oublier les solutions négatives",
           "stepBadge": "Oublier les solutions négatives",
-          "paragraphText": "Piège de l'approfondissement : de $x^2 = e^4$, on tire deux valeurs, $x = e^2$ et $x = -e^2$ ; de même $y^2 = 1$ donne $y = 1$ et $y = -1$.\nNe garder que les valeurs positives ferait perdre trois des quatre couples solutions.",
+          "paragraphText": "Piège : de $x^2 = e^4$, on tire deux valeurs, $x = e^2$ et $x = -e^2$ ; de même $y^2 = 1$ donne $y = 1$ et $y = -1$.\nNe garder que les valeurs positives ferait perdre trois des quatre couples solutions.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_q6",
             "type": "mcq",
-            "prompt": "Le système en $\\ln x^2$ et $\\ln y^2$ admet :",
+            "prompt": "Le système $\\begin{cases} \\ln x^2 + 3 \\ln y^2 = 4 \\\\ \\ln x^2 - \\ln y^2 = 4 \\end{cases}$ admet :",
             "options": [
               "Un seul couple solution",
               "Deux couples solutions",
@@ -1845,12 +1845,12 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
             "$(2 ; 0)$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la réponse A de l'exercice 2 d'application : $(1 ; 1)$."
+          "explanation": "Le couple $(1 ; 1)$ vérifie $1 + 1 = 2$ et $\\ln 1 + \\ln 1 = 0$ ; les autres couples ne respectent pas $x > 0$ et $y > 0$ ou la deuxième équation."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_q3",
           "type": "mcq",
-          "prompt": "La solution de ce système est :",
+          "prompt": "La solution du système $\\begin{cases} \\ln x + \\ln y = 3 \\\\ 2 \\ln x - \\ln y = 0 \\end{cases}$ est :",
           "options": [
             "$(1 ; 2)$",
             "$(e ; e^2)$",
@@ -1858,12 +1858,12 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
             "$(e^3 ; 1)$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "On obtient $x = e$ et $y = e^2$ : c'est la réponse B de l'exercice 2 d'application."
+          "explanation": "On obtient $\\ln x = 1$ et $\\ln y = 2$, donc $x = e$ et $y = e^2$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_q4",
           "type": "mcq",
-          "prompt": "En utilisant les deux équations du renforcement, on justifie que :",
+          "prompt": "Pour le système $\\begin{cases} -x + y = 1 \\\\ e^x + e^y = 1 \\end{cases}$, en utilisant les deux équations, on justifie que :",
           "options": [
             "$e^x (1 + e) = 1$",
             "$e^x (1 - e) = 1$",
@@ -1871,12 +1871,12 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
             "$e^x + e = 1$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la question 1 de l'exercice de renforcement : $e^x + e \\times e^x = 1$ se factorise en $e^x (1 + e) = 1$."
+          "explanation": "En remplaçant $y$ par $x + 1$ : $e^x + e \\times e^x = 1$ se factorise en $e^x (1 + e) = 1$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_q5",
           "type": "mcq",
-          "prompt": "Le couple solution du système de renforcement est :",
+          "prompt": "Le couple solution du système $\\begin{cases} -x + y = 1 \\\\ e^x + e^y = 1 \\end{cases}$ est :",
           "options": [
             "$(-\\ln(1 + e) ; 1 - \\ln(1 + e))$",
             "$(\\ln(1 + e) ; 1 + \\ln(1 + e))$",
@@ -1884,12 +1884,12 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
             "$(1 - \\ln(1 + e) ; -\\ln(1 + e))$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La correction donne la solution $(-\\ln(1 + e) ; 1 - \\ln(1 + e))$, dans l'ordre $(x ; y)$."
+          "explanation": "On obtient la solution $(-\\ln(1 + e) ; 1 - \\ln(1 + e))$, dans l'ordre $(x ; y)$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_q6",
           "type": "mcq",
-          "prompt": "Le système en $\\ln x^2$ et $\\ln y^2$ admet :",
+          "prompt": "Le système $\\begin{cases} \\ln x^2 + 3 \\ln y^2 = 4 \\\\ \\ln x^2 - \\ln y^2 = 4 \\end{cases}$ admet :",
           "options": [
             "Un seul couple solution",
             "Deux couples solutions",
