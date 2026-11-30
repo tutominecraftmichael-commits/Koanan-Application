@@ -266,7 +266,7 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
           "stepTitle": "Le syndrome de Down ou mongolisme",
           "stepTheme": "Le syndrome de Down ou mongolisme",
           "stepBadge": "Le syndrome de Down ou mongolisme",
-          "paragraphText": "Le mongolisme ou syndrome de Down est la maladie de la situation d'apprentissage, révélée par amniocentèse et caryotype du fœtus.\nElle se caractérise par la présence de trois chromosomes de la paire 21 au lieu de deux.",
+          "paragraphText": "Le mongolisme ou syndrome de Down peut être révélé avant la naissance par amniocentèse et caryotype du fœtus.\nElle se caractérise par la présence de trois chromosomes de la paire 21 au lieu de deux.",
           "exercise": {
             "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p02_q1",
             "type": "mcq",
@@ -278,7 +278,7 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
               "Deux chromosomes Y"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Situation d'apprentissage et tableau de la partie I."
+            "explanation": "Le caryotype d'une personne atteinte montre trois chromosomes 21 au lieu de deux : on parle de trisomie 21."
           }
         },
         {
@@ -399,7 +399,7 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
             "Deux chromosomes Y"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Situation d'apprentissage et tableau de la partie I."
+          "explanation": "Le caryotype d'une personne atteinte montre trois chromosomes 21 au lieu de deux : on parle de trisomie 21."
         },
         {
           "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p02_q2",

@@ -124,11 +124,11 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "stepTitle": "Les lunettes : des lentilles minces du quotidien",
           "stepTheme": "Les lunettes : des lentilles minces du quotidien",
           "stepBadge": "Les lunettes : des lentilles minces du quotidien",
-          "paragraphText": "La situation d'apprentissage rappelle que les lunettes (verres correcteurs) sont des lentilles minces.\nSelon le défaut de vision à corriger, le verre sera une lentille convergente ou une lentille divergente : la leçon étudie les deux types.",
+          "paragraphText": "Les verres correcteurs des lunettes sont des lentilles minces.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p01_q5",
             "type": "mcq",
-            "prompt": "D'après la situation d'apprentissage, les verres correcteurs des lunettes sont :",
+            "prompt": "Les verres correcteurs des lunettes sont :",
             "options": [
               "Des miroirs minces",
               "Des lentilles minces",
@@ -136,7 +136,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
               "Des lentilles épaisses par définition"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'exemple de la situation d'apprentissage : les lunettes sont des lentilles minces."
+            "explanation": "Les verres de lunettes sont des lentilles minces : des milieux transparents limités par deux calottes sphériques, ou par une calotte et un plan."
           }
         },
         {
@@ -217,7 +217,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p01_q5",
           "type": "mcq",
-          "prompt": "D'après la situation d'apprentissage, les verres correcteurs des lunettes sont :",
+          "prompt": "Les verres correcteurs des lunettes sont :",
           "options": [
             "Des miroirs minces",
             "Des lentilles minces",
@@ -225,7 +225,7 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "Des lentilles épaisses par définition"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'exemple de la situation d'apprentissage : les lunettes sont des lentilles minces."
+          "explanation": "Les verres de lunettes sont des lentilles minces : des milieux transparents limités par deux calottes sphériques, ou par une calotte et un plan."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p01_q6",

@@ -1109,7 +1109,7 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "stepTitle": "Un caractère des spermaphytes",
           "stepTheme": "Un caractère des spermaphytes",
           "stepBadge": "Un caractère des spermaphytes",
-          "paragraphText": "La conclusion générale de la leçon le souligne : la double fécondation est caractéristique de la reproduction chez les spermaphytes.\nL’expérience de la situation d’apprentissage le montre : seule la fleur dont le pistil a été saupoudré de pollen devient un fruit contenant des graines.",
+          "paragraphText": "Conclusion : la double fécondation est caractéristique de la reproduction chez les spermaphytes.\nL’expérience de la situation d’apprentissage le montre : seule la fleur dont le pistil a été saupoudré de pollen devient un fruit contenant des graines.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p05_q7",
             "type": "mcq",
@@ -1350,7 +1350,7 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "stepTitle": "Le rôle préalable du pollen",
           "stepTheme": "Le rôle préalable du pollen",
           "stepBadge": "Le rôle préalable du pollen",
-          "paragraphText": "Dans la situation d’apprentissage, la fleur dont le pistil a été saupoudré de pollen est devenue un fruit contenant des graines.\nSans dépôt de pollen, il n’y a ni germination, ni double fécondation, ni graines.",
+          "paragraphText": "Dans une expérience, la fleur dont le pistil a été saupoudré de pollen est devenue un fruit contenant des graines.\nSans dépôt de pollen, il n’y a ni germination, ni double fécondation, ni graines.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p06_q6",
             "type": "mcq",
@@ -1362,7 +1362,7 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
               "A perdu ses anthères"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "D’après la situation d’apprentissage, seule la fleur dont le pistil a été saupoudré de pollen est devenue un fruit contenant des graines."
+            "explanation": "Seule la fleur dont le pistil a été saupoudré de pollen est devenue un fruit contenant des graines."
           }
         }
       ],
@@ -1443,7 +1443,7 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
             "A perdu ses anthères"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "D’après la situation d’apprentissage, seule la fleur dont le pistil a été saupoudré de pollen est devenue un fruit contenant des graines."
+          "explanation": "Seule la fleur dont le pistil a été saupoudré de pollen est devenue un fruit contenant des graines."
         }
       ]
     }

@@ -729,7 +729,7 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
       "order": 4,
       "title": "La combustion des alcènes et des alcynes",
       "summary": "Combustions complètes donnant dioxyde de carbone et eau, avec les équations générales des deux familles.",
-      "conceptExplanation": "Lorsque le dioxygène est en quantité suffisante, la combustion des alcènes et des alcynes est complète et les produits formés sont l'eau et le dioxyde de carbone.\nPour un alcène : $\\mathrm{C_nH_{2n} + \\frac{3n}{2}\\,O_2 \\longrightarrow n\\,CO_2 + n\\,H_2O}$. Exemple : $\\mathrm{C_2H_4 + 3\\,O_2 \\longrightarrow 2\\,CO_2 + 2\\,H_2O}$.\nPour un alcyne : $\\mathrm{C_nH_{2n-2} + \\frac{3n-1}{2}\\,O_2 \\longrightarrow n\\,CO_2 + (n-1)\\,H_2O}$. Exemple : $\\mathrm{C_2H_2 + \\frac{5}{2}\\,O_2 \\longrightarrow 2\\,CO_2 + H_2O}$.\nC'est la combustion très chaude de l'acétylène dans le dioxygène qui est utilisée dans le chalumeau soudeur de la situation d'apprentissage.",
+      "conceptExplanation": "Lorsque le dioxygène est en quantité suffisante, la combustion des alcènes et des alcynes est complète et les produits formés sont l'eau et le dioxyde de carbone.\nPour un alcène : $\\mathrm{C_nH_{2n} + \\frac{3n}{2}\\,O_2 \\longrightarrow n\\,CO_2 + n\\,H_2O}$. Exemple : $\\mathrm{C_2H_4 + 3\\,O_2 \\longrightarrow 2\\,CO_2 + 2\\,H_2O}$.\nPour un alcyne : $\\mathrm{C_nH_{2n-2} + \\frac{3n-1}{2}\\,O_2 \\longrightarrow n\\,CO_2 + (n-1)\\,H_2O}$. Exemple : $\\mathrm{C_2H_2 + \\frac{5}{2}\\,O_2 \\longrightarrow 2\\,CO_2 + H_2O}$.\nC'est la combustion très chaude de l'acétylène dans le dioxygène qui est utilisée dans le chalumeau soudeur.",
       "keyRule": "Même produits pour les deux familles, $\\mathrm{CO_2}$ et $\\mathrm{H_2O}$, mais pas les mêmes coefficients : l'alcyne, plus pauvre en hydrogène, forme une molécule d'eau de moins.",
       "formulas": [
         {
@@ -865,11 +865,11 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "stepTitle": "Le chalumeau à acétylène",
           "stepTheme": "Le chalumeau à acétylène",
           "stepBadge": "Le chalumeau à acétylène",
-          "paragraphText": "La situation d'apprentissage décrit un chalumeau soudeur alimenté par une bouteille d'acétylène et une bouteille de dioxygène.\nLa flamme bleue produite par la combustion de l'acétylène est très chaude : elle fait fondre le métal et permet les soudures.",
+          "paragraphText": "Exemple : un chalumeau soudeur est alimenté par une bouteille d'acétylène et une bouteille de dioxygène.\nLa flamme bleue produite par la combustion de l'acétylène est très chaude : elle fait fondre le métal et permet les soudures.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p04_q6",
             "type": "mcq",
-            "prompt": "Dans la situation d'apprentissage, la flamme du chalumeau provient de la combustion :",
+            "prompt": "Un chalumeau soudeur est alimenté par une bouteille d'acétylène et une bouteille de dioxygène. Sa flamme provient de la combustion :",
             "options": [
               "Du méthane dans l'air",
               "De l'acétylène dans le dioxygène",
@@ -950,7 +950,7 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p04_q6",
           "type": "mcq",
-          "prompt": "Dans la situation d'apprentissage, la flamme du chalumeau provient de la combustion :",
+          "prompt": "Un chalumeau soudeur est alimenté par une bouteille d'acétylène et une bouteille de dioxygène. Sa flamme provient de la combustion :",
           "options": [
             "Du méthane dans l'air",
             "De l'acétylène dans le dioxygène",

@@ -738,7 +738,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
               "Une seule partie sans transition",
               "Deux parties correspondant aux deux centres d’intérêt",
               "Autant de parties que de paragraphes du texte",
-              "Une partie par page du texte support"
+              "Une partie par page du texte étudié"
             ],
             "correctAnswerIndex": 1,
             "explanation": "Deux centres d’intérêt, deux parties : la transition résume la première et annonce la deuxième."
@@ -859,7 +859,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "Une seule partie sans transition",
             "Deux parties correspondant aux deux centres d’intérêt",
             "Autant de parties que de paragraphes du texte",
-            "Une partie par page du texte support"
+            "Une partie par page du texte étudié"
           ],
           "correctAnswerIndex": 1,
           "explanation": "Deux centres d’intérêt, deux parties : la transition résume la première et annonce la deuxième."
@@ -991,7 +991,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
               "Sous forme de liste à puces"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Un paragraphe, un alinéa : la démarche de l’introduction est explicite dans le récapitulatif de la séance 5."
+            "explanation": "Un paragraphe, un alinéa : c’est la règle de présentation de l’introduction."
           }
         },
         {
@@ -1104,7 +1104,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "Sous forme de liste à puces"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Un paragraphe, un alinéa : la démarche de l’introduction est explicite dans le récapitulatif de la séance 5."
+          "explanation": "Un paragraphe, un alinéa : c’est la règle de présentation de l’introduction."
         },
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p05_q3",

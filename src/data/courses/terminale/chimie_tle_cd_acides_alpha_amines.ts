@@ -135,7 +135,7 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           "stepTitle": "Les constituants des protéines",
           "stepTheme": "Les constituants des protéines",
           "stepBadge": "Les constituants des protéines",
-          "paragraphText": "La situation d'apprentissage rappelle que les acides α-aminés sont les constituants des protéines.\nIls sont utilisés pour le fonctionnement du corps humain et sa construction.",
+          "paragraphText": "Les acides α-aminés sont les constituants des protéines.",
           "exercise": {
             "id": "terminale_c_chimie_l12_acides_alpha_amines_p01_q5",
             "type": "mcq",
@@ -728,7 +728,7 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
       "order": 4,
       "title": "Caractérisation de la liaison peptidique et protéines",
       "summary": "La réaction de Biuret détecte les liaisons peptidiques ; enchaîner les acides aminés mène aux protéines.",
-      "conceptExplanation": "La réaction de Biuret permet de caractériser la liaison peptidique dans les molécules ayant au moins deux liaisons peptidiques.\nUn dipeptide possède encore deux groupes (amine et acide) lui permettant de former de nouvelles liaisons peptidiques avec d'autres acides α-aminés : on obtient ainsi un tripeptide, puis un tétrapeptide.\nEn poursuivant la condensation, on obtient des polypeptides, composés de plusieurs acides α-aminés reliés par des liaisons peptidiques.\nQuand le nombre d'acides α-aminés devient encore plus important, on parle de protéines ; la documentation précise que les protéines des êtres vivants sont constituées de 22 acides aminés protéinogènes, dont 9 sont essentiels pour l'homme.",
+      "conceptExplanation": "La réaction de Biuret permet de caractériser la liaison peptidique dans les molécules ayant au moins deux liaisons peptidiques.\nUn dipeptide possède encore deux groupes (amine et acide) lui permettant de former de nouvelles liaisons peptidiques avec d'autres acides α-aminés : on obtient ainsi un tripeptide, puis un tétrapeptide.\nEn poursuivant la condensation, on obtient des polypeptides, composés de plusieurs acides α-aminés reliés par des liaisons peptidiques.\nQuand le nombre d'acides α-aminés devient encore plus important, on parle de protéines ; les protéines des êtres vivants sont constituées de 22 acides aminés protéinogènes, dont 9 sont essentiels pour l'homme.",
       "keyRule": "Biuret : positif si au moins deux liaisons peptidiques ; chaîne longue d'acides aminés = protéine.",
       "formulas": [],
       "workedExample": {
@@ -853,7 +853,7 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           "stepTitle": "Les 9 acides aminés essentiels",
           "stepTheme": "Les 9 acides aminés essentiels",
           "stepBadge": "Les 9 acides aminés essentiels",
-          "paragraphText": "Toujours d'après la documentation, neuf des acides aminés protéinogènes sont dits essentiels pour l'homme.\nIls ne peuvent pas être produits par le métabolisme humain et doivent être apportés directement par l'alimentation.",
+          "paragraphText": "Neuf des acides aminés protéinogènes sont dits essentiels pour l'homme : l'organisme ne sait pas les fabriquer.",
           "exercise": {
             "id": "terminale_c_chimie_l12_acides_alpha_amines_p04_q6",
             "type": "mcq",
@@ -865,7 +865,7 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
               "Il possède deux fonctions acides"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition de la documentation : 9 acides aminés protéinogènes sont essentiels pour l'homme."
+            "explanation": "Neuf acides aminés protéinogènes sont essentiels pour l'homme : ils doivent être apportés par l'alimentation."
           }
         }
       ],
@@ -946,7 +946,7 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
             "Il possède deux fonctions acides"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition de la documentation : 9 acides aminés protéinogènes sont essentiels pour l'homme."
+          "explanation": "Neuf acides aminés protéinogènes sont essentiels pour l'homme : ils doivent être apportés par l'alimentation."
         }
       ]
     },

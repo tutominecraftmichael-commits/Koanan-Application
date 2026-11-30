@@ -1299,7 +1299,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "stepTitle": "La réaction du haut fourneau",
           "stepTheme": "La réaction du haut fourneau",
           "stepBadge": "La réaction du haut fourneau",
-          "paragraphText": "La documentation explique que le minerai de fer contient de l'oxyde de fer III mélangé à de la gangue.\nLe réducteur utilisé dans le haut fourneau est le monoxyde de carbone, produit par la combustion du coke.",
+          "paragraphText": "Le minerai de fer contient de l'oxyde de fer III mélangé à de la gangue.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p06_q4",
             "type": "mcq",
@@ -1311,7 +1311,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
               "La soude"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le bilan donné dans la documentation : $Fe_2O_3 + 3CO \\rightarrow 2Fe + 3CO_2$."
+            "explanation": "Au haut fourneau, le monoxyde de carbone réduit l'oxyde de fer III : $Fe_2O_3 + 3CO \\rightarrow 2Fe + 3CO_2$."
           }
         },
         {
@@ -1408,7 +1408,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
             "La soude"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le bilan donné dans la documentation : $Fe_2O_3 + 3CO \\rightarrow 2Fe + 3CO_2$."
+          "explanation": "Au haut fourneau, le monoxyde de carbone réduit l'oxyde de fer III : $Fe_2O_3 + 3CO \\rightarrow 2Fe + 3CO_2$."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p06_q5",

@@ -143,11 +143,11 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "stepTitle": "Le jardin de la coopérative scolaire",
           "stepTheme": "Le jardin de la coopérative scolaire",
           "stepBadge": "Le jardin de la coopérative scolaire",
-          "paragraphText": "La situation d'apprentissage part du jardin de légumes de la coopérative, exploité depuis trois ans, dont la production baisse et est de mauvaise qualité.\nLe professeur informe les élèves que le sol est devenu pauvre et a besoin d'éléments nutritifs pour améliorer sa fertilité.",
+          "paragraphText": "Exemple : le jardin de légumes d'une coopérative scolaire, exploité depuis trois ans, voit sa production baisser et perdre en qualité.\nLe sol est devenu pauvre et a besoin d'éléments nutritifs pour améliorer sa fertilité.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p01_q6",
             "type": "mcq",
-            "prompt": "Dans la situation d'apprentissage, le sol du jardin de la coopérative est devenu :",
+            "prompt": "Un jardin de légumes exploité depuis trois ans voit sa production baisser et perdre en qualité. Son sol est devenu :",
             "options": [
               "Trop riche en éléments nutritifs",
               "Pauvre, avec un besoin d'éléments nutritifs pour améliorer sa fertilité",
@@ -228,7 +228,7 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p01_q6",
           "type": "mcq",
-          "prompt": "Dans la situation d'apprentissage, le sol du jardin de la coopérative est devenu :",
+          "prompt": "Un jardin de légumes exploité depuis trois ans voit sa production baisser et perdre en qualité. Son sol est devenu :",
           "options": [
             "Trop riche en éléments nutritifs",
             "Pauvre, avec un besoin d'éléments nutritifs pour améliorer sa fertilité",
@@ -1278,7 +1278,7 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "stepTitle": "La synthèse des trois voies d'amélioration",
           "stepTheme": "La synthèse des trois voies d'amélioration",
           "stepBadge": "La synthèse des trois voies d'amélioration",
-          "paragraphText": "La conclusion générale rassemble les réponses aux trois hypothèses de la leçon : apport d'engrais, amendements calcaire ou humifère, techniques culturales et de régulation.\nPour le jardin de la coopérative de la situation d'apprentissage, le choix combine ces voies selon l'état du sol.",
+          "paragraphText": "La conclusion générale rassemble les trois moyens d'améliorer la fertilité : apport d'engrais, amendements calcaire ou humifère, techniques culturales et de régulation.\nPour le jardin de la coopérative de la situation d'apprentissage, le choix combine ces voies selon l'état du sol.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p06_q6",
             "type": "mcq",

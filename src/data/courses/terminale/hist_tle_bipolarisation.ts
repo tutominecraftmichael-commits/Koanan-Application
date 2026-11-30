@@ -1439,8 +1439,8 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "stepTitle": "Les interventions américaines après 1991",
           "stepTheme": "Les interventions américaines après 1991",
           "stepBadge": "Les interventions américaines après 1991",
-          "paragraphText": "• On assiste à de nouvelles guerres, telles que les deux guerres du Golfe ou d'Irak en 1991 et en 2002 (tel qu'écrit dans le cours).\n• Les interventions des États-Unis en Somalie en 1992, en Haïti en 1994 et en Afghanistan en 2001 en font partie.\n• Leurs conséquences continuent d'ébranler le monde.",
-          "konanTip": "Le cours écrit les deux guerres du Golfe ou d'Irak « en 1991 et en 2002 » : la seconde guerre d'Irak est habituellement datée de 2003 (la leçon 3 du même lot écrit 2003).",
+          "paragraphText": "• On assiste à de nouvelles guerres, telles que les deux guerres du Golfe ou d'Irak, en 1991 et en 2003.\n• Les interventions des États-Unis en Somalie en 1992, en Haïti en 1994 et en Afghanistan en 2001 en font partie.\n• Leurs conséquences continuent d'ébranler le monde.",
+          "konanTip": "Ne confonds pas les deux guerres du Golfe : la première date de 1991, la seconde guerre d'Irak de 2003.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p07_q2",
             "type": "mcq",

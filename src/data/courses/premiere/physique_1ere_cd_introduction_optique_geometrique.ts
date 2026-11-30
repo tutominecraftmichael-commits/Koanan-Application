@@ -843,7 +843,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "stepTitle": "La fréquence ne change pas de milieu",
           "stepTheme": "La fréquence ne change pas de milieu",
           "stepBadge": "La fréquence ne change pas de milieu",
-          "paragraphText": "Piège : en changeant de milieu, ce n'est pas la fréquence qui varie. La documentation l'affirme : lorsqu'une onde passe d'un milieu à un autre en changeant de vitesse, sa longueur d'onde varie, même si sa fréquence reste la même.\nC'est pour cela que $\\lambda' = \\frac{\\lambda}{n}$ alors que $N$ est inchangée.",
+          "paragraphText": "Piège : en changeant de milieu, ce n'est pas la fréquence qui varie. En effet, lorsqu'une onde passe d'un milieu à un autre en changeant de vitesse, sa longueur d'onde varie, même si sa fréquence reste la même.\nC'est pour cela que $\\lambda' = \\frac{\\lambda}{n}$ alors que $N$ est inchangée.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_q6",
             "type": "mcq",
@@ -855,7 +855,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
               "Son indice"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le rappel de la documentation (partie IV) : la fréquence reste la même, la longueur d'onde et la célérité varient."
+            "explanation": "En changeant de milieu, la fréquence reste la même, la longueur d'onde et la célérité varient."
           }
         }
       ],
@@ -936,7 +936,7 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "Son indice"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le rappel de la documentation (partie IV) : la fréquence reste la même, la longueur d'onde et la célérité varient."
+          "explanation": "En changeant de milieu, la fréquence reste la même, la longueur d'onde et la célérité varient."
         }
       ]
     },

@@ -108,7 +108,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
           "stepTitle": "Ne pas confondre amine et amide ou alcool",
           "stepTheme": "Ne pas confondre amine et amide ou alcool",
           "stepBadge": "Ne pas confondre amine et amide ou alcool",
-          "paragraphText": "Piège de l'activité 1 : CH₃–CH₂–OH contient de l'oxygène et un –OH, c'est un alcool, pas une amine.\nSans atome d'azote dans la formule, il ne peut pas s'agir d'une amine.",
+          "paragraphText": "Piège : CH₃–CH₂–OH contient de l'oxygène et un –OH, c'est un alcool, pas une amine.\nSans atome d'azote dans la formule, il ne peut pas s'agir d'une amine.",
           "exercise": {
             "id": "terminale_c_chimie_l03_amines_p01_q4",
             "type": "mcq",
@@ -129,7 +129,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
           "stepTitle": "L'azote, atome clé des amines",
           "stepTheme": "L'azote, atome clé des amines",
           "stepBadge": "L'azote, atome clé des amines",
-          "paragraphText": "La situation d'apprentissage rappelle que les engrais sont essentiellement composés d'azote, de phosphore et de potassium.\nC'est la structure électronique de l'azote, avec son doublet non liant, qui confère aux amines leurs propriétés particulières.",
+          "paragraphText": "Les engrais sont essentiellement composés d'azote, de phosphore et de potassium.\nC'est la structure électronique de l'azote, avec son doublet non liant, qui confère aux amines leurs propriétés particulières.",
           "exercise": {
             "id": "terminale_c_chimie_l03_amines_p01_q5",
             "type": "mcq",
@@ -1055,7 +1055,7 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
           "stepTitle": "L'alkylation ne s'arrête pas tout seule",
           "stepTheme": "L'alkylation ne s'arrête pas tout seule",
           "stepBadge": "L'alkylation ne s'arrête pas tout seule",
-          "paragraphText": "Piège : croire que la réaction de la méthylamine avec le chlorométhane donne uniquement la diméthylamine.\nL'activité 4 montre que la diméthylamine formée réagit encore, puis la triméthylamine aussi, jusqu'au sel d'ammonium quaternaire.",
+          "paragraphText": "Piège : croire que la réaction de la méthylamine avec le chlorométhane donne uniquement la diméthylamine.\nEn réalité, la diméthylamine formée réagit encore, puis la triméthylamine aussi, jusqu'au sel d'ammonium quaternaire.",
           "exercise": {
             "id": "terminale_c_chimie_l03_amines_p05_q4",
             "type": "mcq",

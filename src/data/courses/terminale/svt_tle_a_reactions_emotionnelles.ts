@@ -24,7 +24,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
       "keyRule": "Une réaction émotionnelle se reconnaît à des manifestations visibles (comportement, visage, rythme cardiaque) et invisibles (hausse d'hormones dans le sang).",
       "formulas": [],
       "workedExample": {
-        "title": "La candidate de la finale de miss district (situation d'apprentissage)",
+        "title": "La candidate d'une finale de concours de beauté",
         "statement": "Pendant l'attente des résultats, une candidate est toute pâle, silencieuse et transpire à grosses gouttes. À l'appel de son nom, elle court, pousse des cris et pleure de joie. Identifie ses manifestations.",
         "methodSteps": [
           "Avant les résultats : pâleur, silence et transpiration abondante sont des manifestations visibles de son émotion.",
@@ -61,7 +61,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "stepTitle": "Une manifestation invisible",
           "stepTheme": "Une manifestation invisible",
           "stepBadge": "Une manifestation invisible",
-          "paragraphText": "• Manifestation invisible : manifestation imperceptible d'une réaction émotionnelle, comme l'augmentation du taux de certaines hormones dans le sang.\nLe texte cite l'adrénaline et les glucocorticoïdes, dosés dans le sang en situation de stress.",
+          "paragraphText": "• Manifestation invisible : manifestation imperceptible d'une réaction émotionnelle, comme l'augmentation du taux de certaines hormones dans le sang.\nC'est le cas de l'adrénaline et des glucocorticoïdes, dosés dans le sang en situation de stress.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p01_q2",
             "type": "mcq",
@@ -145,11 +145,11 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "stepTitle": "La candidate pâle et en sueur",
           "stepTheme": "La candidate pâle et en sueur",
           "stepBadge": "La candidate pâle et en sueur",
-          "paragraphText": "Dans la situation d'apprentissage, la candidate en attente des résultats est toute pâle, silencieuse et transpire à grosses gouttes.\nÀ l'appel de son nom, elle court, pousse des cris et pleure de joie : autant de manifestations visibles successives.",
+          "paragraphText": "Exemple : une candidate, en attente des résultats d'une finale de concours de beauté, est toute pâle, silencieuse et transpire à grosses gouttes.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p01_q6",
             "type": "mcq",
-            "prompt": "Dans la situation d'apprentissage, avant les résultats, la candidate présente :",
+            "prompt": "En attendant les résultats d'une finale de concours, une candidate stressée présente :",
             "options": [
               "Des cris et des pleurs de joie",
               "Une pâleur, un silence et une transpiration à grosses gouttes",
@@ -157,7 +157,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
               "Aucune manifestation"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la description de la situation d'apprentissage : pâle, silencieuse, transpirant à grosses gouttes pendant l'attente."
+            "explanation": "Pendant l'attente, la candidate est pâle, silencieuse et transpire à grosses gouttes : ce sont des manifestations de l'émotion."
           }
         }
       ],
@@ -230,7 +230,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p01_q6",
           "type": "mcq",
-          "prompt": "Dans la situation d'apprentissage, avant les résultats, la candidate présente :",
+          "prompt": "En attendant les résultats d'une finale de concours, une candidate stressée présente :",
           "options": [
             "Des cris et des pleurs de joie",
             "Une pâleur, un silence et une transpiration à grosses gouttes",
@@ -238,7 +238,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
             "Aucune manifestation"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la description de la situation d'apprentissage : pâle, silencieuse, transpirant à grosses gouttes pendant l'attente."
+          "explanation": "Pendant l'attente, la candidate est pâle, silencieuse et transpire à grosses gouttes : ce sont des manifestations de l'émotion."
         }
       ]
     },

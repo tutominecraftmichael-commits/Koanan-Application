@@ -72,7 +72,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "stepTitle": "Les produits de l'estérification",
           "stepTheme": "Les produits de l'estérification",
           "stepBadge": "Les produits de l'estérification",
-          "paragraphText": "Les produits de l'estérification sont toujours un ester et de l'eau.\nLe groupement caractéristique de l'ester, rappelé dans la Documentation, s'écrit sous la forme $\\mathrm{R-COO-R'}$.",
+          "paragraphText": "Les produits de l'estérification sont toujours un ester et de l'eau.\nLe groupement caractéristique de l'ester, s'écrit sous la forme $\\mathrm{R-COO-R'}$.",
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p01_q2",
             "type": "mcq",
@@ -156,11 +156,11 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "stepTitle": "Les esters dans les parfums",
           "stepTheme": "Les esters dans les parfums",
           "stepBadge": "Les esters dans les parfums",
-          "paragraphText": "• Ester : composé souvent odorant, présent dans les produits cosmétiques et les parfums visités dans la situation d'apprentissage.\nLa Documentation ajoute que les esters carboxyliques ont souvent une odeur agréable et sont à l'origine de l'arôme naturel de nombreux fruits.",
+          "paragraphText": "• Ester : composé souvent odorant, présent dans les produits cosmétiques et les parfums.",
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p01_q6",
             "type": "mcq",
-            "prompt": "D'après la Documentation, les esters sont très utilisés en parfumerie parce qu'ils :",
+            "prompt": "Les esters sont très utilisés en parfumerie parce qu'ils :",
             "options": [
               "Ont souvent une odeur agréable",
               "Sont tous incolores et inodores",
@@ -168,7 +168,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
               "Sont des acides forts"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La Documentation indique que les esters carboxyliques ont souvent une odeur agréable et servent aux arômes synthétiques et à la parfumerie."
+            "explanation": "Les esters carboxyliques ont souvent une odeur agréable : ils servent aux arômes synthétiques et à la parfumerie."
           }
         }
       ],
@@ -241,7 +241,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p01_q6",
           "type": "mcq",
-          "prompt": "D'après la Documentation, les esters sont très utilisés en parfumerie parce qu'ils :",
+          "prompt": "Les esters sont très utilisés en parfumerie parce qu'ils :",
           "options": [
             "Ont souvent une odeur agréable",
             "Sont tous incolores et inodores",
@@ -249,7 +249,7 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
             "Sont des acides forts"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La Documentation indique que les esters carboxyliques ont souvent une odeur agréable et servent aux arômes synthétiques et à la parfumerie."
+          "explanation": "Les esters carboxyliques ont souvent une odeur agréable : ils servent aux arômes synthétiques et à la parfumerie."
         }
       ]
     },

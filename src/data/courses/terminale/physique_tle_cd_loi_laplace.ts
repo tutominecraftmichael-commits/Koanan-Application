@@ -1338,7 +1338,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
               "Rendre le transformateur plus lourd"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est l'explication donnée dans la documentation sur les courants de Foucault."
+            "explanation": "Des tôles fines et isolées entre elles empêchent les courants de Foucault de circuler dans toute la masse : les pertes par effet Joule diminuent."
           }
         }
       ],
@@ -1419,7 +1419,7 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "Rendre le transformateur plus lourd"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est l'explication donnée dans la documentation sur les courants de Foucault."
+          "explanation": "Des tôles fines et isolées entre elles empêchent les courants de Foucault de circuler dans toute la masse : les pertes par effet Joule diminuent."
         }
       ]
     }

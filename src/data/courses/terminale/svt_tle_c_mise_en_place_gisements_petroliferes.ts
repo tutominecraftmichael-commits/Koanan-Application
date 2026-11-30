@@ -143,11 +143,11 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "stepTitle": "La sortie d'études sur l'axe Abidjan-Dabou",
           "stepTheme": "La sortie d'études sur l'axe Abidjan-Dabou",
           "stepBadge": "La sortie d'études sur l'axe Abidjan-Dabou",
-          "paragraphText": "Dans la situation d'apprentissage, des élèves en sortie d'études sur l'axe Abidjan-Dabou voient des camions convoyant de gros tuyaux vers Jacqueville.\nLe chauffeur leur apprend que ces tuyaux sont destinés à l'exploitation des gisements de pétrole au large des côtes ivoiriennes.",
+          "paragraphText": "Exemple : des élèves en sortie d'études sur l'axe Abidjan-Dabou voient des camions convoyant de gros tuyaux vers Jacqueville.\nLe chauffeur leur apprend que ces tuyaux sont destinés à l'exploitation des gisements de pétrole au large des côtes ivoiriennes.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p01_q6",
             "type": "mcq",
-            "prompt": "Dans la situation d'apprentissage, les tuyaux convoyés vers Jacqueville sont destinés à :",
+            "prompt": "Des camions convoient de gros tuyaux vers Jacqueville, sur la côte. Ces tuyaux sont destinés à :",
             "options": [
               "L'irrigation des champs",
               "L'exploitation des gisements de pétrole au large des côtes ivoiriennes",
@@ -228,7 +228,7 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p01_q6",
           "type": "mcq",
-          "prompt": "Dans la situation d'apprentissage, les tuyaux convoyés vers Jacqueville sont destinés à :",
+          "prompt": "Des camions convoient de gros tuyaux vers Jacqueville, sur la côte. Ces tuyaux sont destinés à :",
           "options": [
             "L'irrigation des champs",
             "L'exploitation des gisements de pétrole au large des côtes ivoiriennes",

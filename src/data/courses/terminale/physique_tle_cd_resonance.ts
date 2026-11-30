@@ -296,7 +296,7 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
               "$L = C$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la condition du §III.1, équivalente à LC·ω₀² = 1."
+            "explanation": "À la résonance, Lω₀ = 1/(Cω₀), ce qui équivaut à LC·ω₀² = 1."
           }
         },
         {
@@ -417,7 +417,7 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
             "$L = C$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la condition du §III.1, équivalente à LC·ω₀² = 1."
+          "explanation": "À la résonance, Lω₀ = 1/(Cω₀), ce qui équivaut à LC·ω₀² = 1."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p02_q2",
@@ -1005,7 +1005,7 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
               "Q = R/L"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du §III.3, avec les formes équivalentes Lω₀/R et 1/(RCω₀)."
+            "explanation": "Le facteur de qualité vaut Q = f₀/Δf, avec les formes équivalentes Lω₀/R et 1/(RCω₀)."
           }
         },
         {
@@ -1126,7 +1126,7 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
             "Q = R/L"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du §III.3, avec les formes équivalentes Lω₀/R et 1/(RCω₀)."
+          "explanation": "Le facteur de qualité vaut Q = f₀/Δf, avec les formes équivalentes Lω₀/R et 1/(RCω₀)."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p05_q2",
@@ -1226,7 +1226,7 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "stepTitle": "La relation UC = Q·U",
           "stepTheme": "La relation UC = Q·U",
           "stepBadge": "La relation UC = Q·U",
-          "paragraphText": "La démonstration du §III.4 rapporte UC = I₀/(Cω₀) à U = R·I₀ : le rapport est exactement le facteur de qualité.\nLa tension du condensateur est donc la tension d'alimentation amplifiée par Q.",
+          "paragraphText": "À la résonance, on rapporte UC = I₀/(Cω₀) à U = R·I₀ : le rapport est exactement le facteur de qualité.",
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p06_q1",
             "type": "mcq",
@@ -1238,7 +1238,7 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
               "UC = 0"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le résultat du §III.4 ; la même relation vaut pour la bobine : UL = Q·U."
+            "explanation": "UC/U = 1/(RCω₀) = Q, d'où UC = Q·U ; la même relation vaut pour la bobine : UL = Q·U."
           }
         },
         {
@@ -1359,7 +1359,7 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
             "UC = 0"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le résultat du §III.4 ; la même relation vaut pour la bobine : UL = Q·U."
+          "explanation": "UC/U = 1/(RCω₀) = Q, d'où UC = Q·U ; la même relation vaut pour la bobine : UL = Q·U."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p06_q2",

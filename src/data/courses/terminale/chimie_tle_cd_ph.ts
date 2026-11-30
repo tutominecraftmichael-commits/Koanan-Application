@@ -169,7 +169,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "Des ions Na⁺"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'activité 1 le confirme (affirmation vraie) : toute solution aqueuse contient H₃O⁺ et OH⁻."
+            "explanation": "Toute solution aqueuse contient H₃O⁺ et OH⁻."
           }
         }
       ],
@@ -250,7 +250,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "Des ions Na⁺"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'activité 1 le confirme (affirmation vraie) : toute solution aqueuse contient H₃O⁺ et OH⁻."
+          "explanation": "Toute solution aqueuse contient H₃O⁺ et OH⁻."
         }
       ]
     },
@@ -411,7 +411,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "$C_m = C + M$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la réponse b de l'activité 2 : CX = [X]·M, car la masse dissoute par litre vaut n/V × M."
+            "explanation": "CX = [X]·M, car la masse dissoute par litre vaut n/V × M."
           }
         }
       ],
@@ -492,7 +492,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "$C_m = C + M$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la réponse b de l'activité 2 : CX = [X]·M, car la masse dissoute par litre vaut n/V × M."
+          "explanation": "CX = [X]·M, car la masse dissoute par litre vaut n/V × M."
         }
       ]
     },
@@ -1113,7 +1113,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
               "Hydrophile"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La documentation distingue les plantes alcalinophiles, adaptées aux sols basiques, des acidophiles et des neutrophiles."
+            "explanation": "On distingue les plantes alcalinophiles, adaptées aux sols basiques, des acidophiles et des neutrophiles."
           }
         }
       ],
@@ -1194,7 +1194,7 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "Hydrophile"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La documentation distingue les plantes alcalinophiles, adaptées aux sols basiques, des acidophiles et des neutrophiles."
+          "explanation": "On distingue les plantes alcalinophiles, adaptées aux sols basiques, des acidophiles et des neutrophiles."
         }
       ]
     },

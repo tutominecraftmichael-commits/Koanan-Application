@@ -597,7 +597,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "stepTitle": "La vaccination contre le tétanos",
           "stepTheme": "La vaccination contre le tétanos",
           "stepBadge": "La vaccination contre le tétanos",
-          "paragraphText": "Exemple de la situation d’apprentissage : le médecin affirme que le vaccin permettra à l’organisme des élèves vaccinés de se défendre contre le tétanos.\nIl s’agit d’une défense préparée contre un antigène précis.",
+          "paragraphText": "Exemple : un médecin affirme que le vaccin permettra à l’organisme des élèves vaccinés de se défendre contre le tétanos.\nIl s’agit d’une défense préparée contre un antigène précis.",
           "exercise": {
             "id": "terminale_c_svt_l05_systeme_defense_organisme_p03_q6",
             "type": "mcq",
@@ -609,7 +609,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
               "Uniquement par phagocytose"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est le lien entre la situation d’apprentissage et l’expérience 1."
+            "explanation": "Le vaccin contient l’anatoxine tétanique : comme la souris qui a reçu l’anatoxine, l’organisme vacciné est protégé contre la toxine tétanique seulement."
           }
         }
       ],
@@ -690,7 +690,7 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "Uniquement par phagocytose"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est le lien entre la situation d’apprentissage et l’expérience 1."
+          "explanation": "Le vaccin contient l’anatoxine tétanique : comme la souris qui a reçu l’anatoxine, l’organisme vacciné est protégé contre la toxine tétanique seulement."
         }
       ]
     },

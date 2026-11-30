@@ -937,8 +937,8 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
       "keyRule": "Modéliser, c'est traduire chaque phrase de contrainte par une inégalité, puis lire les couples entiers dans la zone solution.",
       "formulas": [],
       "workedExample": {
-        "title": "Le cocktail de Karim (exercice d'approfondissement)",
-        "statement": "Karim achète $x$ litres de jus d'orange à $600$ francs le litre et $y$ litres de jus d'ananas à $400$ francs le litre. Elle veut au moins $10$ litres de cocktail et dispose de $6000$ francs. Montre que les contraintes conduisent au système formé de $3x + 2y \\leq 30$ et de $x + y \\geq 10$, et donne une possibilité d'achat.",
+        "title": "Le cocktail de Karim",
+        "statement": "Karim achète $x$ litres de jus d'orange à $600$ francs le litre et $y$ litres de jus d'ananas à $400$ francs le litre. Karim veut au moins $10$ litres de cocktail et dispose de $6000$ francs. Montre que les contraintes conduisent au système formé de $3x + 2y \\leq 30$ et de $x + y \\geq 10$, et donne une possibilité d'achat.",
         "methodSteps": [
           "Le budget donne $600x + 400y \\leq 6000$, qui se simplifie en $3x + 2y \\leq 30$.",
           "La quantité totale donne $x + y \\geq 10$.",

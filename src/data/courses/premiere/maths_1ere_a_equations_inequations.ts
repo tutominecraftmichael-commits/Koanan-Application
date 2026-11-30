@@ -620,9 +620,9 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "L'équation de la situation d'apprentissage",
-          "stepTheme": "L'équation de la situation d'apprentissage",
-          "stepBadge": "L'équation de la situation d'apprentissage",
+          "stepTitle": "L'équation du terrain rectangulaire",
+          "stepTheme": "L'équation du terrain rectangulaire",
+          "stepBadge": "L'équation du terrain rectangulaire",
           "paragraphText": "• Situation complexe de la leçon : l'aire de $88$ conduit à l'équation $x^2 + 13x - 48 = 0$.\nSon discriminant vaut $361$, positif, et ses solutions sont $-16$ et $3$ ; seule la solution positive convient pour une longueur.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p03_q6",

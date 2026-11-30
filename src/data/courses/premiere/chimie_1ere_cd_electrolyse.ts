@@ -603,7 +603,7 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "stepTitle": "L'application : l'étamage",
           "stepTheme": "L'application : l'étamage",
           "stepBadge": "L'application : l'étamage",
-          "paragraphText": "La situation d'apprentissage explique que certains couverts de table sont étamés par électrolyse.\nUne solution contenant des ions étain $Sn^{2+}$ recouvre ainsi les couverts d'une couche d'étain.",
+          "paragraphText": "Certains couverts de table sont étamés par électrolyse.\nUne solution contenant des ions étain $Sn^{2+}$ recouvre ainsi les couverts d'une couche d'étain.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p03_q5",
             "type": "mcq",

@@ -127,14 +127,14 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "definition",
-          "stepTitle": "La situation d'apprentissage : deux mouvements à comparer",
-          "stepTheme": "La situation d'apprentissage : deux mouvements à comparer",
-          "stepBadge": "La situation d'apprentissage : deux mouvements à comparer",
-          "paragraphText": "La situation d'apprentissage annonce le fil conducteur : le mouvement d'un projectile dans le champ de pesanteur uniforme est indépendant de sa masse.\nCe n'est pas le cas d'une particule chargée dans un champ électrostatique uniforme.",
+          "stepTitle": "Deux mouvements à comparer",
+          "stepTheme": "Deux mouvements à comparer",
+          "stepBadge": "Deux mouvements à comparer",
+          "paragraphText": "Fil conducteur : le mouvement d'un projectile dans le champ de pesanteur uniforme est indépendant de sa masse.\nCe n'est pas le cas d'une particule chargée dans un champ électrostatique uniforme.",
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p01_q5",
             "type": "mcq",
-            "prompt": "D'après la situation d'apprentissage, le mouvement indépendant de la masse de l'objet est celui :",
+            "prompt": "Le mouvement indépendant de la masse de l'objet est celui :",
             "options": [
               "Du projectile dans le champ de pesanteur uniforme",
               "De la particule chargée dans le champ électrostatique",
@@ -223,7 +223,7 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l04_champs_g_e_p01_q5",
           "type": "mcq",
-          "prompt": "D'après la situation d'apprentissage, le mouvement indépendant de la masse de l'objet est celui :",
+          "prompt": "Le mouvement indépendant de la masse de l'objet est celui :",
           "options": [
             "Du projectile dans le champ de pesanteur uniforme",
             "De la particule chargée dans le champ électrostatique",

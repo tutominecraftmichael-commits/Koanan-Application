@@ -363,7 +363,7 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "stepTitle": "Ouverture et fermeture du circuit inducteur",
           "stepTheme": "Ouverture et fermeture du circuit inducteur",
           "stepBadge": "Ouverture et fermeture du circuit inducteur",
-          "paragraphText": "À la fermeture du circuit inducteur, le flux à travers l'induite croît brusquement : il naît un courant induit de sens contraire à I.\nÀ l'ouverture, le flux décroît : un courant induit apparaît aussi, dans l'autre sens — c'est le principe du transformateur et de la situation d'apprentissage de la génératrice de bicyclette.",
+          "paragraphText": "À la fermeture du circuit inducteur, le flux à travers l'induite croît brusquement : il naît un courant induit de sens contraire à I.\nÀ l'ouverture, le flux décroît : un courant induit apparaît aussi, dans l'autre sens — c'est le principe du transformateur ; la dynamo de bicyclette repose elle aussi sur l'induction.",
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p02_q5",
             "type": "mcq",
@@ -1328,10 +1328,10 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "propriete",
-          "stepTitle": "La tête de lecture d'un disque dur (documentation)",
-          "stepTheme": "La tête de lecture d'un disque dur (documentation)",
-          "stepBadge": "La tête de lecture d'un disque dur (documentation)",
-          "paragraphText": "La documentation décrit la tête de lecture inductive des disques durs : un électroaimant devant lequel défilent les zones magnétiques du disque.\nLorsqu'une zone magnétique passe à proximité, un courant électrique se forme dans le bobinage, d'autant plus intense que le champ créé est fort : c'est encore l'induction.",
+          "stepTitle": "La tête de lecture d'un disque dur",
+          "stepTheme": "La tête de lecture d'un disque dur",
+          "stepBadge": "La tête de lecture d'un disque dur",
+          "paragraphText": "La tête de lecture inductive des disques durs est un électroaimant devant lequel défilent les zones magnétiques du disque.\nLorsqu'une zone magnétique passe à proximité, un courant électrique se forme dans le bobinage, d'autant plus intense que le champ créé est fort : c'est encore l'induction.",
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p06_q6",
             "type": "mcq",

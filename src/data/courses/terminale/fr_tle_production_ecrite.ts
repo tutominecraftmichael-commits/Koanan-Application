@@ -355,7 +355,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "stepTitle": "Confondre le thème et la thèse",
           "stepTheme": "Confondre le thème et la thèse",
           "stepBadge": "Confondre le thème et la thèse",
-          "paragraphText": "Piège, déjà rencontré dans le résumé de texte : donner la thèse quand on demande le thème, ou l'inverse.\nLe thème tient en quelques mots (l'immigration clandestine) ; la thèse est la phrase complète que le sujet demande d'étayer.",
+          "paragraphText": "Piège, fréquent aussi dans le résumé de texte : donner la thèse quand on demande le thème, ou l'inverse.\nLe thème tient en quelques mots (l'immigration clandestine) ; la thèse est la phrase complète que le sujet demande d'étayer.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p02_q5",
             "type": "mcq",

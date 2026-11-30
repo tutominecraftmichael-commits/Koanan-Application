@@ -24,7 +24,7 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
       "keyRule": "Une pile électrochimique sépare les deux couples et fait circuler les électrons dans un circuit extérieur : elle transforme l'énergie chimique en énergie électrique.",
       "formulas": [],
       "workedExample": {
-        "title": "La pile réalisée avec une tomate (situation d'apprentissage)",
+        "title": "La pile réalisée avec une tomate",
         "statement": "Un réparateur insère une lame de cuivre et une lame de zinc dans une tomate et mesure, à l'aide d'un voltmètre, une différence de potentiel entre les deux lames. Explique pourquoi il vient de réaliser une pile.",
         "methodSteps": [
           "Les deux lames métalliques jouent le rôle d'électrodes de deux couples oxydant et réducteur différents.",

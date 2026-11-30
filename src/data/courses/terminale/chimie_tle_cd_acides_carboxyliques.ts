@@ -1272,7 +1272,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "Un ester"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le virage au jaune du BBT traduit le caractère acide : A est l'acide éthanoïque, d'après la résolution."
+            "explanation": "Le virage au jaune du BBT traduit le caractère acide : A est donc l'acide éthanoïque."
           }
         },
         {
@@ -1335,7 +1335,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
               "Le propanoate de propyle"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Partie acide : éthanoate ; partie alcool : isopropyle (le groupe du propan-2-ol). C'est le nom donné par la résolution."
+            "explanation": "Partie acide : éthanoate ; partie alcool : isopropyle (le groupe du propan-2-ol). L'ester est donc l'éthanoate d'isopropyle."
           }
         },
         {
@@ -1385,7 +1385,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "Un ester"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le virage au jaune du BBT traduit le caractère acide : A est l'acide éthanoïque, d'après la résolution."
+          "explanation": "Le virage au jaune du BBT traduit le caractère acide : A est donc l'acide éthanoïque."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p06_q3",
@@ -1424,7 +1424,7 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "Le propanoate de propyle"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Partie acide : éthanoate ; partie alcool : isopropyle (le groupe du propan-2-ol). C'est le nom donné par la résolution."
+          "explanation": "Partie acide : éthanoate ; partie alcool : isopropyle (le groupe du propan-2-ol). L'ester est donc l'éthanoate d'isopropyle."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p06_q6",

@@ -628,7 +628,7 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "stepTitle": "Population jeune : atout ou frein ?",
           "stepTheme": "Population jeune : atout ou frein ?",
           "stepBadge": "Population jeune : atout ou frein ?",
-          "paragraphText": "Dans la leçon 1, la population jeune est un atout (main-d'œuvre abondante).\nIci, sa croissance trop rapide devient un frein quand elle n'est pas formée, soignée et employée.\nAu BAC, nuance : c'est un atout si on l'éduque et lui donne du travail.",
+          "paragraphText": "Dans l'étude des atouts du pays, la population jeune est un atout (main-d'œuvre abondante).\nIci, sa croissance trop rapide devient un frein quand elle n'est pas formée, soignée et employée.\nAu BAC, nuance : c'est un atout si on l'éduque et lui donne du travail.",
           "konanTip": "Une population nombreuse n'est un atout que si elle est formée et employée.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p03_q4",

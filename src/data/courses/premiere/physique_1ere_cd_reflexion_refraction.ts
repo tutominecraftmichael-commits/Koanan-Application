@@ -850,7 +850,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "stepTitle": "Construire le rayon réfracté en mots",
           "stepTheme": "Construire le rayon réfracté en mots",
           "stepBadge": "Construire le rayon réfracté en mots",
-          "paragraphText": "Pour tracer le rayon réfracté de l'activité 2 : on trace la normale à la surface de l'eau au point d'incidence, puis le rayon incident à $45°$ de cette normale.\nDans l'eau, on trace le rayon réfracté du même côté du plan d'incidence, plus proche de la normale, à $32{,}1°$ de celle-ci, puisque l'eau est plus réfringente que l'air.",
+          "paragraphText": "Pour tracer le rayon réfracté d'un rayon arrivant sur l'eau à $45°$ : on trace la normale à la surface de l'eau au point d'incidence, puis le rayon incident à $45°$ de cette normale.\nDans l'eau, on trace le rayon réfracté du même côté du plan d'incidence, plus proche de la normale, à $32{,}1°$ de celle-ci, puisque l'eau est plus réfringente que l'air.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p04_q6",
             "type": "mcq",
@@ -1258,7 +1258,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p06_q3",
             "type": "mcq",
-            "prompt": "L'angle du rayon réfléchi sur le miroir du fond, par rapport à la normale, vaut environ :",
+            "prompt": "Un rayon réfracté arrive sur un miroir plan au fond de l'eau avec un angle d'environ $40{,}6°$ par rapport à la normale. L'angle du rayon réfléchi, par rapport à la normale, vaut environ :",
             "options": [
               "$60°$",
               "$0°$",
@@ -1266,7 +1266,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
               "$90°$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C'est la question 3.2 de la situation : sur un miroir plan, angle réfléchi égal à l'angle incident, ici l'angle du rayon réfracté."
+            "explanation": "Sur un miroir plan, angle réfléchi égal à l'angle incident, ici l'angle du rayon réfracté."
           }
         },
         {
@@ -1363,7 +1363,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p06_q3",
           "type": "mcq",
-          "prompt": "L'angle du rayon réfléchi sur le miroir du fond, par rapport à la normale, vaut environ :",
+          "prompt": "Un rayon réfracté arrive sur un miroir plan au fond de l'eau avec un angle d'environ $40{,}6°$ par rapport à la normale. L'angle du rayon réfléchi, par rapport à la normale, vaut environ :",
           "options": [
             "$60°$",
             "$0°$",
@@ -1371,7 +1371,7 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "$90°$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C'est la question 3.2 de la situation : sur un miroir plan, angle réfléchi égal à l'angle incident, ici l'angle du rayon réfracté."
+          "explanation": "Sur un miroir plan, angle réfléchi égal à l'angle incident, ici l'angle du rayon réfracté."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p06_q4",

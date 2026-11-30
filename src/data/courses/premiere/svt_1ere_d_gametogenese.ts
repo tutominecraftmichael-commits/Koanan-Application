@@ -23,7 +23,7 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Expliquer le phénomène observé dans un tube séminifère",
-        "statement": "Un document montre une coupe transversale de tube séminifère avec cellules de Leydig, cellules de Sertoli, spermatogonies, spermatocytes I et II, spermatides et spermatozoïdes. Explique le phénomène qui aboutit au gamète mâle, d’après le corrigé de la leçon.",
+        "statement": "Un document montre une coupe transversale de tube séminifère avec cellules de Leydig, cellules de Sertoli, spermatogonies, spermatocytes I et II, spermatides et spermatozoïdes. Explique le phénomène qui aboutit au gamète mâle.",
         "methodSteps": [
           "Multiplication : les spermatogonies à 2n chromosomes se divisent par mitose à la périphérie du tube.",
           "Accroissement : les spermatogonies filles augmentent de volume et deviennent des spermatocytes I.",
@@ -217,7 +217,7 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Déduire les phases de la gamétogenèse chez la femme d’un graphe",
-        "statement": "Un graphe montre le nombre de cellules sexuelles dans les ovaires : il augmente jusqu’à environ sept millions au sixième mois de vie embryonnaire, chute à environ deux millions à la naissance, puis baisse jusqu’à s’annuler vers cinquante ans. Que déduit-on, d’après le corrigé de la leçon ?",
+        "statement": "Un graphe montre le nombre de cellules sexuelles dans les ovaires : il augmente jusqu’à environ sept millions au sixième mois de vie embryonnaire, chute à environ deux millions à la naissance, puis baisse jusqu’à s’annuler vers cinquante ans. Que peut-on en déduire ?",
         "methodSteps": [
           "L’augmentation traduit la multiplication des ovogonies, dont certaines deviennent des ovocytes I par accumulation de réserves pendant l’accroissement.",
           "La chute traduit la destruction de beaucoup de ces cellules pendant le stade embryonnaire, puis l’utilisation du stock à chaque cycle menstruel.",
@@ -410,7 +410,7 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Compléter le texte sur la production des gamètes chez la femme",
-        "statement": "Le corrigé de l’exercice sur la gamétogenèse précise que chez la femme la fabrication est cyclique, tous les vingt-huit jours en moyenne, de la puberté à la ménopause, alternativement dans l’un ou l’autre des deux ovaires, avec pas plus de quatre cents ovules au cours d’une vie. Retrouve les bilans chromosomiques associés.",
+        "statement": "Chez la femme, la fabrication des gamètes est cyclique, tous les vingt-huit jours en moyenne, de la puberté à la ménopause, alternativement dans l’un ou l’autre des deux ovaires, avec pas plus de quatre cents ovules au cours d’une vie. Retrouve les bilans chromosomiques associés.",
         "methodSteps": [
           "Le caryotype d’un gamète ne contient que vingt-trois chromosomes, contre quarante-six pour les cellules normales : le nombre est réduit de moitié.",
           "Chaque gamète n’a plus qu’un seul chromosome de chaque paire, reçu au hasard.",
@@ -797,7 +797,7 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Associer chaque brassage à son phénomène",
-        "statement": "L’exercice de la leçon associe les brassages à leurs phénomènes : crossing-over, chiasma et échanges de chromatides d’un côté ; disposition aléatoire des chromosomes de l’autre. Classe les phénomènes.",
+        "statement": "Associe chaque brassage à ses phénomènes : crossing-over, chiasma et échanges de chromatides d’un côté ; disposition aléatoire des chromosomes de l’autre.",
         "methodSteps": [
           "Le brassage intrachromosomique correspond au crossing-over, aux chiasmas et aux échanges de chromatides entre homologues.",
           "Le brassage interchromosomique correspond à la combinaison aléatoire des chromosomes d’origine paternelle et maternelle."
