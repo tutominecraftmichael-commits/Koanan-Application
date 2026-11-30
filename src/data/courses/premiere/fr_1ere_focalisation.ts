@@ -26,15 +26,15 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
       "keyRule": "Pour nommer une focalisation, compare ce que sait le narrateur à ce que savent les personnages : moins = externe, autant = interne, plus = zéro.",
       "formulas": [],
       "workedExample": {
-        "title": "Classer les trois textes supports de la séance",
-        "statement": "La séance donne trois textes d’appui : texte 1, Flaubert, Bouvard et Pécuchet ; texte 2, Flaubert, L’Éducation sentimentale ; texte 3, Balzac, incipit de Modeste Mignon. Associe chacun à son type de focalisation.",
+        "title": "Associer trois extraits à leur focalisation",
+        "statement": "Voici trois extraits : Flaubert, Bouvard et Pécuchet (on ne sait ni qui sont les personnages ni ce qu’ils ont fait) ; Flaubert, L’Éducation sentimentale (« Frédéric, en face, distinguait l’ombre de ses cils… ») ; Balzac, incipit de Modeste Mignon (le narrateur explique pourquoi le notaire baisse la voix). Associe chacun à son type de focalisation.",
         "methodSteps": [
           "Texte 1 : le narrateur décrit le boulevard, la chaleur et l’arrivée de deux hommes sans entrer dans leurs pensées — il en sait moins qu’eux : focalisation externe.",
           "Texte 2 : la scène est vue par Frédéric, qui « distinguait l’ombre de ses cils » — le narrateur en sait autant que le personnage : focalisation interne.",
           "Texte 3 : le narrateur de Balzac connaît les personnages et leurs précautions (« par excès de précaution ») — il en sait plus qu’eux : focalisation zéro.",
           "Chaque texte illustre donc l’un des trois types, dans l’ordre de présentation de la leçon."
         ],
-        "conclusion": "Externe, interne, zéro : les trois textes supports correspondent aux trois comparaisons entre narrateur et personnages."
+        "conclusion": "Externe pour Bouvard et Pécuchet, interne pour L’Éducation sentimentale, zéro pour Modeste Mignon : les trois comparaisons entre narrateur et personnages."
       },
       "structuredSteps": [
         {
@@ -124,14 +124,14 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Les trois textes d’ouverture",
-          "stepTheme": "Les trois textes d’ouverture",
-          "stepBadge": "Les trois textes d’ouverture",
-          "paragraphText": "Exemples d’ouverture de la séance : texte 1, Flaubert, Bouvard et Pécuchet (1881) ; texte 2, Flaubert, L’Éducation sentimentale (1869) ; texte 3, Balzac, incipit de Modeste Mignon (1844).\nChaque texte illustre un type de focalisation différent.",
+          "stepTitle": "Trois extraits pour trois focalisations",
+          "stepTheme": "Trois extraits pour trois focalisations",
+          "stepBadge": "Trois extraits pour trois focalisations",
+          "paragraphText": "Exemples : Flaubert, Bouvard et Pécuchet (1881) ; Flaubert, L’Éducation sentimentale (1869) ; Balzac, incipit de Modeste Mignon (1844).\nChaque extrait illustre un type de focalisation différent.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l06_focalisation_p01_q5",
             "type": "mcq",
-            "prompt": "Le texte 3, donné pour la focalisation zéro, est l’incipit de :",
+            "prompt": "Lequel de ces débuts de roman est un exemple classique de focalisation zéro, où le narrateur connaît les motifs du notaire Latournelle ?",
             "options": [
               "Bouvard et Pécuchet de Flaubert",
               "Modeste Mignon de Balzac",
@@ -139,7 +139,7 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
               "Les Misérables de Hugo"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon associe l’exemple du texte 3 à Balzac, incipit de Modeste Mignon, 1844."
+            "explanation": "L’incipit de Modeste Mignon de Balzac (1844) montre un narrateur qui sait tout de ses personnages."
           }
         },
         {
@@ -220,7 +220,7 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p01_q5",
           "type": "mcq",
-          "prompt": "Le texte 3, donné pour la focalisation zéro, est l’incipit de :",
+          "prompt": "Lequel de ces débuts de roman est un exemple classique de focalisation zéro, où le narrateur connaît les motifs du notaire Latournelle ?",
           "options": [
             "Bouvard et Pécuchet de Flaubert",
             "Modeste Mignon de Balzac",
@@ -228,7 +228,7 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
             "Les Misérables de Hugo"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon associe l’exemple du texte 3 à Balzac, incipit de Modeste Mignon, 1844."
+          "explanation": "L’incipit de Modeste Mignon de Balzac (1844) montre un narrateur qui sait tout de ses personnages."
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p01_q6",
@@ -250,11 +250,11 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
       "order": 2,
       "title": "La focalisation externe ou point de vue externe",
       "summary": "Définir la focalisation externe — un narrateur témoin, neutre et objectif, qui ne rapporte que les apparences — et connaître sa valeur d’emploi.",
-      "conceptExplanation": "On parle de « focalisation externe », de « point de vue externe » ou de « narrateur externe » lorsque le narrateur ne rapporte que les apparences extérieures de l’histoire. Le narrateur se tient en dehors de l’histoire. Il se contente de raconter les faits tels qu’il les observe. De plus, il ne se met pas dans la peau du personnage et utilise la troisième personne. De ce fait, il ne peut donc pas dire les sentiments de ce dernier. Le point de vue est donc neutre et objectif.\nLe narrateur n’est qu’un témoin de l’action : il ne peut raconter que ce qu’il voit, sans être capable de formuler autre chose que des suppositions sur le caractère des personnages, leur histoire passée, etc. Il ne s’implique pas non plus dans l’action, il n’y a aucune part. Cette semi-ignorance transparaît dans les descriptions, qui sont sommaires et superficielles, puisque le narrateur ne connaît pas les pensées des personnages ni leur psychologie.\nExemple, texte 1 (Flaubert, Bouvard et Pécuchet) : on ne sait pas qui est le personnage, ni ce qu’il a fait ni ce qu’il fera — narrateur < personnage.\nValeur d’emploi : à cause de son caractère neutre et objectif, la focalisation externe entraîne le manque de sensation chez le lecteur ; celui-ci n’éprouve aucune émotion dans la narration. Elle n’installe pas le lecteur dans un suspens et ne l’oriente pas dans sa réaction après la lecture : le narrateur tient ainsi le lecteur en attente. Le texte 4, extrait des Misérables de Victor Hugo (le passage du corbillard sur le boulevard), illustre cette description extérieure.",
+      "conceptExplanation": "On parle de « focalisation externe », de « point de vue externe » ou de « narrateur externe » lorsque le narrateur ne rapporte que les apparences extérieures de l’histoire. Le narrateur se tient en dehors de l’histoire. Il se contente de raconter les faits tels qu’il les observe. De plus, il ne se met pas dans la peau du personnage et utilise la troisième personne. De ce fait, il ne peut donc pas dire les sentiments de ce dernier. Le point de vue est donc neutre et objectif.\nLe narrateur n’est qu’un témoin de l’action : il ne peut raconter que ce qu’il voit, sans être capable de formuler autre chose que des suppositions sur le caractère des personnages, leur histoire passée, etc. Il ne s’implique pas non plus dans l’action, il n’y a aucune part. Cette semi-ignorance transparaît dans les descriptions, qui sont sommaires et superficielles, puisque le narrateur ne connaît pas les pensées des personnages ni leur psychologie.\nExemple, dans Bouvard et Pécuchet de Flaubert : on ne sait pas qui est le personnage, ni ce qu’il a fait ni ce qu’il fera — narrateur < personnage.\nValeur d’emploi : à cause de son caractère neutre et objectif, la focalisation externe entraîne le manque de sensation chez le lecteur ; celui-ci n’éprouve aucune émotion dans la narration. Elle n’installe pas le lecteur dans un suspens et ne l’oriente pas dans sa réaction après la lecture : le narrateur tient ainsi le lecteur en attente. Le passage du corbillard sur le boulevard, dans Les Misérables de Victor Hugo, illustre aussi cette description extérieure.",
       "keyRule": "Externe : le narrateur-témoin voit de l’extérieur, à la troisième personne, sans pensées ni sentiments des personnages — point de vue neutre et objectif.",
       "formulas": [],
       "workedExample": {
-        "title": "Bouvard et Pécuchet vus de l’extérieur (texte 1)",
+        "title": "Bouvard et Pécuchet vus de l’extérieur",
         "statement": "Montre que l’extrait de Bouvard et Pécuchet de Flaubert relève de la focalisation externe.",
         "methodSteps": [
           "Le narrateur décrit ce qui se voit : la chaleur de trente-trois degrés, le boulevard Bourdon désert, le canal Saint-Martin, puis l’arrivée de deux hommes.",
@@ -335,11 +335,11 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           "stepTitle": "On ne sait ni qui ils sont, ni leur passé",
           "stepTheme": "On ne sait ni qui ils sont, ni leur passé",
           "stepBadge": "On ne sait ni qui ils sont, ni leur passé",
-          "paragraphText": "Exemple du texte 1 : sous l’extrait de Bouvard et Pécuchet, la leçon note « Le narrateur < personnage ».\nIci, on ne sait pas qui est le personnage, ni ce qu’il a fait ni ce qu’il fera.",
+          "paragraphText": "Exemple : dans l’ouverture de Bouvard et Pécuchet, on note « Le narrateur < personnage ».\nIci, on ne sait pas qui est le personnage, ni ce qu’il a fait ni ce qu’il fera.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l06_focalisation_p02_q4",
             "type": "mcq",
-            "prompt": "Pour le texte 1, la leçon conclut que le narrateur en sait :",
+            "prompt": "Au début de Bouvard et Pécuchet, on ne sait ni qui sont les personnages, ni ce qu’ils ont fait, ni ce qu’ils feront. Le narrateur en sait donc :",
             "options": [
               "Plus que les personnages",
               "Autant que les personnages",
@@ -436,7 +436,7 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p02_q4",
           "type": "mcq",
-          "prompt": "Pour le texte 1, la leçon conclut que le narrateur en sait :",
+          "prompt": "Au début de Bouvard et Pécuchet, on ne sait ni qui sont les personnages, ni ce qu’ils ont fait, ni ce qu’ils feront. Le narrateur en sait donc :",
           "options": [
             "Plus que les personnages",
             "Autant que les personnages",
@@ -479,7 +479,7 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
       "order": 3,
       "title": "La focalisation interne ou point de vue interne",
       "summary": "Définir la focalisation interne — narrateur confondu avec le personnage, point de vue subjectif — et connaître sa valeur d’emploi : émotion et complicité.",
-      "conceptExplanation": "Il y a focalisation interne lorsque narrateur et personnage sont confondus. Ici, le narrateur se met dans la peau du personnage. Il ne raconte que ce que voit, ce que sait et ce que pense un personnage. Il arrive ainsi à dévoiler tous les sentiments du personnage. À ce niveau, le narrateur en sait autant que le personnage. Il est en mesure d’évoquer les sensations (visuelles, auditives, etc.), les réactions, les pensées du personnage, en utilisant des champs lexicaux révélateurs, en choisissant un lexique à connotation péjorative ou méliorative.\nPar ailleurs, elle se caractérise par la présence de verbes de perception et des moyens permettant le regard. Le point de vue est ici subjectif. Ce point de vue est celui des narrations à la première personne (je) ou à la deuxième personne (tu), mais il est possible que la narration se fasse à la troisième personne (il).\nExemple, texte 2 (Flaubert, L’Éducation sentimentale) : « Frédéric, en face, distinguait l’ombre de ses cils… » — la scène est perçue par Frédéric.\nValeur d’emploi : la subjectivité crée de l’émotion, de la sensibilité et fait naître des sentiments pour le personnage ; le lecteur compatit envers le personnage. Ce point de vue permet au lecteur de comprendre la mentalité du personnage, favorisant ainsi une certaine complicité entre eux. Exemple, texte 5 : Kelara, dans Le vieux nègre et la médaille de Ferdinand Oyono, sent la boule montée à sa gorge en même temps qu’elle pleure — narrateur = un personnage.",
+      "conceptExplanation": "Il y a focalisation interne lorsque narrateur et personnage sont confondus. Ici, le narrateur se met dans la peau du personnage. Il ne raconte que ce que voit, ce que sait et ce que pense un personnage. Il arrive ainsi à dévoiler tous les sentiments du personnage. À ce niveau, le narrateur en sait autant que le personnage. Il est en mesure d’évoquer les sensations (visuelles, auditives, etc.), les réactions, les pensées du personnage, en utilisant des champs lexicaux révélateurs, en choisissant un lexique à connotation péjorative ou méliorative.\nPar ailleurs, elle se caractérise par la présence de verbes de perception et des moyens permettant le regard. Le point de vue est ici subjectif. Ce point de vue est celui des narrations à la première personne (je) ou à la deuxième personne (tu), mais il est possible que la narration se fasse à la troisième personne (il).\nExemple, dans L’Éducation sentimentale de Flaubert : « Frédéric, en face, distinguait l’ombre de ses cils… » — la scène est perçue par Frédéric.\nValeur d’emploi : la subjectivité crée de l’émotion, de la sensibilité et fait naître des sentiments pour le personnage ; le lecteur compatit envers le personnage. Ce point de vue permet au lecteur de comprendre la mentalité du personnage, favorisant ainsi une certaine complicité entre eux. Autre exemple : Kelara, dans Le vieux nègre et la médaille de Ferdinand Oyono, sent la boule montée à sa gorge en même temps qu’elle pleure — narrateur = un personnage.",
       "keyRule": "Interne : le narrateur se met dans la peau d’un personnage, il en sait autant que lui — verbes de perception, sensations et pensées, point de vue subjectif.",
       "formulas": [],
       "workedExample": {
@@ -560,14 +560,14 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "Frédéric distingue l’ombre de ses cils (texte 2)",
-          "stepTheme": "Frédéric distingue l’ombre de ses cils (texte 2)",
-          "stepBadge": "Frédéric distingue l’ombre de ses cils (texte 2)",
-          "paragraphText": "Exemple du texte 2 : « Frédéric, en face, distinguait l’ombre de ses cils. Elle trempait ses lèvres dans son verre, cassait un peu de croûte entre ses doigts… »\nLa scène est limitée à ce que Frédéric perçoit, en face d’elle.",
+          "stepTitle": "Frédéric distingue l’ombre de ses cils",
+          "stepTheme": "Frédéric distingue l’ombre de ses cils",
+          "stepBadge": "Frédéric distingue l’ombre de ses cils",
+          "paragraphText": "Exemple, dans L’Éducation sentimentale de Flaubert : « Frédéric, en face, distinguait l’ombre de ses cils. Elle trempait ses lèvres dans son verre, cassait un peu de croûte entre ses doigts… »\nLa scène est limitée à ce que Frédéric perçoit, en face d’elle.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l06_focalisation_p03_q4",
             "type": "mcq",
-            "prompt": "Dans le texte 2, la focalisation est interne parce que :",
+            "prompt": "« Frédéric, en face, distinguait l’ombre de ses cils. Elle trempait ses lèvres dans son verre… » (Flaubert, L’Éducation sentimentale). La focalisation est interne parce que :",
             "options": [
               "Le narrateur connaît l’avenir de tous les convives",
               "La scène est perçue à travers le regard de Frédéric, qui distingue l’ombre de ses cils",
@@ -664,7 +664,7 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p03_q4",
           "type": "mcq",
-          "prompt": "Dans le texte 2, la focalisation est interne parce que :",
+          "prompt": "« Frédéric, en face, distinguait l’ombre de ses cils. Elle trempait ses lèvres dans son verre… » (Flaubert, L’Éducation sentimentale). La focalisation est interne parce que :",
           "options": [
             "Le narrateur connaît l’avenir de tous les convives",
             "La scène est perçue à travers le regard de Frédéric, qui distingue l’ombre de ses cils",
@@ -707,11 +707,11 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
       "order": 4,
       "title": "La focalisation zéro ou point de vue omniscient",
       "summary": "Définir la focalisation zéro — narrateur omniscient au regard illimité — et connaître sa valeur d’emploi : une connaissance ample de l’intrigue.",
-      "conceptExplanation": "La focalisation est dite zéro ou point de vue omniscient lorsque le narrateur est omniscient. Contrairement aux deux premières focalisations, la focalisation zéro est un regard illimité. Le narrateur connaît tout de l’histoire racontée. Il sait tout des personnages, des lieux et des temps de l’action. Il voit tout et sait tout ; il connaît les pensées de tous les personnages, leur passé, leur présent, leurs sentiments et leur avenir. Il peut même raconter des événements qui se déroulent dans divers endroits au même moment. C’est pourquoi cette focalisation est aussi dite focalisation omnisciente. Le point de vue est donc ici subjectif et exhaustif.\nLe narrateur omniscient intervient très fréquemment dans la narration pour donner au lecteur des indications sur l’action ou les personnages.\nExemple, texte 3 : Balzac, incipit de Modeste Mignon (1844) — le notaire Latournelle examine si personne ne peut l’écouter et prend le médium de sa voix « par excès de précaution » : le narrateur connaît ses motifs. La leçon note : narrateur > personnages, et précise, pour l’exemple du texte 6 (Albert Camus, La peste, le docteur Bernard Rieux et le rat mort), que le narrateur connaît même les rêves de ses personnages.\nValeur d’emploi : l’effet est produit par le manque de limite dans la narration. Cela crée chez le lecteur une connaissance ample de l’intrigue ; le lecteur a l’impression d’avoir été un témoin de l’histoire, vu qu’il sait tout et même les moindres détails. Il pense avoir la maîtrise de la situation évoquée parce qu’il l’a véritablement vécue.",
+      "conceptExplanation": "La focalisation est dite zéro ou point de vue omniscient lorsque le narrateur est omniscient. Contrairement aux deux premières focalisations, la focalisation zéro est un regard illimité. Le narrateur connaît tout de l’histoire racontée. Il sait tout des personnages, des lieux et des temps de l’action. Il voit tout et sait tout ; il connaît les pensées de tous les personnages, leur passé, leur présent, leurs sentiments et leur avenir. Il peut même raconter des événements qui se déroulent dans divers endroits au même moment. C’est pourquoi cette focalisation est aussi dite focalisation omnisciente. Le point de vue est donc ici subjectif et exhaustif.\nLe narrateur omniscient intervient très fréquemment dans la narration pour donner au lecteur des indications sur l’action ou les personnages.\nExemple : dans l’incipit de Modeste Mignon (Balzac, 1844), le notaire Latournelle examine si personne ne peut l’écouter et prend le médium de sa voix « par excès de précaution » : le narrateur connaît ses motifs — narrateur > personnages. De même, dans La peste d’Albert Camus (le docteur Bernard Rieux et le rat mort), le narrateur connaît même les rêves de ses personnages.\nValeur d’emploi : l’effet est produit par le manque de limite dans la narration. Cela crée chez le lecteur une connaissance ample de l’intrigue ; le lecteur a l’impression d’avoir été un témoin de l’histoire, vu qu’il sait tout et même les moindres détails. Il pense avoir la maîtrise de la situation évoquée parce qu’il l’a véritablement vécue.",
       "keyRule": "Zéro : regard illimité, le narrateur sait tout — pensées, passé, présent, avenir, événements simultanés — point de vue subjectif et exhaustif.",
       "formulas": [],
       "workedExample": {
-        "title": "Le notaire de Balzac vu par un narrateur omniscient (texte 3)",
+        "title": "Le notaire de Balzac vu par un narrateur omniscient",
         "statement": "Montre que l’incipit de Modeste Mignon de Balzac relève de la focalisation zéro.",
         "methodSteps": [
           "Le narrateur présente les quatre personnages, leurs habitudes — deux d’entre eux font ce chemin tous les soirs — et la route en corniche.",
@@ -792,11 +792,11 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           "stepTitle": "Il connaît même les rêves de ses personnages",
           "stepTheme": "Il connaît même les rêves de ses personnages",
           "stepBadge": "Il connaît même les rêves de ses personnages",
-          "paragraphText": "Exemple du texte 6 (Albert Camus, La peste) : sous l’extrait du docteur Bernard Rieux, la leçon note « Narrateur > personnages ».\nElle précise : le narrateur connaît les rêves de ses personnages.",
+          "paragraphText": "Exemple, dans La peste d’Albert Camus : à propos du docteur Bernard Rieux, on note « Narrateur > personnages ».\nLe narrateur connaît même les rêves de ses personnages.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l06_focalisation_p04_q4",
             "type": "mcq",
-            "prompt": "Pour l’exemple du texte 6, la leçon souligne que le narrateur :",
+            "prompt": "Dans La peste d’Albert Camus, le narrateur, qui suit le docteur Rieux, est omniscient. Ce qui le montre, c’est qu’il :",
             "options": [
               "Ignore tout du docteur Rieux",
               "Connaît même les rêves de ses personnages",
@@ -893,7 +893,7 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p04_q4",
           "type": "mcq",
-          "prompt": "Pour l’exemple du texte 6, la leçon souligne que le narrateur :",
+          "prompt": "Dans La peste d’Albert Camus, le narrateur, qui suit le docteur Rieux, est omniscient. Ce qui le montre, c’est qu’il :",
           "options": [
             "Ignore tout du docteur Rieux",
             "Connaît même les rêves de ses personnages",
@@ -936,12 +936,12 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
       "order": 5,
       "title": "Identifier les focalisations dans un texte et justifier",
       "summary": "Appliquer la méthode d’identification à un texte qui mêle les trois focalisations, en citant le passage qui prouve chaque type.",
-      "conceptExplanation": "Les exercices de la leçon demandent d’identifier le type de focalisation utilisé dans chaque texte et de justifier la réponse en analysant les indices textuels. Le traitement de l’évaluation du texte 7 (Guy de Maupassant, Bel-Ami) montre qu’un même extrait peut contenir les trois focalisations.\n• Focalisation interne : « Duroy aperçut soudain, à quelques centaines de mètres, deux vieilles gens qui venaient » — perception de Duroy ; et Madeleine « regardait venir ces deux pauvres êtres avec un serrement de cœur, une tristesse qu’elle n’avait point prévue ».\n• Focalisation zéro : la description des deux paysans — l’homme « rigoureux malgré son âge », la femme « qui a travaillé dès l’enfance et qui n’a jamais ri, tandis que le mari blaguait en buvant avec les pratiques » — le narrateur connaît leur passé et leurs habitudes.\n• Focalisation externe : « Ils allaient, sans parler et vite, au-devant de l’enfant attendu, sans regarder ces personnes de la ville que suivait une voiture » — seuls les gestes visibles sont rapportés.\nLa méthode est donc : découper l’extrait en passages, comparer pour chacun le savoir du narrateur à celui des personnages, et citer le passage qui prouve le type retenu. Les autres exercices proposent le même travail sur des textes de Tidiane Dem (Masseni), de Victor Hugo (Les Misérables, Jean Valjean) et d’Adrass Amed (« L’affront »).",
+      "conceptExplanation": "Pour identifier le type de focalisation d’un texte, on justifie la réponse en analysant les indices textuels. Un même extrait peut contenir les trois focalisations, comme ce passage de Bel-Ami de Guy de Maupassant.\n• Focalisation interne : « Duroy aperçut soudain, à quelques centaines de mètres, deux vieilles gens qui venaient » — perception de Duroy ; et Madeleine « regardait venir ces deux pauvres êtres avec un serrement de cœur, une tristesse qu’elle n’avait point prévue ».\n• Focalisation zéro : la description des deux paysans — l’homme « rigoureux malgré son âge », la femme « qui a travaillé dès l’enfance et qui n’a jamais ri, tandis que le mari blaguait en buvant avec les pratiques » — le narrateur connaît leur passé et leurs habitudes.\n• Focalisation externe : « Ils allaient, sans parler et vite, au-devant de l’enfant attendu, sans regarder ces personnes de la ville que suivait une voiture » — seuls les gestes visibles sont rapportés.\nLa méthode est donc : découper l’extrait en passages, comparer pour chacun le savoir du narrateur à celui des personnages, et citer le passage qui prouve le type retenu. On peut s’entraîner de même sur des textes de Tidiane Dem (Masseni), de Victor Hugo (Les Misérables, Jean Valjean) et d’Adrass Amed (« L’affront »).",
       "keyRule": "Méthode : découper, comparer les savoirs passage par passage, citer la preuve — un même texte peut mêler interne, zéro et externe.",
       "formulas": [],
       "workedExample": {
-        "title": "Les trois focalisations du texte 7 (Maupassant, Bel-Ami)",
-        "statement": "Identifie les focalisations contenues dans l’extrait de Bel-Ami et justifie chaque réponse en citant le passage qui le prouve, comme le fait le traitement de l’évaluation.",
+        "title": "Les trois focalisations d’un extrait de Bel-Ami",
+        "statement": "Dans un extrait de Bel-Ami (Maupassant), on lit : « Duroy aperçut soudain… deux vieilles gens qui venaient » ; la femme « a travaillé dès l’enfance et n’a jamais ri » ; « Ils allaient, sans parler et vite, au-devant de l’enfant attendu ». Identifie la focalisation de chaque passage et justifie en citant le texte.",
         "methodSteps": [
           "Interne : « Duroy aperçut soudain… deux vieilles gens » — verbe de perception, scène vue par Duroy ; de même, le « serrement de cœur » de Madeleine donne son sentiment intérieur.",
           "Zéro : le portrait des deux paysans donne leur passé — la femme « qui a travaillé dès l’enfance et qui n’a jamais ri, tandis que le mari blaguait en buvant » — savoir supérieur à celui des personnages présents.",
@@ -978,11 +978,11 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           "stepTitle": "Interne : Duroy aperçoit, Madeleine ressent",
           "stepTheme": "Interne : Duroy aperçoit, Madeleine ressent",
           "stepBadge": "Interne : Duroy aperçoit, Madeleine ressent",
-          "paragraphText": "Exemple du traitement de l’évaluation : sont en focalisation interne « Duroy aperçut soudain… deux vieilles gens qui venaient » et le passage de Madeleine.\nMadeleine regarde les deux pauvres êtres « avec un serrement de cœur, une tristesse qu’elle n’avait point prévue ».",
+          "paragraphText": "Exemple, dans Bel-Ami : sont en focalisation interne « Duroy aperçut soudain… deux vieilles gens qui venaient » et le passage de Madeleine.\nMadeleine regarde les deux pauvres êtres « avec un serrement de cœur, une tristesse qu’elle n’avait point prévue ».",
           "exercise": {
             "id": "premiere_a1_francais_pl_l06_focalisation_p05_q2",
             "type": "mcq",
-            "prompt": "Le « serrement de cœur » de Madeleine relève de la focalisation interne parce qu’ :",
+            "prompt": "Dans Bel-Ami, Madeleine regarde deux paysans « avec un serrement de cœur, une tristesse qu’elle n’avait point prévue ». Ce passage relève de la focalisation interne parce qu’ :",
             "options": [
               "Il décrit un vêtement",
               "Il donne le sentiment intérieur du personnage",
@@ -1041,11 +1041,11 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           "stepTitle": "Un même texte peut mêler les trois types",
           "stepTheme": "Un même texte peut mêler les trois types",
           "stepBadge": "Un même texte peut mêler les trois types",
-          "paragraphText": "Propriété mise en évidence par le traitement du texte 7 : un même extrait peut contenir successivement une focalisation interne, une focalisation zéro et une focalisation externe.\nL’identification se fait donc passage par passage, pas seulement texte par texte.",
+          "paragraphText": "Propriété : un même extrait peut contenir successivement une focalisation interne, une focalisation zéro et une focalisation externe, comme dans un passage de Bel-Ami.\nL’identification se fait donc passage par passage, pas seulement texte par texte.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l06_focalisation_p05_q5",
             "type": "mcq",
-            "prompt": "Le traitement de l’évaluation du texte 7 conclut que cet extrait contient :",
+            "prompt": "Un extrait de Bel-Ami montre d’abord ce que voit Duroy, puis le passé des deux paysans, enfin leur seule marche visible. Cet extrait contient :",
             "options": [
               "Une seule focalisation du début à la fin",
               "Les trois focalisations : interne, zéro et externe",
@@ -1053,7 +1053,7 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
               "Uniquement la focalisation externe"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le traitement liste successivement interne, zéro et externe dans le même extrait de Bel-Ami."
+            "explanation": "Perception de Duroy (interne), passé des paysans (zéro), gestes visibles (externe) : les trois focalisations."
           }
         },
         {
@@ -1074,7 +1074,7 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
               "Ignorer les passages qui contredisent le premier label"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le traitement de l’évaluation découpe l’extrait et associe chaque passage à son type, preuve citée à l’appui."
+            "explanation": "On découpe l’extrait et on associe chaque passage à son type, preuve citée à l’appui."
           }
         }
       ],
@@ -1095,7 +1095,7 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p05_q2",
           "type": "mcq",
-          "prompt": "Le « serrement de cœur » de Madeleine relève de la focalisation interne parce qu’ :",
+          "prompt": "Dans Bel-Ami, Madeleine regarde deux paysans « avec un serrement de cœur, une tristesse qu’elle n’avait point prévue ». Ce passage relève de la focalisation interne parce qu’ :",
           "options": [
             "Il décrit un vêtement",
             "Il donne le sentiment intérieur du personnage",
@@ -1134,7 +1134,7 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p05_q5",
           "type": "mcq",
-          "prompt": "Le traitement de l’évaluation du texte 7 conclut que cet extrait contient :",
+          "prompt": "Un extrait de Bel-Ami montre d’abord ce que voit Duroy, puis le passé des deux paysans, enfin leur seule marche visible. Cet extrait contient :",
           "options": [
             "Une seule focalisation du début à la fin",
             "Les trois focalisations : interne, zéro et externe",
@@ -1142,7 +1142,7 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
             "Uniquement la focalisation externe"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le traitement liste successivement interne, zéro et externe dans le même extrait de Bel-Ami."
+          "explanation": "Perception de Duroy (interne), passé des paysans (zéro), gestes visibles (externe) : les trois focalisations."
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p05_q6",
@@ -1155,7 +1155,7 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
             "Ignorer les passages qui contredisent le premier label"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le traitement de l’évaluation découpe l’extrait et associe chaque passage à son type, preuve citée à l’appui."
+          "explanation": "On découpe l’extrait et on associe chaque passage à son type, preuve citée à l’appui."
         }
       ]
     }
