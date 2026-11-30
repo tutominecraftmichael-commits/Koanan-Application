@@ -22,7 +22,7 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
       "order": 1,
       "title": "Présentation de l’épreuve orale",
       "summary": "Un exposé oral sur l’œuvre intégrale et le groupement de textes, qui évalue la communication orale et la lecture méthodique.",
-      "conceptExplanation": "L’épreuve orale de français au baccalauréat est une évaluation en rapport avec l’étude de l’œuvre intégrale et le groupement de textes. C’est un exposé oral qui vise, d’une part, à évaluer l’aptitude du candidat à communiquer à l’oral et, d’autre part, à vérifier son niveau de maîtrise de la lecture méthodique.\nElle vise à vérifier l’appropriation des habiletés suivantes : situer le texte ; lire de façon expressive le texte ; formuler une hypothèse de lecture ; vérifier l’hypothèse formulée ; faire le bilan de la vérification ; s’exprimer aisément dans un langage correct ; répondre de façon argumentée aux questions posées par l’examinateur.\nLes textes supports de la leçon sont « Le procès », extrait du Mariage de Figaro de Beaumarchais, et « La révolte », extrait de L’Île des esclaves de Marivaux.",
+      "conceptExplanation": "L’épreuve orale de français au baccalauréat est une évaluation en rapport avec l’étude de l’œuvre intégrale et le groupement de textes. C’est un exposé oral qui vise, d’une part, à évaluer l’aptitude du candidat à communiquer à l’oral et, d’autre part, à vérifier son niveau de maîtrise de la lecture méthodique.\nElle vise à vérifier l’appropriation des habiletés suivantes : situer le texte ; lire de façon expressive le texte ; formuler une hypothèse de lecture ; vérifier l’hypothèse formulée ; faire le bilan de la vérification ; s’exprimer aisément dans un langage correct ; répondre de façon argumentée aux questions posées par l’examinateur.\nDeux extraits de théâtre servent d’exemples : « Le procès », extrait du Mariage de Figaro de Beaumarchais, et « La révolte », extrait de L’Île des esclaves de Marivaux.",
       "keyRule": "L’oral évalue deux choses : communiquer à l’oral et maîtriser la lecture méthodique.",
       "formulas": [],
       "workedExample": {
@@ -123,14 +123,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Les textes supports de la leçon",
-          "stepTheme": "Les textes supports de la leçon",
-          "stepBadge": "Les textes supports de la leçon",
-          "paragraphText": "Exemple : la leçon travaille sur deux textes supports.\n• « Le procès », Beaumarchais, Le Mariage de Figaro, acte III, scène 15, 1784\n• « La révolte », Marivaux, L’Île des esclaves, acte I, scène 1, 1725",
+          "stepTitle": "Deux extraits pour s’entraîner",
+          "stepTheme": "Deux extraits pour s’entraîner",
+          "stepBadge": "Deux extraits pour s’entraîner",
+          "paragraphText": "Exemple : deux extraits de théâtre servent à s’entraîner.\n• « Le procès », Beaumarchais, Le Mariage de Figaro, acte III, scène 15, 1784\n• « La révolte », Marivaux, L’Île des esclaves, acte I, scène 1, 1725",
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p01_q5",
             "type": "mcq",
-            "prompt": "Le texte 1 support de la leçon est :",
+            "prompt": "Lequel de ces extraits de théâtre date de 1784 ?",
             "options": [
               "« La révolte » de Marivaux",
               "« Le procès », extrait du Mariage de Figaro de Beaumarchais",
@@ -138,7 +138,7 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
               "Un extrait de L’Île des esclaves"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "« Le procès » est le texte 1 ; « La révolte » de Marivaux est le texte 2."
+            "explanation": "« Le procès » est un extrait du Mariage de Figaro de Beaumarchais ; « La révolte » est tiré de L’Île des esclaves de Marivaux."
           }
         }
       ],
@@ -198,7 +198,7 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p01_q5",
           "type": "mcq",
-          "prompt": "Le texte 1 support de la leçon est :",
+          "prompt": "Lequel de ces extraits de théâtre date de 1784 ?",
           "options": [
             "« La révolte » de Marivaux",
             "« Le procès », extrait du Mariage de Figaro de Beaumarchais",
@@ -206,7 +206,7 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "Un extrait de L’Île des esclaves"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "« Le procès » est le texte 1 ; « La révolte » de Marivaux est le texte 2."
+          "explanation": "« Le procès » est un extrait du Mariage de Figaro de Beaumarchais ; « La révolte » est tiré de L’Île des esclaves de Marivaux."
         }
       ]
     },

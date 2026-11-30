@@ -26,7 +26,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
       "keyRule": "Avant toute recherche d'idées, distingue l'information et la consigne, explique les mots clés, reformule le sujet et pose la problématique.",
       "formulas": [],
       "workedExample": {
-        "title": "Analyser le sujet 3 de Roland Barthes (évaluation corrigée)",
+        "title": "Analyser un sujet sur l'univers poétique (Roland Barthes)",
         "statement": "Dans Le Degré zéro de l'écriture, Roland Barthes affirme : « L'univers poétique est rempli de tourments qui font des poètes des gens qui n'ont jamais souri. » Expliquez et discutez cette opinion. Relevez les composantes du sujet, le thème, la reformulation et la problématique.",
         "methodSteps": [
           "Composantes : l'information est l'univers poétique rempli de tourments qui font des poètes des gens qui n'ont jamais souri ; la consigne est « expliquez et discutez ».",
@@ -255,8 +255,8 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
       "keyRule": "Cherche les idées pêle-mêle, mais garde toujours sous les yeux la thèse, la problématique et le champ de recherche pour éviter le hors-sujet.",
       "formulas": [],
       "workedExample": {
-        "title": "Rechercher les idées du sujet 3 de Barthes (évaluation corrigée)",
-        "statement": "Pour le sujet 3 sur les tourments des poètes, rappelle le problème posé, puis recherche les idées liées à cette problématique.",
+        "title": "Rechercher les idées du sujet de Barthes",
+        "statement": "Pour le sujet de Roland Barthes (« L'univers poétique est rempli de tourments qui font des poètes des gens qui n'ont jamais souri »), rappelle le problème posé, puis recherche les idées liées à cette problématique.",
         "methodSteps": [
           "Le problème posé est celui de l'inspiration poétique.",
           "Côté souffrance : la souffrance causée par les situations difficiles de la vie.",
@@ -484,8 +484,8 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
       "keyRule": "Regroupe les idées convergentes, hiérarchise-les, et laisse la consigne choisir le plan : « expliquez et discutez » impose le plan dialectique.",
       "formulas": [],
       "workedExample": {
-        "title": "Élaborer le plan de la thèse du sujet 3 (évaluation corrigée)",
-        "statement": "Élabore le plan détaillé de la thèse du sujet 3 de Barthes : l'univers poétique rempli de tourments.",
+        "title": "Élaborer le plan de la thèse du sujet de Barthes",
+        "statement": "Élabore le plan détaillé de la thèse du sujet de Barthes : « L'univers poétique est rempli de tourments qui font des poètes des gens qui n'ont jamais souri. »",
         "methodSteps": [
           "Grande idée 1 : la souffrance causée par les situations difficiles de la vie — perte d'un être cher (Les Contemplations de Victor Hugo, qui pleure sa fille Léopoldine), amour malheureux (Les Nuits d'Alfred de Musset), amour impossible (Phèdre de Jean Racine).",
           "Grande idée 2 : la souffrance causée par les angoisses existentielles — fuite du temps (« Le Lac » de Lamartine), mal de vivre (le « Spleen » dans Les Fleurs du mal de Baudelaire).",
@@ -711,8 +711,8 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
       "keyRule": "Chaque paragraphe suit le même schéma : idée directrice, explication, exemple inséré et expliqué, phrase conclusive qui annonce la suite.",
       "formulas": [],
       "workedExample": {
-        "title": "Rédiger l'argument 1 du sujet 3 (évaluation corrigée)",
-        "statement": "En rappelant le schéma du paragraphe argumentatif, rédige l'argument 1 du sujet 3 : le poète tire son inspiration des souffrances causées par les situations difficiles de la vie.",
+        "title": "Rédiger le premier argument du sujet de Barthes",
+        "statement": "En rappelant le schéma du paragraphe argumentatif, rédige le premier argument de la thèse de Barthes sur les tourments des poètes : le poète tire son inspiration des souffrances causées par les situations difficiles de la vie.",
         "methodSteps": [
           "Présentation de l'argument : le poète tire sa source d'inspiration de ses expériences de souffrances causées par des situations difficiles de la vie.",
           "Premier appui : la perte d'un être cher — Victor Hugo s'inspire de la disparition de sa fille dans « Demain dès l'aube », extrait des Contemplations, et exprime sa douleur.",
@@ -940,8 +940,8 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
       "keyRule": "Introduction en un paragraphe et en quatre étapes ; conclusion en un paragraphe et en trois étapes : bilan, opinion personnelle, ouverture.",
       "formulas": [],
       "workedExample": {
-        "title": "Introduction et conclusion du sujet 3 (évaluation corrigée)",
-        "statement": "Rédige l'introduction et la conclusion du sujet 3 de Barthes sur les tourments des poètes, en suivant les composantes apprises.",
+        "title": "Introduction et conclusion du sujet de Barthes",
+        "statement": "Rédige l'introduction et la conclusion du sujet de Barthes sur les tourments des poètes (« L'univers poétique est rempli de tourments qui font des poètes des gens qui n'ont jamais souri »), en suivant les composantes apprises.",
         "methodSteps": [
           "Introduction, perspective générale : la poésie lyrique fait la part belle à l'expression des sentiments personnels, et les poètes lyriques trouvent leur inspiration dans l'épanchement de leurs états d'âme.",
           "Introduction, annonce du sujet et problématique : c'est ce qui a motivé Roland Barthes lorsqu'il affirme que la création poétique découle des sentiments douloureux qui font du poète un être malheureux ; le problème est celui de l'influence de la souffrance sur le poète.",
@@ -949,7 +949,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "Conclusion, bilan : le poète s'inspire des difficultés liées à la vie, et l'œuvre devient le réceptacle de ses expériences douloureuses.",
           "Conclusion, opinion et ouverture : le poète s'inspire aussi de la joie, de l'amour et des sujets sociaux, diversité qui fait la noblesse du genre poétique ; l'ouverture demande si l'œuvre poétique répond aux aspirations des citoyens modernes."
         ],
-        "conclusion": "Introduction et conclusion du sujet 3 respectent les étapes : généralité, sujet, problématique et plan d'un côté ; bilan, opinion et ouverture de l'autre."
+        "conclusion": "Introduction et conclusion respectent les étapes : généralité, sujet, problématique et plan d'un côté ; bilan, opinion et ouverture de l'autre."
       },
       "structuredSteps": [
         {

@@ -27,7 +27,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Imparfait et passé simple chez Madame de Lafayette",
-        "statement": "Dans le texte 1, explique les valeurs de « était occupée » et de « alla » dans la phrase sur Mme de Clèves.",
+        "statement": "Dans un extrait de La Princesse de Clèves, on lit : « Mme de Clèves, qui était occupée à s'habiller » puis « elle alla au Louvre plus tard que de coutume ». Explique les valeurs de « était occupée » et de « alla ».",
         "methodSteps": [
           "« Etait occupée à s'habiller » est à l'imparfait : l'action dure dans le passé et décrit la situation de Mme de Clèves.",
           "« Alla au Louvre » est au passé simple : c'est une action ponctuelle qui fait avancer le récit.",
@@ -43,7 +43,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Le système du récit",
           "stepTheme": "Le système du récit",
           "stepBadge": "Le système du récit",
-          "paragraphText": "• Système du récit : système qui concerne les textes d'historiens, les romans, les contes, les épopées, les biographies et les fables.\nLe texte 1, La Princesse de Clèves de Madame de Lafayette, relève de ce système.",
+          "paragraphText": "• Système du récit : système qui concerne les textes d'historiens, les romans, les contes, les épopées, les biographies et les fables.\nLa Princesse de Clèves, roman de Madame de Lafayette, relève de ce système.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p01_q1",
             "type": "mcq",
@@ -482,8 +482,8 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
       "keyRule": "Discours : l'énoncé se situe par rapport au moment de l'énonciation, avec le présent, le passé composé et le futur.",
       "formulas": [],
       "workedExample": {
-        "title": "La lettre de Flaubert à Louise Colet (texte 2)",
-        "statement": "Dans le texte 2, la lettre de Flaubert, relève deux indices du système du discours.",
+        "title": "La lettre de Flaubert à Louise Colet",
+        "statement": "Dans une lettre à Louise Colet (16 février 1852), Flaubert lui parle directement de Ronsard et de sa lecture du matin, au présent et au passé composé. Relève deux indices du système du discours.",
         "methodSteps": [
           "Flaubert s'adresse à sa correspondante au moment où il écrit : « Tu ne t'imagines pas quel poète c'est que Ronsard ».",
           "Il raconte sa lecture du matin par rapport à ce moment : « Ce matin, à 1 heure et demie, je lisais tout haut une pièce ».",
@@ -939,9 +939,9 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Michu siffle, son fils accourt",
-        "statement": "Dans l'extrait de Balzac, explique les valeurs de « siffla » et « accourut » identifiés dans le traitement.",
+        "statement": "Dans un extrait d'Une ténébreuse affaire de Balzac, explique les valeurs des verbes « siffla » et « accourut ».",
         "methodSteps": [
-          "Les deux verbes sont au passé simple, temps du récit relevé par le traitement.",
+          "Les deux verbes sont au passé simple, temps du récit.",
           "« Siffla » et « accourut » désignent des actions brèves et ponctuelles : Michu siffle, son fils arrive aussitôt.",
           "La prestesse de l'arrivée est ensuite commentée à l'imparfait : « démontrait le despotisme exercé par le régisseur ».",
           "On retrouve donc le couple du récit : passé simple pour l'événement, imparfait pour l'explication durable."
@@ -955,11 +955,11 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Siffla et accourut",
           "stepTheme": "Siffla et accourut",
           "stepBadge": "Siffla et accourut",
-          "paragraphText": "Le traitement de l'évaluation relève, dans le récit de Balzac, le passé simple avec « siffla » et « accourut ».\nCe sont les actions ponctuelles qui déclenchent la scène autour de l'étang.",
+          "paragraphText": "Dans un extrait d'Une ténébreuse affaire de Balzac, le passé simple apparaît avec « siffla » et « accourut ».\nCe sont les actions ponctuelles qui déclenchent la scène autour de l'étang.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p05_q1",
             "type": "mcq",
-            "prompt": "Dans le traitement, « siffla » et « accourut » sont classés comme :",
+            "prompt": "Dans un récit de Balzac, « siffla » et « accourut » sont :",
             "options": [
               "Des présents du discours",
               "Des passés simples du récit",
@@ -967,7 +967,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Des impératifs"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le traitement les range dans le récit, au passé simple, temps de l'action brève et achevée."
+            "explanation": "Ils relèvent du récit, au passé simple, temps de l'action brève et achevée."
           }
         },
         {
@@ -976,11 +976,11 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Démontrait, était, inspirait",
           "stepTheme": "Démontrait, était, inspirait",
           "stepBadge": "Démontrait, était, inspirait",
-          "paragraphText": "Le traitement relève, dans le récit, l'imparfait avec « démontrait », « était » et « inspirait ».\nCes verbes décrivent la terreur durable que Michu inspire à sa femme, à sa belle-mère et à son entourage.",
+          "paragraphText": "Dans le récit, on relève l'imparfait avec « démontrait », « était » et « inspirait ».\nCes verbes décrivent la terreur durable que Michu inspire à sa femme, à sa belle-mère et à son entourage.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p05_q2",
             "type": "mcq",
-            "prompt": "Dans le traitement, « démontrait », « était » et « inspirait » sont :",
+            "prompt": "Dans la narration d'un extrait de Balzac, « démontrait », « était » et « inspirait » sont :",
             "options": [
               "Des plus-que-parfaits",
               "Des futurs simples",
@@ -988,7 +988,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Des présents du discours"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le traitement les range à l'imparfait du récit, temps de la durée et de la description."
+            "explanation": "Ce sont des imparfaits du récit, temps de la durée et de la description."
           }
         },
         {
@@ -997,11 +997,11 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Est, rôde, dit",
           "stepTheme": "Est, rôde, dit",
           "stepBadge": "Est, rôde, dit",
-          "paragraphText": "Le traitement relève, dans le discours, le présent avec « est », « rôde » et « dit ».\nCe sont les paroles échangées au moment même : « Le petit est là ? », « Il rôde autour de l'étang », dit la mère.",
+          "paragraphText": "Dans le discours, on relève le présent avec « est », « rôde » et « dit ».\nCe sont les paroles échangées au moment même : « Le petit est là ? », « Il rôde autour de l'étang », dit la mère.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p05_q3",
             "type": "mcq",
-            "prompt": "Dans le traitement, « est », « rôde » et « dit » sont des présents :",
+            "prompt": "Dans les paroles « Le petit est là ? » et « Il rôde autour de l'étang », les verbes « est », « rôde » et « dit » sont des présents :",
             "options": [
               "De narration",
               "De vérité générale",
@@ -1018,19 +1018,19 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "Demanda entre récit et discours",
           "stepTheme": "Demanda entre récit et discours",
           "stepBadge": "Demanda entre récit et discours",
-          "paragraphText": "Piège relevé par le traitement : « demanda » introduit le dialogue (« Le petit est là ? demanda Michu à sa femme »).\nLe traitement le classe dans le discours de son relevé, alors que c'est un passé simple de narration qui encadre la prise de parole.",
+          "paragraphText": "Piège : « demanda » introduit le dialogue (« Le petit est là ? demanda Michu à sa femme »).\nOn pourrait le croire au discours, puisqu'il accompagne les paroles ; c'est pourtant un passé simple de narration qui encadre la prise de parole.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p05_q4",
             "type": "mcq",
-            "prompt": "Dans le relevé du traitement, le verbe « demanda » est associé :",
+            "prompt": "Dans « Le petit est là ? demanda Michu à sa femme », le verbe « demanda » est :",
             "options": [
-              "Au discours, comme passé simple introduisant la parole",
+              "Un passé simple de narration qui introduit la parole",
               "A l'imparfait descriptif",
               "Au plus-que-parfait d'antériorité",
               "Au conditionnel de condition"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le traitement le place dans sa partie discours : il faut donc lire chaque relevé dans son contexte d'énonciation."
+            "explanation": "« Demanda » est dit par le narrateur, pas par le personnage : c'est un passé simple du récit qui encadre la réplique."
           }
         },
         {
@@ -1051,7 +1051,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Ne se distinguent jamais"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le relevé du traitement sépare les temps du récit et ceux du discours à l'intérieur du même extrait."
+            "explanation": "Dans le même extrait, la narration emploie les temps du récit et les répliques ceux du discours."
           }
         },
         {
@@ -1060,11 +1060,11 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "stepTitle": "La démarche d'identification",
           "stepTheme": "La démarche d'identification",
           "stepBadge": "La démarche d'identification",
-          "paragraphText": "Méthode de l'évaluation : lire le texte, identifier les temps du récit et du discours, puis justifier par leur valeur.\nOn repère d'abord qui parle et à quel moment, puis on classe chaque verbe selon le système et la valeur étudiés.",
+          "paragraphText": "Méthode : lire le texte, identifier les temps du récit et du discours, puis justifier par leur valeur.\nOn repère d'abord qui parle et à quel moment, puis on classe chaque verbe selon le système et la valeur étudiés.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p05_q6",
             "type": "mcq",
-            "prompt": "La première question à se poser pour classer un temps dans ce texte est :",
+            "prompt": "Pour classer un temps verbal dans un texte qui mêle narration et dialogue, la première question à se poser est :",
             "options": [
               "Le texte est-il long ou court",
               "Qui parle, et le verbe relève-t-il de la narration ou des paroles des personnages",
@@ -1072,7 +1072,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
               "Le titre contient-il un temps verbal"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Séparer narration et paroles permet de rattacher chaque temps à son système, comme le fait le traitement."
+            "explanation": "Séparer narration et paroles permet de rattacher chaque temps à son système."
           }
         }
       ],
@@ -1080,7 +1080,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p05_q1",
           "type": "mcq",
-          "prompt": "Dans le traitement, « siffla » et « accourut » sont classés comme :",
+          "prompt": "Dans un récit de Balzac, « siffla » et « accourut » sont :",
           "options": [
             "Des présents du discours",
             "Des passés simples du récit",
@@ -1088,12 +1088,12 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Des impératifs"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le traitement les range dans le récit, au passé simple, temps de l'action brève et achevée."
+          "explanation": "Ils relèvent du récit, au passé simple, temps de l'action brève et achevée."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p05_q2",
           "type": "mcq",
-          "prompt": "Dans le traitement, « démontrait », « était » et « inspirait » sont :",
+          "prompt": "Dans la narration d'un extrait de Balzac, « démontrait », « était » et « inspirait » sont :",
           "options": [
             "Des plus-que-parfaits",
             "Des futurs simples",
@@ -1101,12 +1101,12 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Des présents du discours"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le traitement les range à l'imparfait du récit, temps de la durée et de la description."
+          "explanation": "Ce sont des imparfaits du récit, temps de la durée et de la description."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p05_q3",
           "type": "mcq",
-          "prompt": "Dans le traitement, « est », « rôde » et « dit » sont des présents :",
+          "prompt": "Dans les paroles « Le petit est là ? » et « Il rôde autour de l'étang », les verbes « est », « rôde » et « dit » sont des présents :",
           "options": [
             "De narration",
             "De vérité générale",
@@ -1119,15 +1119,15 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p05_q4",
           "type": "mcq",
-          "prompt": "Dans le relevé du traitement, le verbe « demanda » est associé :",
+          "prompt": "Dans « Le petit est là ? demanda Michu à sa femme », le verbe « demanda » est :",
           "options": [
-            "Au discours, comme passé simple introduisant la parole",
+            "Un passé simple de narration qui introduit la parole",
             "A l'imparfait descriptif",
             "Au plus-que-parfait d'antériorité",
             "Au conditionnel de condition"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le traitement le place dans sa partie discours : il faut donc lire chaque relevé dans son contexte d'énonciation."
+          "explanation": "« Demanda » est dit par le narrateur, pas par le personnage : c'est un passé simple du récit qui encadre la réplique."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p05_q5",
@@ -1140,12 +1140,12 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Ne se distinguent jamais"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le relevé du traitement sépare les temps du récit et ceux du discours à l'intérieur du même extrait."
+          "explanation": "Dans le même extrait, la narration emploie les temps du récit et les répliques ceux du discours."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p05_q6",
           "type": "mcq",
-          "prompt": "La première question à se poser pour classer un temps dans ce texte est :",
+          "prompt": "Pour classer un temps verbal dans un texte qui mêle narration et dialogue, la première question à se poser est :",
           "options": [
             "Le texte est-il long ou court",
             "Qui parle, et le verbe relève-t-il de la narration ou des paroles des personnages",
@@ -1153,7 +1153,7 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "Le titre contient-il un temps verbal"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Séparer narration et paroles permet de rattacher chaque temps à son système, comme le fait le traitement."
+          "explanation": "Séparer narration et paroles permet de rattacher chaque temps à son système."
         }
       ]
     }

@@ -53,7 +53,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
               "Un recueil de proverbes"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Imagination et prose : les deux traits de la définition de la séance 1."
+            "explanation": "Imagination et prose : ce sont les deux traits de la définition du roman."
           }
         },
         {
@@ -95,7 +95,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
               "De correspondance administrative"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les trois fonctions énumérées par la séance 1."
+            "explanation": "Le roman est devenu un outil de réflexion, de connaissance et d’enseignement."
           }
         },
         {
@@ -153,7 +153,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
             "Un recueil de proverbes"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Imagination et prose : les deux traits de la définition de la séance 1."
+          "explanation": "Imagination et prose : ce sont les deux traits de la définition du roman."
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p01_q2",
@@ -179,7 +179,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
             "De correspondance administrative"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les trois fonctions énumérées par la séance 1."
+          "explanation": "Le roman est devenu un outil de réflexion, de connaissance et d’enseignement."
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p01_q4",
@@ -867,7 +867,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
               "Roman autobiographique"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est l’exemple occidental du roman historique dans la séance 2."
+            "explanation": "La Princesse de Clèves est l’exemple occidental de roman historique ; Soundjata et Le Crépuscule des temps anciens en sont des exemples africains."
           }
         },
         {
@@ -951,7 +951,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
             "Roman autobiographique"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est l’exemple occidental du roman historique dans la séance 2."
+          "explanation": "La Princesse de Clèves est l’exemple occidental de roman historique ; Soundjata et Le Crépuscule des temps anciens en sont des exemples africains."
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p05_q4",
@@ -1090,11 +1090,11 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "stepTitle": "Deux branches, un même sous-genre",
           "stepTheme": "Deux branches, un même sous-genre",
           "stepBadge": "Deux branches, un même sous-genre",
-          "paragraphText": "Propriété : le roman d’analyse fait deux sortes d’analyses, psychologique et des mœurs.\nLa séance les présente comme les deux branches d’un même sous-genre romanesque.",
+          "paragraphText": "Propriété : le roman d’analyse fait deux sortes d’analyses, psychologique et des mœurs.\nCe sont les deux branches d’un même sous-genre romanesque.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p06_q5",
             "type": "mcq",
-            "prompt": "Le roman d’analyse comprend exactement, selon la séance :",
+            "prompt": "Le roman d’analyse comprend exactement :",
             "options": [
               "Trois branches : historique, psychologique, mœurs",
               "Une seule branche indifférenciée",
@@ -1102,7 +1102,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
               "Quatre branches saisonnières"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Deux sortes d’analyses : c’est l’architecture donnée par la séance 2."
+            "explanation": "Deux sortes d’analyses : l’analyse psychologique et l’analyse des mœurs."
           }
         }
       ],
@@ -1162,7 +1162,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p06_q5",
           "type": "mcq",
-          "prompt": "Le roman d’analyse comprend exactement, selon la séance :",
+          "prompt": "Le roman d’analyse comprend exactement :",
           "options": [
             "Trois branches : historique, psychologique, mœurs",
             "Une seule branche indifférenciée",
@@ -1170,7 +1170,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
             "Quatre branches saisonnières"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Deux sortes d’analyses : c’est l’architecture donnée par la séance 2."
+          "explanation": "Deux sortes d’analyses : l’analyse psychologique et l’analyse des mœurs."
         }
       ]
     },
@@ -1211,7 +1211,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
               "En Afrique dans les années 2000"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Dates et lieu de naissance donnés par la séance 2."
+            "explanation": "Le nouveau roman naît en Occident dans les années 1950-1960."
           }
         },
         {
@@ -1311,7 +1311,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
             "En Afrique dans les années 2000"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Dates et lieu de naissance donnés par la séance 2."
+          "explanation": "Le nouveau roman naît en Occident dans les années 1950-1960."
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p07_q2",

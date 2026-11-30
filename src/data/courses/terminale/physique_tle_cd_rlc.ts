@@ -132,10 +132,10 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Les caractéristiques de l'activité : 50 Hz",
-          "stepTheme": "Les caractéristiques de l'activité : 50 Hz",
-          "stepBadge": "Les caractéristiques de l'activité : 50 Hz",
-          "paragraphText": "Pour uAB = 311·cos(314,2t − π/2), la pulsation vaut ω = 314,2 rad/s et la phase à l'origine φ = −π/2 rad.\nLa solution en déduit T = 0,02 s et N = 50 Hz : ce sont les caractéristiques du courant du secteur.",
+          "stepTitle": "Un exemple : la tension du secteur à 50 Hz",
+          "stepTheme": "Un exemple : la tension du secteur à 50 Hz",
+          "stepBadge": "Un exemple : la tension du secteur à 50 Hz",
+          "paragraphText": "Pour uAB = 311·cos(314,2t − π/2), la pulsation vaut ω = 314,2 rad/s et la phase à l'origine φ = −π/2 rad.\nOn en déduit T = 0,02 s et N = 50 Hz : ce sont les caractéristiques du courant du secteur.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p01_q5",
             "type": "mcq",
@@ -1058,9 +1058,9 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "La situation : Z = 1729 Ω et I = 5,8 mA",
-          "stepTheme": "La situation : Z = 1729 Ω et I = 5,8 mA",
-          "stepBadge": "La situation : Z = 1729 Ω et I = 5,8 mA",
+          "stepTitle": "Un exemple : Z = 1729 Ω et I = 5,8 mA",
+          "stepTheme": "Un exemple : Z = 1729 Ω et I = 5,8 mA",
+          "stepBadge": "Un exemple : Z = 1729 Ω et I = 5,8 mA",
           "paragraphText": "Exemple : avec R = 1000 Ω et un écart réactif Lω − 1/(Cω) = 1411 Ω, l'impédance dépasse largement R.\nOn obtient Z = √(1000² + 1411²) = 1729 Ω, puis I = U/Z = 5,8 mA pour U = 10 V.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p05_q4",
@@ -1073,7 +1073,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "Z = 1729 Ω et I = 5,8 mA"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Z = √(1000² + 1411²) = 1729 Ω et I = 10/1729 ≈ 5,8 mA (questions 1.1 et 1.2)."
+            "explanation": "Z = √(1000² + 1411²) = 1729 Ω et I = 10/1729 ≈ 5,8 mA."
           }
         },
         {
@@ -1082,7 +1082,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "stepTitle": "Des tensions partielles supérieures à la tension totale",
           "stepTheme": "Des tensions partielles supérieures à la tension totale",
           "stepBadge": "Des tensions partielles supérieures à la tension totale",
-          "paragraphText": "Dans la situation, UL = 9 V et UC = 0,9 V : la tension aux bornes de la bobine approche la tension totale (10 V).\nPrès de la résonance, UL et UC peuvent même dépasser U : elles se compensent vectoriellement, sans violer la loi des mailles.",
+          "paragraphText": "Pour un circuit où I = 5,8 mA, Lω = 1570 Ω et 1/(Cω) = 159 Ω, on trouve UL = 9 V et UC = 0,9 V : la tension aux bornes de la bobine approche la tension totale (10 V).\nPrès de la résonance, UL et UC peuvent même dépasser U : elles se compensent vectoriellement, sans violer la loi des mailles.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p05_q5",
             "type": "mcq",
@@ -1094,7 +1094,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "UL = UC = 10 V"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "UL = Lω·I = 9 V et UC = I/(Cω) = 0,9 V (questions 2.1 et 2.2) ; UR vaut 5,8 V."
+            "explanation": "UL = Lω·I = 1570 × 0,0058 ≈ 9 V et UC = I/(Cω) = 159 × 0,0058 ≈ 0,9 V ; UR vaut 5,8 V."
           }
         },
         {
@@ -1103,7 +1103,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "stepTitle": "Les tensions efficaces ne s'ajoutent pas arithmétiquement",
           "stepTheme": "Les tensions efficaces ne s'ajoutent pas arithmétiquement",
           "stepBadge": "Les tensions efficaces ne s'ajoutent pas arithmétiquement",
-          "paragraphText": "Piège : dans la situation, 5,8 + 9 + 0,9 ne donne pas 10 V.\nLes tensions sont déphasées : elles s'ajoutent vectoriellement (Fresnel), et U² = UR² + (UL − UC)², relation bien vérifiée par les valeurs obtenues.",
+          "paragraphText": "Piège : avec UR = 5,8 V, UL = 9 V et UC = 0,9 V sous U = 10 V, la somme 5,8 + 9 + 0,9 ne donne pas 10 V.\nLes tensions sont déphasées : elles s'ajoutent vectoriellement (Fresnel), et U² = UR² + (UL − UC)², relation bien vérifiée par les valeurs obtenues.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p05_q6",
             "type": "mcq",
@@ -1170,7 +1170,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "Z = 1729 Ω et I = 5,8 mA"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Z = √(1000² + 1411²) = 1729 Ω et I = 10/1729 ≈ 5,8 mA (questions 1.1 et 1.2)."
+          "explanation": "Z = √(1000² + 1411²) = 1729 Ω et I = 10/1729 ≈ 5,8 mA."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p05_q5",
@@ -1183,7 +1183,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "UL = UC = 10 V"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "UL = Lω·I = 9 V et UC = I/(Cω) = 0,9 V (questions 2.1 et 2.2) ; UR vaut 5,8 V."
+          "explanation": "UL = Lω·I = 1570 × 0,0058 ≈ 9 V et UC = I/(Cω) = 159 × 0,0058 ≈ 0,9 V ; UR vaut 5,8 V."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p05_q6",
@@ -1338,14 +1338,14 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "propriete",
-          "stepTitle": "Les circuits RLC comme filtres (documentation)",
-          "stepTheme": "Les circuits RLC comme filtres (documentation)",
-          "stepBadge": "Les circuits RLC comme filtres (documentation)",
-          "paragraphText": "La documentation indique que les circuits RLC sont généralement utilisés pour réaliser des filtres de fréquence ou des transformateurs d'impédance.\nLe circuit RLC parallèle, appelé « circuit bouchon », réduit à zéro certaines fréquences indésirables, par exemple pour éliminer les parasites dans un récepteur.",
+          "stepTitle": "Les circuits RLC comme filtres",
+          "stepTheme": "Les circuits RLC comme filtres",
+          "stepBadge": "Les circuits RLC comme filtres",
+          "paragraphText": "Les circuits RLC sont généralement utilisés pour réaliser des filtres de fréquence ou des transformateurs d'impédance.\nLe circuit RLC parallèle, appelé « circuit bouchon », réduit à zéro certaines fréquences indésirables, par exemple pour éliminer les parasites dans un récepteur.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p06_q6",
             "type": "mcq",
-            "prompt": "D'après la documentation, le circuit RLC parallèle est appelé « circuit bouchon » car il :",
+            "prompt": "Le circuit RLC parallèle est appelé « circuit bouchon » car il :",
             "options": [
               "Amplifie toutes les fréquences",
               "Réduit à zéro certaines fréquences souvent indésirables",
@@ -1353,7 +1353,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
               "Transforme le courant en chaleur"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'application citée dans la documentation (Wikipédia, circuit RLC)."
+            "explanation": "Le circuit bouchon « bouche » le passage de certaines fréquences : il sert à éliminer des parasites dans un récepteur."
           }
         }
       ],
@@ -1426,7 +1426,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l13_rlc_p06_q6",
           "type": "mcq",
-          "prompt": "D'après la documentation, le circuit RLC parallèle est appelé « circuit bouchon » car il :",
+          "prompt": "Le circuit RLC parallèle est appelé « circuit bouchon » car il :",
           "options": [
             "Amplifie toutes les fréquences",
             "Réduit à zéro certaines fréquences souvent indésirables",
@@ -1434,7 +1434,7 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "Transforme le courant en chaleur"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'application citée dans la documentation (Wikipédia, circuit RLC)."
+          "explanation": "Le circuit bouchon « bouche » le passage de certaines fréquences : il sert à éliminer des parasites dans un récepteur."
         }
       ]
     }

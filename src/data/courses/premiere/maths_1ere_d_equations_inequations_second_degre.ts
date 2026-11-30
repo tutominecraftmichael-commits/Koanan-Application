@@ -1059,7 +1059,7 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "stepTitle": "Résoudre par le signe du polynôme",
           "stepTheme": "Résoudre par le signe du polynôme",
           "stepBadge": "Résoudre par le signe du polynôme",
-          "paragraphText": "• Méthode de la leçon : résoudre une inéquation du second degré revient à étudier le signe du polynôme, puis à trouver l’intervalle ou les intervalles correspondant aux solutions.\nLe tableau de signes est donc l’outil central de la résolution.",
+          "paragraphText": "• Méthode : résoudre une inéquation du second degré revient à étudier le signe du polynôme, puis à trouver l’intervalle ou les intervalles correspondant aux solutions.\nLe tableau de signes est donc l’outil central de la résolution.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p05_q2",
             "type": "mcq",
@@ -1594,7 +1594,7 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "stepTitle": "L’inéquation irrationnelle stricte",
           "stepTheme": "L’inéquation irrationnelle stricte",
           "stepBadge": "L’inéquation irrationnelle stricte",
-          "paragraphText": "• Point méthode de la leçon : $\\sqrt{P(x)} < Q(x)$ équivaut au système $P(x) \\geq 0$, $Q(x) \\geq 0$ et $P(x) < (Q(x))^2$.\nExemple de la leçon : $\\sqrt{x^2 + 5x + 3} < 2x + 1$ a pour ensemble de solutions $]1 ; +\\infty[$.",
+          "paragraphText": "• Méthode : $\\sqrt{P(x)} < Q(x)$ équivaut au système $P(x) \\geq 0$, $Q(x) \\geq 0$ et $P(x) < (Q(x))^2$.\nExemple : $\\sqrt{x^2 + 5x + 3} < 2x + 1$ a pour ensemble de solutions $]1 ; +\\infty[$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p07_q5",
             "type": "mcq",
@@ -1606,7 +1606,7 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
               "$\\emptyset$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La résolution du système de la leçon donne $]1 ; +\\infty[$."
+            "explanation": "Avec $2x + 1 \\geq 0$, l’inégalité $x^2 + 5x + 3 < (2x + 1)^2$ devient $3x^2 - x - 2 > 0$, soit $(3x + 2)(x - 1) > 0$ : il reste $x > 1$, où $x^2 + 5x + 3 \\geq 0$ est vérifié."
           }
         },
         {
@@ -1716,7 +1716,7 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
             "$\\emptyset$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La résolution du système de la leçon donne $]1 ; +\\infty[$."
+          "explanation": "Avec $2x + 1 \\geq 0$, l’inégalité $x^2 + 5x + 3 < (2x + 1)^2$ devient $3x^2 - x - 2 > 0$, soit $(3x + 2)(x - 1) > 0$ : il reste $x > 1$, où $x^2 + 5x + 3 \\geq 0$ est vérifié."
         },
         {
           "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p07_q6",

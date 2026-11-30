@@ -22,7 +22,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
       "keyRule": "Le fer se corrode en profondeur car sa rouille est poreuse, tandis qu’une couche d’oxyde imperméable protège certains métaux en surface.",
       "formulas": [],
       "workedExample": {
-        "title": "Expliquer la machette rouillée (situation d’apprentissage)",
+        "title": "Expliquer la machette rouillée",
         "statement": "Un élève retrouve une machette oubliée dans le champ de son père, recouverte de rouille. Explique ce phénomène.",
         "methodSteps": [
           "La machette est en fer, un métal altéré par le milieu qui l’entoure, en particulier l’air humide.",
@@ -38,7 +38,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "stepTitle": "La définition de la corrosion",
           "stepTheme": "La définition de la corrosion",
           "stepBadge": "La définition de la corrosion",
-          "paragraphText": "• Corrosion : l’ensemble des actions physico-chimiques qui produit la détérioration des matériaux, pierres et métaux, altérés par le milieu qui les entoure.\nLa machette oubliée dans le champ et recouverte de rouille, dans la situation d’apprentissage, en est un exemple.",
+          "paragraphText": "• Corrosion : l’ensemble des actions physico-chimiques qui produit la détérioration des matériaux, pierres et métaux, altérés par le milieu qui les entoure.\nUne machette oubliée dans un champ et recouverte de rouille en est un exemple.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p01_q1",
             "type": "mcq",
@@ -143,7 +143,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "stepTitle": "Expliquer la machette rouillée",
           "stepTheme": "Expliquer la machette rouillée",
           "stepBadge": "Expliquer la machette rouillée",
-          "paragraphText": "• Situation d’apprentissage : la machette oubliée dans le champ est recouverte de rouille.\nOn l’explique par la corrosion du fer au contact du milieu extérieur, notamment l’air humide : c’est le phénomène que le voisin de classe nomme corrosion.",
+          "paragraphText": "• Exemple : une machette oubliée dans un champ est recouverte de rouille.\nOn l’explique par la corrosion du fer au contact du milieu extérieur, notamment l’air humide.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p01_q6",
             "type": "mcq",
@@ -946,7 +946,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
       "order": 5,
       "title": "La protection cathodique et l’anode sacrifiée",
       "summary": "Expliquer la protection cathodique : pièce en fer comme cathode, anode de zinc ou d’aluminium sacrifiée.",
-      "conceptExplanation": "La protection cathodique consiste à réaliser une pile électrochimique dans laquelle la cathode est la pièce en fer à protéger, et dont l’anode, en zinc ou en aluminium par exemple, sera sacrifiée.\nPremier exemple : la protection d’une canalisation enterrée, ou d’un rail, ou d’un pylône ; l’anode, qui se dissout, protège le fer.\nDeuxième exemple : la protection d’une coque de navire, où le zinc est oxydé à la place de l’acier de la coque.\nLa documentation de la leçon complète : le métal relié au fer a un potentiel plus faible, il se corrode à sa place et il suffit de le changer périodiquement ; une mole d’électrons correspond à une quantité d’électricité de $96500$ C, le faraday.",
+      "conceptExplanation": "La protection cathodique consiste à réaliser une pile électrochimique dans laquelle la cathode est la pièce en fer à protéger, et dont l’anode, en zinc ou en aluminium par exemple, sera sacrifiée.\nPremier exemple : la protection d’une canalisation enterrée, ou d’un rail, ou d’un pylône ; l’anode, qui se dissout, protège le fer.\nDeuxième exemple : la protection d’une coque de navire, où le zinc est oxydé à la place de l’acier de la coque.\nLe métal relié au fer a un potentiel plus faible : il se corrode à sa place et il suffit de le changer périodiquement ; une mole d’électrons correspond à une quantité d’électricité de $96500$ C, le faraday.",
       "keyRule": "Rends le fer cathode et sacrifie un métal plus réducteur : l’anode disparaît, la pièce reste.",
       "formulas": [
         {
@@ -954,7 +954,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "formula": "Zn \\rightarrow Zn^{2+} + 2e^-"
         },
         {
-          "name": "Le faraday (documentation)",
+          "name": "Le faraday",
           "formula": "1\\ \\mathrm{F} = 96500\\ \\mathrm{C}",
           "note": "Quantité d’électricité d’une mole d’électrons."
         }
@@ -1081,7 +1081,7 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "stepTitle": "L’anode doit être plus réductrice que le fer",
           "stepTheme": "L’anode doit être plus réductrice que le fer",
           "stepBadge": "L’anode doit être plus réductrice que le fer",
-          "paragraphText": "• Piège : une anode faite d’un métal moins réducteur que le fer ne protégerait rien ; elle ferait au contraire du fer le métal oxydé, comme l’inclusion de cuivre du point sur les causes.\nLa documentation de la leçon le confirme : on relie le métal à protéger à un métal de potentiel plus faible, qui se corrode à sa place et que l’on change périodiquement.",
+          "paragraphText": "• Piège : une anode faite d’un métal moins réducteur que le fer ne protégerait rien ; elle ferait au contraire du fer le métal oxydé, comme une inclusion de cuivre dans une pièce de fer.\nOn relie donc le métal à protéger à un métal de potentiel plus faible, qui se corrode à sa place et que l’on change périodiquement.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p05_q6",
             "type": "mcq",

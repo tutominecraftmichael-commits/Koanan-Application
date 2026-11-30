@@ -807,7 +807,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "R + mg = m·ax"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Rx = 0 et Px = +mg·sinθ : c'est l'étape de projection de la résolution."
+            "explanation": "Rx = 0 et Px = +mg·sinθ, d'où mg·sinθ = m·ax."
           }
         },
         {
@@ -837,7 +837,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "La masse n'intervient pas dans ax",
           "stepTheme": "La masse n'intervient pas dans ax",
           "stepBadge": "La masse n'intervient pas dans ax",
-          "paragraphText": "Piège : la masse m = 630 g de la situation semble devoir entrer dans le calcul.\nElle se simplifie entre le poids (proportionnel à m) et le terme m·ax : tous les mobiles ont la même accélération sur ce plan.",
+          "paragraphText": "Piège : la masse du mobile (par exemple m = 630 g) semble devoir entrer dans le calcul.\nElle se simplifie entre le poids (proportionnel à m) et le terme m·ax : tous les mobiles ont la même accélération sur ce plan.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p04_q5",
             "type": "mcq",
@@ -858,11 +858,11 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "stepTitle": "La vitesse en B par le TEC",
           "stepTheme": "La vitesse en B par le TEC",
           "stepBadge": "La vitesse en B par le TEC",
-          "paragraphText": "Le théorème de l'énergie cinétique entre A (repos) et B donne ½mVB² = mgl·sinθ.\nLa résolution obtient VB = √(2gl·sinθ) ≈ 4,5 m/s pour l = 2 m, g = 10 m/s² et θ = 30°.",
+          "paragraphText": "Le théorème de l'énergie cinétique entre A (repos) et B donne ½mVB² = mgl·sinθ.\nOn obtient VB = √(2gl·sinθ) ≈ 4,5 m/s pour l = 2 m, g = 10 m/s² et θ = 30°.",
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p04_q6",
             "type": "mcq",
-            "prompt": "La vitesse du mobile au point B (bas du banc de 2 m incliné à 30°) vaut environ :",
+            "prompt": "Un mobile part du repos en haut d'un banc de 2 m incliné à 30° et glisse sans frottement (g = 10 m/s²). Sa vitesse au point B, en bas du banc, vaut environ :",
             "options": [
               "2,2 m/s",
               "4,5 m/s",
@@ -870,7 +870,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "20 m/s"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "VB = √(2 × 10 × 2 × 0,5) = √20 ≈ 4,5 m/s d'après la résolution (le PDF imprime l'unité « m/s² » par erreur)."
+            "explanation": "VB = √(2 × 10 × 2 × 0,5) = √20 ≈ 4,5 m/s."
           }
         }
       ],
@@ -912,7 +912,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "R + mg = m·ax"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Rx = 0 et Px = +mg·sinθ : c'est l'étape de projection de la résolution."
+          "explanation": "Rx = 0 et Px = +mg·sinθ, d'où mg·sinθ = m·ax."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p04_q4",
@@ -943,7 +943,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l02_centre_inertie_p04_q6",
           "type": "mcq",
-          "prompt": "La vitesse du mobile au point B (bas du banc de 2 m incliné à 30°) vaut environ :",
+          "prompt": "Un mobile part du repos en haut d'un banc de 2 m incliné à 30° et glisse sans frottement (g = 10 m/s²). Sa vitesse au point B, en bas du banc, vaut environ :",
           "options": [
             "2,2 m/s",
             "4,5 m/s",
@@ -951,7 +951,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "20 m/s"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "VB = √(2 × 10 × 2 × 0,5) = √20 ≈ 4,5 m/s d'après la résolution (le PDF imprime l'unité « m/s² » par erreur)."
+          "explanation": "VB = √(2 × 10 × 2 × 0,5) = √20 ≈ 4,5 m/s."
         }
       ]
     },
@@ -1259,7 +1259,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p06_q2",
             "type": "mcq",
-            "prompt": "La vitesse du solide au point B s'exprime par :",
+            "prompt": "Un solide part du repos en A sur un plan horizontal sans frottement ; une force horizontale constante F le pousse sur la distance L = AB. Sa vitesse au point B s'exprime par :",
             "options": [
               "$v_B = F \\times L/m$",
               "$v_B = \\sqrt{2FL/m}$",
@@ -1267,7 +1267,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
               "$v_B = 2FL/m$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'expression établie à la question 3.1 par le théorème de l'énergie cinétique."
+            "explanation": "Le TEC donne ½m·vB² = F·L, car les travaux du poids et de la réaction sont nuls : vB = √(2FL/m)."
           }
         },
         {
@@ -1372,7 +1372,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l02_centre_inertie_p06_q2",
           "type": "mcq",
-          "prompt": "La vitesse du solide au point B s'exprime par :",
+          "prompt": "Un solide part du repos en A sur un plan horizontal sans frottement ; une force horizontale constante F le pousse sur la distance L = AB. Sa vitesse au point B s'exprime par :",
           "options": [
             "$v_B = F \\times L/m$",
             "$v_B = \\sqrt{2FL/m}$",
@@ -1380,7 +1380,7 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "$v_B = 2FL/m$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'expression établie à la question 3.1 par le théorème de l'énergie cinétique."
+          "explanation": "Le TEC donne ½m·vB² = F·L, car les travaux du poids et de la réaction sont nuls : vB = √(2FL/m)."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p06_q3",

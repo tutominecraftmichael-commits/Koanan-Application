@@ -113,7 +113,7 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
               "Les spermatogonies"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Corrigé de l’exercice 1 de la leçon : la testostérone est produite par les cellules de Leydig."
+            "explanation": "La testostérone est produite par les cellules de Leydig, ou cellules interstitielles, situées entre les tubes séminifères."
           }
         },
         {
@@ -189,7 +189,7 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
             "Les spermatogonies"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Corrigé de l’exercice 1 de la leçon : la testostérone est produite par les cellules de Leydig."
+          "explanation": "La testostérone est produite par les cellules de Leydig, ou cellules interstitielles, situées entre les tubes séminifères."
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p01_q5",
@@ -216,13 +216,13 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Distinguer caractères primaires et secondaires chez la femelle",
-        "statement": "Parmi les organes trompe, ovaire, vésicule séminale, vagin et utérus, relève ceux qui se rapportent aux caractères sexuels primaires de la femme, selon le corrigé de la leçon.",
+        "statement": "Parmi les organes trompe, ovaire, vésicule séminale, vagin et utérus, relève ceux qui se rapportent aux caractères sexuels primaires de la femme.",
         "methodSteps": [
           "Les caractères sexuels primaires sont l’ensemble des voies génitales.",
           "Chez la femme, le vagin et l’utérus sont des voies génitales.",
           "La vésicule séminale est un organe mâle et l’ovaire est la gonade, non une voie génitale."
         ],
-        "conclusion": "Le corrigé retient le vagin et l’utérus comme caractères sexuels primaires de la femme."
+        "conclusion": "On retient le vagin et l’utérus comme caractères sexuels primaires de la femme ; la vésicule séminale est un organe masculin."
       },
       "structuredSteps": [
         {
@@ -602,7 +602,7 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Identifier les constituants d’une coupe de tubes séminifères",
-        "statement": "Sur une coupe transversale de tubes séminifères, les éléments numérotés comprennent la cellule interstitielle, la spermatogonie, les spermatocytes I et II, la spermatide et le spermatozoïde. Précise leurs rôles, d’après le corrigé de la leçon.",
+        "statement": "Sur une coupe transversale de tubes séminifères, on reconnaît la cellule interstitielle, la spermatogonie, les spermatocytes I et II, la spermatide et le spermatozoïde. Précise leurs rôles.",
         "methodSteps": [
           "La cellule interstitielle, ou cellule de Leydig, produit la testostérone.",
           "Spermatogonie, spermatocytes I et II et spermatide sont les étapes successives de la formation des gamètes mâles.",
@@ -795,7 +795,7 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Légender une coupe longitudinale d’ovaire",
-        "statement": "Sur le schéma d’une coupe d’ovaire, on doit légender les follicules et le corps jaune, puis expliquer le rôle de ces constituants, selon le corrigé de la leçon.",
+        "statement": "Sur le schéma d’une coupe d’ovaire, légende les follicules et le corps jaune, puis explique le rôle de ces constituants.",
         "methodSteps": [
           "Les follicules assurent la maturation et la libération des gamètes femelles, ainsi que la production des œstrogènes.",
           "Le corps jaune assure la production de la progestérone, qui intervient dans la gestation.",

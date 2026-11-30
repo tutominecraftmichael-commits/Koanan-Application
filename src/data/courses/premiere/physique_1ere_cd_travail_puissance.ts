@@ -486,7 +486,7 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
       "order": 3,
       "title": "Puissance d'une force constante",
       "summary": "La puissance moyenne est le travail divisé par la durée ; la puissance instantanée est le produit scalaire de la force par la vitesse.",
-      "conceptExplanation": "Une force $\\vec{F}$, effectuant un travail $W(\\vec{F})$ pendant la durée $\\Delta t$, développe une puissance moyenne $P_m = \\frac{W(\\vec{F})}{\\Delta t}$.\nLe travail s'exprime en joules (J), la durée en secondes (s) et la puissance moyenne en watts (symbole : W).\nPour un déplacement élémentaire pendant un temps très bref, la puissance est dite instantanée : elle vaut $P = \\vec{F} \\cdot \\vec{v}$, où $\\vec{v}$ est la vitesse instantanée du point d'application de la force.\nLa documentation ajoute que la puissance reflète la vitesse à laquelle un travail est fourni : à travail égal, le système le plus puissant est le plus rapide.",
+      "conceptExplanation": "Une force $\\vec{F}$, effectuant un travail $W(\\vec{F})$ pendant la durée $\\Delta t$, développe une puissance moyenne $P_m = \\frac{W(\\vec{F})}{\\Delta t}$.\nLe travail s'exprime en joules (J), la durée en secondes (s) et la puissance moyenne en watts (symbole : W).\nPour un déplacement élémentaire pendant un temps très bref, la puissance est dite instantanée : elle vaut $P = \\vec{F} \\cdot \\vec{v}$, où $\\vec{v}$ est la vitesse instantanée du point d'application de la force.\nLa puissance reflète la vitesse à laquelle un travail est fourni : à travail égal, le système le plus puissant est le plus rapide.",
       "keyRule": "Puissance moyenne : W divisé par Δt ; puissance instantanée : P = F · v.",
       "formulas": [
         {
@@ -622,7 +622,7 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "stepTitle": "Même travail, puissance différente",
           "stepTheme": "Même travail, puissance différente",
           "stepBadge": "Même travail, puissance différente",
-          "paragraphText": "La documentation le souligne : le même travail peut être effectué en marchant ou en courant, mais la puissance nécessaire est beaucoup plus grande dans le second cas.\nLa puissance tient compte de la durée, contrairement au travail seul.",
+          "paragraphText": "Le même travail peut être effectué en marchant ou en courant, mais la puissance nécessaire est beaucoup plus grande dans le second cas.\nLa puissance tient compte de la durée, contrairement au travail seul.",
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p03_q6",
             "type": "mcq",
@@ -634,7 +634,7 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
               "Celui dont la force est la plus faible"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "D'après la documentation, la puissance reflète la vitesse à laquelle un travail est fourni : à travail égal, le plus rapide est le plus puissant."
+            "explanation": "La puissance reflète la vitesse à laquelle un travail est fourni : à travail égal, le plus rapide est le plus puissant."
           }
         }
       ],
@@ -715,7 +715,7 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
             "Celui dont la force est la plus faible"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "D'après la documentation, la puissance reflète la vitesse à laquelle un travail est fourni : à travail égal, le plus rapide est le plus puissant."
+          "explanation": "La puissance reflète la vitesse à laquelle un travail est fourni : à travail égal, le plus rapide est le plus puissant."
         }
       ]
     },
@@ -860,11 +860,11 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "stepTitle": "Ne pas confondre travail de l'opérateur et travail de la tension",
           "stepTheme": "Ne pas confondre travail de l'opérateur et travail de la tension",
           "stepBadge": "Ne pas confondre travail de l'opérateur et travail de la tension",
-          "paragraphText": "Piège : pour le même allongement, le travail de l'opérateur est positif ($+\\frac{1}{2}kx^2$) et celui de la tension est négatif ($-\\frac{1}{2}kx^2$).\nDans l'activité, l'opérateur fournit donc +8·10⁻² J pendant que la tension effectue −8·10⁻² J.",
+          "paragraphText": "Piège : pour le même allongement, le travail de l'opérateur est positif ($+\\frac{1}{2}kx^2$) et celui de la tension est négatif ($-\\frac{1}{2}kx^2$).\nPour k = 25 N/m et un allongement de 8 cm, l'opérateur fournit donc +8·10⁻² J pendant que la tension effectue −8·10⁻² J.",
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p04_q6",
             "type": "mcq",
-            "prompt": "Le travail effectué par l'opérateur qui allonge le ressort de l'activité jusqu'à 8 cm vaut :",
+            "prompt": "Un opérateur allonge de 8 cm, depuis l'équilibre, un ressort de raideur k = 25 N/m. Le travail qu'il effectue vaut :",
             "options": [
               "$-8 \\times 10^{-2}$ J",
               "$0$ J",
@@ -872,7 +872,7 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
               "$+6{,}9 \\times 10^{-2}$ J"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le travail de l'opérateur est l'opposé de celui de la tension : W(F) = −W(T) = +8·10⁻² J (question 2 de l'activité)."
+            "explanation": "Le travail de l'opérateur est l'opposé de celui de la tension : W(F) = −W(T) = +½ × 25 × 0,08² = +8·10⁻² J."
           }
         }
       ],
@@ -945,7 +945,7 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l01_travail_puissance_p04_q6",
           "type": "mcq",
-          "prompt": "Le travail effectué par l'opérateur qui allonge le ressort de l'activité jusqu'à 8 cm vaut :",
+          "prompt": "Un opérateur allonge de 8 cm, depuis l'équilibre, un ressort de raideur k = 25 N/m. Le travail qu'il effectue vaut :",
           "options": [
             "$-8 \\times 10^{-2}$ J",
             "$0$ J",
@@ -953,7 +953,7 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
             "$+6{,}9 \\times 10^{-2}$ J"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le travail de l'opérateur est l'opposé de celui de la tension : W(F) = −W(T) = +8·10⁻² J (question 2 de l'activité)."
+          "explanation": "Le travail de l'opérateur est l'opposé de celui de la tension : W(F) = −W(T) = +½ × 25 × 0,08² = +8·10⁻² J."
         }
       ]
     },
@@ -1051,7 +1051,7 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "stepTitle": "Le travail de la tension : 5 750 J",
           "stepTheme": "Le travail de la tension : 5 750 J",
           "stepBadge": "Le travail de la tension : 5 750 J",
-          "paragraphText": "La tension de la corde est dirigée le long du déplacement : son travail est le produit de sa valeur par la distance parcourue.\nAvec T = 500 N et AB = 11,5 m, la résolution obtient un travail moteur de 5 750 J.",
+          "paragraphText": "La tension de la corde est dirigée le long du déplacement : son travail est le produit de sa valeur par la distance parcourue.\nAvec T = 500 N et AB = 11,5 m, on obtient un travail moteur de 5 750 J.",
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p05_q4",
             "type": "mcq",

@@ -370,14 +370,14 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
         {
           "stepNumber": 5,
           "stepKind": "methode",
-          "stepTitle": "Le calcul de l'activité 1 : E = 120 V/m",
-          "stepTheme": "Le calcul de l'activité 1 : E = 120 V/m",
-          "stepBadge": "Le calcul de l'activité 1 : E = 120 V/m",
-          "paragraphText": "Dans l'activité 1, les plaques sont distantes de d = 5 cm, soit 0,05 m, et la tension vaut U = 6 V.\nLa solution convertit la distance en mètres avant d'appliquer la formule du champ.",
+          "stepTitle": "Un calcul de champ : E = 120 V/m",
+          "stepTheme": "Un calcul de champ : E = 120 V/m",
+          "stepBadge": "Un calcul de champ : E = 120 V/m",
+          "paragraphText": "Exemple : des plaques distantes de d = 5 cm, soit 0,05 m, sont soumises à une tension U = 6 V.\nOn convertit la distance en mètres avant d'appliquer la formule du champ.",
           "exercise": {
             "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p02_q5",
             "type": "mcq",
-            "prompt": "Calcule le champ entre les plaques de l'activité 1 (U = 6 V, d = 5 cm) :",
+            "prompt": "Calcule le champ entre deux plaques parallèles soumises à U = 6 V et distantes de d = 5 cm :",
             "options": [
               "1,2 V/m",
               "30 V/m",
@@ -466,7 +466,7 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p02_q5",
           "type": "mcq",
-          "prompt": "Calcule le champ entre les plaques de l'activité 1 (U = 6 V, d = 5 cm) :",
+          "prompt": "Calcule le champ entre deux plaques parallèles soumises à U = 6 V et distantes de d = 5 cm :",
           "options": [
             "1,2 V/m",
             "30 V/m",
@@ -587,9 +587,9 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
         {
           "stepNumber": 4,
           "stepKind": "exemple",
-          "stepTitle": "L'électron de l'activité 2 : 3,84·10⁻¹⁹ J",
-          "stepTheme": "L'électron de l'activité 2 : 3,84·10⁻¹⁹ J",
-          "stepBadge": "L'électron de l'activité 2 : 3,84·10⁻¹⁹ J",
+          "stepTitle": "Le travail sur un électron : 3,84·10⁻¹⁹ J",
+          "stepTheme": "Le travail sur un électron : 3,84·10⁻¹⁹ J",
+          "stepBadge": "Le travail sur un électron : 3,84·10⁻¹⁹ J",
           "paragraphText": "Pour un électron allant de B vers A avec UAB = 2,4 V, on écrit $W = e \\times U_{AB}$ (car q·UBA = (−e)(−UAB)).\nLe calcul donne un travail positif : l'électron est attiré dans ce sens par la force électrostatique.",
           "exercise": {
             "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p03_q4",
@@ -971,7 +971,7 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
       "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p05",
       "order": 5,
       "title": "Application : le pendule électrostatique entre deux plaques",
-      "summary": "À l'équilibre du pendule, tan α = qE divisé par mg : la situation donne α = 38,66° et une tension du fil de 0,013 N.",
+      "summary": "À l'équilibre du pendule, tan α = qE divisé par mg : dans l'exemple étudié, on obtient α = 38,66° et une tension du fil de 0,013 N.",
       "conceptExplanation": "Exemple : une charge positive q = 8·10⁻⁸ C, de masse m = 1 g, est suspendue à un fil entre deux plaques parallèles distantes de d = 10 cm et soumises à une tension de valeur absolue |U| = 10⁴ V (g = 10 N/kg).\nLe champ $\\vec{E}$ étant orienté dans le sens des potentiels décroissants, de la plaque B vers la plaque A, on a VB > VA, donc UAB = VA − VB < 0.\nLa valeur du champ vaut $E = \\frac{|U|}{d} = 10^5$ V/m.\nÀ l'équilibre, la somme des forces (poids, tension du fil, force électrostatique) est nulle ; les projections donnent $\\tan\\alpha = \\frac{qE}{mg}$, soit α = 38,66°, et la tension du fil vaut $T = \\frac{mg}{\\cos\\alpha} = 0{,}013$ N.",
       "keyRule": "Pendule électrostatique à l'équilibre : tan α = qE/(mg) — comparer la force électrostatique au poids.",
       "formulas": [
@@ -1000,9 +1000,9 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
         {
           "stepNumber": 1,
           "stepKind": "piege",
-          "stepTitle": "Le signe de la ddp UAB dans la situation",
-          "stepTheme": "Le signe de la ddp UAB dans la situation",
-          "stepBadge": "Le signe de la ddp UAB dans la situation",
+          "stepTitle": "Le signe de la ddp UAB",
+          "stepTheme": "Le signe de la ddp UAB",
+          "stepBadge": "Le signe de la ddp UAB",
           "paragraphText": "Piège : un énoncé donne souvent la valeur absolue de la tension, mais la ddp UAB possède un signe qu'il faut déterminer.\nLe champ $\\vec{E}$ est orienté dans le sens des potentiels décroissants : s'il va de la plaque B vers la plaque A, on en déduit VB > VA.\nDonc VA − VB < 0 et la différence de potentiel UAB est négative.",
           "exercise": {
             "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p05_q1",
@@ -1015,7 +1015,7 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
               "Impossible à déterminer"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la réponse de la résolution (question 1.1) : E étant dans le sens des potentiels décroissants, VB > VA donc UAB < 0."
+            "explanation": "E étant dans le sens des potentiels décroissants, VB > VA, donc UAB = VA − VB < 0."
           }
         },
         {
@@ -1028,7 +1028,7 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           "exercise": {
             "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p05_q2",
             "type": "mcq",
-            "prompt": "La valeur du champ entre les plaques de la situation (|U| = 10⁴ V, d = 10 cm) vaut :",
+            "prompt": "La valeur du champ entre deux plaques parallèles soumises à |U| = 10⁴ V et distantes de d = 10 cm vaut :",
             "options": [
               "$10^{3}$ V/m",
               "$10^{4}$ V/m",
@@ -1057,7 +1057,7 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
               "Le poids est nul"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la condition d'équilibre écrite dans la résolution : la somme des trois forces est le vecteur nul."
+            "explanation": "À l'équilibre, la somme vectorielle des trois forces (poids, tension du fil, force électrostatique) est le vecteur nul."
           }
         },
         {
@@ -1099,7 +1099,7 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
               "0,100 N"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "T = mg divisé par cos α = 0,01 divisé par cos 38,66°, soit environ 0,013 N (résolution de la situation)."
+            "explanation": "T = mg divisé par cos α = 0,01 divisé par cos 38,66°, soit environ 0,013 N."
           }
         },
         {
@@ -1136,12 +1136,12 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
             "Impossible à déterminer"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la réponse de la résolution (question 1.1) : E étant dans le sens des potentiels décroissants, VB > VA donc UAB < 0."
+          "explanation": "E étant dans le sens des potentiels décroissants, VB > VA, donc UAB = VA − VB < 0."
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p05_q2",
           "type": "mcq",
-          "prompt": "La valeur du champ entre les plaques de la situation (|U| = 10⁴ V, d = 10 cm) vaut :",
+          "prompt": "La valeur du champ entre deux plaques parallèles soumises à |U| = 10⁴ V et distantes de d = 10 cm vaut :",
           "options": [
             "$10^{3}$ V/m",
             "$10^{4}$ V/m",
@@ -1162,7 +1162,7 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
             "Le poids est nul"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la condition d'équilibre écrite dans la résolution : la somme des trois forces est le vecteur nul."
+          "explanation": "À l'équilibre, la somme vectorielle des trois forces (poids, tension du fil, force électrostatique) est le vecteur nul."
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p05_q4",
@@ -1188,7 +1188,7 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
             "0,100 N"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "T = mg divisé par cos α = 0,01 divisé par cos 38,66°, soit environ 0,013 N (résolution de la situation)."
+          "explanation": "T = mg divisé par cos α = 0,01 divisé par cos 38,66°, soit environ 0,013 N."
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p05_q6",

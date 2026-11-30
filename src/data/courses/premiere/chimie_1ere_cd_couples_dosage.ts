@@ -356,7 +356,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "stepTitle": "L'application : l'alcooltest",
           "stepTheme": "L'application : l'alcooltest",
           "stepBadge": "L'application : l'alcooltest",
-          "paragraphText": "La situation d'apprentissage présente l'alcooltest utilisé par les forces de l'ordre.\nIl repose sur la réaction d'oxydoréduction entre l'éthanol expiré et l'ion dichromate, dont la couleur change.",
+          "paragraphText": "Les forces de l'ordre utilisent l'alcooltest pour contrôler les conducteurs.\nIl repose sur la réaction d'oxydoréduction entre l'éthanol expiré et l'ion dichromate, dont la couleur change.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p02_q4",
             "type": "mcq",
@@ -368,7 +368,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
               "Les ions dichromate $Cr_2O_7^{2-}$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C'est l'information de la revue scientifique citée au début de la leçon."
+            "explanation": "L'éthanol réduit les ions dichromate (orange) en ions chrome III (verts) : ce changement de couleur révèle l'alcool."
           }
         },
         {
@@ -465,7 +465,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
             "Les ions dichromate $Cr_2O_7^{2-}$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C'est l'information de la revue scientifique citée au début de la leçon."
+          "explanation": "L'éthanol réduit les ions dichromate (orange) en ions chrome III (verts) : ce changement de couleur révèle l'alcool."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p02_q5",
@@ -847,7 +847,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "stepTitle": "L'équivalence d'un titrage",
           "stepTheme": "L'équivalence d'un titrage",
           "stepBadge": "L'équivalence d'un titrage",
-          "paragraphText": "La documentation de la leçon définit l'équivalence comme l'état du système pour lequel les réactifs sont introduits dans les proportions stœchiométriques.\nC'est à cet instant précis que le bilan molaire devient exploitable.",
+          "paragraphText": "L'équivalence est l'état du système pour lequel les réactifs sont introduits dans les proportions stœchiométriques.\nC'est à cet instant précis que le bilan molaire devient exploitable.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p04_q5",
             "type": "mcq",
@@ -859,7 +859,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
               "En quantités égales en masse"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition donnée dans la documentation de la leçon."
+            "explanation": "À l'équivalence, les réactifs ont été mélangés dans les proportions stœchiométriques : ni l'un ni l'autre n'est en excès."
           }
         },
         {
@@ -868,7 +868,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "stepTitle": "Les qualités de la réaction de dosage",
           "stepTheme": "Les qualités de la réaction de dosage",
           "stepBadge": "Les qualités de la réaction de dosage",
-          "paragraphText": "Piège signalé par la documentation : la réaction support d'un titrage doit être totale, rapide et spécifique de l'espèce titrée.\nUne réaction lente ou incomplète fausserait le volume équivalent.",
+          "paragraphText": "Piège : la réaction support d'un titrage doit être totale, rapide et spécifique de l'espèce titrée.\nUne réaction lente ou incomplète fausserait le volume équivalent.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p04_q6",
             "type": "mcq",
@@ -880,7 +880,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
               "Une simple dissolution"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Ce sont les trois qualités exigées dans la documentation de la leçon."
+            "explanation": "Totale, rapide et spécifique : sinon le volume équivalent serait faux."
           }
         }
       ],
@@ -948,7 +948,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
             "En quantités égales en masse"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition donnée dans la documentation de la leçon."
+          "explanation": "À l'équivalence, les réactifs ont été mélangés dans les proportions stœchiométriques : ni l'un ni l'autre n'est en excès."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p04_q6",
@@ -961,7 +961,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
             "Une simple dissolution"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Ce sont les trois qualités exigées dans la documentation de la leçon."
+          "explanation": "Totale, rapide et spécifique : sinon le volume équivalent serait faux."
         }
       ]
     },

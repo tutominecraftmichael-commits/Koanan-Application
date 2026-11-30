@@ -480,7 +480,7 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
       "keyRule": "Capitaux et information circulent en permanence, mais leur maîtrise reste concentrée dans les pays de la triade.",
       "formulas": [],
       "workedExample": {
-        "title": "Juger des affirmations sur les flux (activité 1)",
+        "title": "Juger des affirmations sur les flux",
         "statement": "Réponds par vrai ou faux : 1) La mondialisation bloque les flux de capitaux et l'information. 2) La circulation en permanence de l'information est le fait de la mondialisation. 3) Les pays développés détiennent plus de 70 % du commerce international.",
         "methodSteps": [
           "Affirmation 1 : fausse, la mondialisation développe au contraire ces flux.",
@@ -707,13 +707,13 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
       "keyRule": "Avantage central : des marchés plus vastes et des technologies diffusées, qui peuvent faire reculer la pauvreté dans les pays qui s'intègrent.",
       "formulas": [],
       "workedExample": {
-        "title": "Classer avantages et inconvénients (exercice 1)",
+        "title": "Classer avantages et inconvénients",
         "statement": "Classe : augmentation des flux financiers, diffusion rapide de la technologie, réduction du temps et des délais dans les échanges, marginalisation de l'Afrique dans le commerce international, hégémonie de la triade, perte d'identité culturelle due à la fusion des cultures.",
         "methodSteps": [
           "Avantages : augmentation des flux financiers, diffusion rapide de la technologie, réduction du temps et des délais dans les échanges.",
           "Inconvénients : marginalisation de l'Afrique dans le commerce international, hégémonie de la triade, perte d'identité culturelle due à la fusion des cultures."
         ],
-        "conclusion": "L'exercice de classement résume le bilan de la leçon : des gains réels, mais inégalement partagés."
+        "conclusion": "Avantages : flux financiers accrus, diffusion rapide de la technologie, échanges plus rapides ; inconvénients : marginalisation de l'Afrique, hégémonie de la triade, perte d'identité culturelle. Les gains sont réels, mais inégalement partagés."
       },
       "structuredSteps": [
         {
@@ -806,11 +806,11 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           "stepTitle": "Dire que la mondialisation rend les économies indépendantes",
           "stepTheme": "Dire que la mondialisation rend les économies indépendantes",
           "stepBadge": "Dire que la mondialisation rend les économies indépendantes",
-          "paragraphText": "Piège, tiré de l'activité 2 : la mondialisation ne rend pas les économies nationales indépendantes des réseaux d'échanges mondiaux.\nElle les rend au contraire dépendantes de ces réseaux, ce que la conclusion confirme par l'interdépendance.",
+          "paragraphText": "Piège : la mondialisation ne rend pas les économies nationales indépendantes des réseaux d'échanges mondiaux.\nElle les rend au contraire dépendantes de ces réseaux : c'est l'interdépendance.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p04_q5",
             "type": "mcq",
-            "prompt": "Quelle affirmation est fausse selon l'activité de la leçon ?",
+            "prompt": "Quelle affirmation sur la mondialisation est fausse ?",
             "options": [
               "La mondialisation permet d'augmenter le volume des exportations des États dynamiques",
               "La mondialisation permet une expansion rapide des échanges",
@@ -899,7 +899,7 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p04_q5",
           "type": "mcq",
-          "prompt": "Quelle affirmation est fausse selon l'activité de la leçon ?",
+          "prompt": "Quelle affirmation sur la mondialisation est fausse ?",
           "options": [
             "La mondialisation permet d'augmenter le volume des exportations des États dynamiques",
             "La mondialisation permet une expansion rapide des échanges",
@@ -934,7 +934,7 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Expliquer la concentration des échanges au Nord",
-        "statement": "Un économiste affirme, dans la situation d'évaluation, que les pays du Nord réalisent et concentrent l'essentiel des échanges commerciaux de la planète. Explique ce passage avec les chiffres de la leçon.",
+        "statement": "Un économiste affirme que les pays du Nord réalisent et concentrent l'essentiel des échanges commerciaux de la planète. Explique ce passage, sachant que les pays développés détiennent plus de 70 % du commerce international.",
         "methodSteps": [
           "Les trois pôles de la triade (États-Unis, Union européenne, Japon) réalisent 70 % du commerce international.",
           "Les seuls échanges entre développés constituent la moitié des échanges mondiaux.",
@@ -962,7 +962,7 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
               "Des pays émergents d'Asie"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la composition rappelée dans l'activité d'application 1."
+            "explanation": "La triade réunit les États-Unis, l'Union européenne et le Japon, centres du commerce, de la finance et des décisions."
           }
         },
         {
@@ -1083,7 +1083,7 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
             "Des pays émergents d'Asie"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la composition rappelée dans l'activité d'application 1."
+          "explanation": "La triade réunit les États-Unis, l'Union européenne et le Japon, centres du commerce, de la finance et des décisions."
         },
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p05_q2",
