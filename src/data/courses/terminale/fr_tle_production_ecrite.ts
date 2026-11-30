@@ -22,7 +22,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
       "order": 1,
       "title": "Analyser le sujet : l'information et la consigne",
       "summary": "Découper un sujet de production écrite en ses deux parties : l'information et la consigne.",
-      "conceptExplanation": "La séance 1 de la production écrite apprend à analyser le sujet avant toute rédaction. Le sujet étudié est le suivant : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ».\nL'analyse distingue les différentes parties du sujet.\n• L'information : « Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ».\n• La consigne : « vous étayerez cette affirmation ».\nLe sujet précise aussi la forme attendue du travail : un développement organisé et argumenté.",
+      "conceptExplanation": "En production écrite, on apprend d'abord à analyser le sujet avant toute rédaction. Exemple de sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ».\nL'analyse distingue les différentes parties du sujet.\n• L'information : « Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ».\n• La consigne : « vous étayerez cette affirmation ».\nLe sujet précise aussi la forme attendue du travail : un développement organisé et argumenté.",
       "keyRule": "Tout sujet de production écrite se découpe en deux parties : l'information (ce qui est affirmé) et la consigne (ce qu'il faut en faire).",
       "formulas": [],
       "workedExample": {
@@ -147,19 +147,19 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "stepTitle": "L'affirmation d'IMANI Ghana",
           "stepTheme": "L'affirmation d'IMANI Ghana",
           "stepBadge": "L'affirmation d'IMANI Ghana",
-          "paragraphText": "L'affirmation à étayer est empruntée au texte 1 de la leçon sur le résumé.\nSon auteur est IMANI Ghana, dans un extrait de la revue « Contrepoints » du 12 février 2014 : c'est aussi la thèse de ce texte.",
+          "paragraphText": "L'affirmation à étayer est d'IMANI Ghana, dans un article de la revue « Contrepoints » du 12 février 2014 sur l'immigration clandestine.\nC'est aussi la thèse de cet article.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p01_q6",
             "type": "mcq",
-            "prompt": "De qui est l'affirmation que le sujet demande d'étayer ?",
+            "prompt": "Le sujet demande d'étayer l'affirmation « Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». De qui est cette affirmation ?",
             "options": [
               "De Clément WINSAVI",
               "D'IMANI Ghana",
-              "De l'auteur du texte 2",
+              "D'un article sur la dépigmentation",
               "Du journal Fraternité Matin"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le sujet attribue l'affirmation à IMANI Ghana. Clément WINSAVI est l'auteur du texte 2, sur la dépigmentation."
+            "explanation": "Le sujet attribue l'affirmation à IMANI Ghana. Clément WINSAVI, lui, a écrit sur la dépigmentation."
           }
         }
       ],
@@ -232,15 +232,15 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p01_q6",
           "type": "mcq",
-          "prompt": "De qui est l'affirmation que le sujet demande d'étayer ?",
+          "prompt": "Le sujet demande d'étayer l'affirmation « Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». De qui est cette affirmation ?",
           "options": [
             "De Clément WINSAVI",
             "D'IMANI Ghana",
-            "De l'auteur du texte 2",
+            "D'un article sur la dépigmentation",
             "Du journal Fraternité Matin"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le sujet attribue l'affirmation à IMANI Ghana. Clément WINSAVI est l'auteur du texte 2, sur la dépigmentation."
+          "explanation": "Le sujet attribue l'affirmation à IMANI Ghana. Clément WINSAVI, lui, a écrit sur la dépigmentation."
         }
       ]
     },
@@ -249,7 +249,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
       "order": 2,
       "title": "Comprendre le sujet : thème, thèse et mots-clés",
       "summary": "Dégager le thème et la thèse du sujet, puis définir ses mots-clés.",
-      "conceptExplanation": "Après le découpage du sujet, la séance 1 passe à sa compréhension. Trois éléments sont dégagés.\n• Le thème : l'immigration clandestine.\n• La thèse : « Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ».\n• Les mots-clés, définis un à un : pauvreté, c'est l'état d'indigence, le dénuement ; moyen le plus efficace, c'est ce qui peut résoudre une situation ; immigration, c'est l'exil, l'exode, le déplacement. Le mot Afrique figure aussi parmi les mots-clés du sujet.",
+      "conceptExplanation": "Après le découpage du sujet, on passe à sa compréhension. Trois éléments sont dégagés.\n• Le thème : l'immigration clandestine.\n• La thèse : « Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ».\n• Les mots-clés, définis un à un : pauvreté, c'est l'état d'indigence, le dénuement ; moyen le plus efficace, c'est ce qui peut résoudre une situation ; immigration, c'est l'exil, l'exode, le déplacement. Le mot Afrique figure aussi parmi les mots-clés du sujet.",
       "keyRule": "Comprendre un sujet, c'est nommer son thème, formuler sa thèse et définir chacun de ses mots-clés.",
       "formulas": [],
       "workedExample": {
@@ -355,7 +355,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "stepTitle": "Confondre le thème et la thèse",
           "stepTheme": "Confondre le thème et la thèse",
           "stepBadge": "Confondre le thème et la thèse",
-          "paragraphText": "Piège déjà rencontré dans le résumé et valable ici : donner la thèse quand on demande le thème, ou l'inverse.\nLe thème tient en quelques mots (l'immigration clandestine) ; la thèse est la phrase complète que le sujet demande d'étayer.",
+          "paragraphText": "Piège, déjà rencontré dans le résumé de texte : donner la thèse quand on demande le thème, ou l'inverse.\nLe thème tient en quelques mots (l'immigration clandestine) ; la thèse est la phrase complète que le sujet demande d'étayer.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p02_q5",
             "type": "mcq",
@@ -478,12 +478,12 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
       "order": 3,
       "title": "Rechercher les idées pour étayer l'affirmation",
       "summary": "Trouver les idées qui soutiennent l'affirmation, regroupées au plan social, au plan économique et au plan politique.",
-      "conceptExplanation": "La séance 2 commence par la recherche des idées : pour étayer l'affirmation d'IMANI Ghana, la leçon recherche des idées qui montrent comment réduire la pauvreté en Afrique, regroupées en trois plans.\n• Au plan social : il faut former les jeunes ; favoriser l'entrepreneuriat ; assouplir les conditions d'embauche.\n• Au plan économique : acheter les matières premières à leur juste prix ; répartir équitablement les ressources ; créer des emplois.\n• Au plan politique : pratiquer la vraie démocratie ; adopter une volonté politique d'insertion des jeunes.\nToutes ces idées convergent : en réduisant la pauvreté, notamment celle des jeunes, on retire aux candidats à l'exode leur principale raison de partir.",
+      "conceptExplanation": "On recherche ensuite les idées : pour étayer l'affirmation d'IMANI Ghana, on cherche des idées qui montrent comment réduire la pauvreté en Afrique, regroupées en trois plans.\n• Au plan social : il faut former les jeunes ; favoriser l'entrepreneuriat ; assouplir les conditions d'embauche.\n• Au plan économique : acheter les matières premières à leur juste prix ; répartir équitablement les ressources ; créer des emplois.\n• Au plan politique : pratiquer la vraie démocratie ; adopter une volonté politique d'insertion des jeunes.\nToutes ces idées convergent : en réduisant la pauvreté, notamment celle des jeunes, on retire aux candidats à l'exode leur principale raison de partir.",
       "keyRule": "Les idées pour étayer se recherchent par plans : social, économique et politique.",
       "formulas": [],
       "workedExample": {
-        "title": "Rechercher les idées du sujet d'IMANI Ghana",
-        "statement": "Pour étayer l'affirmation selon laquelle réduire la pauvreté est le moyen le plus efficace contre l'immigration clandestine, recherche les idées plan par plan, comme dans la séance 2.",
+        "title": "Rechercher les idées pour étayer l'affirmation d'IMANI Ghana",
+        "statement": "Pour étayer l'affirmation selon laquelle réduire la pauvreté est le moyen le plus efficace contre l'immigration clandestine, recherche des idées au plan social, au plan économique et au plan politique.",
         "methodSteps": [
           "Au plan social : former les jeunes, favoriser l'entrepreneuriat, assouplir les conditions d'embauche.",
           "Au plan économique : acheter les matières premières à leur juste prix, répartir équitablement les ressources, créer des emplois.",
@@ -504,13 +504,13 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
             "type": "mcq",
             "prompt": "À quoi sert la recherche des idées dans la production écrite de la leçon ?",
             "options": [
-              "À recopier les idées du texte support",
+              "À recopier les idées d'un texte",
               "À trouver les idées qui étayent l'affirmation du sujet",
               "À définir les mots-clés du sujet",
               "À compter les mots du développement"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La séance 2 recherche les idées qui soutiennent l'affirmation : former les jeunes, créer des emplois, répartir les ressources, etc."
+            "explanation": "On recherche les idées qui soutiennent l'affirmation : former les jeunes, créer des emplois, répartir les ressources, etc."
           }
         },
         {
@@ -582,7 +582,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "stepTitle": "Une idée hors du sujet n'étaye rien",
           "stepTheme": "Une idée hors du sujet n'étaye rien",
           "stepBadge": "Une idée hors du sujet n'étaye rien",
-          "paragraphText": "Piège : remplir sa recherche d'idées qui décrivent le texte au lieu d'étayer l'affirmation.\nRaconter la traversée des clandestins vers les Canaries illustre le texte 1, mais ne montre pas que réduire la pauvreté lutte contre l'immigration clandestine.",
+          "paragraphText": "Piège : remplir sa recherche d'idées qui décrivent un texte au lieu d'étayer l'affirmation.\nRaconter la traversée des clandestins vers les Canaries décrit l'immigration, mais ne montre pas que réduire la pauvreté lutte contre l'immigration clandestine.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p03_q5",
             "type": "mcq",
@@ -594,7 +594,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
               "Créer des emplois"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Cette idée décrit le texte support sans soutenir l'affirmation. Les idées retenues doivent montrer comment la réduction de la pauvreté retient les jeunes."
+            "explanation": "Cette idée décrit l'immigration sans soutenir l'affirmation. Les idées retenues doivent montrer comment la réduction de la pauvreté retient les jeunes."
           }
         },
         {
@@ -625,13 +625,13 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "type": "mcq",
           "prompt": "À quoi sert la recherche des idées dans la production écrite de la leçon ?",
           "options": [
-            "À recopier les idées du texte support",
+            "À recopier les idées d'un texte",
             "À trouver les idées qui étayent l'affirmation du sujet",
             "À définir les mots-clés du sujet",
             "À compter les mots du développement"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La séance 2 recherche les idées qui soutiennent l'affirmation : former les jeunes, créer des emplois, répartir les ressources, etc."
+          "explanation": "On recherche les idées qui soutiennent l'affirmation : former les jeunes, créer des emplois, répartir les ressources, etc."
         },
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p03_q2",
@@ -683,7 +683,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
             "Créer des emplois"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Cette idée décrit le texte support sans soutenir l'affirmation. Les idées retenues doivent montrer comment la réduction de la pauvreté retient les jeunes."
+          "explanation": "Cette idée décrit l'immigration sans soutenir l'affirmation. Les idées retenues doivent montrer comment la réduction de la pauvreté retient les jeunes."
         },
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p03_q6",
@@ -705,12 +705,12 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
       "order": 4,
       "title": "Organiser l'argumentation en un développement ordonné",
       "summary": "Classer les idées recherchées en parties numérotées pour former le plan du développement organisé et argumenté.",
-      "conceptExplanation": "La deuxième partie de la séance 2 est l'organisation des idées : les idées recherchées sont rangées en parties numérotées, qui forment le plan du développement.\n• Première partie, au plan social : former les jeunes, favoriser l'entrepreneuriat, assouplir les conditions d'embauche.\n• Deuxième partie, au plan économique : acheter les matières premières à leur juste prix, répartir équitablement les ressources, créer des emplois.\n• Troisième partie, au plan politique : pratiquer la vraie démocratie, adopter une volonté politique d'insertion des jeunes.\nC'est cette organisation qui donne au devoir la forme demandée par le sujet : un développement organisé et argumenté. L'évaluation de la leçon demande d'appliquer la même démarche à un autre sujet : rechercher et organiser les idées pour étayer une affirmation de Clément WINSAVI sur la peau naturelle.",
+      "conceptExplanation": "On organise ensuite les idées : les idées recherchées sont rangées en parties numérotées, qui forment le plan du développement.\n• Première partie, au plan social : former les jeunes, favoriser l'entrepreneuriat, assouplir les conditions d'embauche.\n• Deuxième partie, au plan économique : acheter les matières premières à leur juste prix, répartir équitablement les ressources, créer des emplois.\n• Troisième partie, au plan politique : pratiquer la vraie démocratie, adopter une volonté politique d'insertion des jeunes.\nC'est cette organisation qui donne au devoir la forme demandée par le sujet : un développement organisé et argumenté. On peut appliquer la même démarche à un autre sujet, par exemple étayer une affirmation de Clément WINSAVI sur la peau naturelle.",
       "keyRule": "Organiser, c'est ranger les idées en parties numérotées, une partie par plan : social, économique, puis politique.",
       "formulas": [],
       "workedExample": {
-        "title": "Organiser les idées du sujet d'IMANI Ghana",
-        "statement": "À partir des idées recherchées dans la séance 2, construis le plan organisé du développement qui étaye l'affirmation d'IMANI Ghana.",
+        "title": "Organiser les idées pour étayer l'affirmation d'IMANI Ghana",
+        "statement": "Les idées trouvées sont : former les jeunes, favoriser l'entrepreneuriat, assouplir les conditions d'embauche, acheter les matières premières à leur juste prix, répartir équitablement les ressources, créer des emplois, pratiquer la vraie démocratie, adopter une volonté politique d'insertion des jeunes. Construis le plan organisé du développement.",
         "methodSteps": [
           "Première partie, au plan social : il faut former les jeunes, favoriser l'entrepreneuriat et assouplir les conditions d'embauche.",
           "Deuxième partie, au plan économique : acheter les matières premières à leur juste prix, répartir équitablement les ressources et créer des emplois.",
@@ -800,28 +800,28 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
               "Une analyse du sujet"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La séance 2 distingue la recherche des idées et leur organisation : sans parties numérotées par plan, l'organisation n'est pas faite."
+            "explanation": "La recherche des idées et leur organisation sont deux étapes : sans parties numérotées par plan, l'organisation n'est pas faite."
           }
         },
         {
           "stepNumber": 5,
           "stepKind": "exemple",
-          "stepTitle": "Le sujet d'évaluation sur la peau naturelle",
-          "stepTheme": "Le sujet d'évaluation sur la peau naturelle",
-          "stepBadge": "Le sujet d'évaluation sur la peau naturelle",
-          "paragraphText": "L'évaluation de la séance 2 propose un second sujet, tiré du texte 2 : dans un article publié dans le journal Fraternité Matin du 09 octobre 2013, Clément WINSAVI déclare : « la peau naturelle est belle, solide et n'a pas besoin de ces produits dégradants qui ne font que l'intoxiquer ».\nLa consigne demande, dans un développement organisé et illustré, d'étayer cette affirmation, après avoir recherché et organisé les idées du texte 2.",
+          "stepTitle": "Un second sujet : la peau naturelle",
+          "stepTheme": "Un second sujet : la peau naturelle",
+          "stepBadge": "Un second sujet : la peau naturelle",
+          "paragraphText": "Exemple de second sujet : dans un article publié dans le journal Fraternité Matin du 09 octobre 2013, Clément WINSAVI déclare : « la peau naturelle est belle, solide et n'a pas besoin de ces produits dégradants qui ne font que l'intoxiquer ».\nLa consigne demande, dans un développement organisé et illustré, d'étayer cette affirmation, après avoir recherché et organisé les idées.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p04_q5",
             "type": "mcq",
-            "prompt": "Que demande l'évaluation de la séance 2 ?",
+            "prompt": "Un sujet demande, dans un développement organisé et illustré, d'étayer l'affirmation de Clément WINSAVI : « la peau naturelle est belle, solide et n'a pas besoin de ces produits dégradants ». Que faut-il faire ?",
             "options": [
-              "Résumer le texte 2 au quart de son volume",
+              "Résumer l'article au quart de son volume",
               "Rechercher et organiser les idées pour étayer l'affirmation de Clément WINSAVI sur la peau naturelle",
-              "Reformuler la thèse du texte 1",
-              "Dégager la structure du texte 2"
+              "Reformuler la thèse d'IMANI Ghana",
+              "Dégager la structure de l'article"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'évaluation transfère la démarche de la production écrite au sujet de WINSAVI : rechercher et organiser les idées pour étayer son affirmation."
+            "explanation": "On applique la démarche de la production écrite : rechercher, puis organiser les idées qui étayent l'affirmation."
           }
         },
         {
@@ -830,11 +830,11 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "stepTitle": "La démarche complète des deux séances",
           "stepTheme": "La démarche complète des deux séances",
           "stepBadge": "La démarche complète des deux séances",
-          "paragraphText": "La production écrite de la leçon suit une démarche enchaînée.\n• Séance 1 : analyser le sujet, c'est-à-dire ses parties, puis le comprendre grâce au thème, à la thèse et aux mots-clés.\n• Séance 2 : rechercher les idées, puis les organiser en parties.",
+          "paragraphText": "La production écrite suit une démarche enchaînée.\n• D'abord : analyser le sujet, c'est-à-dire ses parties, puis le comprendre grâce au thème, à la thèse et aux mots-clés.\n• Ensuite : rechercher les idées, puis les organiser en parties.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p04_q6",
             "type": "mcq",
-            "prompt": "Quelle est la première étape de la démarche de production écrite dans la leçon ?",
+            "prompt": "Quelle est la première étape de la démarche de production écrite ?",
             "options": [
               "Organiser les idées en parties",
               "Rechercher les idées au plan économique",
@@ -842,7 +842,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
               "Analyser le sujet"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "La séance 1 est entièrement consacrée à l'analyse du sujet ; la recherche et l'organisation des idées viennent en séance 2."
+            "explanation": "On analyse d'abord le sujet ; la recherche et l'organisation des idées viennent ensuite."
           }
         }
       ],
@@ -897,25 +897,25 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
             "Une analyse du sujet"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La séance 2 distingue la recherche des idées et leur organisation : sans parties numérotées par plan, l'organisation n'est pas faite."
+          "explanation": "La recherche des idées et leur organisation sont deux étapes : sans parties numérotées par plan, l'organisation n'est pas faite."
         },
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p04_q5",
           "type": "mcq",
-          "prompt": "Que demande l'évaluation de la séance 2 ?",
+          "prompt": "Un sujet demande, dans un développement organisé et illustré, d'étayer l'affirmation de Clément WINSAVI : « la peau naturelle est belle, solide et n'a pas besoin de ces produits dégradants ». Que faut-il faire ?",
           "options": [
-            "Résumer le texte 2 au quart de son volume",
+            "Résumer l'article au quart de son volume",
             "Rechercher et organiser les idées pour étayer l'affirmation de Clément WINSAVI sur la peau naturelle",
-            "Reformuler la thèse du texte 1",
-            "Dégager la structure du texte 2"
+            "Reformuler la thèse d'IMANI Ghana",
+            "Dégager la structure de l'article"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'évaluation transfère la démarche de la production écrite au sujet de WINSAVI : rechercher et organiser les idées pour étayer son affirmation."
+          "explanation": "On applique la démarche de la production écrite : rechercher, puis organiser les idées qui étayent l'affirmation."
         },
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p04_q6",
           "type": "mcq",
-          "prompt": "Quelle est la première étape de la démarche de production écrite dans la leçon ?",
+          "prompt": "Quelle est la première étape de la démarche de production écrite ?",
           "options": [
             "Organiser les idées en parties",
             "Rechercher les idées au plan économique",
@@ -923,7 +923,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
             "Analyser le sujet"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "La séance 1 est entièrement consacrée à l'analyse du sujet ; la recherche et l'organisation des idées viennent en séance 2."
+          "explanation": "On analyse d'abord le sujet ; la recherche et l'organisation des idées viennent ensuite."
         }
       ]
     }
