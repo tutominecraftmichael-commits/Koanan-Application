@@ -185,12 +185,14 @@ export const PlansSheet: React.FC<Props> = ({ currentTier, endsAt, provisional, 
             </div>
           )}
 
-          {/* 2. KONAN FAMILLE — bientôt (rien n'est vendu tant que le suivi WhatsApp n'existe pas) */}
+          {/* 2. KONAN FAMILLE — bientôt (rien n'est vendu tant que le suivi WhatsApp n'existe pas).
+              Forfait semestriel uniquement : la carte n'apparaît PAS dans l'onglet Mensuel (choix du fondateur). */}
+          {semester && (
           <div className="relative pt-3">
             <span className="absolute top-0 left-1/2 -translate-x-1/2 z-[1] inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-wider whitespace-nowrap bg-sky-50 text-sky-800 border border-sky-300 dark:bg-[#0A1A24] dark:text-cyan-300 dark:border-cyan-400/50">
               <MessageCircle className="w-3.5 h-3.5" /> Pack 4 places — WhatsApp parents
             </span>
-            <div className={`rounded-3xl p-5 border border-sky-300 bg-gradient-to-br from-sky-50 to-white dark:border-cyan-400/30 dark:from-cyan-400/[0.06] dark:to-white/[0.01] ${semester ? '' : 'opacity-70'}`}>
+            <div className="rounded-3xl p-5 border border-sky-300 bg-gradient-to-br from-sky-50 to-white dark:border-cyan-400/30 dark:from-cyan-400/[0.06] dark:to-white/[0.01]">
               <div className="flex items-start justify-between gap-3">
                 <h3 className="text-lg font-black text-slate-900 dark:text-white">KONAN Famille</h3>
                 <div className="flex items-center gap-1.5 shrink-0" aria-hidden="true">
@@ -207,19 +209,18 @@ export const PlansSheet: React.FC<Props> = ({ currentTier, endsAt, provisional, 
                   </span>
                 </div>
               </div>
-              <Price amount={FAMILY_PRICE} per="semestre" muted={!semester} />
+              <Price amount={FAMILY_PRICE} per="semestre" />
               <p className="mt-1 text-[12px] text-slate-500 dark:text-slate-400">
-                {semester
-                  ? `Soit ${formatFcfa(FAMILY_PRICE / FAMILY_SEATS)} F par place • Forfait semestriel unique`
-                  : 'Uniquement en forfait semestriel'}
+                {`Soit ${formatFcfa(FAMILY_PRICE / FAMILY_SEATS)} F par place • Forfait semestriel unique`}
               </p>
-              <FeatureList items={FAMILY_FEATURES} tone="cyan" muted={!semester} />
+              <FeatureList items={FAMILY_FEATURES} tone="cyan" />
               <div className="mt-5 w-full py-3.5 rounded-2xl text-[15px] font-black text-center bg-sky-100 text-sky-800 border border-sky-200 dark:bg-white/[0.04] dark:text-cyan-300 dark:border-cyan-400/20 inline-flex items-center justify-center gap-2" aria-disabled="true">
                 <Clock className="w-4 h-4" /> Bientôt disponible
               </div>
               <p className="mt-2 text-center text-[11px] text-slate-500 dark:text-slate-400">Le suivi parental arrive bientôt : tu n’as rien à payer d’ici là.</p>
             </div>
           </div>
+          )}
 
           {/* 3. KONAN PRO */}
           <div className="rounded-3xl p-5 border border-slate-300 bg-white dark:border-white/10 dark:bg-white/[0.02]">
