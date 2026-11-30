@@ -2899,6 +2899,7 @@ export function App() {
           activeView={activeView}
           onNavigate={handleNavigate}
           onViewPricing={handleViewPricing}
+          onOpenPlans={() => setIsPlansOpen(true)}
           onUpgradeToPro={() => handleSelectPlan('pro')}
           studentName={effectiveStudentName}
           academicLevel={state.academicLevel}
