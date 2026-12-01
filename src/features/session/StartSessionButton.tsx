@@ -6,7 +6,7 @@ import { subjectSymbols } from './subjectEffects';
 
 /**
  * Lancement d'une séance en deux temps (2026-12-01, idée du fondateur, style KONAN) :
- *  1. « Commencer ⚡ jusqu'à 90 XP » : gros bouton en relief ;
+ *  1. « Commencer » : gros bouton en relief (sans XP, choix du fondateur) ;
  *  2. le bouton « Prêt ! » apparaît : deux barres de lumière le traversent, des symboles de la matière flottent
  *     au-dessus (à la place des étoiles), un tam-tam doux joue ; au toucher, il s'enfonce tout de suite,
  *     « Gbannnhh », la séance démarre en plein écran.
@@ -33,13 +33,21 @@ export const StartSessionButton: React.FC<Props> = ({ durationMinutes, subject, 
   // Musique coupée dès que le bouton disparaît (séance lancée, autre écran…)
   useEffect(() => () => stopTamTam(), []);
 
+  // Plus de « Pas maintenant » (choix du fondateur, 2026-12-01) : sans toucher pendant 25 s, la musique s'arrête
+  // et le bouton redevient « Commencer » tout seul.
+  useEffect(() => {
+    if (!ready) return;
+    const t = window.setTimeout(() => {
+      if (launching.current) return;
+      stopTamTam();
+      setReady(false);
+    }, 25_000);
+    return () => window.clearTimeout(t);
+  }, [ready]);
+
   const open = () => {
     setReady(true);
     startTamTam();
-  };
-  const cancel = () => {
-    stopTamTam();
-    setReady(false);
   };
   const go = () => {
     if (launching.current) return;
@@ -61,10 +69,8 @@ export const StartSessionButton: React.FC<Props> = ({ durationMinutes, subject, 
         className={`konan-start-btn ${rescheduled ? 'konan-start-btn--gold' : ''} ${big ? 'h-[58px] text-[16px]' : 'h-12 text-[14px]'} w-full`}
       >
         <Play className={`${big ? 'w-[18px] h-[18px]' : 'w-4 h-4'} fill-current shrink-0`} />
+        {/* Pas d'XP ici (choix du fondateur, 2026-12-01) : les XP s'affichent seulement sur « PRÊT ! » */}
         <span className="font-black">{rescheduled ? 'Rattraper' : 'Commencer'}</span>
-        <span className="konan-start-xp">
-          <Zap className="w-4 h-4 fill-current" /> jusqu’à {xp} XP
-        </span>
       </button>
     );
   }
@@ -85,9 +91,6 @@ export const StartSessionButton: React.FC<Props> = ({ durationMinutes, subject, 
       >
         <span className="relative z-[1] tracking-wide">PRÊT !</span>
         <span className="relative z-[1] konan-start-xp konan-start-xp--light"><Zap className="w-4 h-4 fill-current" /> {xp} XP</span>
-      </button>
-      <button type="button" onClick={cancel} className="mt-2 w-full text-center text-[12px] font-bold text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white">
-        Pas maintenant
       </button>
     </div>
   );
