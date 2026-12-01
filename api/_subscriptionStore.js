@@ -169,7 +169,8 @@ export async function startSaspayCheckout(db, uid, body, who = {}, { appUrl = ''
   const base = sp.appUrl || appUrl;
   const created = await createCheckoutSession(sp, {
     amount,
-    description: `KONAN Pro · ${period === 'mois' ? '1 mois' : '6 mois'}`,
+    // La page SasPay affiche la VRAIE formule (avant le 2026-12-01 : « KONAN Pro » même pour un achat de Plus)
+    description: `KONAN ${tier === 'plus' ? 'Plus' : 'Pro'} · ${period === 'mois' ? '1 mois' : '6 mois'}`,
     email,
     name: who.name,
     returnUrl: base ? `${base}/?paiement=saspay` : '',
