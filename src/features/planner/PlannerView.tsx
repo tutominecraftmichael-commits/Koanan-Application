@@ -469,7 +469,8 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                       {subject.name}
                     </span>
                     <h3 className={`text-xs sm:text-sm font-bold text-slate-900 dark:text-white mt-0.5 leading-snug break-words ${session.completed ? 'line-through text-slate-400 dark:text-slate-500' : ''}`}>
-                      {cleanSessionTitle(session.title)}
+                      {/* Le nom de la matière seulement (2026-12-01, comme la carte de l'accueil) */}
+                      {subjects.find((s) => s.id === session.subjectId)?.name || cleanSessionTitle(session.title)}
                     </h3>
                   </div>
 

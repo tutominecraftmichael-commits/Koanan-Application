@@ -649,7 +649,7 @@ export function App() {
   // Plein écran pour TOUTES les séances (2026-12-01, demande du fondateur : 5 min comme 45 min, pour la
   // concentration). Demandé à l'ouverture de la séance (juste après le toucher « Prêt » ou « Commencer »),
   // quitté dès que l'élève revient ailleurs. iPhone : refusé par Apple, la séance reste en plein écran d'appli.
-  const inSessionView = activeView === 'focus' || activeView === 'tutor';
+  const inSessionView = activeView === 'focus' || activeView === 'tutor' || activeView === 'exam';
   const [isFullscreenNow, setIsFullscreenNow] = useState<boolean>(() => isInFullscreen());
   useEffect(() => {
     const onChange = () => setIsFullscreenNow(isInFullscreen());
@@ -3342,6 +3342,9 @@ export function App() {
             // « Je ne comprends pas » dans la leçon : KONAN part de cette notion et de ce que dit le cours
             onNotUnderstood={tutorAvailable ? (context) => setTutorOpen({ context }) : undefined}
             onMiniLessonCompleted={() => handleRechargeKoneBattery('mini-leçon')}
+            // Fin de séance : l'avatar de l'élève (son skin) fait la danse de la victoire avec KONAN
+            avatarConfig={avatarConfig}
+            avatarSeed={state.userAccount?.konanId || state.konanId || undefined}
           />
         )}
 

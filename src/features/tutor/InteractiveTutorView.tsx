@@ -7,7 +7,6 @@ import {
   CheckCircle2,
   AlertCircle,
   ArrowRight,
-  Award,
   Check,
   Target,
   Brain,
@@ -54,6 +53,8 @@ import {
 } from '../../lib/curriculum/studentProgressService';
 import type { ResumeBookmark } from '../../lib/curriculum/types';
 import { KonanMascot } from '../../components/common/KonanMascot';
+import { VictoryDance } from '../session/VictoryDance';
+import type { AvatarConfig } from '../../lib/avatar/avatarCatalog';
 import { afterShine } from '../../lib/shineClick';
 import { getCurriculumChapters, loadCurriculumFor } from '../../lib/curriculum/curriculumRegistry';
 import { shuffleExerciseOptions } from '../../lib/curriculum/optionShuffle';
@@ -87,6 +88,9 @@ export interface InteractiveTutorViewProps {
   onNotUnderstood?: (context: TutorContext) => void;
   /** Appelé dès qu'une mini-leçon (point du cours) est validée : recharge la batterie de KONÉ (+25 %). */
   onMiniLessonCompleted?: (pointId: string) => void;
+  /** Avatar de l'élève (son skin) : il fait la danse de la victoire avec KONAN à la fin de la séance */
+  avatarConfig?: AvatarConfig | null;
+  avatarSeed?: string;
 }
 
 /** Questions « à revoir aujourd'hui » (révision espacée), posées au début de la séance. */
@@ -357,6 +361,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   canExplain = false,
   onNotUnderstood,
   onMiniLessonCompleted,
+  avatarConfig = null,
+  avatarSeed,
 }) => {
   // Feynman à la demande (Pro) : mini-leçons déjà expliquées à KONAN pendant cette séance
   const [explainedPointIds, setExplainedPointIds] = useState<Set<string>>(() => new Set());
@@ -1746,14 +1752,15 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   if (phase === 'session_celebration') {
     return (
       <div className="max-w-2xl mx-auto py-6 sm:py-10 px-4 space-y-6 text-center animate-in zoom-in-95 duration-300">
-        <div className="relative inline-block">
-          <div className="absolute -inset-4 rounded-full bg-emerald-500/20 blur-xl animate-pulse" />
-          <div className="w-20 h-20 sm:w-24 sm:h-24 mx-auto rounded-3xl flex items-center justify-center relative bg-emerald-500 text-white shadow-[0_5px_0_#047857]">
-            <Award className="w-10 h-10 sm:w-12 sm:h-12 stroke-[2.5]" />
-          </div>
-        </div>
+        {/* Danse de la victoire : l'avatar de l'élève + KONAN (2026-12-01). Très bonne séance → « victoire »,
+            sinon « groove » (bravo quand même). */}
+        <VictoryDance
+          kind={mistakeCount === 0 || (sessionScorePct !== null && sessionScorePct >= 80) ? 'victoire' : 'groove'}
+          avatarConfig={avatarConfig}
+          avatarSeed={avatarSeed || userId}
+        />
 
-        <div className="space-y-2">
+        <div className="space-y-2 konan-result-pop" style={{ animationDelay: '0.5s' }}>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-500/30 text-xs font-black uppercase tracking-wider">
             <Check className="w-4 h-4 stroke-[3]" />
             <span>Séance validée • {subCategoryLabel}</span>
@@ -1771,17 +1778,17 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
         {/* Bilan honnête : score du premier coup, erreurs (rattrapage compris) et XP */}
         <div className="grid grid-cols-3 gap-2 text-center">
-          <div className="p-3 rounded-2xl bg-white dark:bg-slate-900 border-2 border-slate-200 dark:border-slate-700">
+          <div className="p-3 rounded-2xl bg-white dark:bg-slate-900 border-2 border-slate-200 dark:border-slate-700 konan-result-pop" style={{ animationDelay: '0.9s' }}>
             <p className="text-[10px] font-black uppercase tracking-wider text-slate-500 dark:text-slate-400">Score</p>
             <p className="text-2xl font-black text-slate-900 dark:text-white tabular-nums">{sessionScorePct === null ? '—' : `${sessionScorePct} %`}</p>
             <p className="text-[10px] text-slate-500 dark:text-slate-400">du premier coup</p>
           </div>
-          <div className="p-3 rounded-2xl bg-white dark:bg-slate-900 border-2 border-slate-200 dark:border-slate-700">
+          <div className="p-3 rounded-2xl bg-white dark:bg-slate-900 border-2 border-slate-200 dark:border-slate-700 konan-result-pop" style={{ animationDelay: '1.05s' }}>
             <p className="text-[10px] font-black uppercase tracking-wider text-slate-500 dark:text-slate-400">Erreurs</p>
             <p className={`text-2xl font-black tabular-nums ${mistakeCount ? 'text-rose-600 dark:text-rose-400' : 'text-emerald-600 dark:text-emerald-400'}`}>{mistakeCount}</p>
             <p className="text-[10px] text-slate-500 dark:text-slate-400">rattrapage compris</p>
           </div>
-          <div className="p-3 rounded-2xl bg-amber-50 dark:bg-amber-500/10 border-2 border-amber-200 dark:border-amber-500/30">
+          <div className="p-3 rounded-2xl bg-amber-50 dark:bg-amber-500/10 border-2 border-amber-200 dark:border-amber-500/30 konan-result-pop" style={{ animationDelay: '1.2s' }}>
             <p className="text-[10px] font-black uppercase tracking-wider text-amber-700 dark:text-amber-300">XP gagnés</p>
             <p className="text-2xl font-black text-amber-700 dark:text-amber-300 tabular-nums">+{sessionXp}</p>
             <p className="text-[10px] text-amber-700/80 dark:text-amber-300/80">{mistakeCount ? `${sessionBaseXp} − ${sessionBaseXp - sessionXp}` : `sur ${sessionBaseXp}`}</p>

@@ -164,6 +164,31 @@ export function stopTamTam(immediate = false): void {
   master = null;
 }
 
+/**
+ * Danse de la victoire (fin de leçon), style KONAN :
+ *  - 'victoire' : roulement de djembé qui accélère, gros « doum », puis kalimba qui monte (do-mi-sol-do) ;
+ *  - 'groove'   : une phrase de tam-tam joyeuse, puis deux notes de kalimba.
+ */
+export function playVictoryDrums(kind: 'victoire' | 'groove'): void {
+  stopTamTam(true);
+  const c = audio();
+  if (!c) return;
+  const dest = out(c, 0.3);
+  const t0 = c.currentTime + 0.03;
+  if (kind === 'victoire') {
+    const roll = [0, 0.16, 0.3, 0.42, 0.52, 0.6, 0.67, 0.73];
+    roll.forEach((dt, i) => (i % 2 === 0 ? slap(c, dest, t0 + dt, 2400, 0.07, 0.45) : drum(c, dest, t0 + dt, 230, 190, 0.15, 0.5)));
+    drum(c, dest, t0 + 0.9, 100, 45, 1.3, 1);
+    slap(c, dest, t0 + 0.9, 1400, 0.1, 0.5);
+    [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => kalimba(c, dest, t0 + 1.0 + i * 0.11, f, 0.3));
+  } else {
+    for (let i = 0; i < PATTERN.length * 2; i++) scheduleBeat(c, dest, t0 + i * EIGHTH, i);
+    kalimba(c, dest, t0 + PATTERN.length * 2 * EIGHTH, 783.99, 0.3);
+    kalimba(c, dest, t0 + PATTERN.length * 2 * EIGHTH + 0.12, 1046.5, 0.26);
+  }
+  window.setTimeout(() => { try { dest.disconnect(); } catch { /* rien */ } }, 6000);
+}
+
 /** « Gbannnhh » : coup de percussion grave, rond et doux + éclat de kalimba (signature KONAN). */
 export function playReadyHit(): void {
   stopTamTam(true);
