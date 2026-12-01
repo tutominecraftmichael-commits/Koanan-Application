@@ -12,12 +12,14 @@ import {
   Shirt,
   Shuffle,
   Smile,
+  Sparkles,
   User,
   X,
 } from 'lucide-react';
 import {
   ACCESSORY_OPTIONS,
   ALL_AVATAR_ITEMS,
+  AURA_OPTIONS,
   BG_COLORS,
   DEFAULT_AVATAR_CONFIG,
   EYE_COLORS,
@@ -32,6 +34,7 @@ import {
   adaptAvatarForGender,
   defaultAvatarForSeed,
   filterByGender,
+  isLegendaryItem,
   randomizeUnlockedAvatar,
   type AvatarConfig,
   type AvatarGender,
@@ -54,7 +57,8 @@ export type EditorTab =
   | 'mouth'
   | 'glasses'
   | 'accessory'
-  | 'outfit';
+  | 'outfit'
+  | 'aura';
 
 export interface AvatarEditorModalProps {
   initialConfig: AvatarConfig | null;
@@ -80,9 +84,12 @@ const TABS: Array<{ id: EditorTab; label: string }> = [
   { id: 'glasses', label: 'Lunettes' },
   { id: 'accessory', label: 'Accessoires' },
   { id: 'outfit', label: 'Habits' },
+  { id: 'aura', label: 'Aura' },
 ];
 
-type PurchasableField = 'hair' | 'glasses' | 'outfit' | 'accessory';
+/** Tout ce qui peut s'acheter en pièces (yeux, bouche et aura : seulement les Légendaires). */
+type PurchasableField = 'hair' | 'eyes' | 'mouth' | 'glasses' | 'outfit' | 'accessory' | 'aura';
+const PURCHASABLE_FIELDS: PurchasableField[] = ['hair', 'eyes', 'mouth', 'glasses', 'outfit', 'accessory', 'aura'];
 
 const fr = (n: number) => Math.max(0, Math.round(n)).toLocaleString('fr-FR');
 
@@ -144,22 +151,18 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
   const previewingLockedPro = draft.outfit === PRO_ONLY_OUTFIT_ID && !isPro;
 
   // Vérifie si la prévisualisation contient un item payant (en pièces) non encore acheté
-  const lockedSelectedItem = useMemo<AvatarItemOption | null>(() => {
-    const ids: Array<{ id?: string; field: PurchasableField }> = [
-      { id: draft.hair, field: 'hair' },
-      { id: draft.glasses, field: 'glasses' },
-      { id: draft.outfit, field: 'outfit' },
-      { id: draft.accessory, field: 'accessory' },
-    ];
-    for (const entry of ids) {
-      if (!entry.id) continue;
-      const it = ALL_AVATAR_ITEMS[entry.id];
-      if (it && !it.proOnly && it.price > 0 && !ownedSet.has(it.id)) return it;
+  const lockedSelected = useMemo<{ item: AvatarItemOption; field: PurchasableField } | null>(() => {
+    for (const field of PURCHASABLE_FIELDS) {
+      const id = draft[field];
+      if (!id) continue;
+      const it = ALL_AVATAR_ITEMS[id];
+      if (it && !it.proOnly && it.price > 0 && !ownedSet.has(it.id)) return { item: it, field };
     }
     return null;
-  }, [draft.hair, draft.glasses, draft.outfit, draft.accessory, ownedSet]);
+  }, [draft, ownedSet]);
+  const lockedSelectedItem = lockedSelected?.item || null;
 
-  const selectOption = (field: 'hair' | 'eyes' | 'mouth' | 'glasses' | 'outfit' | 'accessory', item: AvatarItemOption) => {
+  const selectOption = (field: PurchasableField, item: AvatarItemOption) => {
     setErrorMsg('');
     soundFX.playCheckmarkPop();
     setDraft((prev) => ({ ...prev, [field]: item.id }));
@@ -167,11 +170,7 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
       // Aperçu brillant autorisé ; pas de modale d'achat en pièces
       return;
     }
-    if (
-      item.price > 0
-      && !ownedSet.has(item.id)
-      && (field === 'hair' || field === 'glasses' || field === 'outfit' || field === 'accessory')
-    ) {
+    if (item.price > 0 && !ownedSet.has(item.id)) {
       setConfirmItem({ item, field });
     }
   };
@@ -207,13 +206,8 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
       }
       return;
     }
-    if (lockedSelectedItem) {
-      const field: PurchasableField =
-        draft.hair === lockedSelectedItem.id ? 'hair'
-          : draft.glasses === lockedSelectedItem.id ? 'glasses'
-            : draft.outfit === lockedSelectedItem.id ? 'outfit'
-              : 'accessory';
-      setConfirmItem({ item: lockedSelectedItem, field });
+    if (lockedSelected) {
+      setConfirmItem(lockedSelected);
       return;
     }
     setSaving(true);
@@ -231,13 +225,14 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
   };
 
   const renderItemGrid = (
-    field: 'hair' | 'eyes' | 'mouth' | 'glasses' | 'outfit' | 'accessory',
+    field: PurchasableField,
     options: AvatarItemOption[],
   ) => (
     <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
       {options.map((item) => {
-        const selected = draft[field] === item.id;
+        const selected = (draft[field] || (field === 'aura' ? 'aura_none' : '')) === item.id;
         const locked = !isOwned(item);
+        const legendary = isLegendaryItem(item);
         const previewConfig: AvatarConfig = { ...draft, [field]: item.id };
         return (
           <button
@@ -247,11 +242,18 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
             className={`relative p-2.5 rounded-2xl border-2 text-left cursor-pointer transition-all flex flex-col items-center gap-2 ${
               selected
                 ? 'bg-sky-50 border-sky-400 dark:bg-sky-500/15 dark:border-sky-400 shadow-sm'
-                : locked
-                  ? 'bg-white dark:bg-slate-900/70 border-amber-300/60 dark:border-amber-400/25 hover:border-amber-400/70'
-                  : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-white/[0.08] hover:border-slate-300 dark:hover:border-white/20'
+                : legendary
+                  ? 'bg-gradient-to-b from-violet-50 to-white dark:from-violet-500/15 dark:to-slate-900 border-violet-300 dark:border-violet-400/40 hover:border-violet-400'
+                  : locked
+                    ? 'bg-white dark:bg-slate-900/70 border-amber-300/60 dark:border-amber-400/25 hover:border-amber-400/70'
+                    : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-white/[0.08] hover:border-slate-300 dark:hover:border-white/20'
             }`}
           >
+            {legendary && (
+              <span className="absolute top-2 left-2 px-1.5 py-0.5 rounded-full bg-violet-600 text-white text-[9px] font-black uppercase tracking-wide">
+                Légendaire
+              </span>
+            )}
             {locked ? (
               <span className="absolute top-2 right-2 inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-500/20 border border-amber-300 dark:border-amber-400/40 text-[10px] font-black text-amber-800 dark:text-amber-300 tabular-nums">
                 <Lock className="w-2.5 h-2.5" />
@@ -294,6 +296,7 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
       case 'glasses': return <Glasses className="w-3.5 h-3.5" />;
       case 'accessory': return <Award className="w-3.5 h-3.5" />;
       case 'outfit': return <Shirt className="w-3.5 h-3.5" />;
+      case 'aura': return <Sparkles className="w-3.5 h-3.5" />;
     }
   };
 
@@ -332,7 +335,9 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
               className={`shadow-2xl ${
                 draft.outfit === PRO_ONLY_OUTFIT_ID
                   ? 'ring-4 ring-amber-400 shadow-amber-500/30'
-                  : 'ring-4 ring-sky-400/45 shadow-sky-500/15'
+                  : isLegendaryItem(ALL_AVATAR_ITEMS[draft.outfit]) || (draft.aura && draft.aura !== 'aura_none')
+                    ? 'ring-4 ring-violet-400 shadow-violet-500/30'
+                    : 'ring-4 ring-sky-400/45 shadow-sky-500/15'
               }`}
               alt="Aperçu de ton personnage animé"
             />
@@ -555,11 +560,19 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
 
               <div className="space-y-2.5">
                 <p className="m-0 text-xs font-black uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                  Forme du regard (Gratuit)
+                  Forme du regard (gratuits + Légendaires)
                 </p>
                 {renderItemGrid('eyes', EYE_OPTIONS)}
               </div>
             </>
+          )}
+
+          {/* 9. AURA (Légendaire) */}
+          {tab === 'aura' && (
+            <div className="space-y-2">
+              <p className="m-0 text-xs font-bold text-slate-600 dark:text-slate-400">Une aura brille derrière ton personnage, partout où on le voit (classement, amis…).</p>
+              {renderItemGrid('aura', AURA_OPTIONS)}
+            </div>
           )}
 
           {/* 5. BOUCHE */}

@@ -676,6 +676,28 @@
   will-change: background-position;
 }
 
+/* Avatar KONAN style 2 : respiration douce (la poitrine se soulève depuis le bas, la tête suit).
+   Pas de clignement des yeux (choix du fondateur, 2026-12-01). */
+@keyframes konan-breathe-chest {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(1.022); }
+}
+@keyframes konan-breathe-head {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-1.1px); }
+}
+.konan-breathe-chest {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: konan-breathe-chest 3.8s ease-in-out infinite;
+}
+.konan-breathe-head {
+  animation: konan-breathe-head 3.8s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .konan-breathe-chest, .konan-breathe-head { animation: none; }
+}
+
 /* ==========================================================================
    KONAN CINEMATIC ENTRANCE ANIMATIONS (3D SALTO ARRIÈRE & SPARKLE STARS)
    Optimisé pour smartphone et ordinateur (GPU hardware accelerated, 60 FPS, zéro lag)

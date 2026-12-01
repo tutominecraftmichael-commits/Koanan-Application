@@ -151,8 +151,9 @@ export async function syncPlayer(db, uid, body, user, nowMs = Date.now(), opts =
       displayName,
       nameChangedAt,
       avatar,
-      avatarConfig: sanitizeAvatarConfig(user?.avatarConfig, { isPro: planTier === 'pro' || planTier === 'plus' })
-        || sanitizeAvatarConfig(prev.avatarConfig, { isPro: planTier === 'pro' || planTier === 'plus' })
+      // Skins payants non achetés jamais montrés dans le classement (anti-triche : liste des achats du serveur)
+      avatarConfig: sanitizeAvatarConfig(user?.avatarConfig, { isPro: planTier === 'pro' || planTier === 'plus', owned: user?.unlockedItems || [] })
+        || sanitizeAvatarConfig(prev.avatarConfig, { isPro: planTier === 'pro' || planTier === 'plus', owned: user?.unlockedItems || [] })
         || null,
       classLabel: str(body.classLabel, 20),
       gradeLevel: grade,
@@ -301,8 +302,13 @@ export default async function handler(req, res) {
     const db = await getDb();
     const userSnap = await db.collection('users').doc(uid).get();
     const userData = userSnap.exists ? userSnap.data() : {};
-    // Énergie illimitée et nom en couleur : seulement pour un abonnement réellement payé (vérifié par le serveur)
-    const planTier = admin ? 'pro' : await serverPlanTier(db, uid, userData);
+    // Énergie illimitée et nom en couleur : seulement pour un abonnement réellement payé (vérifié par le serveur).
+    // Administrateur : sa formule choisie (Mode Pro = nom doré, Mode Plus = nom multicolore), jamais un paiement.
+    let planTier;
+    if (admin) {
+      const { readAdminTier } = await import('./_adminMode.js');
+      planTier = await readAdminTier(db, uid);
+    } else planTier = await serverPlanTier(db, uid, userData);
     const out = await syncPlayer(db, uid, body || {}, userData, Date.now(), { planTier });
     return send(res, 200, { success: true, ...out });
   } catch (err) {
