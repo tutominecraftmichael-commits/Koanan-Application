@@ -3342,9 +3342,6 @@ export function App() {
             // « Je ne comprends pas » dans la leçon : KONAN part de cette notion et de ce que dit le cours
             onNotUnderstood={tutorAvailable ? (context) => setTutorOpen({ context }) : undefined}
             onMiniLessonCompleted={() => handleRechargeKoneBattery('mini-leçon')}
-            // Fin de séance : l'avatar de l'élève (son skin) fait la danse de la victoire avec KONAN
-            avatarConfig={avatarConfig}
-            avatarSeed={state.userAccount?.konanId || state.konanId || undefined}
           />
         )}
 
