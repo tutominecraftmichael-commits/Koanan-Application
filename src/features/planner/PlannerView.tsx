@@ -10,7 +10,6 @@ import type {
 } from '../../types';
 import { DAYS_OF_WEEK } from '../../types';
 import { Button } from '../../components/ui/Button';
-import { StartSessionButton } from '../session/StartSessionButton';
 import { Badge } from '../../components/ui/Badge';
 import { Card } from '../../components/ui/Card';
 import { Modal } from '../../components/ui/Modal';
@@ -470,7 +469,8 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                       {subject.name}
                     </span>
                     <h3 className={`text-xs sm:text-sm font-bold text-slate-900 dark:text-white mt-0.5 leading-snug break-words ${session.completed ? 'line-through text-slate-400 dark:text-slate-500' : ''}`}>
-                      {cleanSessionTitle(session.title)}
+                      {/* Le nom de la matière seulement (2026-12-01, comme la carte de l'accueil) */}
+                      {subjects.find((s) => s.id === session.subjectId)?.name || cleanSessionTitle(session.title)}
                     </h3>
                   </div>
 
@@ -514,13 +514,12 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                         <span>Session validée</span>
                       </span>
                     ) : isToday ? (
-                      <StartSessionButton
-                        size="md"
-                        durationMinutes={session.durationMinutes}
-                        subject={subjects.find((s) => s.id === session.subjectId)?.name || session.title}
-                        rescheduled={Boolean(session.isRescheduledToday)}
-                        onStart={() => _onStartFocusSession(session)}
-                      />
+                      // Plus de bouton de lancement ici (choix du fondateur, 2026-12-01) : la séance se lance depuis
+                      // l'accueil (carte « Prochaine séance »). Le planning sert à regarder.
+                      <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-sky-50 text-sky-800 border border-sky-200 dark:bg-sky-400/10 dark:text-sky-300 dark:border-sky-400/30 select-none">
+                        <Clock className="w-3.5 h-3.5" />
+                        <span>{session.isRescheduledToday ? 'Rattrapage aujourd’hui' : 'À faire aujourd’hui'}</span>
+                      </span>
                     ) : (
                       <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/60 select-none">
                         <Clock className="w-3.5 h-3.5 text-slate-400" />

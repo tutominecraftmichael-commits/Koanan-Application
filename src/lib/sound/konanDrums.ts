@@ -1,8 +1,9 @@
 /**
  * Sons « style KONAN » du bouton Prêt (2026-12-01, demande du fondateur) — fabriqués dans le navigateur
  * (Web Audio), aucun fichier, rien de copié :
- *  - startTamTam() : petite boucle de tam-tam africain, joyeuse et DOUCE (djembé grave, claquement, shaker
- *    très léger, quelques notes de kalimba), tant que le bouton « Prêt » attend ; s'arrête seule après 25 s ;
+ *  - startTamTam() : petite phrase de tam-tam africain, joyeuse et DOUCE (djembé grave, claquement, shaker
+ *    très léger, quelques notes de kalimba), EN BOUCLE avec un court silence entre deux reprises, tant que le
+ *    bouton « Prêt » attend ; s'arrête seule après 25 s ;
  *  - playReadyHit() : le « Gbannnhh » — un coup de percussion grave et rond, avec un éclat de kalimba,
  *    au moment où l'élève touche « Prêt » ;
  *  - stopTamTam() : fondu rapide.
@@ -104,15 +105,25 @@ function kalimba(c: AudioContext, dest: AudioNode, at: number, f: number, level:
   }
 }
 
-function scheduleBeat(c: AudioContext, dest: AudioNode, at: number, i: number) {
+// En boucle avec respiration (2026-12-01, demande du fondateur) : 2 mesures jouées, puis un court silence
+// (environ 2 s), puis ça reprend — tant que le bouton « Prêt » attend.
+const PLAY_STEPS = PATTERN.length * 2;
+const REST_STEPS = 7;
+const CYCLE_STEPS = PLAY_STEPS + REST_STEPS;
+
+function scheduleBeat(c: AudioContext, dest: AudioNode, at: number, n: number) {
+  const i = n % CYCLE_STEPS;
+  if (i >= PLAY_STEPS) return; // silence avant la reprise
   const hit = PATTERN[i % PATTERN.length];
   if (hit === 'D') drum(c, dest, at, 120, 62, 0.45, 0.9);
   if (hit === 'T') drum(c, dest, at, 230, 190, 0.18, 0.45);
   if (hit === 'K') slap(c, dest, at, 2600, 0.08, 0.5);
   slap(c, dest, at, 7000, 0.035, 0.07); // shaker très léger sur chaque croche
-  // Kalimba : une note par temps sur la 2e mesure de chaque paire
+  // Kalimba : une note par temps sur la 2e mesure de la phrase
   const bar = Math.floor(i / PATTERN.length);
-  if (bar % 2 === 1 && i % 2 === 0) kalimba(c, dest, at, KALIMBA[(i / 2) % KALIMBA.length], 0.32);
+  if (bar === 1 && i % 2 === 0) kalimba(c, dest, at, KALIMBA[(i / 2) % KALIMBA.length], 0.32);
+  // Dernière croche de la phrase : un « doum » qui conclut avant le silence
+  if (i === PLAY_STEPS - 1) drum(c, dest, at, 110, 58, 0.6, 0.75);
 }
 
 /** Boucle de tam-tam douce (s'arrête seule après 25 s). */
@@ -151,6 +162,31 @@ export function stopTamTam(immediate = false): void {
     window.setTimeout(() => { try { g.disconnect(); } catch { /* rien */ } }, 400);
   }
   master = null;
+}
+
+/**
+ * Danse de la victoire (fin de leçon), style KONAN :
+ *  - 'victoire' : roulement de djembé qui accélère, gros « doum », puis kalimba qui monte (do-mi-sol-do) ;
+ *  - 'groove'   : une phrase de tam-tam joyeuse, puis deux notes de kalimba.
+ */
+export function playVictoryDrums(kind: 'victoire' | 'groove'): void {
+  stopTamTam(true);
+  const c = audio();
+  if (!c) return;
+  const dest = out(c, 0.3);
+  const t0 = c.currentTime + 0.03;
+  if (kind === 'victoire') {
+    const roll = [0, 0.16, 0.3, 0.42, 0.52, 0.6, 0.67, 0.73];
+    roll.forEach((dt, i) => (i % 2 === 0 ? slap(c, dest, t0 + dt, 2400, 0.07, 0.45) : drum(c, dest, t0 + dt, 230, 190, 0.15, 0.5)));
+    drum(c, dest, t0 + 0.9, 100, 45, 1.3, 1);
+    slap(c, dest, t0 + 0.9, 1400, 0.1, 0.5);
+    [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => kalimba(c, dest, t0 + 1.0 + i * 0.11, f, 0.3));
+  } else {
+    for (let i = 0; i < PATTERN.length * 2; i++) scheduleBeat(c, dest, t0 + i * EIGHTH, i);
+    kalimba(c, dest, t0 + PATTERN.length * 2 * EIGHTH, 783.99, 0.3);
+    kalimba(c, dest, t0 + PATTERN.length * 2 * EIGHTH + 0.12, 1046.5, 0.26);
+  }
+  window.setTimeout(() => { try { dest.disconnect(); } catch { /* rien */ } }, 6000);
 }
 
 /** « Gbannnhh » : coup de percussion grave, rond et doux + éclat de kalimba (signature KONAN). */

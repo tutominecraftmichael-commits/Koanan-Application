@@ -1403,6 +1403,126 @@ a, button, [role="button"], input, select, textarea, label {
   box-shadow: 0 6px 0 #A16207, 0 12px 26px -10px rgba(245, 196, 81, 0.75);
 }
 .konan-ready-btn--gold:active { box-shadow: 0 1px 0 #A16207; }
+
+/* =========================================================================
+   Danse de la victoire (fin de leçon, 2026-12-01) : l'avatar de l'élève + KONAN le cube.
+   'victoire' : sauts en alternance, « tchek » au milieu, saut ensemble. 'groove' : balancement en rythme.
+   ========================================================================= */
+.konan-dance { display: flex; justify-content: center; }
+.konan-dance-stage {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 30px;
+  height: 176px;
+  padding-top: 46px;
+}
+/* KONAN garde une seule ombre pendant la danse : celle du sol (la sienne monterait avec lui) */
+.konan-dancer--konan .kcm-shadow { display: none; }
+.konan-dancer { position: relative; display: flex; flex-direction: column; align-items: center; }
+.konan-dancer-body { transform-origin: 50% 100%; will-change: transform; }
+.konan-dancer-shadow {
+  display: block;
+  width: 70px;
+  height: 10px;
+  margin-top: 2px;
+  border-radius: 50%;
+  background: rgba(15, 23, 42, 0.18);
+  transform-origin: center;
+}
+:where(.dark) .konan-dancer-shadow { background: rgba(0, 0, 0, 0.45); }
+
+/* --- Victoire (2,8 s en boucle) --- */
+.konan-dance--victoire .konan-dancer--me .konan-dancer-body { animation: kd-me-victoire 2.8s cubic-bezier(.3,.7,.4,1) infinite; }
+.konan-dance--victoire .konan-dancer--konan .konan-dancer-body { animation: kd-konan-victoire 2.8s cubic-bezier(.3,.7,.4,1) infinite; }
+.konan-dance--victoire .konan-dancer--me .konan-dancer-shadow { animation: kd-shadow-me 2.8s ease-in-out infinite; }
+.konan-dance--victoire .konan-dancer--konan .konan-dancer-shadow { animation: kd-shadow-konan 2.8s ease-in-out infinite; }
+@keyframes kd-me-victoire {
+  0%, 100% { transform: none; }
+  8% { transform: scale(1.08, 0.9); }
+  18% { transform: translateY(-36px) rotate(-10deg) scale(0.96, 1.05); }
+  28% { transform: scale(1.06, 0.94); }
+  34% { transform: none; }
+  46% { transform: translateX(6px) rotate(9deg); }
+  52% { transform: translateX(8px) rotate(11deg); }
+  60% { transform: none; }
+  70% { transform: scale(1.07, 0.92); }
+  80% { transform: translateY(-30px) scale(0.97, 1.04); }
+  90% { transform: scale(1.05, 0.95); }
+}
+@keyframes kd-konan-victoire {
+  0%, 100% { transform: none; }
+  20% { transform: none; }
+  26% { transform: scale(1.08, 0.9); }
+  36% { transform: translateY(-36px) rotate(10deg) scale(0.96, 1.05); }
+  44% { transform: scale(1.04, 0.96); }
+  48% { transform: translateX(-6px) rotate(-9deg); }
+  52% { transform: translateX(-8px) rotate(-11deg); }
+  60% { transform: none; }
+  70% { transform: scale(1.07, 0.92); }
+  80% { transform: translateY(-30px) scale(0.97, 1.04); }
+  90% { transform: scale(1.05, 0.95); }
+}
+@keyframes kd-shadow-me { 0%, 100%, 34%, 60%, 70%, 90% { transform: scale(1); opacity: 1; } 18%, 80% { transform: scale(0.6); opacity: 0.5; } }
+@keyframes kd-shadow-konan { 0%, 100%, 20%, 48%, 70%, 90% { transform: scale(1); opacity: 1; } 36%, 80% { transform: scale(0.6); opacity: 0.5; } }
+.konan-dance-spark {
+  position: absolute;
+  left: 50%;
+  top: 40px;
+  z-index: 3;
+  font-size: 34px;
+  line-height: 1;
+  color: #F5C451;
+  text-shadow: 0 0 14px rgba(245, 196, 81, 0.9);
+  transform: translateX(-50%) scale(0);
+  opacity: 0;
+  animation: kd-spark 2.8s ease-out infinite;
+  pointer-events: none;
+}
+@keyframes kd-spark {
+  0%, 46% { transform: translateX(-50%) scale(0) rotate(0deg); opacity: 0; }
+  52% { transform: translateX(-50%) scale(1.4) rotate(45deg); opacity: 1; }
+  62% { transform: translateX(-50%) scale(0.6) rotate(90deg); opacity: 0; }
+  100% { opacity: 0; }
+}
+
+/* --- Groove (1,6 s en boucle) : balancement côte à côte, comme deux amis qui dansent --- */
+.konan-dance--groove .konan-dancer-body { animation: kd-groove 1.6s ease-in-out infinite; }
+.konan-dance--groove .konan-dancer--konan .konan-dancer-body { animation-delay: -0.1s; }
+.konan-dance--groove .konan-dancer-shadow { animation: kd-groove-shadow 1.6s ease-in-out infinite; }
+@keyframes kd-groove {
+  0%, 100% { transform: translateX(-9px) rotate(-8deg); }
+  25% { transform: translateY(-10px) rotate(0deg) scale(0.98, 1.03); }
+  50% { transform: translateX(9px) rotate(8deg); }
+  75% { transform: translateY(-10px) rotate(0deg) scale(0.98, 1.03); }
+}
+@keyframes kd-groove-shadow { 0%, 50%, 100% { transform: scale(1); } 25%, 75% { transform: scale(0.8); opacity: 0.7; } }
+.konan-dance-notes { position: absolute; left: 50%; top: 30px; transform: translateX(-50%); display: flex; gap: 10px; pointer-events: none; }
+.konan-dance-notes span {
+  font-size: 18px;
+  font-weight: 900;
+  color: #0284C7;
+  opacity: 0;
+  animation: kd-note 2.4s ease-out infinite;
+}
+:where(.dark) .konan-dance-notes span { color: #7DD3FC; }
+.konan-dance-notes span:nth-child(2) { animation-delay: 0.8s; }
+.konan-dance-notes span:nth-child(3) { animation-delay: 1.6s; }
+@keyframes kd-note {
+  0% { transform: translateY(14px) rotate(-10deg); opacity: 0; }
+  25% { opacity: 1; }
+  100% { transform: translateY(-22px) rotate(10deg); opacity: 0; }
+}
+
+/* Résultats : les cartes arrivent une à une après la danse (comme Duolingo) */
+.konan-result-pop { animation: kd-result-pop 420ms cubic-bezier(0.2, 1.4, 0.4, 1) both; }
+@keyframes kd-result-pop { from { transform: translateY(14px) scale(0.92); opacity: 0; } to { transform: none; opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .konan-dancer-body, .konan-dancer-shadow, .konan-dance-spark, .konan-dance-notes span { animation: none !important; }
+  .konan-dance-spark { opacity: 0; }
+}
 /* Pas de coupure en « animations réduites » : reflets courts et doux, voulus partout (choix produit) */
 
 /* Reflet sur une CARTE entière (formules payantes) : calque posé dans la carte, teinté à sa couleur

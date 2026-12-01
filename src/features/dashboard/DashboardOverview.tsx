@@ -75,7 +75,7 @@ export interface DashboardOverviewProps {
 export const cleanSessionTitle = (rawTitle: string): string => {
   if (!rawTitle) return '';
   return rawTitle
-    .replace(/^(?:Active Recall & Espacement|Règle des 2 Min & Sprint|Time Blocking Dédié|Technique Feynman & Vulgarisation|Pomodoro & Deep Work)\s*:\s*/i, '')
+    .replace(/^(?:Active Recall & Espacement|Règle des 2 Min & Sprint|Time Blocking Dédié|Technique Feynman & Vulgarisation|Pomodoro & Deep Work|Pomodoro \(\d+m\)|Time Blocking \(\d+m\)|Technique de Feynman|Rappel actif[^:]*)\s*:\s*/i, '')
     .replace(/\s*\(J-\d+\)\s*/gi, ' ')
     .replace(/\s{2,}/g, ' ')
     .trim();
@@ -276,8 +276,10 @@ export const DashboardOverview: React.FC<DashboardOverviewProps> = ({
                     </span>
                   )}
                 </div>
+                {/* Titre = la matière seulement (choix du fondateur, 2026-12-01 : « Pomodoro (25m) » sur une séance
+                    de 75 min n'avait aucun sens) ; la durée est juste en dessous */}
                 <p className="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white break-words leading-tight line-clamp-2">
-                  {cleanSessionTitle(nextStudySession.title)}
+                  {subjects.find((s) => s.id === nextStudySession.subjectId)?.name || cleanSessionTitle(nextStudySession.title)}
                 </p>
                 <p className="text-[13px] text-slate-600 dark:text-slate-400">
                   {nextStudySession.startTime} – {nextStudySession.endTime} · {nextStudySession.durationMinutes} min

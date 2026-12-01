@@ -649,7 +649,7 @@ export function App() {
   // Plein écran pour TOUTES les séances (2026-12-01, demande du fondateur : 5 min comme 45 min, pour la
   // concentration). Demandé à l'ouverture de la séance (juste après le toucher « Prêt » ou « Commencer »),
   // quitté dès que l'élève revient ailleurs. iPhone : refusé par Apple, la séance reste en plein écran d'appli.
-  const inSessionView = activeView === 'focus' || activeView === 'tutor';
+  const inSessionView = activeView === 'focus' || activeView === 'tutor' || activeView === 'exam';
   const [isFullscreenNow, setIsFullscreenNow] = useState<boolean>(() => isInFullscreen());
   useEffect(() => {
     const onChange = () => setIsFullscreenNow(isInFullscreen());
@@ -3297,6 +3297,7 @@ export function App() {
             <FocusMode
               session={focusSession}
               subjects={state.subjects}
+              pacingMethod={focusSession?.pacingMethod || state.preferences?.pacing}
               onCompleteSession={handleCompleteFocusSession}
               onExit={() => {
                 setFocusSession(null);
