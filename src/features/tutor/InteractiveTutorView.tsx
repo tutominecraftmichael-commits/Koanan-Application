@@ -1105,9 +1105,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   const leaveFocusMode = () => {
     try { if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); } catch { /* rien */ }
   };
-  useEffect(() => {
-    if (phase === 'time_up' || phase === 'session_celebration') leaveFocusMode();
-  }, [phase]);
+  // Depuis le 2026-12-01, TOUTE la séance reste en plein écran jusqu'à ce que l'élève la quitte (App.tsx) :
+  // plus de sortie au bilan de fin ; on ne quitte qu'en fermant la vue.
   useEffect(() => () => leaveFocusMode(), []);
 
   const fmtClock = (sec: number) => `${Math.floor(Math.max(0, sec) / 60)}:${String(Math.max(0, sec) % 60).padStart(2, '0')}`;

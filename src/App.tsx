@@ -53,7 +53,7 @@ import type {
   PlanTier
 } from './types';
 import { generateId, isNonAcademicSubject } from './lib/utils';
-import { Sparkles, X, ShieldCheck } from 'lucide-react';
+import { Sparkles, X, ShieldCheck, Maximize2 } from 'lucide-react';
 import { soundFX } from './lib/audioEffects';
 import { KonanVoiceTestPanel } from './features/notifications/KonanReminderBanner';
 import { NotificationActivationCard } from './features/notifications/NotificationActivationCard';
@@ -90,6 +90,7 @@ import type { EditorTab } from './features/avatar/AvatarEditorModal';
 import { ProfilePage, PublicProfileSheet } from './features/profile/ProfilePage';
 import { fetchStudyGoal, fetchSubscription, saveStudyGoal as saveStudyGoalApi, setAdminTier, subscriptionErrorText, type PaidTier, type StudyGoal, type SubscriptionInfo } from './services/subscriptionApi';
 import { studyGoalInfo } from './lib/studyGoals';
+import { enterSessionFullscreen, exitSessionFullscreen, isFullscreenSupported, isInFullscreen } from './lib/fullscreen';
 import {
   getServerKoneBattery,
   getTutorStatus,
@@ -644,6 +645,25 @@ export function App() {
   const lastRescheduledSignature = useRef<string>('');
   const hasGreetedAuthRef = useRef<string>('');
   const toastTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  // Plein écran pour TOUTES les séances (2026-12-01, demande du fondateur : 5 min comme 45 min, pour la
+  // concentration). Demandé à l'ouverture de la séance (juste après le toucher « Prêt » ou « Commencer »),
+  // quitté dès que l'élève revient ailleurs. iPhone : refusé par Apple, la séance reste en plein écran d'appli.
+  const inSessionView = activeView === 'focus' || activeView === 'tutor';
+  const [isFullscreenNow, setIsFullscreenNow] = useState<boolean>(() => isInFullscreen());
+  useEffect(() => {
+    const onChange = () => setIsFullscreenNow(isInFullscreen());
+    document.addEventListener('fullscreenchange', onChange);
+    document.addEventListener('webkitfullscreenchange', onChange);
+    return () => {
+      document.removeEventListener('fullscreenchange', onChange);
+      document.removeEventListener('webkitfullscreenchange', onChange);
+    };
+  }, []);
+  useEffect(() => {
+    if (inSessionView) enterSessionFullscreen();
+    else exitSessionFullscreen();
+  }, [inSessionView]);
 
   // Remonter automatiquement en haut de la page à chaque changement de vue
   useEffect(() => {
@@ -3450,6 +3470,18 @@ export function App() {
       {gamificationEnabled && gradeHasGuidedCourses && !isExerciseOpen && ['dashboard', 'planner', 'subjects', 'schedule', 'analytics', 'league'].includes(activeView) && (
         <ExerciseFab gamification={state.gamification} planTier={exercisePlan} onOpen={() => setIsExerciseOpen(true)} />
       )}
+      {/* Séance sortie du plein écran (bouton retour, geste) : petit bouton pour y revenir, jamais bloquant */}
+      {inSessionView && !isFullscreenNow && isFullscreenSupported() && (
+        <button
+          type="button"
+          onClick={enterSessionFullscreen}
+          className="fixed bottom-4 left-1/2 -translate-x-1/2 z-[120] inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-[12px] font-bold bg-slate-900/85 text-white shadow-lg backdrop-blur hover:bg-slate-900 dark:bg-white/90 dark:text-slate-900 dark:hover:bg-white"
+          aria-label="Revenir en plein écran"
+        >
+          <Maximize2 className="w-3.5 h-3.5" /> Plein écran
+        </button>
+      )}
+
       {/* Peluche KONÉ + dessin de batterie juste au-dessus : visible en bas à droite pour Gratuit, Pro et Plus */}
       {(state.userAccount?.isLoggedIn || state.isDemoMode) && !tutorOpen && !isExerciseOpen && ['dashboard', 'planner', 'subjects', 'schedule', 'analytics', 'league'].includes(activeView) && (
         <TutorFab
