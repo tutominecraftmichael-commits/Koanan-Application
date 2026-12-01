@@ -1,8 +1,9 @@
 /**
  * Sons « style KONAN » du bouton Prêt (2026-12-01, demande du fondateur) — fabriqués dans le navigateur
  * (Web Audio), aucun fichier, rien de copié :
- *  - startTamTam() : petite boucle de tam-tam africain, joyeuse et DOUCE (djembé grave, claquement, shaker
- *    très léger, quelques notes de kalimba), tant que le bouton « Prêt » attend ; s'arrête seule après 25 s ;
+ *  - startTamTam() : petite phrase de tam-tam africain, joyeuse et DOUCE (djembé grave, claquement, shaker
+ *    très léger, quelques notes de kalimba), EN BOUCLE avec un court silence entre deux reprises, tant que le
+ *    bouton « Prêt » attend ; s'arrête seule après 25 s ;
  *  - playReadyHit() : le « Gbannnhh » — un coup de percussion grave et rond, avec un éclat de kalimba,
  *    au moment où l'élève touche « Prêt » ;
  *  - stopTamTam() : fondu rapide.
@@ -104,15 +105,25 @@ function kalimba(c: AudioContext, dest: AudioNode, at: number, f: number, level:
   }
 }
 
-function scheduleBeat(c: AudioContext, dest: AudioNode, at: number, i: number) {
+// En boucle avec respiration (2026-12-01, demande du fondateur) : 2 mesures jouées, puis un court silence
+// (environ 2 s), puis ça reprend — tant que le bouton « Prêt » attend.
+const PLAY_STEPS = PATTERN.length * 2;
+const REST_STEPS = 7;
+const CYCLE_STEPS = PLAY_STEPS + REST_STEPS;
+
+function scheduleBeat(c: AudioContext, dest: AudioNode, at: number, n: number) {
+  const i = n % CYCLE_STEPS;
+  if (i >= PLAY_STEPS) return; // silence avant la reprise
   const hit = PATTERN[i % PATTERN.length];
   if (hit === 'D') drum(c, dest, at, 120, 62, 0.45, 0.9);
   if (hit === 'T') drum(c, dest, at, 230, 190, 0.18, 0.45);
   if (hit === 'K') slap(c, dest, at, 2600, 0.08, 0.5);
   slap(c, dest, at, 7000, 0.035, 0.07); // shaker très léger sur chaque croche
-  // Kalimba : une note par temps sur la 2e mesure de chaque paire
+  // Kalimba : une note par temps sur la 2e mesure de la phrase
   const bar = Math.floor(i / PATTERN.length);
-  if (bar % 2 === 1 && i % 2 === 0) kalimba(c, dest, at, KALIMBA[(i / 2) % KALIMBA.length], 0.32);
+  if (bar === 1 && i % 2 === 0) kalimba(c, dest, at, KALIMBA[(i / 2) % KALIMBA.length], 0.32);
+  // Dernière croche de la phrase : un « doum » qui conclut avant le silence
+  if (i === PLAY_STEPS - 1) drum(c, dest, at, 110, 58, 0.6, 0.75);
 }
 
 /** Boucle de tam-tam douce (s'arrête seule après 25 s). */
