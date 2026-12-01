@@ -8,7 +8,7 @@ import type {
   AcademicGoal
 } from '../../types';
 import { Button } from '../../components/ui/Button';
-import { afterShine } from '../../lib/shineClick';
+import { StartSessionButton } from '../session/StartSessionButton';
 import { Badge } from '../../components/ui/Badge';
 import { Card } from '../../components/ui/Card';
 import { getDaysRemaining, getSessionExamCountdown, parseTimeToMinutes } from '../../lib/utils';
@@ -23,7 +23,6 @@ import {
   Target,
   Moon,
   Zap,
-  Play,
   Trophy,
   Camera
 } from 'lucide-react';
@@ -72,21 +71,6 @@ export interface DashboardOverviewProps {
   onOpenGoalPlan?: () => void;
   goalPlanLabel?: string;
 }
-
-/** Pastille de la méthode, comme la maquette (« Pomodoro · 25 + 5 »). */
-const methodChipLabel = (pacing?: string): string => {
-  switch (pacing) {
-    case 'pomodoro': return 'Pomodoro · 25 + 5';
-    case 'time_blocking':
-    case 'deep_work': return 'Time Blocking · 75 + 15';
-    case 'feynman': return 'Feynman';
-    case 'two_minutes_rule': return 'Règle des 2 minutes';
-    case 'active_recall':
-    case 'active_recall_spaced':
-    case 'spaced_repetition': return 'Rappel actif';
-    default: return 'Séance guidée';
-  }
-};
 
 export const cleanSessionTitle = (rawTitle: string): string => {
   if (!rawTitle) return '';
@@ -305,10 +289,8 @@ export const DashboardOverview: React.FC<DashboardOverviewProps> = ({
                 )}
               </div>
             </div>
+            {/* Étiquette de la méthode (« Pomodoro · 25 + 5 ») retirée le 2026-12-01 (demande du fondateur : carte plus légère) */}
             <div className="flex flex-wrap gap-2">
-              <span className="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 dark:bg-sky-400/[0.12] dark:text-sky-300 text-xs font-bold">
-                {methodChipLabel(nextStudySession.pacingMethod || preferences.pacing)}
-              </span>
               <span className="px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 dark:bg-white/[0.06] dark:text-slate-300 text-xs font-bold">
                 Aujourd’hui · {completedToday}/{allTodaysStudySessions.length} faite{completedToday > 1 ? 's' : ''}
               </span>
@@ -316,15 +298,13 @@ export const DashboardOverview: React.FC<DashboardOverviewProps> = ({
             <div className="h-2 rounded-full bg-slate-200 dark:bg-white/[0.08] overflow-hidden" role="progressbar" aria-label="Séances du jour" aria-valuemin={0} aria-valuemax={allTodaysStudySessions.length} aria-valuenow={completedToday}>
               <div className="h-full rounded-full bg-sky-500 dark:bg-sky-400 transition-all" style={{ width: `${allTodaysStudySessions.length ? Math.round((completedToday / allTodaysStudySessions.length) * 100) : 0}%` }} />
             </div>
-            <button
-              type="button"
-              onClick={afterShine(() => onStartFocusSession(nextStudySession))}
-              className={`relative overflow-hidden konan-btn-shine w-full h-[52px] text-[15px] cursor-pointer ${nextStudySession.isRescheduledToday ? 'konan-btn-gold' : 'konan-btn'}`}
-              title="Lancer le cours guidé ou le chronomètre d'étude pour cette séance"
-            >
-              <Play className="w-4 h-4 fill-current" />
-              <span>{nextStudySession.isRescheduledToday ? 'Faire le rattrapage' : 'Commencer la séance'}</span>
-            </button>
+            <StartSessionButton
+              key={nextStudySession.id}
+              durationMinutes={nextStudySession.durationMinutes}
+              subject={subjects.find((s) => s.id === nextStudySession.subjectId)?.name || nextStudySession.title}
+              rescheduled={Boolean(nextStudySession.isRescheduledToday)}
+              onStart={() => onStartFocusSession(nextStudySession)}
+            />
           </div>
         )}
 

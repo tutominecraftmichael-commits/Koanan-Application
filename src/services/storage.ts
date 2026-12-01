@@ -397,7 +397,8 @@ import {
   loadUserStateFromCloud, 
   syncCloudPlusInvitation, 
   updateCloudInvitationStatus,
-  deleteCloudPlusInvitation
+  deleteCloudPlusInvitation,
+  isCloudSyncBlocked
 } from '../lib/firebase';
 
 /**
@@ -405,6 +406,7 @@ import {
  * so all devices (PC, mobile, tablet) share the exact same timetable and subjects.
  */
 export async function saveUserState(uid: string, state: AppState): Promise<void> {
+  if (isCloudSyncBlocked()) return; // compte en cours de suppression
   const rawTier = state.planTier || state.userAccount?.planTier;
   const targetTier: PlanTier = (rawTier === 'pro' || rawTier === 'plus') ? rawTier : 'free';
   const sanitizedState: AppState = {

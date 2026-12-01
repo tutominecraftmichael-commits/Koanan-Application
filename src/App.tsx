@@ -28,6 +28,8 @@ import { harmonizeAndDeduplicateSlots } from './services/pdfParserService';
 import {
   onFirebaseAuthStateChange,
   signOutReal,
+  deleteMyAccountReal,
+  setCloudSyncBlocked,
   checkGoogleRedirectResult,
   fetchCloudInvitationsForUser,
   syncUserStateToCloud,
@@ -51,7 +53,7 @@ import type {
   PlanTier
 } from './types';
 import { generateId, isNonAcademicSubject } from './lib/utils';
-import { Sparkles, X, ShieldCheck } from 'lucide-react';
+import { Sparkles, X, ShieldCheck, Maximize2 } from 'lucide-react';
 import { soundFX } from './lib/audioEffects';
 import { KonanVoiceTestPanel } from './features/notifications/KonanReminderBanner';
 import { NotificationActivationCard } from './features/notifications/NotificationActivationCard';
@@ -88,6 +90,7 @@ import type { EditorTab } from './features/avatar/AvatarEditorModal';
 import { ProfilePage, PublicProfileSheet } from './features/profile/ProfilePage';
 import { fetchStudyGoal, fetchSubscription, saveStudyGoal as saveStudyGoalApi, setAdminTier, subscriptionErrorText, type PaidTier, type StudyGoal, type SubscriptionInfo } from './services/subscriptionApi';
 import { studyGoalInfo } from './lib/studyGoals';
+import { enterSessionFullscreen, exitSessionFullscreen, isFullscreenSupported, isInFullscreen } from './lib/fullscreen';
 import {
   getServerKoneBattery,
   getTutorStatus,
@@ -642,6 +645,25 @@ export function App() {
   const lastRescheduledSignature = useRef<string>('');
   const hasGreetedAuthRef = useRef<string>('');
   const toastTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  // Plein écran pour TOUTES les séances (2026-12-01, demande du fondateur : 5 min comme 45 min, pour la
+  // concentration). Demandé à l'ouverture de la séance (juste après le toucher « Prêt » ou « Commencer »),
+  // quitté dès que l'élève revient ailleurs. iPhone : refusé par Apple, la séance reste en plein écran d'appli.
+  const inSessionView = activeView === 'focus' || activeView === 'tutor';
+  const [isFullscreenNow, setIsFullscreenNow] = useState<boolean>(() => isInFullscreen());
+  useEffect(() => {
+    const onChange = () => setIsFullscreenNow(isInFullscreen());
+    document.addEventListener('fullscreenchange', onChange);
+    document.addEventListener('webkitfullscreenchange', onChange);
+    return () => {
+      document.removeEventListener('fullscreenchange', onChange);
+      document.removeEventListener('webkitfullscreenchange', onChange);
+    };
+  }, []);
+  useEffect(() => {
+    if (inSessionView) enterSessionFullscreen();
+    else exitSessionFullscreen();
+  }, [inSessionView]);
 
   // Remonter automatiquement en haut de la page à chaque changement de vue
   useEffect(() => {
@@ -2144,7 +2166,42 @@ export function App() {
     await detachDeviceFromAccount().catch(() => { });
     await signOutReal();
     setActiveSession(null);
+    resetToGuestState('Session terminée.');
+  };
 
+  /**
+   * « Supprimer mon compte » (Paramètres) : l'élève se reconnecte (mot de passe ou Google), le serveur efface
+   * toutes ses données et son compte, puis ce téléphone revient à l'écran d'accueil sans rien garder.
+   * En cas d'échec, l'erreur remonte à la fenêtre de confirmation et rien n'est changé ici.
+   */
+  const handleDeleteAccount = async (password?: string) => {
+    const uid = state.userAccount?.googleId;
+    setCloudSyncBlocked(true); // plus aucune copie vers le cloud pendant la suppression
+    try {
+      const { cancelPendingLearningPush } = await import('./lib/curriculum/learningCloudSync');
+      cancelPendingLearningPush();
+      await deleteMyAccountReal(password);
+    } catch (err) {
+      setCloudSyncBlocked(false);
+      throw err;
+    }
+    hasGreetedAuthRef.current = '';
+    setCloudReady(false);
+    setCloudGaveUp(false);
+    lastRescheduledSignature.current = '';
+    await signOutReal();
+    setActiveSession(null);
+    if (uid && uid !== 'guest') {
+      try {
+        Object.keys(localStorage).filter((k) => k.includes(uid)).forEach((k) => localStorage.removeItem(k));
+      } catch { /* stockage indisponible */ }
+    }
+    resetToGuestState('Ton compte et toutes tes données ont été supprimés.');
+    setCloudSyncBlocked(false);
+  };
+
+  /** Retour à l'écran d'accueil avec un état invité vide (déconnexion ou compte supprimé). */
+  const resetToGuestState = (message: string) => {
     let deviceStudentId = '';
     try {
       deviceStudentId = localStorage.getItem('konan_device_student_id') || '';
@@ -2177,7 +2234,7 @@ export function App() {
 
     setState(emptyGuestState);
 
-    showToast('Session terminée.');
+    showToast(message);
     setActiveView('landing');
   };
 
@@ -3413,6 +3470,18 @@ export function App() {
       {gamificationEnabled && gradeHasGuidedCourses && !isExerciseOpen && ['dashboard', 'planner', 'subjects', 'schedule', 'analytics', 'league'].includes(activeView) && (
         <ExerciseFab gamification={state.gamification} planTier={exercisePlan} onOpen={() => setIsExerciseOpen(true)} />
       )}
+      {/* Séance sortie du plein écran (bouton retour, geste) : petit bouton pour y revenir, jamais bloquant */}
+      {inSessionView && !isFullscreenNow && isFullscreenSupported() && (
+        <button
+          type="button"
+          onClick={enterSessionFullscreen}
+          className="fixed bottom-4 left-1/2 -translate-x-1/2 z-[120] inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-[12px] font-bold bg-slate-900/85 text-white shadow-lg backdrop-blur hover:bg-slate-900 dark:bg-white/90 dark:text-slate-900 dark:hover:bg-white"
+          aria-label="Revenir en plein écran"
+        >
+          <Maximize2 className="w-3.5 h-3.5" /> Plein écran
+        </button>
+      )}
+
       {/* Peluche KONÉ + dessin de batterie juste au-dessus : visible en bas à droite pour Gratuit, Pro et Plus */}
       {(state.userAccount?.isLoggedIn || state.isDemoMode) && !tutorOpen && !isExerciseOpen && ['dashboard', 'planner', 'subjects', 'schedule', 'analytics', 'league'].includes(activeView) && (
         <TutorFab
@@ -3606,6 +3675,13 @@ export function App() {
         planTier={effectivePlanTier}
         isDemoMode={state.isDemoMode}
         onLogout={() => { setProfileScreen(null); handleLogout(); }}
+        onDeleteAccount={!state.isDemoMode && state.userAccount?.isLoggedIn && state.userAccount?.googleId && state.userAccount.googleId !== 'guest'
+          ? async (password?: string) => {
+            await handleDeleteAccount(password);
+            setIsSettingsOpen(false);
+            setProfileScreen(null);
+          }
+          : undefined}
 
         onUpdateProfile={handleUpdateProfile}
         country={studentCountry}

@@ -64,6 +64,13 @@ function flushPendingPush(): void {
   pushNow(uid).catch(() => {});
 }
 
+/** Annule l'envoi en attente (suppression du compte : rien ne doit repartir vers le serveur). */
+export function cancelPendingLearningPush(): void {
+  if (pushTimer) clearTimeout(pushTimer);
+  pushTimer = null;
+  pendingUser = null;
+}
+
 let flushListenersOn = false;
 
 /** Active l'envoi automatique vers le compte à chaque changement. */

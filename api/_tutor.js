@@ -256,6 +256,7 @@ export function buildTutorSystem(ctx, memory = null, nowMs = Date.now()) {
     '',
     `Format OBLIGATOIRE : ton message à l’élève, puis une DERNIÈRE ligne qui commence par « ${META_TAG} » suivie d’un objet JSON sur une ligne :`,
     `${META_TAG} {"niveau":1,"etape":"explication","notion":"Les vecteurs","choix":["A","B","C"],"blocage":"confond le sens et la direction"}`,
+    `- Ton message commence DIRECTEMENT par ce que tu dis à l’élève. N’écris JAMAIS tes vérifications, ton plan, une liste de contraintes, « JSON : », « Check… » ni la transcription : tout ce qui n’est pas pour l’élève va UNIQUEMENT dans la ligne ${META_TAG}.`,
     '- niveau : compréhension de l’élève sur la notion travaillée, 0 = découvre, 1 = commence à comprendre, 2 = a compris, 3 = maîtrise (réussit seul). Monte d’un cran au plus à chaque bonne réponse ; redescends s’il se trompe sur l’essentiel.',
     '- etape : "diagnostic", "explication", "verification" ou "conclusion".',
     '- notion : le nom court de la notion travaillée (6 mots au plus).',
@@ -343,6 +344,32 @@ function cleanMeta(raw) {
   };
 }
 
+// Brouillon que l'IA écrit parfois à voix haute (2026-12-01, capture du fondateur : « Check JSON format
+// constraints: • no LaTeX in JSON… Audio transcription: "…" JSON: {"niveau":0,…} ») : jamais montré à l'élève.
+// Marqueurs techniques seulement (anglais ou jargon) : jamais des mots qu'un professeur écrit (« Plan : », « Vérification : »)
+const SCAFFOLD_LINE = /^\s*(?:[-•*]\s*)?(?:\*\*)?(?:check(?:ing)?\s+(?:json|format|constraints?|the)\b|constraints?\s*:|json\s*:|output(?: format)?\s*:|format check\s*:|self[- ]?check|audio transcription\s*:|transcription (?:audio|de l[’']audio)\s*:|photo transcription\s*:|draft\s*:|thinking\s*:|reasoning\s*:|let me\b|i (?:need|will|should) |vérification du format\s*:|contraintes de format\s*:|brouillon\s*:|final (?:answer|response)\s*:)/i;
+const LEAKED_META = /(?:^|\n)[^\S\n]*(?:json\s*:)?[^\S\n]*(\{[^\n]*"(?:niveau|etape)"[\s\S]*\})\s*$/i;
+
+/** Retire le brouillon de l'IA (vérifications, « JSON: », transcription) pour ne garder que le message à l'élève. */
+export function stripLeakedScaffold(text) {
+  const lines = String(text || '').split('\n');
+  const first = lines.findIndex((l) => SCAFFOLD_LINE.test(l));
+  if (first < 0) return text;
+  const before = lines.slice(0, first).join('\n').trim();
+  // Brouillon APRÈS le vrai message : on coupe tout à partir du brouillon
+  if (before.replace(/\s+/g, ' ').length >= 20) return before;
+  // Brouillon AVANT le message : on saute les lignes de brouillon (titres, puces qui suivent, JSON) jusqu'au message
+  const kept = [];
+  let inScaffold = false;
+  for (const l of lines) {
+    if (SCAFFOLD_LINE.test(l)) { inScaffold = true; continue; }
+    if (inScaffold && (/^\s*([-•*]|\{|")/.test(l) || !l.trim())) { if (!l.trim()) inScaffold = false; continue; }
+    inScaffold = false;
+    kept.push(l);
+  }
+  return kept.join('\n').trim();
+}
+
 /** Réponse brute de l'IA → { texte, niveau, etape, notion, choix } (null si inutilisable). */
 export function parseTutorReply(raw) {
   let text = String(raw || '').replace(/^```[a-z]*\s*|```\s*$/gi, '');
@@ -355,8 +382,20 @@ export function parseTutorReply(raw) {
     if (json) {
       try { meta = JSON.parse(json[0]); } catch { meta = {}; }
     }
+  } else {
+    // Ligne ###KONAN oubliée : l'objet JSON final (avec « niveau » ou « etape ») est retiré du message
+    const leaked = text.match(LEAKED_META);
+    if (leaked) {
+      try { meta = JSON.parse(leaked[1]); } catch { meta = {}; }
+      text = text.slice(0, leaked.index);
+    }
   }
-  const texte = multiLine(text.split(META_TAG).join(''), 4000);
+  // Transcription écrite en clair par l'IA (« Audio transcription: "…" ») : gardée comme pièce si besoin
+  if (!meta.piece) {
+    const tr = text.match(/(?:audio transcription|transcription(?: audio)?)\s*:\s*[«"]([^"»\n]{2,400})[»"]/i);
+    if (tr) meta = { ...meta, piece: tr[1] };
+  }
+  const texte = multiLine(stripLeakedScaffold(text.split(META_TAG).join('')), 4000);
   if (texte.length < 2) return null;
   return { texte, ...cleanMeta(meta) };
 }
