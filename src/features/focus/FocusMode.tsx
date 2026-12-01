@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { POMODORO_BREAK_MIN, pomodoroPlan } from '../../lib/pomodoro';
 import type { Subject, StudySession, StudyLog } from '../../types';
 import { Button } from '../../components/ui/Button';
 import { Badge } from '../../components/ui/Badge';
@@ -28,6 +29,8 @@ export interface FocusModeProps {
   backLabel?: string;
   /** XP gagnés en validant la séance à la fin du chronomètre (affichés sur l'écran de fin). */
   xpReward?: number;
+  /** Méthode de la séance : en Pomodoro, le chrono s'arrête toutes les 25 min pour une pause de 5 min */
+  pacingMethod?: string;
 }
 
 export const FocusMode: React.FC<FocusModeProps> = ({
@@ -37,13 +40,19 @@ export const FocusMode: React.FC<FocusModeProps> = ({
   onExit,
   backLabel,
   xpReward,
+  pacingMethod,
 }) => {
-  const currentSubject = session 
+  const currentSubject = session
     ? subjects.find(s => s.id === session.subjectId)
     : subjects[0];
 
   const initialDurationMinutes = session?.durationMinutes || 45;
-  const totalSeconds = initialDurationMinutes * 60;
+  // Pomodoro (2026-12-01) : 75 min = 25 travail + 5 pause + 25 + 5 + 15 ; le chrono compte le TRAVAIL seulement
+  const pomo = pacingMethod === 'pomodoro' ? pomodoroPlan(initialDurationMinutes) : null;
+  const totalSeconds = (pomo ? pomo.workMinutes : initialDurationMinutes) * 60;
+  const [breakEndsAt, setBreakEndsAt] = useState<number | null>(null);
+  const [breaksDone, setBreaksDone] = useState<number>(0);
+  const [, setBreakTick] = useState<number>(0);
   const [secondsRemaining, setSecondsRemaining] = useState(totalSeconds);
   const [isActive, setIsActive] = useState(false);
   const [soundEnabled, setSoundEnabled] = useState(true);
@@ -114,7 +123,29 @@ export const FocusMode: React.FC<FocusModeProps> = ({
     };
   }, [isActive, secondsRemaining]);
 
-  const toggleTimer = () => setIsActive(!isActive);
+  // Pause Pomodoro : à chaque bloc de 25 min de travail, le chrono s'arrête 5 min (pause obligatoire)
+  useEffect(() => {
+    if (!pomo || !isActive || breakEndsAt !== null) return;
+    const next = pomo.breaksAtWorkMinutes[breaksDone];
+    if (next === undefined || totalSeconds - secondsRemaining < next * 60) return;
+    setIsActive(false);
+    setBreaksDone((n) => n + 1);
+    setBreakEndsAt(Date.now() + POMODORO_BREAK_MIN * 60 * 1000);
+    playCompletionChime();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [secondsRemaining, isActive]);
+  useEffect(() => {
+    if (breakEndsAt === null) return;
+    const t = setInterval(() => setBreakTick((n) => n + 1), 500);
+    return () => clearInterval(t);
+  }, [breakEndsAt]);
+  const breakLeftSec = breakEndsAt === null ? 0 : Math.max(0, Math.ceil((breakEndsAt - Date.now()) / 1000));
+  const resumeAfterBreak = () => {
+    setBreakEndsAt(null);
+    setIsActive(true);
+  };
+
+  const toggleTimer = () => { if (breakEndsAt === null) setIsActive(!isActive); };
 
   const resetTimer = () => {
     setIsActive(false);
@@ -168,7 +199,30 @@ export const FocusMode: React.FC<FocusModeProps> = ({
 
   return (
     <div className="max-w-4xl mx-auto space-y-6 sm:space-y-8 animate-in fade-in duration-300 px-1">
-      
+      {/* Pause Pomodoro (obligatoire) : « Reprendre » seulement quand les 5 minutes sont passées */}
+      {breakEndsAt !== null && (
+        <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-label="Pause Pomodoro">
+          <div className="w-full max-w-sm rounded-3xl bg-white dark:bg-slate-900 border-2 border-sky-300 dark:border-sky-700 p-5 text-center space-y-4">
+            <p className="text-[11px] font-black uppercase tracking-[0.2em] text-sky-700 dark:text-sky-300">
+              Pomodoro · bloc {breaksDone} sur {(pomo?.breaksAtWorkMinutes.length || 0) + 1} terminé
+            </p>
+            <h3 className="text-lg font-black text-slate-900 dark:text-white">Pause ! Repose ton cerveau</h3>
+            <p className="text-sm text-slate-600 dark:text-slate-300">Lève-toi, bois de l’eau, regarde au loin. Pas d’écran pendant la pause : tu retiendras mieux.</p>
+            <p className="text-4xl font-black font-mono tabular-nums text-slate-900 dark:text-white">
+              {Math.floor(breakLeftSec / 60)}:{String(breakLeftSec % 60).padStart(2, '0')}
+            </p>
+            <button
+              type="button"
+              disabled={breakLeftSec > 0}
+              onClick={resumeAfterBreak}
+              className="w-full py-3.5 rounded-2xl font-black uppercase tracking-wide bg-sky-500 text-white shadow-[0_4px_0_#0369A1] active:translate-y-1 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
+            >
+              {breakLeftSec > 0 ? 'Pause en cours…' : 'Reprendre'}
+            </button>
+          </div>
+        </div>
+      )}
+
       {/* Top Bar */}
       <div className="flex items-center justify-between">
         <Button

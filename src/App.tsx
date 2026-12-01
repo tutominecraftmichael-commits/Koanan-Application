@@ -3297,6 +3297,7 @@ export function App() {
             <FocusMode
               session={focusSession}
               subjects={state.subjects}
+              pacingMethod={focusSession?.pacingMethod || state.preferences?.pacing}
               onCompleteSession={handleCompleteFocusSession}
               onExit={() => {
                 setFocusSession(null);

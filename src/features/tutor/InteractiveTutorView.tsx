@@ -59,6 +59,7 @@ import { getCurriculumChapters, loadCurriculumFor } from '../../lib/curriculum/c
 import { shuffleExerciseOptions } from '../../lib/curriculum/optionShuffle';
 import { soundFX } from '../../lib/audioEffects';
 import { lessonXp, lessonXpAfterMistakes } from '../../lib/gamification/gamification';
+import { POMODORO_BREAK_MIN, pomodoroPlan } from '../../lib/pomodoro';
 import { KonanCube } from '../../components/common/KonanCube';
 import { ChaptersInProgressNote } from '../../components/common/ChaptersInProgressNote';
 import { EMPTY_SUBJECT_KONAN_MESSAGE } from '../../lib/contentNotices';
@@ -365,7 +366,12 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   // Time Blocking : même principe sur un long bloc d'une seule matière (75 min), puis 15 min de pause.
   const isPomodoro = pacingMethod === 'pomodoro';
   const isTimeBlocking = pacingMethod === 'time_blocking' || pacingMethod === 'deep_work';
-  const workLimitSec = isPomodoro || isTimeBlocking ? Math.max(1, durationMinutes || (isTimeBlocking ? 75 : 25)) * 60 : null;
+  // Pomodoro (2026-12-01) : une séance de 75 min = 25 travail + 5 pause + 25 + 5 + 15 (vraies pauses en cours de
+  // séance) ; avant, 75 min d'affilée puis une seule pause à la fin.
+  const pomo = isPomodoro ? pomodoroPlan(durationMinutes || 25) : null;
+  const workLimitSec = isPomodoro
+    ? pomo!.workMinutes * 60
+    : isTimeBlocking ? Math.max(1, durationMinutes || 75) * 60 : null;
   const POMODORO_PAUSE_SEC = (isTimeBlocking ? 15 : 5) * 60;
   // Feynman : après chaque mini-leçon, l'élève explique la notion avec ses mots (à l'oral ou par écrit)
   const isFeynman = pacingMethod === 'feynman' && canExplain;
@@ -452,6 +458,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   // Le compte à rebours ne démarre qu'au clic sur « Commencer la leçon » (pas pendant l'accueil ni la révision du jour)
   const [timerStarted, setTimerStarted] = useState<boolean>(false);
   const [pauseLeft, setPauseLeft] = useState<number>(POMODORO_PAUSE_SEC);
+  // Pause Pomodoro en cours de séance : heure de fin (null = pas de pause) et pauses déjà faites
+  const [shortBreakEndsAt, setShortBreakEndsAt] = useState<number | null>(null);
+  const [, setBreakTick] = useState<number>(0);
+  const breaksDoneRef = useRef<number>(0);
   // Temps écoulé sans avoir fini les mini-leçons : l'élève continue, chrono arrêté
   const [overtime, setOvertime] = useState<boolean>(false);
   const resumePhaseRef = useRef<LessonPhase>('learning');
@@ -993,14 +1003,34 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   const timedPhase = phase === 'warmup' || phase === 'intro' || phase === 'learning' || phase === 'catchup' || phase === 'recall' || phase === 'point_celebration' || phase === 'feynman';
   const { isIdle: coachIdle } = coach;
   useEffect(() => {
-    if (!workLimitSec || !timedPhase || !timerStarted || overtime) return;
+    if (!workLimitSec || !timedPhase || !timerStarted || overtime || shortBreakEndsAt !== null) return;
     const timer = setInterval(() => {
       // Le chrono ne compte pas quand l'élève a quitté l'appli ou ne fait plus rien
       if (document.visibilityState === 'hidden' || coachIdle) return;
       setWorkSeconds((s) => s + 1);
     }, 1000);
     return () => clearInterval(timer);
-  }, [workLimitSec, timedPhase, coachIdle, timerStarted, overtime]);
+  }, [workLimitSec, timedPhase, coachIdle, timerStarted, overtime, shortBreakEndsAt]);
+
+  // Pause Pomodoro au bout de chaque bloc de 25 min de vrai travail (sauf le dernier bloc, suivi de la fin).
+  // Déclenchée seulement dans l'écran principal de la leçon (jamais au milieu de l'intro ou d'un oral Feynman).
+  const breakablePhase = phase === 'learning' || phase === 'catchup' || phase === 'recall' || phase === 'warmup' || phase === 'point_celebration';
+  useEffect(() => {
+    if (!pomo || overtime || shortBreakEndsAt !== null || !breakablePhase) return;
+    const next = pomo.breaksAtWorkMinutes[breaksDoneRef.current];
+    if (next === undefined || workSeconds < next * 60) return;
+    breaksDoneRef.current += 1;
+    setShortBreakEndsAt(Date.now() + POMODORO_BREAK_MIN * 60 * 1000);
+    try { soundFX.playCheckmarkPop(); } catch {}
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [workSeconds, breakablePhase]);
+  // Compte à rebours de la pause (heure de fin : juste même si le téléphone s'est mis en veille)
+  useEffect(() => {
+    if (shortBreakEndsAt === null) return;
+    const t = setInterval(() => setBreakTick((n) => n + 1), 500);
+    return () => clearInterval(t);
+  }, [shortBreakEndsAt]);
+  const shortBreakLeftSec = shortBreakEndsAt === null ? 0 : Math.max(0, Math.ceil((shortBreakEndsAt - Date.now()) / 1000));
 
   /**
    * Mémorise l'endroit exact où l'élève s'arrête au milieu d'une mini-leçon (marque-page) :
@@ -1112,14 +1142,41 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   const fmtClock = (sec: number) => `${Math.floor(Math.max(0, sec) / 60)}:${String(Math.max(0, sec) % 60).padStart(2, '0')}`;
   const isTwoVoletLabel = (label: string) => ['Physique', 'Chimie', 'Géométrie', 'Numérique', 'Histoire', 'Géographie'].includes(label);
 
+  // Pomodoro : le chrono affiche le temps restant avant la PROCHAINE pause (bloc de 25 min), puis avant la fin
+  const nextBreakMin = pomo ? pomo.breaksAtWorkMinutes[breaksDoneRef.current] : undefined;
+  const nextStopSec = workLimitSec ? (nextBreakMin !== undefined ? nextBreakMin * 60 : workLimitSec) : 0;
   /** Chrono Pomodoro affiché en haut (temps de travail restant). */
   const pomodoroPill = workLimitSec ? (
     <span
       className={`shrink-0 whitespace-nowrap px-2.5 py-1 rounded-xl text-xs font-black font-mono tabular-nums border ${coachIdle ? 'bg-slate-100 dark:bg-slate-800 border-slate-300 dark:border-slate-700 text-slate-500' : 'bg-rose-50 dark:bg-rose-950/40 border-rose-200 dark:border-rose-800 text-rose-700 dark:text-rose-300'}`}
       title={!timerStarted ? 'Le chrono démarre quand tu commences la leçon' : coachIdle ? 'Chrono en pause : tu ne travailles plus' : 'Temps de travail restant'}
     >
-      {overtime ? '⏱ Temps écoulé · on finit' : <>⏱ {fmtClock(workLimitSec - workSeconds)}{coachIdle ? ' · pause' : ''}</>}
+      {overtime ? '⏱ Temps écoulé · on finit' : <>⏱ {fmtClock(nextStopSec - workSeconds)}{coachIdle ? ' · pause' : ''}</>}
     </span>
+  ) : null;
+
+  /** Pause Pomodoro en cours de séance (obligatoire : « Reprendre » seulement quand les 5 minutes sont passées). */
+  const blocksTotal = pomo ? pomo.breaksAtWorkMinutes.length + 1 : 0;
+  const pomodoroBreakOverlay = shortBreakEndsAt !== null ? (
+    <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-label="Pause Pomodoro">
+      <div className="w-full max-w-sm rounded-3xl bg-white dark:bg-slate-900 border-2 border-sky-300 dark:border-sky-700 p-5 text-center space-y-4 animate-in slide-in-from-bottom-6 duration-300">
+        <div className="flex justify-center"><KonanMascot pose="pause" size={110} /></div>
+        <div className="space-y-1">
+          <p className="text-[11px] font-black uppercase tracking-[0.2em] text-sky-700 dark:text-sky-300">Pomodoro · bloc {breaksDoneRef.current} sur {blocksTotal} terminé</p>
+          <h3 className="text-lg font-black text-slate-900 dark:text-white">Pause ! Repose ton cerveau</h3>
+          <p className="text-sm text-slate-600 dark:text-slate-300">Lève-toi, bois de l’eau, regarde au loin. Pas d’écran pendant la pause : tu retiendras mieux.</p>
+        </div>
+        <p className="text-4xl font-black font-mono tabular-nums text-slate-900 dark:text-white">{fmtClock(shortBreakLeftSec)}</p>
+        <button
+          type="button"
+          disabled={shortBreakLeftSec > 0}
+          onClick={() => setShortBreakEndsAt(null)}
+          className="w-full py-3.5 rounded-2xl font-black uppercase tracking-wide bg-sky-500 text-white shadow-[0_4px_0_#0369A1] active:translate-y-1 disabled:opacity-50 disabled:cursor-not-allowed disabled:active:translate-y-0 cursor-pointer"
+        >
+          {shortBreakLeftSec > 0 ? 'Pause en cours…' : 'Reprendre la leçon'}
+        </button>
+      </div>
+    </div>
   ) : null;
 
   /** Règle des 2 minutes : « Tu t'es lancé ! Tu continues ? » */
@@ -1823,8 +1880,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         {/* Pomodoro / Time Blocking : la règle du jeu en une ligne */}
         {workLimitSec && activeItemIndex === 0 && (
           <div className="p-3.5 rounded-2xl bg-rose-50/80 dark:bg-rose-950/30 border border-rose-200 dark:border-rose-800/60 text-left text-xs sm:text-sm text-rose-900 dark:text-rose-100 font-semibold leading-relaxed">
-            <strong>{isTimeBlocking ? 'Séance Time Blocking :' : 'Séance Pomodoro :'}</strong> {Math.round(workLimitSec / 60)} minutes de vrai travail
-            {isTimeBlocking ? ' sur cette seule matière, sans changer de sujet' : ''}, puis {POMODORO_PAUSE_SEC / 60} minutes de pause.
+            <strong>{isTimeBlocking ? 'Séance Time Blocking :' : 'Séance Pomodoro :'}</strong>{' '}
+            {pomo && pomo.breaksAtWorkMinutes.length > 0
+              ? <>{pomo.breaksAtWorkMinutes.length + 1} blocs de travail (25 min au plus) séparés par {POMODORO_BREAK_MIN} minutes de pause, soit {pomo.workMinutes} minutes de vrai travail, puis {POMODORO_PAUSE_SEC / 60} minutes de pause à la fin.</>
+              : <>{Math.round(workLimitSec / 60)} minutes de vrai travail{isTimeBlocking ? ' sur cette seule matière, sans changer de sujet' : ''}, puis {POMODORO_PAUSE_SEC / 60} minutes de pause.</>}
             La séance compte quand tes {items.length} mini-leçon{items.length > 1 ? 's sont faites' : ' est faite'}.
             Le chrono démarre quand tu cliques sur « Commencer la leçon », et il s’arrête si tu quittes l’appli ou si tu ne fais plus rien.
           </div>
@@ -1948,6 +2007,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       {/* KONAN réagit (inactivité, réponses au hasard, série de bonnes réponses…) */}
       <KonanCoachBubble message={coach.message} onDismiss={coach.dismiss} onAction={coach.imHere} />
       {kickPrompt}
+      {pomodoroBreakOverlay}
       {/* 1. BARRE DE PROGRESSION STYLE DUOLINGO (TOP) : toute la largeur, bien visible sur téléphone */}
       <div className="space-y-2 w-full pb-1">
         <div className="flex items-center gap-2.5 w-full">
