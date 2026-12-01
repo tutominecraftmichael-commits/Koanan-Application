@@ -33,10 +33,29 @@ export interface AvatarV2Props {
   fx?: LegendaryFx;
 }
 
-/** Pièces communes aux deux cadrages. */
-function useAvatarParts(config: AvatarConfig | null | undefined, seed: string, fx: LegendaryFx) {
+/** Effets Légendaires portés par l'élève (achetés en boutique). */
+function fxFromConfig(c: AvatarConfig): LegendaryFx {
+  return {
+    eyes: c.eyes === 'eyes_rainbow' ? 'rainbow' : c.eyes === 'eyes_stars' ? 'stars' : undefined,
+    smile: c.mouth === 'mouth_sparkle' ? 'sparkle' : undefined,
+    hair: c.hair === 'hair_locs_glow' ? 'beads' : undefined,
+    outfit: c.outfit === 'outfit_galaxy' ? 'galaxy' : c.outfit === 'outfit_kente_glow' ? 'kente' : undefined,
+    aura: c.aura === 'aura_gold' ? 'gold' : c.aura === 'aura_rainbow' ? 'rainbow' : undefined,
+  };
+}
+
+/** Toutes les pièces du dessin (tête, corps, effets). */
+function useAvatarParts(config: AvatarConfig | null | undefined, seed: string, fxProp: LegendaryFx) {
   const id = 'kv2' + useId().replace(/[^a-zA-Z0-9_-]/g, '');
   const c: AvatarConfig = config || defaultAvatarForSeed(seed);
+  const derived = fxFromConfig(c);
+  const fx: LegendaryFx = {
+    eyes: fxProp.eyes || derived.eyes,
+    smile: fxProp.smile || derived.smile,
+    hair: fxProp.hair || derived.hair,
+    outfit: fxProp.outfit || derived.outfit,
+    aura: fxProp.aura || derived.aura,
+  };
   const female = c.gender === 'female';
   const skin = c.skinColor || '#6F3B24';
   const hair = c.hairColor || '#141414';
@@ -66,7 +85,8 @@ function useAvatarParts(config: AvatarConfig | null | undefined, seed: string, f
 
   // ---------- Yeux (sans clignement) ----------
   const irisFill = fx.eyes === 'rainbow' ? u('rbIris') : eyeColor;
-  const lid = c.eyes;
+  // Yeux Légendaires : forme « classique », c'est l'iris qui change
+  const lid = fx.eyes ? 'eyes_classic' : c.eyes;
   const eye = (cx: number, cy: number, side: 'L' | 'R') => {
     const inner = side === 'L' ? 1 : -1; // côté du nez
     const ix = cx + 0.7 * inner;
@@ -242,56 +262,6 @@ function useAvatarParts(config: AvatarConfig | null | undefined, seed: string, f
     </g>
   );
 
-  const legs = (() => {
-    const col = outfit.bottomColor;
-    const line = ink(col);
-    if (outfit.bottom === 'skirt' || outfit.bottom === 'shorts') {
-      const shorts = outfit.bottom === 'shorts';
-      return (
-        <g>
-          {['M41.5 128 L41.2 192', 'M58.5 128 L58.8 192'].map((d, i) => tube(d, p.skin, 10.5, skinInk, `l${i}`))}
-          {[[41.3, 158], [58.7, 158]].map(([x, y], i) => (
-            <path key={`k${i}`} d={`M${x - 3} ${y} q3 1.6 6 0`} fill="none" stroke={skinShade} strokeWidth={1.4} strokeLinecap="round" />
-          ))}
-          {shorts ? (
-            <g>
-              <path d="M28.4 110 L71.6 110 L73 140 L52 140 L50 128 L48 140 L27 140 Z" fill={col} stroke={line} strokeWidth={2} strokeLinejoin="round" />
-              <path d="M28.6 112 L29.6 139 M71.4 112 L70.4 139" stroke="#EA580C" strokeWidth={2.2} />
-            </g>
-          ) : (
-            <g>
-              <path d="M29 112 L71 112 L75 142 Q50 146.5 25 142 Z" fill={col} stroke={line} strokeWidth={2} strokeLinejoin="round" />
-              <path d="M50 116 L50 143" stroke={lighten(col, 0.12)} strokeWidth={1.2} />
-            </g>
-          )}
-          <path d="M62 113 L67 141" stroke="#000" strokeOpacity={0.18} strokeWidth={5} />
-        </g>
-      );
-    }
-    const seam = outfit.bottom === 'jeans' ? lighten(col, 0.28) : lighten(col, 0.1);
-    return (
-      <g>
-        {['M40.4 118 L39.8 192', 'M59.6 118 L60.2 192'].map((d, i) => tube(d, col, 16, line, `l${i}`))}
-        <path d="M28.4 110 L71.6 110 L72.4 128 Q50 132 27.6 128 Z" fill={col} stroke={line} strokeWidth={2} strokeLinejoin="round" />
-        <path d="M50 120 L50 132" stroke={line} strokeWidth={1.4} />
-        {outfit.bottom === 'jeans' && (
-          <g fill="none" stroke={seam} strokeWidth={0.9} strokeDasharray="1.6 1.4">
-            <path d="M35.6 132 L35.2 192" /><path d="M64.4 132 L64.8 192" />
-          </g>
-        )}
-        {outfit.bottomStripe && (
-          <g stroke={outfit.bottomStripe} strokeWidth={1.8}>
-            <path d="M32.6 128 L32.2 192" /><path d="M67.4 128 L67.8 192" />
-          </g>
-        )}
-        {[[39.8, 156], [60.2, 156]].map(([x, y], i) => (
-          <path key={`g${i}`} d={`M${x - 4.4} ${y} q4.4 2 8.8 0`} fill="none" stroke={line} strokeOpacity={0.45} strokeWidth={1.2} strokeLinecap="round" />
-        ))}
-        <path d="M63 128 L67.6 192" stroke="#000" strokeOpacity={0.18} strokeWidth={5} />
-      </g>
-    );
-  })();
-
   // ---------- Aura (Légendaire), centrée sur la tête ----------
   const aura = (cy: number, scale = 1) => {
     if (fx.aura === 'gold') {
@@ -377,7 +347,7 @@ function useAvatarParts(config: AvatarConfig | null | undefined, seed: string, f
     </defs>
   );
 
-  return { u, bg, defs, backHair, headGroup, upperBody, legs, aura, breathStyle };
+  return { u, bg, defs, backHair, headGroup, upperBody, aura, breathStyle };
 }
 
 /* =========================================================================================
@@ -407,32 +377,5 @@ export const AvatarV2: React.FC<AvatarV2Props> = memo(({ config, seed = 'konan',
   );
 });
 AvatarV2.displayName = 'AvatarV2';
-
-/* =========================================================================================
- * En pied jusqu'aux genoux (page Profil) — repère 100 × 175, sans les chaussures
- * ========================================================================================= */
-export interface AvatarV2FullProps extends Omit<AvatarV2Props, 'size'> {
-  /** Hauteur en pixels (la largeur suit : 100/175) */
-  height?: number;
-}
-
-export const AvatarV2Full: React.FC<AvatarV2FullProps> = memo(({ config, seed = 'konan', height = 320, className = '', alt = 'Personnage KONAN', fx = {} }) => {
-  const p = useAvatarParts(config, seed, fx);
-  const width = Math.round((height * 100) / 175);
-  return (
-    <span className={`relative inline-block select-none ${className}`} style={{ width, height }} role="img" aria-label={alt}>
-      <svg width={width} height={height} viewBox="0 0 100 175" className="block overflow-visible">
-        {p.defs}
-        {p.aura(40, 1.05)}
-        <g className="konan-breathe-head" style={p.breathStyle}>{p.backHair}</g>
-        {/* Le bas du corps ne bouge pas : seul le haut respire */}
-        {p.legs}
-        <g className="konan-breathe-chest" style={p.breathStyle}>{p.upperBody}</g>
-        <g className="konan-breathe-head" style={p.breathStyle}>{p.headGroup}</g>
-      </svg>
-    </span>
-  );
-});
-AvatarV2Full.displayName = 'AvatarV2Full';
 
 export default AvatarV2;

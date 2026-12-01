@@ -151,8 +151,9 @@ export async function syncPlayer(db, uid, body, user, nowMs = Date.now(), opts =
       displayName,
       nameChangedAt,
       avatar,
-      avatarConfig: sanitizeAvatarConfig(user?.avatarConfig, { isPro: planTier === 'pro' || planTier === 'plus' })
-        || sanitizeAvatarConfig(prev.avatarConfig, { isPro: planTier === 'pro' || planTier === 'plus' })
+      // Skins payants non achetés jamais montrés dans le classement (anti-triche : liste des achats du serveur)
+      avatarConfig: sanitizeAvatarConfig(user?.avatarConfig, { isPro: planTier === 'pro' || planTier === 'plus', owned: user?.unlockedItems || [] })
+        || sanitizeAvatarConfig(prev.avatarConfig, { isPro: planTier === 'pro' || planTier === 'plus', owned: user?.unlockedItems || [] })
         || null,
       classLabel: str(body.classLabel, 20),
       gradeLevel: grade,

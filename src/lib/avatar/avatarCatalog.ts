@@ -7,6 +7,8 @@ export type AvatarGender = 'male' | 'female';
 export type AvatarItemGender = 'male' | 'female' | 'unisex';
 
 export const PRO_ONLY_OUTFIT_ID = 'outfit_pro_gold';
+/** Étiquette des skins Légendaires (achetables par TOUS les élèves avec des pièces, choix du fondateur 2026-12-01). */
+export const LEGENDARY_TAG = 'Légendaire';
 
 export interface AvatarConfig {
   gender: AvatarGender;
@@ -20,6 +22,8 @@ export interface AvatarConfig {
   outfit: string;
   accessory: string;
   bgColor?: string;
+  /** Aura Légendaire derrière le personnage ('aura_none' par défaut) */
+  aura?: string;
 }
 
 export interface AvatarItemOption {
@@ -110,6 +114,8 @@ export const HAIR_OPTIONS: AvatarItemOption[] = [
   { id: 'hair_afro_big', label: 'Afro volumineux', price: 100, gender: 'unisex', tag: 'Volume' },
   { id: 'hair_anime_spiky', label: 'Coiffure Anime / Spiky', price: 100, gender: 'unisex', tag: 'Anime' },
   { id: 'hair_flame_locs', label: 'Locks longues dorées', price: 150, gender: 'unisex', tag: 'Élite' },
+  // Légendaires (2026-12-01, achetables par tous avec des pièces)
+  { id: 'hair_locs_glow', label: 'Locks lumineuses', price: 1000, gender: 'unisex', tag: LEGENDARY_TAG },
 ];
 
 export const EYE_OPTIONS: AvatarItemOption[] = [
@@ -118,6 +124,8 @@ export const EYE_OPTIONS: AvatarItemOption[] = [
   { id: 'eyes_happy', label: 'Doux & rieur', price: 0, gender: 'unisex' },
   { id: 'eyes_focused', label: 'Concentré', price: 0, gender: 'unisex' },
   { id: 'eyes_fierce', label: 'Intense', price: 0, gender: 'unisex' },
+  { id: 'eyes_stars', label: 'Yeux étoilés', price: 900, gender: 'unisex', tag: LEGENDARY_TAG },
+  { id: 'eyes_rainbow', label: 'Yeux arc-en-ciel', price: 1200, gender: 'unisex', tag: LEGENDARY_TAG },
 ];
 
 export const MOUTH_OPTIONS: AvatarItemOption[] = [
@@ -126,6 +134,7 @@ export const MOUTH_OPTIONS: AvatarItemOption[] = [
   { id: 'mouth_focused', label: 'Concentré', price: 0, gender: 'unisex' },
   { id: 'mouth_playful', label: 'Malin', price: 0, gender: 'unisex' },
   { id: 'mouth_determined', label: 'Déterminé', price: 0, gender: 'unisex' },
+  { id: 'mouth_sparkle', label: 'Sourire éclatant', price: 900, gender: 'unisex', tag: LEGENDARY_TAG },
 ];
 
 export const GLASSES_OPTIONS: AvatarItemOption[] = [
@@ -187,11 +196,24 @@ export const OUTFIT_OPTIONS: AvatarItemOption[] = [
   { id: 'outfit_cyber_gamer', label: 'Veste Cyber néon', price: 150, gender: 'unisex', tag: 'Tech' },
   { id: 'outfit_kente_royal', label: 'Tenue africaine brodée', price: 200, gender: 'unisex', tag: 'Culture' },
   { id: 'outfit_elite_gold', label: 'Tenue d’Élite', price: 250, gender: 'unisex', tag: 'Légende' },
+  // Légendaires
+  { id: 'outfit_kente_glow', label: 'Kente lumineux', price: 1300, gender: 'unisex', tag: LEGENDARY_TAG },
+  { id: 'outfit_galaxy', label: 'Tenue galaxie', price: 1500, gender: 'unisex', tag: LEGENDARY_TAG },
+];
+
+/** Auras Légendaires (derrière le personnage). */
+export const AURA_OPTIONS: AvatarItemOption[] = [
+  { id: 'aura_none', label: 'Aucune', price: 0, gender: 'unisex' },
+  { id: 'aura_gold', label: 'Aura dorée', price: 1200, gender: 'unisex', tag: LEGENDARY_TAG },
+  { id: 'aura_rainbow', label: 'Aura arc-en-ciel', price: 1500, gender: 'unisex', tag: LEGENDARY_TAG },
 ];
 
 export const ALL_AVATAR_ITEMS: Record<string, AvatarItemOption> = Object.fromEntries(
-  [...HAIR_OPTIONS, ...EYE_OPTIONS, ...MOUTH_OPTIONS, ...GLASSES_OPTIONS, ...OUTFIT_OPTIONS, ...ACCESSORY_OPTIONS].map((item) => [item.id, item]),
+  [...HAIR_OPTIONS, ...EYE_OPTIONS, ...MOUTH_OPTIONS, ...GLASSES_OPTIONS, ...OUTFIT_OPTIONS, ...ACCESSORY_OPTIONS, ...AURA_OPTIONS].map((item) => [item.id, item]),
 );
+
+/** Un skin Légendaire (prix élevé, effets animés). */
+export const isLegendaryItem = (item?: AvatarItemOption | null) => item?.tag === LEGENDARY_TAG;
 
 export const DEFAULT_AVATAR_CONFIG: AvatarConfig = {
   gender: 'male',
@@ -205,6 +227,7 @@ export const DEFAULT_AVATAR_CONFIG: AvatarConfig = {
   outfit: 'outfit_tee_blue',
   accessory: 'acc_none',
   bgColor: '#1E3A5F',
+  aura: 'aura_none',
 };
 
 /** Filtre une liste d'items selon le modèle choisi (Homme ou Femme). */
@@ -275,6 +298,9 @@ export function hashAvatarSeed(seed?: string | null): number {
   return Math.abs(h);
 }
 
+const FREE_EYES = EYE_OPTIONS.filter((x) => x.price === 0);
+const FREE_MOUTHS = MOUTH_OPTIONS.filter((x) => x.price === 0);
+
 /** Avatar animé par défaut déterministe pour les comptes n'ayant pas encore personnalisé leur personnage. */
 export function defaultAvatarForSeed(seed?: string | null): AvatarConfig {
   const h = hashAvatarSeed(seed);
@@ -286,9 +312,9 @@ export function defaultAvatarForSeed(seed?: string | null): AvatarConfig {
     skinColor: SKIN_TONES[h % 6].value,
     hair: freeHairs[(h >> 3) % freeHairs.length]?.id || (gender === 'female' ? 'hair_ponytail' : 'hair_short_fade'),
     hairColor: HAIR_COLORS[(h >> 5) % 3].value,
-    eyes: EYE_OPTIONS[(h >> 7) % EYE_OPTIONS.length].id,
+    eyes: FREE_EYES[(h >> 7) % FREE_EYES.length].id,
     eyeColor: EYE_COLORS[(h >> 8) % 4].value,
-    mouth: MOUTH_OPTIONS[(h >> 9) % MOUTH_OPTIONS.length].id,
+    mouth: FREE_MOUTHS[(h >> 9) % FREE_MOUTHS.length].id,
     glasses: 'glasses_none',
     outfit: freeOutfits[(h >> 11) % freeOutfits.length]?.id || 'outfit_tee_blue',
     accessory: 'acc_none',
@@ -315,17 +341,19 @@ export function randomizeUnlockedAvatar(
     return i.price === 0 || owned.has(i.id);
   });
   const availAcc = filterByGender(ACCESSORY_OPTIONS, gender).filter((i) => i.price === 0 || owned.has(i.id));
+  const mine = (list: AvatarItemOption[]) => list.filter((i) => i.price === 0 || owned.has(i.id));
   return {
     gender,
     skinColor: pick(SKIN_TONES).value,
     hair: pick(availHair).id,
     hairColor: pick(HAIR_COLORS).value,
-    eyes: pick(EYE_OPTIONS).id,
+    eyes: pick(mine(EYE_OPTIONS)).id,
     eyeColor: pick(EYE_COLORS).value,
-    mouth: pick(MOUTH_OPTIONS).id,
+    mouth: pick(mine(MOUTH_OPTIONS)).id,
     glasses: pick(availGlasses).id,
     outfit: pick(availOutfit).id,
     accessory: pick(availAcc).id,
     bgColor: pick(BG_COLORS).value,
+    aura: pick(mine(AURA_OPTIONS)).id,
   };
 }

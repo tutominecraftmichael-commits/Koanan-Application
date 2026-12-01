@@ -17,6 +17,7 @@
 import { FieldValue } from 'firebase-admin/firestore';
 import { leagueCol, weekIdOf } from './_leagueRules.js';
 import { publicCards, uidOfKonanId } from './_friends.js';
+import { sanitizeAvatarConfig } from './_avatar.js';
 import { sendPushToUser } from './_pushSend.js';
 
 export const INITIAL_GOLD = 100;
@@ -266,7 +267,7 @@ export async function getQuestState(db, uid, nowMs = Date.now()) {
     const [userSnaps, lpSnaps] = await Promise.all([
       db.getAll(
         ...participantUids.map((u) => db.collection('users').doc(u)),
-        { fieldMask: ['avatarConfig', 'planTier', 'isPro', 'plan', 'userAccount.planTier'] },
+        { fieldMask: ['avatarConfig', 'unlockedItems', 'planTier', 'isPro', 'plan', 'userAccount.planTier'] },
       ),
       db.getAll(...participantUids.map((u) => leagueCol(db, 'league_players').doc(u))),
     ]);
@@ -277,7 +278,9 @@ export async function getQuestState(db, uid, nowMs = Date.now()) {
       if (cfg && typeof cfg === 'object') {
         const tierRaw = String(lpd?.planTier || us?.planTier || us?.userAccount?.planTier || 'free').toLowerCase();
         const isPro = tierRaw === 'pro' || tierRaw === 'plus' || us?.isPro === true || String(us?.plan || '').toLowerCase() === 'pro';
-        avatarMap.set(u, !isPro && cfg.outfit === 'outfit_pro_gold' ? { ...cfg, outfit: 'outfit_tee_blue' } : cfg);
+        // Tenue Pro retirée si l'abonnement a expiré ; skins payants non achetés jamais montrés aux autres
+        const clean = sanitizeAvatarConfig(cfg, { isPro, owned: us?.unlockedItems || [] });
+        if (clean) avatarMap.set(u, clean);
       }
     });
   }

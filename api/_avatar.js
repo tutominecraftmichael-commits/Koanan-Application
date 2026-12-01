@@ -171,6 +171,16 @@ export const PREMIUM_ITEM_PRICES = {
   outfit_cyber_gamer: 150,
   outfit_kente_royal: 200,
   outfit_elite_gold: 250,
+
+  // Légendaires (2026-12-01) : achetables par TOUS les élèves avec des pièces (choix du fondateur)
+  hair_locs_glow: 1000,
+  eyes_stars: 900,
+  eyes_rainbow: 1200,
+  mouth_sparkle: 900,
+  outfit_kente_glow: 1300,
+  outfit_galaxy: 1500,
+  aura_gold: 1200,
+  aura_rainbow: 1500,
 };
 
 /** Alias rétro-compatibilité pour anciens achats de lunettes stockés sous acc_glasses_* */
@@ -224,8 +234,12 @@ export const ITEM_GENDER = {
 const PREMIUM_HAIR_IDS = [
   'hair_cyber_fade', 'hair_quiff', 'hair_high_top', 'hair_curly', 'hair_braids',
   'hair_bun', 'hair_waves', 'hair_locs', 'hair_gold_taper', 'hair_crown_braids',
-  'hair_star_puffs', 'hair_afro_big', 'hair_anime_spiky', 'hair_flame_locs',
+  'hair_star_puffs', 'hair_afro_big', 'hair_anime_spiky', 'hair_flame_locs', 'hair_locs_glow',
 ];
+
+const PREMIUM_EYE_IDS = ['eyes_stars', 'eyes_rainbow'];
+const PREMIUM_MOUTH_IDS = ['mouth_sparkle'];
+export const ALL_AURA_IDS = ['aura_none', 'aura_gold', 'aura_rainbow'];
 
 const PREMIUM_GLASSES_IDS = [
   'glasses_smart', 'glasses_shades_vip', 'glasses_aviator_gold',
@@ -242,10 +256,12 @@ const PREMIUM_ACCESSORY_IDS = [
 const PREMIUM_OUTFIT_IDS = [
   'outfit_hoodie_basic', 'outfit_varsity', 'outfit_denim_jacket', 'outfit_sport_jersey',
   'outfit_modern_shirt', 'outfit_dress_chic', 'outfit_boss_suit', 'outfit_boss_lady',
-  'outfit_cyber_gamer', 'outfit_kente_royal', 'outfit_elite_gold',
+  'outfit_cyber_gamer', 'outfit_kente_royal', 'outfit_elite_gold', 'outfit_kente_glow', 'outfit_galaxy',
 ];
 
 export const ALL_HAIR_IDS = [...FREE_HAIR_IDS, ...PREMIUM_HAIR_IDS];
+export const ALL_EYE_IDS = [...FREE_EYE_IDS, ...PREMIUM_EYE_IDS];
+export const ALL_MOUTH_IDS = [...FREE_MOUTH_IDS, ...PREMIUM_MOUTH_IDS];
 export const ALL_GLASSES_IDS = [...FREE_GLASSES_IDS, ...PREMIUM_GLASSES_IDS];
 export const ALL_ACCESSORY_IDS = [...FREE_ACCESSORY_IDS, ...PREMIUM_ACCESSORY_IDS];
 export const ALL_OUTFIT_IDS = [PRO_ONLY_OUTFIT_ID, ...FREE_OUTFIT_IDS, ...PREMIUM_OUTFIT_IDS];
@@ -262,6 +278,7 @@ export const DEFAULT_AVATAR_CONFIG = {
   outfit: 'outfit_tee_blue',
   accessory: 'acc_none',
   bgColor: '#1E3A5F',
+  aura: 'aura_none',
 };
 
 /** Détermine si un compte a un abonnement KONAN Pro actif (vérifié côté serveur). */
@@ -294,7 +311,9 @@ function normalizeUnlockedItems(rawList) {
  * Nettoie et valide un objet avatarConfig en garantissant :
  * - la cohérence genre ↔ items,
  * - la migration douce d'anciennes lunettes stockées dans `accessory`,
- * - le retrait automatique de `outfit_pro_gold` si `opts.isPro === false` (abonnement Pro expiré).
+ * - le retrait automatique de `outfit_pro_gold` si `opts.isPro === false` (abonnement Pro expiré),
+ * - si `opts.owned` (liste des achats) est donné : tout article payant NON acheté est remplacé par l'article
+ *   gratuit de base. Un élève qui écrirait directement un skin dans sa fiche ne le montre donc jamais aux autres.
  */
 export function sanitizeAvatarConfig(raw, opts = {}) {
   if (!raw || typeof raw !== 'object') return null;
@@ -322,20 +341,43 @@ export function sanitizeAvatarConfig(raw, opts = {}) {
   }
 
   const defaultHair = gender === 'female' ? 'hair_ponytail' : DEFAULT_AVATAR_CONFIG.hair;
-  return {
+  const clean = {
     gender,
     skinColor: pick(String(raw.skinColor || ''), ALLOWED_SKIN_COLORS, DEFAULT_AVATAR_CONFIG.skinColor),
     hair: pickGendered(String(raw.hair || ''), ALL_HAIR_IDS, defaultHair),
     hairColor: pick(String(raw.hairColor || ''), ALLOWED_HAIR_COLORS, DEFAULT_AVATAR_CONFIG.hairColor),
-    eyes: pick(String(raw.eyes || ''), FREE_EYE_IDS, DEFAULT_AVATAR_CONFIG.eyes),
+    eyes: pick(String(raw.eyes || ''), ALL_EYE_IDS, DEFAULT_AVATAR_CONFIG.eyes),
     eyeColor: pick(String(raw.eyeColor || ''), ALLOWED_EYE_COLORS, DEFAULT_AVATAR_CONFIG.eyeColor),
-    mouth: pick(String(raw.mouth || ''), FREE_MOUTH_IDS, DEFAULT_AVATAR_CONFIG.mouth),
+    mouth: pick(String(raw.mouth || ''), ALL_MOUTH_IDS, DEFAULT_AVATAR_CONFIG.mouth),
     glasses: pickGendered(rawGlasses, ALL_GLASSES_IDS, DEFAULT_AVATAR_CONFIG.glasses),
     outfit,
     accessory: pickGendered(rawAccessory, ALL_ACCESSORY_IDS, DEFAULT_AVATAR_CONFIG.accessory),
     bgColor: pick(String(raw.bgColor || ''), ALLOWED_BG_COLORS, DEFAULT_AVATAR_CONFIG.bgColor),
+    aura: pick(String(raw.aura || ''), ALL_AURA_IDS, DEFAULT_AVATAR_CONFIG.aura),
   };
+
+  // Articles payants non achetés → article gratuit de base (seulement quand la liste des achats est connue)
+  if (opts.owned) {
+    const owned = new Set(normalizeUnlockedItems(Array.from(opts.owned)));
+    const fallback = {
+      hair: defaultHair,
+      eyes: DEFAULT_AVATAR_CONFIG.eyes,
+      mouth: DEFAULT_AVATAR_CONFIG.mouth,
+      glasses: DEFAULT_AVATAR_CONFIG.glasses,
+      outfit: DEFAULT_AVATAR_CONFIG.outfit,
+      accessory: DEFAULT_AVATAR_CONFIG.accessory,
+      aura: DEFAULT_AVATAR_CONFIG.aura,
+    };
+    for (const field of PAID_FIELDS) {
+      const id = clean[field];
+      if (Object.prototype.hasOwnProperty.call(PREMIUM_ITEM_PRICES, id) && !owned.has(id)) clean[field] = fallback[field];
+    }
+  }
+  return clean;
 }
+
+/** Champs de l'avatar qui peuvent contenir un article payant. */
+const PAID_FIELDS = ['hair', 'eyes', 'mouth', 'glasses', 'outfit', 'accessory', 'aura'];
 
 /** Retourne l'état avatar de l'utilisateur : solde d'or, statut Pro, config enregistrée, items débloqués. */
 export async function getAvatarState(db, uid, { admin = false } = {}) {
@@ -346,8 +388,8 @@ export async function getAvatarState(db, uid, { admin = false } = {}) {
   const data = userSnap.exists ? userSnap.data() : {};
   const isPro = await isUserKonanPro(db, uid, data, admin);
   const rawStored = data?.avatarConfig;
-  const avatarConfig = sanitizeAvatarConfig(rawStored, { isPro });
   const unlockedItems = normalizeUnlockedItems(data?.unlockedItems);
+  const avatarConfig = sanitizeAvatarConfig(rawStored, { isPro, owned: unlockedItems });
 
   // Si l'utilisateur portait la tenue Pro et que son abonnement Pro a expiré, on nettoie Firestore + Ligue
   if (!isPro && rawStored?.outfit === PRO_ONLY_OUTFIT_ID && avatarConfig) {
@@ -440,7 +482,7 @@ export async function saveAvatarConfig(db, uid, rawConfig, { admin = false } = {
   const unlocked = new Set(normalizeUnlockedItems(data?.unlockedItems));
 
   // Vérification anti-triche : impossible d'équiper un item payant non possédé
-  for (const chosenId of [clean.hair, clean.glasses, clean.outfit, clean.accessory]) {
+  for (const chosenId of PAID_FIELDS.map((f) => clean[f])) {
     if (chosenId === PRO_ONLY_OUTFIT_ID) continue;
     if (Object.prototype.hasOwnProperty.call(PREMIUM_ITEM_PRICES, chosenId) && !unlocked.has(chosenId)) {
       return { error: 'ITEM_LOCKED', itemId: chosenId };

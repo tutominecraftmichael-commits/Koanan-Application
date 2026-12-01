@@ -2,8 +2,6 @@ import React from 'react';
 import { PRO_ONLY_OUTFIT_ID } from '../../../lib/avatar/avatarCatalog';
 import { GOLD, GOLD_LIGHT, TORSO, TORSO_SHADE, darken, ink, lighten, sparkle, type Paint } from './paint';
 
-export type Bottom = 'jeans' | 'trousers' | 'skirt' | 'shorts';
-
 export interface OutfitDraw {
   sleeve: 'short' | 'long';
   sleeveFill: string;
@@ -11,12 +9,8 @@ export interface OutfitDraw {
   /** Bande au bout de la manche (poignet ou bord) */
   cuff?: string;
   cuffGlow?: boolean;
-  /** Le haut du corps (repère du personnage en pied, 100 × 175) */
+  /** Le haut du corps (repère du corps ; le buste rond en montre la partie haute, agrandie) */
   torso: React.ReactNode;
-  bottom: Bottom;
-  bottomColor: string;
-  /** Bande sur le côté du pantalon */
-  bottomStripe?: string;
 }
 
 /** Étoiles scintillantes (veste galaxie). */
@@ -72,13 +66,11 @@ export function drawOutfit(p: Paint): OutfitDraw {
     <circle key={y} cx={x} cy={y} r="1.6" fill={col} stroke={ink(col)} strokeWidth={0.8} />
   ));
   const hem = (col: string, w = 1.4) => <path d="M28.6 114 Q50 118.5 71.4 114" fill="none" stroke={col} strokeWidth={w} />;
-  const girlBottom = (col: string): Pick<OutfitDraw, 'bottom' | 'bottomColor'> => (female ? { bottom: 'skirt', bottomColor: col } : { bottom: 'trousers', bottomColor: col });
 
   // ---------- Légendaires ----------
   if (fx.outfit === 'galaxy') {
     return {
       sleeve: 'long', sleeveFill: '#3B2A8C', sleeveInk: ink('#1E1B4B'), cuff: '#67E8F9', cuffGlow: true,
-      bottom: 'trousers', bottomColor: '#111827',
       torso: base(u('galaxy'), '#1E1B4B', (
         <g>
           <ellipse cx="38" cy="106" rx="14" ry="8" fill="#A855F7" opacity={0.35} />
@@ -96,7 +88,6 @@ export function drawOutfit(p: Paint): OutfitDraw {
   if (fx.outfit === 'kente') {
     return {
       sleeve: 'short', sleeveFill: '#E9A80F', sleeveInk: ink('#B7791F'), cuff: '#157A3B',
-      bottom: 'trousers', bottomColor: '#3A2A1E',
       torso: base(u('kente'), '#B7791F', beam(p, 70, 52), (
         <g>
           <path d="M42.5 73.6 Q50 80.8 57.5 73.6" fill="none" stroke={GOLD} strokeWidth={3} strokeLinecap="round" />
@@ -110,7 +101,6 @@ export function drawOutfit(p: Paint): OutfitDraw {
     case PRO_ONLY_OUTFIT_ID:
       return {
         sleeve: 'long', sleeveFill: '#F5C451', sleeveInk: ink('#B8860B'), cuff: '#FFF3B0',
-        bottom: female ? 'skirt' : 'trousers', bottomColor: '#3B2A12', bottomStripe: female ? undefined : GOLD,
         torso: base(u('proGold'), '#B8860B', (
           <g>
             {beam(p, 68, 56, '3s')}
@@ -144,7 +134,7 @@ export function drawOutfit(p: Paint): OutfitDraw {
       const col = '#F1F5F9';
       const trim = '#0284C7';
       return {
-        sleeve: 'short', sleeveFill: col, sleeveInk: ink('#94A3B8'), cuff: trim, ...girlBottom('#1E3A5F'),
+        sleeve: 'short', sleeveFill: col, sleeveInk: ink('#94A3B8'), cuff: trim,
         torso: base(col, '#94A3B8', undefined, (
           <g>
             <path d="M42.4 73.4 L46.6 83 L50 78 Z" fill={trim} stroke={ink(trim)} strokeWidth={1.3} strokeLinejoin="round" />
@@ -160,7 +150,7 @@ export function drawOutfit(p: Paint): OutfitDraw {
     case 'outfit_sweater_basic': {
       const col = '#475569';
       return {
-        sleeve: 'long', sleeveFill: col, sleeveInk: ink(col), cuff: '#94A3B8', bottom: 'jeans', bottomColor: '#2B3A55',
+        sleeve: 'long', sleeveFill: col, sleeveInk: ink(col), cuff: '#94A3B8',
         torso: base(col, col, (
           <g stroke="#64748B" strokeWidth={1.3} strokeDasharray="3 3" opacity={0.7}>
             <path d="M28 92 H72" /><path d="M28 102 H72" />
@@ -176,7 +166,7 @@ export function drawOutfit(p: Paint): OutfitDraw {
     case 'outfit_hoodie_basic': {
       const col = '#3B4A63';
       return {
-        sleeve: 'long', sleeveFill: col, sleeveInk: ink(col), cuff: darken(col, 0.2), bottom: 'trousers', bottomColor: '#1F2937',
+        sleeve: 'long', sleeveFill: col, sleeveInk: ink(col), cuff: darken(col, 0.2),
         torso: base(col, col, undefined, (
           <g>
             <path d="M35.5 74.5 Q50 67.5 64.5 74.5 Q62.5 84.5 50 85.5 Q37.5 84.5 35.5 74.5 Z" fill={darken(col, 0.18)} stroke={ink(col)} strokeWidth={1.8} />
@@ -195,7 +185,7 @@ export function drawOutfit(p: Paint): OutfitDraw {
     case 'outfit_varsity': {
       const col = '#0F172A';
       return {
-        sleeve: 'long', sleeveFill: '#E2E8F0', sleeveInk: ink('#94A3B8'), cuff: '#38BDF8', bottom: 'jeans', bottomColor: '#2B3A55',
+        sleeve: 'long', sleeveFill: '#E2E8F0', sleeveInk: ink('#94A3B8'), cuff: '#38BDF8',
         torso: base(col, '#334155', undefined, (
           <g>
             <path d="M42.4 73.4 Q50 81.6 57.6 73.4" fill="none" stroke="#38BDF8" strokeWidth={3.4} strokeLinecap="round" />
@@ -213,7 +203,7 @@ export function drawOutfit(p: Paint): OutfitDraw {
     case 'outfit_denim_jacket': {
       const col = '#2563EB';
       return {
-        sleeve: 'long', sleeveFill: col, sleeveInk: ink(col), cuff: '#1D4ED8', bottom: 'jeans', bottomColor: '#1F2937',
+        sleeve: 'long', sleeveFill: col, sleeveInk: ink(col), cuff: '#1D4ED8',
         torso: base(col, col, undefined, (
           <g>
             <path d="M42.6 73.2 L45 118.5 L55 118.5 L57.4 73.2 Q50 77.6 42.6 73.2 Z" fill="#F8FAFC" stroke={ink('#F8FAFC')} strokeWidth={1.3} />
@@ -235,7 +225,7 @@ export function drawOutfit(p: Paint): OutfitDraw {
     case 'outfit_sport_jersey': {
       const col = '#EA580C';
       return {
-        sleeve: 'short', sleeveFill: col, sleeveInk: ink(col), cuff: '#FFFFFF', bottom: 'shorts', bottomColor: '#F8FAFC',
+        sleeve: 'short', sleeveFill: col, sleeveInk: ink(col), cuff: '#FFFFFF',
         torso: base(col, col, undefined, (
           <g>
             <path d="M29 84 L38 76.5 M71 84 L62 76.5" stroke="#FFFFFF" strokeWidth={2.8} strokeLinecap="round" />
@@ -249,7 +239,7 @@ export function drawOutfit(p: Paint): OutfitDraw {
     case 'outfit_modern_shirt': {
       const col = '#38BDF8';
       return {
-        sleeve: 'long', sleeveFill: col, sleeveInk: ink(col), cuff: '#E0F2FE', bottom: 'trousers', bottomColor: '#B08D5E',
+        sleeve: 'long', sleeveFill: col, sleeveInk: ink(col), cuff: '#E0F2FE',
         torso: base(col, col, undefined, (
           <g>
             <path d="M42.4 73.4 L46.4 83 L50 78 Z" fill="#E0F2FE" stroke={ink(col)} strokeWidth={1.3} strokeLinejoin="round" />
@@ -264,7 +254,7 @@ export function drawOutfit(p: Paint): OutfitDraw {
     case 'outfit_dress_chic': {
       const col = '#9D174D';
       return {
-        sleeve: 'short', sleeveFill: col, sleeveInk: ink(col), cuff: '#F472B6', bottom: 'skirt', bottomColor: col,
+        sleeve: 'short', sleeveFill: col, sleeveInk: ink(col), cuff: '#F472B6',
         torso: base(col, col, undefined, (
           <g>
             {scoop('#F472B6')}
@@ -278,7 +268,7 @@ export function drawOutfit(p: Paint): OutfitDraw {
     case 'outfit_boss_suit': {
       const col = '#1F2A44';
       return {
-        sleeve: 'long', sleeveFill: col, sleeveInk: ink(col), cuff: '#F8FAFC', bottom: 'trousers', bottomColor: col,
+        sleeve: 'long', sleeveFill: col, sleeveInk: ink(col), cuff: '#F8FAFC',
         torso: base(col, col, undefined, (
           <g>
             {vShirt('#F8FAFC', 100)}
@@ -294,7 +284,7 @@ export function drawOutfit(p: Paint): OutfitDraw {
     case 'outfit_boss_lady': {
       const col = '#9D2853';
       return {
-        sleeve: 'long', sleeveFill: col, sleeveInk: ink(col), bottom: 'skirt', bottomColor: '#1F2937',
+        sleeve: 'long', sleeveFill: col, sleeveInk: ink(col),
         torso: base(col, col, undefined, (
           <g>
             {vShirt('#F7F1E8', 98)}
@@ -309,7 +299,7 @@ export function drawOutfit(p: Paint): OutfitDraw {
     case 'outfit_cyber_gamer': {
       const col = '#0B1120';
       return {
-        sleeve: 'long', sleeveFill: '#111A2E', sleeveInk: ink('#334155'), cuff: '#22D3EE', cuffGlow: true, bottom: 'trousers', bottomColor: '#111827', bottomStripe: '#22D3EE',
+        sleeve: 'long', sleeveFill: '#111A2E', sleeveInk: ink('#334155'), cuff: '#22D3EE', cuffGlow: true,
         torso: base(col, '#334155', undefined, (
           <g>
             <path d="M40 74.5 Q50 84 60 74.5" fill="none" stroke="#38BDF8" strokeWidth={2.8} strokeLinecap="round" filter={u('glow')} />
@@ -325,7 +315,7 @@ export function drawOutfit(p: Paint): OutfitDraw {
     case 'outfit_kente_royal': {
       const col = '#14532D';
       return {
-        sleeve: 'short', sleeveFill: col, sleeveInk: ink(col), cuff: '#FDE047', ...girlBottom(col),
+        sleeve: 'short', sleeveFill: col, sleeveInk: ink(col), cuff: '#FDE047',
         torso: base(col, col, (
           <g>
             <path d="M35 74 L46.5 120 L33 120 L27 84 Z" fill="#F59E0B" />
@@ -346,7 +336,7 @@ export function drawOutfit(p: Paint): OutfitDraw {
     case 'outfit_elite_gold': {
       const col = '#172554';
       return {
-        sleeve: 'long', sleeveFill: col, sleeveInk: ink(col), cuff: GOLD, bottom: female ? 'skirt' : 'trousers', bottomColor: col, bottomStripe: female ? undefined : GOLD,
+        sleeve: 'long', sleeveFill: col, sleeveInk: ink(col), cuff: GOLD,
         torso: base(col, col, undefined, (
           <g>
             <path d="M28.5 84 Q33 77 41 74.8 M71.5 84 Q67 77 59 74.8" fill="none" stroke={ink(GOLD)} strokeWidth={5.6} strokeLinecap="round" />
@@ -361,14 +351,14 @@ export function drawOutfit(p: Paint): OutfitDraw {
     }
     case 'outfit_tee_dark':
       return {
-        sleeve: 'short', sleeveFill: '#1E293B', sleeveInk: ink('#1E293B'), bottom: 'jeans', bottomColor: '#2B3A55',
+        sleeve: 'short', sleeveFill: '#1E293B', sleeveInk: ink('#1E293B'),
         torso: base('#1E293B', '#1E293B', undefined, <g>{crew('#475569')}{hem('#475569')}</g>),
       };
     case 'outfit_tee_blue':
     default: {
       const col = '#2F7CF6';
       return {
-        sleeve: 'short', sleeveFill: col, sleeveInk: ink(col), bottom: 'jeans', bottomColor: '#2B3A55',
+        sleeve: 'short', sleeveFill: col, sleeveInk: ink(col),
         torso: base(col, col, undefined, (
           <g>
             {crew(darken(col, 0.35))}

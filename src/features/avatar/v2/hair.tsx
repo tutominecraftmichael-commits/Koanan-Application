@@ -263,11 +263,14 @@ export function drawHair(p: Paint): HairParts {
       };
     }
     case 'hair_locs':
+    case 'hair_locs_glow':
     case 'hair_flame_locs': {
       const flame = c.hair === 'hair_flame_locs';
       const tip = flame ? '#F59E0B' : undefined;
       const cap = 'M22.5 46 C21 26 34 14.5 50 14.5 C66 14.5 79 26 77.5 46 C75 37 70 31.5 63 29.5 L37 29.5 C30 31.5 25 37 22.5 46 Z';
-      const bead = (x: number, y: number, k: string, delay: number) => fx.hair === 'beads' ? (
+      // Locks lumineuses (Légendaire) : perles dorées qui brillent
+      const glow = c.hair === 'hair_locs_glow' || fx.hair === 'beads';
+      const bead = (x: number, y: number, k: string, delay: number) => glow ? (
         <g key={k}>
           <circle cx={x} cy={y} r={4.2} fill="#FDE68A" opacity={0.5}>
             <animate attributeName="opacity" values="0.15;0.7;0.15" dur="2.4s" begin={`${delay}s`} repeatCount="indefinite" />
