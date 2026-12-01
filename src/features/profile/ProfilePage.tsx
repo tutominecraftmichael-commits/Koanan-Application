@@ -8,6 +8,7 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ArrowLeft, Check, ChevronRight, Copy, CreditCard, Moon, Palette, Search, Settings, Shield, Store, Sun, UserCheck, UserPlus, Users, X } from 'lucide-react';
 import { GoldCoinIcon } from '../gamification/GoldCoin';
 import { AnimatedAvatar } from '../avatar/AnimatedAvatar';
+import { ProfileFigure } from '../avatar/ProfileFigure';
 import type { AvatarConfig } from '../../lib/avatar/avatarCatalog';
 import type { EditorTab } from '../avatar/AvatarEditorModal';
 import { useTheme } from '../../context/ThemeContext';
@@ -181,7 +182,7 @@ export const PublicProfileSheet: React.FC<{ konanId: string; onClose: () => void
         ) : (
           <>
             <div className="flex flex-col items-center gap-2 text-center pt-1">
-              <Avatar name={card.name} avatarConfig={card.avatarConfig} seed={card.konanId || card.name} size={84} ring="ring-4 ring-sky-400/40" />
+              <ProfileFigure name={card.name} avatarConfig={card.avatarConfig} seed={card.konanId || card.name} height={190} />
               <h2 className={`m-0 text-[22px] font-extrabold leading-tight break-words max-w-full ${nameTone(card.tier, card.limited)}`}>{card.name}</h2>
               <KonanIdChip id={card.konanId} />
             </div>
@@ -415,14 +416,13 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
                 onClick={() => onOpenAvatarEditor?.('skin')}
                 disabled={!onOpenAvatarEditor}
                 aria-label="Personnaliser mon personnage"
-                className="relative rounded-full cursor-pointer disabled:cursor-default focus:outline-none transition-transform hover:scale-[1.03] active:scale-95"
+                className="relative rounded-[28px] cursor-pointer disabled:cursor-default focus:outline-none transition-transform hover:scale-[1.02] active:scale-95"
               >
-                <Avatar
+                <ProfileFigure
                   name={name}
                   avatarConfig={avatarConfig}
                   seed={konanId || name}
-                  size={104}
-                  ring="ring-4 ring-sky-400/45 shadow-xl shadow-sky-500/15"
+                  height={250}
                   showCustomizeBadge={!hasCustomizedAvatar}
                 />
               </button>

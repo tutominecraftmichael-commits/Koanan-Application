@@ -43,6 +43,7 @@ import {
   saveAvatarConfigApi,
 } from '../../services/friendsApi';
 import { AnimatedAvatar } from './AnimatedAvatar';
+import { ProfileFigure } from './ProfileFigure';
 import { GoldCoinIcon } from '../gamification/GoldCoin';
 import { soundFX } from '../../lib/audioEffects';
 
@@ -325,17 +326,22 @@ export const AvatarEditorModal: React.FC<AvatarEditorModalProps> = ({
       <div className="shrink-0 px-4 py-4 bg-gradient-to-b from-slate-100/90 to-slate-50 dark:from-[#0E1629] dark:to-[#070B13] border-b border-slate-200/80 dark:border-white/[0.08]">
         <div className="max-w-xl mx-auto flex flex-col items-center gap-3">
           <div className="relative">
-            <AnimatedAvatar
-              config={draft}
+            {/* Aperçu en pied (comme sur le profil) + petit rond tel qu'il apparaît dans le classement */}
+            <ProfileFigure
+              name="toi"
+              avatarConfig={draft}
               seed={userSeed}
-              size={132}
-              className={`shadow-2xl ${
+              height={196}
+              ring={`shadow-2xl ${
                 draft.outfit === PRO_ONLY_OUTFIT_ID
                   ? 'ring-4 ring-amber-400 shadow-amber-500/30'
                   : 'ring-4 ring-sky-400/45 shadow-sky-500/15'
               }`}
-              alt="Aperçu de ton personnage animé"
-            />
+            >
+              <span className="absolute bottom-2 left-2" title="Dans le classement">
+                <AnimatedAvatar config={draft} seed={userSeed} size={40} className="ring-2 ring-white/90" alt="Ton personnage dans le classement" />
+              </span>
+            </ProfileFigure>
             {draft.outfit === PRO_ONLY_OUTFIT_ID && (
               <span className="absolute -top-2 left-1/2 -translate-x-1/2 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-500 text-slate-950 text-[10px] font-black uppercase tracking-wider shadow-md border border-amber-200">
                 <Crown className="w-3 h-3" />
