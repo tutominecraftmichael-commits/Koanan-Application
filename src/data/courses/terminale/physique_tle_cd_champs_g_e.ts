@@ -165,6 +165,38 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "a = qE/m contient explicitement m au dénominateur : le mouvement dépend de la masse (et de la charge)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées clés",
+          "stepTheme": "Retenir : relier les idées clés",
+          "stepBadge": "Retenir : relier les idées clés",
+          "paragraphText": "Cette mini-leçon a posé ce qu'est un champ uniforme et pourquoi g et E ne se comportent pas pareil.\nAvant de continuer, vérifie que tu sais relier chaque situation à ce qui la caractérise, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l04_champs_g_e_p01_relier",
+            "type": "match",
+            "prompt": "Champs uniformes : relie chaque situation à ce qui la caractérise.",
+            "pairs": [
+              {
+                "left": "Champ uniforme",
+                "right": "Même direction, sens et intensité partout"
+              },
+              {
+                "left": "Entre les armatures d'un condensateur plan",
+                "right": "Champ électrostatique E uniforme"
+              },
+              {
+                "left": "Projectile dans le champ g",
+                "right": "Mouvement indépendant de la masse"
+              },
+              {
+                "left": "Particule chargée dans le champ E",
+                "right": "Mouvement qui dépend de q/m"
+              }
+            ],
+            "explanation": "Un champ est uniforme si son vecteur est le même (direction, sens, intensité) en tout point ; c'est le cas de E entre les armatures d'un condensateur plan. Un projectile a une accélération g indépendante de sa masse, alors qu'une particule chargée a a = (q/m)·E."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "a = qE/m contient explicitement m au dénominateur : le mouvement dépend de la masse (et de la charge)."
+        },
+        {
+          "id": "terminale_c_physique_l04_champs_g_e_p01_relier",
+          "type": "match",
+          "prompt": "Champs uniformes : relie chaque situation à ce qui la caractérise.",
+          "pairs": [
+            {
+              "left": "Champ uniforme",
+              "right": "Même direction, sens et intensité partout"
+            },
+            {
+              "left": "Entre les armatures d'un condensateur plan",
+              "right": "Champ électrostatique E uniforme"
+            },
+            {
+              "left": "Projectile dans le champ g",
+              "right": "Mouvement indépendant de la masse"
+            },
+            {
+              "left": "Particule chargée dans le champ E",
+              "right": "Mouvement qui dépend de q/m"
+            }
+          ],
+          "explanation": "Un champ est uniforme si son vecteur est le même (direction, sens, intensité) en tout point ; c'est le cas de E entre les armatures d'un condensateur plan. Un projectile a une accélération g indépendante de sa masse, alors qu'une particule chargée a a = (q/m)·E."
         }
       ]
     },
@@ -403,6 +459,38 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La composante initiale verticale est nulle : il ne reste que le terme de chute −½·g·t² et la hauteur initiale h."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les mouvements du projectile",
+          "stepTheme": "Retenir : relier les mouvements du projectile",
+          "stepBadge": "Retenir : relier les mouvements du projectile",
+          "paragraphText": "Le mouvement d'un projectile se décompose en deux mouvements simples.\nAvant de continuer, vérifie que tu sais ce que donne chacun, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l04_champs_g_e_p02_relier",
+            "type": "match",
+            "prompt": "Projectile lancé avec une vitesse v₀ faisant l'angle α avec l'horizontale : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Accélération du projectile",
+                "right": "a = g"
+              },
+              {
+                "left": "Mouvement horizontal",
+                "right": "Uniforme : vx = v₀·cos α"
+              },
+              {
+                "left": "Mouvement vertical",
+                "right": "Uniformément varié : vz = −g·t + v₀·sin α"
+              },
+              {
+                "left": "Lancer horizontal depuis la hauteur h",
+                "right": "x = v₀·t et z = −½·g·t² + h"
+              }
+            ],
+            "explanation": "Seul le poids agit : a = g. Horizontalement, ax = 0 : vx = v₀·cos α reste constante. Verticalement, az = −g : vz = −g·t + v₀·sin α. Pour un lancer horizontal (α = 0) depuis h : x = v₀·t et z = −½·g·t² + h."
+          }
         }
       ],
       "exercises": [
@@ -483,6 +571,30 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La composante initiale verticale est nulle : il ne reste que le terme de chute −½·g·t² et la hauteur initiale h."
+        },
+        {
+          "id": "terminale_c_physique_l04_champs_g_e_p02_relier",
+          "type": "match",
+          "prompt": "Projectile lancé avec une vitesse v₀ faisant l'angle α avec l'horizontale : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Accélération du projectile",
+              "right": "a = g"
+            },
+            {
+              "left": "Mouvement horizontal",
+              "right": "Uniforme : vx = v₀·cos α"
+            },
+            {
+              "left": "Mouvement vertical",
+              "right": "Uniformément varié : vz = −g·t + v₀·sin α"
+            },
+            {
+              "left": "Lancer horizontal depuis la hauteur h",
+              "right": "x = v₀·t et z = −½·g·t² + h"
+            }
+          ],
+          "explanation": "Seul le poids agit : a = g. Horizontalement, ax = 0 : vx = v₀·cos α reste constante. Verticalement, az = −g : vz = −g·t + v₀·sin α. Pour un lancer horizontal (α = 0) depuis h : x = v₀·t et z = −½·g·t² + h."
         }
       ]
     },
@@ -646,6 +758,38 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "vx est constante et vz reprend la même valeur au signe près : vp = v₀ (par symétrie du mouvement, ou par conservation de l'énergie)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les formules de la trajectoire",
+          "stepTheme": "Retenir : relier les formules de la trajectoire",
+          "stepBadge": "Retenir : relier les formules de la trajectoire",
+          "paragraphText": "Trajectoire, flèche et portée reviennent dans presque tous les sujets sur le projectile.\nAvant de continuer, vérifie que tu associes chaque grandeur à sa formule, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l04_champs_g_e_p03_relier",
+            "type": "match",
+            "prompt": "Projectile lancé à v₀ sous l'angle α : relie chaque grandeur à son expression.",
+            "pairs": [
+              {
+                "left": "Forme de la trajectoire",
+                "right": "Parabole tournée vers le bas"
+              },
+              {
+                "left": "Flèche ZS (hauteur maximale)",
+                "right": "v₀²·sin²α/(2g)"
+              },
+              {
+                "left": "Portée xP",
+                "right": "v₀²·sin(2α)/g"
+              },
+              {
+                "left": "Angle de portée maximale",
+                "right": "α = 45°"
+              }
+            ],
+            "explanation": "z(x) est du second degré avec un coefficient négatif : parabole tournée vers le bas. La flèche vaut ZS = v₀²·sin²α/(2g) ; la portée xP = v₀²·sin(2α)/g est maximale quand sin(2α) = 1, soit α = 45°."
+          }
         }
       ],
       "exercises": [
@@ -726,6 +870,30 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "vx est constante et vz reprend la même valeur au signe près : vp = v₀ (par symétrie du mouvement, ou par conservation de l'énergie)."
+        },
+        {
+          "id": "terminale_c_physique_l04_champs_g_e_p03_relier",
+          "type": "match",
+          "prompt": "Projectile lancé à v₀ sous l'angle α : relie chaque grandeur à son expression.",
+          "pairs": [
+            {
+              "left": "Forme de la trajectoire",
+              "right": "Parabole tournée vers le bas"
+            },
+            {
+              "left": "Flèche ZS (hauteur maximale)",
+              "right": "v₀²·sin²α/(2g)"
+            },
+            {
+              "left": "Portée xP",
+              "right": "v₀²·sin(2α)/g"
+            },
+            {
+              "left": "Angle de portée maximale",
+              "right": "α = 45°"
+            }
+          ],
+          "explanation": "z(x) est du second degré avec un coefficient négatif : parabole tournée vers le bas. La flèche vaut ZS = v₀²·sin²α/(2g) ; la portée xP = v₀²·sin(2α)/g est maximale quand sin(2α) = 1, soit α = 45°."
         }
       ]
     },
@@ -884,6 +1052,38 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le poids d'un électron (environ 10⁻²⁹ N) est négligeable devant la force électrostatique : on ne retient que F = q·E."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les caractéristiques de E et de F",
+          "stepTheme": "Retenir : relier les caractéristiques de E et de F",
+          "stepBadge": "Retenir : relier les caractéristiques de E et de F",
+          "paragraphText": "Le champ entre deux plaques et la force qu'il exerce se décrivent en quelques règles.\nAvant de continuer, vérifie que tu les associes correctement, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l04_champs_g_e_p04_relier",
+            "type": "match",
+            "prompt": "Condensateur plan (tension U, distance d entre les plaques) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Valeur du champ E",
+                "right": "E = U/d (d en mètres)"
+              },
+              {
+                "left": "Sens de E",
+                "right": "De la plaque + vers la plaque −"
+              },
+              {
+                "left": "Force sur une charge q",
+                "right": "F = q·E"
+              },
+              {
+                "left": "Force sur un électron",
+                "right": "De sens opposé à E"
+              }
+            ],
+            "explanation": "E = U/d, avec d converti en mètres ; E est perpendiculaire aux plaques et va de la plaque positive vers la plaque négative. Une charge q subit F = q·E : pour un électron (q = −e), F est opposée à E."
+          }
         }
       ],
       "exercises": [
@@ -964,6 +1164,30 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le poids d'un électron (environ 10⁻²⁹ N) est négligeable devant la force électrostatique : on ne retient que F = q·E."
+        },
+        {
+          "id": "terminale_c_physique_l04_champs_g_e_p04_relier",
+          "type": "match",
+          "prompt": "Condensateur plan (tension U, distance d entre les plaques) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Valeur du champ E",
+              "right": "E = U/d (d en mètres)"
+            },
+            {
+              "left": "Sens de E",
+              "right": "De la plaque + vers la plaque −"
+            },
+            {
+              "left": "Force sur une charge q",
+              "right": "F = q·E"
+            },
+            {
+              "left": "Force sur un électron",
+              "right": "De sens opposé à E"
+            }
+          ],
+          "explanation": "E = U/d, avec d converti en mètres ; E est perpendiculaire aux plaques et va de la plaque positive vers la plaque négative. Une charge q subit F = q·E : pour un électron (q = −e), F est opposée à E."
         }
       ]
     },
@@ -1122,6 +1346,38 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est le parallèle construit par toute la leçon : mêmes étapes, accélération différente."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les étapes du mouvement",
+          "stepTheme": "Retenir : relier les étapes du mouvement",
+          "stepBadge": "Retenir : relier les étapes du mouvement",
+          "paragraphText": "Une particule chargée qui traverse un condensateur plan passe par deux mouvements différents.\nAvant de continuer, vérifie que tu sais les reconnaître, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l04_champs_g_e_p05_relier",
+            "type": "match",
+            "prompt": "Particule de charge q et de masse m entrant entre les plaques d'un condensateur : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Accélération entre les plaques",
+                "right": "a = (q/m)·E"
+              },
+              {
+                "left": "Trajectoire entre les plaques",
+                "right": "Portion de parabole"
+              },
+              {
+                "left": "Après la sortie des plaques",
+                "right": "Mouvement rectiligne uniforme"
+              },
+              {
+                "left": "Électron (charge négative)",
+                "right": "Dévié dans le sens opposé à E"
+              }
+            ],
+            "explanation": "Le TCI donne q·E = m·a, soit a = (q/m)·E, constante : la trajectoire entre les plaques est parabolique. Après la sortie, aucune force : mouvement rectiligne uniforme. La déviation suit la force, donc un électron est dévié en sens inverse de E."
+          }
         }
       ],
       "exercises": [
@@ -1202,6 +1458,30 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est le parallèle construit par toute la leçon : mêmes étapes, accélération différente."
+        },
+        {
+          "id": "terminale_c_physique_l04_champs_g_e_p05_relier",
+          "type": "match",
+          "prompt": "Particule de charge q et de masse m entrant entre les plaques d'un condensateur : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Accélération entre les plaques",
+              "right": "a = (q/m)·E"
+            },
+            {
+              "left": "Trajectoire entre les plaques",
+              "right": "Portion de parabole"
+            },
+            {
+              "left": "Après la sortie des plaques",
+              "right": "Mouvement rectiligne uniforme"
+            },
+            {
+              "left": "Électron (charge négative)",
+              "right": "Dévié dans le sens opposé à E"
+            }
+          ],
+          "explanation": "Le TCI donne q·E = m·a, soit a = (q/m)·E, constante : la trajectoire entre les plaques est parabolique. Après la sortie, aucune force : mouvement rectiligne uniforme. La déviation suit la force, donc un électron est dévié en sens inverse de E."
         }
       ]
     },
@@ -1360,6 +1640,38 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Y = e·l·L·U/(m·d·v₀²) = (1,6 × 10⁻¹⁹ × 0,08 × 0,18 × 120) / (9,1 × 10⁻³¹ × 0,03 × (2,11 × 10⁷)²) ≈ 2,27 × 10⁻² m."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les grandeurs de l'oscilloscope",
+          "stepTheme": "Retenir : relier les grandeurs de l'oscilloscope",
+          "stepBadge": "Retenir : relier les grandeurs de l'oscilloscope",
+          "paragraphText": "Déviation, déflexion et accélération des électrons : chaque grandeur a sa formule.\nAvant de continuer, vérifie que tu sais ce que représente chacune, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l04_champs_g_e_p06_relier",
+            "type": "match",
+            "prompt": "Oscilloscope : relie chaque expression à ce qu'elle représente.",
+            "pairs": [
+              {
+                "left": "tan α = q·E·l/(m·v₀²)",
+                "right": "La déviation angulaire"
+              },
+              {
+                "left": "Y = O'P sur l'écran",
+                "right": "La déflexion électrostatique"
+              },
+              {
+                "left": "Y proportionnelle à U",
+                "right": "Le principe de l'oscilloscope"
+              },
+              {
+                "left": "Ec = e·U₀",
+                "right": "L'énergie des électrons accélérés"
+              }
+            ],
+            "explanation": "La déviation est l'angle entre v₀ et la vitesse de sortie : tan α = q·E·l/(m·v₀²). La déflexion Y = O'P est le déplacement du spot ; elle est proportionnelle à la tension U des plaques, ce qui permet de mesurer U. Le TEC donne Ec = e·U₀ pour des électrons accélérés sous U₀."
+          }
         }
       ],
       "exercises": [
@@ -1440,6 +1752,30 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Y = e·l·L·U/(m·d·v₀²) = (1,6 × 10⁻¹⁹ × 0,08 × 0,18 × 120) / (9,1 × 10⁻³¹ × 0,03 × (2,11 × 10⁷)²) ≈ 2,27 × 10⁻² m."
+        },
+        {
+          "id": "terminale_c_physique_l04_champs_g_e_p06_relier",
+          "type": "match",
+          "prompt": "Oscilloscope : relie chaque expression à ce qu'elle représente.",
+          "pairs": [
+            {
+              "left": "tan α = q·E·l/(m·v₀²)",
+              "right": "La déviation angulaire"
+            },
+            {
+              "left": "Y = O'P sur l'écran",
+              "right": "La déflexion électrostatique"
+            },
+            {
+              "left": "Y proportionnelle à U",
+              "right": "Le principe de l'oscilloscope"
+            },
+            {
+              "left": "Ec = e·U₀",
+              "right": "L'énergie des électrons accélérés"
+            }
+          ],
+          "explanation": "La déviation est l'angle entre v₀ et la vitesse de sortie : tan α = q·E·l/(m·v₀²). La déflexion Y = O'P est le déplacement du spot ; elle est proportionnelle à la tension U des plaques, ce qui permet de mesurer U. Le TEC donne Ec = e·U₀ pour des électrons accélérés sous U₀."
         }
       ]
     }

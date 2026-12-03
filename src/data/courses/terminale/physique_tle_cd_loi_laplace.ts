@@ -165,6 +165,38 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Inverser le sens du courant I inverse le sens de la force de Laplace : la tige est déviée dans l'autre sens."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les observations",
+          "stepTheme": "Retenir : relier les observations",
+          "stepBadge": "Retenir : relier les observations",
+          "paragraphText": "Les expériences de cette mini-leçon montrent quand la force de Laplace apparaît et comment elle change.\nAvant de continuer, vérifie que tu sais relier chaque situation à ce qu'on observe, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l08_loi_laplace_p01_relier",
+            "type": "match",
+            "prompt": "Force de Laplace : relie chaque situation à ce qu'on observe.",
+            "pairs": [
+              {
+                "left": "Courant nul ou champ nul",
+                "right": "Aucune force de Laplace"
+              },
+              {
+                "left": "Inverser le sens du courant",
+                "right": "La force change de sens"
+              },
+              {
+                "left": "Barre parcourue par un courant sur des rails",
+                "right": "La barre se met en mouvement"
+              },
+              {
+                "left": "Force de Laplace",
+                "right": "Force sur un courant placé dans un champ B"
+              }
+            ],
+            "explanation": "La force de Laplace s'exerce sur un conducteur parcouru par un courant dans un champ magnétique : sans courant ou sans champ, elle disparaît. Inverser I (ou B) inverse son sens. Sur les rails de Laplace, elle met la barre en mouvement."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Inverser le sens du courant I inverse le sens de la force de Laplace : la tige est déviée dans l'autre sens."
+        },
+        {
+          "id": "terminale_c_physique_l08_loi_laplace_p01_relier",
+          "type": "match",
+          "prompt": "Force de Laplace : relie chaque situation à ce qu'on observe.",
+          "pairs": [
+            {
+              "left": "Courant nul ou champ nul",
+              "right": "Aucune force de Laplace"
+            },
+            {
+              "left": "Inverser le sens du courant",
+              "right": "La force change de sens"
+            },
+            {
+              "left": "Barre parcourue par un courant sur des rails",
+              "right": "La barre se met en mouvement"
+            },
+            {
+              "left": "Force de Laplace",
+              "right": "Force sur un courant placé dans un champ B"
+            }
+          ],
+          "explanation": "La force de Laplace s'exerce sur un conducteur parcouru par un courant dans un champ magnétique : sans courant ou sans champ, elle disparaît. Inverser I (ou B) inverse son sens. Sur les rails de Laplace, elle met la barre en mouvement."
         }
       ]
     },
@@ -398,6 +454,38 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Seule la portion soumise au champ subit la force : c'est elle qui fixe ℓ et le point d'application."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les caractéristiques de F",
+          "stepTheme": "Retenir : relier les caractéristiques de F",
+          "stepBadge": "Retenir : relier les caractéristiques de F",
+          "paragraphText": "La loi de Laplace donne toutes les caractéristiques de la force.\nAvant de continuer, vérifie que tu sais les retrouver, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l08_loi_laplace_p02_relier",
+            "type": "match",
+            "prompt": "Loi de Laplace : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "F = I·ℓ⃗ ∧ B⃗",
+                "right": "Loi de Laplace"
+              },
+              {
+                "left": "Point d'application de F",
+                "right": "Milieu de la partie placée dans le champ"
+              },
+              {
+                "left": "Direction de F",
+                "right": "Perpendiculaire au plan (conducteur, B)"
+              },
+              {
+                "left": "Index, majeur, pouce de la main droite",
+                "right": "I, B, F"
+              }
+            ],
+            "explanation": "F = I·ℓ⃗ ∧ B⃗ s'applique au milieu de la portion plongée dans le champ, perpendiculairement au plan formé par le conducteur et B. Son sens : index = I, majeur = B, pouce = F (main droite)."
+          }
         }
       ],
       "exercises": [
@@ -478,6 +566,30 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Seule la portion soumise au champ subit la force : c'est elle qui fixe ℓ et le point d'application."
+        },
+        {
+          "id": "terminale_c_physique_l08_loi_laplace_p02_relier",
+          "type": "match",
+          "prompt": "Loi de Laplace : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "F = I·ℓ⃗ ∧ B⃗",
+              "right": "Loi de Laplace"
+            },
+            {
+              "left": "Point d'application de F",
+              "right": "Milieu de la partie placée dans le champ"
+            },
+            {
+              "left": "Direction de F",
+              "right": "Perpendiculaire au plan (conducteur, B)"
+            },
+            {
+              "left": "Index, majeur, pouce de la main droite",
+              "right": "I, B, F"
+            }
+          ],
+          "explanation": "F = I·ℓ⃗ ∧ B⃗ s'applique au milieu de la portion plongée dans le champ, perpendiculairement au plan formé par le conducteur et B. Son sens : index = I, majeur = B, pouce = F (main droite)."
         }
       ]
     },
@@ -636,6 +748,38 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "F est proportionnelle à I et à B : doubler les deux facteurs quadruple la force."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier chaque cas à la valeur de F",
+          "stepTheme": "Retenir : relier chaque cas à la valeur de F",
+          "stepBadge": "Retenir : relier chaque cas à la valeur de F",
+          "paragraphText": "Tout dépend de l'angle entre le conducteur et le champ.\nAvant de continuer, vérifie que tu sais ce que vaut la force dans chaque cas, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l08_loi_laplace_p03_relier",
+            "type": "match",
+            "prompt": "Conducteur de longueur ℓ parcouru par I dans un champ B : relie chaque situation à la valeur de la force.",
+            "pairs": [
+              {
+                "left": "Cas général (angle α)",
+                "right": "F = I·ℓ·B·|sin α|"
+              },
+              {
+                "left": "Conducteur perpendiculaire à B",
+                "right": "F maximale : F = I·ℓ·B"
+              },
+              {
+                "left": "Conducteur parallèle à B",
+                "right": "F = 0"
+              },
+              {
+                "left": "On double l'intensité I",
+                "right": "La force double"
+              }
+            ],
+            "explanation": "F = I·ℓ·B·|sin α| : maximale (I·ℓ·B) pour α = 90°, nulle pour α = 0 (conducteur parallèle aux lignes de champ). F est proportionnelle à I, ℓ et B : doubler I double F."
+          }
         }
       ],
       "exercises": [
@@ -716,6 +860,30 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "F est proportionnelle à I et à B : doubler les deux facteurs quadruple la force."
+        },
+        {
+          "id": "terminale_c_physique_l08_loi_laplace_p03_relier",
+          "type": "match",
+          "prompt": "Conducteur de longueur ℓ parcouru par I dans un champ B : relie chaque situation à la valeur de la force.",
+          "pairs": [
+            {
+              "left": "Cas général (angle α)",
+              "right": "F = I·ℓ·B·|sin α|"
+            },
+            {
+              "left": "Conducteur perpendiculaire à B",
+              "right": "F maximale : F = I·ℓ·B"
+            },
+            {
+              "left": "Conducteur parallèle à B",
+              "right": "F = 0"
+            },
+            {
+              "left": "On double l'intensité I",
+              "right": "La force double"
+            }
+          ],
+          "explanation": "F = I·ℓ·B·|sin α| : maximale (I·ℓ·B) pour α = 90°, nulle pour α = 0 (conducteur parallèle aux lignes de champ). F est proportionnelle à I, ℓ et B : doubler I double F."
         }
       ]
     },
@@ -869,6 +1037,38 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "I·ℓ·B = m·g donne I = (g/(ℓ·B))·m, donc k = g/(ℓ·B) et B = g/(k·ℓ) = 10/(1600 × 0,029) ≈ 0,215 T."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées de la balance de Cotton",
+          "stepTheme": "Retenir : relier les idées de la balance de Cotton",
+          "stepBadge": "Retenir : relier les idées de la balance de Cotton",
+          "paragraphText": "La balance de Cotton transforme la mesure d'un champ en une pesée.\nAvant de continuer, vérifie que tu sais relier chaque élément à son rôle, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l08_loi_laplace_p04_relier",
+            "type": "match",
+            "prompt": "Balance de Cotton (bras de levier égaux) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Balance de Cotton",
+                "right": "Mesurer B par une pesée"
+              },
+              {
+                "left": "I·ℓ·B = m·g",
+                "right": "La condition d'équilibre"
+              },
+              {
+                "left": "B = m·g/(I·ℓ)",
+                "right": "La valeur du champ mesuré"
+              },
+              {
+                "left": "Arcs de cercle centrés sur l'axe",
+                "right": "Forces de moment nul"
+              }
+            ],
+            "explanation": "À l'équilibre, le moment de la force de Laplace compense celui du poids de la masse marquée : I·ℓ·B = m·g, d'où B = m·g/(I·ℓ). Sur les arcs de cercle centrés sur l'axe, les forces passent par l'axe : leur moment est nul."
+          }
         }
       ],
       "exercises": [
@@ -949,6 +1149,30 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "I·ℓ·B = m·g donne I = (g/(ℓ·B))·m, donc k = g/(ℓ·B) et B = g/(k·ℓ) = 10/(1600 × 0,029) ≈ 0,215 T."
+        },
+        {
+          "id": "terminale_c_physique_l08_loi_laplace_p04_relier",
+          "type": "match",
+          "prompt": "Balance de Cotton (bras de levier égaux) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Balance de Cotton",
+              "right": "Mesurer B par une pesée"
+            },
+            {
+              "left": "I·ℓ·B = m·g",
+              "right": "La condition d'équilibre"
+            },
+            {
+              "left": "B = m·g/(I·ℓ)",
+              "right": "La valeur du champ mesuré"
+            },
+            {
+              "left": "Arcs de cercle centrés sur l'axe",
+              "right": "Forces de moment nul"
+            }
+          ],
+          "explanation": "À l'équilibre, le moment de la force de Laplace compense celui du poids de la masse marquée : I·ℓ·B = m·g, d'où B = m·g/(I·ℓ). Sur les arcs de cercle centrés sur l'axe, les forces passent par l'axe : leur moment est nul."
         }
       ]
     },
@@ -1102,6 +1326,38 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La force de Laplace serait constante : pas de vibration, donc pas d'onde sonore."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les appareils à leur principe",
+          "stepTheme": "Retenir : relier les appareils à leur principe",
+          "stepBadge": "Retenir : relier les appareils à leur principe",
+          "paragraphText": "La force de Laplace fait tourner des roues et vibrer des membranes.\nAvant de continuer, vérifie que tu sais relier chaque situation à son effet, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l08_loi_laplace_p05_relier",
+            "type": "match",
+            "prompt": "Applications de la force de Laplace : relie chaque situation à son effet.",
+            "pairs": [
+              {
+                "left": "Roue de Barlow",
+                "right": "Le rayon immergé est poussé : la roue tourne"
+              },
+              {
+                "left": "Haut-parleur",
+                "right": "Transforme un courant électrique en son"
+              },
+              {
+                "left": "Courant variable dans la bobine",
+                "right": "La membrane vibre"
+              },
+              {
+                "left": "Courant constant dans la bobine",
+                "right": "Aucun son"
+              }
+            ],
+            "explanation": "Dans la roue de Barlow, le rayon immergé parcouru par le courant subit la force de Laplace, et les rayons se succèdent : la roue tourne. Dans un haut-parleur, un courant variable crée une force variable qui fait vibrer la membrane ; un courant constant ne produit aucun son."
+          }
         }
       ],
       "exercises": [
@@ -1182,6 +1438,30 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La force de Laplace serait constante : pas de vibration, donc pas d'onde sonore."
+        },
+        {
+          "id": "terminale_c_physique_l08_loi_laplace_p05_relier",
+          "type": "match",
+          "prompt": "Applications de la force de Laplace : relie chaque situation à son effet.",
+          "pairs": [
+            {
+              "left": "Roue de Barlow",
+              "right": "Le rayon immergé est poussé : la roue tourne"
+            },
+            {
+              "left": "Haut-parleur",
+              "right": "Transforme un courant électrique en son"
+            },
+            {
+              "left": "Courant variable dans la bobine",
+              "right": "La membrane vibre"
+            },
+            {
+              "left": "Courant constant dans la bobine",
+              "right": "Aucun son"
+            }
+          ],
+          "explanation": "Dans la roue de Barlow, le rayon immergé parcouru par le courant subit la force de Laplace, et les rayons se succèdent : la roue tourne. Dans un haut-parleur, un courant variable crée une force variable qui fait vibrer la membrane ; un courant constant ne produit aucun son."
         }
       ]
     },
@@ -1340,6 +1620,38 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Des tôles fines et isolées entre elles empêchent les courants de Foucault de circuler dans toute la masse : les pertes par effet Joule diminuent."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les notions clés",
+          "stepTheme": "Retenir : relier les notions clés",
+          "stepBadge": "Retenir : relier les notions clés",
+          "paragraphText": "Équilibre d'une tige mobile et courants de Foucault terminent cette leçon.\nAvant de continuer, vérifie que tu sais relier chaque notion à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l08_loi_laplace_p06_relier",
+            "type": "match",
+            "prompt": "Tige mobile et courants de Foucault : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "sin α = I·ℓ·B/(m·g)",
+                "right": "Inclinaison de la tige à l'équilibre"
+              },
+              {
+                "left": "Équilibre autour d'un axe fixe",
+                "right": "Somme des moments nulle"
+              },
+              {
+                "left": "Courants de Foucault",
+                "right": "Courants induits dans une masse conductrice"
+              },
+              {
+                "left": "Freinage électromagnétique",
+                "right": "Freinage sans contact ni usure"
+              }
+            ],
+            "explanation": "Pour une tige mobile autour d'un axe, l'équilibre exige une somme des moments nulle, d'où sin α = I·ℓ·B/(m·g). Les courants de Foucault, induits dans une masse conductrice, créent des forces qui s'opposent au mouvement : c'est le freinage électromagnétique, sans contact ni usure."
+          }
         }
       ],
       "exercises": [
@@ -1420,6 +1732,30 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Des tôles fines et isolées entre elles empêchent les courants de Foucault de circuler dans toute la masse : les pertes par effet Joule diminuent."
+        },
+        {
+          "id": "terminale_c_physique_l08_loi_laplace_p06_relier",
+          "type": "match",
+          "prompt": "Tige mobile et courants de Foucault : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "sin α = I·ℓ·B/(m·g)",
+              "right": "Inclinaison de la tige à l'équilibre"
+            },
+            {
+              "left": "Équilibre autour d'un axe fixe",
+              "right": "Somme des moments nulle"
+            },
+            {
+              "left": "Courants de Foucault",
+              "right": "Courants induits dans une masse conductrice"
+            },
+            {
+              "left": "Freinage électromagnétique",
+              "right": "Freinage sans contact ni usure"
+            }
+          ],
+          "explanation": "Pour une tige mobile autour d'un axe, l'équilibre exige une somme des moments nulle, d'où sin α = I·ℓ·B/(m·g). Les courants de Foucault, induits dans une masse conductrice, créent des forces qui s'opposent au mouvement : c'est le freinage électromagnétique, sans contact ni usure."
         }
       ]
     }
