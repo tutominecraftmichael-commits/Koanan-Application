@@ -162,6 +162,38 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Une population nombreuse et aisée achète beaucoup de biens et de services."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'Union européenne",
+          "stepTheme": "Retenir : relier l'Union européenne",
+          "stepBadge": "Retenir : relier l'Union européenne",
+          "paragraphText": "L'Europe s'unit pour se reconstruire après la guerre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p01_relier",
+            "type": "match",
+            "prompt": "L'Union européenne, une puissance : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "CECA",
+                "right": "1951"
+              },
+              {
+                "left": "CEE (traité de Rome)",
+                "right": "1957"
+              },
+              {
+                "left": "Sortie du Royaume-Uni",
+                "right": "31 janvier 2020"
+              },
+              {
+                "left": "Population de l'UE en 2020",
+                "right": "Environ 446 millions d'habitants"
+              }
+            ],
+            "explanation": "Affaiblie par la Seconde Guerre mondiale, l'Europe s'unit : CECA (1951), CEE par le traité de Rome (1957), puis UE. Depuis la sortie du Royaume-Uni le 31 janvier 2020, elle compte 27 États et environ 446 millions d'habitants. C'est une puissance agricole, industrielle et commerciale."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Une population nombreuse et aisée achète beaucoup de biens et de services."
+        },
+        {
+          "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p01_relier",
+          "type": "match",
+          "prompt": "L'Union européenne, une puissance : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "CECA",
+              "right": "1951"
+            },
+            {
+              "left": "CEE (traité de Rome)",
+              "right": "1957"
+            },
+            {
+              "left": "Sortie du Royaume-Uni",
+              "right": "31 janvier 2020"
+            },
+            {
+              "left": "Population de l'UE en 2020",
+              "right": "Environ 446 millions d'habitants"
+            }
+          ],
+          "explanation": "Affaiblie par la Seconde Guerre mondiale, l'Europe s'unit : CECA (1951), CEE par le traité de Rome (1957), puis UE. Depuis la sortie du Royaume-Uni le 31 janvier 2020, elle compte 27 États et environ 446 millions d'habitants. C'est une puissance agricole, industrielle et commerciale."
         }
       ]
     },
@@ -411,6 +467,38 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Les ACP regroupent l'Afrique, les Caraïbes et des îles du Pacifique, plus d'un milliard d'habitants."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le groupe ACP",
+          "stepTheme": "Retenir : relier le groupe ACP",
+          "stepBadge": "Retenir : relier le groupe ACP",
+          "paragraphText": "Trois régions du Sud, riches en matières premières.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p02_relier",
+            "type": "match",
+            "prompt": "Les ACP, des pays riches en matières premières : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "ACP",
+                "right": "Afrique, Caraïbes, Pacifique"
+              },
+              {
+                "left": "Accord de Georgetown",
+                "right": "Crée le groupe ACP en 1975"
+              },
+              {
+                "left": "Nombre d'États ACP",
+                "right": "79"
+              },
+              {
+                "left": "Exportations des ACP",
+                "right": "Environ 80 % de produits primaires"
+              }
+            ],
+            "explanation": "Les ACP sont des pays d'Afrique, des Caraïbes et du Pacifique, surtout d'anciennes colonies européennes. Des 18 EAMA, on passe au groupe ACP, créé en 1975 par l'accord de Georgetown. Il compte 79 États (48 en Afrique). Les produits primaires font environ 80 % de leurs exportations. Aucun pays d'Asie n'en fait partie."
+          }
         }
       ],
       "exercises": [
@@ -504,6 +592,30 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les ACP regroupent l'Afrique, les Caraïbes et des îles du Pacifique, plus d'un milliard d'habitants."
+        },
+        {
+          "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p02_relier",
+          "type": "match",
+          "prompt": "Les ACP, des pays riches en matières premières : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "ACP",
+              "right": "Afrique, Caraïbes, Pacifique"
+            },
+            {
+              "left": "Accord de Georgetown",
+              "right": "Crée le groupe ACP en 1975"
+            },
+            {
+              "left": "Nombre d'États ACP",
+              "right": "79"
+            },
+            {
+              "left": "Exportations des ACP",
+              "right": "Environ 80 % de produits primaires"
+            }
+          ],
+          "explanation": "Les ACP sont des pays d'Afrique, des Caraïbes et du Pacifique, surtout d'anciennes colonies européennes. Des 18 EAMA, on passe au groupe ACP, créé en 1975 par l'accord de Georgetown. Il compte 79 États (48 en Afrique). Les produits primaires font environ 80 % de leurs exportations. Aucun pays d'Asie n'en fait partie."
         }
       ]
     },
@@ -671,6 +783,38 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Elle donne des avis ; c'est le Conseil des ministres qui décide."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les raisons de coopérer",
+          "stepTheme": "Retenir : relier les raisons de coopérer",
+          "stepBadge": "Retenir : relier les raisons de coopérer",
+          "paragraphText": "Histoire et intérêts communs fondent la coopération.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p03_relier",
+            "type": "match",
+            "prompt": "Pourquoi l'UE et les ACP coopèrent : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Coopération Nord-Sud",
+                "right": "Pays riches et pays en développement"
+              },
+              {
+                "left": "Raison historique",
+                "right": "D'anciennes colonies européennes"
+              },
+              {
+                "left": "Raison économique pour l'UE",
+                "right": "Matières premières et marchés"
+              },
+              {
+                "left": "Assemblée parlementaire paritaire",
+                "right": "Seulement consultative"
+              }
+            ],
+            "explanation": "La coopération Nord-Sud lie pays riches et pays en développement. Raisons : historiques (anciennes colonies), économiques (matières premières, marchés et investissements pour l'UE ; aide pour les ACP), politiques et culturelles (Francophonie). Le Conseil des ministres décide ; l'Assemblée paritaire est seulement consultative."
+          }
         }
       ],
       "exercises": [
@@ -764,6 +908,30 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Elle donne des avis ; c'est le Conseil des ministres qui décide."
+        },
+        {
+          "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p03_relier",
+          "type": "match",
+          "prompt": "Pourquoi l'UE et les ACP coopèrent : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Coopération Nord-Sud",
+              "right": "Pays riches et pays en développement"
+            },
+            {
+              "left": "Raison historique",
+              "right": "D'anciennes colonies européennes"
+            },
+            {
+              "left": "Raison économique pour l'UE",
+              "right": "Matières premières et marchés"
+            },
+            {
+              "left": "Assemblée parlementaire paritaire",
+              "right": "Seulement consultative"
+            }
+          ],
+          "explanation": "La coopération Nord-Sud lie pays riches et pays en développement. Raisons : historiques (anciennes colonies), économiques (matières premières, marchés et investissements pour l'UE ; aide pour les ACP), politiques et culturelles (Francophonie). Le Conseil des ministres décide ; l'Assemblée paritaire est seulement consultative."
         }
       ]
     },
@@ -931,6 +1099,38 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La révision de 1995 lie l'aide à la démocratie et à la bonne gestion, et allège la dette."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier Yaoundé et Lomé",
+          "stepTheme": "Retenir : relier Yaoundé et Lomé",
+          "stepBadge": "Retenir : relier Yaoundé et Lomé",
+          "paragraphText": "Chaque convention a apporté un outil.\nAvant de continuer, vérifie que tu sais relier chaque outil à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p04_relier",
+            "type": "match",
+            "prompt": "Des conventions de Yaoundé à Lomé : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "FED",
+                "right": "Fonds européen de développement"
+              },
+              {
+                "left": "STABEX",
+                "right": "Recettes des produits agricoles"
+              },
+              {
+                "left": "SYSMIN",
+                "right": "Recettes des produits miniers"
+              },
+              {
+                "left": "Lomé I",
+                "right": "28 février 1975"
+              }
+            ],
+            "explanation": "Le FED finance des équipements depuis la 1re convention d'association. Yaoundé I (1963) associe la CEE et 18 EAMA. Lomé I (28 février 1975) crée le STABEX, qui stabilise les recettes des produits agricoles ; Lomé II (1980) crée le SYSMIN pour les produits miniers. Lomé IV dure de 1990 à 2000."
+          }
         }
       ],
       "exercises": [
@@ -1024,6 +1224,30 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La révision de 1995 lie l'aide à la démocratie et à la bonne gestion, et allège la dette."
+        },
+        {
+          "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p04_relier",
+          "type": "match",
+          "prompt": "Des conventions de Yaoundé à Lomé : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "FED",
+              "right": "Fonds européen de développement"
+            },
+            {
+              "left": "STABEX",
+              "right": "Recettes des produits agricoles"
+            },
+            {
+              "left": "SYSMIN",
+              "right": "Recettes des produits miniers"
+            },
+            {
+              "left": "Lomé I",
+              "right": "28 février 1975"
+            }
+          ],
+          "explanation": "Le FED finance des équipements depuis la 1re convention d'association. Yaoundé I (1963) associe la CEE et 18 EAMA. Lomé I (28 février 1975) crée le STABEX, qui stabilise les recettes des produits agricoles ; Lomé II (1980) crée le SYSMIN pour les produits miniers. Lomé IV dure de 1990 à 2000."
         }
       ]
     },
@@ -1171,6 +1395,38 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "L'accord de Samoa, signé le 15 novembre 2023, prend la suite de Cotonou."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier Cotonou et les APE",
+          "stepTheme": "Retenir : relier Cotonou et les APE",
+          "stepBadge": "Retenir : relier Cotonou et les APE",
+          "paragraphText": "Après Lomé, la coopération devient réciproque.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p05_relier",
+            "type": "match",
+            "prompt": "L'accord de Cotonou et les APE : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Accord de Cotonou",
+                "right": "23 juin 2000, pour 20 ans"
+              },
+              {
+                "left": "APE",
+                "right": "Accords de partenariat économique"
+              },
+              {
+                "left": "Conventions de Lomé",
+                "right": "Préférences non réciproques"
+              },
+              {
+                "left": "Priorité de Cotonou",
+                "right": "Éradiquer la pauvreté"
+              }
+            ],
+            "explanation": "L'accord de Cotonou, signé le 23 juin 2000 pour 20 ans, vise d'abord à éradiquer la pauvreté, avec démocratie et bonne gouvernance. Il remplace les préférences non réciproques de Lomé par les APE, accords commerciaux réciproques négociés avec les regroupements régionaux. Un nouvel accord est signé en 2023."
+          }
         }
       ],
       "exercises": [
@@ -1251,6 +1507,30 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "L'accord de Samoa, signé le 15 novembre 2023, prend la suite de Cotonou."
+        },
+        {
+          "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p05_relier",
+          "type": "match",
+          "prompt": "L'accord de Cotonou et les APE : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Accord de Cotonou",
+              "right": "23 juin 2000, pour 20 ans"
+            },
+            {
+              "left": "APE",
+              "right": "Accords de partenariat économique"
+            },
+            {
+              "left": "Conventions de Lomé",
+              "right": "Préférences non réciproques"
+            },
+            {
+              "left": "Priorité de Cotonou",
+              "right": "Éradiquer la pauvreté"
+            }
+          ],
+          "explanation": "L'accord de Cotonou, signé le 23 juin 2000 pour 20 ans, vise d'abord à éradiquer la pauvreté, avec démocratie et bonne gouvernance. Il remplace les préférences non réciproques de Lomé par les APE, accords commerciaux réciproques négociés avec les regroupements régionaux. Un nouvel accord est signé en 2023."
         }
       ]
     },
@@ -1397,6 +1677,38 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Traité de Rome : 1957. Lomé I : 28 février 1975. Cotonou : 23 juin 2000."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le bilan UE-ACP",
+          "stepTheme": "Retenir : relier le bilan UE-ACP",
+          "stepBadge": "Retenir : relier le bilan UE-ACP",
+          "paragraphText": "Une coopération utile, mais déséquilibrée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p06_relier",
+            "type": "match",
+            "prompt": "Le bilan de la coopération UE-ACP : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Acquis pour les ACP",
+                "right": "Écoles, routes, hôpitaux financés"
+              },
+              {
+                "left": "Acquis pour l'UE",
+                "right": "Matières premières à bas prix"
+              },
+              {
+                "left": "Asymétrique",
+                "right": "Un partenaire bien plus fort que l'autre"
+              },
+              {
+                "left": "Traité de Rome",
+                "right": "25 mars 1957"
+              }
+            ],
+            "explanation": "Les ACP ont obtenu des projets (écoles, routes, hôpitaux) et des bourses ; l'UE, des matières premières à bas prix et des marchés. La relation est asymétrique : après plus de soixante ans, les ACP restent fournisseurs de matières premières. Attention à la date du traité de Rome : 25 mars 1957, pas 1975."
+          }
         }
       ],
       "exercises": [
@@ -1477,6 +1789,30 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Traité de Rome : 1957. Lomé I : 28 février 1975. Cotonou : 23 juin 2000."
+        },
+        {
+          "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p06_relier",
+          "type": "match",
+          "prompt": "Le bilan de la coopération UE-ACP : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Acquis pour les ACP",
+              "right": "Écoles, routes, hôpitaux financés"
+            },
+            {
+              "left": "Acquis pour l'UE",
+              "right": "Matières premières à bas prix"
+            },
+            {
+              "left": "Asymétrique",
+              "right": "Un partenaire bien plus fort que l'autre"
+            },
+            {
+              "left": "Traité de Rome",
+              "right": "25 mars 1957"
+            }
+          ],
+          "explanation": "Les ACP ont obtenu des projets (écoles, routes, hôpitaux) et des bourses ; l'UE, des matières premières à bas prix et des marchés. La relation est asymétrique : après plus de soixante ans, les ACP restent fournisseurs de matières premières. Attention à la date du traité de Rome : 25 mars 1957, pas 1975."
         }
       ]
     },
@@ -1623,6 +1959,38 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La Chine est devenue un grand partenaire commercial et financier de l'Afrique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le sujet UE-ACP",
+          "stepTheme": "Retenir : relier le sujet UE-ACP",
+          "stepBadge": "Retenir : relier le sujet UE-ACP",
+          "paragraphText": "Aide réelle, développement limité : il faut nuancer.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p07_relier",
+            "type": "match",
+            "prompt": "Entraînement : « la coopération a profité aux deux parties » (UE-ACP) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ce que gagnent les ACP",
+                "right": "Aide, bourses, accès au marché européen"
+              },
+              {
+                "left": "« Les ACP ont connu un réel développement »",
+                "right": "Non, pas entièrement"
+              },
+              {
+                "left": "Cotonou prend la suite de",
+                "right": "Lomé IV"
+              },
+              {
+                "left": "Nouveau concurrent de l'Europe",
+                "right": "La Chine"
+              }
+            ],
+            "explanation": "Chacun gagne : l'UE des matières premières et des marchés, les ACP de l'aide, des bourses et l'accès au marché européen. Mais les ACP n'ont pas connu un réel développement : le commerce reste déséquilibré. En 2000, Cotonou prend la suite de Lomé IV. La Chine, qui investit beaucoup, concurrence l'Europe."
+          }
         }
       ],
       "exercises": [
@@ -1703,6 +2071,30 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La Chine est devenue un grand partenaire commercial et financier de l'Afrique."
+        },
+        {
+          "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p07_relier",
+          "type": "match",
+          "prompt": "Entraînement : « la coopération a profité aux deux parties » (UE-ACP) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ce que gagnent les ACP",
+              "right": "Aide, bourses, accès au marché européen"
+            },
+            {
+              "left": "« Les ACP ont connu un réel développement »",
+              "right": "Non, pas entièrement"
+            },
+            {
+              "left": "Cotonou prend la suite de",
+              "right": "Lomé IV"
+            },
+            {
+              "left": "Nouveau concurrent de l'Europe",
+              "right": "La Chine"
+            }
+          ],
+          "explanation": "Chacun gagne : l'UE des matières premières et des marchés, les ACP de l'aide, des bourses et l'accès au marché européen. Mais les ACP n'ont pas connu un réel développement : le commerce reste déséquilibré. En 2000, Cotonou prend la suite de Lomé IV. La Chine, qui investit beaucoup, concurrence l'Europe."
         }
       ]
     }

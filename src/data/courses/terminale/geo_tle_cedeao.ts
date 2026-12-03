@@ -185,6 +185,38 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Ces trois pays sahéliens ont formé l'Alliance des États du Sahel (AES)."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la naissance de la CEDEAO",
+          "stepTheme": "Retenir : relier la naissance de la CEDEAO",
+          "stepBadge": "Retenir : relier la naissance de la CEDEAO",
+          "paragraphText": "Seuls, les États sont trop petits : ils se regroupent.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t3_l01_cedeao_p01_relier",
+            "type": "match",
+            "prompt": "La naissance de la CEDEAO : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Organisation régionale",
+                "right": "États voisins qui coopèrent"
+              },
+              {
+                "left": "Naissance de la CEDEAO",
+                "right": "28 mai 1975, à Lagos"
+              },
+              {
+                "left": "Pays francophones (selon le cours)",
+                "right": "8"
+              },
+              {
+                "left": "Lusophone",
+                "right": "Qui parle portugais"
+              }
+            ],
+            "explanation": "Une organisation régionale regroupe des États voisins qui coopèrent. La CEDEAO naît le 28 mai 1975 à Lagos. Le cours compte 15 États : 8 francophones, 5 anglophones et 2 lusophones (Cap-Vert, Guinée-Bissau). Depuis 2025, le Mali, le Burkina Faso et le Niger l'ont quittée."
+          }
         }
       ],
       "exercises": [
@@ -278,6 +310,30 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Ces trois pays sahéliens ont formé l'Alliance des États du Sahel (AES)."
+        },
+        {
+          "id": "terminale_hg_geographie_t3_l01_cedeao_p01_relier",
+          "type": "match",
+          "prompt": "La naissance de la CEDEAO : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Organisation régionale",
+              "right": "États voisins qui coopèrent"
+            },
+            {
+              "left": "Naissance de la CEDEAO",
+              "right": "28 mai 1975, à Lagos"
+            },
+            {
+              "left": "Pays francophones (selon le cours)",
+              "right": "8"
+            },
+            {
+              "left": "Lusophone",
+              "right": "Qui parle portugais"
+            }
+          ],
+          "explanation": "Une organisation régionale regroupe des États voisins qui coopèrent. La CEDEAO naît le 28 mai 1975 à Lagos. Le cours compte 15 États : 8 francophones, 5 anglophones et 2 lusophones (Cap-Vert, Guinée-Bissau). Depuis 2025, le Mali, le Burkina Faso et le Niger l'ont quittée."
         }
       ]
     },
@@ -446,6 +502,38 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La libre circulation est un but à atteindre. Les trois autres sont des règles de conduite."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier objectifs et principes de la CEDEAO",
+          "stepTheme": "Retenir : relier objectifs et principes de la CEDEAO",
+          "stepBadge": "Retenir : relier objectifs et principes de la CEDEAO",
+          "paragraphText": "Un objectif est un but ; un principe, une règle entre États.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t3_l01_cedeao_p02_relier",
+            "type": "match",
+            "prompt": "Les objectifs et les principes de la CEDEAO : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Intégration sous-régionale",
+                "right": "Former un seul espace économique"
+              },
+              {
+                "left": "Libre circulation",
+                "right": "Des personnes, des biens et des capitaux"
+              },
+              {
+                "left": "ECO",
+                "right": "Projet de monnaie commune"
+              },
+              {
+                "left": "Non-agression",
+                "right": "Un principe entre États"
+              }
+            ],
+            "explanation": "La CEDEAO vise l'intégration sous-régionale : un seul grand espace économique. Objectifs : libre circulation des personnes, des biens et des capitaux, monnaie commune (l'ECO), routes et télécommunications. Principes : égalité des États, non-agression, démocratie, règlement pacifique des conflits."
+          }
         }
       ],
       "exercises": [
@@ -539,6 +627,30 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La libre circulation est un but à atteindre. Les trois autres sont des règles de conduite."
+        },
+        {
+          "id": "terminale_hg_geographie_t3_l01_cedeao_p02_relier",
+          "type": "match",
+          "prompt": "Les objectifs et les principes de la CEDEAO : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Intégration sous-régionale",
+              "right": "Former un seul espace économique"
+            },
+            {
+              "left": "Libre circulation",
+              "right": "Des personnes, des biens et des capitaux"
+            },
+            {
+              "left": "ECO",
+              "right": "Projet de monnaie commune"
+            },
+            {
+              "left": "Non-agression",
+              "right": "Un principe entre États"
+            }
+          ],
+          "explanation": "La CEDEAO vise l'intégration sous-régionale : un seul grand espace économique. Objectifs : libre circulation des personnes, des biens et des capitaux, monnaie commune (l'ECO), routes et télécommunications. Principes : égalité des États, non-agression, démocratie, règlement pacifique des conflits."
         }
       ]
     },
@@ -707,6 +819,38 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La BIDC est une banque : c'est un organe économique."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les organes de la CEDEAO",
+          "stepTheme": "Retenir : relier les organes de la CEDEAO",
+          "stepBadge": "Retenir : relier les organes de la CEDEAO",
+          "paragraphText": "Chaque organe a son rôle.\nAvant de continuer, vérifie que tu sais relier chaque organe à son rôle, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t3_l01_cedeao_p03_relier",
+            "type": "match",
+            "prompt": "Les organes de la CEDEAO : relie chaque organe à son rôle.",
+            "pairs": [
+              {
+                "left": "Conférence des chefs d'État",
+                "right": "Organe suprême de décision"
+              },
+              {
+                "left": "Conseil des ministres",
+                "right": "Prépare la Conférence et suit ses décisions"
+              },
+              {
+                "left": "Commission",
+                "right": "Administration quotidienne"
+              },
+              {
+                "left": "BIDC",
+                "right": "Finance des projets de développement"
+              }
+            ],
+            "explanation": "La Conférence des chefs d'État et de gouvernement décide ; le Conseil des ministres prépare et veille à l'application ; la Commission administre. Le Parlement examine les questions communes, la Cour de justice juge. La BIDC finance des projets de développement."
+          }
         }
       ],
       "exercises": [
@@ -800,6 +944,30 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La BIDC est une banque : c'est un organe économique."
+        },
+        {
+          "id": "terminale_hg_geographie_t3_l01_cedeao_p03_relier",
+          "type": "match",
+          "prompt": "Les organes de la CEDEAO : relie chaque organe à son rôle.",
+          "pairs": [
+            {
+              "left": "Conférence des chefs d'État",
+              "right": "Organe suprême de décision"
+            },
+            {
+              "left": "Conseil des ministres",
+              "right": "Prépare la Conférence et suit ses décisions"
+            },
+            {
+              "left": "Commission",
+              "right": "Administration quotidienne"
+            },
+            {
+              "left": "BIDC",
+              "right": "Finance des projets de développement"
+            }
+          ],
+          "explanation": "La Conférence des chefs d'État et de gouvernement décide ; le Conseil des ministres prépare et veille à l'application ; la Commission administre. Le Parlement examine les questions communes, la Cour de justice juge. La BIDC finance des projets de développement."
         }
       ]
     },
@@ -968,6 +1136,38 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La CEDEAO est une organisation de l'Afrique de l'Ouest ; le Maroc est en Afrique du Nord."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les atouts de la CEDEAO",
+          "stepTheme": "Retenir : relier les atouts de la CEDEAO",
+          "stepBadge": "Retenir : relier les atouts de la CEDEAO",
+          "paragraphText": "Ressources, population et institutions : l'espace a des atouts.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t3_l01_cedeao_p04_relier",
+            "type": "match",
+            "prompt": "Les atouts de l'espace CEDEAO : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Uranium",
+                "right": "Niger"
+              },
+              {
+                "left": "Afrique de l'Ouest et l'or",
+                "right": "Première région aurifère d'Afrique"
+              },
+              {
+                "left": "Pétrole et gaz",
+                "right": "Environ 30 % des réserves africaines"
+              },
+              {
+                "left": "Plus de 300 millions d'habitants",
+                "right": "Un vaste marché de consommation"
+              }
+            ],
+            "explanation": "Le sous-sol est riche : or (Mali, Ghana…), uranium (Niger), diamant, fer. L'Afrique de l'Ouest est la première région aurifère d'Afrique et détient environ 30 % des réserves africaines de pétrole et de gaz. Ses plus de 300 millions d'habitants forment un vaste marché et une main-d'œuvre jeune."
+          }
         }
       ],
       "exercises": [
@@ -1061,6 +1261,30 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La CEDEAO est une organisation de l'Afrique de l'Ouest ; le Maroc est en Afrique du Nord."
+        },
+        {
+          "id": "terminale_hg_geographie_t3_l01_cedeao_p04_relier",
+          "type": "match",
+          "prompt": "Les atouts de l'espace CEDEAO : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Uranium",
+              "right": "Niger"
+            },
+            {
+              "left": "Afrique de l'Ouest et l'or",
+              "right": "Première région aurifère d'Afrique"
+            },
+            {
+              "left": "Pétrole et gaz",
+              "right": "Environ 30 % des réserves africaines"
+            },
+            {
+              "left": "Plus de 300 millions d'habitants",
+              "right": "Un vaste marché de consommation"
+            }
+          ],
+          "explanation": "Le sous-sol est riche : or (Mali, Ghana…), uranium (Niger), diamant, fer. L'Afrique de l'Ouest est la première région aurifère d'Afrique et détient environ 30 % des réserves africaines de pétrole et de gaz. Ses plus de 300 millions d'habitants forment un vaste marché et une main-d'œuvre jeune."
         }
       ]
     },
@@ -1228,6 +1452,38 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Face à l'épidémie, les États ont agi ensemble : c'est la solidarité régionale."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les réalisations",
+          "stepTheme": "Retenir : relier les réalisations",
+          "stepBadge": "Retenir : relier les réalisations",
+          "paragraphText": "La CEDEAO a des succès concrets.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t3_l01_cedeao_p05_relier",
+            "type": "match",
+            "prompt": "Les réalisations de la CEDEAO : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Carte d'identité CEDEAO",
+                "right": "Libre circulation en pratique"
+              },
+              {
+                "left": "ECOMOG",
+                "right": "Force militaire d'interposition"
+              },
+              {
+                "left": "BOAD",
+                "right": "Banque de l'UEMOA, pas de la CEDEAO"
+              },
+              {
+                "left": "Ebola (2013-2014)",
+                "right": "Mobilisation commune des chefs d'État"
+              }
+            ],
+            "explanation": "La carte d'identité et le permis CEDEAO facilitent la libre circulation. L'ECOMOG, force d'interposition, est intervenue au Liberia et en Sierra Leone. La CEDEAO condamne les coups d'État et mène des projets communs. Attention : la BOAD est la banque de l'UEMOA. Contre Ebola, les chefs d'État se sont mobilisés."
+          }
         }
       ],
       "exercises": [
@@ -1321,6 +1577,30 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Face à l'épidémie, les États ont agi ensemble : c'est la solidarité régionale."
+        },
+        {
+          "id": "terminale_hg_geographie_t3_l01_cedeao_p05_relier",
+          "type": "match",
+          "prompt": "Les réalisations de la CEDEAO : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Carte d'identité CEDEAO",
+              "right": "Libre circulation en pratique"
+            },
+            {
+              "left": "ECOMOG",
+              "right": "Force militaire d'interposition"
+            },
+            {
+              "left": "BOAD",
+              "right": "Banque de l'UEMOA, pas de la CEDEAO"
+            },
+            {
+              "left": "Ebola (2013-2014)",
+              "right": "Mobilisation commune des chefs d'État"
+            }
+          ],
+          "explanation": "La carte d'identité et le permis CEDEAO facilitent la libre circulation. L'ECOMOG, force d'interposition, est intervenue au Liberia et en Sierra Leone. La CEDEAO condamne les coups d'État et mène des projets communs. Attention : la BOAD est la banque de l'UEMOA. Contre Ebola, les chefs d'État se sont mobilisés."
         }
       ]
     },
@@ -1489,6 +1769,38 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Chaque État défend ses intérêts nationaux et applique mal certaines décisions communes."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les insuffisances",
+          "stepTheme": "Retenir : relier les insuffisances",
+          "stepBadge": "Retenir : relier les insuffisances",
+          "paragraphText": "Plusieurs obstacles freinent l'intégration.\nAvant de continuer, vérifie que tu sais relier chaque type d'obstacle à un exemple, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t3_l01_cedeao_p06_relier",
+            "type": "match",
+            "prompt": "Les insuffisances de la CEDEAO : relie chaque type d'obstacle à un exemple.",
+            "pairs": [
+              {
+                "left": "Instabilité politique",
+                "right": "Coups d'État et constitutions modifiées"
+              },
+              {
+                "left": "Insécurité",
+                "right": "Progression du terrorisme"
+              },
+              {
+                "left": "Faiblesse économique",
+                "right": "Dépendance aux cultures de rente"
+              },
+              {
+                "left": "Échanges internes",
+                "right": "Environ 11 % du commerce"
+              }
+            ],
+            "explanation": "La CEDEAO souffre d'instabilité politique (coups d'État, constitutions modifiées), d'insécurité (terrorisme au Sahel, ECOMOG peu efficace), de faiblesses économiques (cultures de rente, faible industrialisation) et d'échanges internes faibles : environ 11 %. Les États défendent aussi leur souveraineté."
+          }
         }
       ],
       "exercises": [
@@ -1582,6 +1894,30 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Chaque État défend ses intérêts nationaux et applique mal certaines décisions communes."
+        },
+        {
+          "id": "terminale_hg_geographie_t3_l01_cedeao_p06_relier",
+          "type": "match",
+          "prompt": "Les insuffisances de la CEDEAO : relie chaque type d'obstacle à un exemple.",
+          "pairs": [
+            {
+              "left": "Instabilité politique",
+              "right": "Coups d'État et constitutions modifiées"
+            },
+            {
+              "left": "Insécurité",
+              "right": "Progression du terrorisme"
+            },
+            {
+              "left": "Faiblesse économique",
+              "right": "Dépendance aux cultures de rente"
+            },
+            {
+              "left": "Échanges internes",
+              "right": "Environ 11 % du commerce"
+            }
+          ],
+          "explanation": "La CEDEAO souffre d'instabilité politique (coups d'État, constitutions modifiées), d'insécurité (terrorisme au Sahel, ECOMOG peu efficace), de faiblesses économiques (cultures de rente, faible industrialisation) et d'échanges internes faibles : environ 11 %. Les États défendent aussi leur souveraineté."
         }
       ]
     },
@@ -1728,6 +2064,38 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L'or est une richesse naturelle ; les trois autres illustrent la pauvreté sociale."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le sujet sur la CEDEAO",
+          "stepTheme": "Retenir : relier le sujet sur la CEDEAO",
+          "stepBadge": "Retenir : relier le sujet sur la CEDEAO",
+          "paragraphText": "Une réponse nuancée cite les réalisations et les insuffisances.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t3_l01_cedeao_p07_relier",
+            "type": "match",
+            "prompt": "Entraînement : la CEDEAO face à Ebola et aux obstacles à l'intégration : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« Une solidarité occasionnelle »",
+                "right": "Les États s'unissent surtout en crise"
+              },
+              {
+                "left": "Fermer les frontières aux putschistes",
+                "right": "Une sanction contre un coup d'État"
+              },
+              {
+                "left": "Sans paix",
+                "right": "Pas d'échanges ni d'investissements"
+              },
+              {
+                "left": "Richesse naturelle",
+                "right": "Or, pétrole, uranium"
+              }
+            ],
+            "explanation": "La solidarité des chefs d'État est occasionnelle : elle apparaît surtout en crise, comme contre Ebola. Fermer les frontières est une sanction qui refuse toute légitimité aux putschistes. Sans paix, il n'y a ni échanges ni investissements. La région est riche (or, pétrole, uranium) mais sa population reste pauvre."
+          }
         }
       ],
       "exercises": [
@@ -1808,6 +2176,30 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L'or est une richesse naturelle ; les trois autres illustrent la pauvreté sociale."
+        },
+        {
+          "id": "terminale_hg_geographie_t3_l01_cedeao_p07_relier",
+          "type": "match",
+          "prompt": "Entraînement : la CEDEAO face à Ebola et aux obstacles à l'intégration : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« Une solidarité occasionnelle »",
+              "right": "Les États s'unissent surtout en crise"
+            },
+            {
+              "left": "Fermer les frontières aux putschistes",
+              "right": "Une sanction contre un coup d'État"
+            },
+            {
+              "left": "Sans paix",
+              "right": "Pas d'échanges ni d'investissements"
+            },
+            {
+              "left": "Richesse naturelle",
+              "right": "Or, pétrole, uranium"
+            }
+          ],
+          "explanation": "La solidarité des chefs d'État est occasionnelle : elle apparaît surtout en crise, comme contre Ebola. Fermer les frontières est une sanction qui refuse toute légitimité aux putschistes. Sans paix, il n'y a ni échanges ni investissements. La région est riche (or, pétrole, uranium) mais sa population reste pauvre."
         }
       ]
     }

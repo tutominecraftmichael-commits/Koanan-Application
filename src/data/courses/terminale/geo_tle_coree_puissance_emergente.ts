@@ -164,6 +164,38 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le texte du livre est explicite : « L'éducation est au centre du modèle coréen » et elle a largement contribué à son développement économique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le pays émergent",
+          "stepTheme": "Retenir : relier le pays émergent",
+          "stepBadge": "Retenir : relier le pays émergent",
+          "paragraphText": "Un pays émergent rattrape les pays développés.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p01_relier",
+            "type": "match",
+            "prompt": "Le pays émergent et les secteurs d'activités : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Pays émergent",
+                "right": "Croissance rapide, rattrape les pays riches"
+              },
+              {
+                "left": "Secteur primaire",
+                "right": "Agriculture, pêche, mines"
+              },
+              {
+                "left": "Choix sud-coréen faute de ressources",
+                "right": "Optimiser le capital humain"
+              },
+              {
+                "left": "Au centre du modèle coréen",
+                "right": "L'éducation"
+              }
+            ],
+            "explanation": "Un pays émergent connaît une croissance rapide, et son niveau de vie converge vers celui des pays développés. On le caractérise par ses secteurs d'activités (primaire, secondaire, tertiaire). Sans ressources naturelles, la Corée du Sud a misé sur son capital humain : l'éducation est au centre du modèle."
+          }
         }
       ],
       "exercises": [
@@ -244,6 +276,30 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le texte du livre est explicite : « L'éducation est au centre du modèle coréen » et elle a largement contribué à son développement économique."
+        },
+        {
+          "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p01_relier",
+          "type": "match",
+          "prompt": "Le pays émergent et les secteurs d'activités : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Pays émergent",
+              "right": "Croissance rapide, rattrape les pays riches"
+            },
+            {
+              "left": "Secteur primaire",
+              "right": "Agriculture, pêche, mines"
+            },
+            {
+              "left": "Choix sud-coréen faute de ressources",
+              "right": "Optimiser le capital humain"
+            },
+            {
+              "left": "Au centre du modèle coréen",
+              "right": "L'éducation"
+            }
+          ],
+          "explanation": "Un pays émergent connaît une croissance rapide, et son niveau de vie converge vers celui des pays développés. On le caractérise par ses secteurs d'activités (primaire, secondaire, tertiaire). Sans ressources naturelles, la Corée du Sud a misé sur son capital humain : l'éducation est au centre du modèle."
         }
       ]
     },
@@ -393,6 +449,38 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La Corée du Sud est présentée comme le pays du très haut débit en matière d'internet et le pays le plus connecté au monde."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier industrie et TIC",
+          "stepTheme": "Retenir : relier industrie et TIC",
+          "stepBadge": "Retenir : relier industrie et TIC",
+          "paragraphText": "Industrie lourde et technologies : deux piliers coréens.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p02_relier",
+            "type": "match",
+            "prompt": "Le poids de l'industrie et la place des TIC en Corée du Sud : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Part de l'industrie dans le PIB",
+                "right": "35,9 %"
+              },
+              {
+                "left": "Part des actifs dans l'industrie",
+                "right": "24,8 %"
+              },
+              {
+                "left": "Semi-conducteurs",
+                "right": "Premier producteur mondial"
+              },
+              {
+                "left": "TIC en 2008",
+                "right": "Environ 16 % du PIB"
+              }
+            ],
+            "explanation": "L'industrie représente 35,9 % du PIB et emploie 24,8 % des actifs. La Corée du Sud est le premier producteur mondial de semi-conducteurs. Pionnière des TIC, qui pèsent environ 16 % du PIB en 2008, elle compte autant d'abonnés que d'habitants et passe pour le pays le plus connecté au monde."
+          }
         }
       ],
       "exercises": [
@@ -473,6 +561,30 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La Corée du Sud est présentée comme le pays du très haut débit en matière d'internet et le pays le plus connecté au monde."
+        },
+        {
+          "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p02_relier",
+          "type": "match",
+          "prompt": "Le poids de l'industrie et la place des TIC en Corée du Sud : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Part de l'industrie dans le PIB",
+              "right": "35,9 %"
+            },
+            {
+              "left": "Part des actifs dans l'industrie",
+              "right": "24,8 %"
+            },
+            {
+              "left": "Semi-conducteurs",
+              "right": "Premier producteur mondial"
+            },
+            {
+              "left": "TIC en 2008",
+              "right": "Environ 16 % du PIB"
+            }
+          ],
+          "explanation": "L'industrie représente 35,9 % du PIB et emploie 24,8 % des actifs. La Corée du Sud est le premier producteur mondial de semi-conducteurs. Pionnière des TIC, qui pèsent environ 16 % du PIB en 2008, elle compte autant d'abonnés que d'habitants et passe pour le pays le plus connecté au monde."
         }
       ]
     },
@@ -620,6 +732,38 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le livre dit que la Corée du Sud est fortement intégrée au commerce et aux finances internationales et extrêmement vulnérable aux influences extérieures : sa croissance dépend donc fortement de ses exportations."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier performances et limites",
+          "stepTheme": "Retenir : relier performances et limites",
+          "stepBadge": "Retenir : relier performances et limites",
+          "paragraphText": "Des performances fortes, mais une économie fragile.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p03_relier",
+            "type": "match",
+            "prompt": "Performances et limites de l'économie sud-coréenne : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Taux de chômage",
+                "right": "Environ 3,4 %"
+              },
+              {
+                "left": "Revenu par habitant en 1963",
+                "right": "100 USD"
+              },
+              {
+                "left": "Construction navale",
+                "right": "Premier constructeur mondial"
+              },
+              {
+                "left": "Principale branche industrielle",
+                "right": "La sidérurgie"
+              }
+            ],
+            "explanation": "La croissance dépasse la moyenne de l'OCDE et le chômage reste faible (environ 3,4 %). Le revenu par habitant est passé de 100 USD en 1963 à 30 000 USD. La Corée est le premier constructeur naval mondial (40 % des commandes en 2007) ; la sidérurgie est sa première branche. Limite : forte vulnérabilité extérieure."
+          }
         }
       ],
       "exercises": [
@@ -700,6 +844,30 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le livre dit que la Corée du Sud est fortement intégrée au commerce et aux finances internationales et extrêmement vulnérable aux influences extérieures : sa croissance dépend donc fortement de ses exportations."
+        },
+        {
+          "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p03_relier",
+          "type": "match",
+          "prompt": "Performances et limites de l'économie sud-coréenne : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Taux de chômage",
+              "right": "Environ 3,4 %"
+            },
+            {
+              "left": "Revenu par habitant en 1963",
+              "right": "100 USD"
+            },
+            {
+              "left": "Construction navale",
+              "right": "Premier constructeur mondial"
+            },
+            {
+              "left": "Principale branche industrielle",
+              "right": "La sidérurgie"
+            }
+          ],
+          "explanation": "La croissance dépasse la moyenne de l'OCDE et le chômage reste faible (environ 3,4 %). Le revenu par habitant est passé de 100 USD en 1963 à 30 000 USD. La Corée est le premier constructeur naval mondial (40 % des commandes en 2007) ; la sidérurgie est sa première branche. Limite : forte vulnérabilité extérieure."
         }
       ]
     },
@@ -847,6 +1015,38 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le texte du livre est explicite : jusqu'ici, la politique économique régionale a privilégié les grandes entreprises et l'expansion par les pôles de croissance."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier problèmes et solutions",
+          "stepTheme": "Retenir : relier problèmes et solutions",
+          "stepBadge": "Retenir : relier problèmes et solutions",
+          "paragraphText": "Chaque problème du modèle coréen appelle une politique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p04_relier",
+            "type": "match",
+            "prompt": "Les politiques pour résoudre les problèmes de développement sud-coréen : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "PME en pénurie de main-d'œuvre",
+                "right": "Plus de 80 %"
+              },
+              {
+                "left": "Pauvreté des personnes âgées",
+                "right": "La plus élevée de l'OCDE"
+              },
+              {
+                "left": "Concentration dans les conglomérats",
+                "right": "A généré de la corruption"
+              },
+              {
+                "left": "Fer de lance de l'innovation",
+                "right": "Les PME"
+              }
+            ],
+            "explanation": "Problèmes du modèle : plus de 80 % des PME manquent de main-d'œuvre, la pauvreté des personnes âgées est la plus élevée de l'OCDE, les grands conglomérats concentrent pouvoir et richesse, d'où la corruption. Le changement de cap fait des PME le fer de lance de l'innovation."
+          }
         }
       ],
       "exercises": [
@@ -927,6 +1127,30 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le texte du livre est explicite : jusqu'ici, la politique économique régionale a privilégié les grandes entreprises et l'expansion par les pôles de croissance."
+        },
+        {
+          "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p04_relier",
+          "type": "match",
+          "prompt": "Les politiques pour résoudre les problèmes de développement sud-coréen : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "PME en pénurie de main-d'œuvre",
+              "right": "Plus de 80 %"
+            },
+            {
+              "left": "Pauvreté des personnes âgées",
+              "right": "La plus élevée de l'OCDE"
+            },
+            {
+              "left": "Concentration dans les conglomérats",
+              "right": "A généré de la corruption"
+            },
+            {
+              "left": "Fer de lance de l'innovation",
+              "right": "Les PME"
+            }
+          ],
+          "explanation": "Problèmes du modèle : plus de 80 % des PME manquent de main-d'œuvre, la pauvreté des personnes âgées est la plus élevée de l'OCDE, les grands conglomérats concentrent pouvoir et richesse, d'où la corruption. Le changement de cap fait des PME le fer de lance de l'innovation."
         }
       ]
     }
