@@ -158,6 +158,38 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Un homme sain possède un seul chromosome Y (44 + XY). Avec deux chromosomes Y (44 + XYY), il y a un chromosome en trop : c'est une anomalie chromosomique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le caryotype humain normal",
+          "stepTheme": "Retenir : relier le caryotype humain normal",
+          "stepBadge": "Retenir : relier le caryotype humain normal",
+          "paragraphText": "Une seule paire de chromosomes distingue l'homme de la femme.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p01_relier",
+            "type": "match",
+            "prompt": "Le caryotype humain normal : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Autosomes",
+                "right": "22 paires identiques dans les deux sexes"
+              },
+              {
+                "left": "Gonosomes",
+                "right": "La 23e paire, qui détermine le sexe"
+              },
+              {
+                "left": "Formule d'un homme sain",
+                "right": "44 autosomes + XY"
+              },
+              {
+                "left": "Formule d'une femme saine",
+                "right": "44 autosomes + XX"
+              }
+            ],
+            "explanation": "L'être humain a 46 chromosomes, soit 23 paires : 22 paires d'autosomes, identiques dans les deux sexes, et une paire de gonosomes (chromosomes sexuels). La formule est 44 + XY chez l'homme et 44 + XX chez la femme ; 44 + XYY n'est pas une formule normale."
+          }
         }
       ],
       "exercises": [
@@ -238,6 +270,30 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Un homme sain possède un seul chromosome Y (44 + XY). Avec deux chromosomes Y (44 + XYY), il y a un chromosome en trop : c'est une anomalie chromosomique."
+        },
+        {
+          "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p01_relier",
+          "type": "match",
+          "prompt": "Le caryotype humain normal : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Autosomes",
+              "right": "22 paires identiques dans les deux sexes"
+            },
+            {
+              "left": "Gonosomes",
+              "right": "La 23e paire, qui détermine le sexe"
+            },
+            {
+              "left": "Formule d'un homme sain",
+              "right": "44 autosomes + XY"
+            },
+            {
+              "left": "Formule d'une femme saine",
+              "right": "44 autosomes + XX"
+            }
+          ],
+          "explanation": "L'être humain a 46 chromosomes, soit 23 paires : 22 paires d'autosomes, identiques dans les deux sexes, et une paire de gonosomes (chromosomes sexuels). La formule est 44 + XY chez l'homme et 44 + XX chez la femme ; 44 + XYY n'est pas une formule normale."
         }
       ]
     },
@@ -385,6 +441,38 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Tableau de la partie I : 46 dont le chromosome 5 amputé."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les maladies chromosomiques",
+          "stepTheme": "Retenir : relier les maladies chromosomiques",
+          "stepBadge": "Retenir : relier les maladies chromosomiques",
+          "paragraphText": "Certaines anomalies changent le nombre de chromosomes, d'autres non.\nAvant de continuer, vérifie que tu sais relier chaque maladie à son anomalie, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p02_relier",
+            "type": "match",
+            "prompt": "Les maladies liées aux anomalies chromosomiques : relie chaque maladie à son anomalie.",
+            "pairs": [
+              {
+                "left": "Syndrome de Down",
+                "right": "Trois chromosomes 21, 47 au total"
+              },
+              {
+                "left": "Syndrome de Turner",
+                "right": "Un seul chromosome X : 44 + XO"
+              },
+              {
+                "left": "Maladie du cri du chat",
+                "right": "Délétion sur le chromosome 5"
+              },
+              {
+                "left": "Syndrome de Klinefelter",
+                "right": "Trois chromosomes sexuels XXY"
+              }
+            ],
+            "explanation": "Le syndrome de Down (mongolisme) compte 47 chromosomes dont trois 21. Le syndrome de Turner n'a qu'un X (44 + XO) et Klinefelter a trois chromosomes sexuels (44 + XXY) : ce sont des anomalies de nombre. La maladie du cri du chat est une délétion du chromosome 5 : 46 chromosomes, mais une anomalie de structure."
+          }
         }
       ],
       "exercises": [
@@ -465,6 +553,30 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Tableau de la partie I : 46 dont le chromosome 5 amputé."
+        },
+        {
+          "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p02_relier",
+          "type": "match",
+          "prompt": "Les maladies liées aux anomalies chromosomiques : relie chaque maladie à son anomalie.",
+          "pairs": [
+            {
+              "left": "Syndrome de Down",
+              "right": "Trois chromosomes 21, 47 au total"
+            },
+            {
+              "left": "Syndrome de Turner",
+              "right": "Un seul chromosome X : 44 + XO"
+            },
+            {
+              "left": "Maladie du cri du chat",
+              "right": "Délétion sur le chromosome 5"
+            },
+            {
+              "left": "Syndrome de Klinefelter",
+              "right": "Trois chromosomes sexuels XXY"
+            }
+          ],
+          "explanation": "Le syndrome de Down (mongolisme) compte 47 chromosomes dont trois 21. Le syndrome de Turner n'a qu'un X (44 + XO) et Klinefelter a trois chromosomes sexuels (44 + XXY) : ce sont des anomalies de nombre. La maladie du cri du chat est une délétion du chromosome 5 : 46 chromosomes, mais une anomalie de structure."
         }
       ]
     },
@@ -611,6 +723,38 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La méiose se déroule dans l'ordre Métaphase I, Anaphase I, Télophase I, Télophase II. Jusqu'à l'Anaphase I, les deux chromosomes homologues d'une même paire restent associés : cet ensemble est appelé bivalent."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'origine méiotique des anomalies",
+          "stepTheme": "Retenir : relier l'origine méiotique des anomalies",
+          "stepBadge": "Retenir : relier l'origine méiotique des anomalies",
+          "paragraphText": "Une erreur pendant la méiose donne des gamètes anormaux.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p03_relier",
+            "type": "match",
+            "prompt": "Non-disjonction et cassures pendant la méiose : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Bivalent",
+                "right": "Paire d'homologues associés pendant la méiose"
+              },
+              {
+                "left": "Bivalent qui migre en entier",
+                "right": "Gamètes avec un chromosome en trop ou en moins"
+              },
+              {
+                "left": "Chiasma",
+                "right": "Contact entre chromatides non sœurs"
+              },
+              {
+                "left": "Cassure de chromatide",
+                "right": "Gamètes à anomalie de structure"
+              }
+            ],
+            "explanation": "Pendant la méiose, les homologues s'associent en bivalents ; les chiasmas sont leurs zones de contact. Si un bivalent migre en entier vers un pôle à l'anaphase, les gamètes ont un chromosome en trop ou en moins (anomalie de nombre). Si une chromatide se casse et perd un fragment, l'anomalie est de structure."
+          }
         }
       ],
       "exercises": [
@@ -691,6 +835,30 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La méiose se déroule dans l'ordre Métaphase I, Anaphase I, Télophase I, Télophase II. Jusqu'à l'Anaphase I, les deux chromosomes homologues d'une même paire restent associés : cet ensemble est appelé bivalent."
+        },
+        {
+          "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p03_relier",
+          "type": "match",
+          "prompt": "Non-disjonction et cassures pendant la méiose : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Bivalent",
+              "right": "Paire d'homologues associés pendant la méiose"
+            },
+            {
+              "left": "Bivalent qui migre en entier",
+              "right": "Gamètes avec un chromosome en trop ou en moins"
+            },
+            {
+              "left": "Chiasma",
+              "right": "Contact entre chromatides non sœurs"
+            },
+            {
+              "left": "Cassure de chromatide",
+              "right": "Gamètes à anomalie de structure"
+            }
+          ],
+          "explanation": "Pendant la méiose, les homologues s'associent en bivalents ; les chiasmas sont leurs zones de contact. Si un bivalent migre en entier vers un pôle à l'anaphase, les gamètes ont un chromosome en trop ou en moins (anomalie de nombre). Si une chromatide se casse et perd un fragment, l'anomalie est de structure."
         }
       ]
     },
@@ -837,6 +1005,38 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "23 autosomes + 22 autosomes = 45 autosomes, et X + Y = XY : l'œuf a la formule 45 autosomes + XY, avec trois chromosomes 21 (trisomie 21)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier gamètes anormaux et enfant",
+          "stepTheme": "Retenir : relier gamètes anormaux et enfant",
+          "stepBadge": "Retenir : relier gamètes anormaux et enfant",
+          "paragraphText": "Un seul gamète anormal suffit pour que l'enfant soit atteint.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p04_relier",
+            "type": "match",
+            "prompt": "Un ovule à 24 chromosomes (deux 21) rencontre un spermatozoïde normal à 23 chromosomes portant Y. Relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ovule à 24 + spermatozoïde à 23",
+                "right": "Œuf à 47 chromosomes"
+              },
+              {
+                "left": "Formule de l'enfant",
+                "right": "45 autosomes + XY"
+              },
+              {
+                "left": "Deux gamètes normaux",
+                "right": "Seul cas d'un enfant sain"
+              },
+              {
+                "left": "Âge de la mère qui augmente",
+                "right": "Risque de mongolisme plus élevé"
+              }
+            ],
+            "explanation": "24 + 23 = 47 chromosomes : avec trois chromosomes 21, il y a 45 autosomes, et le chromosome Y donne la formule 45 + XY, un garçon trisomique 21. Il suffit d'un gamète anormal ; seule l'union de deux gamètes normaux donne un enfant sain. Le risque de mongolisme croît avec l'âge de la mère, sans aucun ensorcellement."
+          }
         }
       ],
       "exercises": [
@@ -917,6 +1117,30 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "23 autosomes + 22 autosomes = 45 autosomes, et X + Y = XY : l'œuf a la formule 45 autosomes + XY, avec trois chromosomes 21 (trisomie 21)."
+        },
+        {
+          "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p04_relier",
+          "type": "match",
+          "prompt": "Un ovule à 24 chromosomes (deux 21) rencontre un spermatozoïde normal à 23 chromosomes portant Y. Relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ovule à 24 + spermatozoïde à 23",
+              "right": "Œuf à 47 chromosomes"
+            },
+            {
+              "left": "Formule de l'enfant",
+              "right": "45 autosomes + XY"
+            },
+            {
+              "left": "Deux gamètes normaux",
+              "right": "Seul cas d'un enfant sain"
+            },
+            {
+              "left": "Âge de la mère qui augmente",
+              "right": "Risque de mongolisme plus élevé"
+            }
+          ],
+          "explanation": "24 + 23 = 47 chromosomes : avec trois chromosomes 21, il y a 45 autosomes, et le chromosome Y donne la formule 45 + XY, un garçon trisomique 21. Il suffit d'un gamète anormal ; seule l'union de deux gamètes normaux donne un enfant sain. Le risque de mongolisme croît avec l'âge de la mère, sans aucun ensorcellement."
         }
       ]
     }

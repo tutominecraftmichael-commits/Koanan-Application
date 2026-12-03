@@ -159,6 +159,38 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La cocaïne, le cannabis, le LSD et l'amphétamine agissent sur le système nerveux et créent une dépendance : ce sont des drogues."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les groupes de drogues",
+          "stepTheme": "Retenir : relier les groupes de drogues",
+          "stepBadge": "Retenir : relier les groupes de drogues",
+          "paragraphText": "Une drogue excite, calme, ou fait les deux à la fois.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l02_effets_drogues_comportement_p01_relier",
+            "type": "match",
+            "prompt": "Les trois groupes de drogues : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Cocaïne",
+                "right": "Psychostimulant"
+              },
+              {
+                "left": "Opium",
+                "right": "Psychodépresseur"
+              },
+              {
+                "left": "Cannabis",
+                "right": "Perturbateur, à effets mixtes"
+              },
+              {
+                "left": "Marijuana",
+                "right": "Feuilles et sommités fleuries séchées"
+              }
+            ],
+            "explanation": "Les psychostimulants, comme la cocaïne, excitent et provoquent une hyperactivité. Les psychodépresseurs, comme l'opium, calment et endorment. Les perturbateurs, comme le cannabis, sont à la fois calmants et excitants ; la marijuana est une de ses formes. Le lait, le thé ou le jus de citron ne sont pas des drogues."
+          }
         }
       ],
       "exercises": [
@@ -239,6 +271,30 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La cocaïne, le cannabis, le LSD et l'amphétamine agissent sur le système nerveux et créent une dépendance : ce sont des drogues."
+        },
+        {
+          "id": "premiere_a1_svt_l02_effets_drogues_comportement_p01_relier",
+          "type": "match",
+          "prompt": "Les trois groupes de drogues : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Cocaïne",
+              "right": "Psychostimulant"
+            },
+            {
+              "left": "Opium",
+              "right": "Psychodépresseur"
+            },
+            {
+              "left": "Cannabis",
+              "right": "Perturbateur, à effets mixtes"
+            },
+            {
+              "left": "Marijuana",
+              "right": "Feuilles et sommités fleuries séchées"
+            }
+          ],
+          "explanation": "Les psychostimulants, comme la cocaïne, excitent et provoquent une hyperactivité. Les psychodépresseurs, comme l'opium, calment et endorment. Les perturbateurs, comme le cannabis, sont à la fois calmants et excitants ; la marijuana est une de ses formes. Le lait, le thé ou le jus de citron ne sont pas des drogues."
         }
       ]
     },
@@ -385,6 +441,38 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les drogues agissent sur la transmission entre cellules : aux synapses neuro-neuroniques et neuro-musculaires."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les drogues et leurs cibles",
+          "stepTheme": "Retenir : relier les drogues et leurs cibles",
+          "stepBadge": "Retenir : relier les drogues et leurs cibles",
+          "paragraphText": "Chaque zone de l'encéphale est sensible à certaines drogues.\nAvant de continuer, vérifie que tu sais relier chaque zone à ce qui l'atteint, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l02_effets_drogues_comportement_p02_relier",
+            "type": "match",
+            "prompt": "Les organes cibles des drogues dans l'encéphale : relie chaque zone à ce qui l'atteint.",
+            "pairs": [
+              {
+                "left": "Cortex cérébral",
+                "right": "Sédatifs"
+              },
+              {
+                "left": "Système limbique",
+                "right": "Tranquillisants"
+              },
+              {
+                "left": "Mésencéphale",
+                "right": "Antidépresseurs"
+              },
+              {
+                "left": "Cervelet",
+                "right": "Cannabis et alcool : démarche titubante"
+              }
+            ],
+            "explanation": "Le cortex, siège de la réflexion, est la cible des sédatifs ; le système limbique, siège des émotions, celle des tranquillisants ; le mésencéphale celle des antidépresseurs. Le cervelet, siège de l'équilibre, est sensible au cannabis et à l'alcool. Partout, les drogues agissent au niveau des synapses."
+          }
         }
       ],
       "exercises": [
@@ -465,6 +553,30 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les drogues agissent sur la transmission entre cellules : aux synapses neuro-neuroniques et neuro-musculaires."
+        },
+        {
+          "id": "premiere_a1_svt_l02_effets_drogues_comportement_p02_relier",
+          "type": "match",
+          "prompt": "Les organes cibles des drogues dans l'encéphale : relie chaque zone à ce qui l'atteint.",
+          "pairs": [
+            {
+              "left": "Cortex cérébral",
+              "right": "Sédatifs"
+            },
+            {
+              "left": "Système limbique",
+              "right": "Tranquillisants"
+            },
+            {
+              "left": "Mésencéphale",
+              "right": "Antidépresseurs"
+            },
+            {
+              "left": "Cervelet",
+              "right": "Cannabis et alcool : démarche titubante"
+            }
+          ],
+          "explanation": "Le cortex, siège de la réflexion, est la cible des sédatifs ; le système limbique, siège des émotions, celle des tranquillisants ; le mésencéphale celle des antidépresseurs. Le cervelet, siège de l'équilibre, est sensible au cannabis et à l'alcool. Partout, les drogues agissent au niveau des synapses."
         }
       ]
     },
@@ -612,6 +724,38 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Texte sur la cocaïne dans la partie I."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les drogues excitatrices",
+          "stepTheme": "Retenir : relier les drogues excitatrices",
+          "stepBadge": "Retenir : relier les drogues excitatrices",
+          "paragraphText": "Les excitants laissent trop de neuromédiateur dans la fente synaptique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l02_effets_drogues_comportement_p03_relier",
+            "type": "match",
+            "prompt": "Le mécanisme synaptique des drogues excitatrices : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Synapse",
+                "right": "Jonction entre deux neurones"
+              },
+              {
+                "left": "Amphétamine",
+                "right": "Libère plus de dopamine"
+              },
+              {
+                "left": "Cocaïne",
+                "right": "Empêche la recapture du neuromédiateur"
+              },
+              {
+                "left": "Neuromédiateur qui s'accumule",
+                "right": "Excitation continue du neurone suivant"
+              }
+            ],
+            "explanation": "Les drogues agissent à la synapse. L'amphétamine accélère la libération de dopamine et de noradrénaline ; la cocaïne se fixe sur la membrane pré-synaptique et empêche la recapture. Dans les deux cas, le neuromédiateur reste abondant dans la fente et excite sans arrêt le neurone suivant : une euphorie brève et néfaste."
+          }
         }
       ],
       "exercises": [
@@ -692,6 +836,30 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Texte sur la cocaïne dans la partie I."
+        },
+        {
+          "id": "premiere_a1_svt_l02_effets_drogues_comportement_p03_relier",
+          "type": "match",
+          "prompt": "Le mécanisme synaptique des drogues excitatrices : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Synapse",
+              "right": "Jonction entre deux neurones"
+            },
+            {
+              "left": "Amphétamine",
+              "right": "Libère plus de dopamine"
+            },
+            {
+              "left": "Cocaïne",
+              "right": "Empêche la recapture du neuromédiateur"
+            },
+            {
+              "left": "Neuromédiateur qui s'accumule",
+              "right": "Excitation continue du neurone suivant"
+            }
+          ],
+          "explanation": "Les drogues agissent à la synapse. L'amphétamine accélère la libération de dopamine et de noradrénaline ; la cocaïne se fixe sur la membrane pré-synaptique et empêche la recapture. Dans les deux cas, le neuromédiateur reste abondant dans la fente et excite sans arrêt le neurone suivant : une euphorie brève et néfaste."
         }
       ]
     },
@@ -838,6 +1006,38 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Dernière phrase de la conclusion générale."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les drogues inhibitrices et la toxicomanie",
+          "stepTheme": "Retenir : relier les drogues inhibitrices et la toxicomanie",
+          "stepBadge": "Retenir : relier les drogues inhibitrices et la toxicomanie",
+          "paragraphText": "Certaines drogues coupent la transmission du message nerveux.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l02_effets_drogues_comportement_p04_relier",
+            "type": "match",
+            "prompt": "Drogues inhibitrices, drogue et toxicomanie : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Opiacés (opium, morphine)",
+                "right": "Bloquent la libération de la substance P"
+              },
+              {
+                "left": "Drogue fixée sur la membrane post-synaptique",
+                "right": "Occupe les récepteurs du neuromédiateur"
+              },
+              {
+                "left": "Drogue",
+                "right": "Substance qui modifie les fonctions de l'organisme"
+              },
+              {
+                "left": "Toxicomanie",
+                "right": "Intoxication chronique et dépendance"
+              }
+            ],
+            "explanation": "Les opiacés bloquent la libération de la substance P, d'où leur effet analgésique ; d'autres drogues occupent les récepteurs post-synaptiques. Une drogue modifie les fonctions de l'organisme ; sa consommation répétée mène à la toxicomanie, avec dépendance, dégénérescence des neurones, pertes de mémoire et amaigrissement."
+          }
         }
       ],
       "exercises": [
@@ -918,6 +1118,30 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Dernière phrase de la conclusion générale."
+        },
+        {
+          "id": "premiere_a1_svt_l02_effets_drogues_comportement_p04_relier",
+          "type": "match",
+          "prompt": "Drogues inhibitrices, drogue et toxicomanie : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Opiacés (opium, morphine)",
+              "right": "Bloquent la libération de la substance P"
+            },
+            {
+              "left": "Drogue fixée sur la membrane post-synaptique",
+              "right": "Occupe les récepteurs du neuromédiateur"
+            },
+            {
+              "left": "Drogue",
+              "right": "Substance qui modifie les fonctions de l'organisme"
+            },
+            {
+              "left": "Toxicomanie",
+              "right": "Intoxication chronique et dépendance"
+            }
+          ],
+          "explanation": "Les opiacés bloquent la libération de la substance P, d'où leur effet analgésique ; d'autres drogues occupent les récepteurs post-synaptiques. Une drogue modifie les fonctions de l'organisme ; sa consommation répétée mène à la toxicomanie, avec dépendance, dégénérescence des neurones, pertes de mémoire et amaigrissement."
         }
       ]
     }
