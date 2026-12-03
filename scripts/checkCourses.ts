@@ -157,6 +157,7 @@ const { ENTD_L1_SUBJECT_IDS, SRIT_L1_SUBJECT_IDS } = await import('../src/lib/cu
 for (const s of ENTD_L1_SUBJECT_IDS) for (const c of getCurriculumChapters(s, 'lmd_entd_l1')) seen.set(c.id, c);
 for (const s of SRIT_L1_SUBJECT_IDS) for (const c of getCurriculumChapters(s, 'lmd_srit_l1')) seen.set(c.id, c);
 let nEx = 0;
+let nMatch = 0;
 const norm = (o: string) => String(o).toLowerCase().replace(/\s+/g, ' ').trim();
 for (const c of seen.values()) {
   for (const p of c.points) {
@@ -170,6 +171,20 @@ for (const c of seen.values()) {
       nEx++;
       const w = `${c.id} › ${raw?.id}`;
       if (!raw?.prompt?.trim()) { problems.push(`QUESTION VIDE : ${w}`); continue; }
+      // Exercice « Relier » : 3 à 5 paires, textes courts, aucun doublon d'un côté ni de l'autre
+      if (raw.type === 'match') {
+        nMatch++;
+        const pairs: { left: string; right: string }[] = Array.isArray(raw.pairs) ? raw.pairs : [];
+        if (pairs.length < 3 || pairs.length > 5) problems.push(`RELIER : ${pairs.length} PAIRE(S) (3 à 5 attendues) : ${w}`);
+        if (pairs.some((p) => !String(p?.left || '').trim() || !String(p?.right || '').trim())) problems.push(`RELIER : PAIRE VIDE : ${w}`);
+        if (new Set(pairs.map((p) => norm(p.left))).size !== pairs.length || new Set(pairs.map((p) => norm(p.right))).size !== pairs.length) problems.push(`RELIER : ÉLÉMENT EN DOUBLE : ${w}`);
+        if (pairs.some((p) => String(p.left).length > 60 || String(p.right).length > 60)) problems.push(`RELIER : TEXTE TROP LONG (60 caractères max) : ${w}`);
+        if (!raw.explanation?.trim()) problems.push(`EXPLICATION MANQUANTE : ${w}`);
+        for (const [label, txt] of [['question', raw.prompt], ['explication', raw.explanation], ...pairs.flatMap((p) => [['paire', p.left], ['paire', p.right]] as const)] as const) {
+          checkMath(`${w} ${label}`, txt); checkDisplay(`${w} ${label}`, txt);
+        }
+        continue;
+      }
       const opts: string[] = raw.options || [];
       if (opts.length < 2) problems.push(`MOINS DE 2 PROPOSITIONS : ${w}`);
       if (new Set(opts.map(norm)).size !== opts.length) problems.push(`PROPOSITIONS EN DOUBLE : ${w}`);
@@ -186,7 +201,7 @@ for (const c of seen.values()) {
   }
 }
 
-console.log(`${seen.size} leçons, ${nEx} QCM contrôlés, ${computedChecked} réponses de calcul recalculées.`);
+console.log(`${seen.size} leçons, ${nEx - nMatch} QCM et ${nMatch} « Relier » contrôlés, ${computedChecked} réponses de calcul recalculées.`);
 if (problems.length) {
   console.log(`\n${problems.length} problème(s) :\n` + problems.join('\n'));
   process.exit(1);

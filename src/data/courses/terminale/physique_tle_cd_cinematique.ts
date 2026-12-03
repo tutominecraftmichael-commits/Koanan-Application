@@ -888,6 +888,26 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "ax·vx = (−2) × (−3) = 6 > 0 : accélération et vitesse ont le même sens, la valeur de la vitesse augmente, le mouvement est accéléré."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les écritures clés",
+          "stepTheme": "Retenir : relier les écritures clés",
+          "stepBadge": "Retenir : relier les écritures clés",
+          "paragraphText": "Dans cette mini-leçon, tu as rencontré quatre écritures qui reviennent dans tous les exercices de cinématique.\nAvant de continuer, vérifie que tu sais les reconnaître de tête : relie chacune à ce qu'elle représente.",
+          "exercise": {
+            "id": "terminale_c_physique_l01_cinematique_p04_q7",
+            "type": "match",
+            "prompt": "Relie chaque écriture à ce qu'elle représente.",
+            "pairs": [
+              { "left": "x = v₀t + x₀", "right": "Équation horaire du MRU" },
+              { "left": "x = ½·ax·t² + v0x·t + x₀", "right": "Équation horaire du MRUV" },
+              { "left": "Δv² = 2·ax·Δx", "right": "Relation sans le temps" },
+              { "left": "ax·vx > 0", "right": "Mouvement accéléré" }
+            ],
+            "explanation": "MRU : x est affine en t (x = v₀t + x₀). MRUV : x est du second degré en t (x = ½·ax·t² + v0x·t + x₀). En éliminant t entre les équations du MRUV, on obtient Δv² = 2·ax·Δx. Enfin, si ax·vx > 0, accélération et vitesse ont le même sens : le mouvement est accéléré."
+          }
         }
       ],
       "exercises": [
@@ -968,6 +988,18 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "ax·vx = (−2) × (−3) = 6 > 0 : accélération et vitesse ont le même sens, la valeur de la vitesse augmente, le mouvement est accéléré."
+        },
+        {
+          "id": "terminale_c_physique_l01_cinematique_p04_q7",
+          "type": "match",
+          "prompt": "Relie chaque écriture à ce qu'elle représente.",
+          "pairs": [
+            { "left": "x = v₀t + x₀", "right": "Équation horaire du MRU" },
+            { "left": "x = ½·ax·t² + v0x·t + x₀", "right": "Équation horaire du MRUV" },
+            { "left": "Δv² = 2·ax·Δx", "right": "Relation sans le temps" },
+            { "left": "ax·vx > 0", "right": "Mouvement accéléré" }
+          ],
+          "explanation": "MRU : x est affine en t (x = v₀t + x₀). MRUV : x est du second degré en t (x = ½·ax·t² + v0x·t + x₀). En éliminant t entre les équations du MRUV, on obtient Δv² = 2·ax·Δx. Enfin, si ax·vx > 0, accélération et vitesse ont le même sens : le mouvement est accéléré."
         }
       ]
     },

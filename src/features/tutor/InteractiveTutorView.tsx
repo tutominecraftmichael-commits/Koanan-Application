@@ -68,6 +68,7 @@ import { useKonanCoach, KonanCoachBubble } from './konanCoach';
 import { FeynmanChallenge } from './FeynmanChallenge';
 import { pullLearning, startLearningSync } from '../../lib/curriculum/learningCloudSync';
 import { MathRenderer, VisualSchemaRenderer, SmartKeyFormulaBox } from '../../components/common/MathRenderer';
+import { MatchPairsExercise } from './MatchPairsExercise';
 
 export interface InteractiveTutorViewProps {
   userId: string;
@@ -416,6 +417,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   const [selectedOptionIndex, setSelectedOptionIndex] = useState<number | null>(null);
   const [isAnswerChecked, setIsAnswerChecked] = useState<boolean>(false);
   const [isAnswerCorrect, setIsAnswerCorrect] = useState<boolean>(false);
+  /** Exercice « Relier » : nombre de liaisons fausses avant d'avoir tout relié. */
+  const [matchMistakes, setMatchMistakes] = useState<number>(0);
   // Affichage de la justification à la demande (bouton "Pourquoi ?") sur bonne réponse
   const [, setShowExplanation] = useState<boolean>(false);
 
@@ -692,6 +695,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     return undefined;
   }, [phase, activeStepIndex, pointExercises, warmupItem]);
 
+  const isMatchExercise = activeExercise?.type === 'match' && (activeExercise.pairs?.length ?? 0) >= 2;
+
   // Portion du cours progressif associée à l'étape active
   const activeCourseSlice: ProgressiveCourseSlice | null = useMemo(() => {
     if (phase === 'warmup') {
@@ -741,11 +746,21 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     }
   };
 
-  // Vérification de la réponse
+  // Vérification de la réponse (QCM)
   const handleVerifyAnswer = () => {
     if (selectedOptionIndex === null || !activeExercise) return;
+    applyAnswerResult(Number(selectedOptionIndex) === Number(activeExercise.correctAnswerIndex), activeExercise.options?.[selectedOptionIndex]);
+  };
 
-    const isCorrect = Number(selectedOptionIndex) === Number(activeExercise.correctAnswerIndex);
+  // Exercice « Relier » terminé : réussi seulement sans aucune liaison fausse (comme un QCM réussi du premier coup)
+  const handleMatchDone = (mistakes: number) => {
+    if (!activeExercise || isAnswerChecked) return;
+    setMatchMistakes(mistakes);
+    applyAnswerResult(mistakes === 0, mistakes > 0 ? `${mistakes} liaison(s) fausse(s)` : undefined);
+  };
+
+  const applyAnswerResult = (isCorrect: boolean, wrongPick?: string) => {
+    if (!activeExercise) return;
     setIsAnswerChecked(true);
     setIsAnswerCorrect(isCorrect);
     setCorrectStreak((s) => (isCorrect ? s + 1 : 0));
@@ -758,7 +773,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       // Mémoire des erreurs : question, chapitre et réponse fausse choisie
       const details = {
         prompt: activeExercise.prompt,
-        wrongAnswer: isCorrect ? undefined : activeExercise.options?.[selectedOptionIndex],
+        wrongAnswer: isCorrect ? undefined : wrongPick,
         source: 'cours' as const,
       };
       if (phase === 'warmup' && warmupItem) {
@@ -803,6 +818,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     setSelectedOptionIndex(null);
     setIsAnswerChecked(false);
     setIsAnswerCorrect(false);
+    setMatchMistakes(0);
     setShowExplanation(false);
 
     if (phase === 'warmup') {
@@ -2223,8 +2239,19 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               <VisualSchemaRenderer schema={activeExercise.visualSchema} />
             )}
 
+            {/* Exercice « Relier » : deux colonnes, un trait se dessine pour chaque bonne paire */}
+            {isMatchExercise && (
+              <MatchPairsExercise
+                key={`${phase}-${activeExercise.id}-${activeStepIndex}-${warmupIndex}-${recallIndex}-${currentCatchupQueueIndex}-${catchupQueue.length}`}
+                pairs={activeExercise.pairs!}
+                seed={activeExercise.id}
+                locked={isAnswerChecked}
+                onComplete={handleMatchDone}
+              />
+            )}
+
             {/* Réponses : grosses tuiles à relief */}
-            {activeExercise.options && activeExercise.options.length > 0 && (
+            {!isMatchExercise && activeExercise.options && activeExercise.options.length > 0 && (
               <div role="radiogroup" aria-label="Réponses" className="grid gap-2.5">
                 {activeExercise.options.map((opt, oIdx) => {
                   const isSelected = selectedOptionIndex === oIdx;
@@ -2267,8 +2294,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               </div>
             )}
 
-            {/* Bouton « Vérifier » (avant la réponse) */}
-            {!isAnswerChecked && (
+            {/* Bouton « Vérifier » (avant la réponse) — « Relier » se vérifie tout seul quand tout est relié */}
+            {!isAnswerChecked && !isMatchExercise && (
               <button
                 type="button"
                 disabled={selectedOptionIndex === null}
@@ -2323,7 +2350,12 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                     </div>
                   </div>
                   <div className={`text-sm leading-relaxed max-h-40 overflow-y-auto ${isAnswerCorrect ? 'text-emerald-900 dark:text-emerald-50' : 'text-orange-950 dark:text-orange-50'}`}>
-                    {!isAnswerCorrect && activeExercise.options && activeExercise.correctAnswerIndex !== undefined && (
+                    {!isAnswerCorrect && isMatchExercise && (
+                      <p className="font-bold mb-1">
+                        {matchMistakes} liaison{matchMistakes > 1 ? 's' : ''} fausse{matchMistakes > 1 ? 's' : ''} avant de tout relier. Les bonnes paires sont tracées en vert.
+                      </p>
+                    )}
+                    {!isAnswerCorrect && !isMatchExercise && activeExercise.options && activeExercise.correctAnswerIndex !== undefined && (
                       <p className="font-bold mb-1">Bonne réponse : <MathRenderer text={activeExercise.options[activeExercise.correctAnswerIndex]} /></p>
                     )}
                     <MathRenderer text={activeExercise.explanation} />
