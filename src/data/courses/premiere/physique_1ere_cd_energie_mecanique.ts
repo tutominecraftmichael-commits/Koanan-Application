@@ -165,6 +165,38 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "En chute libre, Ec augmente et Ep diminue d'autant : c'est la somme Ec + Ep qui reste constante."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la chute libre",
+          "stepTheme": "Retenir : relier la chute libre",
+          "stepBadge": "Retenir : relier la chute libre",
+          "paragraphText": "En chute libre, une énergie se transforme en l'autre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l09_energie_mecanique_p01_relier",
+            "type": "match",
+            "prompt": "Étude énergétique de la chute libre d'une bille : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Énergie cinétique pendant la chute",
+                "right": "Augmente"
+              },
+              {
+                "left": "Énergie potentielle pendant la chute",
+                "right": "Diminue"
+              },
+              {
+                "left": "$E_c + E_p$",
+                "right": "Reste constante"
+              },
+              {
+                "left": "Transformation observée",
+                "right": "$E_p$ devient $E_c$"
+              }
+            ],
+            "explanation": "Pendant la chute libre, la vitesse croît : l'énergie cinétique augmente. L'altitude baisse : l'énergie potentielle diminue. Leur somme reste constante, aux arrondis près : l'énergie potentielle se transforme en énergie cinétique. Ce n'est pas chaque énergie qui se conserve, c'est la somme."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "En chute libre, Ec augmente et Ep diminue d'autant : c'est la somme Ec + Ep qui reste constante."
+        },
+        {
+          "id": "premiere_c_physique_l09_energie_mecanique_p01_relier",
+          "type": "match",
+          "prompt": "Étude énergétique de la chute libre d'une bille : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Énergie cinétique pendant la chute",
+              "right": "Augmente"
+            },
+            {
+              "left": "Énergie potentielle pendant la chute",
+              "right": "Diminue"
+            },
+            {
+              "left": "$E_c + E_p$",
+              "right": "Reste constante"
+            },
+            {
+              "left": "Transformation observée",
+              "right": "$E_p$ devient $E_c$"
+            }
+          ],
+          "explanation": "Pendant la chute libre, la vitesse croît : l'énergie cinétique augmente. L'altitude baisse : l'énergie potentielle diminue. Leur somme reste constante, aux arrondis près : l'énergie potentielle se transforme en énergie cinétique. Ce n'est pas chaque énergie qui se conserve, c'est la somme."
         }
       ]
     },
@@ -408,6 +464,38 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "$E_m$ est définie position par position : dans l’activité, les deux énergies sont calculées à la même hauteur $h_1$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'énergie mécanique",
+          "stepTheme": "Retenir : relier l'énergie mécanique",
+          "stepBadge": "Retenir : relier l'énergie mécanique",
+          "paragraphText": "L'énergie mécanique additionne deux énergies au même instant.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l09_energie_mecanique_p02_relier",
+            "type": "match",
+            "prompt": "Définition de l'énergie mécanique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$E_m$",
+                "right": "$E_c + E_p$"
+              },
+              {
+                "left": "$E_m$ dans le champ de pesanteur",
+                "right": "$\\frac{1}{2} m v^2 + m g z$"
+              },
+              {
+                "left": "$E_m$ avec un ressort",
+                "right": "$\\frac{1}{2} m v^2 + \\frac{1}{2} k x^2$"
+              },
+              {
+                "left": "Unité de l'énergie mécanique",
+                "right": "Le joule"
+              }
+            ],
+            "explanation": "L'énergie mécanique est $E_m = E_c + E_p$, en joules, avec les deux énergies évaluées au même instant. Dans le champ de pesanteur : $\\frac{1}{2} m v^2 + m g z$. Avec un ressort horizontal : $\\frac{1}{2} m v^2 + \\frac{1}{2} k x^2$. Exemple : 0,16 J + 8 J = 8,16 J."
+          }
         }
       ],
       "exercises": [
@@ -488,6 +576,30 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "$E_m$ est définie position par position : dans l’activité, les deux énergies sont calculées à la même hauteur $h_1$."
+        },
+        {
+          "id": "premiere_c_physique_l09_energie_mecanique_p02_relier",
+          "type": "match",
+          "prompt": "Définition de l'énergie mécanique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$E_m$",
+              "right": "$E_c + E_p$"
+            },
+            {
+              "left": "$E_m$ dans le champ de pesanteur",
+              "right": "$\\frac{1}{2} m v^2 + m g z$"
+            },
+            {
+              "left": "$E_m$ avec un ressort",
+              "right": "$\\frac{1}{2} m v^2 + \\frac{1}{2} k x^2$"
+            },
+            {
+              "left": "Unité de l'énergie mécanique",
+              "right": "Le joule"
+            }
+          ],
+          "explanation": "L'énergie mécanique est $E_m = E_c + E_p$, en joules, avec les deux énergies évaluées au même instant. Dans le champ de pesanteur : $\\frac{1}{2} m v^2 + m g z$. Avec un ressort horizontal : $\\frac{1}{2} m v^2 + \\frac{1}{2} k x^2$. Exemple : 0,16 J + 8 J = 8,16 J."
         }
       ]
     },
@@ -647,6 +759,38 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "On retient la conservation de l'énergie mécanique, pas celle de Ec ou de Ep séparément."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la conservation",
+          "stepTheme": "Retenir : relier la conservation",
+          "stepBadge": "Retenir : relier la conservation",
+          "paragraphText": "Sans frottements, l'énergie mécanique se conserve.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l09_energie_mecanique_p03_relier",
+            "type": "match",
+            "prompt": "Conservation de l'énergie mécanique (exemple : rocher de 300 kg lâché sans vitesse d'une falaise de 240 m, g = 10 N/kg) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Système conservatif",
+                "right": "Son énergie mécanique reste constante"
+              },
+              {
+                "left": "Condition de conservation",
+                "right": "Pas de frottements"
+              },
+              {
+                "left": "Sans frottements",
+                "right": "$\\Delta E_m = 0$"
+              },
+              {
+                "left": "$E_m$ du rocher au départ",
+                "right": "720 kJ"
+              }
+            ],
+            "explanation": "Un système conservatif garde une énergie mécanique constante : sans frottements, $\\Delta E_m = 0$ et $E_{mA} = E_{mB}$. Le rocher part sans vitesse : $E_m = m g z = 300 \\times 10 \\times 240 = 720\\,000$ J = 720 kJ. Ce n'est ni $E_c$ ni $E_p$ seule qui se conserve."
+          }
         }
       ],
       "exercises": [
@@ -727,6 +871,30 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "On retient la conservation de l'énergie mécanique, pas celle de Ec ou de Ep séparément."
+        },
+        {
+          "id": "premiere_c_physique_l09_energie_mecanique_p03_relier",
+          "type": "match",
+          "prompt": "Conservation de l'énergie mécanique (exemple : rocher de 300 kg lâché sans vitesse d'une falaise de 240 m, g = 10 N/kg) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Système conservatif",
+              "right": "Son énergie mécanique reste constante"
+            },
+            {
+              "left": "Condition de conservation",
+              "right": "Pas de frottements"
+            },
+            {
+              "left": "Sans frottements",
+              "right": "$\\Delta E_m = 0$"
+            },
+            {
+              "left": "$E_m$ du rocher au départ",
+              "right": "720 kJ"
+            }
+          ],
+          "explanation": "Un système conservatif garde une énergie mécanique constante : sans frottements, $\\Delta E_m = 0$ et $E_{mA} = E_{mB}$. Le rocher part sans vitesse : $E_m = m g z = 300 \\times 10 \\times 240 = 720\\,000$ J = 720 kJ. Ce n'est ni $E_c$ ni $E_p$ seule qui se conserve."
         }
       ]
     },
@@ -886,6 +1054,38 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Avec frottements, la variation d'énergie mécanique égale le travail des forces de frottement : EmB − EmA = W(f⃗)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la non-conservation",
+          "stepTheme": "Retenir : relier la non-conservation",
+          "stepBadge": "Retenir : relier la non-conservation",
+          "paragraphText": "Avec des frottements, l'énergie mécanique diminue.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l09_energie_mecanique_p04_relier",
+            "type": "match",
+            "prompt": "Non-conservation de l'énergie mécanique (exemple : cube de 1 kg, frottements de 3,92 N sur 2 m) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Système dissipatif",
+                "right": "Perd de l'énergie mécanique"
+              },
+              {
+                "left": "Avec frottements",
+                "right": "$\\Delta E_m = W_{AB}(\\vec{f})$"
+              },
+              {
+                "left": "Signe de $\\Delta E_m$ avec frottements",
+                "right": "Négatif"
+              },
+              {
+                "left": "Énergie perdue par le cube",
+                "right": "7,84 J"
+              }
+            ],
+            "explanation": "Un système dissipatif perd de l'énergie mécanique sous l'effet des frottements : $\\Delta E_m = W_{AB}(\\vec{f}) < 0$. Le cube perd $3{,}92 \\times 2 = 7{,}84$ J : son énergie passe de 9,8 J à 1,96 J. Erreur classique : écrire $E_{mA} = E_{mB}$ malgré les frottements."
+          }
         }
       ],
       "exercises": [
@@ -966,6 +1166,30 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Avec frottements, la variation d'énergie mécanique égale le travail des forces de frottement : EmB − EmA = W(f⃗)."
+        },
+        {
+          "id": "premiere_c_physique_l09_energie_mecanique_p04_relier",
+          "type": "match",
+          "prompt": "Non-conservation de l'énergie mécanique (exemple : cube de 1 kg, frottements de 3,92 N sur 2 m) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Système dissipatif",
+              "right": "Perd de l'énergie mécanique"
+            },
+            {
+              "left": "Avec frottements",
+              "right": "$\\Delta E_m = W_{AB}(\\vec{f})$"
+            },
+            {
+              "left": "Signe de $\\Delta E_m$ avec frottements",
+              "right": "Négatif"
+            },
+            {
+              "left": "Énergie perdue par le cube",
+              "right": "7,84 J"
+            }
+          ],
+          "explanation": "Un système dissipatif perd de l'énergie mécanique sous l'effet des frottements : $\\Delta E_m = W_{AB}(\\vec{f}) < 0$. Le cube perd $3{,}92 \\times 2 = 7{,}84$ J : son énergie passe de 9,8 J à 1,96 J. Erreur classique : écrire $E_{mA} = E_{mB}$ malgré les frottements."
         }
       ]
     },
@@ -1125,6 +1349,38 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Ep = m g z dépend de la masse et de l'altitude ; la vitesse n'intervient que dans Ec."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les applications",
+          "stepTheme": "Retenir : relier les applications",
+          "stepBadge": "Retenir : relier les applications",
+          "paragraphText": "Conservation : on calcule l'énergie au départ, puis l'égalité donne l'inconnue.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l09_energie_mecanique_p05_relier",
+            "type": "match",
+            "prompt": "Applications de la conservation (boule de 500 g lancée à 5 m/s depuis 3 m, g = 10 N/kg ; voiturette partie sans vitesse de 3 m, bosse à 2,7 m) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$E_m$ de la boule",
+                "right": "21,25 J"
+              },
+              {
+                "left": "Vitesse de la voiturette sur la bosse",
+                "right": "Environ 2,45 m/s"
+              },
+              {
+                "left": "Vitesse à l'altitude $z$, départ de A sans vitesse",
+                "right": "$\\sqrt{2 g (z_A - z)}$"
+              },
+              {
+                "left": "L'énergie potentielle ne dépend pas",
+                "right": "De la vitesse"
+              }
+            ],
+            "explanation": "Boule : $E_m = \\frac{1}{2} \\times 0{,}5 \\times 5^2 + 0{,}5 \\times 10 \\times 3 = 6{,}25 + 15 = 21{,}25$ J. Départ sans vitesse en A : $v = \\sqrt{2 g (z_A - z)}$ ; sur la bosse, $v = \\sqrt{2 \\times 10 \\times 0{,}3} = \\sqrt{6} \\approx 2{,}45$ m/s. L'énergie potentielle dépend de la masse et de l'altitude, pas de la vitesse."
+          }
         }
       ],
       "exercises": [
@@ -1205,6 +1461,30 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Ep = m g z dépend de la masse et de l'altitude ; la vitesse n'intervient que dans Ec."
+        },
+        {
+          "id": "premiere_c_physique_l09_energie_mecanique_p05_relier",
+          "type": "match",
+          "prompt": "Applications de la conservation (boule de 500 g lancée à 5 m/s depuis 3 m, g = 10 N/kg ; voiturette partie sans vitesse de 3 m, bosse à 2,7 m) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$E_m$ de la boule",
+              "right": "21,25 J"
+            },
+            {
+              "left": "Vitesse de la voiturette sur la bosse",
+              "right": "Environ 2,45 m/s"
+            },
+            {
+              "left": "Vitesse à l'altitude $z$, départ de A sans vitesse",
+              "right": "$\\sqrt{2 g (z_A - z)}$"
+            },
+            {
+              "left": "L'énergie potentielle ne dépend pas",
+              "right": "De la vitesse"
+            }
+          ],
+          "explanation": "Boule : $E_m = \\frac{1}{2} \\times 0{,}5 \\times 5^2 + 0{,}5 \\times 10 \\times 3 = 6{,}25 + 15 = 21{,}25$ J. Départ sans vitesse en A : $v = \\sqrt{2 g (z_A - z)}$ ; sur la bosse, $v = \\sqrt{2 \\times 10 \\times 0{,}3} = \\sqrt{6} \\approx 2{,}45$ m/s. L'énergie potentielle dépend de la masse et de l'altitude, pas de la vitesse."
         }
       ]
     }

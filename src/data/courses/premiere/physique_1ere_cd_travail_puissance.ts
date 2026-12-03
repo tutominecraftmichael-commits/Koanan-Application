@@ -165,6 +165,38 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "W = 200 × 5 × cos 60° = 1000 × 0,5 = 500 J."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'angle et le signe du travail",
+          "stepTheme": "Retenir : relier l'angle et le signe du travail",
+          "stepBadge": "Retenir : relier l'angle et le signe du travail",
+          "paragraphText": "Le signe du travail se lit sur l'angle entre la force et le déplacement.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l01_travail_puissance_p01_relier",
+            "type": "match",
+            "prompt": "Travail d'une force constante (exemple : F = 200 N, AB = 5 m, α = 60°) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\alpha < 90°$",
+                "right": "Travail moteur"
+              },
+              {
+                "left": "$\\alpha = 90°$",
+                "right": "Travail nul"
+              },
+              {
+                "left": "$\\alpha > 90°$",
+                "right": "Travail résistant"
+              },
+              {
+                "left": "$W$ pour 200 N, 5 m et 60°",
+                "right": "500 J"
+              }
+            ],
+            "explanation": "$W = F \\times AB \\times \\cos\\alpha$, en joules. Si $\\alpha < 90°$, $\\cos\\alpha > 0$ : travail moteur. Si $\\alpha = 90°$ : travail nul, même si la force n'est pas nulle. Si $\\alpha > 90°$ : travail résistant. Exemple : $200 \\times 5 \\times \\cos 60° = 200 \\times 5 \\times 0{,}5 = 500$ J."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "W = 200 × 5 × cos 60° = 1000 × 0,5 = 500 J."
+        },
+        {
+          "id": "premiere_c_physique_l01_travail_puissance_p01_relier",
+          "type": "match",
+          "prompt": "Travail d'une force constante (exemple : F = 200 N, AB = 5 m, α = 60°) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\alpha < 90°$",
+              "right": "Travail moteur"
+            },
+            {
+              "left": "$\\alpha = 90°$",
+              "right": "Travail nul"
+            },
+            {
+              "left": "$\\alpha > 90°$",
+              "right": "Travail résistant"
+            },
+            {
+              "left": "$W$ pour 200 N, 5 m et 60°",
+              "right": "500 J"
+            }
+          ],
+          "explanation": "$W = F \\times AB \\times \\cos\\alpha$, en joules. Si $\\alpha < 90°$, $\\cos\\alpha > 0$ : travail moteur. Si $\\alpha = 90°$ : travail nul, même si la force n'est pas nulle. Si $\\alpha > 90°$ : travail résistant. Exemple : $200 \\times 5 \\times \\cos 60° = 200 \\times 5 \\times 0{,}5 = 500$ J."
         }
       ]
     },
@@ -398,6 +454,38 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le chariot descend de AB × sin 30° = 1 m : W = mg × AB × sin 30° = 1 × 10 × 2 × 0,5 = 10 J > 0, travail moteur."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le travail du poids",
+          "stepTheme": "Retenir : relier le travail du poids",
+          "stepBadge": "Retenir : relier le travail du poids",
+          "paragraphText": "Le travail du poids ne dépend que des altitudes de départ et d'arrivée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l01_travail_puissance_p02_relier",
+            "type": "match",
+            "prompt": "Travail du poids au cours d'un déplacement quelconque (axe des côtes ascendant) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$W_{AB}(\\vec{P})$",
+                "right": "$mg(z_A - z_B)$"
+              },
+              {
+                "left": "Le corps descend",
+                "right": "Travail du poids positif"
+              },
+              {
+                "left": "Le corps monte",
+                "right": "Travail du poids négatif"
+              },
+              {
+                "left": "Le chemin suivi",
+                "right": "N'influence pas le travail du poids"
+              }
+            ],
+            "explanation": "Avec l'axe des côtes ascendant, $W_{AB}(\\vec{P}) = mg(z_A - z_B)$. En descente, $z_A > z_B$ : le travail est positif (moteur). En montée, il est négatif (résistant). Le travail du poids ne dépend pas du chemin suivi, seulement des altitudes de départ et d'arrivée."
+          }
         }
       ],
       "exercises": [
@@ -478,6 +566,30 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le chariot descend de AB × sin 30° = 1 m : W = mg × AB × sin 30° = 1 × 10 × 2 × 0,5 = 10 J > 0, travail moteur."
+        },
+        {
+          "id": "premiere_c_physique_l01_travail_puissance_p02_relier",
+          "type": "match",
+          "prompt": "Travail du poids au cours d'un déplacement quelconque (axe des côtes ascendant) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$W_{AB}(\\vec{P})$",
+              "right": "$mg(z_A - z_B)$"
+            },
+            {
+              "left": "Le corps descend",
+              "right": "Travail du poids positif"
+            },
+            {
+              "left": "Le corps monte",
+              "right": "Travail du poids négatif"
+            },
+            {
+              "left": "Le chemin suivi",
+              "right": "N'influence pas le travail du poids"
+            }
+          ],
+          "explanation": "Avec l'axe des côtes ascendant, $W_{AB}(\\vec{P}) = mg(z_A - z_B)$. En descente, $z_A > z_B$ : le travail est positif (moteur). En montée, il est négatif (résistant). Le travail du poids ne dépend pas du chemin suivi, seulement des altitudes de départ et d'arrivée."
         }
       ]
     },
@@ -636,6 +748,38 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La puissance reflète la vitesse à laquelle un travail est fourni : à travail égal, le plus rapide est le plus puissant."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la puissance",
+          "stepTheme": "Retenir : relier la puissance",
+          "stepBadge": "Retenir : relier la puissance",
+          "paragraphText": "La puissance mesure la rapidité avec laquelle un travail est fourni.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l01_travail_puissance_p03_relier",
+            "type": "match",
+            "prompt": "Puissance d'une force (exemples : grue, 30 000 J en 50 s ; wagonnet tiré par 50 N à 54 km/h) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Puissance moyenne",
+                "right": "$P_m = \\frac{W}{\\Delta t}$"
+              },
+              {
+                "left": "Puissance instantanée",
+                "right": "$P = \\vec{F} \\cdot \\vec{v}$"
+              },
+              {
+                "left": "Puissance de la grue",
+                "right": "600 W"
+              },
+              {
+                "left": "Puissance de traction du wagonnet",
+                "right": "750 W"
+              }
+            ],
+            "explanation": "$P_m = \\frac{W}{\\Delta t}$, en watts (W). Grue : $\\frac{30\\,000}{50} = 600$ W. Puissance instantanée : $P = \\vec{F} \\cdot \\vec{v}$. Wagonnet : 54 km/h = 15 m/s, force parallèle au déplacement, donc $P = 50 \\times 15 = 750$ W. Même travail, plus vite : plus de puissance."
+          }
         }
       ],
       "exercises": [
@@ -716,6 +860,30 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La puissance reflète la vitesse à laquelle un travail est fourni : à travail égal, le plus rapide est le plus puissant."
+        },
+        {
+          "id": "premiere_c_physique_l01_travail_puissance_p03_relier",
+          "type": "match",
+          "prompt": "Puissance d'une force (exemples : grue, 30 000 J en 50 s ; wagonnet tiré par 50 N à 54 km/h) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Puissance moyenne",
+              "right": "$P_m = \\frac{W}{\\Delta t}$"
+            },
+            {
+              "left": "Puissance instantanée",
+              "right": "$P = \\vec{F} \\cdot \\vec{v}$"
+            },
+            {
+              "left": "Puissance de la grue",
+              "right": "600 W"
+            },
+            {
+              "left": "Puissance de traction du wagonnet",
+              "right": "750 W"
+            }
+          ],
+          "explanation": "$P_m = \\frac{W}{\\Delta t}$, en watts (W). Grue : $\\frac{30\\,000}{50} = 600$ W. Puissance instantanée : $P = \\vec{F} \\cdot \\vec{v}$. Wagonnet : 54 km/h = 15 m/s, force parallèle au déplacement, donc $P = 50 \\times 15 = 750$ W. Même travail, plus vite : plus de puissance."
         }
       ]
     },
@@ -874,6 +1042,38 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le travail de l'opérateur est l'opposé de celui de la tension : W(F) = −W(T) = +½ × 25 × 0,08² = +8·10⁻² J."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le travail de la tension",
+          "stepTheme": "Retenir : relier le travail de la tension",
+          "stepBadge": "Retenir : relier le travail de la tension",
+          "paragraphText": "La tension du ressort s'oppose toujours à l'opérateur.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l01_travail_puissance_p04_relier",
+            "type": "match",
+            "prompt": "Travail de la tension d'un ressort (exemple : k = 25 N/m, allongement de 8 cm depuis l'équilibre) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Tension d'un ressort",
+                "right": "$T = kx$"
+              },
+              {
+                "left": "Travail de la tension de $x_1$ à $x_2$",
+                "right": "$-\\frac{1}{2}k(x_2^2 - x_1^2)$"
+              },
+              {
+                "left": "Travail de l'opérateur depuis l'équilibre",
+                "right": "$+\\frac{1}{2}kx^2$"
+              },
+              {
+                "left": "Travail de la tension pour 8 cm",
+                "right": "$-8 \\times 10^{-2}$ J"
+              }
+            ],
+            "explanation": "La tension $T = kx$ s'oppose à l'allongement. Son travail de $x_1$ à $x_2$ vaut $-\\frac{1}{2}k(x_2^2 - x_1^2)$ ; celui de l'opérateur est opposé. Exemple : 8 cm = 0,08 m, donc $W(\\vec{T}) = -\\frac{1}{2} \\times 25 \\times 0{,}08^2 = -0{,}08$ J, soit $-8 \\times 10^{-2}$ J."
+          }
         }
       ],
       "exercises": [
@@ -954,6 +1154,30 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le travail de l'opérateur est l'opposé de celui de la tension : W(F) = −W(T) = +½ × 25 × 0,08² = +8·10⁻² J."
+        },
+        {
+          "id": "premiere_c_physique_l01_travail_puissance_p04_relier",
+          "type": "match",
+          "prompt": "Travail de la tension d'un ressort (exemple : k = 25 N/m, allongement de 8 cm depuis l'équilibre) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Tension d'un ressort",
+              "right": "$T = kx$"
+            },
+            {
+              "left": "Travail de la tension de $x_1$ à $x_2$",
+              "right": "$-\\frac{1}{2}k(x_2^2 - x_1^2)$"
+            },
+            {
+              "left": "Travail de l'opérateur depuis l'équilibre",
+              "right": "$+\\frac{1}{2}kx^2$"
+            },
+            {
+              "left": "Travail de la tension pour 8 cm",
+              "right": "$-8 \\times 10^{-2}$ J"
+            }
+          ],
+          "explanation": "La tension $T = kx$ s'oppose à l'allongement. Son travail de $x_1$ à $x_2$ vaut $-\\frac{1}{2}k(x_2^2 - x_1^2)$ ; celui de l'opérateur est opposé. Exemple : 8 cm = 0,08 m, donc $W(\\vec{T}) = -\\frac{1}{2} \\times 25 \\times 0{,}08^2 = -0{,}08$ J, soit $-8 \\times 10^{-2}$ J."
         }
       ]
     },
@@ -1107,6 +1331,38 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La réaction normale fait un angle α = 90° avec le déplacement : cos 90° = 0, donc son travail est nul."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les travaux sur la caisse",
+          "stepTheme": "Retenir : relier les travaux sur la caisse",
+          "stepBadge": "Retenir : relier les travaux sur la caisse",
+          "paragraphText": "En montée, une seule force est motrice.\nAvant de continuer, vérifie que tu sais relier chaque force à son travail, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l01_travail_puissance_p05_relier",
+            "type": "match",
+            "prompt": "La caisse tirée sur un plan incliné à 20° (exemple du cours) : relie chaque force à son travail.",
+            "pairs": [
+              {
+                "left": "Tension de la corde",
+                "right": "5 750 J"
+              },
+              {
+                "left": "Poids de la caisse",
+                "right": "−2 360 J"
+              },
+              {
+                "left": "Frottement (f = 50 N)",
+                "right": "−575 J"
+              },
+              {
+                "left": "Réaction normale",
+                "right": "0 J"
+              }
+            ],
+            "explanation": "En montée, la tension de la corde est motrice : $W = T \\times AB = 5\\,750$ J. Le poids est résistant : $mg(z_i - z_f) = -2\\,360$ J. Le frottement, opposé au déplacement : $-f \\times AB = -575$ J, donc AB = 11,5 m. La réaction normale, perpendiculaire au déplacement, ne travaille pas."
+          }
         }
       ],
       "exercises": [
@@ -1187,6 +1443,30 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La réaction normale fait un angle α = 90° avec le déplacement : cos 90° = 0, donc son travail est nul."
+        },
+        {
+          "id": "premiere_c_physique_l01_travail_puissance_p05_relier",
+          "type": "match",
+          "prompt": "La caisse tirée sur un plan incliné à 20° (exemple du cours) : relie chaque force à son travail.",
+          "pairs": [
+            {
+              "left": "Tension de la corde",
+              "right": "5 750 J"
+            },
+            {
+              "left": "Poids de la caisse",
+              "right": "−2 360 J"
+            },
+            {
+              "left": "Frottement (f = 50 N)",
+              "right": "−575 J"
+            },
+            {
+              "left": "Réaction normale",
+              "right": "0 J"
+            }
+          ],
+          "explanation": "En montée, la tension de la corde est motrice : $W = T \\times AB = 5\\,750$ J. Le poids est résistant : $mg(z_i - z_f) = -2\\,360$ J. Le frottement, opposé au déplacement : $-f \\times AB = -575$ J, donc AB = 11,5 m. La réaction normale, perpendiculaire au déplacement, ne travaille pas."
         }
       ]
     }

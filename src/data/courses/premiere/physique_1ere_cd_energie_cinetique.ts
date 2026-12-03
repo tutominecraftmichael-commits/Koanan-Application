@@ -165,6 +165,38 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "1 kg = 1 000 g, donc 250 g = 250 / 1 000 = $0{,}25$ kg."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'énergie cinétique de translation",
+          "stepTheme": "Retenir : relier l'énergie cinétique de translation",
+          "stepBadge": "Retenir : relier l'énergie cinétique de translation",
+          "paragraphText": "L'énergie cinétique vient de la vitesse, et la vitesse compte au carré.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l07_energie_cinetique_p01_relier",
+            "type": "match",
+            "prompt": "Énergie cinétique de translation (exemple : bille de 250 g à 2 m/s) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Énergie cinétique",
+                "right": "Énergie due à la vitesse"
+              },
+              {
+                "left": "$E_c$ en translation",
+                "right": "$\\frac{1}{2} m v^2$"
+              },
+              {
+                "left": "$E_c$ de la bille",
+                "right": "0,5 J"
+              },
+              {
+                "left": "Vitesse doublée",
+                "right": "Énergie cinétique multipliée par 4"
+              }
+            ],
+            "explanation": "L'énergie cinétique est due à la vitesse : $E_c = \\frac{1}{2} m v^2$, avec m en kg et v en m/s. Bille : 250 g = 0,25 kg, donc $E_c = \\frac{1}{2} \\times 0{,}25 \\times 2^2 = 0{,}5$ J. La vitesse étant au carré, la doubler multiplie l'énergie cinétique par 4."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "1 kg = 1 000 g, donc 250 g = 250 / 1 000 = $0{,}25$ kg."
+        },
+        {
+          "id": "premiere_c_physique_l07_energie_cinetique_p01_relier",
+          "type": "match",
+          "prompt": "Énergie cinétique de translation (exemple : bille de 250 g à 2 m/s) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Énergie cinétique",
+              "right": "Énergie due à la vitesse"
+            },
+            {
+              "left": "$E_c$ en translation",
+              "right": "$\\frac{1}{2} m v^2$"
+            },
+            {
+              "left": "$E_c$ de la bille",
+              "right": "0,5 J"
+            },
+            {
+              "left": "Vitesse doublée",
+              "right": "Énergie cinétique multipliée par 4"
+            }
+          ],
+          "explanation": "L'énergie cinétique est due à la vitesse : $E_c = \\frac{1}{2} m v^2$, avec m en kg et v en m/s. Bille : 250 g = 0,25 kg, donc $E_c = \\frac{1}{2} \\times 0{,}25 \\times 2^2 = 0{,}5$ J. La vitesse étant au carré, la doubler multiplie l'énergie cinétique par 4."
         }
       ]
     },
@@ -403,6 +459,38 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L’énergie cinétique de l’ensemble est celle d’un instant précis : toutes les vitesses doivent être prises au même instant."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'ensemble de points",
+          "stepTheme": "Retenir : relier l'ensemble de points",
+          "stepBadge": "Retenir : relier l'ensemble de points",
+          "paragraphText": "Pour un ensemble, on additionne point par point.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l07_energie_cinetique_p02_relier",
+            "type": "match",
+            "prompt": "Énergie cinétique d'un ensemble de points matériels (exemple : un point de 2 kg à 3 m/s) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$E_c$ d'un point $M_i$",
+                "right": "$\\frac{1}{2} m_i v_i^2$"
+              },
+              {
+                "left": "$E_c$ de l'ensemble",
+                "right": "$\\sum \\frac{1}{2} m_i v_i^2$"
+              },
+              {
+                "left": "$E_c$ du point de 2 kg à 3 m/s",
+                "right": "9 J"
+              },
+              {
+                "left": "Les vitesses à utiliser",
+                "right": "Celles à l'instant considéré"
+              }
+            ],
+            "explanation": "Chaque point a son énergie $\\frac{1}{2} m_i v_i^2$ ; l'énergie de l'ensemble est leur somme. Exemple : $\\frac{1}{2} \\times 2 \\times 3^2 = 9$ J. Erreur à éviter : utiliser la masse totale avec une seule vitesse quand les points vont à des vitesses différentes."
+          }
         }
       ],
       "exercises": [
@@ -483,6 +571,30 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L’énergie cinétique de l’ensemble est celle d’un instant précis : toutes les vitesses doivent être prises au même instant."
+        },
+        {
+          "id": "premiere_c_physique_l07_energie_cinetique_p02_relier",
+          "type": "match",
+          "prompt": "Énergie cinétique d'un ensemble de points matériels (exemple : un point de 2 kg à 3 m/s) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$E_c$ d'un point $M_i$",
+              "right": "$\\frac{1}{2} m_i v_i^2$"
+            },
+            {
+              "left": "$E_c$ de l'ensemble",
+              "right": "$\\sum \\frac{1}{2} m_i v_i^2$"
+            },
+            {
+              "left": "$E_c$ du point de 2 kg à 3 m/s",
+              "right": "9 J"
+            },
+            {
+              "left": "Les vitesses à utiliser",
+              "right": "Celles à l'instant considéré"
+            }
+          ],
+          "explanation": "Chaque point a son énergie $\\frac{1}{2} m_i v_i^2$ ; l'énergie de l'ensemble est leur somme. Exemple : $\\frac{1}{2} \\times 2 \\times 3^2 = 9$ J. Erreur à éviter : utiliser la masse totale avec une seule vitesse quand les points vont à des vitesses différentes."
         }
       ]
     },
@@ -651,6 +763,38 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "$J_\\Delta = \\sum m_i r_i^2$ est une masse multipliée par une distance au carré : il s’exprime en kg·m²."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'énergie de rotation",
+          "stepTheme": "Retenir : relier l'énergie de rotation",
+          "stepBadge": "Retenir : relier l'énergie de rotation",
+          "paragraphText": "En rotation, tous les points tournent à la même vitesse angulaire.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l07_energie_cinetique_p03_relier",
+            "type": "match",
+            "prompt": "Énergie cinétique de rotation autour d'un axe fixe : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Moment d'inertie $J_\\Delta$",
+                "right": "$\\sum m_i r_i^2$"
+              },
+              {
+                "left": "$E_c$ de rotation",
+                "right": "$\\frac{1}{2} J_\\Delta \\omega^2$"
+              },
+              {
+                "left": "Vitesse d'un point à la distance $r_i$",
+                "right": "$v_i = r_i \\omega$"
+              },
+              {
+                "left": "$J_\\Delta$ d'un disque homogène",
+                "right": "$\\frac{1}{2} M R^2$"
+              }
+            ],
+            "explanation": "Le moment d'inertie $J_\\Delta = \\sum m_i r_i^2$ dépend de la répartition de la masse : un anneau et un disque de même masse n'ont pas le même. Tous les points ont la même vitesse angulaire $\\omega$, mais $v_i = r_i \\omega$. $E_c = \\frac{1}{2} J_\\Delta \\omega^2$ ; pour un disque, $J_\\Delta = \\frac{1}{2} M R^2$."
+          }
         }
       ],
       "exercises": [
@@ -731,6 +875,30 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "$J_\\Delta = \\sum m_i r_i^2$ est une masse multipliée par une distance au carré : il s’exprime en kg·m²."
+        },
+        {
+          "id": "premiere_c_physique_l07_energie_cinetique_p03_relier",
+          "type": "match",
+          "prompt": "Énergie cinétique de rotation autour d'un axe fixe : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Moment d'inertie $J_\\Delta$",
+              "right": "$\\sum m_i r_i^2$"
+            },
+            {
+              "left": "$E_c$ de rotation",
+              "right": "$\\frac{1}{2} J_\\Delta \\omega^2$"
+            },
+            {
+              "left": "Vitesse d'un point à la distance $r_i$",
+              "right": "$v_i = r_i \\omega$"
+            },
+            {
+              "left": "$J_\\Delta$ d'un disque homogène",
+              "right": "$\\frac{1}{2} M R^2$"
+            }
+          ],
+          "explanation": "Le moment d'inertie $J_\\Delta = \\sum m_i r_i^2$ dépend de la répartition de la masse : un anneau et un disque de même masse n'ont pas le même. Tous les points ont la même vitesse angulaire $\\omega$, mais $v_i = r_i \\omega$. $E_c = \\frac{1}{2} J_\\Delta \\omega^2$ ; pour un disque, $J_\\Delta = \\frac{1}{2} M R^2$."
         }
       ]
     },
@@ -884,6 +1052,38 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L’énoncé complet se termine par « … la somme algébrique des travaux de toutes les forces extérieures appliquées entre ces deux instants »."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le théorème de l'énergie cinétique",
+          "stepTheme": "Retenir : relier le théorème de l'énergie cinétique",
+          "stepBadge": "Retenir : relier le théorème de l'énergie cinétique",
+          "paragraphText": "Le théorème relie la variation de vitesse aux travaux des forces.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l07_energie_cinetique_p04_relier",
+            "type": "match",
+            "prompt": "Le théorème de l'énergie cinétique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\Delta E_c$",
+                "right": "$\\sum W_{1-2}(\\vec{F})$"
+              },
+              {
+                "left": "Cadre d'application",
+                "right": "Un référentiel galiléen"
+              },
+              {
+                "left": "Forces à prendre en compte",
+                "right": "Toutes les forces extérieures"
+              },
+              {
+                "left": "Travail des frottements",
+                "right": "Compté avec son signe négatif"
+              }
+            ],
+            "explanation": "Dans un référentiel galiléen, la variation d'énergie cinétique entre deux instants est égale à la somme des travaux de toutes les forces extérieures. La somme est algébrique : un travail résistant, comme celui des frottements, compte avec son signe négatif. Avant de calculer : système, forces, deux instants."
+          }
         }
       ],
       "exercises": [
@@ -964,6 +1164,30 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L’énoncé complet se termine par « … la somme algébrique des travaux de toutes les forces extérieures appliquées entre ces deux instants »."
+        },
+        {
+          "id": "premiere_c_physique_l07_energie_cinetique_p04_relier",
+          "type": "match",
+          "prompt": "Le théorème de l'énergie cinétique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\Delta E_c$",
+              "right": "$\\sum W_{1-2}(\\vec{F})$"
+            },
+            {
+              "left": "Cadre d'application",
+              "right": "Un référentiel galiléen"
+            },
+            {
+              "left": "Forces à prendre en compte",
+              "right": "Toutes les forces extérieures"
+            },
+            {
+              "left": "Travail des frottements",
+              "right": "Compté avec son signe négatif"
+            }
+          ],
+          "explanation": "Dans un référentiel galiléen, la variation d'énergie cinétique entre deux instants est égale à la somme des travaux de toutes les forces extérieures. La somme est algébrique : un travail résistant, comme celui des frottements, compte avec son signe négatif. Avant de calculer : système, forces, deux instants."
         }
       ]
     },
@@ -1123,6 +1347,38 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "On commence toujours par « Système : … », puis l’inventaire des forces : sans système défini, on ne sait pas quelles forces sont extérieures."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les applications du théorème",
+          "stepTheme": "Retenir : relier les applications du théorème",
+          "stepBadge": "Retenir : relier les applications du théorème",
+          "paragraphText": "On applique le théorème trajet par trajet.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l07_energie_cinetique_p05_relier",
+            "type": "match",
+            "prompt": "Applications du théorème de l'énergie cinétique (descente AB = 20 m inclinée à 30°, départ sans vitesse, puis arrêt sur BC = 30 m horizontal) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Vitesse en B",
+                "right": "$\\sqrt{2 g \\times AB \\times \\sin\\alpha}$ ≈ 14,14 m/s"
+              },
+              {
+                "left": "Travail de la réaction normale",
+                "right": "Nul"
+              },
+              {
+                "left": "Frottements sur BC",
+                "right": "$f = \\frac{m v_B^2}{2 \\times BC}$"
+              },
+              {
+                "left": "Vitesse réelle plus faible que prévu",
+                "right": "Révèle des frottements"
+              }
+            ],
+            "explanation": "Sur AB, seul le poids travaille : $v_B = \\sqrt{2 \\times 10 \\times 20 \\times 0{,}5} = \\sqrt{200} \\approx 14{,}14$ m/s. Sur BC, l'énergie cinétique est dissipée par les frottements : $f = \\frac{m v_B^2}{2 \\times BC}$ (283,33 N dans l'exemple du cours). Une vitesse mesurée plus faible que prévu révèle des frottements."
+          }
         }
       ],
       "exercises": [
@@ -1203,6 +1459,30 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "On commence toujours par « Système : … », puis l’inventaire des forces : sans système défini, on ne sait pas quelles forces sont extérieures."
+        },
+        {
+          "id": "premiere_c_physique_l07_energie_cinetique_p05_relier",
+          "type": "match",
+          "prompt": "Applications du théorème de l'énergie cinétique (descente AB = 20 m inclinée à 30°, départ sans vitesse, puis arrêt sur BC = 30 m horizontal) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Vitesse en B",
+              "right": "$\\sqrt{2 g \\times AB \\times \\sin\\alpha}$ ≈ 14,14 m/s"
+            },
+            {
+              "left": "Travail de la réaction normale",
+              "right": "Nul"
+            },
+            {
+              "left": "Frottements sur BC",
+              "right": "$f = \\frac{m v_B^2}{2 \\times BC}$"
+            },
+            {
+              "left": "Vitesse réelle plus faible que prévu",
+              "right": "Révèle des frottements"
+            }
+          ],
+          "explanation": "Sur AB, seul le poids travaille : $v_B = \\sqrt{2 \\times 10 \\times 20 \\times 0{,}5} = \\sqrt{200} \\approx 14{,}14$ m/s. Sur BC, l'énergie cinétique est dissipée par les frottements : $f = \\frac{m v_B^2}{2 \\times BC}$ (283,33 N dans l'exemple du cours). Une vitesse mesurée plus faible que prévu révèle des frottements."
         }
       ]
     }
