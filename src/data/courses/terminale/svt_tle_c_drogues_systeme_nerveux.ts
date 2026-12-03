@@ -157,6 +157,38 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les drogues excitatrices agitent, les drogues psychodépressives calment : le comportement dépend du type de drogue consommée."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier drogues excitatrices et inhibitrices",
+          "stepTheme": "Retenir : relier drogues excitatrices et inhibitrices",
+          "stepBadge": "Retenir : relier drogues excitatrices et inhibitrices",
+          "paragraphText": "Les drogues modifient les potentiels d'action dans un sens ou dans l'autre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p01_relier",
+            "type": "match",
+            "prompt": "Drogues psychostimulantes et psychodépressives : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Drogue psychostimulante",
+                "right": "Augmente amplitude et fréquence"
+              },
+              {
+                "left": "Drogue psychodépressive",
+                "right": "Diminue amplitude et fréquence"
+              },
+              {
+                "left": "Nicotine",
+                "right": "Effet excitateur"
+              },
+              {
+                "left": "Diazépam",
+                "right": "Effet inhibiteur"
+              }
+            ],
+            "explanation": "Comparée au témoin, une drogue psychostimulante augmente l'amplitude et la fréquence des potentiels d'action : c'est le cas de la nicotine. Une drogue psychodépressive les diminue : c'est le cas du diazépam."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les drogues excitatrices agitent, les drogues psychodépressives calment : le comportement dépend du type de drogue consommée."
+        },
+        {
+          "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p01_relier",
+          "type": "match",
+          "prompt": "Drogues psychostimulantes et psychodépressives : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Drogue psychostimulante",
+              "right": "Augmente amplitude et fréquence"
+            },
+            {
+              "left": "Drogue psychodépressive",
+              "right": "Diminue amplitude et fréquence"
+            },
+            {
+              "left": "Nicotine",
+              "right": "Effet excitateur"
+            },
+            {
+              "left": "Diazépam",
+              "right": "Effet inhibiteur"
+            }
+          ],
+          "explanation": "Comparée au témoin, une drogue psychostimulante augmente l'amplitude et la fréquence des potentiels d'action : c'est le cas de la nicotine. Une drogue psychodépressive les diminue : c'est le cas du diazépam."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Sans injection, la concentration de dopamine dans la fente reste constante à environ 30 pour cent."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les modes d'action excitateurs",
+          "stepTheme": "Retenir : relier les modes d'action excitateurs",
+          "stepBadge": "Retenir : relier les modes d'action excitateurs",
+          "paragraphText": "Les drogues excitatrices laissent plus de neuromédiateur dans la fente.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p02_relier",
+            "type": "match",
+            "prompt": "Modes d'action des drogues excitatrices : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Libération continue",
+                "right": "La drogue fait libérer plus de médiateur"
+              },
+              {
+                "left": "Empêchement de la recapture",
+                "right": "Le médiateur reste dans la fente"
+              },
+              {
+                "left": "Cocaïne",
+                "right": "Bloque la recapture de la dopamine"
+              },
+              {
+                "left": "Médiateur accumulé dans la fente",
+                "right": "PPSE très élevé"
+              }
+            ],
+            "explanation": "Une drogue excitatrice augmente la quantité de neuromédiateur dans la fente : soit elle en favorise la libération continue, soit elle empêche sa recapture, comme la cocaïne avec la dopamine. Plus de récepteurs sont activés : le PPSE devient très élevé."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Sans injection, la concentration de dopamine dans la fente reste constante à environ 30 pour cent."
+        },
+        {
+          "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p02_relier",
+          "type": "match",
+          "prompt": "Modes d'action des drogues excitatrices : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Libération continue",
+              "right": "La drogue fait libérer plus de médiateur"
+            },
+            {
+              "left": "Empêchement de la recapture",
+              "right": "Le médiateur reste dans la fente"
+            },
+            {
+              "left": "Cocaïne",
+              "right": "Bloque la recapture de la dopamine"
+            },
+            {
+              "left": "Médiateur accumulé dans la fente",
+              "right": "PPSE très élevé"
+            }
+          ],
+          "explanation": "Une drogue excitatrice augmente la quantité de neuromédiateur dans la fente : soit elle en favorise la libération continue, soit elle empêche sa recapture, comme la cocaïne avec la dopamine. Plus de récepteurs sont activés : le PPSE devient très élevé."
         }
       ]
     },
@@ -611,6 +723,38 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L’insensibilité se manifeste quand la libération présynaptique est bloquée."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les modes d'action inhibiteurs",
+          "stepTheme": "Retenir : relier les modes d'action inhibiteurs",
+          "stepBadge": "Retenir : relier les modes d'action inhibiteurs",
+          "paragraphText": "Les drogues inhibitrices empêchent le message de passer.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p03_relier",
+            "type": "match",
+            "prompt": "Modes d'action des drogues inhibitrices : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Blocage de la libération",
+                "right": "Le médiateur ne sort pas dans la fente"
+              },
+              {
+                "left": "Blocage du site de fixation",
+                "right": "Récepteurs postsynaptiques occupés"
+              },
+              {
+                "left": "LSD",
+                "right": "Inhibe l'action de la sérotonine"
+              },
+              {
+                "left": "Morphine",
+                "right": "Bloque la libération de la substance P"
+              }
+            ],
+            "explanation": "Une drogue inhibitrice empêche soit la sortie du neuromédiateur dans la fente, soit sa fixation en occupant les récepteurs postsynaptiques. Le LSD inhibe l'action de la sérotonine ; la morphine bloque la libération de la substance P et supprime le message douloureux."
+          }
         }
       ],
       "exercises": [
@@ -691,6 +835,30 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L’insensibilité se manifeste quand la libération présynaptique est bloquée."
+        },
+        {
+          "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p03_relier",
+          "type": "match",
+          "prompt": "Modes d'action des drogues inhibitrices : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Blocage de la libération",
+              "right": "Le médiateur ne sort pas dans la fente"
+            },
+            {
+              "left": "Blocage du site de fixation",
+              "right": "Récepteurs postsynaptiques occupés"
+            },
+            {
+              "left": "LSD",
+              "right": "Inhibe l'action de la sérotonine"
+            },
+            {
+              "left": "Morphine",
+              "right": "Bloque la libération de la substance P"
+            }
+          ],
+          "explanation": "Une drogue inhibitrice empêche soit la sortie du neuromédiateur dans la fente, soit sa fixation en occupant les récepteurs postsynaptiques. Le LSD inhibe l'action de la sérotonine ; la morphine bloque la libération de la substance P et supprime le message douloureux."
         }
       ]
     },
@@ -838,6 +1006,38 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La conclusion générale cite la cure de désintoxication parmi les mesures curatives."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les conséquences sur l'organisme",
+          "stepTheme": "Retenir : relier les conséquences sur l'organisme",
+          "stepBadge": "Retenir : relier les conséquences sur l'organisme",
+          "paragraphText": "La consommation régulière de drogue abîme durablement l'organisme.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p04_relier",
+            "type": "match",
+            "prompt": "Conséquences de la drogue sur l'organisme : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Dégénérescence des neurones",
+                "right": "Dégradation des cellules nerveuses"
+              },
+              {
+                "left": "Manifestations de la dégénérescence",
+                "right": "Perte de mémoire, crise de nerfs, folie"
+              },
+              {
+                "left": "Seconde conséquence organique",
+                "right": "Amaigrissement du sujet"
+              },
+              {
+                "left": "Effet ressenti juste après la prise",
+                "right": "Ne résume pas les dégâts"
+              }
+            ],
+            "explanation": "La consommation régulière de drogue dégrade les cellules nerveuses ; cette dégénérescence se manifeste par la perte de mémoire, des crises de nerfs, voire la folie. Le sujet maigrit aussi. L'excitation ou le calme ressentis juste après la prise ne résument pas ces conséquences durables."
+          }
         }
       ],
       "exercises": [
@@ -918,6 +1118,30 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La conclusion générale cite la cure de désintoxication parmi les mesures curatives."
+        },
+        {
+          "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p04_relier",
+          "type": "match",
+          "prompt": "Conséquences de la drogue sur l'organisme : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Dégénérescence des neurones",
+              "right": "Dégradation des cellules nerveuses"
+            },
+            {
+              "left": "Manifestations de la dégénérescence",
+              "right": "Perte de mémoire, crise de nerfs, folie"
+            },
+            {
+              "left": "Seconde conséquence organique",
+              "right": "Amaigrissement du sujet"
+            },
+            {
+              "left": "Effet ressenti juste après la prise",
+              "right": "Ne résume pas les dégâts"
+            }
+          ],
+          "explanation": "La consommation régulière de drogue dégrade les cellules nerveuses ; cette dégénérescence se manifeste par la perte de mémoire, des crises de nerfs, voire la folie. Le sujet maigrit aussi. L'excitation ou le calme ressentis juste après la prise ne résument pas ces conséquences durables."
         }
       ]
     },
@@ -1065,6 +1289,38 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La sortie sert à informer les élèves et à les préparer à proposer des moyens d’éviter la consommation."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la lutte contre la drogue",
+          "stepTheme": "Retenir : relier la lutte contre la drogue",
+          "stepBadge": "Retenir : relier la lutte contre la drogue",
+          "paragraphText": "On lutte contre la drogue avant et après la dépendance.\nAvant de continuer, vérifie que tu sais classer chaque élément, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p05_relier",
+            "type": "match",
+            "prompt": "Conséquences sociales et lutte contre la drogue : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Sensibilisation sur les méfaits",
+                "right": "Mesure préventive"
+              },
+              {
+                "left": "Désintoxication et rééducation",
+                "right": "Mesure curative"
+              },
+              {
+                "left": "Délinquance et insécurité",
+                "right": "Conséquences sociales"
+              },
+              {
+                "left": "Sortie du club santé en centre",
+                "right": "Informer les élèves"
+              }
+            ],
+            "explanation": "La drogue provoque délinquance, dégradation des mœurs, insécurité et éclatement des familles. Pour prévenir, on sensibilise et on préconise une vie sans drogue ; pour guérir les personnes déjà dépendantes, on pratique la désintoxication et la rééducation. La visite d'un centre de désintoxication par le club santé informe les élèves."
+          }
         }
       ],
       "exercises": [
@@ -1145,6 +1401,30 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La sortie sert à informer les élèves et à les préparer à proposer des moyens d’éviter la consommation."
+        },
+        {
+          "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p05_relier",
+          "type": "match",
+          "prompt": "Conséquences sociales et lutte contre la drogue : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Sensibilisation sur les méfaits",
+              "right": "Mesure préventive"
+            },
+            {
+              "left": "Désintoxication et rééducation",
+              "right": "Mesure curative"
+            },
+            {
+              "left": "Délinquance et insécurité",
+              "right": "Conséquences sociales"
+            },
+            {
+              "left": "Sortie du club santé en centre",
+              "right": "Informer les élèves"
+            }
+          ],
+          "explanation": "La drogue provoque délinquance, dégradation des mœurs, insécurité et éclatement des familles. Pour prévenir, on sensibilise et on préconise une vie sans drogue ; pour guérir les personnes déjà dépendantes, on pratique la désintoxication et la rééducation. La visite d'un centre de désintoxication par le club santé informe les élèves."
         }
       ]
     },
@@ -1292,6 +1572,38 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Normalement, les neuromédiateurs sont réabsorbés par le bouton présynaptique : c’est l’étape que la cocaïne bloque."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier amphétamine et cocaïne",
+          "stepTheme": "Retenir : relier amphétamine et cocaïne",
+          "stepBadge": "Retenir : relier amphétamine et cocaïne",
+          "paragraphText": "Deux drogues peuvent avoir le même effet par des mécanismes différents.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p06_relier",
+            "type": "match",
+            "prompt": "Amphétamine et cocaïne : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Amphétamine",
+                "right": "Favorise la libération du médiateur"
+              },
+              {
+                "left": "Cocaïne",
+                "right": "Empêche la réabsorption du médiateur"
+              },
+              {
+                "left": "Site d'action des deux drogues",
+                "right": "La synapse"
+              },
+              {
+                "left": "Effet commun",
+                "right": "Stimulation excessive du neurone"
+              }
+            ],
+            "explanation": "L'amphétamine et la cocaïne agissent toutes deux à la synapse. L'amphétamine favorise la libération du neuromédiateur ; la cocaïne empêche sa réabsorption par le neurone présynaptique. Résultat commun : trop de médiateur et une stimulation anormale du neurone postsynaptique."
+          }
         }
       ],
       "exercises": [
@@ -1372,6 +1684,30 @@ export const SVT_TLE_C_L02_DROGUES_SYSTEME_NERVEUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Normalement, les neuromédiateurs sont réabsorbés par le bouton présynaptique : c’est l’étape que la cocaïne bloque."
+        },
+        {
+          "id": "terminale_c_svt_l02_drogues_systeme_nerveux_p06_relier",
+          "type": "match",
+          "prompt": "Amphétamine et cocaïne : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Amphétamine",
+              "right": "Favorise la libération du médiateur"
+            },
+            {
+              "left": "Cocaïne",
+              "right": "Empêche la réabsorption du médiateur"
+            },
+            {
+              "left": "Site d'action des deux drogues",
+              "right": "La synapse"
+            },
+            {
+              "left": "Effet commun",
+              "right": "Stimulation excessive du neurone"
+            }
+          ],
+          "explanation": "L'amphétamine et la cocaïne agissent toutes deux à la synapse. L'amphétamine favorise la libération du neuromédiateur ; la cocaïne empêche sa réabsorption par le neurone présynaptique. Résultat commun : trop de médiateur et une stimulation anormale du neurone postsynaptique."
         }
       ]
     }
