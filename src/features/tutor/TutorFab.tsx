@@ -174,12 +174,8 @@ export const TutorFab: React.FC<TutorFabProps> = ({
           aria-label={`Batterie de KONÉ : ${pct} %`}
           className="group relative flex items-center cursor-pointer select-none transition-transform hover:scale-105 active:scale-95 focus:outline-none"
         >
-          {/* Badge flottant +25 % lors d'un rechargement */}
-          {chargingDelta !== null && (
-            <span className="absolute -top-5 left-1/2 -translate-x-1/2 px-1.5 py-0.5 rounded-full bg-emerald-500 text-white text-[10px] font-black shadow-md animate-bounce whitespace-nowrap">
-              +{chargingDelta}% ⚡
-            </span>
-          )}
+          {/* Plus d'étiquette « +30 % ⚡ » qui saute au-dessus de la batterie (retirée le 2026-12-03, demande du
+              fondateur) : la recharge se voit à l'éclair vert dans la batterie et à la jauge qui monte. */}
 
           {/* Corps principal de la pile / batterie */}
           <span

@@ -12,6 +12,8 @@ import {
   nextSeriesBaseXp,
 } from '../../lib/gamification/gamification';
 import { soundFX } from '../../lib/audioEffects';
+import type { AvatarConfig } from '../../lib/avatar/avatarCatalog';
+import { CourseAuxQuestionsView, type CourseAuxQuestionsViewProps } from './CourseAuxQuestionsView';
 
 const fmtWait = (ms: number) => {
   const min = Math.max(1, Math.ceil(ms / 60000));
@@ -20,11 +22,18 @@ const fmtWait = (ms: number) => {
   return h ? `${h} h ${String(m).padStart(2, '0')}` : `${m} min`;
 };
 
-export type MiniGamesHubViewProps = Omit<ExerciseSeriesViewProps, 'onBackToHub'>;
+export type MiniGamesHubViewProps = Omit<ExerciseSeriesViewProps, 'onBackToHub'> & {
+  /** Course aux Questions : l'élève tel qu'il apparaît sur le plateau */
+  playerName: string;
+  playerClass: string;
+  avatarConfig: AvatarConfig | null;
+  avatarSeed: string;
+  onCourseFinished: CourseAuxQuestionsViewProps['onFinished'];
+};
 
 export const MiniGamesHubView: React.FC<MiniGamesHubViewProps> = (props) => {
   const { gamification, planTier, onClose, onUpgrade } = props;
-  const [activeGame, setActiveGame] = useState<'xp-a-gogo' | null>(null);
+  const [activeGame, setActiveGame] = useState<'xp-a-gogo' | 'course' | null>(null);
   const [now, setNow] = useState(() => Date.now());
 
   useEffect(() => {
@@ -38,6 +47,24 @@ export const MiniGamesHubView: React.FC<MiniGamesHubViewProps> = (props) => {
       <ExerciseSeriesView
         {...props}
         onBackToHub={() => setActiveGame(null)}
+      />
+    );
+  }
+  if (activeGame === 'course') {
+    return (
+      <CourseAuxQuestionsView
+        userId={props.userId}
+        gradeLevel={props.gradeLevel}
+        gamification={props.gamification}
+        planTier={props.planTier}
+        playerName={props.playerName}
+        playerClass={props.playerClass}
+        avatarConfig={props.avatarConfig}
+        avatarSeed={props.avatarSeed}
+        onSpend={props.onSpend}
+        onFinished={props.onCourseFinished}
+        onBack={() => setActiveGame(null)}
+        onUpgrade={onUpgrade}
       />
     );
   }
@@ -128,7 +155,7 @@ export const MiniGamesHubView: React.FC<MiniGamesHubViewProps> = (props) => {
         {/* CARTE PRINCIPALE : XP À GOGO (Miniature 4K KONAN avec K sur les faces, aura jaune et yeux bleus) */}
         <div className="space-y-2.5">
           <p className="m-0 px-1 text-[11px] font-black uppercase tracking-[0.16em] text-amber-600 dark:text-[#F5C451]">
-            Mini-jeu disponible
+            Mini-jeux disponibles
           </p>
 
           <article className="group rounded-[24px] overflow-hidden bg-white dark:bg-[#0F1626] border-2 border-amber-300/80 dark:border-amber-400/35 shadow-xl shadow-amber-500/10 dark:shadow-slate-950/60 transition-all hover:border-amber-400 dark:hover:border-amber-400/70">
@@ -195,6 +222,53 @@ export const MiniGamesHubView: React.FC<MiniGamesHubViewProps> = (props) => {
                 <span>Jouer à XP à gogo</span>
                 {!unlimited && (
                   <span className="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-slate-950/15 text-xs font-black">
+                    −{ENERGY_COST} <Zap className="w-3.5 h-3.5 fill-current" />
+                  </span>
+                )}
+              </button>
+            </div>
+          </article>
+
+          {/* CARTE : COURSE AUX QUESTIONS (miniature : image du fondateur retravaillée, sans texte incrusté) */}
+          <article className="group rounded-[24px] overflow-hidden bg-white dark:bg-[#0F1626] border-2 border-sky-300/80 dark:border-sky-400/35 shadow-xl shadow-sky-500/10 dark:shadow-slate-950/60 transition-all hover:border-sky-400 dark:hover:border-sky-400/70">
+            <button
+              type="button"
+              onClick={() => { soundFX.playCheckmarkPop(); setActiveGame('course'); }}
+              className="relative block w-full aspect-video overflow-hidden bg-[#070D1F] cursor-pointer text-left focus:outline-none"
+              aria-label="Lancer le mini-jeu Course aux Questions"
+            >
+              <img
+                src="/mini-games/course-aux-questions.jpg"
+                alt="Deux élèves font la course vers l’arche d’arrivée, encouragés par la peluche KONAN — miniature Course aux Questions"
+                className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#070D1F]/90 via-transparent to-[#070D1F]/35 pointer-events-none" />
+              <span className="absolute top-3 left-3 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-950/75 backdrop-blur-md border border-amber-400/40 text-[11px] font-black text-amber-300 shadow-md">
+                <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
+                <span>Victoire : +5 XP · +5 pièces</span>
+              </span>
+              <span className="absolute top-3 right-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-amber-400 text-slate-950 text-xs font-black shadow-lg shadow-amber-500/30">
+                <Zap className="w-3.5 h-3.5 fill-slate-950" />
+                <span>{unlimited ? 'Illimité' : `${ENERGY_COST} charges`}</span>
+              </span>
+              <div className="absolute bottom-3 left-4 right-4">
+                <span className="inline-block text-[10px] font-black uppercase tracking-[0.2em] text-sky-300">Mini-jeu · Course en ligne</span>
+                <h2 className="m-0 text-2xl sm:text-[26px] font-black text-white tracking-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.7)]">Course aux Questions</h2>
+              </div>
+            </button>
+            <div className="p-4 sm:p-5 space-y-3.5">
+              <p className="m-0 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                Fais la course contre un autre élève sur les leçons que tu as déjà faites : bonne réponse, ton pion avance ; erreur, il recule. Le premier à la case 15 gagne <b>+5 XP et +5 pièces</b> !
+              </p>
+              <button
+                type="button"
+                onClick={() => { soundFX.playCheckmarkPop(); setActiveGame('course'); }}
+                className="w-full h-12 rounded-2xl bg-gradient-to-r from-sky-500 via-blue-500 to-fuchsia-500 hover:from-sky-400 hover:to-fuchsia-400 text-white font-black text-sm uppercase tracking-wide shadow-[0_4px_0_#1d4ed8] active:translate-y-1 active:shadow-none cursor-pointer flex items-center justify-center gap-2 transition-all touch-manipulation"
+              >
+                <Play className="w-4 h-4 fill-white" />
+                <span>Jouer à la Course aux Questions</span>
+                {!unlimited && (
+                  <span className="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-white/20 text-xs font-black">
                     −{ENERGY_COST} <Zap className="w-3.5 h-3.5 fill-current" />
                   </span>
                 )}

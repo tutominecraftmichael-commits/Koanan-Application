@@ -276,6 +276,55 @@ export default async function handler(req, res) {
     }
   }
 
+  // Course aux Questions (mini-jeu, 2026-12-03) : le serveur arbitre la course et verse les récompenses
+  const DUEL_ACTIONS = ['duel_stats', 'duel_start', 'duel_finish', 'duel_search', 'duel_search_cancel', 'duel_live_state', 'duel_play', 'duel_react',
+    'duel_invite', 'duel_invite_status', 'duel_invite_cancel', 'duel_invite_respond'];
+  if (DUEL_ACTIONS.includes(body?.action)) {
+    try {
+      const db = await getDb();
+      const { duelStats, finishDuel, startDuel } = await import('./_duel.js');
+      const live = await import('./_duelLive.js');
+      const a = body.action;
+      // Charges : Pro, Plus et administrateur illimités ; vérifiées seulement quand le paiement est actif
+      const energyOpts = async () => {
+        const userSnap = await db.collection('users').doc(uid).get();
+        const tier = admin ? 'pro' : await serverPlanTier(db, uid, userSnap.exists ? userSnap.data() : {});
+        return { unlimited: tier === 'pro' || tier === 'plus', enforce: paymentsEnabled() };
+      };
+      const matchId = str(String(body.matchId || ''), 40);
+      const inviteId = str(String(body.inviteId || ''), 40);
+      let out;
+      if (a === 'duel_stats') out = { ...(await duelStats(db, uid)), invites: await live.incomingInvites(db, uid) };
+      else if (a === 'duel_start') {
+        const o = await energyOpts();
+        out = await startDuel(db, uid, { unlimited: o.unlimited, enforceEnergy: o.enforce });
+      } else if (a === 'duel_search') out = await live.searchLive(db, uid, await energyOpts());
+      else if (a === 'duel_search_cancel') out = await live.cancelSearch(db, uid);
+      else if (a === 'duel_live_state') out = await live.liveState(db, uid, matchId);
+      else if (a === 'duel_play') out = await live.playLive(db, uid, { matchId, action: str(String(body.move || 'move'), 10), delta: Number(body.delta) });
+      else if (a === 'duel_react') out = await live.reactLive(db, uid, { matchId, text: str(String(body.text || ''), 30) });
+      else if (a === 'duel_invite') out = await live.inviteFriend(db, uid, str(String(body.konanId || ''), 20), await energyOpts());
+      else if (a === 'duel_invite_status') out = await live.inviteStatus(db, uid, inviteId);
+      else if (a === 'duel_invite_cancel') out = await live.cancelInvite(db, uid, inviteId);
+      else if (a === 'duel_invite_respond') out = await live.respondInvite(db, uid, inviteId, body.accept === true, await energyOpts());
+      else {
+        out = await finishDuel(db, uid, {
+          matchId: str(String(body.matchId || ''), 40),
+          moves: Array.isArray(body.moves) ? body.moves.slice(0, 301) : [],
+          abandoned: body.abandoned === true,
+        });
+      }
+      if (out?.error) {
+        const status = out.error === 'NOT_FOUND' ? 404 : out.error === 'FORBIDDEN' ? 403 : out.error === 'NO_ENERGY' ? 402 : 400;
+        return send(res, status, { success: false, ...out });
+      }
+      return send(res, 200, { success: true, ...out });
+    } catch (err) {
+      console.error('[league/duel]', err?.message || err);
+      return send(res, 500, { success: false, error: String(err?.message || 'SERVER_ERROR').slice(0, 120) });
+    }
+  }
+
   // Avatars animés & Boutique de skins (Pièces d'or) : mêmes contrôles d'authentification
   const AVATAR_ACTIONS = ['avatar_state', 'avatar_buy', 'avatar_save'];
   if (AVATAR_ACTIONS.includes(body?.action)) {

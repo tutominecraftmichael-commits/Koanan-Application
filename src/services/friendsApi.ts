@@ -302,6 +302,45 @@ export const AVATAR_ERRORS: Record<string, string> = {
   INVALID_CONFIG: 'Configuration d’avatar invalide.',
 };
 
+/* ---------- Course aux Questions (mini-jeu) : le serveur arbitre la course ---------- */
+export interface DuelOpponent {
+  /** 'ghost' = vraie partie gagnée par un autre élève, rejouée ; 'training' = entraînement KONAN */
+  kind: 'ghost' | 'training';
+  name: string;
+  classLabel: string;
+  avatarConfig: AvatarConfig | null;
+  playedAt: number | null;
+}
+export interface DuelStartResult { matchId: string; opponent: DuelOpponent; opponentMoves: [number, number][]; cells: number; rewardedToday: number; dailyCap: number }
+export interface DuelFinishResult {
+  won: boolean; reason: string; myFinishMs: number | null; opponentFinishMs: number | null;
+  rewards: { xp: number; coins: number }; gold: number | null; rewardedToday: number; dailyCap: number; totalWins: number; bestRun: number;
+}
+export interface DuelProfile { name: string; classLabel: string; avatarConfig: AvatarConfig | null }
+export interface DuelInvite { inviteId: string; from: DuelProfile; createdAt: number }
+export interface DuelStatsResult { rewardedToday: number; dailyCap: number; totalWins: number; bestRun: number; invites?: DuelInvite[] }
+export const duelStatsApi = () => call<DuelStatsResult>({ action: 'duel_stats' });
+
+/* Le direct (étape 2) */
+export interface DuelLiveRewards { xp: number; coins: number; rewardedToday: number; dailyCap: number; totalWins: number; bestRun: number; gold: number | null }
+export interface DuelLiveView {
+  matchId: string; me: number; kind: 'random' | 'friend'; profiles: DuelProfile[]; startAt: number; serverNow: number;
+  pos: [number, number]; status: 'live' | 'done'; winner: number | null; reason: string;
+  reaction: { i: number; text: string; at: number } | null; movesCount: number; rewards: DuelLiveRewards | null;
+}
+export const duelSearchApi = () => call<{ waiting?: boolean; matched?: boolean; matchId?: string }>({ action: 'duel_search' });
+export const duelSearchCancelApi = () => call<{ cancelled?: boolean; matched?: boolean; matchId?: string }>({ action: 'duel_search_cancel' });
+export const duelLiveStateApi = (matchId: string) => call<DuelLiveView>({ action: 'duel_live_state', matchId });
+export const duelPlayApi = (matchId: string, move: 'move' | 'forfeit' | 'claim', delta = 0) => call<DuelLiveView>({ action: 'duel_play', matchId, move, delta });
+export const duelReactApi = (matchId: string, text: string) => call<{ ok: boolean }>({ action: 'duel_react', matchId, text });
+export const duelInviteApi = (konanId: string) => call<{ inviteId: string }>({ action: 'duel_invite', konanId });
+export const duelInviteStatusApi = (inviteId: string) => call<{ status: 'pending' | 'accepted' | 'declined' | 'cancelled' | 'expired'; matchId: string | null }>({ action: 'duel_invite_status', inviteId });
+export const duelInviteCancelApi = (inviteId: string) => call<{ cancelled?: boolean; matchId?: string | null }>({ action: 'duel_invite_cancel', inviteId });
+export const duelInviteRespondApi = (inviteId: string, accept: boolean) => call<{ matchId?: string; declined?: boolean }>({ action: 'duel_invite_respond', inviteId, accept });
+export const duelStartApi = () => call<DuelStartResult>({ action: 'duel_start' });
+export const duelFinishApi = (matchId: string, moves: [number, number][], abandoned = false) =>
+  call<DuelFinishResult>({ action: 'duel_finish', matchId, moves, abandoned });
+
 export const avatarErrorMessage = (code?: string) =>
   AVATAR_ERRORS[code || ''] || 'Impossible d’enregistrer ton personnage pour le moment. Réessaie dans un instant.';
 
