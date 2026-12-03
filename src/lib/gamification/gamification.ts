@@ -144,6 +144,22 @@ export function mistakePenalty(chainIndex: number): number {
   return seriesLevelFor(chainIndex).xp / SERIES_LEVELS[0].xp;
 }
 
+/**
+ * XP déjà comptés PAR LE SERVEUR (ex. victoire à la Course aux Questions, arbitrée et versée côté serveur) :
+ * on les ajoute au total de l'élève et à son historique, SANS événement de ligue (sinon ils compteraient deux fois).
+ */
+export function addServerXp(g0: GamificationState | undefined, amount: number, reason: string, now: Date = new Date()): GamificationState {
+  const g = gamificationOf(g0);
+  const xp = Math.max(0, Math.round(amount));
+  if (!xp) return g;
+  return {
+    ...g,
+    xp: g.xp + xp,
+    history: pushEvents(g.history, [{ at: now.toISOString(), kind: 'xp', amount: xp, reason }]),
+    updatedAt: now.toISOString(),
+  };
+}
+
 /** Fin d'une série : XP = base − pénalité par faute (jamais sous 0). */
 export function finishSeries(
   g0: GamificationState | undefined,

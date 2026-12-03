@@ -302,6 +302,26 @@ export const AVATAR_ERRORS: Record<string, string> = {
   INVALID_CONFIG: 'Configuration d’avatar invalide.',
 };
 
+/* ---------- Course aux Questions (mini-jeu) : le serveur arbitre la course ---------- */
+export interface DuelOpponent {
+  /** 'ghost' = vraie partie gagnée par un autre élève, rejouée ; 'training' = entraînement KONAN */
+  kind: 'ghost' | 'training';
+  name: string;
+  classLabel: string;
+  avatarConfig: AvatarConfig | null;
+  playedAt: number | null;
+}
+export interface DuelStartResult { matchId: string; opponent: DuelOpponent; opponentMoves: [number, number][]; cells: number; rewardedToday: number; dailyCap: number }
+export interface DuelFinishResult {
+  won: boolean; reason: string; myFinishMs: number | null; opponentFinishMs: number | null;
+  rewards: { xp: number; coins: number }; gold: number | null; rewardedToday: number; dailyCap: number; totalWins: number; bestRun: number;
+}
+export interface DuelStatsResult { rewardedToday: number; dailyCap: number; totalWins: number; bestRun: number }
+export const duelStatsApi = () => call<DuelStatsResult>({ action: 'duel_stats' });
+export const duelStartApi = () => call<DuelStartResult>({ action: 'duel_start' });
+export const duelFinishApi = (matchId: string, moves: [number, number][], abandoned = false) =>
+  call<DuelFinishResult>({ action: 'duel_finish', matchId, moves, abandoned });
+
 export const avatarErrorMessage = (code?: string) =>
   AVATAR_ERRORS[code || ''] || 'Impossible d’enregistrer ton personnage pour le moment. Réessaie dans un instant.';
 

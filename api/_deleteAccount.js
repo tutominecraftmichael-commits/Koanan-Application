@@ -107,9 +107,12 @@ export async function deleteAccountData(uid) {
   await deleteWhere(db, leagueCol(db, 'friend_quests').where('participants', 'array-contains', uid));
   await leagueCol(db, 'quest_inbox').doc(uid).delete();
 
-  const byUid = ['learning', 'study_goals', 'tutor_memory', 'tutor_usage', 'feynman_usage', 'exam_usage', KONE_BATTERY_COLLECTION, 'admin_mode'];
+  const byUid = ['learning', 'study_goals', 'tutor_memory', 'tutor_usage', 'feynman_usage', 'exam_usage', KONE_BATTERY_COLLECTION, 'admin_mode', 'duel_stats'];
   await Promise.all(byUid.map((name) => db.collection(name).doc(uid).delete()));
   await deleteWhere(db, db.collection('exam_timers').where('uid', '==', uid));
+  // Course aux Questions : parties et « fantômes » (prénom, classe, personnage) de l'élève
+  await deleteWhere(db, db.collection('duel_ghosts').where('uid', '==', uid));
+  await deleteWhere(db, db.collection('duel_matches').where('uid', '==', uid));
   await db.collection('push_queue').doc(`device_${uid}`).delete();
   await deleteWhere(db, db.collection('push_queue').where('userId', '==', uid));
 

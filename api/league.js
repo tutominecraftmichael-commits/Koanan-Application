@@ -276,6 +276,36 @@ export default async function handler(req, res) {
     }
   }
 
+  // Course aux Questions (mini-jeu, 2026-12-03) : le serveur arbitre la course et verse les récompenses
+  const DUEL_ACTIONS = ['duel_stats', 'duel_start', 'duel_finish'];
+  if (DUEL_ACTIONS.includes(body?.action)) {
+    try {
+      const db = await getDb();
+      const { duelStats, finishDuel, startDuel } = await import('./_duel.js');
+      let out;
+      if (body.action === 'duel_stats') out = await duelStats(db, uid);
+      else if (body.action === 'duel_start') {
+        const userSnap = await db.collection('users').doc(uid).get();
+        const tier = admin ? 'pro' : await serverPlanTier(db, uid, userSnap.exists ? userSnap.data() : {});
+        out = await startDuel(db, uid, { unlimited: tier === 'pro' || tier === 'plus', enforceEnergy: paymentsEnabled() });
+      } else {
+        out = await finishDuel(db, uid, {
+          matchId: str(String(body.matchId || ''), 40),
+          moves: Array.isArray(body.moves) ? body.moves.slice(0, 301) : [],
+          abandoned: body.abandoned === true,
+        });
+      }
+      if (out?.error) {
+        const status = out.error === 'NOT_FOUND' ? 404 : out.error === 'FORBIDDEN' ? 403 : out.error === 'NO_ENERGY' ? 402 : 400;
+        return send(res, status, { success: false, ...out });
+      }
+      return send(res, 200, { success: true, ...out });
+    } catch (err) {
+      console.error('[league/duel]', err?.message || err);
+      return send(res, 500, { success: false, error: String(err?.message || 'SERVER_ERROR').slice(0, 120) });
+    }
+  }
+
   // Avatars animés & Boutique de skins (Pièces d'or) : mêmes contrôles d'authentification
   const AVATAR_ACTIONS = ['avatar_state', 'avatar_buy', 'avatar_save'];
   if (AVATAR_ACTIONS.includes(body?.action)) {

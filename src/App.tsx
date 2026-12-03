@@ -71,7 +71,7 @@ import { PwaInstallPromptModal } from './components/common/PwaInstallPromptModal
 import { sanitizeUserProfileUpdate } from './lib/subscriptionGuard';
 import { UltimateCompletionCelebrationModal } from './components/celebration/UltimateCompletionCelebrationModal';
 import { checkAndPerformWeeklyRollover } from './services/weeklyRecapService';
-import { awardCompletedSessions, spendEnergy, finishSeries, loseSeries, clearPendingEvents, gamificationOf, energyNow, hasUnlimitedEnergy, lessonXp } from './lib/gamification/gamification';
+import { awardCompletedSessions, spendEnergy, finishSeries, loseSeries, clearPendingEvents, gamificationOf, energyNow, hasUnlimitedEnergy, lessonXp, addServerXp } from './lib/gamification/gamification';
 import { callLeague, type LeagueBoard } from './services/leagueApi';
 import {
   clearFriendNotices,
@@ -1017,6 +1017,13 @@ export function App() {
     // +25 % de batterie KONÉ pour chaque mini-jeu / série d'exercices terminée
     handleRechargeKoneBattery('série de mini-jeu');
     return preview.gained;
+  };
+  // Course aux Questions : le serveur a arbitré la partie et versé lui-même pièces et XP (ligue) ;
+  // l'appli met seulement à jour l'affichage (pièces, total d'XP) et la batterie de KONÉ.
+  const handleCourseFinished = (r: { won: boolean; xp: number; coins: number; gold: number | null }) => {
+    if (typeof r.gold === 'number') setUserGold(r.gold);
+    if (r.xp > 0) updateGamification((prev) => addServerXp(prev.gamification, r.xp, 'Course aux Questions gagnée'));
+    handleRechargeKoneBattery('partie de Course aux Questions');
   };
   const handleLoseSeries = useCallback((reason: string) => {
     updateGamification((prev) => loseSeries(prev.gamification, reason));
@@ -3563,6 +3570,11 @@ export function App() {
             onLose={handleLoseSeries}
             onClose={() => setIsExerciseOpen(false)}
             onUpgrade={() => { setIsExerciseOpen(false); handleViewPricing(); }}
+            playerName={effectiveStudentName}
+            playerClass={effectiveClassLabel}
+            avatarConfig={avatarConfig}
+            avatarSeed={friendsData?.me?.konanId || state.userAccount?.konanId || state.konanId || effectiveStudentName}
+            onCourseFinished={handleCourseFinished}
           />
         </Suspense>
         </SeriesErrorBoundary>

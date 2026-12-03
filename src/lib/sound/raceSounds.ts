@@ -1,0 +1,167 @@
+/**
+ * Sons de la Course aux Questions (2026-12-03), tout en synthèse Web Audio : rien à télécharger.
+ * Bande-son validée par le fondateur dans la maquette : pas en bois, cloche qui monte avec la série,
+ * musique de course (grosse caisse, shaker, basse, balafon) qui accélère dans la dernière ligne droite,
+ * fanfare de cuivres pour le gagnant, trombone triste pour le perdant.
+ * Respecte le réglage « son coupé » de l'appli, plus un bouton son propre au jeu (mémorisé).
+ */
+import { soundFX } from '../audioEffects';
+
+const MUTE_KEY = 'konan_race_muted';
+let ctx: AudioContext | null = null;
+let master: GainNode | null = null;
+let sfx: GainNode | null = null;
+let mus: GainNode | null = null;
+let verb: ConvolverNode | null = null;
+let noiseBuf: AudioBuffer | null = null;
+
+function readMuted(): boolean {
+  try {
+    const v = localStorage.getItem(MUTE_KEY);
+    return v === null ? soundFX.getMuted() : v === '1';
+  } catch {
+    return soundFX.getMuted();
+  }
+}
+let muted = readMuted();
+
+export function isRaceMuted(): boolean { return muted; }
+export function setRaceMuted(m: boolean): void {
+  muted = m;
+  try { localStorage.setItem(MUTE_KEY, m ? '1' : '0'); } catch { /* stockage indisponible */ }
+  if (ctx && master) master.gain.setTargetAtTime(m ? 0 : 0.9, ctx.currentTime, 0.05);
+}
+
+function ac(): AudioContext | null {
+  if (ctx) {
+    if (ctx.state === 'suspended') void ctx.resume();
+    return ctx;
+  }
+  const C = window.AudioContext || (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+  if (!C) return null;
+  try {
+    const c = new C();
+    ctx = c;
+    master = c.createGain(); master.gain.value = muted ? 0 : 0.9; master.connect(c.destination);
+    const comp = c.createDynamicsCompressor(); comp.threshold.value = -16; comp.ratio.value = 4; comp.connect(master);
+    sfx = c.createGain(); sfx.gain.value = 0.9; sfx.connect(comp);
+    mus = c.createGain(); mus.gain.value = 0.28; mus.connect(comp);
+    const len = Math.floor(c.sampleRate * 1.7);
+    const buf = c.createBuffer(2, len, c.sampleRate);
+    for (let ch = 0; ch < 2; ch++) {
+      const d = buf.getChannelData(ch);
+      for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 2.8);
+    }
+    verb = c.createConvolver(); verb.buffer = buf;
+    const wet = c.createGain(); wet.gain.value = 0.24; verb.connect(wet); wet.connect(comp);
+    return c;
+  } catch {
+    return null;
+  }
+}
+/** À appeler sur un geste de l'élève (le navigateur n'autorise le son qu'après un toucher). */
+export function unlockRaceAudio(): void { ac(); }
+
+const N = (m: number) => 440 * Math.pow(2, (m - 69) / 12);
+interface VoiceOpts { type?: OscillatorType; f?: number; f2?: number; t?: number; a?: number; d?: number; v?: number; music?: boolean; rev?: number; filter?: { f: number; f2?: number; type?: BiquadFilterType; q?: number }; detune?: number; vib?: number }
+function voice(o: VoiceOpts): void {
+  const c = ac(); if (!c || !sfx || !mus || !verb) return;
+  const { type = 'sine', f = 440, f2 = 0, t = 0, a = 0.005, d = 0.2, v = 0.2, music = false, rev = 0, filter, detune = 0, vib = 0 } = o;
+  const t0 = c.currentTime + t;
+  const osc = c.createOscillator(); osc.type = type; osc.frequency.setValueAtTime(f, t0);
+  if (f2) osc.frequency.exponentialRampToValueAtTime(f2, t0 + a + d);
+  osc.detune.value = detune;
+  if (vib) {
+    const l = c.createOscillator(); const lg = c.createGain(); l.frequency.value = 5.5; lg.gain.value = vib;
+    l.connect(lg); lg.connect(osc.frequency); l.start(t0); l.stop(t0 + a + d + 0.1);
+  }
+  const g = c.createGain(); g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(v, t0 + a); g.gain.exponentialRampToValueAtTime(0.0001, t0 + a + d);
+  let node: AudioNode = osc;
+  if (filter) {
+    const fl = c.createBiquadFilter(); fl.type = filter.type || 'lowpass'; fl.frequency.setValueAtTime(filter.f, t0);
+    if (filter.f2) fl.frequency.exponentialRampToValueAtTime(filter.f2, t0 + a + d);
+    fl.Q.value = filter.q || 0.8; osc.connect(fl); node = fl;
+  }
+  node.connect(g); g.connect(music ? mus : sfx);
+  if (rev) { const s = c.createGain(); s.gain.value = rev; g.connect(s); s.connect(verb); }
+  osc.start(t0); osc.stop(t0 + a + d + 0.05);
+}
+interface NoiseOpts { t?: number; d?: number; v?: number; type?: BiquadFilterType; f?: number; f2?: number; q?: number; music?: boolean }
+function noise(o: NoiseOpts): void {
+  const c = ac(); if (!c || !sfx || !mus) return;
+  const { t = 0, d = 0.1, v = 0.2, type = 'bandpass', f = 1000, f2 = 0, q = 1, music = false } = o;
+  if (!noiseBuf) {
+    noiseBuf = c.createBuffer(1, c.sampleRate, c.sampleRate);
+    const dd = noiseBuf.getChannelData(0);
+    for (let i = 0; i < dd.length; i++) dd[i] = Math.random() * 2 - 1;
+  }
+  const t0 = c.currentTime + t; const s = c.createBufferSource(); s.buffer = noiseBuf;
+  const fl = c.createBiquadFilter(); fl.type = type; fl.frequency.setValueAtTime(f, t0); if (f2) fl.frequency.exponentialRampToValueAtTime(f2, t0 + d); fl.Q.value = q;
+  const g = c.createGain(); g.gain.setValueAtTime(v, t0); g.gain.exponentialRampToValueAtTime(0.0001, t0 + d);
+  s.connect(fl); fl.connect(g); g.connect(music ? mus : sfx);
+  s.start(t0); s.stop(t0 + d + 0.05);
+}
+
+export const raceSfx = {
+  tap() { voice({ f: 1100, f2: 700, d: 0.05, v: 0.07 }); },
+  step() { noise({ d: 0.045, v: 0.45, f: 2300, q: 7 }); voice({ f: N(74), f2: N(79), d: 0.1, v: 0.13 }); },
+  stepOpp() { noise({ d: 0.04, v: 0.14, f: 1500, q: 7 }); voice({ f: N(67), f2: N(71), d: 0.08, v: 0.05 }); },
+  back() { voice({ type: 'triangle', f: N(71), f2: N(60), d: 0.2, v: 0.14 }); noise({ d: 0.1, v: 0.14, type: 'lowpass', f: 700 }); },
+  backOpp() { voice({ type: 'triangle', f: N(64), f2: N(55), d: 0.16, v: 0.05 }); },
+  correct(combo: number) {
+    const b = N(84 + Math.min(combo, 7));
+    voice({ f: b, d: 0.5, v: 0.15, rev: 0.5 }); voice({ f: b * 2.01, d: 0.22, v: 0.05 }); voice({ f: b * 1.5, t: 0.06, d: 0.45, v: 0.08, rev: 0.5 });
+  },
+  wrong() { voice({ type: 'square', f: 155, f2: 112, d: 0.24, v: 0.07, filter: { f: 900 } }); voice({ type: 'square', f: 116, f2: 86, t: 0.02, d: 0.26, v: 0.06, filter: { f: 700 } }); },
+  tick() { voice({ type: 'square', f: 1900, d: 0.018, v: 0.035, filter: { f: 3200 } }); },
+  found() { [76, 79, 84, 88].forEach((m, i) => voice({ f: N(m), t: i * 0.075, d: 0.35, v: 0.11, rev: 0.5 })); },
+  slam() { voice({ f: 170, f2: 42, d: 0.55, v: 0.55 }); noise({ d: 0.4, v: 0.32, type: 'lowpass', f: 1400, f2: 180 }); },
+  whoosh() { noise({ d: 0.35, v: 0.2, type: 'bandpass', f: 280, f2: 3200, q: 2 }); },
+  beep(hi: boolean) { const f = hi ? N(84) : N(76); voice({ f, d: 0.18, v: 0.17, rev: 0.3 }); voice({ f: f * 2, d: 0.08, v: 0.04 }); },
+  go() {
+    noise({ d: 0.55, v: 0.24, type: 'highpass', f: 400, f2: 7000 });
+    [72, 76, 79, 84].forEach((m) => [-8, 8].forEach((dt) => voice({ type: 'sawtooth', f: N(m), a: 0.02, d: 0.55, v: 0.03, detune: dt, filter: { f: 1200, f2: 4200 }, rev: 0.4 })));
+  },
+  lead(mine: boolean) { (mine ? [79, 84, 88] : [72, 67]).forEach((m, i) => voice({ type: 'triangle', f: N(m), t: i * 0.08, d: 0.2, v: 0.1, rev: 0.3 })); },
+  stretch() { [72, 79, 84, 79, 84].forEach((m, i) => voice({ type: 'square', f: N(m), t: i * 0.09, d: 0.1, v: 0.04, filter: { f: 2500 } })); },
+  react() { voice({ f: N(88), f2: N(93), d: 0.08, v: 0.06 }); },
+  coin() { voice({ type: 'square', f: N(95), d: 0.05, v: 0.035, filter: { f: 5000 } }); voice({ type: 'square', f: N(100), t: 0.05, d: 0.14, v: 0.035, filter: { f: 5000 } }); },
+  over() { [0, 0.5, 1].forEach((t) => { voice({ f: N(81), t, d: 0.32, v: 0.14, rev: 0.5 }); voice({ f: N(88), t, d: 0.2, v: 0.05 }); }); },
+  win() {
+    const chords = [[60, 64, 67], [65, 69, 72], [67, 71, 74], [72, 76, 79, 84]];
+    const at = [0, 0.26, 0.52, 0.86];
+    const len = [0.22, 0.22, 0.28, 1.5];
+    chords.forEach((ch, i) => ch.forEach((m) => [-7, 7].forEach((dt) => voice({ type: 'sawtooth', f: N(m), t: at[i], a: 0.03, d: len[i], v: 0.04, detune: dt, filter: { f: 900, f2: 3400 }, rev: 0.35 }))));
+    for (let k = 0; k < 12; k++) noise({ t: 0.86 + k * 0.03, d: 0.12, v: 0.09, type: 'lowpass', f: 240 });
+    voice({ f: N(36), t: 0.86, d: 1.3, v: 0.34 });
+    [88, 91, 96, 100].forEach((m, i) => voice({ f: N(m), t: 1 + i * 0.08, d: 0.7, v: 0.045, rev: 0.6 }));
+  },
+  lose() { [67, 66, 65, 64].forEach((m, i) => voice({ type: 'sawtooth', f: N(m - 12), t: i * 0.42, a: 0.03, d: i === 3 ? 1.4 : 0.34, v: 0.085, filter: { f: 850 }, vib: i === 3 ? 7 : 0, rev: 0.3 })); },
+};
+
+/* Musique de course : groove qui accélère dans la dernière ligne droite */
+const BASS = [48, 48, 55, 55, 53, 53, 55, 50];
+const MEL = [72, 0, 76, 79, 0, 76, 74, 0, 72, 0, 74, 76, 0, 79, 81, 0];
+const music = { on: false, next: 0, step: 0, bpm: 108, intense: false, timer: 0 as unknown as ReturnType<typeof setInterval> };
+export function startRaceMusic(): void {
+  const c = ac(); if (!c || music.on) return;
+  Object.assign(music, { on: true, bpm: 108, intense: false, step: 0, next: c.currentTime + 0.1 });
+  music.timer = setInterval(() => {
+    if (!ctx) return;
+    const spb = 60 / music.bpm / 2;
+    while (music.next < ctx.currentTime + 0.15) {
+      const t = music.next - ctx.currentTime;
+      const s = music.step % 16;
+      if (s % 4 === 0) voice({ f: 140, f2: 44, t, d: 0.22, v: 0.55, music: true });
+      if (s % 8 === 4) noise({ t, d: 0.09, v: 0.2, f: 1600, q: 0.9, music: true });
+      if (s % 2 === 1 || music.intense) noise({ t, d: 0.035, v: music.intense ? 0.09 : 0.07, type: 'highpass', f: 6500, music: true });
+      if (s % 2 === 0) voice({ type: 'triangle', f: N(BASS[(s / 2) % 8]), t, d: 0.2, v: 0.2, music: true });
+      const m = MEL[s];
+      if (m) { voice({ f: N(m), t, d: 0.26, v: 0.08, music: true }); voice({ f: N(m) * 4, t, d: 0.04, v: 0.02, music: true }); }
+      music.next += spb;
+      music.step++;
+    }
+  }, 25);
+}
+export function intensifyRaceMusic(): void { music.intense = true; music.bpm = 126; }
+export function stopRaceMusic(): void { music.on = false; clearInterval(music.timer); }
