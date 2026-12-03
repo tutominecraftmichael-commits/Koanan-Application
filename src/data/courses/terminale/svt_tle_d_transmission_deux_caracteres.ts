@@ -179,6 +179,38 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le texte introductif décrit un lapereau au pelage blanc et des yeux rouges, né de parents au pelage noir et aux yeux noirs."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le premier croisement",
+          "stepTheme": "Retenir : relier le premier croisement",
+          "stepBadge": "Retenir : relier le premier croisement",
+          "paragraphText": "Le premier croisement de pois révèle les phénotypes dominants.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l12_transmission_deux_caracteres_p01_relier",
+            "type": "match",
+            "prompt": "Pois lisses et jaunes croisés avec pois ridés et verts, F1 toute lisse et jaune : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Dihybridisme",
+                "right": "Transmission de deux caractères"
+              },
+              {
+                "left": "F1 homogène",
+                "right": "Parents de race pure"
+              },
+              {
+                "left": "Lisse et jaune",
+                "right": "Phénotypes dominants"
+              },
+              {
+                "left": "Ridé et vert",
+                "right": "Phénotypes récessifs"
+              }
+            ],
+            "explanation": "On étudie deux caractères à la fois : c'est le dihybridisme. Comme toute la F1 est identique, les parents sont de race pure. Les phénotypes qui s'expriment en F1, lisse et jaune, sont dominants ; ridé et vert, masqués, sont récessifs."
+          }
         }
       ],
       "exercises": [
@@ -272,6 +304,30 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le texte introductif décrit un lapereau au pelage blanc et des yeux rouges, né de parents au pelage noir et aux yeux noirs."
+        },
+        {
+          "id": "terminale_d_svt_l12_transmission_deux_caracteres_p01_relier",
+          "type": "match",
+          "prompt": "Pois lisses et jaunes croisés avec pois ridés et verts, F1 toute lisse et jaune : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Dihybridisme",
+              "right": "Transmission de deux caractères"
+            },
+            {
+              "left": "F1 homogène",
+              "right": "Parents de race pure"
+            },
+            {
+              "left": "Lisse et jaune",
+              "right": "Phénotypes dominants"
+            },
+            {
+              "left": "Ridé et vert",
+              "right": "Phénotypes récessifs"
+            }
+          ],
+          "explanation": "On étudie deux caractères à la fois : c'est le dihybridisme. Comme toute la F1 est identique, les parents sont de race pure. Les phénotypes qui s'expriment en F1, lisse et jaune, sont dominants ; ridé et vert, masqués, sont récessifs."
         }
       ]
     },
@@ -420,6 +476,38 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le tableau du test d’indépendance donne 3054,93 comme effectif théorique de [RV], contre 3057 observés."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les proportions de la F2",
+          "stepTheme": "Retenir : relier les proportions de la F2",
+          "stepBadge": "Retenir : relier les proportions de la F2",
+          "paragraphText": "La F2 du dihybridisme à gènes indépendants a des proportions typiques.\nAvant de continuer, vérifie que tu sais relier chaque phénotype à sa proportion, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l12_transmission_deux_caracteres_p02_relier",
+            "type": "match",
+            "prompt": "F2 de pois issue de F1 lisses et jaunes [RV], gènes indépendants : relie chaque phénotype à sa proportion.",
+            "pairs": [
+              {
+                "left": "[RV] lisses et jaunes",
+                "right": "9/16"
+              },
+              {
+                "left": "[Rv] lisses et verts",
+                "right": "3/16"
+              },
+              {
+                "left": "[rv] ridés et verts",
+                "right": "1/16"
+              },
+              {
+                "left": "Un seul caractère : lisses",
+                "right": "3/4"
+              }
+            ],
+            "explanation": "En F2 de dihybridisme à gènes indépendants : 9/16 de [RV], 3/16 de [Rv], 3/16 de [rV] et 1/16 de [rv]. Pris seul, chaque caractère se sépare en 3/4 et 1/4 : 3/4 de lisses et 1/4 de ridés."
+          }
         }
       ],
       "exercises": [
@@ -500,6 +588,30 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le tableau du test d’indépendance donne 3054,93 comme effectif théorique de [RV], contre 3057 observés."
+        },
+        {
+          "id": "terminale_d_svt_l12_transmission_deux_caracteres_p02_relier",
+          "type": "match",
+          "prompt": "F2 de pois issue de F1 lisses et jaunes [RV], gènes indépendants : relie chaque phénotype à sa proportion.",
+          "pairs": [
+            {
+              "left": "[RV] lisses et jaunes",
+              "right": "9/16"
+            },
+            {
+              "left": "[Rv] lisses et verts",
+              "right": "3/16"
+            },
+            {
+              "left": "[rv] ridés et verts",
+              "right": "1/16"
+            },
+            {
+              "left": "Un seul caractère : lisses",
+              "right": "3/4"
+            }
+          ],
+          "explanation": "En F2 de dihybridisme à gènes indépendants : 9/16 de [RV], 3/16 de [Rv], 3/16 de [rV] et 1/16 de [rv]. Pris seul, chaque caractère se sépare en 3/4 et 1/4 : 3/4 de lisses et 1/4 de ridés."
         }
       ]
     },
@@ -648,6 +760,38 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les deux tests d’indépendance concluent que les couples d’allèles des pois sont indépendants."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le test-cross",
+          "stepTheme": "Retenir : relier le test-cross",
+          "stepBadge": "Retenir : relier le test-cross",
+          "paragraphText": "Le test-cross révèle les gamètes produits par la F1.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l12_transmission_deux_caracteres_p03_relier",
+            "type": "match",
+            "prompt": "Test-cross de pois F1 [RV] par un double récessif [rv], gènes indépendants : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Test-cross",
+                "right": "Hétérozygote × homozygote récessif"
+              },
+              {
+                "left": "Chacun des 4 phénotypes",
+                "right": "1/4"
+              },
+              {
+                "left": "Lisses, en ne regardant que l'aspect",
+                "right": "1/2"
+              },
+              {
+                "left": "Gamètes du parent récessif",
+                "right": "Un seul type"
+              }
+            ],
+            "explanation": "Le test-cross croise un hétérozygote avec un homozygote récessif. Celui-ci ne donne qu'un type de gamète : la descendance reflète donc les gamètes de la F1. Avec des gènes indépendants, les quatre phénotypes sont à 1/4 chacun, et chaque caractère se sépare en 1/2 et 1/2."
+          }
         }
       ],
       "exercises": [
@@ -728,6 +872,30 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les deux tests d’indépendance concluent que les couples d’allèles des pois sont indépendants."
+        },
+        {
+          "id": "terminale_d_svt_l12_transmission_deux_caracteres_p03_relier",
+          "type": "match",
+          "prompt": "Test-cross de pois F1 [RV] par un double récessif [rv], gènes indépendants : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Test-cross",
+              "right": "Hétérozygote × homozygote récessif"
+            },
+            {
+              "left": "Chacun des 4 phénotypes",
+              "right": "1/4"
+            },
+            {
+              "left": "Lisses, en ne regardant que l'aspect",
+              "right": "1/2"
+            },
+            {
+              "left": "Gamètes du parent récessif",
+              "right": "Un seul type"
+            }
+          ],
+          "explanation": "Le test-cross croise un hétérozygote avec un homozygote récessif. Celui-ci ne donne qu'un type de gamète : la descendance reflète donc les gamètes de la F1. Avec des gènes indépendants, les quatre phénotypes sont à 1/4 chacun, et chaque caractère se sépare en 1/2 et 1/2."
         }
       ]
     },
@@ -876,6 +1044,38 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C’est le bilan donné par l’interprétation chromosomique du deuxième croisement dans la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'interprétation chromosomique",
+          "stepTheme": "Retenir : relier l'interprétation chromosomique",
+          "stepBadge": "Retenir : relier l'interprétation chromosomique",
+          "paragraphText": "Les proportions s'expliquent par les gamètes de la F1.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l12_transmission_deux_caracteres_p04_relier",
+            "type": "match",
+            "prompt": "Interprétation chromosomique chez les pois à gènes indépendants : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Double hétérozygote",
+                "right": "Hétérozygote pour deux couples d'allèles"
+              },
+              {
+                "left": "Types de gamètes de la F1",
+                "right": "Quatre, à 25 % chacun"
+              },
+              {
+                "left": "Échiquier de croisement",
+                "right": "Gamètes d'un parent en lignes"
+              },
+              {
+                "left": "Gènes indépendants",
+                "right": "Sur des chromosomes différents"
+              }
+            ],
+            "explanation": "La F1 est double hétérozygote. Ses gènes étant sur des chromosomes différents (indépendants), elle produit quatre types de gamètes à 25 % chacun. L'échiquier de croisement, avec les gamètes d'un parent en lignes et ceux de l'autre en colonnes, donne le bilan."
+          }
         }
       ],
       "exercises": [
@@ -956,6 +1156,30 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C’est le bilan donné par l’interprétation chromosomique du deuxième croisement dans la leçon."
+        },
+        {
+          "id": "terminale_d_svt_l12_transmission_deux_caracteres_p04_relier",
+          "type": "match",
+          "prompt": "Interprétation chromosomique chez les pois à gènes indépendants : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Double hétérozygote",
+              "right": "Hétérozygote pour deux couples d'allèles"
+            },
+            {
+              "left": "Types de gamètes de la F1",
+              "right": "Quatre, à 25 % chacun"
+            },
+            {
+              "left": "Échiquier de croisement",
+              "right": "Gamètes d'un parent en lignes"
+            },
+            {
+              "left": "Gènes indépendants",
+              "right": "Sur des chromosomes différents"
+            }
+          ],
+          "explanation": "La F1 est double hétérozygote. Ses gènes étant sur des chromosomes différents (indépendants), elle produit quatre types de gamètes à 25 % chacun. L'échiquier de croisement, avec les gamètes d'un parent en lignes et ceux de l'autre en colonnes, donne le bilan."
         }
       ]
     },
@@ -1125,6 +1349,38 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "D’après la leçon, l’excès du phénotype [n vg] montre que son gamète est parental, donc les allèles sont en position cis chez le double hétérozygote."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les gènes liés",
+          "stepTheme": "Retenir : relier les gènes liés",
+          "stepBadge": "Retenir : relier les gènes liés",
+          "paragraphText": "Chez la drosophile, le test-cross ne donne pas quatre phénotypes égaux.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l12_transmission_deux_caracteres_p05_relier",
+            "type": "match",
+            "prompt": "Test-cross de drosophiles F1 grises à ailes longues : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "[n+ vg+] et [n vg] : 421 et 422",
+                "right": "Phénotypes parentaux majoritaires"
+              },
+              {
+                "left": "Conclusion de ce test-cross",
+                "right": "Gènes liés sur le même chromosome"
+              },
+              {
+                "left": "Allèles vg+ et vg",
+                "right": "Ailes longues et vestigiales"
+              },
+              {
+                "left": "Allèles n+ et n",
+                "right": "Corps gris et noir"
+              }
+            ],
+            "explanation": "Pour le corps, n+ (gris) domine n (noir) ; pour les ailes, vg+ (long) domine vg (vestigial). Au test-cross, les phénotypes parentaux [n+ vg+] et [n vg] (421 et 422) sont largement majoritaires : les deux gènes sont liés sur le même chromosome."
+          }
         }
       ],
       "exercises": [
@@ -1218,6 +1474,30 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "D’après la leçon, l’excès du phénotype [n vg] montre que son gamète est parental, donc les allèles sont en position cis chez le double hétérozygote."
+        },
+        {
+          "id": "terminale_d_svt_l12_transmission_deux_caracteres_p05_relier",
+          "type": "match",
+          "prompt": "Test-cross de drosophiles F1 grises à ailes longues : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "[n+ vg+] et [n vg] : 421 et 422",
+              "right": "Phénotypes parentaux majoritaires"
+            },
+            {
+              "left": "Conclusion de ce test-cross",
+              "right": "Gènes liés sur le même chromosome"
+            },
+            {
+              "left": "Allèles vg+ et vg",
+              "right": "Ailes longues et vestigiales"
+            },
+            {
+              "left": "Allèles n+ et n",
+              "right": "Corps gris et noir"
+            }
+          ],
+          "explanation": "Pour le corps, n+ (gris) domine n (noir) ; pour les ailes, vg+ (long) domine vg (vestigial). Au test-cross, les phénotypes parentaux [n+ vg+] et [n vg] (421 et 422) sont largement majoritaires : les deux gènes sont liés sur le même chromosome."
         }
       ]
     },
@@ -1366,6 +1646,38 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le bilan de la leçon donne 7,8 pour cent de [n+ vg] et 7,9 pour cent de [n vg+] pour les recombinés."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la distance génétique",
+          "stepTheme": "Retenir : relier la distance génétique",
+          "stepBadge": "Retenir : relier la distance génétique",
+          "paragraphText": "La fréquence des recombinés mesure l'écart entre deux gènes liés.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l12_transmission_deux_caracteres_p06_relier",
+            "type": "match",
+            "prompt": "Distance génétique chez la drosophile, 157 recombinés sur 1 000 au test-cross : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Distance génétique",
+                "right": "Pourcentage de recombinés"
+              },
+              {
+                "left": "Distance entre les deux gènes",
+                "right": "15,7 UR"
+              },
+              {
+                "left": "Gamètes recombinés",
+                "right": "Dus au crossing-over"
+              },
+              {
+                "left": "Carte factorielle",
+                "right": "Représentation linéaire des distances"
+              }
+            ],
+            "explanation": "Les gamètes recombinés résultent d'un crossing-over, événement rare : ils sont minoritaires. La distance génétique est leur pourcentage : 157 sur 1 000, soit 15,7 UR. La carte factorielle représente ces distances sur une ligne."
+          }
         }
       ],
       "exercises": [
@@ -1446,6 +1758,30 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le bilan de la leçon donne 7,8 pour cent de [n+ vg] et 7,9 pour cent de [n vg+] pour les recombinés."
+        },
+        {
+          "id": "terminale_d_svt_l12_transmission_deux_caracteres_p06_relier",
+          "type": "match",
+          "prompt": "Distance génétique chez la drosophile, 157 recombinés sur 1 000 au test-cross : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Distance génétique",
+              "right": "Pourcentage de recombinés"
+            },
+            {
+              "left": "Distance entre les deux gènes",
+              "right": "15,7 UR"
+            },
+            {
+              "left": "Gamètes recombinés",
+              "right": "Dus au crossing-over"
+            },
+            {
+              "left": "Carte factorielle",
+              "right": "Représentation linéaire des distances"
+            }
+          ],
+          "explanation": "Les gamètes recombinés résultent d'un crossing-over, événement rare : ils sont minoritaires. La distance génétique est leur pourcentage : 157 sur 1 000, soit 15,7 UR. La carte factorielle représente ces distances sur une ligne."
         }
       ]
     },
@@ -1615,6 +1951,38 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "C’est la conclusion générale de la leçon, après l’étude des pois (indépendance) et de la drosophile (liaison)."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le croisement F1 × F1",
+          "stepTheme": "Retenir : relier le croisement F1 × F1",
+          "stepBadge": "Retenir : relier le croisement F1 × F1",
+          "paragraphText": "Même sans test-cross, on peut retrouver la distance génétique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l12_transmission_deux_caracteres_p07_relier",
+            "type": "match",
+            "prompt": "Drosophiles F1 croisées entre elles, gènes liés : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "P",
+                "right": "Fréquence des gamètes recombinés"
+              },
+              {
+                "left": "Crossing-over chez le mâle",
+                "right": "Aucun"
+              },
+              {
+                "left": "Phénotype utilisé pour le calcul",
+                "right": "Les doubles récessifs [n vg]"
+              },
+              {
+                "left": "Distance obtenue",
+                "right": "La même qu'au test-cross"
+              }
+            ],
+            "explanation": "On pose P la fréquence des gamètes recombinés de la femelle F1. Le mâle drosophile ne fait pas de crossing-over. On égale la fréquence observée des doubles récessifs [n vg] à sa fréquence théorique, ce qui donne P : on retrouve la même distance qu'au test-cross, 15,7 UR."
+          }
         }
       ],
       "exercises": [
@@ -1708,6 +2076,30 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "C’est la conclusion générale de la leçon, après l’étude des pois (indépendance) et de la drosophile (liaison)."
+        },
+        {
+          "id": "terminale_d_svt_l12_transmission_deux_caracteres_p07_relier",
+          "type": "match",
+          "prompt": "Drosophiles F1 croisées entre elles, gènes liés : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "P",
+              "right": "Fréquence des gamètes recombinés"
+            },
+            {
+              "left": "Crossing-over chez le mâle",
+              "right": "Aucun"
+            },
+            {
+              "left": "Phénotype utilisé pour le calcul",
+              "right": "Les doubles récessifs [n vg]"
+            },
+            {
+              "left": "Distance obtenue",
+              "right": "La même qu'au test-cross"
+            }
+          ],
+          "explanation": "On pose P la fréquence des gamètes recombinés de la femelle F1. Le mâle drosophile ne fait pas de crossing-over. On égale la fréquence observée des doubles récessifs [n vg] à sa fréquence théorique, ce qui donne P : on retrouve la même distance qu'au test-cross, 15,7 UR."
         }
       ]
     }

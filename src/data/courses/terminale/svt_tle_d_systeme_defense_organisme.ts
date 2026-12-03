@@ -157,6 +157,38 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Première phrase de l’interprétation des résultats sur la plaie."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la première ligne de défense",
+          "stepTheme": "Retenir : relier la première ligne de défense",
+          "stepBadge": "Retenir : relier la première ligne de défense",
+          "paragraphText": "Avant toute infection, l'organisme est protégé par des barrières naturelles.\nAvant de continuer, vérifie que tu sais classer chaque élément, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l06_systeme_defense_organisme_p01_relier",
+            "type": "match",
+            "prompt": "Barrières naturelles, première ligne de défense : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Peau et muqueuses nasales",
+                "right": "Barrières mécaniques"
+              },
+              {
+                "left": "Larmes et salive à lysozyme",
+                "right": "Barrières chimiques"
+              },
+              {
+                "left": "Bactéries non pathogènes de l'intestin",
+                "right": "Barrière biologique"
+              },
+              {
+                "left": "pH de l'acide gastrique",
+                "right": "Entre 1 et 2"
+              }
+            ],
+            "explanation": "La peau et les muqueuses nasales et bronchiques sont des barrières mécaniques. Les larmes et la salive, grâce au lysozyme, sont des barrières chimiques, comme la sueur (pH 3,5) et l'acide gastrique (pH 1 à 2). Les bactéries non pathogènes du tube digestif forment la barrière biologique."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Première phrase de l’interprétation des résultats sur la plaie."
+        },
+        {
+          "id": "terminale_d_svt_l06_systeme_defense_organisme_p01_relier",
+          "type": "match",
+          "prompt": "Barrières naturelles, première ligne de défense : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Peau et muqueuses nasales",
+              "right": "Barrières mécaniques"
+            },
+            {
+              "left": "Larmes et salive à lysozyme",
+              "right": "Barrières chimiques"
+            },
+            {
+              "left": "Bactéries non pathogènes de l'intestin",
+              "right": "Barrière biologique"
+            },
+            {
+              "left": "pH de l'acide gastrique",
+              "right": "Entre 1 et 2"
+            }
+          ],
+          "explanation": "La peau et les muqueuses nasales et bronchiques sont des barrières mécaniques. Les larmes et la salive, grâce au lysozyme, sont des barrières chimiques, comme la sueur (pH 3,5) et l'acide gastrique (pH 1 à 2). Les bactéries non pathogènes du tube digestif forment la barrière biologique."
         }
       ]
     },
@@ -385,6 +441,38 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Phrase de définition de la défense non spécifique dans la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la défense non spécifique",
+          "stepTheme": "Retenir : relier la défense non spécifique",
+          "stepBadge": "Retenir : relier la défense non spécifique",
+          "paragraphText": "Quand les microbes franchissent la peau, la défense non spécifique s'engage.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l06_systeme_defense_organisme_p02_relier",
+            "type": "match",
+            "prompt": "Réaction inflammatoire, phagocytose et escalade de l'infection : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Premiers phagocytes sur la plaie",
+                "right": "Les polynucléaires"
+              },
+              {
+                "left": "Étapes de la phagocytose",
+                "right": "Adhésion, absorption, digestion"
+              },
+              {
+                "left": "Ganglions lymphatiques gonflés",
+                "right": "Adénite"
+              },
+              {
+                "left": "Défense non spécifique",
+                "right": "Innée et immédiate"
+              }
+            ],
+            "explanation": "Sur la plaie, les polynucléaires interviennent d'abord, puis les macrophages. La phagocytose se fait en trois étapes : adhésion, absorption, digestion. Si les microbes progressent, les ganglions gonflent (adénite). Toute cette défense est innée, immédiate et non spécifique."
+          }
         }
       ],
       "exercises": [
@@ -465,6 +553,30 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Phrase de définition de la défense non spécifique dans la leçon."
+        },
+        {
+          "id": "terminale_d_svt_l06_systeme_defense_organisme_p02_relier",
+          "type": "match",
+          "prompt": "Réaction inflammatoire, phagocytose et escalade de l'infection : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Premiers phagocytes sur la plaie",
+              "right": "Les polynucléaires"
+            },
+            {
+              "left": "Étapes de la phagocytose",
+              "right": "Adhésion, absorption, digestion"
+            },
+            {
+              "left": "Ganglions lymphatiques gonflés",
+              "right": "Adénite"
+            },
+            {
+              "left": "Défense non spécifique",
+              "right": "Innée et immédiate"
+            }
+          ],
+          "explanation": "Sur la plaie, les polynucléaires interviennent d'abord, puis les macrophages. La phagocytose se fait en trois étapes : adhésion, absorption, digestion. Si les microbes progressent, les ganglions gonflent (adénite). Toute cette défense est innée, immédiate et non spécifique."
         }
       ]
     },
@@ -613,6 +725,38 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Résultats de l’expérience 3, qui annoncent la réponse à médiation cellulaire."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les expériences d'immunisation",
+          "stepTheme": "Retenir : relier les expériences d'immunisation",
+          "stepBadge": "Retenir : relier les expériences d'immunisation",
+          "paragraphText": "Plusieurs expériences montrent ce qui protège un animal immunisé.\nAvant de continuer, vérifie que tu sais relier chaque expérience à son résultat, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l06_systeme_defense_organisme_p03_relier",
+            "type": "match",
+            "prompt": "Défense spécifique : anatoxine tétanique, sérum et bacille de Koch. Relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Anatoxine tétanique puis toxine tétanique",
+                "right": "La souris survit"
+              },
+              {
+                "left": "Anatoxine tétanique puis toxine diphtérique",
+                "right": "La souris meurt"
+              },
+              {
+                "left": "Délai de 15 jours",
+                "right": "Temps de fabriquer la défense"
+              },
+              {
+                "left": "Bacille de Koch, sérum d'un immunisé",
+                "right": "Ne protège pas"
+              }
+            ],
+            "explanation": "L'anatoxine tétanique protège contre la toxine tétanique, pas contre la toxine diphtérique : la défense est spécifique. Les 15 jours d'attente laissent à l'organisme le temps de produire sa défense. Contre le bacille de Koch, le sérum d'un animal immunisé ne protège pas : ce sont ses lymphocytes qui protègent."
+          }
         }
       ],
       "exercises": [
@@ -693,6 +837,30 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Résultats de l’expérience 3, qui annoncent la réponse à médiation cellulaire."
+        },
+        {
+          "id": "terminale_d_svt_l06_systeme_defense_organisme_p03_relier",
+          "type": "match",
+          "prompt": "Défense spécifique : anatoxine tétanique, sérum et bacille de Koch. Relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Anatoxine tétanique puis toxine tétanique",
+              "right": "La souris survit"
+            },
+            {
+              "left": "Anatoxine tétanique puis toxine diphtérique",
+              "right": "La souris meurt"
+            },
+            {
+              "left": "Délai de 15 jours",
+              "right": "Temps de fabriquer la défense"
+            },
+            {
+              "left": "Bacille de Koch, sérum d'un immunisé",
+              "right": "Ne protège pas"
+            }
+          ],
+          "explanation": "L'anatoxine tétanique protège contre la toxine tétanique, pas contre la toxine diphtérique : la défense est spécifique. Les 15 jours d'attente laissent à l'organisme le temps de produire sa défense. Contre le bacille de Koch, le sérum d'un animal immunisé ne protège pas : ce sont ses lymphocytes qui protègent."
         }
       ]
     },
@@ -840,6 +1008,38 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Phrase sur les organes lymphoïdes après la maturation des lymphocytes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les deux immunités",
+          "stepTheme": "Retenir : relier les deux immunités",
+          "stepBadge": "Retenir : relier les deux immunités",
+          "paragraphText": "L'immunité spécifique passe soit par des molécules, soit par des cellules.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l06_systeme_defense_organisme_p04_relier",
+            "type": "match",
+            "prompt": "Immunité humorale et immunité à médiation cellulaire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Protection transmise par le sérum",
+                "right": "Immunité humorale"
+              },
+              {
+                "left": "Protection transmise par les lymphocytes",
+                "right": "Immunité à médiation cellulaire"
+              },
+              {
+                "left": "Anticorps",
+                "right": "Immunoglobulines, 5 classes"
+              },
+              {
+                "left": "Organes lymphoïdes",
+                "right": "Stockent et multiplient les lymphocytes"
+              }
+            ],
+            "explanation": "Si le sérum transmet la protection, l'immunité est humorale : ses effecteurs sont les anticorps, des immunoglobulines de 5 classes. Si seuls les lymphocytes vivants la transmettent, elle est à médiation cellulaire. Les organes lymphoïdes (ganglions, rate) stockent et multiplient les lymphocytes."
+          }
         }
       ],
       "exercises": [
@@ -920,6 +1120,30 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Phrase sur les organes lymphoïdes après la maturation des lymphocytes."
+        },
+        {
+          "id": "terminale_d_svt_l06_systeme_defense_organisme_p04_relier",
+          "type": "match",
+          "prompt": "Immunité humorale et immunité à médiation cellulaire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Protection transmise par le sérum",
+              "right": "Immunité humorale"
+            },
+            {
+              "left": "Protection transmise par les lymphocytes",
+              "right": "Immunité à médiation cellulaire"
+            },
+            {
+              "left": "Anticorps",
+              "right": "Immunoglobulines, 5 classes"
+            },
+            {
+              "left": "Organes lymphoïdes",
+              "right": "Stockent et multiplient les lymphocytes"
+            }
+          ],
+          "explanation": "Si le sérum transmet la protection, l'immunité est humorale : ses effecteurs sont les anticorps, des immunoglobulines de 5 classes. Si seuls les lymphocytes vivants la transmettent, elle est à médiation cellulaire. Les organes lymphoïdes (ganglions, rate) stockent et multiplient les lymphocytes."
         }
       ]
     },
@@ -1067,6 +1291,38 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Phrase de l’interprétation des expériences de greffes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier soi, non-soi et greffes",
+          "stepTheme": "Retenir : relier soi, non-soi et greffes",
+          "stepBadge": "Retenir : relier soi, non-soi et greffes",
+          "paragraphText": "Le système immunitaire distingue ce qui appartient à l'organisme de ce qui lui est étranger.\nAvant de continuer, vérifie que tu sais relier chaque mot à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l06_systeme_defense_organisme_p05_relier",
+            "type": "match",
+            "prompt": "Soi, non-soi, CMH et greffes : relie chaque mot à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Soi",
+                "right": "Molécules propres à l'individu"
+              },
+              {
+                "left": "CMH ou HLA",
+                "right": "Protéines de surface propres à l'organisme"
+              },
+              {
+                "left": "Homogreffe",
+                "right": "Rejet du greffon"
+              },
+              {
+                "left": "Antigènes des hématies",
+                "right": "Agglutinogènes"
+              }
+            ],
+            "explanation": "Le soi est l'ensemble des molécules propres à l'individu, comme le système ABO et le CMH (ou HLA), protéines de surface propres à l'organisme. Un greffon de CMH différent, comme dans une homogreffe, est reconnu comme non-soi et rejeté. Les antigènes portés par les hématies s'appellent agglutinogènes."
+          }
         }
       ],
       "exercises": [
@@ -1147,6 +1403,30 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Phrase de l’interprétation des expériences de greffes."
+        },
+        {
+          "id": "terminale_d_svt_l06_systeme_defense_organisme_p05_relier",
+          "type": "match",
+          "prompt": "Soi, non-soi, CMH et greffes : relie chaque mot à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Soi",
+              "right": "Molécules propres à l'individu"
+            },
+            {
+              "left": "CMH ou HLA",
+              "right": "Protéines de surface propres à l'organisme"
+            },
+            {
+              "left": "Homogreffe",
+              "right": "Rejet du greffon"
+            },
+            {
+              "left": "Antigènes des hématies",
+              "right": "Agglutinogènes"
+            }
+          ],
+          "explanation": "Le soi est l'ensemble des molécules propres à l'individu, comme le système ABO et le CMH (ou HLA), protéines de surface propres à l'organisme. Un greffon de CMH différent, comme dans une homogreffe, est reconnu comme non-soi et rejeté. Les antigènes portés par les hématies s'appellent agglutinogènes."
         }
       ]
     },
@@ -1295,6 +1575,38 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Phase d’amplification et tableau des organes lymphoïdes : la rate et les ganglions sont les lieux d’activation et de prolifération."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la coopération cellulaire",
+          "stepTheme": "Retenir : relier la coopération cellulaire",
+          "stepBadge": "Retenir : relier la coopération cellulaire",
+          "paragraphText": "La réponse immunitaire spécifique se déroule en trois phases et mobilise plusieurs cellules.\nAvant de continuer, vérifie que tu sais relier chaque élément à son rôle, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l06_systeme_defense_organisme_p06_relier",
+            "type": "match",
+            "prompt": "Mécanisme de la réponse immunitaire et coopération cellulaire : relie chaque élément à son rôle.",
+            "pairs": [
+              {
+                "left": "Macrophage",
+                "right": "Présente l'antigène aux lymphocytes"
+              },
+              {
+                "left": "Plasmocyte",
+                "right": "Produit les anticorps"
+              },
+              {
+                "left": "Lymphocyte T cytotoxique",
+                "right": "Détruit la cellule par la perforine"
+              },
+              {
+                "left": "Réponse cellulaire",
+                "right": "Adaptée aux parasites intracellulaires"
+              }
+            ],
+            "explanation": "En phase d'induction, le macrophage phagocyte l'antigène et le présente aux lymphocytes. Après amplification, les lymphocytes B donnent des plasmocytes qui produisent les anticorps, et les T cytotoxiques détruisent les cellules infectées grâce à la perforine. La réponse cellulaire vise surtout les parasites intracellulaires."
+          }
         }
       ],
       "exercises": [
@@ -1375,6 +1687,30 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Phase d’amplification et tableau des organes lymphoïdes : la rate et les ganglions sont les lieux d’activation et de prolifération."
+        },
+        {
+          "id": "terminale_d_svt_l06_systeme_defense_organisme_p06_relier",
+          "type": "match",
+          "prompt": "Mécanisme de la réponse immunitaire et coopération cellulaire : relie chaque élément à son rôle.",
+          "pairs": [
+            {
+              "left": "Macrophage",
+              "right": "Présente l'antigène aux lymphocytes"
+            },
+            {
+              "left": "Plasmocyte",
+              "right": "Produit les anticorps"
+            },
+            {
+              "left": "Lymphocyte T cytotoxique",
+              "right": "Détruit la cellule par la perforine"
+            },
+            {
+              "left": "Réponse cellulaire",
+              "right": "Adaptée aux parasites intracellulaires"
+            }
+          ],
+          "explanation": "En phase d'induction, le macrophage phagocyte l'antigène et le présente aux lymphocytes. Après amplification, les lymphocytes B donnent des plasmocytes qui produisent les anticorps, et les T cytotoxiques détruisent les cellules infectées grâce à la perforine. La réponse cellulaire vise surtout les parasites intracellulaires."
         }
       ]
     }
