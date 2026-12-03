@@ -165,6 +165,38 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "On obtient $A'(-1 + 2 ; 4 + 3)$, soit $A'(1 ; 7)$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les translations",
+          "stepTheme": "Retenir : relier les translations",
+          "stepBadge": "Retenir : relier les translations",
+          "paragraphText": "La composée de deux translations est encore une translation.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l08_composees_transformations_p01_relier",
+            "type": "match",
+            "prompt": "Translations dans un repère : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$t_{\\vec{u}} \\circ t_{\\vec{v}}$",
+                "right": "$t_{\\vec{u} + \\vec{v}}$"
+              },
+              {
+                "left": "Translation de vecteur $(a ; b)$",
+                "right": "$x' = x + a$ et $y' = y + b$"
+              },
+              {
+                "left": "$A(-1 ; 4)$ et vecteur $(2 ; 3)$",
+                "right": "Image $A'(1 ; 7)$"
+              },
+              {
+                "left": "Une translation",
+                "right": "Conserve tout vecteur $\\overrightarrow{MN}$"
+              }
+            ],
+            "explanation": "Une application est une translation si et seulement si $\\overrightarrow{M'N'} = \\overrightarrow{MN}$ pour tous points $M$ et $N$. La composée de deux translations a pour vecteur la somme des vecteurs. Avec le vecteur $(2 ; 3)$, $A(-1 ; 4)$ a pour image $(-1 + 2 ; 4 + 3) = (1 ; 7)$."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "On obtient $A'(-1 + 2 ; 4 + 3)$, soit $A'(1 ; 7)$."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l08_composees_transformations_p01_relier",
+          "type": "match",
+          "prompt": "Translations dans un repère : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$t_{\\vec{u}} \\circ t_{\\vec{v}}$",
+              "right": "$t_{\\vec{u} + \\vec{v}}$"
+            },
+            {
+              "left": "Translation de vecteur $(a ; b)$",
+              "right": "$x' = x + a$ et $y' = y + b$"
+            },
+            {
+              "left": "$A(-1 ; 4)$ et vecteur $(2 ; 3)$",
+              "right": "Image $A'(1 ; 7)$"
+            },
+            {
+              "left": "Une translation",
+              "right": "Conserve tout vecteur $\\overrightarrow{MN}$"
+            }
+          ],
+          "explanation": "Une application est une translation si et seulement si $\\overrightarrow{M'N'} = \\overrightarrow{MN}$ pour tous points $M$ et $N$. La composée de deux translations a pour vecteur la somme des vecteurs. Avec le vecteur $(2 ; 3)$, $A(-1 ; 4)$ a pour image $(-1 + 2 ; 4 + 3) = (1 ; 7)$."
         }
       ]
     },
@@ -375,6 +431,38 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La somme des angles est nulle et le centre commun est $I$ : on obtient l’identité."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les rotations de même centre",
+          "stepTheme": "Retenir : relier les rotations de même centre",
+          "stepBadge": "Retenir : relier les rotations de même centre",
+          "paragraphText": "Deux rotations de même centre se composent simplement.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l08_composees_transformations_p02_relier",
+            "type": "match",
+            "prompt": "Composée de deux rotations de même centre $O$, d'angles $\\alpha$ et $\\theta$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$r(O, \\alpha) \\circ r(O, \\theta)$",
+                "right": "$r(O, \\alpha + \\theta)$"
+              },
+              {
+                "left": "Réciproque de $r(O, \\alpha)$",
+                "right": "$r(O, -\\alpha)$"
+              },
+              {
+                "left": "Ordre des deux rotations",
+                "right": "Sans effet sur la composée"
+              },
+              {
+                "left": "Angles opposés",
+                "right": "Identité du plan"
+              }
+            ],
+            "explanation": "Avec le même centre, on garde le centre et on additionne les angles ; l'ordre ne compte pas. La réciproque de la rotation d'angle $\\alpha$ est celle d'angle $-\\alpha$. Si les angles sont opposés, leur somme est nulle : la composée est la rotation d'angle nul, c'est-à-dire l'identité."
+          }
         }
       ],
       "exercises": [
@@ -442,6 +530,30 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La somme des angles est nulle et le centre commun est $I$ : on obtient l’identité."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l08_composees_transformations_p02_relier",
+          "type": "match",
+          "prompt": "Composée de deux rotations de même centre $O$, d'angles $\\alpha$ et $\\theta$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$r(O, \\alpha) \\circ r(O, \\theta)$",
+              "right": "$r(O, \\alpha + \\theta)$"
+            },
+            {
+              "left": "Réciproque de $r(O, \\alpha)$",
+              "right": "$r(O, -\\alpha)$"
+            },
+            {
+              "left": "Ordre des deux rotations",
+              "right": "Sans effet sur la composée"
+            },
+            {
+              "left": "Angles opposés",
+              "right": "Identité du plan"
+            }
+          ],
+          "explanation": "Avec le même centre, on garde le centre et on additionne les angles ; l'ordre ne compte pas. La réciproque de la rotation d'angle $\\alpha$ est celle d'angle $-\\alpha$. Si les angles sont opposés, leur somme est nulle : la composée est la rotation d'angle nul, c'est-à-dire l'identité."
         }
       ]
     },
@@ -598,6 +710,38 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "En général, changer l’ordre de deux rotations de centres distincts change la composée : elle n’est pas commutative."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les rotations de centres distincts",
+          "stepTheme": "Retenir : relier les rotations de centres distincts",
+          "stepBadge": "Retenir : relier les rotations de centres distincts",
+          "paragraphText": "Avec deux centres distincts, la somme des angles décide de la nature de la composée.\nAvant de continuer, vérifie que tu sais relier chaque cas à sa composée, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l08_composees_transformations_p03_relier",
+            "type": "match",
+            "prompt": "Composée de deux rotations de centres distincts, d'angles $\\alpha$ et $\\theta$ : relie chaque cas à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\alpha + \\theta$ égal à l'angle nul",
+                "right": "Une translation"
+              },
+              {
+                "left": "$\\alpha + \\theta$ non nul",
+                "right": "Rotation d'angle $\\alpha + \\theta$"
+              },
+              {
+                "left": "Angles $\\frac{2\\pi}{3}$ et $\\frac{4\\pi}{3}$",
+                "right": "Somme $2\\pi$ : cas de la translation"
+              },
+              {
+                "left": "Ordre des rotations, en général",
+                "right": "Change la composée"
+              }
+            ],
+            "explanation": "Si la somme des angles est l'angle nul, la composée est une translation ; sinon, c'est une rotation d'angle la somme. $\\frac{2\\pi}{3} + \\frac{4\\pi}{3} = 2\\pi$, angle nul : translation. Avec des centres distincts, la composée n'est en général pas commutative."
+          }
         }
       ],
       "exercises": [
@@ -678,6 +822,30 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "En général, changer l’ordre de deux rotations de centres distincts change la composée : elle n’est pas commutative."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l08_composees_transformations_p03_relier",
+          "type": "match",
+          "prompt": "Composée de deux rotations de centres distincts, d'angles $\\alpha$ et $\\theta$ : relie chaque cas à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\alpha + \\theta$ égal à l'angle nul",
+              "right": "Une translation"
+            },
+            {
+              "left": "$\\alpha + \\theta$ non nul",
+              "right": "Rotation d'angle $\\alpha + \\theta$"
+            },
+            {
+              "left": "Angles $\\frac{2\\pi}{3}$ et $\\frac{4\\pi}{3}$",
+              "right": "Somme $2\\pi$ : cas de la translation"
+            },
+            {
+              "left": "Ordre des rotations, en général",
+              "right": "Change la composée"
+            }
+          ],
+          "explanation": "Si la somme des angles est l'angle nul, la composée est une translation ; sinon, c'est une rotation d'angle la somme. $\\frac{2\\pi}{3} + \\frac{4\\pi}{3} = 2\\pi$, angle nul : translation. Avec des centres distincts, la composée n'est en général pas commutative."
         }
       ]
     },
@@ -808,6 +976,38 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La propriété impose le produit des rapports."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les homothéties de même centre",
+          "stepTheme": "Retenir : relier les homothéties de même centre",
+          "stepBadge": "Retenir : relier les homothéties de même centre",
+          "paragraphText": "Deux homothéties de même centre se composent en multipliant les rapports.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l08_composees_transformations_p04_relier",
+            "type": "match",
+            "prompt": "Composée de deux homothéties de même centre $O$, de rapports $k$ et $k'$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$h(O, k) \\circ h(O, k')$",
+                "right": "$h(O, k \\times k')$"
+              },
+              {
+                "left": "Rapports $\\frac{1}{3}$ et $\\sqrt{2}$",
+                "right": "Rapport $\\frac{\\sqrt{2}}{3}$"
+              },
+              {
+                "left": "Ordre des deux homothéties",
+                "right": "Sans effet sur la composée"
+              },
+              {
+                "left": "Rapport de la composée",
+                "right": "Produit des rapports, pas leur somme"
+              }
+            ],
+            "explanation": "Avec le même centre, on garde le centre et on multiplie les rapports : $\\frac{1}{3} \\times \\sqrt{2} = \\frac{\\sqrt{2}}{3}$. Le produit ne dépend pas de l'ordre, donc la composée non plus. On n'additionne jamais les rapports."
+          }
         }
       ],
       "exercises": [
@@ -875,6 +1075,30 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La propriété impose le produit des rapports."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l08_composees_transformations_p04_relier",
+          "type": "match",
+          "prompt": "Composée de deux homothéties de même centre $O$, de rapports $k$ et $k'$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$h(O, k) \\circ h(O, k')$",
+              "right": "$h(O, k \\times k')$"
+            },
+            {
+              "left": "Rapports $\\frac{1}{3}$ et $\\sqrt{2}$",
+              "right": "Rapport $\\frac{\\sqrt{2}}{3}$"
+            },
+            {
+              "left": "Ordre des deux homothéties",
+              "right": "Sans effet sur la composée"
+            },
+            {
+              "left": "Rapport de la composée",
+              "right": "Produit des rapports, pas leur somme"
+            }
+          ],
+          "explanation": "Avec le même centre, on garde le centre et on multiplie les rapports : $\\frac{1}{3} \\times \\sqrt{2} = \\frac{\\sqrt{2}}{3}$. Le produit ne dépend pas de l'ordre, donc la composée non plus. On n'additionne jamais les rapports."
         }
       ]
     },
@@ -1031,6 +1255,38 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C’est la construction décrite dans les remarques de la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les homothéties de centres différents",
+          "stepTheme": "Retenir : relier les homothéties de centres différents",
+          "stepBadge": "Retenir : relier les homothéties de centres différents",
+          "paragraphText": "Avec deux centres différents, le produit des rapports décide de la nature de la composée.\nAvant de continuer, vérifie que tu sais relier chaque cas à sa composée, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l08_composees_transformations_p05_relier",
+            "type": "match",
+            "prompt": "Composée de deux homothéties de centres différents, de rapports $k$ et $k'$ : relie chaque cas à sa composée.",
+            "pairs": [
+              {
+                "left": "$k \\times k' = 1$",
+                "right": "Une translation"
+              },
+              {
+                "left": "$k \\times k' \\neq 1$",
+                "right": "Homothétie de rapport $k \\times k'$"
+              },
+              {
+                "left": "Rapports $-2$ et $4$",
+                "right": "Homothétie de rapport $-8$"
+              },
+              {
+                "left": "Rapports $3$ et $\\frac{1}{3}$",
+                "right": "Produit $1$ : cas de la translation"
+              }
+            ],
+            "explanation": "Si le produit des rapports vaut $1$, la composée est une translation ; sinon, c'est une homothétie de rapport ce produit, dont le centre est sur la droite des deux centres. $-2 \\times 4 = -8$ : homothétie de rapport $-8$. $3 \\times \\frac{1}{3} = 1$ : translation."
+          }
         }
       ],
       "exercises": [
@@ -1111,6 +1367,30 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C’est la construction décrite dans les remarques de la leçon."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l08_composees_transformations_p05_relier",
+          "type": "match",
+          "prompt": "Composée de deux homothéties de centres différents, de rapports $k$ et $k'$ : relie chaque cas à sa composée.",
+          "pairs": [
+            {
+              "left": "$k \\times k' = 1$",
+              "right": "Une translation"
+            },
+            {
+              "left": "$k \\times k' \\neq 1$",
+              "right": "Homothétie de rapport $k \\times k'$"
+            },
+            {
+              "left": "Rapports $-2$ et $4$",
+              "right": "Homothétie de rapport $-8$"
+            },
+            {
+              "left": "Rapports $3$ et $\\frac{1}{3}$",
+              "right": "Produit $1$ : cas de la translation"
+            }
+          ],
+          "explanation": "Si le produit des rapports vaut $1$, la composée est une translation ; sinon, c'est une homothétie de rapport ce produit, dont le centre est sur la droite des deux centres. $-2 \\times 4 = -8$ : homothétie de rapport $-8$. $3 \\times \\frac{1}{3} = 1$ : translation."
         }
       ]
     },
@@ -1263,6 +1543,38 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Les vecteurs obtenus, doubles de $\\overrightarrow{CB}$ et de $\\overrightarrow{BC}$, sont opposés l’un à l’autre."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les symétries d'axes parallèles",
+          "stepTheme": "Retenir : relier les symétries d'axes parallèles",
+          "stepBadge": "Retenir : relier les symétries d'axes parallèles",
+          "paragraphText": "Deux symétries orthogonales d'axes parallèles donnent une translation.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l08_composees_transformations_p06_relier",
+            "type": "match",
+            "prompt": "Composée de deux symétries orthogonales d'axes parallèles : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Composée des deux symétries",
+                "right": "Translation de vecteur $2\\overrightarrow{OO'}$"
+              },
+              {
+                "left": "$O'$, si $O$ est sur le premier axe",
+                "right": "Projeté orthogonal de $O$ sur le second"
+              },
+              {
+                "left": "Ordre des symétries inversé",
+                "right": "Vecteur changé en son opposé"
+              },
+              {
+                "left": "Rectangle $ABCD$ : $(CD)$ puis $(AB)$",
+                "right": "Translation de vecteur $2\\overrightarrow{CB}$"
+              }
+            ],
+            "explanation": "Si $O$ est sur le premier axe et $O'$ son projeté orthogonal sur le second, la composée est la translation de vecteur $2\\overrightarrow{OO'}$. Dans le rectangle $ABCD$, d'abord $(CD)$ puis $(AB)$ : $C$ se projette en $B$, d'où le vecteur $2\\overrightarrow{CB}$. Inverser l'ordre donne le vecteur opposé."
+          }
         }
       ],
       "exercises": [
@@ -1343,6 +1655,30 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Les vecteurs obtenus, doubles de $\\overrightarrow{CB}$ et de $\\overrightarrow{BC}$, sont opposés l’un à l’autre."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l08_composees_transformations_p06_relier",
+          "type": "match",
+          "prompt": "Composée de deux symétries orthogonales d'axes parallèles : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Composée des deux symétries",
+              "right": "Translation de vecteur $2\\overrightarrow{OO'}$"
+            },
+            {
+              "left": "$O'$, si $O$ est sur le premier axe",
+              "right": "Projeté orthogonal de $O$ sur le second"
+            },
+            {
+              "left": "Ordre des symétries inversé",
+              "right": "Vecteur changé en son opposé"
+            },
+            {
+              "left": "Rectangle $ABCD$ : $(CD)$ puis $(AB)$",
+              "right": "Translation de vecteur $2\\overrightarrow{CB}$"
+            }
+          ],
+          "explanation": "Si $O$ est sur le premier axe et $O'$ son projeté orthogonal sur le second, la composée est la translation de vecteur $2\\overrightarrow{OO'}$. Dans le rectangle $ABCD$, d'abord $(CD)$ puis $(AB)$ : $C$ se projette en $B$, d'où le vecteur $2\\overrightarrow{CB}$. Inverser l'ordre donne le vecteur opposé."
         }
       ]
     },
@@ -1494,6 +1830,38 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "On double la mesure $\\frac{\\pi}{4}$ de l’angle des deux axes : on obtient $\\frac{\\pi}{2}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les symétries d'axes sécants",
+          "stepTheme": "Retenir : relier les symétries d'axes sécants",
+          "stepBadge": "Retenir : relier les symétries d'axes sécants",
+          "paragraphText": "Deux symétries orthogonales d'axes sécants donnent une rotation.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l08_composees_transformations_p07_relier",
+            "type": "match",
+            "prompt": "Composée de deux symétries orthogonales d'axes sécants en $O$, de vecteurs directeurs $\\vec{u}$ puis $\\vec{v}$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Centre de la composée",
+                "right": "Le point d'intersection $O$"
+              },
+              {
+                "left": "Angle de la rotation",
+                "right": "$2(\\vec{u}, \\vec{v})$"
+              },
+              {
+                "left": "Axes perpendiculaires en $O$",
+                "right": "Symétrie centrale de centre $O$"
+              },
+              {
+                "left": "Ordre des symétries inversé",
+                "right": "Angle de la rotation changé en son opposé"
+              }
+            ],
+            "explanation": "La composée de deux symétries d'axes sécants en $O$ est la rotation de centre $O$ et d'angle le double de l'angle des axes, $2(\\vec{u}, \\vec{v})$. Si les axes sont perpendiculaires, l'angle est plat : c'est la symétrie de centre $O$. Inverser l'ordre donne l'angle $2(\\vec{v}, \\vec{u})$, opposé."
+          }
         }
       ],
       "exercises": [
@@ -1574,6 +1942,30 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "On double la mesure $\\frac{\\pi}{4}$ de l’angle des deux axes : on obtient $\\frac{\\pi}{2}$."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l08_composees_transformations_p07_relier",
+          "type": "match",
+          "prompt": "Composée de deux symétries orthogonales d'axes sécants en $O$, de vecteurs directeurs $\\vec{u}$ puis $\\vec{v}$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Centre de la composée",
+              "right": "Le point d'intersection $O$"
+            },
+            {
+              "left": "Angle de la rotation",
+              "right": "$2(\\vec{u}, \\vec{v})$"
+            },
+            {
+              "left": "Axes perpendiculaires en $O$",
+              "right": "Symétrie centrale de centre $O$"
+            },
+            {
+              "left": "Ordre des symétries inversé",
+              "right": "Angle de la rotation changé en son opposé"
+            }
+          ],
+          "explanation": "La composée de deux symétries d'axes sécants en $O$ est la rotation de centre $O$ et d'angle le double de l'angle des axes, $2(\\vec{u}, \\vec{v})$. Si les axes sont perpendiculaires, l'angle est plat : c'est la symétrie de centre $O$. Inverser l'ordre donne l'angle $2(\\vec{v}, \\vec{u})$, opposé."
         }
       ]
     }
