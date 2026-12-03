@@ -160,6 +160,38 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Une seule bande, celle de HbA : l'enfant a reçu l'allèle normal de chaque parent, il est HbA double barre HbA."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'électrophorèse",
+          "stepTheme": "Retenir : relier l'électrophorèse",
+          "stepBadge": "Retenir : relier l'électrophorèse",
+          "paragraphText": "L'électrophorèse permet de lire les génotypes de la drépanocytose.\nAvant de continuer, vérifie que tu sais relier chaque profil à son génotype, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l06_previsions_genetiques_p01_relier",
+            "type": "match",
+            "prompt": "Électrophorèse de l'hémoglobine dans une famille touchée par la drépanocytose : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Électrophorèse",
+                "right": "Migration dans un champ électrique"
+              },
+              {
+                "left": "Deux bandes HbA et HbS",
+                "right": "Parent porteur A//S"
+              },
+              {
+                "left": "Une seule bande HbA",
+                "right": "Enfant sain A//A"
+              },
+              {
+                "left": "Une seule bande HbS",
+                "right": "Fœtus malade S//S"
+              }
+            ],
+            "explanation": "L'électrophorèse fait migrer les hémoglobines dans un champ électrique. Les parents, avec deux bandes HbA et HbS, sont porteurs (A//S). Le premier enfant, avec la seule bande HbA, est sain (A//A) ; le fœtus, avec la seule bande HbS, est malade (S//S)."
+          }
         }
       ],
       "exercises": [
@@ -240,6 +272,30 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Une seule bande, celle de HbA : l'enfant a reçu l'allèle normal de chaque parent, il est HbA double barre HbA."
+        },
+        {
+          "id": "terminale_a1_svt_l06_previsions_genetiques_p01_relier",
+          "type": "match",
+          "prompt": "Électrophorèse de l'hémoglobine dans une famille touchée par la drépanocytose : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Électrophorèse",
+              "right": "Migration dans un champ électrique"
+            },
+            {
+              "left": "Deux bandes HbA et HbS",
+              "right": "Parent porteur A//S"
+            },
+            {
+              "left": "Une seule bande HbA",
+              "right": "Enfant sain A//A"
+            },
+            {
+              "left": "Une seule bande HbS",
+              "right": "Fœtus malade S//S"
+            }
+          ],
+          "explanation": "L'électrophorèse fait migrer les hémoglobines dans un champ électrique. Les parents, avec deux bandes HbA et HbS, sont porteurs (A//S). Le premier enfant, avec la seule bande HbA, est sain (A//A) ; le fœtus, avec la seule bande HbS, est malade (S//S)."
         }
       ]
     },
@@ -388,6 +444,38 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Une seule bande S : le fœtus a reçu l'allèle S de chacun de ses deux parents, il est S double barre S."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le risque de drépanocytose",
+          "stepTheme": "Retenir : relier le risque de drépanocytose",
+          "stepBadge": "Retenir : relier le risque de drépanocytose",
+          "paragraphText": "L'échiquier de croisement permet de calculer un risque.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l06_previsions_genetiques_p02_relier",
+            "type": "match",
+            "prompt": "Deux parents porteurs A//S de la drépanocytose : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Allèles HbA et HbS",
+                "right": "Codominants"
+              },
+              {
+                "left": "Gène de la drépanocytose",
+                "right": "Porté par un autosome"
+              },
+              {
+                "left": "Enfants [AS]",
+                "right": "Une moitié"
+              },
+              {
+                "left": "Risque d'un enfant [S]",
+                "right": "25 % à chaque naissance"
+              }
+            ],
+            "explanation": "Les allèles HbA et HbS sont codominants et le gène est porté par un autosome. Pour deux parents A//S, l'échiquier donne 1/4 [A], 1/2 [AS] et 1/4 [S] : à chaque naissance, le risque d'un enfant drépanocytaire est de 25 %."
+          }
         }
       ],
       "exercises": [
@@ -468,6 +556,30 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Une seule bande S : le fœtus a reçu l'allèle S de chacun de ses deux parents, il est S double barre S."
+        },
+        {
+          "id": "terminale_a1_svt_l06_previsions_genetiques_p02_relier",
+          "type": "match",
+          "prompt": "Deux parents porteurs A//S de la drépanocytose : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Allèles HbA et HbS",
+              "right": "Codominants"
+            },
+            {
+              "left": "Gène de la drépanocytose",
+              "right": "Porté par un autosome"
+            },
+            {
+              "left": "Enfants [AS]",
+              "right": "Une moitié"
+            },
+            {
+              "left": "Risque d'un enfant [S]",
+              "right": "25 % à chaque naissance"
+            }
+          ],
+          "explanation": "Les allèles HbA et HbS sont codominants et le gène est porté par un autosome. Pour deux parents A//S, l'échiquier donne 1/4 [A], 1/2 [AS] et 1/4 [S] : à chaque naissance, le risque d'un enfant drépanocytaire est de 25 %."
         }
       ]
     },
@@ -616,6 +728,38 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Tous les individus malades du pédigrée sont de sexe masculin."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les indices de l'hémophilie",
+          "stepTheme": "Retenir : relier les indices de l'hémophilie",
+          "stepBadge": "Retenir : relier les indices de l'hémophilie",
+          "paragraphText": "Le pédigrée d'une famille révèle comment se transmet l'hémophilie.\nAvant de continuer, vérifie que tu sais relier chaque indice à ce qu'il révèle, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l06_previsions_genetiques_p03_relier",
+            "type": "match",
+            "prompt": "Pédigrée d'une famille touchée par l'hémophilie : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Hémophilie",
+                "right": "Sang incoagulable"
+              },
+              {
+                "left": "Parents sains, enfant malade",
+                "right": "Allèle récessif"
+              },
+              {
+                "left": "Seuls des hommes atteints",
+                "right": "Gène porté par le chromosome X"
+              },
+              {
+                "left": "Symbole de l'allèle malade",
+                "right": "h"
+              }
+            ],
+            "explanation": "L'hémophilie rend le sang incoagulable. Des parents sains ont un enfant hémophile : l'allèle de la maladie (h) est récessif, l'allèle normal (H) dominant. Comme seuls des hommes sont atteints, on suppose que le gène est porté par le chromosome X."
+          }
         }
       ],
       "exercises": [
@@ -696,6 +840,30 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Tous les individus malades du pédigrée sont de sexe masculin."
+        },
+        {
+          "id": "terminale_a1_svt_l06_previsions_genetiques_p03_relier",
+          "type": "match",
+          "prompt": "Pédigrée d'une famille touchée par l'hémophilie : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Hémophilie",
+              "right": "Sang incoagulable"
+            },
+            {
+              "left": "Parents sains, enfant malade",
+              "right": "Allèle récessif"
+            },
+            {
+              "left": "Seuls des hommes atteints",
+              "right": "Gène porté par le chromosome X"
+            },
+            {
+              "left": "Symbole de l'allèle malade",
+              "right": "h"
+            }
+          ],
+          "explanation": "L'hémophilie rend le sang incoagulable. Des parents sains ont un enfant hémophile : l'allèle de la maladie (h) est récessif, l'allèle normal (H) dominant. Comme seuls des hommes sont atteints, on suppose que le gène est porté par le chromosome X."
         }
       ]
     },
@@ -844,6 +1012,38 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Bilan : un quart de garçons [h] sur l'ensemble de la descendance."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le bilan de l'hémophilie",
+          "stepTheme": "Retenir : relier le bilan de l'hémophilie",
+          "stepBadge": "Retenir : relier le bilan de l'hémophilie",
+          "paragraphText": "Le bilan chromosomique permet de prévoir les enfants hémophiles.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l06_previsions_genetiques_p04_relier",
+            "type": "match",
+            "prompt": "Bilan chromosomique de l'hémophilie dans la famille étudiée : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Filles [H]",
+                "right": "Une moitié des enfants"
+              },
+              {
+                "left": "Garçons [h]",
+                "right": "Un quart des enfants"
+              },
+              {
+                "left": "Filles hémophiles",
+                "right": "Aucune"
+              },
+              {
+                "left": "Gène de la drépanocytose",
+                "right": "Sur un autosome, pas sur X"
+              }
+            ],
+            "explanation": "Le bilan donne une moitié de filles [H], un quart de garçons [H] et un quart de garçons [h] : aucune fille hémophile et un garçon sur deux hémophile. Attention : le gène de l'hémophilie est sur le chromosome X, celui de la drépanocytose sur un autosome."
+          }
         }
       ],
       "exercises": [
@@ -924,6 +1124,30 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Bilan : un quart de garçons [h] sur l'ensemble de la descendance."
+        },
+        {
+          "id": "terminale_a1_svt_l06_previsions_genetiques_p04_relier",
+          "type": "match",
+          "prompt": "Bilan chromosomique de l'hémophilie dans la famille étudiée : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Filles [H]",
+              "right": "Une moitié des enfants"
+            },
+            {
+              "left": "Garçons [h]",
+              "right": "Un quart des enfants"
+            },
+            {
+              "left": "Filles hémophiles",
+              "right": "Aucune"
+            },
+            {
+              "left": "Gène de la drépanocytose",
+              "right": "Sur un autosome, pas sur X"
+            }
+          ],
+          "explanation": "Le bilan donne une moitié de filles [H], un quart de garçons [H] et un quart de garçons [h] : aucune fille hémophile et un garçon sur deux hémophile. Attention : le gène de l'hémophilie est sur le chromosome X, celui de la drépanocytose sur un autosome."
         }
       ]
     },
@@ -1072,6 +1296,38 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les couples demandent un conseil génétique pour des raisons variées, par exemple la crainte liée à des antécédents familiaux."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les examens génétiques",
+          "stepTheme": "Retenir : relier les examens génétiques",
+          "stepBadge": "Retenir : relier les examens génétiques",
+          "paragraphText": "La consultation génétique associe une technique à chaque recherche.\nAvant de continuer, vérifie que tu sais relier chaque recherche à son examen, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l06_previsions_genetiques_p05_relier",
+            "type": "match",
+            "prompt": "Consultation et conseil génétiques : relie chaque recherche à l'examen correspondant.",
+            "pairs": [
+              {
+                "left": "Hémophilie",
+                "right": "Mesure du taux sanguin"
+              },
+              {
+                "left": "Facteur rhésus",
+                "right": "Groupage sanguin"
+              },
+              {
+                "left": "Drépanocytose",
+                "right": "Électrophorèse"
+              },
+              {
+                "left": "Consultation avant l'union",
+                "right": "Consultation prénuptiale"
+              }
+            ],
+            "explanation": "La consultation prénuptiale a lieu avant l'union ou la conception. On y recherche l'hémophilie en mesurant un taux sanguin, le facteur rhésus par un groupage sanguin et la drépanocytose par électrophorèse. Le dépistage peut aussi se faire chez le fœtus."
+          }
         }
       ],
       "exercises": [
@@ -1152,6 +1408,30 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les couples demandent un conseil génétique pour des raisons variées, par exemple la crainte liée à des antécédents familiaux."
+        },
+        {
+          "id": "terminale_a1_svt_l06_previsions_genetiques_p05_relier",
+          "type": "match",
+          "prompt": "Consultation et conseil génétiques : relie chaque recherche à l'examen correspondant.",
+          "pairs": [
+            {
+              "left": "Hémophilie",
+              "right": "Mesure du taux sanguin"
+            },
+            {
+              "left": "Facteur rhésus",
+              "right": "Groupage sanguin"
+            },
+            {
+              "left": "Drépanocytose",
+              "right": "Électrophorèse"
+            },
+            {
+              "left": "Consultation avant l'union",
+              "right": "Consultation prénuptiale"
+            }
+          ],
+          "explanation": "La consultation prénuptiale a lieu avant l'union ou la conception. On y recherche l'hémophilie en mesurant un taux sanguin, le facteur rhésus par un groupage sanguin et la drépanocytose par électrophorèse. Le dépistage peut aussi se faire chez le fœtus."
         }
       ]
     },
@@ -1299,6 +1579,38 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le dépistage prénatal utilise les villosités choriales (biopsie) ou le liquide amniotique (amniocentèse)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le diagnostic prénatal",
+          "stepTheme": "Retenir : relier le diagnostic prénatal",
+          "stepBadge": "Retenir : relier le diagnostic prénatal",
+          "paragraphText": "Le diagnostic prénatal utilise des prélèvements datés précisément.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l06_previsions_genetiques_p06_relier",
+            "type": "match",
+            "prompt": "Diagnostic prénatal : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Biopsie des villosités choriales",
+                "right": "Dès la 9e semaine"
+              },
+              {
+                "left": "Amniocentèse",
+                "right": "Dès la 17e semaine"
+              },
+              {
+                "left": "Diagnostic après culture des cellules",
+                "right": "À partir de la 20e semaine"
+              },
+              {
+                "left": "Liquide prélevé par amniocentèse",
+                "right": "Le liquide amniotique"
+              }
+            ],
+            "explanation": "La biopsie des villosités choriales prélève des cellules du placenta dès la 9e semaine ; l'amniocentèse prélève le liquide amniotique dès la 17e semaine. Après culture des cellules, le diagnostic se fait à partir de la 20e semaine."
+          }
         }
       ],
       "exercises": [
@@ -1379,6 +1691,30 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le dépistage prénatal utilise les villosités choriales (biopsie) ou le liquide amniotique (amniocentèse)."
+        },
+        {
+          "id": "terminale_a1_svt_l06_previsions_genetiques_p06_relier",
+          "type": "match",
+          "prompt": "Diagnostic prénatal : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Biopsie des villosités choriales",
+              "right": "Dès la 9e semaine"
+            },
+            {
+              "left": "Amniocentèse",
+              "right": "Dès la 17e semaine"
+            },
+            {
+              "left": "Diagnostic après culture des cellules",
+              "right": "À partir de la 20e semaine"
+            },
+            {
+              "left": "Liquide prélevé par amniocentèse",
+              "right": "Le liquide amniotique"
+            }
+          ],
+          "explanation": "La biopsie des villosités choriales prélève des cellules du placenta dès la 9e semaine ; l'amniocentèse prélève le liquide amniotique dès la 17e semaine. Après culture des cellules, le diagnostic se fait à partir de la 20e semaine."
         }
       ]
     }
