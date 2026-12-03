@@ -159,6 +159,38 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La cinématique décrit le mouvement (position, vitesse, accélération) sans chercher ses causes : l'étude des forces relève de la dynamique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les mots clés",
+          "stepTheme": "Retenir : relier les mots clés",
+          "stepBadge": "Retenir : relier les mots clés",
+          "paragraphText": "Cette mini-leçon a posé le vocabulaire de base de la cinématique.\nAvant de continuer, vérifie que tu sais associer chaque mot à sa définition, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l01_cinematique_p01_relier",
+            "type": "match",
+            "prompt": "Relie chaque mot à sa définition.",
+            "pairs": [
+              {
+                "left": "Référentiel",
+                "right": "Objet par rapport auquel on décrit le mouvement"
+              },
+              {
+                "left": "Repère d'espace",
+                "right": "Axes qui donnent la position du mobile"
+              },
+              {
+                "left": "Repère de temps",
+                "right": "Origine des dates choisie : t = 0 s"
+              },
+              {
+                "left": "Trajectoire",
+                "right": "Ensemble des positions successives du mobile"
+              }
+            ],
+            "explanation": "Le référentiel est l'objet de référence ; le repère d'espace (des axes liés au référentiel) donne les positions ; le repère de temps fixe l'origine des dates t = 0 s ; la trajectoire est l'ensemble des positions successives du point mobile."
+          }
         }
       ],
       "exercises": [
@@ -239,6 +271,30 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La cinématique décrit le mouvement (position, vitesse, accélération) sans chercher ses causes : l'étude des forces relève de la dynamique."
+        },
+        {
+          "id": "terminale_c_physique_l01_cinematique_p01_relier",
+          "type": "match",
+          "prompt": "Relie chaque mot à sa définition.",
+          "pairs": [
+            {
+              "left": "Référentiel",
+              "right": "Objet par rapport auquel on décrit le mouvement"
+            },
+            {
+              "left": "Repère d'espace",
+              "right": "Axes qui donnent la position du mobile"
+            },
+            {
+              "left": "Repère de temps",
+              "right": "Origine des dates choisie : t = 0 s"
+            },
+            {
+              "left": "Trajectoire",
+              "right": "Ensemble des positions successives du mobile"
+            }
+          ],
+          "explanation": "Le référentiel est l'objet de référence ; le repère d'espace (des axes liés au référentiel) donne les positions ; le repère de temps fixe l'origine des dates t = 0 s ; la trajectoire est l'ensemble des positions successives du point mobile."
         }
       ]
     },
@@ -402,6 +458,38 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "En remplaçant t par x dans y(t), on obtient une parabole : la trajectoire se déduit des équations horaires."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les écritures clés",
+          "stepTheme": "Retenir : relier les écritures clés",
+          "stepBadge": "Retenir : relier les écritures clés",
+          "paragraphText": "Position, vitesse et trajectoire reviennent dans tous les exercices de cinématique.\nAvant de continuer, vérifie que tu reconnais chaque écriture, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l01_cinematique_p02_relier",
+            "type": "match",
+            "prompt": "Relie chaque notion à son écriture.",
+            "pairs": [
+              {
+                "left": "Vecteur-position",
+                "right": "OM = x i + y j + z k"
+              },
+              {
+                "left": "Vecteur-vitesse",
+                "right": "v = dOM/dt"
+              },
+              {
+                "left": "Valeur de la vitesse",
+                "right": "v = √(ẋ² + ẏ² + ż²)"
+              },
+              {
+                "left": "Équation de la trajectoire",
+                "right": "Relation entre x, y et z, t éliminé"
+              }
+            ],
+            "explanation": "Le vecteur-position s'écrit OM = x i + y j + z k ; le vecteur-vitesse est sa dérivée v = dOM/dt, de valeur √(ẋ² + ẏ² + ż²) ; l'équation de la trajectoire s'obtient en éliminant t entre les équations horaires."
+          }
         }
       ],
       "exercises": [
@@ -482,6 +570,30 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "En remplaçant t par x dans y(t), on obtient une parabole : la trajectoire se déduit des équations horaires."
+        },
+        {
+          "id": "terminale_c_physique_l01_cinematique_p02_relier",
+          "type": "match",
+          "prompt": "Relie chaque notion à son écriture.",
+          "pairs": [
+            {
+              "left": "Vecteur-position",
+              "right": "OM = x i + y j + z k"
+            },
+            {
+              "left": "Vecteur-vitesse",
+              "right": "v = dOM/dt"
+            },
+            {
+              "left": "Valeur de la vitesse",
+              "right": "v = √(ẋ² + ẏ² + ż²)"
+            },
+            {
+              "left": "Équation de la trajectoire",
+              "right": "Relation entre x, y et z, t éliminé"
+            }
+          ],
+          "explanation": "Le vecteur-position s'écrit OM = x i + y j + z k ; le vecteur-vitesse est sa dérivée v = dOM/dt, de valeur √(ẋ² + ẏ² + ż²) ; l'équation de la trajectoire s'obtient en éliminant t entre les équations horaires."
         }
       ]
     },
@@ -645,6 +757,38 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La direction de v change : an = v²/ρ ≠ 0, alors que aτ = dv/dt = 0."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les écritures clés",
+          "stepTheme": "Retenir : relier les écritures clés",
+          "stepBadge": "Retenir : relier les écritures clés",
+          "paragraphText": "L'accélération se lit de deux façons : dans le repère cartésien et dans la base de Frenet.\nAvant de continuer, vérifie que tu sais à quoi correspond chaque élément, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l01_cinematique_p03_relier",
+            "type": "match",
+            "prompt": "Relie chaque élément à ce qu'il représente.",
+            "pairs": [
+              {
+                "left": "Vecteur-accélération",
+                "right": "Dérivée de v par rapport au temps"
+              },
+              {
+                "left": "Accélération tangentielle aτ",
+                "right": "dv/dt : la valeur de v varie"
+              },
+              {
+                "left": "Accélération normale an",
+                "right": "v²/ρ : la direction de v change"
+              },
+              {
+                "left": "Base de Frenet (τ, n)",
+                "right": "Base liée au mobile"
+              }
+            ],
+            "explanation": "a = dv/dt (dérivée seconde de OM) ; dans la base de Frenet, liée au mobile, aτ = dv/dt traduit la variation de la valeur de la vitesse et an = v²/ρ le changement de direction."
+          }
         }
       ],
       "exercises": [
@@ -725,6 +869,30 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La direction de v change : an = v²/ρ ≠ 0, alors que aτ = dv/dt = 0."
+        },
+        {
+          "id": "terminale_c_physique_l01_cinematique_p03_relier",
+          "type": "match",
+          "prompt": "Relie chaque élément à ce qu'il représente.",
+          "pairs": [
+            {
+              "left": "Vecteur-accélération",
+              "right": "Dérivée de v par rapport au temps"
+            },
+            {
+              "left": "Accélération tangentielle aτ",
+              "right": "dv/dt : la valeur de v varie"
+            },
+            {
+              "left": "Accélération normale an",
+              "right": "v²/ρ : la direction de v change"
+            },
+            {
+              "left": "Base de Frenet (τ, n)",
+              "right": "Base liée au mobile"
+            }
+          ],
+          "explanation": "a = dv/dt (dérivée seconde de OM) ; dans la base de Frenet, liée au mobile, aτ = dv/dt traduit la variation de la valeur de la vitesse et an = v²/ρ le changement de direction."
         }
       ]
     },
@@ -901,10 +1069,22 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "type": "match",
             "prompt": "Relie chaque écriture à ce qu'elle représente.",
             "pairs": [
-              { "left": "x = v₀t + x₀", "right": "Équation horaire du MRU" },
-              { "left": "x = ½·ax·t² + v0x·t + x₀", "right": "Équation horaire du MRUV" },
-              { "left": "Δv² = 2·ax·Δx", "right": "Relation sans le temps" },
-              { "left": "ax·vx > 0", "right": "Mouvement accéléré" }
+              {
+                "left": "x = v₀t + x₀",
+                "right": "Équation horaire du MRU"
+              },
+              {
+                "left": "x = ½·ax·t² + v0x·t + x₀",
+                "right": "Équation horaire du MRUV"
+              },
+              {
+                "left": "Δv² = 2·ax·Δx",
+                "right": "Relation sans le temps"
+              },
+              {
+                "left": "ax·vx > 0",
+                "right": "Mouvement accéléré"
+              }
             ],
             "explanation": "MRU : x est affine en t (x = v₀t + x₀). MRUV : x est du second degré en t (x = ½·ax·t² + v0x·t + x₀). En éliminant t entre les équations du MRUV, on obtient Δv² = 2·ax·Δx. Enfin, si ax·vx > 0, accélération et vitesse ont le même sens : le mouvement est accéléré."
           }
@@ -994,10 +1174,22 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           "type": "match",
           "prompt": "Relie chaque écriture à ce qu'elle représente.",
           "pairs": [
-            { "left": "x = v₀t + x₀", "right": "Équation horaire du MRU" },
-            { "left": "x = ½·ax·t² + v0x·t + x₀", "right": "Équation horaire du MRUV" },
-            { "left": "Δv² = 2·ax·Δx", "right": "Relation sans le temps" },
-            { "left": "ax·vx > 0", "right": "Mouvement accéléré" }
+            {
+              "left": "x = v₀t + x₀",
+              "right": "Équation horaire du MRU"
+            },
+            {
+              "left": "x = ½·ax·t² + v0x·t + x₀",
+              "right": "Équation horaire du MRUV"
+            },
+            {
+              "left": "Δv² = 2·ax·Δx",
+              "right": "Relation sans le temps"
+            },
+            {
+              "left": "ax·vx > 0",
+              "right": "Mouvement accéléré"
+            }
           ],
           "explanation": "MRU : x est affine en t (x = v₀t + x₀). MRUV : x est du second degré en t (x = ½·ax·t² + v0x·t + x₀). En éliminant t entre les équations du MRUV, on obtient Δv² = 2·ax·Δx. Enfin, si ax·vx > 0, accélération et vitesse ont le même sens : le mouvement est accéléré."
         }
@@ -1163,6 +1355,38 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "On résout 2t + π/2 = 2π : 2t = 2π − π/2 = 3π/2, donc t = 3π/4 ≈ 2,36 s."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les formules du MCU",
+          "stepTheme": "Retenir : relier les formules du MCU",
+          "stepBadge": "Retenir : relier les formules du MCU",
+          "paragraphText": "Le mouvement circulaire et uniforme tient en quatre formules.\nAvant de continuer, vérifie que tu les associes à la bonne grandeur, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l01_cinematique_p05_relier",
+            "type": "match",
+            "prompt": "Relie chaque grandeur à sa formule.",
+            "pairs": [
+              {
+                "left": "Vitesse linéaire",
+                "right": "v = Rω"
+              },
+              {
+                "left": "Accélération (vers le centre)",
+                "right": "a = v²/R = Rω²"
+              },
+              {
+                "left": "Abscisse angulaire",
+                "right": "θ = ωt + θ₀"
+              },
+              {
+                "left": "Abscisse curviligne",
+                "right": "s = Rθ"
+              }
+            ],
+            "explanation": "Dans un MCU de rayon R et de vitesse angulaire ω : v = Rω ; l'accélération est normale et centripète, a = v²/R = Rω² ; θ = ωt + θ₀ et s = Rθ."
+          }
         }
       ],
       "exercises": [
@@ -1243,6 +1467,30 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "On résout 2t + π/2 = 2π : 2t = 2π − π/2 = 3π/2, donc t = 3π/4 ≈ 2,36 s."
+        },
+        {
+          "id": "terminale_c_physique_l01_cinematique_p05_relier",
+          "type": "match",
+          "prompt": "Relie chaque grandeur à sa formule.",
+          "pairs": [
+            {
+              "left": "Vitesse linéaire",
+              "right": "v = Rω"
+            },
+            {
+              "left": "Accélération (vers le centre)",
+              "right": "a = v²/R = Rω²"
+            },
+            {
+              "left": "Abscisse angulaire",
+              "right": "θ = ωt + θ₀"
+            },
+            {
+              "left": "Abscisse curviligne",
+              "right": "s = Rθ"
+            }
+          ],
+          "explanation": "Dans un MCU de rayon R et de vitesse angulaire ω : v = Rω ; l'accélération est normale et centripète, a = v²/R = Rω² ; θ = ωt + θ₀ et s = Rθ."
         }
       ]
     },
@@ -1396,6 +1644,38 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Au dépassement, vA = 6 × 8,33 ≈ 50 m/s, soit 50 × 3,6 = 180 km/h : c'est plus que la limite de 120 km/h sur autoroute."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier chaque calcul à son but",
+          "stepTheme": "Retenir : relier chaque calcul à son but",
+          "stepBadge": "Retenir : relier chaque calcul à son but",
+          "paragraphText": "Rappel du problème : l'automobile A part de l'arrêt avec une accélération de 6 m/s², donc xA = 3t² et vA = 6t ; le minibus B roule à 25 m/s constants, donc xB = 25t.\nRelie chaque calcul à ce qu'il permet de trouver.",
+          "exercise": {
+            "id": "terminale_c_physique_l01_cinematique_p06_relier",
+            "type": "match",
+            "prompt": "A : xA = 3t², vA = 6t. B : xB = 25t. Relie chaque calcul à ce qu'il permet de trouver.",
+            "pairs": [
+              {
+                "left": "Résoudre 3t² = 25t",
+                "right": "La date du rattrapage tR"
+              },
+              {
+                "left": "Calculer 25 × tR",
+                "right": "La distance de rattrapage"
+              },
+              {
+                "left": "Calculer 6 × tR",
+                "right": "La vitesse de A au dépassement"
+              },
+              {
+                "left": "Multiplier par 3,6",
+                "right": "Passer des m/s aux km/h"
+              }
+            ],
+            "explanation": "A rattrape B quand xA = xB, soit 3t² = 25t (tR ≈ 8,33 s) ; la distance vaut 25 × tR ≈ 208 m ; la vitesse de A est 6 × tR ≈ 50 m/s ; × 3,6 donne 180 km/h, au-dessus des 120 km/h autorisés."
+          }
         }
       ],
       "exercises": [
@@ -1476,6 +1756,30 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Au dépassement, vA = 6 × 8,33 ≈ 50 m/s, soit 50 × 3,6 = 180 km/h : c'est plus que la limite de 120 km/h sur autoroute."
+        },
+        {
+          "id": "terminale_c_physique_l01_cinematique_p06_relier",
+          "type": "match",
+          "prompt": "A : xA = 3t², vA = 6t. B : xB = 25t. Relie chaque calcul à ce qu'il permet de trouver.",
+          "pairs": [
+            {
+              "left": "Résoudre 3t² = 25t",
+              "right": "La date du rattrapage tR"
+            },
+            {
+              "left": "Calculer 25 × tR",
+              "right": "La distance de rattrapage"
+            },
+            {
+              "left": "Calculer 6 × tR",
+              "right": "La vitesse de A au dépassement"
+            },
+            {
+              "left": "Multiplier par 3,6",
+              "right": "Passer des m/s aux km/h"
+            }
+          ],
+          "explanation": "A rattrape B quand xA = xB, soit 3t² = 25t (tR ≈ 8,33 s) ; la distance vaut 25 × tR ≈ 208 m ; la vitesse de A est 6 × tR ≈ 50 m/s ; × 3,6 donne 180 km/h, au-dessus des 120 km/h autorisés."
         }
       ]
     }

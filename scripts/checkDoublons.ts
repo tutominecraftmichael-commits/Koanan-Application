@@ -72,7 +72,9 @@ for (const grade of [...GRADES, 'lmd_entd_l1', 'lmd_srit_l1']) {
           if (!ex.id) { problems.push(`${tag} : une question sans identifiant dans « ${where} »`); continue; }
           if (exerciseIds.has(ex.id)) problems.push(`${tag} : identifiant de question « ${ex.id} » utilisé deux fois (${exerciseIds.get(ex.id)} / ${where})`);
           exerciseIds.set(ex.id, where);
-          const key = norm(ex.prompt) + '||' + (ex.options || []).map(norm).sort().join('|');
+          // « Relier » : la question, ce sont ses paires (la consigne « Relie chaque… » se répète d'une leçon à l'autre)
+          const key = norm(ex.prompt) + '||' + (ex.options || []).map(norm).sort().join('|')
+            + (Array.isArray(ex.pairs) ? '||' + ex.pairs.map((p: { left: string; right: string }) => `${norm(p.left)}>${norm(p.right)}`).sort().join('|') : '');
           const other = questionKeys.get(key);
           if (other && other !== where) problems.push(`${tag} : même question posée deux fois « ${ex.prompt.slice(0, 80)} » (${other} / ${where})`);
           questionKeys.set(key, where);
