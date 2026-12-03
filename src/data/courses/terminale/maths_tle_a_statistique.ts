@@ -164,6 +164,38 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le $6$ est sur la ligne de la valeur $0$ de $X$ et dans la colonne de la valeur $1$ de $Y$ : c'est l'effectif du couple $(0 ; 1)$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le tableau de contingence",
+          "stepTheme": "Retenir : relier le tableau de contingence",
+          "stepBadge": "Retenir : relier le tableau de contingence",
+          "paragraphText": "Une série statistique double se présente dans un tableau à double entrée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_relier",
+            "type": "match",
+            "prompt": "Série statistique double et tableau de contingence : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Série statistique double",
+                "right": "Ensemble des triplets $(x_i, y_j, n_{ij})$"
+              },
+              {
+                "left": "Tableau de contingence",
+                "right": "Tableau à double entrée"
+              },
+              {
+                "left": "$n_{ij}$",
+                "right": "Effectif du couple $(x_i ; y_j)$"
+              },
+              {
+                "left": "Couple $(x_i ; y_j)$",
+                "right": "Ligne de $X$, puis colonne de $Y$"
+              }
+            ],
+            "explanation": "Une série double est l'ensemble des triplets $(x_i, y_j, n_{ij})$, présentée dans un tableau de contingence à double entrée. L'effectif $n_{ij}$ du couple $(x_i ; y_j)$ se lit à l'intersection de la ligne de $x_i$ et de la colonne de $y_j$."
+          }
         }
       ],
       "exercises": [
@@ -244,6 +276,30 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le $6$ est sur la ligne de la valeur $0$ de $X$ et dans la colonne de la valeur $1$ de $Y$ : c'est l'effectif du couple $(0 ; 1)$."
+        },
+        {
+          "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_relier",
+          "type": "match",
+          "prompt": "Série statistique double et tableau de contingence : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Série statistique double",
+              "right": "Ensemble des triplets $(x_i, y_j, n_{ij})$"
+            },
+            {
+              "left": "Tableau de contingence",
+              "right": "Tableau à double entrée"
+            },
+            {
+              "left": "$n_{ij}$",
+              "right": "Effectif du couple $(x_i ; y_j)$"
+            },
+            {
+              "left": "Couple $(x_i ; y_j)$",
+              "right": "Ligne de $X$, puis colonne de $Y$"
+            }
+          ],
+          "explanation": "Une série double est l'ensemble des triplets $(x_i, y_j, n_{ij})$, présentée dans un tableau de contingence à double entrée. L'effectif $n_{ij}$ du couple $(x_i ; y_j)$ se lit à l'intersection de la ligne de $x_i$ et de la colonne de $y_j$."
         }
       ]
     },
@@ -396,6 +452,38 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Chaque ménage est compté exactement une fois dans une ligne : $10 + 19 + 30 + 23 + 13 + 5 = 100$, l'effectif total de la population."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les séries marginales",
+          "stepTheme": "Retenir : relier les séries marginales",
+          "stepBadge": "Retenir : relier les séries marginales",
+          "paragraphText": "Les séries marginales se tirent du tableau de contingence.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p02_relier",
+            "type": "match",
+            "prompt": "Séries marginales d'un tableau de contingence portant sur 100 ménages : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Série marginale de $X$",
+                "right": "On additionne chaque ligne"
+              },
+              {
+                "left": "Série marginale de $Y$",
+                "right": "On additionne chaque colonne"
+              },
+              {
+                "left": "Fréquence d'une modalité",
+                "right": "Effectif divisé par l'effectif total"
+              },
+              {
+                "left": "Effectif marginal $30$ sur $100$",
+                "right": "Fréquence $0{,}3$"
+              }
+            ],
+            "explanation": "La série marginale de $X$ s'obtient en additionnant les lignes, celle de $Y$ en additionnant les colonnes. La fréquence d'une modalité est son effectif divisé par l'effectif total : $\\frac{30}{100} = 0{,}3$. Les effectifs marginaux totalisent l'effectif total."
+          }
         }
       ],
       "exercises": [
@@ -476,6 +564,30 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Chaque ménage est compté exactement une fois dans une ligne : $10 + 19 + 30 + 23 + 13 + 5 = 100$, l'effectif total de la population."
+        },
+        {
+          "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p02_relier",
+          "type": "match",
+          "prompt": "Séries marginales d'un tableau de contingence portant sur 100 ménages : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Série marginale de $X$",
+              "right": "On additionne chaque ligne"
+            },
+            {
+              "left": "Série marginale de $Y$",
+              "right": "On additionne chaque colonne"
+            },
+            {
+              "left": "Fréquence d'une modalité",
+              "right": "Effectif divisé par l'effectif total"
+            },
+            {
+              "left": "Effectif marginal $30$ sur $100$",
+              "right": "Fréquence $0{,}3$"
+            }
+          ],
+          "explanation": "La série marginale de $X$ s'obtient en additionnant les lignes, celle de $Y$ en additionnant les colonnes. La fréquence d'une modalité est son effectif divisé par l'effectif total : $\\frac{30}{100} = 0{,}3$. Les effectifs marginaux totalisent l'effectif total."
         }
       ]
     },
@@ -628,6 +740,38 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La moyenne des abscisses vaut $4{,}575$ et celle des ordonnées $36$ : le point moyen est $G(4{,}575 ; 36)$. L'élève a interverti les deux coordonnées."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier nuage et point moyen",
+          "stepTheme": "Retenir : relier nuage et point moyen",
+          "stepBadge": "Retenir : relier nuage et point moyen",
+          "paragraphText": "Une série double se représente par un nuage de points.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p03_relier",
+            "type": "match",
+            "prompt": "Nuage de points d'une série de 8 points avec $\\sum x_i = 36{,}6$ et $\\sum y_i = 288$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Point moyen $G$",
+                "right": "$(\\bar{x} ; \\bar{y})$"
+              },
+              {
+                "left": "$\\bar{x}$ de cette série",
+                "right": "$4{,}575$"
+              },
+              {
+                "left": "$\\bar{y}$ de cette série",
+                "right": "$36$"
+              },
+              {
+                "left": "Nuage de points",
+                "right": "Points $(x_i ; y_i)$ dans un repère"
+              }
+            ],
+            "explanation": "Le nuage de points représente les couples $(x_i ; y_i)$ dans un repère. Le point moyen $G$ a pour coordonnées les moyennes : $\\bar{x} = \\frac{36{,}6}{8} = 4{,}575$ et $\\bar{y} = \\frac{288}{8} = 36$."
+          }
         }
       ],
       "exercises": [
@@ -708,6 +852,30 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La moyenne des abscisses vaut $4{,}575$ et celle des ordonnées $36$ : le point moyen est $G(4{,}575 ; 36)$. L'élève a interverti les deux coordonnées."
+        },
+        {
+          "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p03_relier",
+          "type": "match",
+          "prompt": "Nuage de points d'une série de 8 points avec $\\sum x_i = 36{,}6$ et $\\sum y_i = 288$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Point moyen $G$",
+              "right": "$(\\bar{x} ; \\bar{y})$"
+            },
+            {
+              "left": "$\\bar{x}$ de cette série",
+              "right": "$4{,}575$"
+            },
+            {
+              "left": "$\\bar{y}$ de cette série",
+              "right": "$36$"
+            },
+            {
+              "left": "Nuage de points",
+              "right": "Points $(x_i ; y_i)$ dans un repère"
+            }
+          ],
+          "explanation": "Le nuage de points représente les couples $(x_i ; y_i)$ dans un repère. Le point moyen $G$ a pour coordonnées les moyennes : $\\bar{x} = \\frac{36{,}6}{8} = 4{,}575$ et $\\bar{y} = \\frac{288}{8} = 36$."
         }
       ]
     },
@@ -886,6 +1054,38 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Avec $a = 0{,}372$ et $b = 37{,}188$, la droite $(G_1G_2)$ a pour équation $y = 0{,}372x + 37{,}188$."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la méthode de Mayer",
+          "stepTheme": "Retenir : relier la méthode de Mayer",
+          "stepBadge": "Retenir : relier la méthode de Mayer",
+          "paragraphText": "La méthode de Mayer donne une droite d'ajustement simple.\nAvant de continuer, vérifie que tu sais relier chaque étape à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p04_relier",
+            "type": "match",
+            "prompt": "Ajustement linéaire par la méthode de Mayer : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Première étape",
+                "right": "Ranger les $x_i$ par ordre croissant"
+              },
+              {
+                "left": "Deuxième étape",
+                "right": "Partager en deux sous-nuages"
+              },
+              {
+                "left": "Droite de Mayer",
+                "right": "La droite $(G_1G_2)$"
+              },
+              {
+                "left": "Point toujours sur la droite de Mayer",
+                "right": "Le point moyen $G$"
+              }
+            ],
+            "explanation": "On range la série suivant les $x_i$ croissants, on la partage en deux sous-nuages et on calcule leurs points moyens $G_1$ et $G_2$. La droite de Mayer est $(G_1G_2)$, de coefficient directeur $\\frac{Y_2 - Y_1}{X_2 - X_1}$ ; elle passe par le point moyen $G$."
+          }
         }
       ],
       "exercises": [
@@ -979,6 +1179,30 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Avec $a = 0{,}372$ et $b = 37{,}188$, la droite $(G_1G_2)$ a pour équation $y = 0{,}372x + 37{,}188$."
+        },
+        {
+          "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p04_relier",
+          "type": "match",
+          "prompt": "Ajustement linéaire par la méthode de Mayer : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Première étape",
+              "right": "Ranger les $x_i$ par ordre croissant"
+            },
+            {
+              "left": "Deuxième étape",
+              "right": "Partager en deux sous-nuages"
+            },
+            {
+              "left": "Droite de Mayer",
+              "right": "La droite $(G_1G_2)$"
+            },
+            {
+              "left": "Point toujours sur la droite de Mayer",
+              "right": "Le point moyen $G$"
+            }
+          ],
+          "explanation": "On range la série suivant les $x_i$ croissants, on la partage en deux sous-nuages et on calcule leurs points moyens $G_1$ et $G_2$. La droite de Mayer est $(G_1G_2)$, de coefficient directeur $\\frac{Y_2 - Y_1}{X_2 - X_1}$ ; elle passe par le point moyen $G$."
         }
       ]
     },
@@ -1139,6 +1363,38 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Comme $0{,}87 \\leq 0{,}92 \\leq 1$, l'interprétation de la leçon est : il y a une forte corrélation entre la superficie et le nombre d'exploitations agricoles de cette région."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier covariance et corrélation",
+          "stepTheme": "Retenir : relier covariance et corrélation",
+          "stepBadge": "Retenir : relier covariance et corrélation",
+          "paragraphText": "La covariance et le coefficient de corrélation mesurent le lien entre deux caractères.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p05_relier",
+            "type": "match",
+            "prompt": "Covariance et coefficient de corrélation linéaire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\mathrm{Cov}(X, Y)$",
+                "right": "$\\frac{\\sum x_i y_i}{n} - \\bar{x} \\bar{y}$"
+              },
+              {
+                "left": "$V(X)$",
+                "right": "$\\frac{\\sum x_i^2}{n} - \\bar{x}^2$"
+              },
+              {
+                "left": "$r$",
+                "right": "$\\frac{\\mathrm{Cov}(X, Y)}{\\sqrt{V(X)} \\sqrt{V(Y)}}$"
+              },
+              {
+                "left": "$|r| \\geq 0{,}87$",
+                "right": "Forte corrélation linéaire"
+              }
+            ],
+            "explanation": "La covariance vaut $\\frac{\\sum x_i y_i}{n} - \\bar{x} \\bar{y}$ et la variance $\\frac{\\sum x_i^2}{n} - \\bar{x}^2$. Le coefficient $r$ est la covariance divisée par le produit des écarts types ; il est compris entre $-1$ et $1$, et une valeur absolue d'au moins $0{,}87$ signale une forte corrélation."
+          }
         }
       ],
       "exercises": [
@@ -1219,6 +1475,30 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Comme $0{,}87 \\leq 0{,}92 \\leq 1$, l'interprétation de la leçon est : il y a une forte corrélation entre la superficie et le nombre d'exploitations agricoles de cette région."
+        },
+        {
+          "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p05_relier",
+          "type": "match",
+          "prompt": "Covariance et coefficient de corrélation linéaire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\mathrm{Cov}(X, Y)$",
+              "right": "$\\frac{\\sum x_i y_i}{n} - \\bar{x} \\bar{y}$"
+            },
+            {
+              "left": "$V(X)$",
+              "right": "$\\frac{\\sum x_i^2}{n} - \\bar{x}^2$"
+            },
+            {
+              "left": "$r$",
+              "right": "$\\frac{\\mathrm{Cov}(X, Y)}{\\sqrt{V(X)} \\sqrt{V(Y)}}$"
+            },
+            {
+              "left": "$|r| \\geq 0{,}87$",
+              "right": "Forte corrélation linéaire"
+            }
+          ],
+          "explanation": "La covariance vaut $\\frac{\\sum x_i y_i}{n} - \\bar{x} \\bar{y}$ et la variance $\\frac{\\sum x_i^2}{n} - \\bar{x}^2$. Le coefficient $r$ est la covariance divisée par le produit des écarts types ; il est compris entre $-1$ et $1$, et une valeur absolue d'au moins $0{,}87$ signale une forte corrélation."
         }
       ]
     },
@@ -1421,6 +1701,38 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le rang cherché est sensiblement égal à $24$ : le 24e mois à partir de janvier 2020 est décembre 2021."
           }
+        },
+        {
+          "stepNumber": 9,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les droites de régression",
+          "stepTheme": "Retenir : relier les droites de régression",
+          "stepBadge": "Retenir : relier les droites de régression",
+          "paragraphText": "Les droites de régression permettent de faire des estimations.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p06_relier",
+            "type": "match",
+            "prompt": "Droites de régression par les moindres carrés : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Coefficient $a$ de $Y$ en $X$",
+                "right": "$\\frac{\\mathrm{Cov}(X, Y)}{V(X)}$"
+              },
+              {
+                "left": "Ordonnée à l'origine $b$",
+                "right": "$\\bar{y} - a \\bar{x}$"
+              },
+              {
+                "left": "Coefficient $a'$ de $X$ en $Y$",
+                "right": "$\\frac{\\mathrm{Cov}(X, Y)}{V(Y)}$"
+              },
+              {
+                "left": "$a \\times a'$",
+                "right": "$r^2$"
+              }
+            ],
+            "explanation": "La droite de régression de $Y$ en $X$ est $y = ax + b$ avec $a = \\frac{\\mathrm{Cov}(X, Y)}{V(X)}$ et $b = \\bar{y} - a\\bar{x}$. Celle de $X$ en $Y$ est $x = a'y + b'$ avec $a' = \\frac{\\mathrm{Cov}(X, Y)}{V(Y)}$. On a $aa' = r^2$."
+          }
         }
       ],
       "exercises": [
@@ -1527,6 +1839,30 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le rang cherché est sensiblement égal à $24$ : le 24e mois à partir de janvier 2020 est décembre 2021."
+        },
+        {
+          "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p06_relier",
+          "type": "match",
+          "prompt": "Droites de régression par les moindres carrés : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Coefficient $a$ de $Y$ en $X$",
+              "right": "$\\frac{\\mathrm{Cov}(X, Y)}{V(X)}$"
+            },
+            {
+              "left": "Ordonnée à l'origine $b$",
+              "right": "$\\bar{y} - a \\bar{x}$"
+            },
+            {
+              "left": "Coefficient $a'$ de $X$ en $Y$",
+              "right": "$\\frac{\\mathrm{Cov}(X, Y)}{V(Y)}$"
+            },
+            {
+              "left": "$a \\times a'$",
+              "right": "$r^2$"
+            }
+          ],
+          "explanation": "La droite de régression de $Y$ en $X$ est $y = ax + b$ avec $a = \\frac{\\mathrm{Cov}(X, Y)}{V(X)}$ et $b = \\bar{y} - a\\bar{x}$. Celle de $X$ en $Y$ est $x = a'y + b'$ avec $a' = \\frac{\\mathrm{Cov}(X, Y)}{V(Y)}$. On a $aa' = r^2$."
         }
       ]
     }

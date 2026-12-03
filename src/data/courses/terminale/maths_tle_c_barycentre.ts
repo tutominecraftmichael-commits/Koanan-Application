@@ -169,6 +169,38 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Pour deux points, $\\overrightarrow{AG} = \\frac{\\beta}{\\alpha + \\beta}\\overrightarrow{AB} = \\frac{3}{1 + 3}\\overrightarrow{AB} = \\frac{3}{4}\\overrightarrow{AB}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la définition du barycentre",
+          "stepTheme": "Retenir : relier la définition du barycentre",
+          "stepBadge": "Retenir : relier la définition du barycentre",
+          "paragraphText": "Le barycentre est défini par une relation vectorielle.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l02_barycentre_p01_relier",
+            "type": "match",
+            "prompt": "Barycentre de points pondérés : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Condition d'existence",
+                "right": "$\\sum \\alpha_i \\neq 0$"
+              },
+              {
+                "left": "Définition de $G$",
+                "right": "$\\sum \\alpha_i \\overrightarrow{GA_i} = \\vec{0}$"
+              },
+              {
+                "left": "$\\sum \\alpha_i \\overrightarrow{MA_i}$",
+                "right": "$(\\sum \\alpha_i) \\overrightarrow{MG}$"
+              },
+              {
+                "left": "Barycentre de deux points",
+                "right": "Sur la droite qui les joint"
+              }
+            ],
+            "explanation": "Le barycentre existe si la somme des coefficients est non nulle ; c'est le point $G$ tel que $\\sum \\alpha_i \\overrightarrow{GA_i} = \\vec{0}$. La relation fondamentale $\\sum \\alpha_i \\overrightarrow{MA_i} = (\\sum \\alpha_i) \\overrightarrow{MG}$ permet de le placer. Pour deux points, il est sur la droite qui les joint."
+          }
         }
       ],
       "exercises": [
@@ -249,6 +281,30 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Pour deux points, $\\overrightarrow{AG} = \\frac{\\beta}{\\alpha + \\beta}\\overrightarrow{AB} = \\frac{3}{1 + 3}\\overrightarrow{AB} = \\frac{3}{4}\\overrightarrow{AB}$."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l02_barycentre_p01_relier",
+          "type": "match",
+          "prompt": "Barycentre de points pondérés : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Condition d'existence",
+              "right": "$\\sum \\alpha_i \\neq 0$"
+            },
+            {
+              "left": "Définition de $G$",
+              "right": "$\\sum \\alpha_i \\overrightarrow{GA_i} = \\vec{0}$"
+            },
+            {
+              "left": "$\\sum \\alpha_i \\overrightarrow{MA_i}$",
+              "right": "$(\\sum \\alpha_i) \\overrightarrow{MG}$"
+            },
+            {
+              "left": "Barycentre de deux points",
+              "right": "Sur la droite qui les joint"
+            }
+          ],
+          "explanation": "Le barycentre existe si la somme des coefficients est non nulle ; c'est le point $G$ tel que $\\sum \\alpha_i \\overrightarrow{GA_i} = \\vec{0}$. La relation fondamentale $\\sum \\alpha_i \\overrightarrow{MA_i} = (\\sum \\alpha_i) \\overrightarrow{MG}$ permet de le placer. Pour deux points, il est sur la droite qui les joint."
         }
       ]
     },
@@ -408,6 +464,38 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Par définition de l'isobarycentre (coefficients tous égaux à $1$), la somme des vecteurs $\\overrightarrow{GA}$, $\\overrightarrow{GB}$, $\\overrightarrow{GC}$ et $\\overrightarrow{GD}$ est nulle."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier isobarycentre et homogénéité",
+          "stepTheme": "Retenir : relier isobarycentre et homogénéité",
+          "stepBadge": "Retenir : relier isobarycentre et homogénéité",
+          "paragraphText": "Le barycentre ne change pas si on multiplie tous les coefficients par un même nombre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l02_barycentre_p02_relier",
+            "type": "match",
+            "prompt": "Isobarycentre et homogénéité : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Isobarycentre",
+                "right": "Coefficients tous égaux"
+              },
+              {
+                "left": "Isobarycentre de $A$ et $B$",
+                "right": "Milieu de $[AB]$"
+              },
+              {
+                "left": "Isobarycentre de $A$, $B$, $C$",
+                "right": "Centre de gravité du triangle"
+              },
+              {
+                "left": "Coefficients tous multipliés par $k \\neq 0$",
+                "right": "Même barycentre"
+              }
+            ],
+            "explanation": "Quand tous les coefficients sont égaux, on parle d'isobarycentre : celui de $A$ et $B$ est le milieu de $[AB]$, celui de $A$, $B$, $C$ le centre de gravité du triangle. Multiplier tous les coefficients par un même $k \\neq 0$ ne change pas le barycentre."
+          }
         }
       ],
       "exercises": [
@@ -488,6 +576,30 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Par définition de l'isobarycentre (coefficients tous égaux à $1$), la somme des vecteurs $\\overrightarrow{GA}$, $\\overrightarrow{GB}$, $\\overrightarrow{GC}$ et $\\overrightarrow{GD}$ est nulle."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l02_barycentre_p02_relier",
+          "type": "match",
+          "prompt": "Isobarycentre et homogénéité : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Isobarycentre",
+              "right": "Coefficients tous égaux"
+            },
+            {
+              "left": "Isobarycentre de $A$ et $B$",
+              "right": "Milieu de $[AB]$"
+            },
+            {
+              "left": "Isobarycentre de $A$, $B$, $C$",
+              "right": "Centre de gravité du triangle"
+            },
+            {
+              "left": "Coefficients tous multipliés par $k \\neq 0$",
+              "right": "Même barycentre"
+            }
+          ],
+          "explanation": "Quand tous les coefficients sont égaux, on parle d'isobarycentre : celui de $A$ et $B$ est le milieu de $[AB]$, celui de $A$, $B$, $C$ le centre de gravité du triangle. Multiplier tous les coefficients par un même $k \\neq 0$ ne change pas le barycentre."
         }
       ]
     },
@@ -647,6 +759,38 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Par le barycentre partiel, $G = \\text{bar}\\{(G_{AB} ; 5), (C ; 1)\\}$ : $G$ est sur la droite $(CG_{AB})$, donc $C$, $G$ et $G_{AB}$ sont alignés."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier coordonnées et barycentre partiel",
+          "stepTheme": "Retenir : relier coordonnées et barycentre partiel",
+          "stepBadge": "Retenir : relier coordonnées et barycentre partiel",
+          "paragraphText": "Les coordonnées du barycentre sont des moyennes pondérées.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l02_barycentre_p03_relier",
+            "type": "match",
+            "prompt": "Coordonnées du barycentre, avec $A(1 ; 2)$, $B(4 ; 6)$ et $G = \\text{bar}\\{(A ; 2), (B ; 3)\\}$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$x_G$",
+                "right": "$\\frac{2 \\times 1 + 3 \\times 4}{5} = \\frac{14}{5}$"
+              },
+              {
+                "left": "$y_G$",
+                "right": "$\\frac{2 \\times 2 + 3 \\times 6}{5} = \\frac{22}{5}$"
+              },
+              {
+                "left": "On divise par",
+                "right": "La somme des coefficients"
+              },
+              {
+                "left": "Barycentre partiel",
+                "right": "Remplace un groupe de points"
+              }
+            ],
+            "explanation": "Chaque coordonnée du barycentre est une moyenne pondérée : $x_G = \\frac{2 \\times 1 + 3 \\times 4}{5} = \\frac{14}{5}$ et $y_G = \\frac{2 \\times 2 + 3 \\times 6}{5} = \\frac{22}{5}$. On n'oublie pas de diviser par la somme des coefficients. Un barycentre partiel peut remplacer un groupe de points."
+          }
         }
       ],
       "exercises": [
@@ -727,6 +871,30 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Par le barycentre partiel, $G = \\text{bar}\\{(G_{AB} ; 5), (C ; 1)\\}$ : $G$ est sur la droite $(CG_{AB})$, donc $C$, $G$ et $G_{AB}$ sont alignés."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l02_barycentre_p03_relier",
+          "type": "match",
+          "prompt": "Coordonnées du barycentre, avec $A(1 ; 2)$, $B(4 ; 6)$ et $G = \\text{bar}\\{(A ; 2), (B ; 3)\\}$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$x_G$",
+              "right": "$\\frac{2 \\times 1 + 3 \\times 4}{5} = \\frac{14}{5}$"
+            },
+            {
+              "left": "$y_G$",
+              "right": "$\\frac{2 \\times 2 + 3 \\times 6}{5} = \\frac{22}{5}$"
+            },
+            {
+              "left": "On divise par",
+              "right": "La somme des coefficients"
+            },
+            {
+              "left": "Barycentre partiel",
+              "right": "Remplace un groupe de points"
+            }
+          ],
+          "explanation": "Chaque coordonnée du barycentre est une moyenne pondérée : $x_G = \\frac{2 \\times 1 + 3 \\times 4}{5} = \\frac{14}{5}$ et $y_G = \\frac{2 \\times 2 + 3 \\times 6}{5} = \\frac{22}{5}$. On n'oublie pas de diviser par la somme des coefficients. Un barycentre partiel peut remplacer un groupe de points."
         }
       ]
     },
@@ -883,6 +1051,38 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La somme des coefficients vaut $4 \\neq 0$ : on peut réduire au barycentre $G$ de $(A ; 1)$, $(B ; 2)$, $(C ; 1)$ et obtenir un cercle de centre $G$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la somme des carrés",
+          "stepTheme": "Retenir : relier la somme des carrés",
+          "stepBadge": "Retenir : relier la somme des carrés",
+          "paragraphText": "La ligne de niveau d'une somme pondérée de carrés de distances se trouve par réduction.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l02_barycentre_p04_relier",
+            "type": "match",
+            "prompt": "Lignes de niveau de $\\sum \\alpha_i MA_i^2$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ligne de niveau $k$ de $f$",
+                "right": "Points $M$ tels que $f(M) = k$"
+              },
+              {
+                "left": "$\\sum \\alpha_i MA_i^2$ réduite",
+                "right": "$(\\sum \\alpha_i) MG^2 + \\sum \\alpha_i GA_i^2$"
+              },
+              {
+                "left": "$\\sum \\alpha_i \\neq 0$",
+                "right": "Cercle, point ou ensemble vide"
+              },
+              {
+                "left": "$\\sum \\alpha_i = 0$",
+                "right": "Une droite"
+              }
+            ],
+            "explanation": "La ligne de niveau $k$ de $f$ est l'ensemble des points $M$ tels que $f(M) = k$. Si $\\sum \\alpha_i \\neq 0$, on réduit au barycentre : $\\sum \\alpha_i MA_i^2 = (\\sum \\alpha_i) MG^2 + \\sum \\alpha_i GA_i^2$, et l'ensemble est un cercle, un point ou vide. Si $\\sum \\alpha_i = 0$, on obtient une droite."
+          }
         }
       ],
       "exercises": [
@@ -963,6 +1163,30 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La somme des coefficients vaut $4 \\neq 0$ : on peut réduire au barycentre $G$ de $(A ; 1)$, $(B ; 2)$, $(C ; 1)$ et obtenir un cercle de centre $G$."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l02_barycentre_p04_relier",
+          "type": "match",
+          "prompt": "Lignes de niveau de $\\sum \\alpha_i MA_i^2$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ligne de niveau $k$ de $f$",
+              "right": "Points $M$ tels que $f(M) = k$"
+            },
+            {
+              "left": "$\\sum \\alpha_i MA_i^2$ réduite",
+              "right": "$(\\sum \\alpha_i) MG^2 + \\sum \\alpha_i GA_i^2$"
+            },
+            {
+              "left": "$\\sum \\alpha_i \\neq 0$",
+              "right": "Cercle, point ou ensemble vide"
+            },
+            {
+              "left": "$\\sum \\alpha_i = 0$",
+              "right": "Une droite"
+            }
+          ],
+          "explanation": "La ligne de niveau $k$ de $f$ est l'ensemble des points $M$ tels que $f(M) = k$. Si $\\sum \\alpha_i \\neq 0$, on réduit au barycentre : $\\sum \\alpha_i MA_i^2 = (\\sum \\alpha_i) MG^2 + \\sum \\alpha_i GA_i^2$, et l'ensemble est un cercle, un point ou vide. Si $\\sum \\alpha_i = 0$, on obtient une droite."
         }
       ]
     },
@@ -1122,6 +1346,38 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Une mesure nulle signifie que $\\overrightarrow{MA}$ et $\\overrightarrow{MB}$ sont colinéaires de même sens : $M$ est sur $(AB)$ mais en dehors de $[AB]$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier rapports et angles",
+          "stepTheme": "Retenir : relier rapports et angles",
+          "stepBadge": "Retenir : relier rapports et angles",
+          "paragraphText": "D'autres lignes de niveau portent sur un rapport de distances ou un angle.\nAvant de continuer, vérifie que tu sais relier chaque condition à l'ensemble obtenu, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l02_barycentre_p05_relier",
+            "type": "match",
+            "prompt": "Lignes de niveau du rapport $\\frac{MA}{MB}$ et de la mesure de $(\\overrightarrow{MA}, \\overrightarrow{MB})$ : relie chaque condition à l'ensemble obtenu.",
+            "pairs": [
+              {
+                "left": "$\\frac{MA}{MB} = 1$",
+                "right": "Médiatrice de $[AB]$"
+              },
+              {
+                "left": "$\\frac{MA}{MB} = k$, $k \\neq 1$",
+                "right": "Cercle de diamètre $[G_1G_2]$"
+              },
+              {
+                "left": "Mesure de l'angle égale à $0$",
+                "right": "Droite $(AB)$ privée de $[AB]$"
+              },
+              {
+                "left": "Mesure $\\alpha$, ni $0$ ni $\\pi$",
+                "right": "Arc de cercle sans $A$ ni $B$"
+              }
+            ],
+            "explanation": "Si $\\frac{MA}{MB} = 1$, $M$ décrit la médiatrice de $[AB]$ ; sinon, le cercle de diamètre $[G_1G_2]$. Si la mesure de l'angle vaut $0$, on obtient la droite $(AB)$ privée du segment $[AB]$ ; pour une autre mesure que $0$ et $\\pi$, un arc de cercle privé de $A$ et $B$."
+          }
         }
       ],
       "exercises": [
@@ -1202,6 +1458,30 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Une mesure nulle signifie que $\\overrightarrow{MA}$ et $\\overrightarrow{MB}$ sont colinéaires de même sens : $M$ est sur $(AB)$ mais en dehors de $[AB]$."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l02_barycentre_p05_relier",
+          "type": "match",
+          "prompt": "Lignes de niveau du rapport $\\frac{MA}{MB}$ et de la mesure de $(\\overrightarrow{MA}, \\overrightarrow{MB})$ : relie chaque condition à l'ensemble obtenu.",
+          "pairs": [
+            {
+              "left": "$\\frac{MA}{MB} = 1$",
+              "right": "Médiatrice de $[AB]$"
+            },
+            {
+              "left": "$\\frac{MA}{MB} = k$, $k \\neq 1$",
+              "right": "Cercle de diamètre $[G_1G_2]$"
+            },
+            {
+              "left": "Mesure de l'angle égale à $0$",
+              "right": "Droite $(AB)$ privée de $[AB]$"
+            },
+            {
+              "left": "Mesure $\\alpha$, ni $0$ ni $\\pi$",
+              "right": "Arc de cercle sans $A$ ni $B$"
+            }
+          ],
+          "explanation": "Si $\\frac{MA}{MB} = 1$, $M$ décrit la médiatrice de $[AB]$ ; sinon, le cercle de diamètre $[G_1G_2]$. Si la mesure de l'angle vaut $0$, on obtient la droite $(AB)$ privée du segment $[AB]$ ; pour une autre mesure que $0$ et $\\pi$, un arc de cercle privé de $A$ et $B$."
         }
       ]
     },
@@ -1357,6 +1637,38 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La réduction donne $\\sum \\alpha_i MA_i^2 = (\\sum \\alpha_i) MG^2 + \\sum \\alpha_i GA_i^2$ : c'est la formule centrale de la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier centre de gravité et bilan",
+          "stepTheme": "Retenir : relier centre de gravité et bilan",
+          "stepBadge": "Retenir : relier centre de gravité et bilan",
+          "paragraphText": "Le barycentre partiel permet de trouver le centre de gravité d'un solide.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l02_barycentre_p06_relier",
+            "type": "match",
+            "prompt": "Centre de gravité d'un solide homogène et bilan de la leçon : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Centre de gravité d'un solide",
+                "right": "Barycentre des centres partiels"
+              },
+              {
+                "left": "Coefficient de chaque partie",
+                "right": "Son volume"
+              },
+              {
+                "left": "Première étape",
+                "right": "Découper le solide"
+              },
+              {
+                "left": "Outil central de la leçon",
+                "right": "La réduction au barycentre"
+              }
+            ],
+            "explanation": "Pour trouver le centre de gravité d'un solide homogène, on le découpe en parties de centres connus, on affecte chaque centre partiel de son volume, puis on applique le barycentre partiel. Toute la leçon repose sur la réduction au barycentre."
+          }
         }
       ],
       "exercises": [
@@ -1437,6 +1749,30 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La réduction donne $\\sum \\alpha_i MA_i^2 = (\\sum \\alpha_i) MG^2 + \\sum \\alpha_i GA_i^2$ : c'est la formule centrale de la leçon."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l02_barycentre_p06_relier",
+          "type": "match",
+          "prompt": "Centre de gravité d'un solide homogène et bilan de la leçon : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Centre de gravité d'un solide",
+              "right": "Barycentre des centres partiels"
+            },
+            {
+              "left": "Coefficient de chaque partie",
+              "right": "Son volume"
+            },
+            {
+              "left": "Première étape",
+              "right": "Découper le solide"
+            },
+            {
+              "left": "Outil central de la leçon",
+              "right": "La réduction au barycentre"
+            }
+          ],
+          "explanation": "Pour trouver le centre de gravité d'un solide homogène, on le découpe en parties de centres connus, on affecte chaque centre partiel de son volume, puis on applique le barycentre partiel. Toute la leçon repose sur la réduction au barycentre."
         }
       ]
     }

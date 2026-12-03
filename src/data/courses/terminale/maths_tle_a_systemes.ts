@@ -169,6 +169,38 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "On calcule $-1 + (-2) = -3$ : la deuxième équation est bien vérifiée."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la substitution",
+          "stepTheme": "Retenir : relier la substitution",
+          "stepBadge": "Retenir : relier la substitution",
+          "paragraphText": "La substitution résout un système en remplaçant une inconnue.\nAvant de continuer, vérifie que tu sais relier chaque étape à son résultat, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p01_relier",
+            "type": "match",
+            "prompt": "Système $x - 2y = 3$ et $x + y = -3$ résolu par substitution : relie chaque étape à son résultat.",
+            "pairs": [
+              {
+                "left": "$x$ tiré de la 1re équation",
+                "right": "$x = 3 + 2y$"
+              },
+              {
+                "left": "Après remplacement",
+                "right": "$3y = -6$"
+              },
+              {
+                "left": "Valeur de $y$",
+                "right": "$-2$"
+              },
+              {
+                "left": "Couple solution $(x ; y)$",
+                "right": "$(-1 ; -2)$"
+              }
+            ],
+            "explanation": "De $x - 2y = 3$, on tire $x = 3 + 2y$. En remplaçant dans $x + y = -3$, on obtient $3 + 3y = -3$, soit $3y = -6$ et $y = -2$. Puis $x = 3 + 2 \\times (-2) = -1$. Le couple solution est $(-1 ; -2)$, dans cet ordre."
+          }
         }
       ],
       "exercises": [
@@ -249,6 +281,30 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "On calcule $-1 + (-2) = -3$ : la deuxième équation est bien vérifiée."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p01_relier",
+          "type": "match",
+          "prompt": "Système $x - 2y = 3$ et $x + y = -3$ résolu par substitution : relie chaque étape à son résultat.",
+          "pairs": [
+            {
+              "left": "$x$ tiré de la 1re équation",
+              "right": "$x = 3 + 2y$"
+            },
+            {
+              "left": "Après remplacement",
+              "right": "$3y = -6$"
+            },
+            {
+              "left": "Valeur de $y$",
+              "right": "$-2$"
+            },
+            {
+              "left": "Couple solution $(x ; y)$",
+              "right": "$(-1 ; -2)$"
+            }
+          ],
+          "explanation": "De $x - 2y = 3$, on tire $x = 3 + 2y$. En remplaçant dans $x + y = -3$, on obtient $3 + 3y = -3$, soit $3y = -6$ et $y = -2$. Puis $x = 3 + 2 \\times (-2) = -1$. Le couple solution est $(-1 ; -2)$, dans cet ordre."
         }
       ]
     },
@@ -402,6 +458,38 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "On retrouve $x = -1$ et $y = -2$, exactement comme par substitution."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la combinaison",
+          "stepTheme": "Retenir : relier la combinaison",
+          "stepBadge": "Retenir : relier la combinaison",
+          "paragraphText": "La combinaison élimine une inconnue en additionnant les équations.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p02_relier",
+            "type": "match",
+            "prompt": "Système $x - 2y = 3$ et $x + y = -3$ résolu par combinaison : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "1re équation multipliée par $-1$",
+                "right": "$-x + 2y = -3$"
+              },
+              {
+                "left": "Somme membre à membre",
+                "right": "$3y = -6$"
+              },
+              {
+                "left": "Multiplier une équation",
+                "right": "Multiplier tous ses termes"
+              },
+              {
+                "left": "Substitution et combinaison",
+                "right": "Même couple solution"
+              }
+            ],
+            "explanation": "On multiplie la première équation par $-1$ : $-x + 2y = -3$. En l'additionnant à $x + y = -3$, les $x$ s'éliminent : $3y = -6$. Quand on multiplie une équation, on multiplie tous ses termes. Les deux méthodes donnent le même couple $(-1 ; -2)$."
+          }
         }
       ],
       "exercises": [
@@ -482,6 +570,30 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "On retrouve $x = -1$ et $y = -2$, exactement comme par substitution."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p02_relier",
+          "type": "match",
+          "prompt": "Système $x - 2y = 3$ et $x + y = -3$ résolu par combinaison : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "1re équation multipliée par $-1$",
+              "right": "$-x + 2y = -3$"
+            },
+            {
+              "left": "Somme membre à membre",
+              "right": "$3y = -6$"
+            },
+            {
+              "left": "Multiplier une équation",
+              "right": "Multiplier tous ses termes"
+            },
+            {
+              "left": "Substitution et combinaison",
+              "right": "Même couple solution"
+            }
+          ],
+          "explanation": "On multiplie la première équation par $-1$ : $-x + 2y = -3$. En l'additionnant à $x + y = -3$, les $x$ s'éliminent : $3y = -6$. Quand on multiplie une équation, on multiplie tous ses termes. Les deux méthodes donnent le même couple $(-1 ; -2)$."
         }
       ]
     },
@@ -639,6 +751,38 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "$x = e^{\\frac{1}{2}}$ et $y = e^3$, dans l'ordre $(x ; y)$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les systèmes en logarithmes",
+          "stepTheme": "Retenir : relier les systèmes en logarithmes",
+          "stepBadge": "Retenir : relier les systèmes en logarithmes",
+          "paragraphText": "Un changement de variables ramène un système en logarithmes à un système linéaire.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p03_relier",
+            "type": "match",
+            "prompt": "Système en $\\ln x$ et $\\ln y$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Contraintes",
+                "right": "$x > 0$ et $y > 0$"
+              },
+              {
+                "left": "Changement de variables",
+                "right": "$X = \\ln x$ et $Y = \\ln y$"
+              },
+              {
+                "left": "$\\ln x = \\frac{1}{2}$",
+                "right": "$x = e^{\\frac{1}{2}}$"
+              },
+              {
+                "left": "$\\ln y = 3$",
+                "right": "$y = e^3$"
+              }
+            ],
+            "explanation": "On pose d'abord $x > 0$ et $y > 0$, puis $X = \\ln x$ et $Y = \\ln y$ : le système devient linéaire. Après résolution, on revient aux inconnues de départ : $\\ln x = \\frac{1}{2}$ donne $x = e^{\\frac{1}{2}}$, et $\\ln y = 3$ donne $y = e^3$."
+          }
         }
       ],
       "exercises": [
@@ -719,6 +863,30 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "$x = e^{\\frac{1}{2}}$ et $y = e^3$, dans l'ordre $(x ; y)$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p03_relier",
+          "type": "match",
+          "prompt": "Système en $\\ln x$ et $\\ln y$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Contraintes",
+              "right": "$x > 0$ et $y > 0$"
+            },
+            {
+              "left": "Changement de variables",
+              "right": "$X = \\ln x$ et $Y = \\ln y$"
+            },
+            {
+              "left": "$\\ln x = \\frac{1}{2}$",
+              "right": "$x = e^{\\frac{1}{2}}$"
+            },
+            {
+              "left": "$\\ln y = 3$",
+              "right": "$y = e^3$"
+            }
+          ],
+          "explanation": "On pose d'abord $x > 0$ et $y > 0$, puis $X = \\ln x$ et $Y = \\ln y$ : le système devient linéaire. Après résolution, on revient aux inconnues de départ : $\\ln x = \\frac{1}{2}$ donne $x = e^{\\frac{1}{2}}$, et $\\ln y = 3$ donne $y = e^3$."
         }
       ]
     },
@@ -876,6 +1044,38 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "$x = \\ln 2$ et $y = 0$ : le couple solution est $(\\ln 2 ; 0)$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les systèmes en exponentielles",
+          "stepTheme": "Retenir : relier les systèmes en exponentielles",
+          "stepBadge": "Retenir : relier les systèmes en exponentielles",
+          "paragraphText": "Un système en exponentielles se résout aussi par changement de variables.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p04_relier",
+            "type": "match",
+            "prompt": "Système en $e^x$ et $e^y$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Changement de variables",
+                "right": "$X = e^x$ et $Y = e^y$"
+              },
+              {
+                "left": "Contraintes sur $X$ et $Y$",
+                "right": "Strictement positifs"
+              },
+              {
+                "left": "$e^x = 2$",
+                "right": "$x = \\ln 2$"
+              },
+              {
+                "left": "$e^y = 1$",
+                "right": "$y = 0$"
+              }
+            ],
+            "explanation": "On pose $X = e^x$ et $Y = e^y$, qui doivent être strictement positifs ; le système devient linéaire. On revient ensuite par le logarithme : $e^x = 2$ donne $x = \\ln 2$, et $e^y = 1$ donne $y = \\ln 1 = 0$, et non $y = 1$."
+          }
         }
       ],
       "exercises": [
@@ -956,6 +1156,30 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "$x = \\ln 2$ et $y = 0$ : le couple solution est $(\\ln 2 ; 0)$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p04_relier",
+          "type": "match",
+          "prompt": "Système en $e^x$ et $e^y$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Changement de variables",
+              "right": "$X = e^x$ et $Y = e^y$"
+            },
+            {
+              "left": "Contraintes sur $X$ et $Y$",
+              "right": "Strictement positifs"
+            },
+            {
+              "left": "$e^x = 2$",
+              "right": "$x = \\ln 2$"
+            },
+            {
+              "left": "$e^y = 1$",
+              "right": "$y = 0$"
+            }
+          ],
+          "explanation": "On pose $X = e^x$ et $Y = e^y$, qui doivent être strictement positifs ; le système devient linéaire. On revient ensuite par le logarithme : $e^x = 2$ donne $x = \\ln 2$, et $e^y = 1$ donne $y = \\ln 1 = 0$, et non $y = 1$."
         }
       ]
     },
@@ -1113,6 +1337,38 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le couple $(0 ; 0)$ est solution de $(I)$ : le demi-plan solution est celui qui contient $O$, et il est ouvert car l'inégalité est stricte."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le demi-plan solution",
+          "stepTheme": "Retenir : relier le demi-plan solution",
+          "stepBadge": "Retenir : relier le demi-plan solution",
+          "paragraphText": "Une inéquation à deux inconnues se résout graphiquement.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p05_relier",
+            "type": "match",
+            "prompt": "Inéquation $ax + by + c > 0$ dans $\\mathbb{R} \\times \\mathbb{R}$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Droite frontière",
+                "right": "$ax + by + c = 0$"
+              },
+              {
+                "left": "Inégalité stricte",
+                "right": "Demi-plan ouvert"
+              },
+              {
+                "left": "Inégalité large",
+                "right": "Demi-plan fermé"
+              },
+              {
+                "left": "Point test",
+                "right": "Choisi hors de la droite"
+              }
+            ],
+            "explanation": "On trace la droite frontière $ax + by + c = 0$, puis on teste un point hors de cette droite, souvent l'origine. On garde le demi-plan qui convient : ouvert (sans la droite) pour une inégalité stricte, fermé (avec la droite) pour une inégalité large."
+          }
         }
       ],
       "exercises": [
@@ -1193,6 +1449,30 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le couple $(0 ; 0)$ est solution de $(I)$ : le demi-plan solution est celui qui contient $O$, et il est ouvert car l'inégalité est stricte."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p05_relier",
+          "type": "match",
+          "prompt": "Inéquation $ax + by + c > 0$ dans $\\mathbb{R} \\times \\mathbb{R}$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Droite frontière",
+              "right": "$ax + by + c = 0$"
+            },
+            {
+              "left": "Inégalité stricte",
+              "right": "Demi-plan ouvert"
+            },
+            {
+              "left": "Inégalité large",
+              "right": "Demi-plan fermé"
+            },
+            {
+              "left": "Point test",
+              "right": "Choisi hors de la droite"
+            }
+          ],
+          "explanation": "On trace la droite frontière $ax + by + c = 0$, puis on teste un point hors de cette droite, souvent l'origine. On garde le demi-plan qui convient : ouvert (sans la droite) pour une inégalité stricte, fermé (avec la droite) pour une inégalité large."
         }
       ]
     },
@@ -1349,6 +1629,38 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La solution du système est l'intersection $(H)$ de $(H_1)$ et de $(H_2)$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les systèmes d'inéquations",
+          "stepTheme": "Retenir : relier les systèmes d'inéquations",
+          "stepBadge": "Retenir : relier les systèmes d'inéquations",
+          "paragraphText": "Un système d'inéquations se résout inéquation par inéquation.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p06_relier",
+            "type": "match",
+            "prompt": "Système $2x - y + 1 < 0$ et $x - 2y + 4 \\geq 0$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Solutions du système",
+                "right": "Intersection des demi-plans"
+              },
+              {
+                "left": "Origine dans $2x - y + 1 < 0$",
+                "right": "Pas solution : on obtient $1$"
+              },
+              {
+                "left": "Origine dans $x - 2y + 4 \\geq 0$",
+                "right": "Solution : on obtient $4$"
+              },
+              {
+                "left": "Réunion des demi-plans",
+                "right": "Erreur à éviter"
+              }
+            ],
+            "explanation": "On résout chaque inéquation séparément, puis on prend l'intersection des demi-plans. Avec l'origine, $2x - y + 1$ vaut $1$, qui n'est pas négatif : l'origine n'est pas solution de la première ; $x - 2y + 4$ vaut $4 \\geq 0$ : elle est solution de la seconde. Prendre la réunion serait faux."
+          }
         }
       ],
       "exercises": [
@@ -1429,6 +1741,30 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La solution du système est l'intersection $(H)$ de $(H_1)$ et de $(H_2)$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p06_relier",
+          "type": "match",
+          "prompt": "Système $2x - y + 1 < 0$ et $x - 2y + 4 \\geq 0$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Solutions du système",
+              "right": "Intersection des demi-plans"
+            },
+            {
+              "left": "Origine dans $2x - y + 1 < 0$",
+              "right": "Pas solution : on obtient $1$"
+            },
+            {
+              "left": "Origine dans $x - 2y + 4 \\geq 0$",
+              "right": "Solution : on obtient $4$"
+            },
+            {
+              "left": "Réunion des demi-plans",
+              "right": "Erreur à éviter"
+            }
+          ],
+          "explanation": "On résout chaque inéquation séparément, puis on prend l'intersection des demi-plans. Avec l'origine, $2x - y + 1$ vaut $1$, qui n'est pas négatif : l'origine n'est pas solution de la première ; $x - 2y + 4$ vaut $4 \\geq 0$ : elle est solution de la seconde. Prendre la réunion serait faux."
         }
       ]
     },
@@ -1582,6 +1918,38 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Conclusion : Willy a gagné 16 parties et Kévin en a gagné 10."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la modélisation",
+          "stepTheme": "Retenir : relier la modélisation",
+          "stepBadge": "Retenir : relier la modélisation",
+          "paragraphText": "Un problème concret se traduit en système.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p07_relier",
+            "type": "match",
+            "prompt": "Willy et Kévin jouent 26 parties d'awalé sans nul ; 5 points par victoire de Willy, 8 par victoire de Kévin, même total. Relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Nombre total de parties",
+                "right": "$x + y = 26$"
+              },
+              {
+                "left": "Égalité des points",
+                "right": "$5x - 8y = 0$"
+              },
+              {
+                "left": "Parties gagnées par Kévin",
+                "right": "$y = 10$"
+              },
+              {
+                "left": "Parties gagnées par Willy",
+                "right": "$x = 16$"
+              }
+            ],
+            "explanation": "Avec $x$ et $y$ les parties gagnées par Willy et Kévin : $x + y = 26$ et $5x = 8y$, soit $5x - 8y = 0$. Par combinaison, $-13y = -130$, donc $y = 10$, puis $x = 16$. Willy a gagné 16 parties et Kévin 10."
+          }
         }
       ],
       "exercises": [
@@ -1662,6 +2030,30 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Conclusion : Willy a gagné 16 parties et Kévin en a gagné 10."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p07_relier",
+          "type": "match",
+          "prompt": "Willy et Kévin jouent 26 parties d'awalé sans nul ; 5 points par victoire de Willy, 8 par victoire de Kévin, même total. Relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Nombre total de parties",
+              "right": "$x + y = 26$"
+            },
+            {
+              "left": "Égalité des points",
+              "right": "$5x - 8y = 0$"
+            },
+            {
+              "left": "Parties gagnées par Kévin",
+              "right": "$y = 10$"
+            },
+            {
+              "left": "Parties gagnées par Willy",
+              "right": "$x = 16$"
+            }
+          ],
+          "explanation": "Avec $x$ et $y$ les parties gagnées par Willy et Kévin : $x + y = 26$ et $5x = 8y$, soit $5x - 8y = 0$. Par combinaison, $-13y = -130$, donc $y = 10$, puis $x = 16$. Willy a gagné 16 parties et Kévin 10."
         }
       ]
     },
@@ -1818,6 +2210,38 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Deux signes pour $x$ et deux signes pour $y$ : $(e^2 ; 1)$, $(e^2 ; -1)$, $(-e^2 ; 1)$ et $(-e^2 ; -1)$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les systèmes particuliers",
+          "stepTheme": "Retenir : relier les systèmes particuliers",
+          "stepBadge": "Retenir : relier les systèmes particuliers",
+          "paragraphText": "Les systèmes mêlant ln ou exp demandent des précautions.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_relier",
+            "type": "match",
+            "prompt": "Systèmes particuliers avec ln et exp : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Condition pour $\\ln x$",
+                "right": "$x > 0$"
+              },
+              {
+                "left": "Condition pour $\\ln x^2$",
+                "right": "$x \\neq 0$"
+              },
+              {
+                "left": "$x^2 = e^4$",
+                "right": "$x = e^2$ ou $x = -e^2$"
+              },
+              {
+                "left": "$e^x (1 + e) = 1$",
+                "right": "$x = -\\ln(1 + e)$"
+              }
+            ],
+            "explanation": "$\\ln x$ exige $x > 0$, mais $\\ln x^2$ seulement $x \\neq 0$. Quand l'inconnue est au carré, il faut garder les deux signes : $x^2 = e^4$ donne $x = e^2$ ou $x = -e^2$. De $e^x (1 + e) = 1$, on tire $x = -\\ln(1 + e)$."
+          }
         }
       ],
       "exercises": [
@@ -1898,6 +2322,30 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Deux signes pour $x$ et deux signes pour $y$ : $(e^2 ; 1)$, $(e^2 ; -1)$, $(-e^2 ; 1)$ et $(-e^2 ; -1)$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_relier",
+          "type": "match",
+          "prompt": "Systèmes particuliers avec ln et exp : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Condition pour $\\ln x$",
+              "right": "$x > 0$"
+            },
+            {
+              "left": "Condition pour $\\ln x^2$",
+              "right": "$x \\neq 0$"
+            },
+            {
+              "left": "$x^2 = e^4$",
+              "right": "$x = e^2$ ou $x = -e^2$"
+            },
+            {
+              "left": "$e^x (1 + e) = 1$",
+              "right": "$x = -\\ln(1 + e)$"
+            }
+          ],
+          "explanation": "$\\ln x$ exige $x > 0$, mais $\\ln x^2$ seulement $x \\neq 0$. Quand l'inconnue est au carré, il faut garder les deux signes : $x^2 = e^4$ donne $x = e^2$ ou $x = -e^2$. De $e^x (1 + e) = 1$, on tire $x = -\\ln(1 + e)$."
         }
       ]
     }
