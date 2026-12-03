@@ -162,6 +162,38 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
             "correctAnswerIndex": 2,
             "explanation": "L'affirmation est classée fausse : les cités marchandes sont des XVIe-XVIIIe siècles."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les cités marchandes",
+          "stepTheme": "Retenir : relier les cités marchandes",
+          "stepBadge": "Retenir : relier les cités marchandes",
+          "paragraphText": "Avant la colonisation, des cités marchandes vivent du commerce.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p01_relier",
+            "type": "match",
+            "prompt": "La phase précoloniale de l'urbanisation du pays : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Kong, Odienné, Bondoukou",
+                "right": "Cités marchandes précoloniales"
+              },
+              {
+                "left": "Routes commerciales",
+                "right": "Reliaient le Soudan au sud forestier"
+              },
+              {
+                "left": "Or, sel et étoffes",
+                "right": "Apportés par les gens du Nord"
+              },
+              {
+                "left": "Cola",
+                "right": "Recherchée dans le sud forestier"
+              }
+            ],
+            "explanation": "Kong, Odienné, Bondoukou, Séguéla et Bouna sont des cités marchandes nées le long des routes commerciales entre le Soudan et le sud forestier. Les gens du Nord y apportaient or, sel et étoffes pour obtenir la cola. C'est la première des trois phases de l'urbanisation : précoloniale, coloniale, postcoloniale."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           ],
           "correctAnswerIndex": 2,
           "explanation": "L'affirmation est classée fausse : les cités marchandes sont des XVIe-XVIIIe siècles."
+        },
+        {
+          "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p01_relier",
+          "type": "match",
+          "prompt": "La phase précoloniale de l'urbanisation du pays : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Kong, Odienné, Bondoukou",
+              "right": "Cités marchandes précoloniales"
+            },
+            {
+              "left": "Routes commerciales",
+              "right": "Reliaient le Soudan au sud forestier"
+            },
+            {
+              "left": "Or, sel et étoffes",
+              "right": "Apportés par les gens du Nord"
+            },
+            {
+              "left": "Cola",
+              "right": "Recherchée dans le sud forestier"
+            }
+          ],
+          "explanation": "Kong, Odienné, Bondoukou, Séguéla et Bouna sont des cités marchandes nées le long des routes commerciales entre le Soudan et le sud forestier. Les gens du Nord y apportaient or, sel et étoffes pour obtenir la cola. C'est la première des trois phases de l'urbanisation : précoloniale, coloniale, postcoloniale."
         }
       ]
     },
@@ -390,6 +446,38 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
             "correctAnswerIndex": 2,
             "explanation": "Côte commerciale et intérieur militaire : c'est la double empreinte coloniale décrite par la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la phase coloniale",
+          "stepTheme": "Retenir : relier la phase coloniale",
+          "stepBadge": "Retenir : relier la phase coloniale",
+          "paragraphText": "Pendant la colonisation, de nouvelles villes apparaissent sur la côte et à l'intérieur.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p02_relier",
+            "type": "match",
+            "prompt": "La phase coloniale de l'urbanisation du pays : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Grand-Bassam, Assinie",
+                "right": "Centres urbains de la côte"
+              },
+              {
+                "left": "Postes militaires",
+                "right": "Sécuriser l'intérieur du pays"
+              },
+              {
+                "left": "Commerce",
+                "right": "Moteur des villes coloniales"
+              },
+              {
+                "left": "Explosion urbaine",
+                "right": "Phase postcoloniale"
+              }
+            ],
+            "explanation": "La colonisation crée des centres urbains sur la côte (Assinie, Grand-Bassam, Bingerville, Dabou), car les Européens veulent commercer. À l'intérieur, les postes militaires sécurisent le pays. Le fait urbain apparaît vraiment à cette période, mais l'explosion urbaine n'arrive qu'après l'indépendance."
+          }
         }
       ],
       "exercises": [
@@ -470,6 +558,30 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           ],
           "correctAnswerIndex": 2,
           "explanation": "Côte commerciale et intérieur militaire : c'est la double empreinte coloniale décrite par la leçon."
+        },
+        {
+          "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p02_relier",
+          "type": "match",
+          "prompt": "La phase coloniale de l'urbanisation du pays : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Grand-Bassam, Assinie",
+              "right": "Centres urbains de la côte"
+            },
+            {
+              "left": "Postes militaires",
+              "right": "Sécuriser l'intérieur du pays"
+            },
+            {
+              "left": "Commerce",
+              "right": "Moteur des villes coloniales"
+            },
+            {
+              "left": "Explosion urbaine",
+              "right": "Phase postcoloniale"
+            }
+          ],
+          "explanation": "La colonisation crée des centres urbains sur la côte (Assinie, Grand-Bassam, Bingerville, Dabou), car les Européens veulent commercer. À l'intérieur, les postes militaires sécurisent le pays. Le fait urbain apparaît vraiment à cette période, mais l'explosion urbaine n'arrive qu'après l'indépendance."
         }
       ]
     },
@@ -618,6 +730,38 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
             "correctAnswerIndex": 2,
             "explanation": "Sylvain souligne une population encore peu importante et essentiellement agricole : taille et prédominance du secondaire font défaut."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les critères de la ville",
+          "stepTheme": "Retenir : relier les critères de la ville",
+          "stepBadge": "Retenir : relier les critères de la ville",
+          "paragraphText": "Après l'indépendance, l'urbanisation se généralise et la ville a une définition précise.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p03_relier",
+            "type": "match",
+            "prompt": "La phase postcoloniale et la définition de la ville dans le pays : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "4000 habitants",
+                "right": "Seuil démographique de la ville"
+              },
+              {
+                "left": "Secteur secondaire",
+                "right": "Activités qui doivent prédominer"
+              },
+              {
+                "left": "Statut administratif",
+                "right": "Troisième critère de la ville"
+              },
+              {
+                "left": "Écoles, hôpitaux, routes",
+                "right": "Équipements de l'explosion urbaine"
+              }
+            ],
+            "explanation": "Est une ville toute localité d'au moins 4000 habitants, où dominent les activités du secteur secondaire et qui a un statut administratif : les trois critères sont exigés. Après l'indépendance, l'explosion urbaine s'accompagne d'écoles, d'hôpitaux, de routes, de ponts et de marchés."
+          }
         }
       ],
       "exercises": [
@@ -698,6 +842,30 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           ],
           "correctAnswerIndex": 2,
           "explanation": "Sylvain souligne une population encore peu importante et essentiellement agricole : taille et prédominance du secondaire font défaut."
+        },
+        {
+          "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p03_relier",
+          "type": "match",
+          "prompt": "La phase postcoloniale et la définition de la ville dans le pays : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "4000 habitants",
+              "right": "Seuil démographique de la ville"
+            },
+            {
+              "left": "Secteur secondaire",
+              "right": "Activités qui doivent prédominer"
+            },
+            {
+              "left": "Statut administratif",
+              "right": "Troisième critère de la ville"
+            },
+            {
+              "left": "Écoles, hôpitaux, routes",
+              "right": "Équipements de l'explosion urbaine"
+            }
+          ],
+          "explanation": "Est une ville toute localité d'au moins 4000 habitants, où dominent les activités du secteur secondaire et qui a un statut administratif : les trois critères sont exigés. Après l'indépendance, l'explosion urbaine s'accompagne d'écoles, d'hôpitaux, de routes, de ponts et de marchés."
         }
       ]
     },
@@ -846,6 +1014,38 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
             "correctAnswerIndex": 2,
             "explanation": "Exode rural, immigration étrangère et excédent naturel alimentent la croissance des villes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les caractères de l'urbanisation",
+          "stepTheme": "Retenir : relier les caractères de l'urbanisation",
+          "stepBadge": "Retenir : relier les caractères de l'urbanisation",
+          "paragraphText": "L'urbanisation du pays est récente, accélérée et inégale.\nAvant de continuer, vérifie que tu sais relier chaque élément à son taux d'urbanisation, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p04_relier",
+            "type": "match",
+            "prompt": "Les caractères de l'urbanisation du pays : relie chaque élément à son taux d'urbanisation.",
+            "pairs": [
+              {
+                "left": "1961",
+                "right": "4 % d'urbanisation"
+              },
+              {
+                "left": "2000",
+                "right": "55 % d'urbanisation"
+              },
+              {
+                "left": "Zone forestière",
+                "right": "83,7 % d'urbanisation"
+              },
+              {
+                "left": "Zone de savane",
+                "right": "31,5 % d'urbanisation"
+              }
+            ],
+            "explanation": "Les vraies villes naissent après 1960 : l'urbanisation est récente. Elle est accélérée, de 4 % en 1961 à 55 % en 2000, grâce à l'exode rural et aux fêtes tournantes de l'indépendance. Elle est inégale : 83,7 % en zone forestière contre 31,5 % en zone de savane."
+          }
         }
       ],
       "exercises": [
@@ -926,6 +1126,30 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           ],
           "correctAnswerIndex": 2,
           "explanation": "Exode rural, immigration étrangère et excédent naturel alimentent la croissance des villes."
+        },
+        {
+          "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p04_relier",
+          "type": "match",
+          "prompt": "Les caractères de l'urbanisation du pays : relie chaque élément à son taux d'urbanisation.",
+          "pairs": [
+            {
+              "left": "1961",
+              "right": "4 % d'urbanisation"
+            },
+            {
+              "left": "2000",
+              "right": "55 % d'urbanisation"
+            },
+            {
+              "left": "Zone forestière",
+              "right": "83,7 % d'urbanisation"
+            },
+            {
+              "left": "Zone de savane",
+              "right": "31,5 % d'urbanisation"
+            }
+          ],
+          "explanation": "Les vraies villes naissent après 1960 : l'urbanisation est récente. Elle est accélérée, de 4 % en 1961 à 55 % en 2000, grâce à l'exode rural et aux fêtes tournantes de l'indépendance. Elle est inégale : 83,7 % en zone forestière contre 31,5 % en zone de savane."
         }
       ]
     },
@@ -1074,6 +1298,38 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
             "correctAnswerIndex": 2,
             "explanation": "Plus du quart de la population urbaine : c'est la mesure de la domination abidjanaise."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier Abidjan, ville géante",
+          "stepTheme": "Retenir : relier Abidjan, ville géante",
+          "stepBadge": "Retenir : relier Abidjan, ville géante",
+          "paragraphText": "Abidjan domine le réseau urbain par sa taille.\nAvant de continuer, vérifie que tu sais relier chaque chiffre ou lieu à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p05_relier",
+            "type": "match",
+            "prompt": "Abidjan, une ville géante : relie chaque chiffre ou lieu à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "6 millions",
+                "right": "Habitants d'Abidjan aujourd'hui"
+              },
+              {
+                "left": "2119 km²",
+                "right": "Superficie du district d'Abidjan"
+              },
+              {
+                "left": "Lagos",
+                "right": "Seule ville plus peuplée de la sous-région"
+              },
+              {
+                "left": "Plus du quart",
+                "right": "Part de la population urbaine à Abidjan"
+              }
+            ],
+            "explanation": "Abidjan compte aujourd'hui 6 millions d'habitants ; le district couvre 2119 km² avec 10 communes urbaines. En 1998, la ville regroupait déjà environ un cinquième de la population nationale. Elle concentre plus du quart de la population urbaine, mais reste derrière Lagos au Nigéria."
+          }
         }
       ],
       "exercises": [
@@ -1154,6 +1410,30 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           ],
           "correctAnswerIndex": 2,
           "explanation": "Plus du quart de la population urbaine : c'est la mesure de la domination abidjanaise."
+        },
+        {
+          "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p05_relier",
+          "type": "match",
+          "prompt": "Abidjan, une ville géante : relie chaque chiffre ou lieu à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "6 millions",
+              "right": "Habitants d'Abidjan aujourd'hui"
+            },
+            {
+              "left": "2119 km²",
+              "right": "Superficie du district d'Abidjan"
+            },
+            {
+              "left": "Lagos",
+              "right": "Seule ville plus peuplée de la sous-région"
+            },
+            {
+              "left": "Plus du quart",
+              "right": "Part de la population urbaine à Abidjan"
+            }
+          ],
+          "explanation": "Abidjan compte aujourd'hui 6 millions d'habitants ; le district couvre 2119 km² avec 10 communes urbaines. En 1998, la ville regroupait déjà environ un cinquième de la population nationale. Elle concentre plus du quart de la population urbaine, mais reste derrière Lagos au Nigéria."
         }
       ]
     },
@@ -1302,6 +1582,38 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
             "correctAnswerIndex": 2,
             "explanation": "Dépendance à tous les niveaux : c'est la conséquence de la macrocéphalie urbaine."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les fonctions d'Abidjan",
+          "stepTheme": "Retenir : relier les fonctions d'Abidjan",
+          "stepBadge": "Retenir : relier les fonctions d'Abidjan",
+          "paragraphText": "Abidjan commande tout le pays.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p06_relier",
+            "type": "match",
+            "prompt": "Les fonctions de la ville d'Abidjan : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Macrocéphalie urbaine",
+                "right": "Les autres villes dépendent d'une seule"
+              },
+              {
+                "left": "Port autonome",
+                "right": "Poumon de l'économie"
+              },
+              {
+                "left": "Présidence, primature",
+                "right": "Appareils de commandement"
+              },
+              {
+                "left": "Universités et centres de recherche",
+                "right": "Fonction culturelle"
+              }
+            ],
+            "explanation": "Abidjan exerce une macrocéphalie urbaine : les villes de l'intérieur dépendent d'elle à tous les niveaux. Capitale économique avec le port autonome et les sièges des institutions, elle abrite la présidence, la primature, les ministères et les ambassades, les grandes universités et centres de recherche, et sert de ville relais pour la sous-région."
+          }
         }
       ],
       "exercises": [
@@ -1382,6 +1694,30 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           ],
           "correctAnswerIndex": 2,
           "explanation": "Dépendance à tous les niveaux : c'est la conséquence de la macrocéphalie urbaine."
+        },
+        {
+          "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p06_relier",
+          "type": "match",
+          "prompt": "Les fonctions de la ville d'Abidjan : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Macrocéphalie urbaine",
+              "right": "Les autres villes dépendent d'une seule"
+            },
+            {
+              "left": "Port autonome",
+              "right": "Poumon de l'économie"
+            },
+            {
+              "left": "Présidence, primature",
+              "right": "Appareils de commandement"
+            },
+            {
+              "left": "Universités et centres de recherche",
+              "right": "Fonction culturelle"
+            }
+          ],
+          "explanation": "Abidjan exerce une macrocéphalie urbaine : les villes de l'intérieur dépendent d'elle à tous les niveaux. Capitale économique avec le port autonome et les sièges des institutions, elle abrite la présidence, la primature, les ministères et les ambassades, les grandes universités et centres de recherche, et sert de ville relais pour la sous-région."
         }
       ]
     },
@@ -1530,6 +1866,38 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
             "correctAnswerIndex": 2,
             "explanation": "Urbanisation accélérée et incontrôlée : c'est le diagnostic du ministre repris par la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les problèmes urbains du pays",
+          "stepTheme": "Retenir : relier les problèmes urbains du pays",
+          "stepBadge": "Retenir : relier les problèmes urbains du pays",
+          "paragraphText": "L'urbanisation du pays n'est pas maîtrisée et crée de nombreux problèmes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p07_relier",
+            "type": "match",
+            "prompt": "Les problèmes urbains du pays : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Un ménage urbain sur quatre",
+                "right": "Sans accès à l'eau potable"
+              },
+              {
+                "left": "58 % des ménages urbains",
+                "right": "Sans ramassage des ordures"
+              },
+              {
+                "left": "Échec de la planification",
+                "right": "Croissance urbaine non maîtrisée"
+              },
+              {
+                "left": "Délinquance juvénile, banditisme",
+                "right": "Pathologies sociales"
+              }
+            ],
+            "explanation": "La croissance de l'espace urbain n'est pas maîtrisée : la planification échoue. Les services de base sont en crise : un ménage urbain sur quatre n'a pas l'eau potable et 58 % n'ont pas de ramassage des ordures. S'y ajoutent la paupérisation et des pathologies sociales comme la délinquance juvénile, le banditisme et la criminalité."
+          }
         }
       ],
       "exercises": [
@@ -1610,6 +1978,30 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           ],
           "correctAnswerIndex": 2,
           "explanation": "Urbanisation accélérée et incontrôlée : c'est le diagnostic du ministre repris par la leçon."
+        },
+        {
+          "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p07_relier",
+          "type": "match",
+          "prompt": "Les problèmes urbains du pays : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Un ménage urbain sur quatre",
+              "right": "Sans accès à l'eau potable"
+            },
+            {
+              "left": "58 % des ménages urbains",
+              "right": "Sans ramassage des ordures"
+            },
+            {
+              "left": "Échec de la planification",
+              "right": "Croissance urbaine non maîtrisée"
+            },
+            {
+              "left": "Délinquance juvénile, banditisme",
+              "right": "Pathologies sociales"
+            }
+          ],
+          "explanation": "La croissance de l'espace urbain n'est pas maîtrisée : la planification échoue. Les services de base sont en crise : un ménage urbain sur quatre n'a pas l'eau potable et 58 % n'ont pas de ramassage des ordures. S'y ajoutent la paupérisation et des pathologies sociales comme la délinquance juvénile, le banditisme et la criminalité."
         }
       ]
     },
@@ -1758,6 +2150,38 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
             "correctAnswerIndex": 2,
             "explanation": "École, santé, espaces culturels et sportifs : c'est le contenu de la ville inclusive selon le ministre cité."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la gestion urbaine durable",
+          "stepTheme": "Retenir : relier la gestion urbaine durable",
+          "stepBadge": "Retenir : relier la gestion urbaine durable",
+          "paragraphText": "Gérer durablement la ville n'est pas l'affaire de l'État seul.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p08_relier",
+            "type": "match",
+            "prompt": "Vers une gestion urbaine durable : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Gouvernance urbaine",
+                "right": "Gestion participative de la cité"
+              },
+              {
+                "left": "Trois acteurs",
+                "right": "Pouvoirs publics, privé, société civile"
+              },
+              {
+                "left": "Transfert des compétences",
+                "right": "Vers les collectivités territoriales"
+              },
+              {
+                "left": "Ville durable",
+                "right": "Intelligente, productrice et inclusive"
+              }
+            ],
+            "explanation": "La gouvernance urbaine est une gestion participative qui associe les autorités publiques, le secteur privé et la société civile. Le développement urbain durable suppose le transfert effectif des compétences aux collectivités territoriales et des moyens renforcés pour les communes, notamment par le civisme fiscal. La ville durable est intelligente, productrice et inclusive."
+          }
         }
       ],
       "exercises": [
@@ -1838,6 +2262,30 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           ],
           "correctAnswerIndex": 2,
           "explanation": "École, santé, espaces culturels et sportifs : c'est le contenu de la ville inclusive selon le ministre cité."
+        },
+        {
+          "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p08_relier",
+          "type": "match",
+          "prompt": "Vers une gestion urbaine durable : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Gouvernance urbaine",
+              "right": "Gestion participative de la cité"
+            },
+            {
+              "left": "Trois acteurs",
+              "right": "Pouvoirs publics, privé, société civile"
+            },
+            {
+              "left": "Transfert des compétences",
+              "right": "Vers les collectivités territoriales"
+            },
+            {
+              "left": "Ville durable",
+              "right": "Intelligente, productrice et inclusive"
+            }
+          ],
+          "explanation": "La gouvernance urbaine est une gestion participative qui associe les autorités publiques, le secteur privé et la société civile. Le développement urbain durable suppose le transfert effectif des compétences aux collectivités territoriales et des moyens renforcés pour les communes, notamment par le civisme fiscal. La ville durable est intelligente, productrice et inclusive."
         }
       ]
     }
