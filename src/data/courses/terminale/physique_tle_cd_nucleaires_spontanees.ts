@@ -165,6 +165,38 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Dans ᴬZX, A (nombre de masse) s'écrit en haut et Z (numéro atomique) en bas."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les nombres du noyau",
+          "stepTheme": "Retenir : relier les nombres du noyau",
+          "stepBadge": "Retenir : relier les nombres du noyau",
+          "paragraphText": "Un noyau se décrit avec quelques nombres qu'il ne faut pas confondre.\nAvant de continuer, vérifie que tu sais ce que représente chacun, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l18_nucleaires_spontanees_p01_relier",
+            "type": "match",
+            "prompt": "Noyau d'un atome : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Numéro atomique Z",
+                "right": "Nombre de protons"
+              },
+              {
+                "left": "Nombre de masse A",
+                "right": "Nombre de nucléons"
+              },
+              {
+                "left": "A − Z",
+                "right": "Nombre de neutrons"
+              },
+              {
+                "left": "Expérience de Rutherford",
+                "right": "L'atome est surtout du vide"
+              }
+            ],
+            "explanation": "Z compte les protons, A les nucléons (protons + neutrons), donc N = A − Z compte les neutrons. Dans l'expérience de Rutherford, la plupart des particules α traversent la feuille d'or : l'atome est lacunaire, avec un noyau minuscule."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Dans ᴬZX, A (nombre de masse) s'écrit en haut et Z (numéro atomique) en bas."
+        },
+        {
+          "id": "terminale_c_physique_l18_nucleaires_spontanees_p01_relier",
+          "type": "match",
+          "prompt": "Noyau d'un atome : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Numéro atomique Z",
+              "right": "Nombre de protons"
+            },
+            {
+              "left": "Nombre de masse A",
+              "right": "Nombre de nucléons"
+            },
+            {
+              "left": "A − Z",
+              "right": "Nombre de neutrons"
+            },
+            {
+              "left": "Expérience de Rutherford",
+              "right": "L'atome est surtout du vide"
+            }
+          ],
+          "explanation": "Z compte les protons, A les nucléons (protons + neutrons), donc N = A − Z compte les neutrons. Dans l'expérience de Rutherford, la plupart des particules α traversent la feuille d'or : l'atome est lacunaire, avec un noyau minuscule."
         }
       ]
     },
@@ -392,6 +448,38 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Même élément (Z = 6), mais A différent : ce sont deux nucléides distincts, isotopes l'un de l'autre."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier élément, nucléide et isotopes",
+          "stepTheme": "Retenir : relier élément, nucléide et isotopes",
+          "stepBadge": "Retenir : relier élément, nucléide et isotopes",
+          "paragraphText": "Élément, nucléide et isotope sont trois mots proches à bien distinguer.\nAvant de continuer, vérifie que tu sais relier chaque mot à sa définition, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l18_nucleaires_spontanees_p02_relier",
+            "type": "match",
+            "prompt": "Vocabulaire du noyau : relie chaque mot à sa définition.",
+            "pairs": [
+              {
+                "left": "Élément chimique",
+                "right": "Défini par Z seul"
+              },
+              {
+                "left": "Nucléide",
+                "right": "Défini par A et Z"
+              },
+              {
+                "left": "Isotopes",
+                "right": "Même Z, A différents"
+              },
+              {
+                "left": "Carbone 14",
+                "right": "Isotope radioactif du carbone"
+              }
+            ],
+            "explanation": "Un élément est défini par son numéro atomique Z ; un nucléide par le couple (A, Z). Des isotopes ont le même Z mais des A différents : ¹²C, ¹³C et ¹⁴C sont des isotopes du carbone, et seul le carbone 14 est radioactif."
+          }
         }
       ],
       "exercises": [
@@ -472,6 +560,30 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Même élément (Z = 6), mais A différent : ce sont deux nucléides distincts, isotopes l'un de l'autre."
+        },
+        {
+          "id": "terminale_c_physique_l18_nucleaires_spontanees_p02_relier",
+          "type": "match",
+          "prompt": "Vocabulaire du noyau : relie chaque mot à sa définition.",
+          "pairs": [
+            {
+              "left": "Élément chimique",
+              "right": "Défini par Z seul"
+            },
+            {
+              "left": "Nucléide",
+              "right": "Défini par A et Z"
+            },
+            {
+              "left": "Isotopes",
+              "right": "Même Z, A différents"
+            },
+            {
+              "left": "Carbone 14",
+              "right": "Isotope radioactif du carbone"
+            }
+          ],
+          "explanation": "Un élément est défini par son numéro atomique Z ; un nucléide par le couple (A, Z). Des isotopes ont le même Z mais des A différents : ¹²C, ¹³C et ¹⁴C sont des isotopes du carbone, et seul le carbone 14 est radioactif."
         }
       ]
     },
@@ -619,6 +731,38 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le nom de la radioactivité vient de la particule émise : β⁻ signifie émission d'un électron."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les émissions radioactives",
+          "stepTheme": "Retenir : relier les émissions radioactives",
+          "stepBadge": "Retenir : relier les émissions radioactives",
+          "paragraphText": "Chaque type de radioactivité émet une particule différente.\nAvant de continuer, vérifie que tu sais ce qu'est chacune, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l18_nucleaires_spontanees_p03_relier",
+            "type": "match",
+            "prompt": "Radioactivité : relie chaque émission à sa nature.",
+            "pairs": [
+              {
+                "left": "Particule α",
+                "right": "Noyau d'hélium (2 protons, 2 neutrons)"
+              },
+              {
+                "left": "Particule β⁻",
+                "right": "Un électron"
+              },
+              {
+                "left": "Particule β⁺",
+                "right": "Un positon"
+              },
+              {
+                "left": "Rayonnement γ",
+                "right": "Onde électromagnétique très énergétique"
+              }
+            ],
+            "explanation": "La particule α est un noyau d'hélium ; β⁻ est un électron et β⁺ un positon, de même masse mais de charges opposées ; γ n'est pas une particule matérielle mais un rayonnement électromagnétique de très haute fréquence."
+          }
         }
       ],
       "exercises": [
@@ -699,6 +843,30 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le nom de la radioactivité vient de la particule émise : β⁻ signifie émission d'un électron."
+        },
+        {
+          "id": "terminale_c_physique_l18_nucleaires_spontanees_p03_relier",
+          "type": "match",
+          "prompt": "Radioactivité : relie chaque émission à sa nature.",
+          "pairs": [
+            {
+              "left": "Particule α",
+              "right": "Noyau d'hélium (2 protons, 2 neutrons)"
+            },
+            {
+              "left": "Particule β⁻",
+              "right": "Un électron"
+            },
+            {
+              "left": "Particule β⁺",
+              "right": "Un positon"
+            },
+            {
+              "left": "Rayonnement γ",
+              "right": "Onde électromagnétique très énergétique"
+            }
+          ],
+          "explanation": "La particule α est un noyau d'hélium ; β⁻ est un électron et β⁺ un positon, de même masse mais de charges opposées ; γ n'est pas une particule matérielle mais un rayonnement électromagnétique de très haute fréquence."
         }
       ]
     },
@@ -852,6 +1020,38 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le noyau fils excité Y* se désexcite en émettant un photon γ : Y* → Y + γ, sans changement de A ni de Z."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier chaque radioactivité à son effet",
+          "stepTheme": "Retenir : relier chaque radioactivité à son effet",
+          "stepBadge": "Retenir : relier chaque radioactivité à son effet",
+          "paragraphText": "Conserver A et Z suffit pour prévoir le noyau fils.\nAvant de continuer, vérifie que tu sais ce que fait chaque désintégration, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l18_nucleaires_spontanees_p04_relier",
+            "type": "match",
+            "prompt": "Désintégrations radioactives : relie chaque cas à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Radioactivité α",
+                "right": "A diminue de 4, Z de 2"
+              },
+              {
+                "left": "Radioactivité β⁻",
+                "right": "Noyau trop riche en neutrons"
+              },
+              {
+                "left": "Radioactivité β⁺",
+                "right": "Noyau trop riche en protons"
+              },
+              {
+                "left": "Émission γ",
+                "right": "Désexcitation du noyau fils"
+              }
+            ],
+            "explanation": "En α, le noyau perd 4 nucléons dont 2 protons. En β⁻, un neutron excédentaire devient un proton ; en β⁺, un proton excédentaire devient un neutron. Le noyau fils, souvent formé excité, se désexcite en émettant un rayonnement γ."
+          }
         }
       ],
       "exercises": [
@@ -932,6 +1132,30 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le noyau fils excité Y* se désexcite en émettant un photon γ : Y* → Y + γ, sans changement de A ni de Z."
+        },
+        {
+          "id": "terminale_c_physique_l18_nucleaires_spontanees_p04_relier",
+          "type": "match",
+          "prompt": "Désintégrations radioactives : relie chaque cas à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Radioactivité α",
+              "right": "A diminue de 4, Z de 2"
+            },
+            {
+              "left": "Radioactivité β⁻",
+              "right": "Noyau trop riche en neutrons"
+            },
+            {
+              "left": "Radioactivité β⁺",
+              "right": "Noyau trop riche en protons"
+            },
+            {
+              "left": "Émission γ",
+              "right": "Désexcitation du noyau fils"
+            }
+          ],
+          "explanation": "En α, le noyau perd 4 nucléons dont 2 protons. En β⁻, un neutron excédentaire devient un proton ; en β⁺, un proton excédentaire devient un neutron. Le noyau fils, souvent formé excité, se désexcite en émettant un rayonnement γ."
         }
       ]
     },
@@ -1090,6 +1314,38 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Uranium 235 : 4,5 × 10⁹ ans ; carbone 14 : quelques milliers d'années ; soufre 30 : 3 min. (138 jours est la période du polonium 210.)"
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les formules de la décroissance",
+          "stepTheme": "Retenir : relier les formules de la décroissance",
+          "stepBadge": "Retenir : relier les formules de la décroissance",
+          "paragraphText": "La décroissance radioactive suit une loi exponentielle.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l18_nucleaires_spontanees_p05_relier",
+            "type": "match",
+            "prompt": "Décroissance radioactive : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Nombre de noyaux restants N",
+                "right": "N₀·e^(−λt)"
+              },
+              {
+                "left": "Demi-vie T",
+                "right": "ln 2/λ"
+              },
+              {
+                "left": "Constante radioactive λ",
+                "right": "Caractéristique du nucléide (s⁻¹)"
+              },
+              {
+                "left": "Après une demi-vie",
+                "right": "Il reste la moitié des noyaux"
+              }
+            ],
+            "explanation": "N = N₀·e^(−λt), où λ (en s⁻¹) caractérise le nucléide. La demi-vie T = ln 2/λ est la durée au bout de laquelle la moitié des noyaux s'est désintégrée ; elle ne dépend pas de la taille de l'échantillon."
+          }
         }
       ],
       "exercises": [
@@ -1170,6 +1426,30 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Uranium 235 : 4,5 × 10⁹ ans ; carbone 14 : quelques milliers d'années ; soufre 30 : 3 min. (138 jours est la période du polonium 210.)"
+        },
+        {
+          "id": "terminale_c_physique_l18_nucleaires_spontanees_p05_relier",
+          "type": "match",
+          "prompt": "Décroissance radioactive : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Nombre de noyaux restants N",
+              "right": "N₀·e^(−λt)"
+            },
+            {
+              "left": "Demi-vie T",
+              "right": "ln 2/λ"
+            },
+            {
+              "left": "Constante radioactive λ",
+              "right": "Caractéristique du nucléide (s⁻¹)"
+            },
+            {
+              "left": "Après une demi-vie",
+              "right": "Il reste la moitié des noyaux"
+            }
+          ],
+          "explanation": "N = N₀·e^(−λt), où λ (en s⁻¹) caractérise le nucléide. La demi-vie T = ln 2/λ est la durée au bout de laquelle la moitié des noyaux s'est désintégrée ; elle ne dépend pas de la taille de l'échantillon."
         }
       ]
     },
@@ -1328,6 +1608,38 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "λ = ln 2/T avec T = 5590 × 3,15 × 10⁷ s ≈ 1,76 × 10¹¹ s : λ ≈ 3,93 × 10⁻¹² s⁻¹ (5,81 × 10⁻⁸ s⁻¹ est la constante du polonium 210)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier activité et datation",
+          "stepTheme": "Retenir : relier activité et datation",
+          "stepBadge": "Retenir : relier activité et datation",
+          "paragraphText": "L'activité permet de dater des objets anciens.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_relier",
+            "type": "match",
+            "prompt": "Activité radioactive et datation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Activité A",
+                "right": "Désintégrations par seconde"
+              },
+              {
+                "left": "Unité de l'activité",
+                "right": "Le becquerel (Bq)"
+              },
+              {
+                "left": "A = λ·N",
+                "right": "L'activité décroît comme N"
+              },
+              {
+                "left": "Âge t d'un échantillon",
+                "right": "(1/λ)·ln(A₀/A)"
+              }
+            ],
+            "explanation": "L'activité est le nombre de désintégrations par seconde, en becquerels ; A = λ·N décroît donc comme N : A = A₀·e^(−λt). En comparant l'activité mesurée à celle d'un échantillon vivant, on date : t = (1/λ)·ln(A₀/A)."
+          }
         }
       ],
       "exercises": [
@@ -1408,6 +1720,30 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "λ = ln 2/T avec T = 5590 × 3,15 × 10⁷ s ≈ 1,76 × 10¹¹ s : λ ≈ 3,93 × 10⁻¹² s⁻¹ (5,81 × 10⁻⁸ s⁻¹ est la constante du polonium 210)."
+        },
+        {
+          "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_relier",
+          "type": "match",
+          "prompt": "Activité radioactive et datation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Activité A",
+              "right": "Désintégrations par seconde"
+            },
+            {
+              "left": "Unité de l'activité",
+              "right": "Le becquerel (Bq)"
+            },
+            {
+              "left": "A = λ·N",
+              "right": "L'activité décroît comme N"
+            },
+            {
+              "left": "Âge t d'un échantillon",
+              "right": "(1/λ)·ln(A₀/A)"
+            }
+          ],
+          "explanation": "L'activité est le nombre de désintégrations par seconde, en becquerels ; A = λ·N décroît donc comme N : A = A₀·e^(−λt). En comparant l'activité mesurée à celle d'un échantillon vivant, on date : t = (1/λ)·ln(A₀/A)."
         }
       ]
     }

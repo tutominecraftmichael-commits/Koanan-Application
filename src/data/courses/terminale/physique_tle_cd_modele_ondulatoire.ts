@@ -159,6 +159,38 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Une fente donne des taches alignées, un trou circulaire des anneaux : la figure dépend de la forme et de la taille de l'ouverture."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées de la diffraction",
+          "stepTheme": "Retenir : relier les idées de la diffraction",
+          "stepBadge": "Retenir : relier les idées de la diffraction",
+          "paragraphText": "La diffraction est la première preuve que la lumière est une onde.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l16_modele_ondulatoire_p01_relier",
+            "type": "match",
+            "prompt": "Diffraction de la lumière : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Diffraction",
+                "right": "Étalement de la lumière après une ouverture"
+              },
+              {
+                "left": "Condition pour l'observer",
+                "right": "Ouverture de l'ordre de λ"
+              },
+              {
+                "left": "Ouverture plus petite",
+                "right": "Étalement plus grand"
+              },
+              {
+                "left": "Fente fine",
+                "right": "Taches alignées perpendiculairement à la fente"
+              }
+            ],
+            "explanation": "La diffraction est l'étalement d'un faisceau à travers une ouverture ou autour d'un obstacle de taille comparable à λ ; plus l'ouverture est petite, plus l'étalement est grand. Une fente donne des taches alignées perpendiculairement à elle. C'est une signature ondulatoire."
+          }
         }
       ],
       "exercises": [
@@ -239,6 +271,30 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Une fente donne des taches alignées, un trou circulaire des anneaux : la figure dépend de la forme et de la taille de l'ouverture."
+        },
+        {
+          "id": "terminale_c_physique_l16_modele_ondulatoire_p01_relier",
+          "type": "match",
+          "prompt": "Diffraction de la lumière : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Diffraction",
+              "right": "Étalement de la lumière après une ouverture"
+            },
+            {
+              "left": "Condition pour l'observer",
+              "right": "Ouverture de l'ordre de λ"
+            },
+            {
+              "left": "Ouverture plus petite",
+              "right": "Étalement plus grand"
+            },
+            {
+              "left": "Fente fine",
+              "right": "Taches alignées perpendiculairement à la fente"
+            }
+          ],
+          "explanation": "La diffraction est l'étalement d'un faisceau à travers une ouverture ou autour d'un obstacle de taille comparable à λ ; plus l'ouverture est petite, plus l'étalement est grand. Une fente donne des taches alignées perpendiculairement à elle. C'est une signature ondulatoire."
         }
       ]
     },
@@ -397,6 +453,38 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Pour un trou circulaire, θ = 1,22 λ/a (le facteur 1,22 vient de la forme circulaire)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les formules de la diffraction",
+          "stepTheme": "Retenir : relier les formules de la diffraction",
+          "stepBadge": "Retenir : relier les formules de la diffraction",
+          "paragraphText": "Deux formules suffisent pour exploiter une figure de diffraction par une fente.\nAvant de continuer, vérifie que tu sais ce que donne chacune, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l16_modele_ondulatoire_p02_relier",
+            "type": "match",
+            "prompt": "Diffraction par une fente de largeur a, écran à la distance D : relie chaque grandeur à son expression.",
+            "pairs": [
+              {
+                "left": "Écart angulaire θ (fente)",
+                "right": "λ/a"
+              },
+              {
+                "left": "Largeur L de la tache centrale",
+                "right": "2λD/a"
+              },
+              {
+                "left": "Écart angulaire (trou circulaire)",
+                "right": "1,22·λ/a"
+              },
+              {
+                "left": "Si λ augmente",
+                "right": "La tache s'élargit"
+              }
+            ],
+            "explanation": "Pour une fente, θ = λ/a et, aux petits angles, L = 2λD/a : la tache grandit avec λ et D et rétrécit quand a augmente. Pour un trou circulaire de diamètre a, θ = 1,22·λ/a."
+          }
         }
       ],
       "exercises": [
@@ -477,6 +565,30 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Pour un trou circulaire, θ = 1,22 λ/a (le facteur 1,22 vient de la forme circulaire)."
+        },
+        {
+          "id": "terminale_c_physique_l16_modele_ondulatoire_p02_relier",
+          "type": "match",
+          "prompt": "Diffraction par une fente de largeur a, écran à la distance D : relie chaque grandeur à son expression.",
+          "pairs": [
+            {
+              "left": "Écart angulaire θ (fente)",
+              "right": "λ/a"
+            },
+            {
+              "left": "Largeur L de la tache centrale",
+              "right": "2λD/a"
+            },
+            {
+              "left": "Écart angulaire (trou circulaire)",
+              "right": "1,22·λ/a"
+            },
+            {
+              "left": "Si λ augmente",
+              "right": "La tache s'élargit"
+            }
+          ],
+          "explanation": "Pour une fente, θ = λ/a et, aux petits angles, L = 2λD/a : la tache grandit avec λ et D et rétrécit quand a augmente. Pour un trou circulaire de diamètre a, θ = 1,22·λ/a."
         }
       ]
     },
@@ -624,6 +736,38 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Diffraction et interférences sont les deux manifestations ondulatoires développées dans la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées des interférences",
+          "stepTheme": "Retenir : relier les idées des interférences",
+          "stepBadge": "Retenir : relier les idées des interférences",
+          "paragraphText": "Les fentes d'Young montrent la deuxième preuve du caractère ondulatoire de la lumière.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l16_modele_ondulatoire_p03_relier",
+            "type": "match",
+            "prompt": "Interférences lumineuses (fentes d'Young) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Condition d'interférence",
+                "right": "Deux ondes de même fréquence, cohérentes"
+              },
+              {
+                "left": "Rôle de la diffraction",
+                "right": "Faire se recouvrir les deux faisceaux"
+              },
+              {
+                "left": "Figure observée",
+                "right": "Franges brillantes et sombres alternées"
+              },
+              {
+                "left": "Deux lampes indépendantes",
+                "right": "Aucune frange visible"
+              }
+            ],
+            "explanation": "Deux ondes de même nature et de même fréquence, issues de sources cohérentes, interfèrent ; la diffraction par chaque fente leur permet de se recouvrir et on observe des franges alternées. Deux lampes indépendantes n'ont pas de relation de phase stable : pas de franges."
+          }
         }
       ],
       "exercises": [
@@ -704,6 +848,30 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Diffraction et interférences sont les deux manifestations ondulatoires développées dans la leçon."
+        },
+        {
+          "id": "terminale_c_physique_l16_modele_ondulatoire_p03_relier",
+          "type": "match",
+          "prompt": "Interférences lumineuses (fentes d'Young) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Condition d'interférence",
+              "right": "Deux ondes de même fréquence, cohérentes"
+            },
+            {
+              "left": "Rôle de la diffraction",
+              "right": "Faire se recouvrir les deux faisceaux"
+            },
+            {
+              "left": "Figure observée",
+              "right": "Franges brillantes et sombres alternées"
+            },
+            {
+              "left": "Deux lampes indépendantes",
+              "right": "Aucune frange visible"
+            }
+          ],
+          "explanation": "Deux ondes de même nature et de même fréquence, issues de sources cohérentes, interfèrent ; la diffraction par chaque fente leur permet de se recouvrir et on observe des franges alternées. Deux lampes indépendantes n'ont pas de relation de phase stable : pas de franges."
         }
       ]
     },
@@ -862,6 +1030,38 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Position (2k+1)/2 = 2,5 interfranges pour k = 2."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les conditions d'interférence",
+          "stepTheme": "Retenir : relier les conditions d'interférence",
+          "stepBadge": "Retenir : relier les conditions d'interférence",
+          "paragraphText": "Tout se joue sur la différence de marche entre les deux ondes.\nAvant de continuer, vérifie que tu sais relier chaque cas à ce qu'on observe, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l16_modele_ondulatoire_p04_relier",
+            "type": "match",
+            "prompt": "Fentes d'Young (écart a, écran à D) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "δ = k·λ",
+                "right": "Frange brillante"
+              },
+              {
+                "left": "δ = (2k + 1)·λ/2",
+                "right": "Frange sombre"
+              },
+              {
+                "left": "Interfrange i",
+                "right": "λD/a"
+              },
+              {
+                "left": "Différence de marche δ",
+                "right": "a·y/D"
+              }
+            ],
+            "explanation": "δ = S₂P − S₁P = a·y/D. Si δ est un multiple entier de λ, les ondes arrivent en phase : frange brillante ; si δ est un nombre impair de demi-longueurs d'onde, elles s'annulent : frange sombre. L'interfrange vaut i = λD/a."
+          }
         }
       ],
       "exercises": [
@@ -942,6 +1142,30 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Position (2k+1)/2 = 2,5 interfranges pour k = 2."
+        },
+        {
+          "id": "terminale_c_physique_l16_modele_ondulatoire_p04_relier",
+          "type": "match",
+          "prompt": "Fentes d'Young (écart a, écran à D) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "δ = k·λ",
+              "right": "Frange brillante"
+            },
+            {
+              "left": "δ = (2k + 1)·λ/2",
+              "right": "Frange sombre"
+            },
+            {
+              "left": "Interfrange i",
+              "right": "λD/a"
+            },
+            {
+              "left": "Différence de marche δ",
+              "right": "a·y/D"
+            }
+          ],
+          "explanation": "δ = S₂P − S₁P = a·y/D. Si δ est un multiple entier de λ, les ondes arrivent en phase : frange brillante ; si δ est un nombre impair de demi-longueurs d'onde, elles s'annulent : frange sombre. L'interfrange vaut i = λD/a."
         }
       ]
     },
@@ -1100,6 +1324,38 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La lumière est une onde électromagnétique que l'œil peut percevoir."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les caractéristiques de l'onde EM",
+          "stepTheme": "Retenir : relier les caractéristiques de l'onde EM",
+          "stepBadge": "Retenir : relier les caractéristiques de l'onde EM",
+          "paragraphText": "La lumière est une onde électromagnétique avec des propriétés précises.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l16_modele_ondulatoire_p05_relier",
+            "type": "match",
+            "prompt": "Onde électromagnétique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Onde électromagnétique",
+                "right": "Champs E et B couplés qui varient"
+              },
+              {
+                "left": "Célérité dans le vide",
+                "right": "c ≈ 3 × 10⁸ m/s"
+              },
+              {
+                "left": "Longueur d'onde λ",
+                "right": "c/ν"
+              },
+              {
+                "left": "Énergie transportée",
+                "right": "E = h·ν"
+              }
+            ],
+            "explanation": "Une onde électromagnétique est la vibration couplée d'un champ électrique et d'un champ magnétique ; elle se propage même dans le vide, à c ≈ 3 × 10⁸ m/s quelle que soit sa fréquence. λ = c/ν et l'énergie transportée vaut E = h·ν."
+          }
         }
       ],
       "exercises": [
@@ -1180,6 +1436,30 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La lumière est une onde électromagnétique que l'œil peut percevoir."
+        },
+        {
+          "id": "terminale_c_physique_l16_modele_ondulatoire_p05_relier",
+          "type": "match",
+          "prompt": "Onde électromagnétique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Onde électromagnétique",
+              "right": "Champs E et B couplés qui varient"
+            },
+            {
+              "left": "Célérité dans le vide",
+              "right": "c ≈ 3 × 10⁸ m/s"
+            },
+            {
+              "left": "Longueur d'onde λ",
+              "right": "c/ν"
+            },
+            {
+              "left": "Énergie transportée",
+              "right": "E = h·ν"
+            }
+          ],
+          "explanation": "Une onde électromagnétique est la vibration couplée d'un champ électrique et d'un champ magnétique ; elle se propage même dans le vide, à c ≈ 3 × 10⁸ m/s quelle que soit sa fréquence. λ = c/ν et l'énergie transportée vaut E = h·ν."
         }
       ]
     },
@@ -1333,6 +1613,38 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les ondes électromagnétiques servent dans l'industrie et les télécommunications : relais hertziens, radio, téléphonie."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les longueurs d'onde aux couleurs",
+          "stepTheme": "Retenir : relier les longueurs d'onde aux couleurs",
+          "stepBadge": "Retenir : relier les longueurs d'onde aux couleurs",
+          "paragraphText": "La couleur d'une radiation dépend de sa fréquence, donc de sa longueur d'onde dans le vide.\nAvant de continuer, vérifie que tu sais relier chaque longueur d'onde à sa couleur, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l16_modele_ondulatoire_p06_relier",
+            "type": "match",
+            "prompt": "Radiations visibles dans le vide : relie chaque longueur d'onde à sa couleur.",
+            "pairs": [
+              {
+                "left": "420 nm",
+                "right": "Violet"
+              },
+              {
+                "left": "550 nm",
+                "right": "Vert"
+              },
+              {
+                "left": "600 nm",
+                "right": "Jaune"
+              },
+              {
+                "left": "750 nm",
+                "right": "Rouge"
+              }
+            ],
+            "explanation": "Quand la longueur d'onde augmente, on passe du violet (vers 400 nm) au rouge (vers 750 nm) : 420 nm violet, 550 nm vert, 600 nm jaune, 750 nm rouge. Une lumière monochromatique, comme celle d'un laser, n'a qu'une seule fréquence, donc une seule couleur."
+          }
         }
       ],
       "exercises": [
@@ -1413,6 +1725,30 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les ondes électromagnétiques servent dans l'industrie et les télécommunications : relais hertziens, radio, téléphonie."
+        },
+        {
+          "id": "terminale_c_physique_l16_modele_ondulatoire_p06_relier",
+          "type": "match",
+          "prompt": "Radiations visibles dans le vide : relie chaque longueur d'onde à sa couleur.",
+          "pairs": [
+            {
+              "left": "420 nm",
+              "right": "Violet"
+            },
+            {
+              "left": "550 nm",
+              "right": "Vert"
+            },
+            {
+              "left": "600 nm",
+              "right": "Jaune"
+            },
+            {
+              "left": "750 nm",
+              "right": "Rouge"
+            }
+          ],
+          "explanation": "Quand la longueur d'onde augmente, on passe du violet (vers 400 nm) au rouge (vers 750 nm) : 420 nm violet, 550 nm vert, 600 nm jaune, 750 nm rouge. Une lumière monochromatique, comme celle d'un laser, n'a qu'une seule fréquence, donc une seule couleur."
         }
       ]
     }
