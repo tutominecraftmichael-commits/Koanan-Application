@@ -159,6 +159,38 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La lumière, associée de façon répétée à la viande, est devenue un stimulus conditionnel : elle déclenche seule la salivation."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'expérience de Pavlov",
+          "stepTheme": "Retenir : relier l'expérience de Pavlov",
+          "stepBadge": "Retenir : relier l'expérience de Pavlov",
+          "paragraphText": "Un son qui ne disait rien finit par annoncer la nourriture.\nAvant de continuer, vérifie que tu sais relier chaque situation à son résultat, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l01_reflexe_conditionnel_p01_relier",
+            "type": "match",
+            "prompt": "Un chien affamé à fistule salivaire, un métronome et de la nourriture : relie chaque situation à son résultat.",
+            "pairs": [
+              {
+                "left": "Nourriture donnée au chien",
+                "right": "Salivation immédiate, réflexe inné"
+              },
+              {
+                "left": "Métronome seul, au départ",
+                "right": "Pas de salivation"
+              },
+              {
+                "left": "Métronome seul après les associations",
+                "right": "Salivation : réflexe conditionnel"
+              },
+              {
+                "left": "Métronome seul répété sans nourriture",
+                "right": "La salivation s'éteint peu à peu"
+              }
+            ],
+            "explanation": "La nourriture fait saliver le chien ; le métronome seul, au départ, non. Après plusieurs associations son puis nourriture, le son seul déclenche la salivation : c'est un réflexe conditionnel. S'il n'est pas entretenu, quelques jours plus tard le son seul fait de moins en moins saliver : c'est l'extinction."
+          }
         }
       ],
       "exercises": [
@@ -239,6 +271,30 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La lumière, associée de façon répétée à la viande, est devenue un stimulus conditionnel : elle déclenche seule la salivation."
+        },
+        {
+          "id": "premiere_a1_svt_l01_reflexe_conditionnel_p01_relier",
+          "type": "match",
+          "prompt": "Un chien affamé à fistule salivaire, un métronome et de la nourriture : relie chaque situation à son résultat.",
+          "pairs": [
+            {
+              "left": "Nourriture donnée au chien",
+              "right": "Salivation immédiate, réflexe inné"
+            },
+            {
+              "left": "Métronome seul, au départ",
+              "right": "Pas de salivation"
+            },
+            {
+              "left": "Métronome seul après les associations",
+              "right": "Salivation : réflexe conditionnel"
+            },
+            {
+              "left": "Métronome seul répété sans nourriture",
+              "right": "La salivation s'éteint peu à peu"
+            }
+          ],
+          "explanation": "La nourriture fait saliver le chien ; le métronome seul, au départ, non. Après plusieurs associations son puis nourriture, le son seul déclenche la salivation : c'est un réflexe conditionnel. S'il n'est pas entretenu, quelques jours plus tard le son seul fait de moins en moins saliver : c'est l'extinction."
         }
       ]
     },
@@ -386,6 +442,38 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "C'est l'association répétée assiette-nourriture qui explique ce comportement, objet de la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les stimulus et les réflexes",
+          "stepTheme": "Retenir : relier les stimulus et les réflexes",
+          "stepBadge": "Retenir : relier les stimulus et les réflexes",
+          "paragraphText": "Le même son change de statut avec l'apprentissage.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l01_reflexe_conditionnel_p02_relier",
+            "type": "match",
+            "prompt": "Stimulus absolu, neutre et conditionnel : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Stimulus absolu",
+                "right": "Déclenche la réponse sans apprentissage"
+              },
+              {
+                "left": "Stimulus neutre",
+                "right": "Ne déclenche rien au départ"
+              },
+              {
+                "left": "Stimulus conditionnel",
+                "right": "Efficace seulement après association"
+              },
+              {
+                "left": "Réflexe conditionnel",
+                "right": "Varie d'un individu à l'autre"
+              }
+            ],
+            "explanation": "La viande est un stimulus absolu : elle déclenche le réflexe inné de salivation. Le son est d'abord neutre ; associé plusieurs fois à la viande, il devient stimulus conditionnel et déclenche un réflexe acquis. Ce réflexe vient d'un apprentissage : il varie d'un individu à l'autre, comme le chien qui salive devant l'assiette rouge."
+          }
         }
       ],
       "exercises": [
@@ -466,6 +554,30 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "C'est l'association répétée assiette-nourriture qui explique ce comportement, objet de la leçon."
+        },
+        {
+          "id": "premiere_a1_svt_l01_reflexe_conditionnel_p02_relier",
+          "type": "match",
+          "prompt": "Stimulus absolu, neutre et conditionnel : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Stimulus absolu",
+              "right": "Déclenche la réponse sans apprentissage"
+            },
+            {
+              "left": "Stimulus neutre",
+              "right": "Ne déclenche rien au départ"
+            },
+            {
+              "left": "Stimulus conditionnel",
+              "right": "Efficace seulement après association"
+            },
+            {
+              "left": "Réflexe conditionnel",
+              "right": "Varie d'un individu à l'autre"
+            }
+          ],
+          "explanation": "La viande est un stimulus absolu : elle déclenche le réflexe inné de salivation. Le son est d'abord neutre ; associé plusieurs fois à la viande, il devient stimulus conditionnel et déclenche un réflexe acquis. Ce réflexe vient d'un apprentissage : il varie d'un individu à l'autre, comme le chien qui salive devant l'assiette rouge."
         }
       ]
     },
@@ -613,6 +725,38 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Dernière condition de maintien listée par la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le mécanisme du réflexe conditionnel",
+          "stepTheme": "Retenir : relier le mécanisme du réflexe conditionnel",
+          "stepBadge": "Retenir : relier le mécanisme du réflexe conditionnel",
+          "paragraphText": "L'apprentissage crée un nouveau chemin dans le cerveau.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l01_reflexe_conditionnel_p03_relier",
+            "type": "match",
+            "prompt": "Le trajet de l'influx et la liaison corticale : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Langue",
+                "right": "Récepteur du goût de la viande"
+              },
+              {
+                "left": "Glande salivaire",
+                "right": "Organe effecteur"
+              },
+              {
+                "left": "Bulbe rachidien",
+                "right": "Centre du réflexe inné de salivation"
+              },
+              {
+                "left": "Cortex cérébral",
+                "right": "Siège de la nouvelle liaison apprise"
+              }
+            ],
+            "explanation": "Dans le réflexe inné, le message part de la langue, gagne le bulbe rachidien et revient à la glande salivaire : il persiste sans cerveau. Le réflexe conditionnel exige le cortex, où l'apprentissage crée une nouvelle liaison entre zone auditive et centre salivaire. Il faut associer, répéter et entretenir."
+          }
         }
       ],
       "exercises": [
@@ -693,6 +837,30 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Dernière condition de maintien listée par la leçon."
+        },
+        {
+          "id": "premiere_a1_svt_l01_reflexe_conditionnel_p03_relier",
+          "type": "match",
+          "prompt": "Le trajet de l'influx et la liaison corticale : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Langue",
+              "right": "Récepteur du goût de la viande"
+            },
+            {
+              "left": "Glande salivaire",
+              "right": "Organe effecteur"
+            },
+            {
+              "left": "Bulbe rachidien",
+              "right": "Centre du réflexe inné de salivation"
+            },
+            {
+              "left": "Cortex cérébral",
+              "right": "Siège de la nouvelle liaison apprise"
+            }
+          ],
+          "explanation": "Dans le réflexe inné, le message part de la langue, gagne le bulbe rachidien et revient à la glande salivaire : il persiste sans cerveau. Le réflexe conditionnel exige le cortex, où l'apprentissage crée une nouvelle liaison entre zone auditive et centre salivaire. Il faut associer, répéter et entretenir."
         }
       ]
     },
@@ -840,6 +1008,38 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le voyant, stimulus d'abord neutre, déclenche seul la réponse apprise : c'est un réflexe conditionnel."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les avantages des réflexes conditionnels",
+          "stepTheme": "Retenir : relier les avantages des réflexes conditionnels",
+          "stepBadge": "Retenir : relier les avantages des réflexes conditionnels",
+          "paragraphText": "Beaucoup de gestes quotidiens sont des réflexes appris.\nAvant de continuer, vérifie que tu sais relier chaque exemple à son avantage, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l01_reflexe_conditionnel_p04_relier",
+            "type": "match",
+            "prompt": "Les avantages des réflexes conditionnels : relie chaque exemple à l'avantage qu'il illustre.",
+            "pairs": [
+              {
+                "left": "Marche et écriture devenues automatiques",
+                "right": "Comportements automatiques"
+              },
+              {
+                "left": "Apprentissage de la langue et de la lecture",
+                "right": "Éducation de l'homme"
+              },
+              {
+                "left": "Chien guide d'aveugle",
+                "right": "Dressage des animaux"
+              },
+              {
+                "left": "Réflexes acquis au cours de la vie",
+                "right": "Adaptation de l'individu au milieu"
+              }
+            ],
+            "explanation": "Les réflexes conditionnels adaptent l'individu à son milieu. Ils rendent automatiques la marche, l'écriture ou le langage, servent à l'éducation (langue, écriture, lecture) et permettent le dressage des animaux (chiens de police, chiens d'aveugles)."
+          }
         }
       ],
       "exercises": [
@@ -920,6 +1120,30 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le voyant, stimulus d'abord neutre, déclenche seul la réponse apprise : c'est un réflexe conditionnel."
+        },
+        {
+          "id": "premiere_a1_svt_l01_reflexe_conditionnel_p04_relier",
+          "type": "match",
+          "prompt": "Les avantages des réflexes conditionnels : relie chaque exemple à l'avantage qu'il illustre.",
+          "pairs": [
+            {
+              "left": "Marche et écriture devenues automatiques",
+              "right": "Comportements automatiques"
+            },
+            {
+              "left": "Apprentissage de la langue et de la lecture",
+              "right": "Éducation de l'homme"
+            },
+            {
+              "left": "Chien guide d'aveugle",
+              "right": "Dressage des animaux"
+            },
+            {
+              "left": "Réflexes acquis au cours de la vie",
+              "right": "Adaptation de l'individu au milieu"
+            }
+          ],
+          "explanation": "Les réflexes conditionnels adaptent l'individu à son milieu. Ils rendent automatiques la marche, l'écriture ou le langage, servent à l'éducation (langue, écriture, lecture) et permettent le dressage des animaux (chiens de police, chiens d'aveugles)."
         }
       ]
     }

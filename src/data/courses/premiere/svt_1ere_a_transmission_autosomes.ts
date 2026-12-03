@@ -158,6 +158,38 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Maladies héréditaires : mongolisme, albinisme, drépanocytose, hémophilie et thalassémie ; les autres sont des maladies infectieuses."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier maladies héréditaires et infectieuses",
+          "stepTheme": "Retenir : relier maladies héréditaires et infectieuses",
+          "stepBadge": "Retenir : relier maladies héréditaires et infectieuses",
+          "paragraphText": "Une maladie héréditaire se transmet par les chromosomes, pas par un microbe.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p01_relier",
+            "type": "match",
+            "prompt": "Caractères et maladies héréditaires : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Caractère héréditaire",
+                "right": "Transmis par les chromosomes"
+              },
+              {
+                "left": "Drépanocytose",
+                "right": "Déformation des globules rouges"
+              },
+              {
+                "left": "Hémophilie",
+                "right": "Anomalie de la coagulation du sang"
+              },
+              {
+                "left": "Paludisme",
+                "right": "Maladie infectieuse, non héréditaire"
+              }
+            ],
+            "explanation": "Un caractère héréditaire passe de génération en génération par les chromosomes : couleur des yeux, aspect des cheveux… La drépanocytose (globules rouges déformés) et l'hémophilie (coagulation anormale) sont héréditaires. Le paludisme, la fièvre jaune ou la COVID 19 sont des maladies infectieuses."
+          }
         }
       ],
       "exercises": [
@@ -238,6 +270,30 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Maladies héréditaires : mongolisme, albinisme, drépanocytose, hémophilie et thalassémie ; les autres sont des maladies infectieuses."
+        },
+        {
+          "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p01_relier",
+          "type": "match",
+          "prompt": "Caractères et maladies héréditaires : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Caractère héréditaire",
+              "right": "Transmis par les chromosomes"
+            },
+            {
+              "left": "Drépanocytose",
+              "right": "Déformation des globules rouges"
+            },
+            {
+              "left": "Hémophilie",
+              "right": "Anomalie de la coagulation du sang"
+            },
+            {
+              "left": "Paludisme",
+              "right": "Maladie infectieuse, non héréditaire"
+            }
+          ],
+          "explanation": "Un caractère héréditaire passe de génération en génération par les chromosomes : couleur des yeux, aspect des cheveux… La drépanocytose (globules rouges déformés) et l'hémophilie (coagulation anormale) sont héréditaires. Le paludisme, la fièvre jaune ou la COVID 19 sont des maladies infectieuses."
         }
       ]
     },
@@ -385,6 +441,38 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Tableau des génotypes : III2 et III4 sont a/a, phénotype [a]."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le pédigrée de l'albinisme",
+          "stepTheme": "Retenir : relier le pédigrée de l'albinisme",
+          "stepBadge": "Retenir : relier le pédigrée de l'albinisme",
+          "paragraphText": "Des parents sains peuvent avoir un enfant atteint.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p02_relier",
+            "type": "match",
+            "prompt": "Pédigrée d'une famille touchée par l'albinisme (couple sain II1 × II2, enfants albinos) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Pédigrée",
+                "right": "Arbre généalogique d'une famille"
+              },
+              {
+                "left": "Parents sains, enfant albinos",
+                "right": "L'allèle de l'albinisme est récessif"
+              },
+              {
+                "left": "Parents II1 et II2",
+                "right": "Hétérozygotes A/a"
+              },
+              {
+                "left": "Enfant albinos",
+                "right": "Génotype a/a"
+              }
+            ],
+            "explanation": "Sur le pédigrée, la maladie saute des générations : le couple II1 × II2, d'apparence normale, a des enfants albinos. L'allèle de l'albinisme (a) est donc récessif devant l'allèle normal (A). Les parents sont hétérozygotes A/a, les enfants albinos a/a, les enfants sains A/A ou A/a."
+          }
         }
       ],
       "exercises": [
@@ -465,6 +553,30 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Tableau des génotypes : III2 et III4 sont a/a, phénotype [a]."
+        },
+        {
+          "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p02_relier",
+          "type": "match",
+          "prompt": "Pédigrée d'une famille touchée par l'albinisme (couple sain II1 × II2, enfants albinos) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Pédigrée",
+              "right": "Arbre généalogique d'une famille"
+            },
+            {
+              "left": "Parents sains, enfant albinos",
+              "right": "L'allèle de l'albinisme est récessif"
+            },
+            {
+              "left": "Parents II1 et II2",
+              "right": "Hétérozygotes A/a"
+            },
+            {
+              "left": "Enfant albinos",
+              "right": "Génotype a/a"
+            }
+          ],
+          "explanation": "Sur le pédigrée, la maladie saute des générations : le couple II1 × II2, d'apparence normale, a des enfants albinos. L'allèle de l'albinisme (a) est donc récessif devant l'allèle normal (A). Les parents sont hétérozygotes A/a, les enfants albinos a/a, les enfants sains A/A ou A/a."
         }
       ]
     },
@@ -612,6 +724,38 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Quand l'hypothèse « liée à X » ne colle pas avec la descendance réelle, on conclut à un gène autosomal."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le test de l'hypothèse liée à X",
+          "stepTheme": "Retenir : relier le test de l'hypothèse liée à X",
+          "stepBadge": "Retenir : relier le test de l'hypothèse liée à X",
+          "paragraphText": "Une seule fille atteinte suffit à réfuter l'hypothèse.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p03_relier",
+            "type": "match",
+            "prompt": "Albinisme : on teste l'hypothèse d'un allèle récessif porté par X, avec un père II2 sain. Relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Filles prévues si le gène était lié à X",
+                "right": "Toutes de phénotype normal"
+              },
+              {
+                "left": "Fille III3 albinos",
+                "right": "Contredit l'hypothèse liée à X"
+              },
+              {
+                "left": "Gène de l'albinisme",
+                "right": "Porté par un autosome"
+              },
+              {
+                "left": "Avant de conclure",
+                "right": "Comparer l'échiquier au pédigrée réel"
+              }
+            ],
+            "explanation": "Si l'allèle récessif était sur X, un père sain (XᴬY) donnerait à toutes ses filles un X normal : aucune fille albinos. Or la fille III3 est albinos : l'hypothèse est fausse. Le gène est autosomal, ce qui explique qu'il touche les deux sexes. On conclut toujours en comparant l'échiquier au pédigrée."
+          }
         }
       ],
       "exercises": [
@@ -692,6 +836,30 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Quand l'hypothèse « liée à X » ne colle pas avec la descendance réelle, on conclut à un gène autosomal."
+        },
+        {
+          "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p03_relier",
+          "type": "match",
+          "prompt": "Albinisme : on teste l'hypothèse d'un allèle récessif porté par X, avec un père II2 sain. Relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Filles prévues si le gène était lié à X",
+              "right": "Toutes de phénotype normal"
+            },
+            {
+              "left": "Fille III3 albinos",
+              "right": "Contredit l'hypothèse liée à X"
+            },
+            {
+              "left": "Gène de l'albinisme",
+              "right": "Porté par un autosome"
+            },
+            {
+              "left": "Avant de conclure",
+              "right": "Comparer l'échiquier au pédigrée réel"
+            }
+          ],
+          "explanation": "Si l'allèle récessif était sur X, un père sain (XᴬY) donnerait à toutes ses filles un X normal : aucune fille albinos. Or la fille III3 est albinos : l'hypothèse est fausse. Le gène est autosomal, ce qui explique qu'il touche les deux sexes. On conclut toujours en comparant l'échiquier au pédigrée."
         }
       ]
     },
@@ -840,6 +1008,38 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les porteurs [AS] ont les deux hémoglobines : ils semblent sains mais peuvent transmettre l'allèle S."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la drépanocytose et la codominance",
+          "stepTheme": "Retenir : relier la drépanocytose et la codominance",
+          "stepBadge": "Retenir : relier la drépanocytose et la codominance",
+          "paragraphText": "Chez l'hétérozygote, les deux hémoglobines sont présentes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p04_relier",
+            "type": "match",
+            "prompt": "Les notions de génétique et la drépanocytose : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Locus",
+                "right": "Emplacement d'un gène sur un chromosome"
+              },
+              {
+                "left": "Homozygote",
+                "right": "Deux allèles identiques"
+              },
+              {
+                "left": "Dominance complète",
+                "right": "Un seul allèle s'exprime chez l'hétérozygote"
+              },
+              {
+                "left": "Individu [AS]",
+                "right": "Hémoglobines A et S en quantités proches"
+              }
+            ],
+            "explanation": "Un gène occupe un locus et existe sous plusieurs formes, les allèles. Homozygote : deux allèles identiques ; hétérozygote : deux allèles différents. En dominance complète, un seul s'exprime ; en codominance, les deux. Les porteurs [AS] de la drépanocytose ont autant d'hémoglobine A que S : les allèles sont codominants."
+          }
         }
       ],
       "exercises": [
@@ -920,6 +1120,30 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les porteurs [AS] ont les deux hémoglobines : ils semblent sains mais peuvent transmettre l'allèle S."
+        },
+        {
+          "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p04_relier",
+          "type": "match",
+          "prompt": "Les notions de génétique et la drépanocytose : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Locus",
+              "right": "Emplacement d'un gène sur un chromosome"
+            },
+            {
+              "left": "Homozygote",
+              "right": "Deux allèles identiques"
+            },
+            {
+              "left": "Dominance complète",
+              "right": "Un seul allèle s'exprime chez l'hétérozygote"
+            },
+            {
+              "left": "Individu [AS]",
+              "right": "Hémoglobines A et S en quantités proches"
+            }
+          ],
+          "explanation": "Un gène occupe un locus et existe sous plusieurs formes, les allèles. Homozygote : deux allèles identiques ; hétérozygote : deux allèles différents. En dominance complète, un seul s'exprime ; en codominance, les deux. Les porteurs [AS] de la drépanocytose ont autant d'hémoglobine A que S : les allèles sont codominants."
         }
       ]
     }
