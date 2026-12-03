@@ -161,6 +161,38 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Respirer est naturel et se fait sans but : écrire comme ils respirent, c’est écrire pour le seul plaisir d’écrire."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les consignes-questions",
+          "stepTheme": "Retenir : relier les consignes-questions",
+          "stepBadge": "Retenir : relier les consignes-questions",
+          "paragraphText": "Chaque consigne appelle une réponse exacte.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p01_relier",
+            "type": "match",
+            "prompt": "Répondre aux questions sur « Foot africain : danger ! » : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Thème",
+                "right": "Sujet général du texte"
+              },
+              {
+                "left": "Expliquer en contexte",
+                "right": "Donner le sens dans le texte"
+              },
+              {
+                "left": "Parties du sujet",
+                "right": "Questions, résumé, production écrite"
+              },
+              {
+                "left": "Réponse hors consigne",
+                "right": "Développement qui ne répond pas"
+              }
+            ],
+            "explanation": "Le sujet comporte trois parties : questions sur le texte, résumé au quart, production écrite. Le thème est le sujet général, à dégager en une formule ; expliquer en contexte, c'est donner le sens qu'une phrase prend dans le texte. Développer autre chose que ce que demande la consigne ne rapporte rien."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Respirer est naturel et se fait sans but : écrire comme ils respirent, c’est écrire pour le seul plaisir d’écrire."
+        },
+        {
+          "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p01_relier",
+          "type": "match",
+          "prompt": "Répondre aux questions sur « Foot africain : danger ! » : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Thème",
+              "right": "Sujet général du texte"
+            },
+            {
+              "left": "Expliquer en contexte",
+              "right": "Donner le sens dans le texte"
+            },
+            {
+              "left": "Parties du sujet",
+              "right": "Questions, résumé, production écrite"
+            },
+            {
+              "left": "Réponse hors consigne",
+              "right": "Développement qui ne répond pas"
+            }
+          ],
+          "explanation": "Le sujet comporte trois parties : questions sur le texte, résumé au quart, production écrite. Le thème est le sujet général, à dégager en une formule ; expliquer en contexte, c'est donner le sens qu'une phrase prend dans le texte. Développer autre chose que ce que demande la consigne ne rapporte rien."
         }
       ]
     },
@@ -410,6 +466,38 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La thèse est l’idée que l’auteur défend : un livre n’existe pleinement que publié et lu. « Écrire comme on respire » n’est que le constat de départ."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la situation d'argumentation",
+          "stepTheme": "Retenir : relier la situation d'argumentation",
+          "stepBadge": "Retenir : relier la situation d'argumentation",
+          "paragraphText": "Thème et thèse ne sont pas la même chose.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_relier",
+            "type": "match",
+            "prompt": "La situation d'argumentation de « Foot africain : danger ! » : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Thèse",
+                "right": "Point de vue soutenu par l'auteur"
+              },
+              {
+                "left": "Visée argumentative",
+                "right": "Ce que l'auteur veut faire admettre"
+              },
+              {
+                "left": "Structure du texte",
+                "right": "Un titre par paragraphe"
+              },
+              {
+                "left": "« Les entraves du football en Afrique »",
+                "right": "Le thème, pas la thèse"
+              }
+            ],
+            "explanation": "La situation d'argumentation réunit le thème (ce dont parle le texte), la thèse (le point de vue de l'auteur), la visée argumentative (ce qu'il veut faire admettre) et la structure, obtenue en titrant chaque paragraphe. « Les entraves du football en Afrique » nomme un thème, pas une thèse."
+          }
         }
       ],
       "exercises": [
@@ -503,6 +591,30 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La thèse est l’idée que l’auteur défend : un livre n’existe pleinement que publié et lu. « Écrire comme on respire » n’est que le constat de départ."
+        },
+        {
+          "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_relier",
+          "type": "match",
+          "prompt": "La situation d'argumentation de « Foot africain : danger ! » : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Thèse",
+              "right": "Point de vue soutenu par l'auteur"
+            },
+            {
+              "left": "Visée argumentative",
+              "right": "Ce que l'auteur veut faire admettre"
+            },
+            {
+              "left": "Structure du texte",
+              "right": "Un titre par paragraphe"
+            },
+            {
+              "left": "« Les entraves du football en Afrique »",
+              "right": "Le thème, pas la thèse"
+            }
+          ],
+          "explanation": "La situation d'argumentation réunit le thème (ce dont parle le texte), la thèse (le point de vue de l'auteur), la visée argumentative (ce qu'il veut faire admettre) et la structure, obtenue en titrant chaque paragraphe. « Les entraves du football en Afrique » nomme un thème, pas une thèse."
         }
       ]
     },
@@ -650,6 +762,38 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le dernier paragraphe insiste sur la lecture : un livre non lu n’a qu’une demi-existence."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la sélection des idées",
+          "stepTheme": "Retenir : relier la sélection des idées",
+          "stepBadge": "Retenir : relier la sélection des idées",
+          "paragraphText": "On garde l'essentiel, dans l'ordre du texte.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p03_relier",
+            "type": "match",
+            "prompt": "Sélectionner les idées essentielles d'un texte argumentatif : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Idée essentielle",
+                "right": "Porte le raisonnement de l'auteur"
+              },
+              {
+                "left": "Noms de joueurs et de pays",
+                "right": "Détails à écarter"
+              },
+              {
+                "left": "Ordre des idées retenues",
+                "right": "Celui du texte"
+              },
+              {
+                "left": "Unité de travail de la sélection",
+                "right": "Le paragraphe"
+              }
+            ],
+            "explanation": "On sélectionne, paragraphe par paragraphe, les idées qui portent le raisonnement, et on les garde dans l'ordre du texte. Les énumérations de noms de joueurs ou de pays sont des détails à écarter."
+          }
         }
       ],
       "exercises": [
@@ -730,6 +874,30 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le dernier paragraphe insiste sur la lecture : un livre non lu n’a qu’une demi-existence."
+        },
+        {
+          "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p03_relier",
+          "type": "match",
+          "prompt": "Sélectionner les idées essentielles d'un texte argumentatif : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Idée essentielle",
+              "right": "Porte le raisonnement de l'auteur"
+            },
+            {
+              "left": "Noms de joueurs et de pays",
+              "right": "Détails à écarter"
+            },
+            {
+              "left": "Ordre des idées retenues",
+              "right": "Celui du texte"
+            },
+            {
+              "left": "Unité de travail de la sélection",
+              "right": "Le paragraphe"
+            }
+          ],
+          "explanation": "On sélectionne, paragraphe par paragraphe, les idées qui portent le raisonnement, et on les garde dans l'ordre du texte. Les énumérations de noms de joueurs ou de pays sont des détails à écarter."
         }
       ]
     },
@@ -897,6 +1065,38 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Écrire comme on respire, c’est écrire parce que cela est vital : la reformulation garde le sens de l’image avec des mots nouveaux."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la reformulation",
+          "stepTheme": "Retenir : relier la reformulation",
+          "stepBadge": "Retenir : relier la reformulation",
+          "paragraphText": "Reformuler, c'est changer les mots sans changer le sens.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p04_relier",
+            "type": "match",
+            "prompt": "Reformuler les idées essentielles : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Reformulation",
+                "right": "Même idée, mots nouveaux"
+              },
+              {
+                "left": "Footballeurs traqués et humiliés",
+                "right": "« Des footballeurs noirs sont humiliés »"
+              },
+              {
+                "left": "Ajouter une idée absente",
+                "right": "Trahit le texte"
+              },
+              {
+                "left": "Affaiblir l'idée de l'auteur",
+                "right": "Change le sens"
+              }
+            ],
+            "explanation": "Reformuler, c'est reprendre une idée essentielle avec ses propres mots, sans rien ajouter ni retirer. L'idée des footballeurs traqués et humiliés devient « des footballeurs noirs sont humiliés dans les stades ». Ajouter une idée absente ou affaiblir celle de l'auteur fausse le résumé."
+          }
         }
       ],
       "exercises": [
@@ -990,6 +1190,30 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Écrire comme on respire, c’est écrire parce que cela est vital : la reformulation garde le sens de l’image avec des mots nouveaux."
+        },
+        {
+          "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p04_relier",
+          "type": "match",
+          "prompt": "Reformuler les idées essentielles : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Reformulation",
+              "right": "Même idée, mots nouveaux"
+            },
+            {
+              "left": "Footballeurs traqués et humiliés",
+              "right": "« Des footballeurs noirs sont humiliés »"
+            },
+            {
+              "left": "Ajouter une idée absente",
+              "right": "Trahit le texte"
+            },
+            {
+              "left": "Affaiblir l'idée de l'auteur",
+              "right": "Change le sens"
+            }
+          ],
+          "explanation": "Reformuler, c'est reprendre une idée essentielle avec ses propres mots, sans rien ajouter ni retirer. L'idée des footballeurs traqués et humiliés devient « des footballeurs noirs sont humiliés dans les stades ». Ajouter une idée absente ou affaiblir celle de l'auteur fausse le résumé."
         }
       ]
     },
@@ -1138,6 +1362,38 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "350 mots dépassent largement l’intervalle de 165 à 201 mots : sans calcul préalable, la consigne de volume n’est pas respectée."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le calcul du résumé",
+          "stepTheme": "Retenir : relier le calcul du résumé",
+          "stepBadge": "Retenir : relier le calcul du résumé",
+          "paragraphText": "On calcule le volume avant d'écrire la première phrase.\nAvant de continuer, vérifie que tu sais relier chaque élément à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_relier",
+            "type": "match",
+            "prompt": "« Foot africain : danger ! » fait 730 mots, à résumer au quart avec une marge de plus ou moins 10 %. Relie chaque élément à sa valeur.",
+            "pairs": [
+              {
+                "left": "Quart du volume",
+                "right": "Environ 183 mots"
+              },
+              {
+                "left": "Marge de 10 %",
+                "right": "Environ 18 mots"
+              },
+              {
+                "left": "Volume accepté",
+                "right": "Entre 165 et 201 mots"
+              },
+              {
+                "left": "Liaison entre les idées",
+                "right": "Connecteurs logiques"
+              }
+            ],
+            "explanation": "730 ÷ 4 = 182,5, soit environ 183 mots. 10 % de 183 = 18,3, soit environ 18 mots. Le résumé doit donc compter entre 183 − 18 = 165 et 183 + 18 = 201 mots. On enchaîne les idées reformulées dans l'ordre du texte, avec des connecteurs."
+          }
         }
       ],
       "exercises": [
@@ -1218,6 +1474,30 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "350 mots dépassent largement l’intervalle de 165 à 201 mots : sans calcul préalable, la consigne de volume n’est pas respectée."
+        },
+        {
+          "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_relier",
+          "type": "match",
+          "prompt": "« Foot africain : danger ! » fait 730 mots, à résumer au quart avec une marge de plus ou moins 10 %. Relie chaque élément à sa valeur.",
+          "pairs": [
+            {
+              "left": "Quart du volume",
+              "right": "Environ 183 mots"
+            },
+            {
+              "left": "Marge de 10 %",
+              "right": "Environ 18 mots"
+            },
+            {
+              "left": "Volume accepté",
+              "right": "Entre 165 et 201 mots"
+            },
+            {
+              "left": "Liaison entre les idées",
+              "right": "Connecteurs logiques"
+            }
+          ],
+          "explanation": "730 ÷ 4 = 182,5, soit environ 183 mots. 10 % de 183 = 18,3, soit environ 18 mots. Le résumé doit donc compter entre 183 − 18 = 165 et 183 + 18 = 201 mots. On enchaîne les idées reformulées dans l'ordre du texte, avec des connecteurs."
         }
       ]
     },
@@ -1387,6 +1667,38 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L’analyse du sujet délimite le champ de réflexion : sans elle, les idées trouvées peuvent ne pas étayer l’assertion demandée."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'analyse du sujet de production",
+          "stepTheme": "Retenir : relier l'analyse du sujet de production",
+          "stepBadge": "Retenir : relier l'analyse du sujet de production",
+          "paragraphText": "On analyse le sujet avant de chercher des idées.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p06_relier",
+            "type": "match",
+            "prompt": "Production écrite sur le football africain : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Parties du sujet",
+                "right": "Opinion de l'auteur et consigne"
+              },
+              {
+                "left": "Mots clés",
+                "right": "Délimitent le champ du sujet"
+              },
+              {
+                "left": "Reformuler l'opinion",
+                "right": "Savoir exactement quoi justifier"
+              },
+              {
+                "left": "Vedettes du football africain",
+                "right": "Rayonnement de leur pays"
+              }
+            ],
+            "explanation": "Le sujet comporte l'opinion de l'auteur et la consigne. On analyse les mots clés, on reformule l'opinion pour savoir quoi justifier, puis on cherche les idées en variant les domaines : impact, valeur marchande, infrastructures, compétitivité. Les vedettes, par exemple, font rayonner leur pays."
+          }
         }
       ],
       "exercises": [
@@ -1480,6 +1792,30 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L’analyse du sujet délimite le champ de réflexion : sans elle, les idées trouvées peuvent ne pas étayer l’assertion demandée."
+        },
+        {
+          "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p06_relier",
+          "type": "match",
+          "prompt": "Production écrite sur le football africain : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Parties du sujet",
+              "right": "Opinion de l'auteur et consigne"
+            },
+            {
+              "left": "Mots clés",
+              "right": "Délimitent le champ du sujet"
+            },
+            {
+              "left": "Reformuler l'opinion",
+              "right": "Savoir exactement quoi justifier"
+            },
+            {
+              "left": "Vedettes du football africain",
+              "right": "Rayonnement de leur pays"
+            }
+          ],
+          "explanation": "Le sujet comporte l'opinion de l'auteur et la consigne. On analyse les mots clés, on reformule l'opinion pour savoir quoi justifier, puis on cherche les idées en variant les domaines : impact, valeur marchande, infrastructures, compétitivité. Les vedettes, par exemple, font rayonner leur pays."
         }
       ]
     },
@@ -1648,6 +1984,38 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Elles illustrent l’argument du public érudit par des cas concrets : ce sont les exemples d’illustration du paragraphe."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le paragraphe argumentatif",
+          "stepTheme": "Retenir : relier le paragraphe argumentatif",
+          "stepBadge": "Retenir : relier le paragraphe argumentatif",
+          "paragraphText": "Un argument seul ne convainc pas.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p07_relier",
+            "type": "match",
+            "prompt": "Rédiger un paragraphe argumentatif de production écrite : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Début du paragraphe",
+                "right": "Exposition de l'argument"
+              },
+              {
+                "left": "Exemple de Didier Drogba",
+                "right": "Illustration de l'argument"
+              },
+              {
+                "left": "Fin du paragraphe",
+                "right": "Conclusion partielle"
+              },
+              {
+                "left": "Nombre de paragraphes du développement",
+                "right": "Au moins trois"
+              }
+            ],
+            "explanation": "Chaque paragraphe expose un argument, l'explique, l'illustre par un exemple (comme Didier Drogba) et se termine par une conclusion partielle. Le développement compte au moins trois paragraphes, le premier étant précédé d'une phrase d'introduction."
+          }
         }
       ],
       "exercises": [
@@ -1741,6 +2109,30 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Elles illustrent l’argument du public érudit par des cas concrets : ce sont les exemples d’illustration du paragraphe."
+        },
+        {
+          "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p07_relier",
+          "type": "match",
+          "prompt": "Rédiger un paragraphe argumentatif de production écrite : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Début du paragraphe",
+              "right": "Exposition de l'argument"
+            },
+            {
+              "left": "Exemple de Didier Drogba",
+              "right": "Illustration de l'argument"
+            },
+            {
+              "left": "Fin du paragraphe",
+              "right": "Conclusion partielle"
+            },
+            {
+              "left": "Nombre de paragraphes du développement",
+              "right": "Au moins trois"
+            }
+          ],
+          "explanation": "Chaque paragraphe expose un argument, l'explique, l'illustre par un exemple (comme Didier Drogba) et se termine par une conclusion partielle. Le développement compte au moins trois paragraphes, le premier étant précédé d'une phrase d'introduction."
         }
       ]
     },
@@ -1930,6 +2322,38 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "L’annonce de la prise de position et du plan est la deuxième composante obligatoire de l’introduction."
           }
+        },
+        {
+          "stepNumber": 9,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier introduction et conclusion de la production",
+          "stepTheme": "Retenir : relier introduction et conclusion de la production",
+          "stepBadge": "Retenir : relier introduction et conclusion de la production",
+          "paragraphText": "L'introduction doit annoncer la position choisie.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p08_relier",
+            "type": "match",
+            "prompt": "L'introduction et la conclusion de la production écrite : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Phrase d'accrochage",
+                "right": "Auteur, source et citation"
+              },
+              {
+                "left": "Deuxième phrase de l'introduction",
+                "right": "Prise de position et plan"
+              },
+              {
+                "left": "Premier temps de la conclusion",
+                "right": "Bilan de l'argumentation"
+              },
+              {
+                "left": "Second temps de la conclusion",
+                "right": "Ouverture"
+              }
+            ],
+            "explanation": "L'introduction présente l'auteur, la source et la citation dans une phrase d'accrochage, puis annonce la position adoptée et le plan. La conclusion fait le bilan de l'argumentation, puis ouvre. Sans prise de position annoncée, l'introduction est incomplète."
+          }
         }
       ],
       "exercises": [
@@ -2036,6 +2460,30 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "L’annonce de la prise de position et du plan est la deuxième composante obligatoire de l’introduction."
+        },
+        {
+          "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p08_relier",
+          "type": "match",
+          "prompt": "L'introduction et la conclusion de la production écrite : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Phrase d'accrochage",
+              "right": "Auteur, source et citation"
+            },
+            {
+              "left": "Deuxième phrase de l'introduction",
+              "right": "Prise de position et plan"
+            },
+            {
+              "left": "Premier temps de la conclusion",
+              "right": "Bilan de l'argumentation"
+            },
+            {
+              "left": "Second temps de la conclusion",
+              "right": "Ouverture"
+            }
+          ],
+          "explanation": "L'introduction présente l'auteur, la source et la citation dans une phrase d'accrochage, puis annonce la position adoptée et le plan. La conclusion fait le bilan de l'argumentation, puis ouvre. Sans prise de position annoncée, l'introduction est incomplète."
         }
       ]
     }
