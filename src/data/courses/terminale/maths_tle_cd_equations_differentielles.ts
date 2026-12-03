@@ -170,6 +170,38 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "y' = 3y est du type y' + ay = 0 avec a = −3 : ses solutions sont x ↦ ke^{−ax} = ke^{3x}, k ∈ ℝ."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les équations différentielles",
+          "stepTheme": "Retenir : relier les équations différentielles",
+          "stepBadge": "Retenir : relier les équations différentielles",
+          "paragraphText": "Une équation différentielle contient au moins une dérivée de l'inconnue.\nAvant de continuer, vérifie que tu sais relier chaque équation à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l12_equations_differentielles_p01_relier",
+            "type": "match",
+            "prompt": "Reconnaître une équation différentielle et son ordre : relie chaque équation à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$-2f' + 5f = 0$",
+                "right": "Premier ordre"
+              },
+              {
+                "left": "$f'' - 25f = 2x + 1$",
+                "right": "Second ordre"
+              },
+              {
+                "left": "$y^2 + y = 2$",
+                "right": "Pas une équation différentielle"
+              },
+              {
+                "left": "$y' = 3y$",
+                "right": "Solutions $x \\mapsto ke^{3x}$"
+              }
+            ],
+            "explanation": "L'ordre est celui de la plus haute dérivée : $f'$ pour le premier ordre, $f''$ pour le second. $y^2 + y = 2$ ne contient aucune dérivée : ce n'est pas une équation différentielle. $y' = 3y$ s'écrit $y' + ay = 0$ avec $a = -3$ : solutions $ke^{3x}$."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "y' = 3y est du type y' + ay = 0 avec a = −3 : ses solutions sont x ↦ ke^{−ax} = ke^{3x}, k ∈ ℝ."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l12_equations_differentielles_p01_relier",
+          "type": "match",
+          "prompt": "Reconnaître une équation différentielle et son ordre : relie chaque équation à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$-2f' + 5f = 0$",
+              "right": "Premier ordre"
+            },
+            {
+              "left": "$f'' - 25f = 2x + 1$",
+              "right": "Second ordre"
+            },
+            {
+              "left": "$y^2 + y = 2$",
+              "right": "Pas une équation différentielle"
+            },
+            {
+              "left": "$y' = 3y$",
+              "right": "Solutions $x \\mapsto ke^{3x}$"
+            }
+          ],
+          "explanation": "L'ordre est celui de la plus haute dérivée : $f'$ pour le premier ordre, $f''$ pour le second. $y^2 + y = 2$ ne contient aucune dérivée : ce n'est pas une équation différentielle. $y' = 3y$ s'écrit $y' + ay = 0$ avec $a = -3$ : solutions $ke^{3x}$."
         }
       ]
     },
@@ -413,6 +469,38 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "y' = 4y − 24 donne a = −4 et b = −24 : les solutions sont x ↦ ke^{4x} + (−24)/(−4) = ke^{4x} + 6, k ∈ ℝ."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier y' + ay = b",
+          "stepTheme": "Retenir : relier y' + ay = b",
+          "stepBadge": "Retenir : relier y' + ay = b",
+          "paragraphText": "On ramène toujours l'équation à la forme y' + ay = b.\nAvant de continuer, vérifie que tu sais relier chaque équation à ses solutions, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l12_equations_differentielles_p02_relier",
+            "type": "match",
+            "prompt": "Équations du type $y' + ay = b$ : relie chaque équation à ses solutions ($k \\in \\mathbb{R}$).",
+            "pairs": [
+              {
+                "left": "$y' + 2y = 0$",
+                "right": "$x \\mapsto ke^{-2x}$"
+              },
+              {
+                "left": "$7y' = 3y$",
+                "right": "$x \\mapsto ke^{\\frac{3}{7}x}$"
+              },
+              {
+                "left": "$y' + 2y = 6$",
+                "right": "$x \\mapsto ke^{-2x} + 3$"
+              },
+              {
+                "left": "$y' = 4y - 24$",
+                "right": "$x \\mapsto ke^{4x} + 6$"
+              }
+            ],
+            "explanation": "$y' + ay = b$ a pour solutions $ke^{-ax} + \\frac{b}{a}$. $y' + 2y = 6$ : $a = 2$, $b = 6$, d'où $ke^{-2x} + 3$. $7y' = 3y$ s'écrit $y' - \\frac{3}{7}y = 0$ : $ke^{\\frac{3}{7}x}$. $y' = 4y - 24$ s'écrit $y' - 4y = -24$ : $ke^{4x} + 6$."
+          }
         }
       ],
       "exercises": [
@@ -493,6 +581,30 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "y' = 4y − 24 donne a = −4 et b = −24 : les solutions sont x ↦ ke^{4x} + (−24)/(−4) = ke^{4x} + 6, k ∈ ℝ."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l12_equations_differentielles_p02_relier",
+          "type": "match",
+          "prompt": "Équations du type $y' + ay = b$ : relie chaque équation à ses solutions ($k \\in \\mathbb{R}$).",
+          "pairs": [
+            {
+              "left": "$y' + 2y = 0$",
+              "right": "$x \\mapsto ke^{-2x}$"
+            },
+            {
+              "left": "$7y' = 3y$",
+              "right": "$x \\mapsto ke^{\\frac{3}{7}x}$"
+            },
+            {
+              "left": "$y' + 2y = 6$",
+              "right": "$x \\mapsto ke^{-2x} + 3$"
+            },
+            {
+              "left": "$y' = 4y - 24$",
+              "right": "$x \\mapsto ke^{4x} + 6$"
+            }
+          ],
+          "explanation": "$y' + ay = b$ a pour solutions $ke^{-ax} + \\frac{b}{a}$. $y' + 2y = 6$ : $a = 2$, $b = 6$, d'où $ke^{-2x} + 3$. $7y' = 3y$ s'écrit $y' - \\frac{3}{7}y = 0$ : $ke^{\\frac{3}{7}x}$. $y' = 4y - 24$ s'écrit $y' - 4y = -24$ : $ke^{4x} + 6$."
         }
       ]
     },
@@ -651,6 +763,38 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Les solutions sont x ↦ ke^{3x} + 1/3 ; y(0) = 1 donne k = 2/3, donc h(x) = (2/3)e^{3x} + 1/3."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la condition initiale",
+          "stepTheme": "Retenir : relier la condition initiale",
+          "stepBadge": "Retenir : relier la condition initiale",
+          "paragraphText": "Une condition initiale fixe la constante k.\nAvant de continuer, vérifie que tu sais relier chaque problème à sa solution, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l12_equations_differentielles_p03_relier",
+            "type": "match",
+            "prompt": "Équations du premier ordre avec condition initiale : relie chaque problème à sa solution.",
+            "pairs": [
+              {
+                "left": "$y' = -2y$, $f(0) = 1$",
+                "right": "$x \\mapsto e^{-2x}$"
+              },
+              {
+                "left": "$y' - 3y = 7$, $f(0) = 1$",
+                "right": "$x \\mapsto \\frac{10}{3}e^{3x} - \\frac{7}{3}$"
+              },
+              {
+                "left": "$y' = 3y - 1$, $y(0) = 1$",
+                "right": "$x \\mapsto \\frac{2}{3}e^{3x} + \\frac{1}{3}$"
+              },
+              {
+                "left": "Une condition $y(x_0) = y_0$",
+                "right": "Une seule solution"
+              }
+            ],
+            "explanation": "On écrit d'abord toutes les solutions, puis la condition donne $k$. $y' = -2y$ : $k = 1$. $y' - 3y = 7$ : $c - \\frac{7}{3} = 1$, donc $c = \\frac{10}{3}$. $y' = 3y - 1$ : $k + \\frac{1}{3} = 1$, donc $k = \\frac{2}{3}$. Une condition initiale donne toujours une unique solution."
+          }
         }
       ],
       "exercises": [
@@ -731,6 +875,30 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les solutions sont x ↦ ke^{3x} + 1/3 ; y(0) = 1 donne k = 2/3, donc h(x) = (2/3)e^{3x} + 1/3."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l12_equations_differentielles_p03_relier",
+          "type": "match",
+          "prompt": "Équations du premier ordre avec condition initiale : relie chaque problème à sa solution.",
+          "pairs": [
+            {
+              "left": "$y' = -2y$, $f(0) = 1$",
+              "right": "$x \\mapsto e^{-2x}$"
+            },
+            {
+              "left": "$y' - 3y = 7$, $f(0) = 1$",
+              "right": "$x \\mapsto \\frac{10}{3}e^{3x} - \\frac{7}{3}$"
+            },
+            {
+              "left": "$y' = 3y - 1$, $y(0) = 1$",
+              "right": "$x \\mapsto \\frac{2}{3}e^{3x} + \\frac{1}{3}$"
+            },
+            {
+              "left": "Une condition $y(x_0) = y_0$",
+              "right": "Une seule solution"
+            }
+          ],
+          "explanation": "On écrit d'abord toutes les solutions, puis la condition donne $k$. $y' = -2y$ : $k = 1$. $y' - 3y = 7$ : $c - \\frac{7}{3} = 1$, donc $c = \\frac{10}{3}$. $y' = 3y - 1$ : $k + \\frac{1}{3} = 1$, donc $k = \\frac{2}{3}$. Une condition initiale donne toujours une unique solution."
         }
       ]
     },
@@ -894,6 +1062,38 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "y'' = 4y donne y'' − 4y = 0 avec ω = 2 : les solutions sont x ↦ ae^{2x} + be^{−2x}, a, b ∈ ℝ."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier y'' + my = 0",
+          "stepTheme": "Retenir : relier y'' + my = 0",
+          "stepBadge": "Retenir : relier y'' + my = 0",
+          "paragraphText": "Le signe de m décide de la forme des solutions.\nAvant de continuer, vérifie que tu sais relier chaque équation à ses solutions, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l12_equations_differentielles_p04_relier",
+            "type": "match",
+            "prompt": "Équations du type $y'' + my = 0$ : relie chaque équation à ses solutions ($a, b \\in \\mathbb{R}$).",
+            "pairs": [
+              {
+                "left": "$y'' = 0$",
+                "right": "$x \\mapsto ax + b$"
+              },
+              {
+                "left": "$y'' - 4y = 0$",
+                "right": "$x \\mapsto ae^{-2x} + be^{2x}$"
+              },
+              {
+                "left": "$y'' + 4y = 0$",
+                "right": "$x \\mapsto a\\cos(2x) + b\\sin(2x)$"
+              },
+              {
+                "left": "$y'' + my = 0$ avec $m < 0$",
+                "right": "On pose $m = -\\omega^2$"
+              }
+            ],
+            "explanation": "Si $m = 0$ : fonctions affines. Si $m < 0$, on pose $m = -\\omega^2$ : solutions $ae^{-\\omega x} + be^{\\omega x}$, d'où $ae^{-2x} + be^{2x}$ pour $y'' - 4y = 0$. Si $m = \\omega^2 > 0$ : $a\\cos(\\omega x) + b\\sin(\\omega x)$, d'où $a\\cos(2x) + b\\sin(2x)$ pour $y'' + 4y = 0$."
+          }
         }
       ],
       "exercises": [
@@ -974,6 +1174,30 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "y'' = 4y donne y'' − 4y = 0 avec ω = 2 : les solutions sont x ↦ ae^{2x} + be^{−2x}, a, b ∈ ℝ."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l12_equations_differentielles_p04_relier",
+          "type": "match",
+          "prompt": "Équations du type $y'' + my = 0$ : relie chaque équation à ses solutions ($a, b \\in \\mathbb{R}$).",
+          "pairs": [
+            {
+              "left": "$y'' = 0$",
+              "right": "$x \\mapsto ax + b$"
+            },
+            {
+              "left": "$y'' - 4y = 0$",
+              "right": "$x \\mapsto ae^{-2x} + be^{2x}$"
+            },
+            {
+              "left": "$y'' + 4y = 0$",
+              "right": "$x \\mapsto a\\cos(2x) + b\\sin(2x)$"
+            },
+            {
+              "left": "$y'' + my = 0$ avec $m < 0$",
+              "right": "On pose $m = -\\omega^2$"
+            }
+          ],
+          "explanation": "Si $m = 0$ : fonctions affines. Si $m < 0$, on pose $m = -\\omega^2$ : solutions $ae^{-\\omega x} + be^{\\omega x}$, d'où $ae^{-2x} + be^{2x}$ pour $y'' - 4y = 0$. Si $m = \\omega^2 > 0$ : $a\\cos(\\omega x) + b\\sin(\\omega x)$, d'où $a\\cos(2x) + b\\sin(2x)$ pour $y'' + 4y = 0$."
         }
       ]
     },
@@ -1129,6 +1353,38 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Les deux conditions donnent a = −√3/6 et b = 1/6 : la solution est x ↦ −(√3/6)cos 3x + (1/6)sin 3x."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les conditions du second ordre",
+          "stepTheme": "Retenir : relier les conditions du second ordre",
+          "stepBadge": "Retenir : relier les conditions du second ordre",
+          "paragraphText": "Au second ordre, il faut deux conditions pour fixer a et b.\nAvant de continuer, vérifie que tu sais relier chaque problème à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l12_equations_differentielles_p05_relier",
+            "type": "match",
+            "prompt": "Équations du second ordre avec conditions initiales : relie chaque problème à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$y'' = 0$, $y(1) = 0$, $y'(1) = 1$",
+                "right": "$x \\mapsto x - 1$"
+              },
+              {
+                "left": "$y'' = 4y$, $y(0) = 0$, $y'(0) = 1$",
+                "right": "$x \\mapsto \\frac{1}{4}(e^{2x} - e^{-2x})$"
+              },
+              {
+                "left": "$y'' + 25y = 0$ avec $f(0) = 1$",
+                "right": "$a = 1$ dans $a\\cos(5x) + b\\sin(5x)$"
+              },
+              {
+                "left": "Conditions sur $y(x_0)$ et $y'(x_0)$",
+                "right": "Fixent $a$ et $b$ : solution unique"
+              }
+            ],
+            "explanation": "On dérive la forme générale, puis on traduit les deux conditions. $y'' = 0$ : $a = 1$, puis $1 + b = 0$, d'où $x - 1$. $y'' = 4y$ : $a + b = 0$ et $2a - 2b = 1$, d'où $a = \\frac{1}{4}$, $b = -\\frac{1}{4}$. Pour $y'' + 25y = 0$, $f(0) = a = 1$."
+          }
         }
       ],
       "exercises": [
@@ -1209,6 +1465,30 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les deux conditions donnent a = −√3/6 et b = 1/6 : la solution est x ↦ −(√3/6)cos 3x + (1/6)sin 3x."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l12_equations_differentielles_p05_relier",
+          "type": "match",
+          "prompt": "Équations du second ordre avec conditions initiales : relie chaque problème à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$y'' = 0$, $y(1) = 0$, $y'(1) = 1$",
+              "right": "$x \\mapsto x - 1$"
+            },
+            {
+              "left": "$y'' = 4y$, $y(0) = 0$, $y'(0) = 1$",
+              "right": "$x \\mapsto \\frac{1}{4}(e^{2x} - e^{-2x})$"
+            },
+            {
+              "left": "$y'' + 25y = 0$ avec $f(0) = 1$",
+              "right": "$a = 1$ dans $a\\cos(5x) + b\\sin(5x)$"
+            },
+            {
+              "left": "Conditions sur $y(x_0)$ et $y'(x_0)$",
+              "right": "Fixent $a$ et $b$ : solution unique"
+            }
+          ],
+          "explanation": "On dérive la forme générale, puis on traduit les deux conditions. $y'' = 0$ : $a = 1$, puis $1 + b = 0$, d'où $x - 1$. $y'' = 4y$ : $a + b = 0$ et $2a - 2b = 1$, d'où $a = \\frac{1}{4}$, $b = -\\frac{1}{4}$. Pour $y'' + 25y = 0$, $f(0) = a = 1$."
         }
       ]
     },
@@ -1370,6 +1650,38 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "f'(t) = af(t) donne f(t) = ke^{at} ; f(0) = 4,75 donne k = 4,75 et f(5) = 5,5 donne a = ln(22/19)/5."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier second membre et croissance",
+          "stepTheme": "Retenir : relier second membre et croissance",
+          "stepBadge": "Retenir : relier second membre et croissance",
+          "paragraphText": "Solution générale = solution particulière + solution de l'équation homogène.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l12_equations_differentielles_p06_relier",
+            "type": "match",
+            "prompt": "Équations avec second membre et croissance d'une population : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Solutions de $y' + 2y = e^{-2x}$",
+                "right": "$x \\mapsto (k + x + 1)e^{-2x}$"
+              },
+              {
+                "left": "Celle qui vérifie $f(0) = -2$",
+                "right": "$x \\mapsto (x - 2)e^{-2x}$"
+              },
+              {
+                "left": "$me^{-x}$ solution de $y' + 3y = 2e^{-x}$",
+                "right": "$m = 1$"
+              },
+              {
+                "left": "$f'(t) = af(t)$",
+                "right": "$f(t) = f(0)e^{at}$"
+              }
+            ],
+            "explanation": "$g(x) = (x + 1)e^{-2x}$ est une solution particulière ; on lui ajoute $ke^{-2x}$. $f(0) = k + 1 = -2$ donne $k = -3$, donc $(x - 2)e^{-2x}$. $-me^{-x} + 3me^{-x} = 2me^{-x} = 2e^{-x}$ donne $m = 1$. Une croissance proportionnelle donne $f(t) = f(0)e^{at}$."
+          }
         }
       ],
       "exercises": [
@@ -1450,6 +1762,30 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "f'(t) = af(t) donne f(t) = ke^{at} ; f(0) = 4,75 donne k = 4,75 et f(5) = 5,5 donne a = ln(22/19)/5."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l12_equations_differentielles_p06_relier",
+          "type": "match",
+          "prompt": "Équations avec second membre et croissance d'une population : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Solutions de $y' + 2y = e^{-2x}$",
+              "right": "$x \\mapsto (k + x + 1)e^{-2x}$"
+            },
+            {
+              "left": "Celle qui vérifie $f(0) = -2$",
+              "right": "$x \\mapsto (x - 2)e^{-2x}$"
+            },
+            {
+              "left": "$me^{-x}$ solution de $y' + 3y = 2e^{-x}$",
+              "right": "$m = 1$"
+            },
+            {
+              "left": "$f'(t) = af(t)$",
+              "right": "$f(t) = f(0)e^{at}$"
+            }
+          ],
+          "explanation": "$g(x) = (x + 1)e^{-2x}$ est une solution particulière ; on lui ajoute $ke^{-2x}$. $f(0) = k + 1 = -2$ donne $k = -3$, donc $(x - 2)e^{-2x}$. $-me^{-x} + 3me^{-x} = 2me^{-x} = 2e^{-x}$ donne $m = 1$. Une croissance proportionnelle donne $f(t) = f(0)e^{at}$."
         }
       ]
     }
