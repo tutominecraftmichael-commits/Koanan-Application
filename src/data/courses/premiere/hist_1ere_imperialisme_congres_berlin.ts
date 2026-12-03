@@ -161,6 +161,38 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Pour Jules Ferry, fonder une colonie, c'est créer un débouché pour l'industrie qui en manque."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'impérialisme et ses causes économiques",
+          "stepTheme": "Retenir : relier l'impérialisme et ses causes économiques",
+          "stepBadge": "Retenir : relier l'impérialisme et ses causes économiques",
+          "paragraphText": "L'impérialisme est la domination des forts sur les faibles.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p01_relier",
+            "type": "match",
+            "prompt": "L'impérialisme et ses causes économiques : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Impérialisme",
+                "right": "Domination des États puissants sur les faibles"
+              },
+              {
+                "left": "Crise de surproduction de 1880",
+                "right": "Recherche de nouveaux marchés"
+              },
+              {
+                "left": "Afrique pour l'industrie européenne",
+                "right": "Source de matières premières"
+              },
+              {
+                "left": "Discours de Jules Ferry",
+                "right": "28 juillet 1885"
+              }
+            ],
+            "explanation": "L'impérialisme est la domination politique, économique, militaire et culturelle des États puissants sur des peuples faibles. Après la crise de surproduction de 1880, l'Afrique offre des débouchés, des matières premières et une zone de placement des capitaux. Jules Ferry défend la colonisation le 28 juillet 1885."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Pour Jules Ferry, fonder une colonie, c'est créer un débouché pour l'industrie qui en manque."
+        },
+        {
+          "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p01_relier",
+          "type": "match",
+          "prompt": "L'impérialisme et ses causes économiques : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Impérialisme",
+              "right": "Domination des États puissants sur les faibles"
+            },
+            {
+              "left": "Crise de surproduction de 1880",
+              "right": "Recherche de nouveaux marchés"
+            },
+            {
+              "left": "Afrique pour l'industrie européenne",
+              "right": "Source de matières premières"
+            },
+            {
+              "left": "Discours de Jules Ferry",
+              "right": "28 juillet 1885"
+            }
+          ],
+          "explanation": "L'impérialisme est la domination politique, économique, militaire et culturelle des États puissants sur des peuples faibles. Après la crise de surproduction de 1880, l'Afrique offre des débouchés, des matières premières et une zone de placement des capitaux. Jules Ferry défend la colonisation le 28 juillet 1885."
         }
       ]
     },
@@ -389,6 +445,38 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'approvisionnement en matières premières et l'écoulement du surplus industriel sont des causes économiques."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les autres causes de l'impérialisme",
+          "stepTheme": "Retenir : relier les autres causes de l'impérialisme",
+          "stepBadge": "Retenir : relier les autres causes de l'impérialisme",
+          "paragraphText": "Une même conquête peut avoir plusieurs raisons.\nAvant de continuer, vérifie que tu sais relier chaque fait à sa cause, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p02_relier",
+            "type": "match",
+            "prompt": "Les causes politiques, démographiques et civilisatrices de l'impérialisme : relie chaque fait à son type de cause.",
+            "pairs": [
+              {
+                "left": "Affirmer puissance et prestige",
+                "right": "Cause politique"
+              },
+              {
+                "left": "Madagascar et l'océan Indien",
+                "right": "Point d'appui naval"
+              },
+              {
+                "left": "Surpeuplement et chômage en Europe",
+                "right": "Cause démographique"
+              },
+              {
+                "left": "Évangélisation et lutte contre la traite",
+                "right": "Cause civilisatrice"
+              }
+            ],
+            "explanation": "Les Européens veulent affirmer leur prestige (cause politique) et sécuriser leurs routes maritimes par des points d'appui comme Madagascar. L'explosion démographique crée chômage et surpeuplement (cause démographique). Curiosité scientifique, évangélisation et lutte contre la traite sont avancées comme causes civilisatrices."
+          }
         }
       ],
       "exercises": [
@@ -469,6 +557,30 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'approvisionnement en matières premières et l'écoulement du surplus industriel sont des causes économiques."
+        },
+        {
+          "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p02_relier",
+          "type": "match",
+          "prompt": "Les causes politiques, démographiques et civilisatrices de l'impérialisme : relie chaque fait à son type de cause.",
+          "pairs": [
+            {
+              "left": "Affirmer puissance et prestige",
+              "right": "Cause politique"
+            },
+            {
+              "left": "Madagascar et l'océan Indien",
+              "right": "Point d'appui naval"
+            },
+            {
+              "left": "Surpeuplement et chômage en Europe",
+              "right": "Cause démographique"
+            },
+            {
+              "left": "Évangélisation et lutte contre la traite",
+              "right": "Cause civilisatrice"
+            }
+          ],
+          "explanation": "Les Européens veulent affirmer leur prestige (cause politique) et sécuriser leurs routes maritimes par des points d'appui comme Madagascar. L'explosion démographique crée chômage et surpeuplement (cause démographique). Curiosité scientifique, évangélisation et lutte contre la traite sont avancées comme causes civilisatrices."
         }
       ]
     },
@@ -616,6 +728,38 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La leçon note expressément qu'aucun État ni royaume africain n'est convié à ce congrès."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la genèse du Congrès de Berlin",
+          "stepTheme": "Retenir : relier la genèse du Congrès de Berlin",
+          "stepBadge": "Retenir : relier la genèse du Congrès de Berlin",
+          "paragraphText": "Le Congo est au cœur des rivalités.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p03_relier",
+            "type": "match",
+            "prompt": "La genèse du Congrès de Berlin : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Stanley",
+                "right": "Explore le Congo pour Léopold II"
+              },
+              {
+                "left": "Savorgnan de Brazza",
+                "right": "Traite avec le roi des Batéké pour la France"
+              },
+              {
+                "left": "Bismarck",
+                "right": "Convoque le congrès"
+              },
+              {
+                "left": "Dates du congrès",
+                "right": "15 novembre 1884 – 26 février 1885"
+              }
+            ],
+            "explanation": "Le bassin du Congo attise les rivalités. Stanley l'explore pour Léopold II, roi des Belges ; Brazza devance le roi belge en traitant avec le roi des Batéké pour la France. Bismarck convoque alors le congrès, qui réunit 14 nations du 15 novembre 1884 au 26 février 1885, sans aucun État africain."
+          }
         }
       ],
       "exercises": [
@@ -696,6 +840,30 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La leçon note expressément qu'aucun État ni royaume africain n'est convié à ce congrès."
+        },
+        {
+          "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p03_relier",
+          "type": "match",
+          "prompt": "La genèse du Congrès de Berlin : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Stanley",
+              "right": "Explore le Congo pour Léopold II"
+            },
+            {
+              "left": "Savorgnan de Brazza",
+              "right": "Traite avec le roi des Batéké pour la France"
+            },
+            {
+              "left": "Bismarck",
+              "right": "Convoque le congrès"
+            },
+            {
+              "left": "Dates du congrès",
+              "right": "15 novembre 1884 – 26 février 1885"
+            }
+          ],
+          "explanation": "Le bassin du Congo attise les rivalités. Stanley l'explore pour Léopold II, roi des Belges ; Brazza devance le roi belge en traitant avec le roi des Batéké pour la France. Bismarck convoque alors le congrès, qui réunit 14 nations du 15 novembre 1884 au 26 février 1885, sans aucun État africain."
         }
       ]
     },
@@ -842,6 +1010,38 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La liberté de commerce fluvial est une résolution économique ; balkanisation et course au clocher sont des conséquences."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les résolutions du Congrès",
+          "stepTheme": "Retenir : relier les résolutions du Congrès",
+          "stepBadge": "Retenir : relier les résolutions du Congrès",
+          "paragraphText": "L'Acte général compte 6 chapitres et 38 articles.\nAvant de continuer, vérifie que tu sais relier chaque résolution à son contenu, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p04_relier",
+            "type": "match",
+            "prompt": "Les résolutions de l'Acte général du Congrès de Berlin : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Bassins du Congo et du Niger",
+                "right": "Libres pour le commerce"
+              },
+              {
+                "left": "Rive droite du Congo",
+                "right": "Attribuée à la France"
+              },
+              {
+                "left": "Rive gauche du Congo",
+                "right": "Attribuée à Léopold II"
+              },
+              {
+                "left": "Occupation effective",
+                "right": "Doit être notifiée aux autres puissances"
+              }
+            ],
+            "explanation": "L'Acte général (6 chapitres, 38 articles) garantit la liberté de commerce sur le Congo et le Niger, donne la rive droite du Congo à la France et la rive gauche à Léopold II, et exige une occupation effective notifiée. Les puissances s'engagent aussi à lutter contre la traite. La balkanisation est une conséquence, pas une résolution."
+          }
         }
       ],
       "exercises": [
@@ -922,6 +1122,30 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La liberté de commerce fluvial est une résolution économique ; balkanisation et course au clocher sont des conséquences."
+        },
+        {
+          "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p04_relier",
+          "type": "match",
+          "prompt": "Les résolutions de l'Acte général du Congrès de Berlin : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Bassins du Congo et du Niger",
+              "right": "Libres pour le commerce"
+            },
+            {
+              "left": "Rive droite du Congo",
+              "right": "Attribuée à la France"
+            },
+            {
+              "left": "Rive gauche du Congo",
+              "right": "Attribuée à Léopold II"
+            },
+            {
+              "left": "Occupation effective",
+              "right": "Doit être notifiée aux autres puissances"
+            }
+          ],
+          "explanation": "L'Acte général (6 chapitres, 38 articles) garantit la liberté de commerce sur le Congo et le Niger, donne la rive droite du Congo à la France et la rive gauche à Léopold II, et exige une occupation effective notifiée. Les puissances s'engagent aussi à lutter contre la traite. La balkanisation est une conséquence, pas une résolution."
         }
       ]
     },
@@ -1069,6 +1293,38 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La leçon compte 14 nations participantes, et aucun État africain parmi elles."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les conséquences du Congrès",
+          "stepTheme": "Retenir : relier les conséquences du Congrès",
+          "stepBadge": "Retenir : relier les conséquences du Congrès",
+          "paragraphText": "Après Berlin, les puissances se ruent sur l'Afrique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p05_relier",
+            "type": "match",
+            "prompt": "Les conséquences du Congrès de Berlin : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Course au clocher ou scramble",
+                "right": "Ruée coloniale vers l'Afrique"
+              },
+              {
+                "left": "Balkanisation",
+                "right": "Morcellement de l'Afrique en territoires"
+              },
+              {
+                "left": "Participants africains au congrès",
+                "right": "Aucun"
+              },
+              {
+                "left": "Réaction africaine au partage",
+                "right": "Les résistances"
+              }
+            ],
+            "explanation": "Le congrès déclenche la course au clocher (scramble) : chaque puissance se précipite pour occuper des territoires. L'Afrique est morcelée : c'est la balkanisation. Le congrès a décidé de son avenir sans aucun État africain ; le partage et l'occupation provoquent des résistances."
+          }
         }
       ],
       "exercises": [
@@ -1149,6 +1405,30 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La leçon compte 14 nations participantes, et aucun État africain parmi elles."
+        },
+        {
+          "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p05_relier",
+          "type": "match",
+          "prompt": "Les conséquences du Congrès de Berlin : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Course au clocher ou scramble",
+              "right": "Ruée coloniale vers l'Afrique"
+            },
+            {
+              "left": "Balkanisation",
+              "right": "Morcellement de l'Afrique en territoires"
+            },
+            {
+              "left": "Participants africains au congrès",
+              "right": "Aucun"
+            },
+            {
+              "left": "Réaction africaine au partage",
+              "right": "Les résistances"
+            }
+          ],
+          "explanation": "Le congrès déclenche la course au clocher (scramble) : chaque puissance se précipite pour occuper des territoires. L'Afrique est morcelée : c'est la balkanisation. Le congrès a décidé de son avenir sans aucun État africain ; le partage et l'occupation provoquent des résistances."
         }
       ]
     }
