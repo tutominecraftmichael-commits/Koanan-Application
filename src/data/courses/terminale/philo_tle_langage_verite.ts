@@ -161,6 +161,38 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "C'est un code de signaux, mais justement pas identique au langage humain."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier communication et langage",
+          "stepTheme": "Retenir : relier communication et langage",
+          "stepBadge": "Retenir : relier communication et langage",
+          "paragraphText": "Les animaux communiquent, mais seul l'homme parle.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p01_relier",
+            "type": "match",
+            "prompt": "Communication animale et langage humain : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Danse des abeilles",
+                "right": "Étudiée par Karl von Frisch"
+              },
+              {
+                "left": "Communication des abeilles (Benveniste)",
+                "right": "Un code de signaux"
+              },
+              {
+                "left": "Langage humain",
+                "right": "Un dialogue créatif et culturel"
+              },
+              {
+                "left": "Les animaux",
+                "right": "Communiquent, mais ne parlent pas"
+              }
+            ],
+            "explanation": "Karl von Frisch a étudié la danse des abeilles. Pour Benveniste, ce n'est pas un langage mais un code de signaux : il n'appelle pas de réponse. Le langage humain est évolutif, créatif, polysémique, culturel, et surtout un dialogue. Communiquer n'est pas parler."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "C'est un code de signaux, mais justement pas identique au langage humain."
+        },
+        {
+          "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p01_relier",
+          "type": "match",
+          "prompt": "Communication animale et langage humain : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Danse des abeilles",
+              "right": "Étudiée par Karl von Frisch"
+            },
+            {
+              "left": "Communication des abeilles (Benveniste)",
+              "right": "Un code de signaux"
+            },
+            {
+              "left": "Langage humain",
+              "right": "Un dialogue créatif et culturel"
+            },
+            {
+              "left": "Les animaux",
+              "right": "Communiquent, mais ne parlent pas"
+            }
+          ],
+          "explanation": "Karl von Frisch a étudié la danse des abeilles. Pour Benveniste, ce n'est pas un langage mais un code de signaux : il n'appelle pas de réponse. Le langage humain est évolutif, créatif, polysémique, culturel, et surtout un dialogue. Communiquer n'est pas parler."
         }
       ]
     },
@@ -387,6 +443,38 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La convention est collective, pas individuelle."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le signe linguistique",
+          "stepTheme": "Retenir : relier le signe linguistique",
+          "stepBadge": "Retenir : relier le signe linguistique",
+          "paragraphText": "Un signe a deux faces, unies par convention.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p02_relier",
+            "type": "match",
+            "prompt": "Le signe linguistique et les fonctions du langage : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Signifiant",
+                "right": "Forme du signe : sons, lettres"
+              },
+              {
+                "left": "Signifié",
+                "right": "Le concept"
+              },
+              {
+                "left": "Lien signifiant-signifié (Saussure)",
+                "right": "Arbitraire"
+              },
+              {
+                "left": "Enfants sauvages (Malson)",
+                "right": "Ne parlent pas : le langage est culturel"
+              }
+            ],
+            "explanation": "Pour Saussure, le signe unit un signifiant (la forme) et un signifié (le concept), de façon arbitraire : rien dans le mot « chien » ne ressemble à un chien. Arbitraire ne veut pas dire libre : le signe est imposé par la communauté. Les enfants sauvages montrent que le langage s'apprend en société."
+          }
         }
       ],
       "exercises": [
@@ -467,6 +555,30 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La convention est collective, pas individuelle."
+        },
+        {
+          "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p02_relier",
+          "type": "match",
+          "prompt": "Le signe linguistique et les fonctions du langage : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Signifiant",
+              "right": "Forme du signe : sons, lettres"
+            },
+            {
+              "left": "Signifié",
+              "right": "Le concept"
+            },
+            {
+              "left": "Lien signifiant-signifié (Saussure)",
+              "right": "Arbitraire"
+            },
+            {
+              "left": "Enfants sauvages (Malson)",
+              "right": "Ne parlent pas : le langage est culturel"
+            }
+          ],
+          "explanation": "Pour Saussure, le signe unit un signifiant (la forme) et un signifié (le concept), de façon arbitraire : rien dans le mot « chien » ne ressemble à un chien. Arbitraire ne veut pas dire libre : le signe est imposé par la communauté. Les enfants sauvages montrent que le langage s'apprend en société."
         }
       ]
     },
@@ -613,6 +725,38 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Saussure : la pensée et le son sont comme le recto et le verso d'une feuille."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier langage et pensée",
+          "stepTheme": "Retenir : relier langage et pensée",
+          "stepBadge": "Retenir : relier langage et pensée",
+          "paragraphText": "Pensée et langage sont inséparables.\nAvant de continuer, vérifie que tu sais relier chaque citation à son auteur, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p03_relier",
+            "type": "match",
+            "prompt": "Le langage et la pensée : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« C'est dans les mots que nous pensons »",
+                "right": "Hegel"
+              },
+              {
+                "left": "« Ce que l'on conçoit bien s'énonce clairement »",
+                "right": "Boileau"
+              },
+              {
+                "left": "« Il n'y a pas de pensée extérieure au langage »",
+                "right": "Merleau-Ponty"
+              },
+              {
+                "left": "Les animaux ne parlent pas, selon Descartes",
+                "right": "Faute de pensée, non d'organes"
+              }
+            ],
+            "explanation": "Pour Descartes, les animaux ne parlent pas parce qu'ils ne pensent pas. Hegel : c'est dans les mots que nous pensons. Boileau : ce que l'on conçoit bien s'énonce clairement. Merleau-Ponty : il n'y a pas de pensée extérieure au langage ; Platon voyait déjà la pensée comme un dialogue intérieur."
+          }
         }
       ],
       "exercises": [
@@ -693,6 +837,30 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Saussure : la pensée et le son sont comme le recto et le verso d'une feuille."
+        },
+        {
+          "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p03_relier",
+          "type": "match",
+          "prompt": "Le langage et la pensée : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« C'est dans les mots que nous pensons »",
+              "right": "Hegel"
+            },
+            {
+              "left": "« Ce que l'on conçoit bien s'énonce clairement »",
+              "right": "Boileau"
+            },
+            {
+              "left": "« Il n'y a pas de pensée extérieure au langage »",
+              "right": "Merleau-Ponty"
+            },
+            {
+              "left": "Les animaux ne parlent pas, selon Descartes",
+              "right": "Faute de pensée, non d'organes"
+            }
+          ],
+          "explanation": "Pour Descartes, les animaux ne parlent pas parce qu'ils ne pensent pas. Hegel : c'est dans les mots que nous pensons. Boileau : ce que l'on conçoit bien s'énonce clairement. Merleau-Ponty : il n'y a pas de pensée extérieure au langage ; Platon voyait déjà la pensée comme un dialogue intérieur."
         }
       ]
     },
@@ -839,6 +1007,38 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Citer la bonne source évite de perdre des points."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les critères de la vérité",
+          "stepTheme": "Retenir : relier les critères de la vérité",
+          "stepBadge": "Retenir : relier les critères de la vérité",
+          "paragraphText": "La vérité est un accord, et elle a plusieurs critères.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p04_relier",
+            "type": "match",
+            "prompt": "Les critères de la vérité : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Vérité",
+                "right": "Accord de la pensée avec le réel"
+              },
+              {
+                "left": "Critère de l'unanimité",
+                "right": "Ce que tout le monde admet"
+              },
+              {
+                "left": "Critère de l'évidence",
+                "right": "Clair et distinct (Descartes)"
+              },
+              {
+                "left": "Vrai dans les sciences formelles",
+                "right": "Cohérent"
+              }
+            ],
+            "explanation": "La vérité est l'accord de la pensée avec le réel, pas le réel lui-même. L'unanimité (« tout le monde ne peut pas se tromper ») est un critère fragile. Pour Descartes, est vrai ce qui est clair et distinct. Dans les sciences formelles, le vrai est cohérent ; ailleurs, on parle aussi d'efficacité."
+          }
         }
       ],
       "exercises": [
@@ -919,6 +1119,30 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Citer la bonne source évite de perdre des points."
+        },
+        {
+          "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p04_relier",
+          "type": "match",
+          "prompt": "Les critères de la vérité : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Vérité",
+              "right": "Accord de la pensée avec le réel"
+            },
+            {
+              "left": "Critère de l'unanimité",
+              "right": "Ce que tout le monde admet"
+            },
+            {
+              "left": "Critère de l'évidence",
+              "right": "Clair et distinct (Descartes)"
+            },
+            {
+              "left": "Vrai dans les sciences formelles",
+              "right": "Cohérent"
+            }
+          ],
+          "explanation": "La vérité est l'accord de la pensée avec le réel, pas le réel lui-même. L'unanimité (« tout le monde ne peut pas se tromper ») est un critère fragile. Pour Descartes, est vrai ce qui est clair et distinct. Dans les sciences formelles, le vrai est cohérent ; ailleurs, on parle aussi d'efficacité."
         }
       ]
     },
@@ -1065,6 +1289,38 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Une vérité scientifique se vérifie ; elle ne s'impose pas par l'autorité."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la relativité de la vérité",
+          "stepTheme": "Retenir : relier la relativité de la vérité",
+          "stepBadge": "Retenir : relier la relativité de la vérité",
+          "paragraphText": "La vérité dépend souvent du lieu, de l'époque et du savoir.\nAvant de continuer, vérifie que tu sais relier chaque citation à son auteur, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p05_relier",
+            "type": "match",
+            "prompt": "La relativité de la vérité : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« L'homme est la mesure de toutes choses »",
+                "right": "Protagoras"
+              },
+              {
+                "left": "Scepticisme",
+                "right": "Pas de vérité objective certaine"
+              },
+              {
+                "left": "« Vérité au-deçà des Pyrénées, erreur au-delà »",
+                "right": "Pascal"
+              },
+              {
+                "left": "« Il n'y a que des erreurs premières »",
+                "right": "Bachelard"
+              }
+            ],
+            "explanation": "Pour Protagoras, la vérité dépend de chacun. Le scepticisme (Pyrrhon) nie toute vérité objective certaine. Pascal montre que la vérité change selon le lieu. Pour Bachelard, la science progresse en corrigeant ses erreurs : il n'y a pas de vérité première."
+          }
         }
       ],
       "exercises": [
@@ -1145,6 +1401,30 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Une vérité scientifique se vérifie ; elle ne s'impose pas par l'autorité."
+        },
+        {
+          "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p05_relier",
+          "type": "match",
+          "prompt": "La relativité de la vérité : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« L'homme est la mesure de toutes choses »",
+              "right": "Protagoras"
+            },
+            {
+              "left": "Scepticisme",
+              "right": "Pas de vérité objective certaine"
+            },
+            {
+              "left": "« Vérité au-deçà des Pyrénées, erreur au-delà »",
+              "right": "Pascal"
+            },
+            {
+              "left": "« Il n'y a que des erreurs premières »",
+              "right": "Bachelard"
+            }
+          ],
+          "explanation": "Pour Protagoras, la vérité dépend de chacun. Le scepticisme (Pyrrhon) nie toute vérité objective certaine. Pascal montre que la vérité change selon le lieu. Pour Bachelard, la science progresse en corrigeant ses erreurs : il n'y a pas de vérité première."
         }
       ]
     },
@@ -1291,6 +1571,38 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Ne pas mélanger les deux auteurs."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier pouvoir et limites du langage",
+          "stepTheme": "Retenir : relier pouvoir et limites du langage",
+          "stepBadge": "Retenir : relier pouvoir et limites du langage",
+          "paragraphText": "Le langage dit le vrai, mais il peut aussi trahir.\nAvant de continuer, vérifie que tu sais relier chaque idée à son auteur, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p06_relier",
+            "type": "match",
+            "prompt": "Le pouvoir et les limites du langage : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Sans langage, ni vérité ni fausseté",
+                "right": "Hobbes"
+              },
+              {
+                "left": "Le langage, « corps de la pensée »",
+                "right": "Louis Lavelle"
+              },
+              {
+                "left": "« Le langage nous trompera parfois »",
+                "right": "Bergson"
+              },
+              {
+                "left": "Les imperfections du langage nourrissent les controverses",
+                "right": "Locke"
+              }
+            ],
+            "explanation": "Pour Hobbes, le vrai et le faux n'existent que dans le langage. Pour Lavelle, le langage n'est pas le vêtement mais le corps de la pensée. Bergson montre qu'il trahit ce que l'âme ressent : l'ineffable. Locke note que ses imperfections entretiennent bien des controverses."
+          }
         }
       ],
       "exercises": [
@@ -1371,6 +1683,30 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Ne pas mélanger les deux auteurs."
+        },
+        {
+          "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p06_relier",
+          "type": "match",
+          "prompt": "Le pouvoir et les limites du langage : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Sans langage, ni vérité ni fausseté",
+              "right": "Hobbes"
+            },
+            {
+              "left": "Le langage, « corps de la pensée »",
+              "right": "Louis Lavelle"
+            },
+            {
+              "left": "« Le langage nous trompera parfois »",
+              "right": "Bergson"
+            },
+            {
+              "left": "Les imperfections du langage nourrissent les controverses",
+              "right": "Locke"
+            }
+          ],
+          "explanation": "Pour Hobbes, le vrai et le faux n'existent que dans le langage. Pour Lavelle, le langage n'est pas le vêtement mais le corps de la pensée. Bergson montre qu'il trahit ce que l'âme ressent : l'ineffable. Locke note que ses imperfections entretiennent bien des controverses."
         }
       ]
     },
@@ -1517,6 +1853,38 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Kant répond aux empiristes : l'expérience ne suffit pas."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le sujet sur la vérité",
+          "stepTheme": "Retenir : relier le sujet sur la vérité",
+          "stepBadge": "Retenir : relier le sujet sur la vérité",
+          "paragraphText": "Cohérent ne veut pas dire vrai.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p07_relier",
+            "type": "match",
+            "prompt": "Sujets du BAC : « Parler, est-ce ne dire que la vérité ? » et texte de Kant : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Une pensée cohérente",
+                "right": "Sans contradiction, pas forcément vraie"
+              },
+              {
+                "left": "« Qui connaît les mots connaît les choses »",
+                "right": "Le personnage de Cratyle"
+              },
+              {
+                "left": "Empiristes",
+                "right": "Locke, Hume"
+              },
+              {
+                "left": "« Toute notre connaissance commence avec l'expérience »",
+                "right": "Kant"
+              }
+            ],
+            "explanation": "Une pensée cohérente est sans contradiction, mais elle doit aussi s'accorder avec le réel pour être vraie. Dans le « Cratyle », c'est le personnage de Cratyle, pas Platon, qui soutient que connaître les mots, c'est connaître les choses. Kant concilie les empiristes (Locke, Hume) et les rationalistes."
+          }
         }
       ],
       "exercises": [
@@ -1597,6 +1965,30 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Kant répond aux empiristes : l'expérience ne suffit pas."
+        },
+        {
+          "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p07_relier",
+          "type": "match",
+          "prompt": "Sujets du BAC : « Parler, est-ce ne dire que la vérité ? » et texte de Kant : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Une pensée cohérente",
+              "right": "Sans contradiction, pas forcément vraie"
+            },
+            {
+              "left": "« Qui connaît les mots connaît les choses »",
+              "right": "Le personnage de Cratyle"
+            },
+            {
+              "left": "Empiristes",
+              "right": "Locke, Hume"
+            },
+            {
+              "left": "« Toute notre connaissance commence avec l'expérience »",
+              "right": "Kant"
+            }
+          ],
+          "explanation": "Une pensée cohérente est sans contradiction, mais elle doit aussi s'accorder avec le réel pour être vraie. Dans le « Cratyle », c'est le personnage de Cratyle, pas Platon, qui soutient que connaître les mots, c'est connaître les choses. Kant concilie les empiristes (Locke, Hume) et les rationalistes."
         }
       ]
     }

@@ -161,6 +161,38 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Sans autrui, les capacités humaines restent de simples « virtualités »."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'homme social",
+          "stepTheme": "Retenir : relier l'homme social",
+          "stepBadge": "Retenir : relier l'homme social",
+          "paragraphText": "La société vient-elle de la nature ou d'un contrat ?\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p01_relier",
+            "type": "match",
+            "prompt": "L'homme, un être social : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Société",
+                "right": "Rapports durables et organisés"
+              },
+              {
+                "left": "Thèse naturaliste",
+                "right": "Aristote"
+              },
+              {
+                "left": "Thèse culturaliste",
+                "right": "Hobbes, Locke, Rousseau"
+              },
+              {
+                "left": "Enfants sauvages (Malson)",
+                "right": "Seul, l'homme ne devient pas homme"
+              }
+            ],
+            "explanation": "La société réunit des individus par des rapports durables et organisés. Pour Aristote, elle est naturelle : l'homme est un animal politique. Pour Hobbes, Locke et Rousseau, elle naît d'un contrat. Dans tous les cas, l'homme seul ne devient pas homme, comme le montrent les enfants sauvages."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Sans autrui, les capacités humaines restent de simples « virtualités »."
+        },
+        {
+          "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p01_relier",
+          "type": "match",
+          "prompt": "L'homme, un être social : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Société",
+              "right": "Rapports durables et organisés"
+            },
+            {
+              "left": "Thèse naturaliste",
+              "right": "Aristote"
+            },
+            {
+              "left": "Thèse culturaliste",
+              "right": "Hobbes, Locke, Rousseau"
+            },
+            {
+              "left": "Enfants sauvages (Malson)",
+              "right": "Seul, l'homme ne devient pas homme"
+            }
+          ],
+          "explanation": "La société réunit des individus par des rapports durables et organisés. Pour Aristote, elle est naturelle : l'homme est un animal politique. Pour Hobbes, Locke et Rousseau, elle naît d'un contrat. Dans tous les cas, l'homme seul ne devient pas homme, comme le montrent les enfants sauvages."
         }
       ]
     },
@@ -388,6 +444,38 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Les autres réponses montrent au contraire le côté conflictuel d'autrui."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la relation à autrui",
+          "stepTheme": "Retenir : relier la relation à autrui",
+          "stepBadge": "Retenir : relier la relation à autrui",
+          "paragraphText": "Je ne me connais pas seul : j'ai besoin d'autrui.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p02_relier",
+            "type": "match",
+            "prompt": "La relation nécessaire à autrui : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Autrui",
+                "right": "Mon semblable, différent de moi"
+              },
+              {
+                "left": "Solipsisme",
+                "right": "La conscience existerait seule"
+              },
+              {
+                "left": "« Il faut que je passe par l'autre »",
+                "right": "Sartre"
+              },
+              {
+                "left": "Autrui, au BAC",
+                "right": "Montrer les deux faces de la relation"
+              }
+            ],
+            "explanation": "Autrui est mon semblable et pourtant différent de moi. Le solipsisme, rejeté par Hegel et Sartre, croit que la conscience peut exister seule. Pour Sartre, je dois passer par l'autre pour me connaître. Autrui m'aide à me construire mais peut aussi me juger : au BAC, on montre les deux faces."
+          }
         }
       ],
       "exercises": [
@@ -468,6 +556,30 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les autres réponses montrent au contraire le côté conflictuel d'autrui."
+        },
+        {
+          "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p02_relier",
+          "type": "match",
+          "prompt": "La relation nécessaire à autrui : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Autrui",
+              "right": "Mon semblable, différent de moi"
+            },
+            {
+              "left": "Solipsisme",
+              "right": "La conscience existerait seule"
+            },
+            {
+              "left": "« Il faut que je passe par l'autre »",
+              "right": "Sartre"
+            },
+            {
+              "left": "Autrui, au BAC",
+              "right": "Montrer les deux faces de la relation"
+            }
+          ],
+          "explanation": "Autrui est mon semblable et pourtant différent de moi. Le solipsisme, rejeté par Hegel et Sartre, croit que la conscience peut exister seule. Pour Sartre, je dois passer par l'autre pour me connaître. Autrui m'aide à me construire mais peut aussi me juger : au BAC, on montre les deux faces."
         }
       ]
     },
@@ -615,6 +727,38 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Les lois protègent la liberté de chacun contre l'arbitraire des autres."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier État, droit et justice",
+          "stepTheme": "Retenir : relier État, droit et justice",
+          "stepBadge": "Retenir : relier État, droit et justice",
+          "paragraphText": "L'État, par le droit, garantit la liberté et la sécurité.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p03_relier",
+            "type": "match",
+            "prompt": "L'État, le droit et la justice : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "État",
+                "right": "Autorité sur un territoire défini"
+              },
+              {
+                "left": "État de nature",
+                "right": "Situation avant toute société organisée"
+              },
+              {
+                "left": "Justice",
+                "right": "Donner à chacun ce qui lui revient"
+              },
+              {
+                "left": "« Il n'y a point de liberté sans lois »",
+                "right": "Rousseau"
+              }
+            ],
+            "explanation": "L'État est une organisation politique et juridique qui exerce son autorité sur un territoire. L'état de nature est la situation imaginée avant toute société. La justice donne à chacun ce qui lui revient. Pour Spinoza, la fin de l'État est la liberté ; pour Rousseau, pas de liberté sans lois."
+          }
         }
       ],
       "exercises": [
@@ -695,6 +839,30 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Les lois protègent la liberté de chacun contre l'arbitraire des autres."
+        },
+        {
+          "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p03_relier",
+          "type": "match",
+          "prompt": "L'État, le droit et la justice : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "État",
+              "right": "Autorité sur un territoire défini"
+            },
+            {
+              "left": "État de nature",
+              "right": "Situation avant toute société organisée"
+            },
+            {
+              "left": "Justice",
+              "right": "Donner à chacun ce qui lui revient"
+            },
+            {
+              "left": "« Il n'y a point de liberté sans lois »",
+              "right": "Rousseau"
+            }
+          ],
+          "explanation": "L'État est une organisation politique et juridique qui exerce son autorité sur un territoire. L'état de nature est la situation imaginée avant toute société. La justice donne à chacun ce qui lui revient. Pour Spinoza, la fin de l'État est la liberté ; pour Rousseau, pas de liberté sans lois."
         }
       ]
     },
@@ -841,6 +1009,38 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Pour Renan, la volonté commune compte plus que l'origine ethnique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la nation",
+          "stepTheme": "Retenir : relier la nation",
+          "stepBadge": "Retenir : relier la nation",
+          "paragraphText": "Pour Renan, la nation est une âme.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p04_relier",
+            "type": "match",
+            "prompt": "La nation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Nation",
+                "right": "Unité spontanée : histoire, culture"
+              },
+              {
+                "left": "État",
+                "right": "Organisation politique"
+              },
+              {
+                "left": "Nation selon Renan",
+                "right": "Une âme, un principe spirituel"
+              },
+              {
+                "left": "Conscience nationale",
+                "right": "Volonté de construire un avenir commun"
+              }
+            ],
+            "explanation": "La nation est une unité spontanée fondée sur l'histoire et la culture ; l'État est une organisation politique. Pour Renan, la nation est une âme faite de souvenirs partagés et de la volonté de vivre ensemble. Elle se construit sans cesse : c'est la conscience nationale."
+          }
         }
       ],
       "exercises": [
@@ -921,6 +1121,30 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Pour Renan, la volonté commune compte plus que l'origine ethnique."
+        },
+        {
+          "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p04_relier",
+          "type": "match",
+          "prompt": "La nation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Nation",
+              "right": "Unité spontanée : histoire, culture"
+            },
+            {
+              "left": "État",
+              "right": "Organisation politique"
+            },
+            {
+              "left": "Nation selon Renan",
+              "right": "Une âme, un principe spirituel"
+            },
+            {
+              "left": "Conscience nationale",
+              "right": "Volonté de construire un avenir commun"
+            }
+          ],
+          "explanation": "La nation est une unité spontanée fondée sur l'histoire et la culture ; l'État est une organisation politique. Pour Renan, la nation est une âme faite de souvenirs partagés et de la volonté de vivre ensemble. Elle se construit sans cesse : c'est la conscience nationale."
         }
       ]
     },
@@ -1068,6 +1292,38 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La police contraint par la force ; l'école, les médias et la religion sont des appareils idéologiques."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier conflit et violence",
+          "stepTheme": "Retenir : relier conflit et violence",
+          "stepBadge": "Retenir : relier conflit et violence",
+          "paragraphText": "Autrui peut être source de conflit, et l'État détient la force légitime.\nAvant de continuer, vérifie que tu sais relier chaque idée à son auteur, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p05_relier",
+            "type": "match",
+            "prompt": "Conflit avec autrui et violence de l'État : relie chaque idée à son auteur.",
+            "pairs": [
+              {
+                "left": "La dialectique du maître et de l'esclave",
+                "right": "Hegel"
+              },
+              {
+                "left": "« La honte est toujours honte devant quelqu'un »",
+                "right": "Sartre"
+              },
+              {
+                "left": "Monopole de la violence physique légitime",
+                "right": "Max Weber"
+              },
+              {
+                "left": "Appareils idéologiques d'État",
+                "right": "Althusser"
+              }
+            ],
+            "explanation": "Pour Hegel, deux consciences luttent pour la reconnaissance : l'une devient maître, l'autre esclave. Pour Sartre, le regard d'autrui me fait honte. Weber : l'État moderne détient le monopole de la violence physique légitime. Althusser distingue appareils idéologiques et répressifs d'État."
+          }
         }
       ],
       "exercises": [
@@ -1148,6 +1404,30 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La police contraint par la force ; l'école, les médias et la religion sont des appareils idéologiques."
+        },
+        {
+          "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p05_relier",
+          "type": "match",
+          "prompt": "Conflit avec autrui et violence de l'État : relie chaque idée à son auteur.",
+          "pairs": [
+            {
+              "left": "La dialectique du maître et de l'esclave",
+              "right": "Hegel"
+            },
+            {
+              "left": "« La honte est toujours honte devant quelqu'un »",
+              "right": "Sartre"
+            },
+            {
+              "left": "Monopole de la violence physique légitime",
+              "right": "Max Weber"
+            },
+            {
+              "left": "Appareils idéologiques d'État",
+              "right": "Althusser"
+            }
+          ],
+          "explanation": "Pour Hegel, deux consciences luttent pour la reconnaissance : l'une devient maître, l'autre esclave. Pour Sartre, le regard d'autrui me fait honte. Weber : l'État moderne détient le monopole de la violence physique légitime. Althusser distingue appareils idéologiques et répressifs d'État."
         }
       ]
     },
@@ -1294,6 +1574,38 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Une bonne conclusion reconnaît à la fois les contraintes et les bienfaits de la vie sociale."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier autrui et la loi",
+          "stepTheme": "Retenir : relier autrui et la loi",
+          "stepBadge": "Retenir : relier autrui et la loi",
+          "paragraphText": "Autrui et la loi contraignent, mais rendent la liberté possible.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p06_relier",
+            "type": "match",
+            "prompt": "Entraînement : autrui et la loi : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« L'enfer, c'est les autres »",
+                "right": "Sartre, « Huis clos »"
+              },
+              {
+                "left": "Sans pouvoir commun, « la guerre de chacun contre chacun »",
+                "right": "Hobbes"
+              },
+              {
+                "left": "Une société sans lois",
+                "right": "La thèse des anarchistes"
+              },
+              {
+                "left": "État de nature : « rudesse, violence, injustice »",
+                "right": "Hegel"
+              }
+            ],
+            "explanation": "Pour « autrui est mon ennemi », on cite Sartre (« Huis clos »). Les anarchistes, comme Bakounine, rêvent d'une société sans lois. Mais sans pouvoir commun, dit Hobbes, c'est la guerre de chacun contre chacun ; Hegel décrit l'état de nature comme rudesse et violence. Les lois sont des conditions de la liberté."
+          }
         }
       ],
       "exercises": [
@@ -1374,6 +1686,30 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Une bonne conclusion reconnaît à la fois les contraintes et les bienfaits de la vie sociale."
+        },
+        {
+          "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p06_relier",
+          "type": "match",
+          "prompt": "Entraînement : autrui et la loi : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« L'enfer, c'est les autres »",
+              "right": "Sartre, « Huis clos »"
+            },
+            {
+              "left": "Sans pouvoir commun, « la guerre de chacun contre chacun »",
+              "right": "Hobbes"
+            },
+            {
+              "left": "Une société sans lois",
+              "right": "La thèse des anarchistes"
+            },
+            {
+              "left": "État de nature : « rudesse, violence, injustice »",
+              "right": "Hegel"
+            }
+          ],
+          "explanation": "Pour « autrui est mon ennemi », on cite Sartre (« Huis clos »). Les anarchistes, comme Bakounine, rêvent d'une société sans lois. Mais sans pouvoir commun, dit Hobbes, c'est la guerre de chacun contre chacun ; Hegel décrit l'état de nature comme rudesse et violence. Les lois sont des conditions de la liberté."
         }
       ]
     }

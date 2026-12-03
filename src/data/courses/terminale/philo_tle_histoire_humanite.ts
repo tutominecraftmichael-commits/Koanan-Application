@@ -161,6 +161,38 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "« L'essence précède l'existence » résume au contraire l'essentialisme."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier humanité, culture et civilisation",
+          "stepTheme": "Retenir : relier humanité, culture et civilisation",
+          "stepBadge": "Retenir : relier humanité, culture et civilisation",
+          "paragraphText": "L'humanité désigne les hommes et ce qui les rend humains.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p01_relier",
+            "type": "match",
+            "prompt": "L'humanité, la culture et la civilisation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Humanité au sens propre",
+                "right": "L'ensemble des hommes"
+              },
+              {
+                "left": "Culture",
+                "right": "Ce que l'homme imprime à la nature et à lui-même"
+              },
+              {
+                "left": "Civilisation selon Senghor",
+                "right": "Valeurs morales et techniques d'un peuple"
+              },
+              {
+                "left": "Existentialisme (Sartre)",
+                "right": "L'existence précède l'essence"
+              }
+            ],
+            "explanation": "L'humanité, au sens propre, est l'ensemble des hommes ; au sens moral, ce qui les unit. La culture est l'ensemble des transformations que l'homme imprime à la nature et à lui-même. Pour Senghor, la civilisation réunit valeurs morales et techniques. Pour Sartre, l'existence précède l'essence."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "« L'essence précède l'existence » résume au contraire l'essentialisme."
+        },
+        {
+          "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p01_relier",
+          "type": "match",
+          "prompt": "L'humanité, la culture et la civilisation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Humanité au sens propre",
+              "right": "L'ensemble des hommes"
+            },
+            {
+              "left": "Culture",
+              "right": "Ce que l'homme imprime à la nature et à lui-même"
+            },
+            {
+              "left": "Civilisation selon Senghor",
+              "right": "Valeurs morales et techniques d'un peuple"
+            },
+            {
+              "left": "Existentialisme (Sartre)",
+              "right": "L'existence précède l'essence"
+            }
+          ],
+          "explanation": "L'humanité, au sens propre, est l'ensemble des hommes ; au sens moral, ce qui les unit. La culture est l'ensemble des transformations que l'homme imprime à la nature et à lui-même. Pour Senghor, la civilisation réunit valeurs morales et techniques. Pour Sartre, l'existence précède l'essence."
         }
       ]
     },
@@ -387,6 +443,38 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La formule de Kant affirme directement le rôle de l'éducation."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'homme et l'animal",
+          "stepTheme": "Retenir : relier l'homme et l'animal",
+          "stepBadge": "Retenir : relier l'homme et l'animal",
+          "paragraphText": "L'homme se distingue de l'animal parce qu'il peut se perfectionner.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p02_relier",
+            "type": "match",
+            "prompt": "Ce qui distingue l'homme de l'animal : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Perfectibilité (Rousseau)",
+                "right": "Faculté de se perfectionner"
+              },
+              {
+                "left": "« L'homme ne peut devenir homme que par l'éducation »",
+                "right": "Kant"
+              },
+              {
+                "left": "Discipline",
+                "right": "Corrige l'animalité"
+              },
+              {
+                "left": "Perfectible",
+                "right": "Pas déjà parfait"
+              }
+            ],
+            "explanation": "Pour Rousseau, la perfectibilité, faculté de se perfectionner, est propre à l'homme ; elle peut même le conduire au pire. Pour Kant, l'homme ne devient homme que par l'éducation, qui a deux branches : la discipline, qui corrige l'animalité, et l'instruction."
+          }
         }
       ],
       "exercises": [
@@ -467,6 +555,30 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La formule de Kant affirme directement le rôle de l'éducation."
+        },
+        {
+          "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p02_relier",
+          "type": "match",
+          "prompt": "Ce qui distingue l'homme de l'animal : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Perfectibilité (Rousseau)",
+              "right": "Faculté de se perfectionner"
+            },
+            {
+              "left": "« L'homme ne peut devenir homme que par l'éducation »",
+              "right": "Kant"
+            },
+            {
+              "left": "Discipline",
+              "right": "Corrige l'animalité"
+            },
+            {
+              "left": "Perfectible",
+              "right": "Pas déjà parfait"
+            }
+          ],
+          "explanation": "Pour Rousseau, la perfectibilité, faculté de se perfectionner, est propre à l'homme ; elle peut même le conduire au pire. Pour Kant, l'homme ne devient homme que par l'éducation, qui a deux branches : la discipline, qui corrige l'animalité, et l'instruction."
         }
       ]
     },
@@ -613,6 +725,38 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "L'histoire est faite de nouveauté ; le passé instruit sans se répéter exactement."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'historicité",
+          "stepTheme": "Retenir : relier l'historicité",
+          "stepBadge": "Retenir : relier l'historicité",
+          "paragraphText": "L'homme est le seul être qui ait une histoire.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p03_relier",
+            "type": "match",
+            "prompt": "L'historicité de l'homme : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Histoire, premier sens",
+                "right": "Les faits du passé humain"
+              },
+              {
+                "left": "Histoire, second sens",
+                "right": "L'étude de ces faits"
+              },
+              {
+                "left": "Historicité",
+                "right": "Passé, présent et avenir liés"
+              },
+              {
+                "left": "L'animal, face à l'histoire",
+                "right": "Il répète, sans histoire"
+              }
+            ],
+            "explanation": "L'histoire désigne les faits du passé humain et leur étude. L'historicité lie le passé, le présent et l'avenir : la mémoire sert de repère. L'homme est le seul être historique : il transmet ses acquis et transforme le monde, alors que l'animal répète les mêmes comportements."
+          }
         }
       ],
       "exercises": [
@@ -693,6 +837,30 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "L'histoire est faite de nouveauté ; le passé instruit sans se répéter exactement."
+        },
+        {
+          "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p03_relier",
+          "type": "match",
+          "prompt": "L'historicité de l'homme : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Histoire, premier sens",
+              "right": "Les faits du passé humain"
+            },
+            {
+              "left": "Histoire, second sens",
+              "right": "L'étude de ces faits"
+            },
+            {
+              "left": "Historicité",
+              "right": "Passé, présent et avenir liés"
+            },
+            {
+              "left": "L'animal, face à l'histoire",
+              "right": "Il répète, sans histoire"
+            }
+          ],
+          "explanation": "L'histoire désigne les faits du passé humain et leur étude. L'historicité lie le passé, le présent et l'avenir : la mémoire sert de repère. L'homme est le seul être historique : il transmet ses acquis et transforme le monde, alors que l'animal répète les mêmes comportements."
         }
       ]
     },
@@ -839,6 +1007,38 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Machiavel combine les circonstances qui pèsent sur l'homme et sa capacité d'agir."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier objet ou sujet de l'histoire",
+          "stepTheme": "Retenir : relier objet ou sujet de l'histoire",
+          "stepBadge": "Retenir : relier objet ou sujet de l'histoire",
+          "paragraphText": "L'homme subit-il l'histoire ou la fait-il ?\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p04_relier",
+            "type": "match",
+            "prompt": "L'homme, objet ou sujet de l'histoire ? : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "La Providence",
+                "right": "L'histoire suit la volonté divine"
+              },
+              {
+                "left": "« Les hommes font leur propre histoire »",
+                "right": "Marx"
+              },
+              {
+                "left": "« Ainsi l'homme fait l'histoire »",
+                "right": "Sartre"
+              },
+              {
+                "left": "Machiavel",
+                "right": "L'homme, produit et agent de l'histoire"
+              }
+            ],
+            "explanation": "Pour les religions révélées, l'histoire suit la Providence ; pour Hegel, l'Esprit la guide : l'homme en est l'objet. Pour Marx et Sartre, l'homme fait l'histoire : il en est le sujet. Machiavel tient les deux : l'histoire n'est pas toute écrite, l'homme en est à la fois produit et agent."
+          }
         }
       ],
       "exercises": [
@@ -919,6 +1119,30 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Machiavel combine les circonstances qui pèsent sur l'homme et sa capacité d'agir."
+        },
+        {
+          "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p04_relier",
+          "type": "match",
+          "prompt": "L'homme, objet ou sujet de l'histoire ? : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "La Providence",
+              "right": "L'histoire suit la volonté divine"
+            },
+            {
+              "left": "« Les hommes font leur propre histoire »",
+              "right": "Marx"
+            },
+            {
+              "left": "« Ainsi l'homme fait l'histoire »",
+              "right": "Sartre"
+            },
+            {
+              "left": "Machiavel",
+              "right": "L'homme, produit et agent de l'histoire"
+            }
+          ],
+          "explanation": "Pour les religions révélées, l'histoire suit la Providence ; pour Hegel, l'Esprit la guide : l'homme en est l'objet. Pour Marx et Sartre, l'homme fait l'histoire : il en est le sujet. Machiavel tient les deux : l'histoire n'est pas toute écrite, l'homme en est à la fois produit et agent."
         }
       ]
     },
@@ -1066,6 +1290,38 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Pour Senghor, chaque culture apporte sa part à une civilisation commune à toute l'humanité."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier décoloniser et désaliéner",
+          "stepTheme": "Retenir : relier décoloniser et désaliéner",
+          "stepBadge": "Retenir : relier décoloniser et désaliéner",
+          "paragraphText": "Refuser la domination, c'est reconnaître l'égale dignité des cultures.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p05_relier",
+            "type": "match",
+            "prompt": "Décoloniser et désaliéner : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Décoloniser",
+                "right": "Mettre fin à la domination d'une colonie"
+              },
+              {
+                "left": "Désaliéner",
+                "right": "Libérer l'esprit de la domination"
+              },
+              {
+                "left": "Ethnocentrisme",
+                "right": "Juger les autres depuis sa propre société"
+              },
+              {
+                "left": "« Aucune société n'est foncièrement bonne »",
+                "right": "Lévi-Strauss"
+              }
+            ],
+            "explanation": "Décoloniser met fin à la domination politique et économique ; désaliéner libère l'esprit. L'ethnocentrisme juge les autres sociétés à partir de la sienne, crue supérieure. Lévi-Strauss : aucune société n'est foncièrement bonne ni absolument mauvaise. La négritude revendique l'égale dignité des cultures."
+          }
         }
       ],
       "exercises": [
@@ -1146,6 +1402,30 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Pour Senghor, chaque culture apporte sa part à une civilisation commune à toute l'humanité."
+        },
+        {
+          "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p05_relier",
+          "type": "match",
+          "prompt": "Décoloniser et désaliéner : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Décoloniser",
+              "right": "Mettre fin à la domination d'une colonie"
+            },
+            {
+              "left": "Désaliéner",
+              "right": "Libérer l'esprit de la domination"
+            },
+            {
+              "left": "Ethnocentrisme",
+              "right": "Juger les autres depuis sa propre société"
+            },
+            {
+              "left": "« Aucune société n'est foncièrement bonne »",
+              "right": "Lévi-Strauss"
+            }
+          ],
+          "explanation": "Décoloniser met fin à la domination politique et économique ; désaliéner libère l'esprit. L'ethnocentrisme juge les autres sociétés à partir de la sienne, crue supérieure. Lévi-Strauss : aucune société n'est foncièrement bonne ni absolument mauvaise. La négritude revendique l'égale dignité des cultures."
         }
       ]
     },
@@ -1271,6 +1551,38 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Une conclusion nuancée combine liberté et conditions."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'homme et son devenir",
+          "stepTheme": "Retenir : relier l'homme et son devenir",
+          "stepBadge": "Retenir : relier l'homme et son devenir",
+          "paragraphText": "Pour Sartre, l'homme n'est rien d'autre que ce qu'il fait.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p06_relier",
+            "type": "match",
+            "prompt": "Entraînement : l'homme et son devenir (texte de Sartre) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Problème du texte",
+                "right": "L'homme maîtrise-t-il son devenir ?"
+              },
+              {
+                "left": "« L'homme n'est rien d'autre que son projet »",
+                "right": "Sartre"
+              },
+              {
+                "left": "Marx, pour nuancer Sartre",
+                "right": "Des conditions non choisies"
+              },
+              {
+                "left": "Conclusion possible",
+                "right": "Responsable, dans des conditions données"
+              }
+            ],
+            "explanation": "Pour Sartre, l'homme n'est que son projet : il refuse l'excuse des circonstances. On peut le nuancer avec Hegel (l'Esprit guide l'histoire) et Marx (les hommes font l'histoire dans des conditions qu'ils n'ont pas choisies). Conclusion : l'homme est responsable, mais dans des conditions données."
+          }
         }
       ],
       "exercises": [
@@ -1338,6 +1650,30 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Une conclusion nuancée combine liberté et conditions."
+        },
+        {
+          "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p06_relier",
+          "type": "match",
+          "prompt": "Entraînement : l'homme et son devenir (texte de Sartre) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Problème du texte",
+              "right": "L'homme maîtrise-t-il son devenir ?"
+            },
+            {
+              "left": "« L'homme n'est rien d'autre que son projet »",
+              "right": "Sartre"
+            },
+            {
+              "left": "Marx, pour nuancer Sartre",
+              "right": "Des conditions non choisies"
+            },
+            {
+              "left": "Conclusion possible",
+              "right": "Responsable, dans des conditions données"
+            }
+          ],
+          "explanation": "Pour Sartre, l'homme n'est que son projet : il refuse l'excuse des circonstances. On peut le nuancer avec Hegel (l'Esprit guide l'histoire) et Marx (les hommes font l'histoire dans des conditions qu'ils n'ont pas choisies). Conclusion : l'homme est responsable, mais dans des conditions données."
         }
       ]
     }
