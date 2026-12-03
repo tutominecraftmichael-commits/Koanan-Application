@@ -158,6 +158,38 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La gaine de myéline, formée par les cellules de Schwann, entoure l’axone et s’interrompt aux nœuds de Ranvier."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'organisation du tissu nerveux",
+          "stepTheme": "Retenir : relier l'organisation du tissu nerveux",
+          "stepBadge": "Retenir : relier l'organisation du tissu nerveux",
+          "paragraphText": "Le tissu nerveux s'organise du nerf jusqu'au neurone.\nAvant de continuer, vérifie que tu sais relier chaque mot à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p01_relier",
+            "type": "match",
+            "prompt": "Organisation du nerf et du neurone : relie chaque mot à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Périnèvre",
+                "right": "Membrane qui entoure un faisceau de fibres"
+              },
+              {
+                "left": "Épinèvre",
+                "right": "Enveloppe de l'ensemble du nerf"
+              },
+              {
+                "left": "Gaine de myéline",
+                "right": "Formée par les cellules de Schwann"
+              },
+              {
+                "left": "Axone ou cylindraxe",
+                "right": "Une des trois parties du neurone"
+              }
+            ],
+            "explanation": "Le nerf est entouré par l'épinèvre ; chaque faisceau de fibres est entouré par le périnèvre et subdivisé par des endonèvres. L'axone (cylindraxe), une des trois parties du neurone avec le péricaryon et l'arborisation terminale, peut être entouré d'une gaine de myéline formée par les cellules de Schwann."
+          }
         }
       ],
       "exercises": [
@@ -238,6 +270,30 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La gaine de myéline, formée par les cellules de Schwann, entoure l’axone et s’interrompt aux nœuds de Ranvier."
+        },
+        {
+          "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p01_relier",
+          "type": "match",
+          "prompt": "Organisation du nerf et du neurone : relie chaque mot à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Périnèvre",
+              "right": "Membrane qui entoure un faisceau de fibres"
+            },
+            {
+              "left": "Épinèvre",
+              "right": "Enveloppe de l'ensemble du nerf"
+            },
+            {
+              "left": "Gaine de myéline",
+              "right": "Formée par les cellules de Schwann"
+            },
+            {
+              "left": "Axone ou cylindraxe",
+              "right": "Une des trois parties du neurone"
+            }
+          ],
+          "explanation": "Le nerf est entouré par l'épinèvre ; chaque faisceau de fibres est entouré par le périnèvre et subdivisé par des endonèvres. L'axone (cylindraxe), une des trois parties du neurone avec le péricaryon et l'arborisation terminale, peut être entouré d'une gaine de myéline formée par les cellules de Schwann."
         }
       ]
     },
@@ -385,6 +441,38 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Les expériences utilisent l’axone géant de calmar et l’oscilloscope cathodique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le potentiel de repos",
+          "stepTheme": "Retenir : relier le potentiel de repos",
+          "stepBadge": "Retenir : relier le potentiel de repos",
+          "paragraphText": "Au repos, les deux faces de la membrane ne portent pas les mêmes charges.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p02_relier",
+            "type": "match",
+            "prompt": "Potentiel de repos d'un axone géant de calmar : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Potentiel de référence",
+                "right": "0 mV, deux électrodes en surface"
+              },
+              {
+                "left": "Potentiel de repos",
+                "right": "−70 mV"
+              },
+              {
+                "left": "Surface de l'axone au repos",
+                "right": "Chargée positivement"
+              },
+              {
+                "left": "Ion abondant hors de l'axone",
+                "right": "Na⁺"
+              }
+            ],
+            "explanation": "Deux électrodes posées en surface donnent 0 mV, le potentiel de référence. Au repos, la surface est positive et l'intérieur négatif : −70 mV. L'intérieur est riche en K⁺, l'extérieur en Na⁺ ; la pompe sodium-potassium maintient ce déséquilibre."
+          }
         }
       ],
       "exercises": [
@@ -465,6 +553,30 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Les expériences utilisent l’axone géant de calmar et l’oscilloscope cathodique."
+        },
+        {
+          "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p02_relier",
+          "type": "match",
+          "prompt": "Potentiel de repos d'un axone géant de calmar : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Potentiel de référence",
+              "right": "0 mV, deux électrodes en surface"
+            },
+            {
+              "left": "Potentiel de repos",
+              "right": "−70 mV"
+            },
+            {
+              "left": "Surface de l'axone au repos",
+              "right": "Chargée positivement"
+            },
+            {
+              "left": "Ion abondant hors de l'axone",
+              "right": "Na⁺"
+            }
+          ],
+          "explanation": "Deux électrodes posées en surface donnent 0 mV, le potentiel de référence. Au repos, la surface est positive et l'intérieur négatif : −70 mV. L'intérieur est riche en K⁺, l'extérieur en Na⁺ ; la pompe sodium-potassium maintient ce déséquilibre."
         }
       ]
     },
@@ -612,6 +724,38 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La leçon précise que ce transport actif utilise l’énergie produite par l’hydrolyse de l’ATP."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les phases du potentiel d'action",
+          "stepTheme": "Retenir : relier les phases du potentiel d'action",
+          "stepBadge": "Retenir : relier les phases du potentiel d'action",
+          "paragraphText": "Chaque phase du potentiel d'action a une explication ionique.\nAvant de continuer, vérifie que tu sais relier chaque phase à ce qui l'explique, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p03_relier",
+            "type": "match",
+            "prompt": "Potentiel d'action monophasique du nerf : relie chaque phase à ce qui l'explique.",
+            "pairs": [
+              {
+                "left": "Artéfact de stimulation",
+                "right": "Moment précis de la stimulation"
+              },
+              {
+                "left": "Dépolarisation BC",
+                "right": "Entrée massive de sodium"
+              },
+              {
+                "left": "Repolarisation CD",
+                "right": "Sortie de potassium"
+              },
+              {
+                "left": "Hyperpolarisation DE",
+                "right": "Spot sous le potentiel de repos"
+              }
+            ],
+            "explanation": "L'artéfact marque le moment de la stimulation. La dépolarisation BC vient de l'entrée massive de Na⁺, la repolarisation CD de la sortie de K⁺. Pendant l'hyperpolarisation DE, le spot passe sous le potentiel de repos ; puis la pompe restaure l'état initial (EF)."
+          }
         }
       ],
       "exercises": [
@@ -692,6 +836,30 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La leçon précise que ce transport actif utilise l’énergie produite par l’hydrolyse de l’ATP."
+        },
+        {
+          "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p03_relier",
+          "type": "match",
+          "prompt": "Potentiel d'action monophasique du nerf : relie chaque phase à ce qui l'explique.",
+          "pairs": [
+            {
+              "left": "Artéfact de stimulation",
+              "right": "Moment précis de la stimulation"
+            },
+            {
+              "left": "Dépolarisation BC",
+              "right": "Entrée massive de sodium"
+            },
+            {
+              "left": "Repolarisation CD",
+              "right": "Sortie de potassium"
+            },
+            {
+              "left": "Hyperpolarisation DE",
+              "right": "Spot sous le potentiel de repos"
+            }
+          ],
+          "explanation": "L'artéfact marque le moment de la stimulation. La dépolarisation BC vient de l'entrée massive de Na⁺, la repolarisation CD de la sortie de K⁺. Pendant l'hyperpolarisation DE, le spot passe sous le potentiel de repos ; puis la pompe restaure l'état initial (EF)."
         }
       ]
     },
@@ -839,6 +1007,38 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Phrase de la leçon : plus la chronaxie est petite, plus le nerf est excitable."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les mesures d'excitabilité",
+          "stepTheme": "Retenir : relier les mesures d'excitabilité",
+          "stepBadge": "Retenir : relier les mesures d'excitabilité",
+          "paragraphText": "Trois grandeurs mesurent l'excitabilité d'un nerf.\nAvant de continuer, vérifie que tu sais relier chaque mot à sa définition, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p04_relier",
+            "type": "match",
+            "prompt": "Excitabilité du nerf : relie chaque mot à sa définition.",
+            "pairs": [
+              {
+                "left": "Rhéobase",
+                "right": "Plus petite intensité efficace"
+              },
+              {
+                "left": "Temps utile",
+                "right": "Durée minimale avec la rhéobase"
+              },
+              {
+                "left": "Chronaxie",
+                "right": "Durée minimale avec deux fois la rhéobase"
+              },
+              {
+                "left": "Excitation infraliminaire",
+                "right": "Sous le seuil : inefficace"
+              }
+            ],
+            "explanation": "La rhéobase est l'intensité seuil ; le temps utile est la plus petite durée d'application de la rhéobase qui donne une réponse ; la chronaxie, la durée nécessaire avec une intensité double de la rhéobase. Sous le seuil, une excitation infraliminaire est inefficace. Plus la chronaxie est petite, plus le nerf est excitable."
+          }
         }
       ],
       "exercises": [
@@ -919,6 +1119,30 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Phrase de la leçon : plus la chronaxie est petite, plus le nerf est excitable."
+        },
+        {
+          "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p04_relier",
+          "type": "match",
+          "prompt": "Excitabilité du nerf : relie chaque mot à sa définition.",
+          "pairs": [
+            {
+              "left": "Rhéobase",
+              "right": "Plus petite intensité efficace"
+            },
+            {
+              "left": "Temps utile",
+              "right": "Durée minimale avec la rhéobase"
+            },
+            {
+              "left": "Chronaxie",
+              "right": "Durée minimale avec deux fois la rhéobase"
+            },
+            {
+              "left": "Excitation infraliminaire",
+              "right": "Sous le seuil : inefficace"
+            }
+          ],
+          "explanation": "La rhéobase est l'intensité seuil ; le temps utile est la plus petite durée d'application de la rhéobase qui donne une réponse ; la chronaxie, la durée nécessaire avec une intensité double de la rhéobase. Sous le seuil, une excitation infraliminaire est inefficace. Plus la chronaxie est petite, plus le nerf est excitable."
         }
       ]
     },
@@ -1066,6 +1290,38 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Analyse de la partie B : au-delà de la quatrième intensité, la réponse du nerf est constante et maximale à 30 millivolts."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier fibre, nerf et périodes réfractaires",
+          "stepTheme": "Retenir : relier fibre, nerf et périodes réfractaires",
+          "stepBadge": "Retenir : relier fibre, nerf et périodes réfractaires",
+          "paragraphText": "Une fibre et un nerf ne répondent pas de la même façon aux stimulations.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p05_relier",
+            "type": "match",
+            "prompt": "Loi du tout ou rien, sommation et périodes réfractaires : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Fibre nerveuse isolée",
+                "right": "Loi du tout ou rien"
+              },
+              {
+                "left": "Nerf",
+                "right": "Sommation par recrutement de fibres"
+              },
+              {
+                "left": "Période réfractaire absolue",
+                "right": "Aucune réponse à la 2e stimulation"
+              },
+              {
+                "left": "Période réfractaire relative",
+                "right": "Réponse de plus en plus grande"
+              }
+            ],
+            "explanation": "Une fibre obéit à la loi du tout ou rien : dès le seuil, sa réponse est maximale. Dans un nerf, l'amplitude augmente avec l'intensité car de plus en plus de fibres sont recrutées. Juste après une réponse, le nerf ne répond pas (période réfractaire absolue), puis répond de plus en plus (relative)."
+          }
         }
       ],
       "exercises": [
@@ -1146,6 +1402,30 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Analyse de la partie B : au-delà de la quatrième intensité, la réponse du nerf est constante et maximale à 30 millivolts."
+        },
+        {
+          "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p05_relier",
+          "type": "match",
+          "prompt": "Loi du tout ou rien, sommation et périodes réfractaires : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Fibre nerveuse isolée",
+              "right": "Loi du tout ou rien"
+            },
+            {
+              "left": "Nerf",
+              "right": "Sommation par recrutement de fibres"
+            },
+            {
+              "left": "Période réfractaire absolue",
+              "right": "Aucune réponse à la 2e stimulation"
+            },
+            {
+              "left": "Période réfractaire relative",
+              "right": "Réponse de plus en plus grande"
+            }
+          ],
+          "explanation": "Une fibre obéit à la loi du tout ou rien : dès le seuil, sa réponse est maximale. Dans un nerf, l'amplitude augmente avec l'intensité car de plus en plus de fibres sont recrutées. Juste après une réponse, le nerf ne répond pas (période réfractaire absolue), puis répond de plus en plus (relative)."
         }
       ]
     },
@@ -1293,6 +1573,38 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Formule donnée dans la partie E, avec la différence des distances au numérateur et la différence des temps au dénominateur."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier sens et vitesse de conduction",
+          "stepTheme": "Retenir : relier sens et vitesse de conduction",
+          "stepBadge": "Retenir : relier sens et vitesse de conduction",
+          "paragraphText": "L'influx ne se propage pas partout de la même façon ni à la même vitesse.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p06_relier",
+            "type": "match",
+            "prompt": "Sens et vitesse de conduction de l'influx : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Fibre dans l'organisme",
+                "right": "Conduction dans un seul sens"
+              },
+              {
+                "left": "Fibre isolée excitée au milieu",
+                "right": "Conduction dans les deux sens"
+              },
+              {
+                "left": "Fibre myélinisée",
+                "right": "Conduction saltatoire, rapide"
+              },
+              {
+                "left": "Fibre sans myéline",
+                "right": "Conduction continue, lente"
+              }
+            ],
+            "explanation": "Dans l'organisme, l'influx va dans un seul sens (dendrites, corps cellulaire, axone) ; sur une fibre isolée, il part dans les deux sens. Avec myéline, il saute d'un nœud de Ranvier à l'autre : conduction saltatoire, rapide. Sans myéline, la conduction est continue et lente."
+          }
         }
       ],
       "exercises": [
@@ -1373,6 +1685,30 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Formule donnée dans la partie E, avec la différence des distances au numérateur et la différence des temps au dénominateur."
+        },
+        {
+          "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p06_relier",
+          "type": "match",
+          "prompt": "Sens et vitesse de conduction de l'influx : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Fibre dans l'organisme",
+              "right": "Conduction dans un seul sens"
+            },
+            {
+              "left": "Fibre isolée excitée au milieu",
+              "right": "Conduction dans les deux sens"
+            },
+            {
+              "left": "Fibre myélinisée",
+              "right": "Conduction saltatoire, rapide"
+            },
+            {
+              "left": "Fibre sans myéline",
+              "right": "Conduction continue, lente"
+            }
+          ],
+          "explanation": "Dans l'organisme, l'influx va dans un seul sens (dendrites, corps cellulaire, axone) ; sur une fibre isolée, il part dans les deux sens. Avec myéline, il saute d'un nœud de Ranvier à l'autre : conduction saltatoire, rapide. Sans myéline, la conduction est continue et lente."
         }
       ]
     },
@@ -1521,6 +1857,38 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Hyperpolarisation postsynaptique : la synapse est inhibitrice, elle donne un PPSI."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la transmission synaptique",
+          "stepTheme": "Retenir : relier la transmission synaptique",
+          "stepBadge": "Retenir : relier la transmission synaptique",
+          "paragraphText": "À la synapse, le message électrique devient chimique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p07_relier",
+            "type": "match",
+            "prompt": "Transmission synaptique et plaque motrice : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Jonction axo-axonique",
+                "right": "Entre deux axones"
+              },
+              {
+                "left": "Acétylcholine fixée sur son récepteur",
+                "right": "Ouverture des canaux sodium"
+              },
+              {
+                "left": "Fin de la contraction",
+                "right": "Hydrolyse de l'acétylcholine"
+              },
+              {
+                "left": "Synapse inhibitrice",
+                "right": "Hyperpolarise la membrane postsynaptique"
+              }
+            ],
+            "explanation": "Une jonction axo-axonique relie deux axones. À la plaque motrice, l'acétylcholine se fixe sur son récepteur et ouvre les canaux sodium ; la contraction s'arrête quand elle est hydrolysée par l'acétylcholinestérase. Une synapse excitatrice dépolarise la membrane postsynaptique, une inhibitrice l'hyperpolarise."
+          }
         }
       ],
       "exercises": [
@@ -1601,6 +1969,30 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Hyperpolarisation postsynaptique : la synapse est inhibitrice, elle donne un PPSI."
+        },
+        {
+          "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p07_relier",
+          "type": "match",
+          "prompt": "Transmission synaptique et plaque motrice : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Jonction axo-axonique",
+              "right": "Entre deux axones"
+            },
+            {
+              "left": "Acétylcholine fixée sur son récepteur",
+              "right": "Ouverture des canaux sodium"
+            },
+            {
+              "left": "Fin de la contraction",
+              "right": "Hydrolyse de l'acétylcholine"
+            },
+            {
+              "left": "Synapse inhibitrice",
+              "right": "Hyperpolarise la membrane postsynaptique"
+            }
+          ],
+          "explanation": "Une jonction axo-axonique relie deux axones. À la plaque motrice, l'acétylcholine se fixe sur son récepteur et ouvre les canaux sodium ; la contraction s'arrête quand elle est hydrolysée par l'acétylcholinestérase. Une synapse excitatrice dépolarise la membrane postsynaptique, une inhibitrice l'hyperpolarise."
         }
       ]
     }

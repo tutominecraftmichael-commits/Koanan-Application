@@ -157,6 +157,38 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Vocabulaire de l’analyse de la coupe longitudinale du rein."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la structure du rein",
+          "stepTheme": "Retenir : relier la structure du rein",
+          "stepBadge": "Retenir : relier la structure du rein",
+          "paragraphText": "Le rein est fait de nombreuses unités identiques.\nAvant de continuer, vérifie que tu sais relier chaque mot à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l05_constance_milieu_interieur_p01_relier",
+            "type": "match",
+            "prompt": "Structure du rein : relie chaque mot à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Néphron",
+                "right": "Unité structurale et fonctionnelle du rein"
+              },
+              {
+                "left": "Corpuscule de Malpighi",
+                "right": "Capsule de Bowman et glomérule"
+              },
+              {
+                "left": "Tubes urinaires",
+                "right": "Tube proximal, anse de Henlé, tube distal"
+              },
+              {
+                "left": "Cortex",
+                "right": "Zone périphérique du rein"
+              }
+            ],
+            "explanation": "Le néphron est l'unité structurale et fonctionnelle du rein. Il comprend le corpuscule de Malpighi (capsule de Bowman et glomérule) puis les tubes urinaires (tube proximal, anse de Henlé, tube distal). La coupe du rein montre un cortex périphérique et une zone médullaire centrale."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Vocabulaire de l’analyse de la coupe longitudinale du rein."
+        },
+        {
+          "id": "terminale_d_svt_l05_constance_milieu_interieur_p01_relier",
+          "type": "match",
+          "prompt": "Structure du rein : relie chaque mot à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Néphron",
+              "right": "Unité structurale et fonctionnelle du rein"
+            },
+            {
+              "left": "Corpuscule de Malpighi",
+              "right": "Capsule de Bowman et glomérule"
+            },
+            {
+              "left": "Tubes urinaires",
+              "right": "Tube proximal, anse de Henlé, tube distal"
+            },
+            {
+              "left": "Cortex",
+              "right": "Zone périphérique du rein"
+            }
+          ],
+          "explanation": "Le néphron est l'unité structurale et fonctionnelle du rein. Il comprend le corpuscule de Malpighi (capsule de Bowman et glomérule) puis les tubes urinaires (tube proximal, anse de Henlé, tube distal). La coupe du rein montre un cortex périphérique et une zone médullaire centrale."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Liste des substances communes mais plus abondantes dans l’urine définitive, dans l’analyse des résultats."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la filtration glomérulaire",
+          "stepTheme": "Retenir : relier la filtration glomérulaire",
+          "stepBadge": "Retenir : relier la filtration glomérulaire",
+          "paragraphText": "La formation de l'urine commence par une filtration.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l05_constance_milieu_interieur_p02_relier",
+            "type": "match",
+            "prompt": "Filtration glomérulaire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Urine primitive",
+                "right": "Filtrat glomérulaire du plasma"
+              },
+              {
+                "left": "Lieu de la filtration",
+                "right": "Le glomérule"
+              },
+              {
+                "left": "Protéines",
+                "right": "Absentes de l'urine définitive"
+              },
+              {
+                "left": "Substance à seuil",
+                "right": "Éliminée au-delà d'un seuil"
+              }
+            ],
+            "explanation": "Le plasma est filtré au niveau du glomérule : le filtrat est l'urine primitive. Le rein est un filtre sélectif : les protéines et les lipides n'apparaissent pas dans l'urine définitive. Le glucose est une substance à seuil : il n'est éliminé dans l'urine qu'au-delà d'un seuil."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Liste des substances communes mais plus abondantes dans l’urine définitive, dans l’analyse des résultats."
+        },
+        {
+          "id": "terminale_d_svt_l05_constance_milieu_interieur_p02_relier",
+          "type": "match",
+          "prompt": "Filtration glomérulaire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Urine primitive",
+              "right": "Filtrat glomérulaire du plasma"
+            },
+            {
+              "left": "Lieu de la filtration",
+              "right": "Le glomérule"
+            },
+            {
+              "left": "Protéines",
+              "right": "Absentes de l'urine définitive"
+            },
+            {
+              "left": "Substance à seuil",
+              "right": "Éliminée au-delà d'un seuil"
+            }
+          ],
+          "explanation": "Le plasma est filtré au niveau du glomérule : le filtrat est l'urine primitive. Le rein est un filtre sélectif : les protéines et les lipides n'apparaissent pas dans l'urine définitive. Le glucose est une substance à seuil : il n'est éliminé dans l'urine qu'au-delà d'un seuil."
         }
       ]
     },
@@ -612,6 +724,38 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le glucose filtré est réabsorbé activement dès le tube contourné proximal."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les mécanismes tubulaires",
+          "stepTheme": "Retenir : relier les mécanismes tubulaires",
+          "stepBadge": "Retenir : relier les mécanismes tubulaires",
+          "paragraphText": "Dans les tubules, l'urine primitive se transforme en urine définitive.\nAvant de continuer, vérifie que tu sais relier chaque mot à sa définition, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l05_constance_milieu_interieur_p03_relier",
+            "type": "match",
+            "prompt": "Réabsorption, sécrétion et excrétion tubulaires : relie chaque mot à sa définition.",
+            "pairs": [
+              {
+                "left": "Réabsorption",
+                "right": "Retour de substances dans le plasma"
+              },
+              {
+                "left": "Sécrétion tubulaire",
+                "right": "Fabrication de nouvelles substances"
+              },
+              {
+                "left": "Excrétion",
+                "right": "Élimination de l'eau et de minéraux"
+              },
+              {
+                "left": "Réabsorption du glucose",
+                "right": "Active, avec dépense d'énergie"
+              }
+            ],
+            "explanation": "La réabsorption fait revenir certaines substances dans le plasma ; celle du glucose est active. La sécrétion tubulaire fabrique de nouvelles substances, comme l'acide hippurique et l'ammoniaque. L'excrétion élimine l'eau et les minéraux abondants dans l'urine définitive."
+          }
         }
       ],
       "exercises": [
@@ -692,6 +836,30 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le glucose filtré est réabsorbé activement dès le tube contourné proximal."
+        },
+        {
+          "id": "terminale_d_svt_l05_constance_milieu_interieur_p03_relier",
+          "type": "match",
+          "prompt": "Réabsorption, sécrétion et excrétion tubulaires : relie chaque mot à sa définition.",
+          "pairs": [
+            {
+              "left": "Réabsorption",
+              "right": "Retour de substances dans le plasma"
+            },
+            {
+              "left": "Sécrétion tubulaire",
+              "right": "Fabrication de nouvelles substances"
+            },
+            {
+              "left": "Excrétion",
+              "right": "Élimination de l'eau et de minéraux"
+            },
+            {
+              "left": "Réabsorption du glucose",
+              "right": "Active, avec dépense d'énergie"
+            }
+          ],
+          "explanation": "La réabsorption fait revenir certaines substances dans le plasma ; celle du glucose est active. La sécrétion tubulaire fabrique de nouvelles substances, comme l'acide hippurique et l'ammoniaque. L'excrétion élimine l'eau et les minéraux abondants dans l'urine définitive."
         }
       ]
     },
@@ -840,6 +1008,38 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Deuxième cas de l’interprétation de la régulation de l’eau."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la régulation de l'eau",
+          "stepTheme": "Retenir : relier la régulation de l'eau",
+          "stepBadge": "Retenir : relier la régulation de l'eau",
+          "paragraphText": "L'ADH ajuste la quantité d'eau éliminée.\nAvant de continuer, vérifie que tu sais relier chaque situation à sa conséquence, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l05_constance_milieu_interieur_p04_relier",
+            "type": "match",
+            "prompt": "Régulation de l'eau par l'ADH : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "ADH",
+                "right": "Hormone sécrétée par la posthypophyse"
+              },
+              {
+                "left": "Excès d'eau",
+                "right": "Peu d'ADH, polyurie"
+              },
+              {
+                "left": "Déficit d'eau",
+                "right": "Beaucoup d'ADH, oligurie"
+              },
+              {
+                "left": "Osmorécepteurs",
+                "right": "Sensibles à la pression osmotique"
+              }
+            ],
+            "explanation": "L'ADH, sécrétée par la posthypophyse, fait réabsorber l'eau. En cas d'excès d'eau, sa sécrétion baisse : la réabsorption diminue et l'urine est abondante (polyurie). En cas de déficit, elle augmente : l'urine est rare (oligurie). Les osmorécepteurs détectent la pression osmotique."
+          }
         }
       ],
       "exercises": [
@@ -920,6 +1120,30 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Deuxième cas de l’interprétation de la régulation de l’eau."
+        },
+        {
+          "id": "terminale_d_svt_l05_constance_milieu_interieur_p04_relier",
+          "type": "match",
+          "prompt": "Régulation de l'eau par l'ADH : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "ADH",
+              "right": "Hormone sécrétée par la posthypophyse"
+            },
+            {
+              "left": "Excès d'eau",
+              "right": "Peu d'ADH, polyurie"
+            },
+            {
+              "left": "Déficit d'eau",
+              "right": "Beaucoup d'ADH, oligurie"
+            },
+            {
+              "left": "Osmorécepteurs",
+              "right": "Sensibles à la pression osmotique"
+            }
+          ],
+          "explanation": "L'ADH, sécrétée par la posthypophyse, fait réabsorber l'eau. En cas d'excès d'eau, sa sécrétion baisse : la réabsorption diminue et l'urine est abondante (polyurie). En cas de déficit, elle augmente : l'urine est rare (oligurie). Les osmorécepteurs détectent la pression osmotique."
         }
       ]
     },
@@ -1067,6 +1291,38 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Un régime très salé met la sécrétion d’aldostérone au repos ; un régime sans sodium la stimule."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la régulation du sodium",
+          "stepTheme": "Retenir : relier la régulation du sodium",
+          "stepBadge": "Retenir : relier la régulation du sodium",
+          "paragraphText": "Une chaîne d'hormones ajuste la quantité de sodium éliminée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l05_constance_milieu_interieur_p05_relier",
+            "type": "match",
+            "prompt": "Régulation du sodium par l'aldostérone : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Aldostérone",
+                "right": "Produite par la corticosurrénale"
+              },
+              {
+                "left": "Rénine",
+                "right": "Produite par les reins"
+              },
+              {
+                "left": "Excès de sodium",
+                "right": "Peu d'aldostérone, forte élimination"
+              },
+              {
+                "left": "Régime sans sodium",
+                "right": "Hypersécrétion d'aldostérone"
+              }
+            ],
+            "explanation": "La rénine, produite par les reins, déclenche la formation d'angiotensine, qui stimule la corticosurrénale à produire l'aldostérone ; celle-ci fait réabsorber le sodium. En cas d'excès de sodium, peu d'aldostérone : le sodium est fortement éliminé. Sans sodium, l'aldostérone est hypersécrétée."
+          }
         }
       ],
       "exercises": [
@@ -1147,6 +1403,30 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Un régime très salé met la sécrétion d’aldostérone au repos ; un régime sans sodium la stimule."
+        },
+        {
+          "id": "terminale_d_svt_l05_constance_milieu_interieur_p05_relier",
+          "type": "match",
+          "prompt": "Régulation du sodium par l'aldostérone : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Aldostérone",
+              "right": "Produite par la corticosurrénale"
+            },
+            {
+              "left": "Rénine",
+              "right": "Produite par les reins"
+            },
+            {
+              "left": "Excès de sodium",
+              "right": "Peu d'aldostérone, forte élimination"
+            },
+            {
+              "left": "Régime sans sodium",
+              "right": "Hypersécrétion d'aldostérone"
+            }
+          ],
+          "explanation": "La rénine, produite par les reins, déclenche la formation d'angiotensine, qui stimule la corticosurrénale à produire l'aldostérone ; celle-ci fait réabsorber le sodium. En cas d'excès de sodium, peu d'aldostérone : le sodium est fortement éliminé. Sans sodium, l'aldostérone est hypersécrétée."
         }
       ]
     },
@@ -1294,6 +1574,38 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Équation du système tampon présentée dans la régulation du pH."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier pH et homéostasie",
+          "stepTheme": "Retenir : relier pH et homéostasie",
+          "stepBadge": "Retenir : relier pH et homéostasie",
+          "paragraphText": "L'organisme maintient son milieu intérieur constant.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l05_constance_milieu_interieur_p06_relier",
+            "type": "match",
+            "prompt": "Régulation du pH et homéostasie : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Homéostasie",
+                "right": "Constance du milieu intérieur"
+              },
+              {
+                "left": "pH normal du plasma",
+                "right": "7,4"
+              },
+              {
+                "left": "Acidose",
+                "right": "Hyperventilation pour éliminer le CO₂"
+              },
+              {
+                "left": "Alcalose",
+                "right": "Hypoventilation"
+              }
+            ],
+            "explanation": "L'homéostasie est l'ensemble des régulations qui maintiennent la constance du milieu intérieur. Le pH plasmatique normal est 7,4. En acidose (pH < 7,4), les poumons éliminent plus de CO₂ par hyperventilation ; en alcalose (pH > 7,4), ils en éliminent moins par hypoventilation."
+          }
         }
       ],
       "exercises": [
@@ -1374,6 +1686,30 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Équation du système tampon présentée dans la régulation du pH."
+        },
+        {
+          "id": "terminale_d_svt_l05_constance_milieu_interieur_p06_relier",
+          "type": "match",
+          "prompt": "Régulation du pH et homéostasie : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Homéostasie",
+              "right": "Constance du milieu intérieur"
+            },
+            {
+              "left": "pH normal du plasma",
+              "right": "7,4"
+            },
+            {
+              "left": "Acidose",
+              "right": "Hyperventilation pour éliminer le CO₂"
+            },
+            {
+              "left": "Alcalose",
+              "right": "Hypoventilation"
+            }
+          ],
+          "explanation": "L'homéostasie est l'ensemble des régulations qui maintiennent la constance du milieu intérieur. Le pH plasmatique normal est 7,4. En acidose (pH < 7,4), les poumons éliminent plus de CO₂ par hyperventilation ; en alcalose (pH > 7,4), ils en éliminent moins par hypoventilation."
         }
       ]
     }

@@ -158,6 +158,38 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La situation cite la conduite, la nage, l’écriture et la lecture comme des comportements apparus avec le temps, qualifiés de réflexes conditionnels."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les phases de Pavlov",
+          "stepTheme": "Retenir : relier les phases de Pavlov",
+          "stepBadge": "Retenir : relier les phases de Pavlov",
+          "paragraphText": "L'expérience de Pavlov se déroule en quatre phases.\nAvant de continuer, vérifie que tu sais relier chaque phase à son résultat, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l01_reflexe_conditionnel_p01_relier",
+            "type": "match",
+            "prompt": "Expérience de Pavlov sur le chien : relie chaque phase à son résultat.",
+            "pairs": [
+              {
+                "left": "1re phase : son seul",
+                "right": "Pas de salivation"
+              },
+              {
+                "left": "2e phase : viande seule",
+                "right": "Salivation naturelle"
+              },
+              {
+                "left": "3e phase : son puis viande, répétés",
+                "right": "Association des deux stimuli"
+              },
+              {
+                "left": "4e phase : son seul",
+                "right": "Le chien salive"
+              }
+            ],
+            "explanation": "Au début, le son seul ne fait pas saliver le chien, alors que la viande le fait. On répète ensuite l'association son puis viande. À la fin, le son seul suffit à déclencher la salivation : la répétition de l'association a créé un réflexe conditionnel."
+          }
         }
       ],
       "exercises": [
@@ -238,6 +270,30 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La situation cite la conduite, la nage, l’écriture et la lecture comme des comportements apparus avec le temps, qualifiés de réflexes conditionnels."
+        },
+        {
+          "id": "terminale_d_svt_l01_reflexe_conditionnel_p01_relier",
+          "type": "match",
+          "prompt": "Expérience de Pavlov sur le chien : relie chaque phase à son résultat.",
+          "pairs": [
+            {
+              "left": "1re phase : son seul",
+              "right": "Pas de salivation"
+            },
+            {
+              "left": "2e phase : viande seule",
+              "right": "Salivation naturelle"
+            },
+            {
+              "left": "3e phase : son puis viande, répétés",
+              "right": "Association des deux stimuli"
+            },
+            {
+              "left": "4e phase : son seul",
+              "right": "Le chien salive"
+            }
+          ],
+          "explanation": "Au début, le son seul ne fait pas saliver le chien, alors que la viande le fait. On répète ensuite l'association son puis viande. À la fin, le son seul suffit à déclencher la salivation : la répétition de l'association a créé un réflexe conditionnel."
         }
       ]
     },
@@ -385,6 +441,38 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La leçon indique que le réflexe conditionnel permet le dressage des animaux, développe l’automatisme et développe l’éducation."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les types de stimuli",
+          "stepTheme": "Retenir : relier les types de stimuli",
+          "stepBadge": "Retenir : relier les types de stimuli",
+          "paragraphText": "Le statut d'un stimulus dépend de la réponse qu'il déclenche.\nAvant de continuer, vérifie que tu sais relier chaque mot à sa définition, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l01_reflexe_conditionnel_p02_relier",
+            "type": "match",
+            "prompt": "Stimuli et réflexes : relie chaque mot à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Stimulus neutre",
+                "right": "Sans action sur la fonction étudiée"
+              },
+              {
+                "left": "Stimulus absolu",
+                "right": "Déclenche naturellement la réponse"
+              },
+              {
+                "left": "Stimulus conditionnel",
+                "right": "Efficace après apprentissage"
+              },
+              {
+                "left": "Réflexe inné",
+                "right": "Réponse naturelle, sans apprentissage"
+              }
+            ],
+            "explanation": "Un stimulus neutre (le son au départ) n'a aucune action. Un stimulus absolu (la viande) déclenche naturellement la réponse : c'est le réflexe inné. Après apprentissage, le stimulus neutre devient conditionnel et déclenche un réflexe acquis."
+          }
         }
       ],
       "exercises": [
@@ -465,6 +553,30 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La leçon indique que le réflexe conditionnel permet le dressage des animaux, développe l’automatisme et développe l’éducation."
+        },
+        {
+          "id": "terminale_d_svt_l01_reflexe_conditionnel_p02_relier",
+          "type": "match",
+          "prompt": "Stimuli et réflexes : relie chaque mot à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Stimulus neutre",
+              "right": "Sans action sur la fonction étudiée"
+            },
+            {
+              "left": "Stimulus absolu",
+              "right": "Déclenche naturellement la réponse"
+            },
+            {
+              "left": "Stimulus conditionnel",
+              "right": "Efficace après apprentissage"
+            },
+            {
+              "left": "Réflexe inné",
+              "right": "Réponse naturelle, sans apprentissage"
+            }
+          ],
+          "explanation": "Un stimulus neutre (le son au départ) n'a aucune action. Un stimulus absolu (la viande) déclenche naturellement la réponse : c'est le réflexe inné. Après apprentissage, le stimulus neutre devient conditionnel et déclenche un réflexe acquis."
         }
       ]
     },
@@ -613,6 +725,38 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le sifflet seul fait saliver car une nouvelle liaison nerveuse, entre l'aire auditive et l'aire gustative, est devenue fonctionnelle."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le trajet de l'influx",
+          "stepTheme": "Retenir : relier le trajet de l'influx",
+          "stepBadge": "Retenir : relier le trajet de l'influx",
+          "paragraphText": "Le réflexe conditionnel repose sur une nouvelle liaison dans le cerveau.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l01_reflexe_conditionnel_p03_relier",
+            "type": "match",
+            "prompt": "Mécanisme du réflexe conditionnel de salivation au son : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Récepteur du son",
+                "right": "L'oreille"
+              },
+              {
+                "left": "Nouvelle liaison nerveuse",
+                "right": "Entre aire auditive et aire gustative"
+              },
+              {
+                "left": "Centre de salivation",
+                "right": "Dans le bulbe rachidien"
+              },
+              {
+                "left": "Effecteur",
+                "right": "Les glandes salivaires"
+              }
+            ],
+            "explanation": "Le son est capté par l'oreille. Pendant l'apprentissage, une nouvelle liaison nerveuse se crée dans les hémisphères cérébraux entre l'aire auditive et l'aire gustative. Le message gagne le centre de salivation du bulbe, qui commande les glandes salivaires."
+          }
         }
       ],
       "exercises": [
@@ -693,6 +837,30 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le sifflet seul fait saliver car une nouvelle liaison nerveuse, entre l'aire auditive et l'aire gustative, est devenue fonctionnelle."
+        },
+        {
+          "id": "terminale_d_svt_l01_reflexe_conditionnel_p03_relier",
+          "type": "match",
+          "prompt": "Mécanisme du réflexe conditionnel de salivation au son : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Récepteur du son",
+              "right": "L'oreille"
+            },
+            {
+              "left": "Nouvelle liaison nerveuse",
+              "right": "Entre aire auditive et aire gustative"
+            },
+            {
+              "left": "Centre de salivation",
+              "right": "Dans le bulbe rachidien"
+            },
+            {
+              "left": "Effecteur",
+              "right": "Les glandes salivaires"
+            }
+          ],
+          "explanation": "Le son est capté par l'oreille. Pendant l'apprentissage, une nouvelle liaison nerveuse se crée dans les hémisphères cérébraux entre l'aire auditive et l'aire gustative. Le message gagne le centre de salivation du bulbe, qui commande les glandes salivaires."
         }
       ]
     },
@@ -840,6 +1008,38 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La viande agit sur la langue (goût) et le son sur l'oreille : ce sont les deux organes sensoriels mis en jeu."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les conditions du conditionnement",
+          "stepTheme": "Retenir : relier les conditions du conditionnement",
+          "stepBadge": "Retenir : relier les conditions du conditionnement",
+          "paragraphText": "Un réflexe conditionnel ne s'installe que dans certaines conditions.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l01_reflexe_conditionnel_p04_relier",
+            "type": "match",
+            "prompt": "Conditions de mise en place du réflexe conditionnel : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Siège des aires sensorielles",
+                "right": "Les hémisphères cérébraux"
+              },
+              {
+                "left": "Ordre des stimuli",
+                "right": "Le neutre avant l'absolu"
+              },
+              {
+                "left": "État de l'animal",
+                "right": "Vigilant, sans stress"
+              },
+              {
+                "left": "Qualité des stimuli",
+                "right": "Intéressants, précis et doux"
+              }
+            ],
+            "explanation": "Le conditionnement exige des hémisphères cérébraux présents, siège des aires sensorielles, et des organes intègres. L'animal doit être vigilant et sans stress. Le stimulus neutre doit précéder l'absolu, et les stimuli doivent être intéressants, précis et doux."
+          }
         }
       ],
       "exercises": [
@@ -920,6 +1120,30 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La viande agit sur la langue (goût) et le son sur l'oreille : ce sont les deux organes sensoriels mis en jeu."
+        },
+        {
+          "id": "terminale_d_svt_l01_reflexe_conditionnel_p04_relier",
+          "type": "match",
+          "prompt": "Conditions de mise en place du réflexe conditionnel : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Siège des aires sensorielles",
+              "right": "Les hémisphères cérébraux"
+            },
+            {
+              "left": "Ordre des stimuli",
+              "right": "Le neutre avant l'absolu"
+            },
+            {
+              "left": "État de l'animal",
+              "right": "Vigilant, sans stress"
+            },
+            {
+              "left": "Qualité des stimuli",
+              "right": "Intéressants, précis et doux"
+            }
+          ],
+          "explanation": "Le conditionnement exige des hémisphères cérébraux présents, siège des aires sensorielles, et des organes intègres. L'animal doit être vigilant et sans stress. Le stimulus neutre doit précéder l'absolu, et les stimuli doivent être intéressants, précis et doux."
         }
       ]
     },
@@ -1068,6 +1292,38 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Sans entretien (pas de viande), le réflexe conditionnel s'éteint : il est temporaire."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les caractéristiques du réflexe acquis",
+          "stepTheme": "Retenir : relier les caractéristiques du réflexe acquis",
+          "stepBadge": "Retenir : relier les caractéristiques du réflexe acquis",
+          "paragraphText": "Le réflexe conditionnel n'est pas éternel.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l01_reflexe_conditionnel_p05_relier",
+            "type": "match",
+            "prompt": "Extinction et caractéristiques du réflexe conditionnel : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Extinction",
+                "right": "Disparition faute d'entretien"
+              },
+              {
+                "left": "Réflexe temporaire",
+                "right": "Doit être entretenu ou renforcé"
+              },
+              {
+                "left": "Réflexe non stéréotypé",
+                "right": "Varie selon l'apprentissage"
+              },
+              {
+                "left": "Début de l'expérience",
+                "right": "Animal indifférent au stimulus neutre"
+              }
+            ],
+            "explanation": "Si la nouvelle liaison n'est pas entretenue, le réflexe conditionnel disparaît : c'est l'extinction. Il est donc temporaire, et non stéréotypé car il varie selon l'apprentissage. Au début, l'animal est indifférent au stimulus neutre ; il n'y réagit qu'après l'acquisition."
+          }
         }
       ],
       "exercises": [
@@ -1148,6 +1404,30 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Sans entretien (pas de viande), le réflexe conditionnel s'éteint : il est temporaire."
+        },
+        {
+          "id": "terminale_d_svt_l01_reflexe_conditionnel_p05_relier",
+          "type": "match",
+          "prompt": "Extinction et caractéristiques du réflexe conditionnel : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Extinction",
+              "right": "Disparition faute d'entretien"
+            },
+            {
+              "left": "Réflexe temporaire",
+              "right": "Doit être entretenu ou renforcé"
+            },
+            {
+              "left": "Réflexe non stéréotypé",
+              "right": "Varie selon l'apprentissage"
+            },
+            {
+              "left": "Début de l'expérience",
+              "right": "Animal indifférent au stimulus neutre"
+            }
+          ],
+          "explanation": "Si la nouvelle liaison n'est pas entretenue, le réflexe conditionnel disparaît : c'est l'extinction. Il est donc temporaire, et non stéréotypé car il varie selon l'apprentissage. Au début, l'animal est indifférent au stimulus neutre ; il n'y réagit qu'après l'acquisition."
         }
       ]
     },
@@ -1295,6 +1575,38 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le stimulus est lumineux : il est capté par les yeux, récepteurs ; les glandes salivaires sont les effecteurs."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier chien et chimpanzé",
+          "stepTheme": "Retenir : relier chien et chimpanzé",
+          "stepBadge": "Retenir : relier chien et chimpanzé",
+          "paragraphText": "Deux animaux conditionnés de la même façon ne répondent pas avec la même précision.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l01_reflexe_conditionnel_p06_relier",
+            "type": "match",
+            "prompt": "Chien et chimpanzé conditionnés avec un éclair blanc de 1 s et de la nourriture : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Chien et éclair bleu, vert ou rouge",
+                "right": "Il salive comme avec le blanc"
+              },
+              {
+                "left": "Chimpanzé et éclair coloré",
+                "right": "0 goutte de salive"
+              },
+              {
+                "left": "Chimpanzé et éclair blanc",
+                "right": "Il salive"
+              },
+              {
+                "left": "Récepteur de l'éclair",
+                "right": "Les yeux"
+              }
+            ],
+            "explanation": "Le chien conditionné à l'éclair blanc salive aussi pour les éclairs bleu, vert et rouge. Le chimpanzé ne salive que pour l'éclair blanc, 0 goutte pour les couleurs : son conditionnement est plus précis. L'éclair est capté par les yeux, puis le message passe par le nerf optique et l'aire visuelle."
+          }
         }
       ],
       "exercises": [
@@ -1375,6 +1687,30 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le stimulus est lumineux : il est capté par les yeux, récepteurs ; les glandes salivaires sont les effecteurs."
+        },
+        {
+          "id": "terminale_d_svt_l01_reflexe_conditionnel_p06_relier",
+          "type": "match",
+          "prompt": "Chien et chimpanzé conditionnés avec un éclair blanc de 1 s et de la nourriture : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Chien et éclair bleu, vert ou rouge",
+              "right": "Il salive comme avec le blanc"
+            },
+            {
+              "left": "Chimpanzé et éclair coloré",
+              "right": "0 goutte de salive"
+            },
+            {
+              "left": "Chimpanzé et éclair blanc",
+              "right": "Il salive"
+            },
+            {
+              "left": "Récepteur de l'éclair",
+              "right": "Les yeux"
+            }
+          ],
+          "explanation": "Le chien conditionné à l'éclair blanc salive aussi pour les éclairs bleu, vert et rouge. Le chimpanzé ne salive que pour l'éclair blanc, 0 goutte pour les couleurs : son conditionnement est plus précis. L'éclair est capté par les yeux, puis le message passe par le nerf optique et l'aire visuelle."
         }
       ]
     }

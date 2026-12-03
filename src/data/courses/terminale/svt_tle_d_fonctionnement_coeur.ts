@@ -158,6 +158,38 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Ordre de propagation décrit dans l’interprétation de la partie sur l’autonomie."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'automatisme cardiaque",
+          "stepTheme": "Retenir : relier l'automatisme cardiaque",
+          "stepBadge": "Retenir : relier l'automatisme cardiaque",
+          "paragraphText": "Le cœur bat de lui-même grâce à un tissu particulier.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l04_fonctionnement_coeur_p01_relier",
+            "type": "match",
+            "prompt": "Automatisme cardiaque et tissu nodal : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Cœur isolé qui continue de battre",
+                "right": "Automatisme cardiaque"
+              },
+              {
+                "left": "Tissu nodal",
+                "right": "Siège de l'automatisme"
+              },
+              {
+                "left": "Nœud sinusal",
+                "right": "Pacemaker qui impose le rythme"
+              },
+              {
+                "left": "Liquide de Ringer",
+                "right": "Liquide physiologique du cœur isolé"
+              }
+            ],
+            "explanation": "Un cœur de grenouille isolé, plongé dans la solution de Ringer, continue de battre : c'est l'automatisme cardiaque. Son siège est le tissu nodal (nœud sinusal, nœud septal, faisceau de His). Le nœud sinusal impose son rythme : c'est le pacemaker."
+          }
         }
       ],
       "exercises": [
@@ -238,6 +270,30 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Ordre de propagation décrit dans l’interprétation de la partie sur l’autonomie."
+        },
+        {
+          "id": "terminale_d_svt_l04_fonctionnement_coeur_p01_relier",
+          "type": "match",
+          "prompt": "Automatisme cardiaque et tissu nodal : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Cœur isolé qui continue de battre",
+              "right": "Automatisme cardiaque"
+            },
+            {
+              "left": "Tissu nodal",
+              "right": "Siège de l'automatisme"
+            },
+            {
+              "left": "Nœud sinusal",
+              "right": "Pacemaker qui impose le rythme"
+            },
+            {
+              "left": "Liquide de Ringer",
+              "right": "Liquide physiologique du cœur isolé"
+            }
+          ],
+          "explanation": "Un cœur de grenouille isolé, plongé dans la solution de Ringer, continue de battre : c'est l'automatisme cardiaque. Son siège est le tissu nodal (nœud sinusal, nœud septal, faisceau de His). Le nœud sinusal impose son rythme : c'est le pacemaker."
         }
       ]
     },
@@ -385,6 +441,38 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Suite de l’explication ionique du potentiel nodal."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les potentiels cardiaques",
+          "stepTheme": "Retenir : relier les potentiels cardiaques",
+          "stepBadge": "Retenir : relier les potentiels cardiaques",
+          "paragraphText": "Les cellules nodales et celles du myocarde n'ont pas le même potentiel d'action.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l04_fonctionnement_coeur_p02_relier",
+            "type": "match",
+            "prompt": "Potentiel d'action nodal et potentiel du myocarde : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Pré-potentiel",
+                "right": "Dépolarisation lente de la cellule nodale"
+              },
+              {
+                "left": "Dépolarisation nodale",
+                "right": "Entrée d'ions calcium"
+              },
+              {
+                "left": "Potentiel du myocarde",
+                "right": "Présente un plateau"
+              },
+              {
+                "left": "Période réfractaire du myocarde",
+                "right": "Longue"
+              }
+            ],
+            "explanation": "Une cellule nodale présente un pré-potentiel, dépolarisation lente qui précède le potentiel d'action ; sa dépolarisation est due à l'entrée de calcium. Le potentiel d'action du myocarde présente un plateau et une longue période réfractaire."
+          }
         }
       ],
       "exercises": [
@@ -465,6 +553,30 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Suite de l’explication ionique du potentiel nodal."
+        },
+        {
+          "id": "terminale_d_svt_l04_fonctionnement_coeur_p02_relier",
+          "type": "match",
+          "prompt": "Potentiel d'action nodal et potentiel du myocarde : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Pré-potentiel",
+              "right": "Dépolarisation lente de la cellule nodale"
+            },
+            {
+              "left": "Dépolarisation nodale",
+              "right": "Entrée d'ions calcium"
+            },
+            {
+              "left": "Potentiel du myocarde",
+              "right": "Présente un plateau"
+            },
+            {
+              "left": "Période réfractaire du myocarde",
+              "right": "Longue"
+            }
+          ],
+          "explanation": "Une cellule nodale présente un pré-potentiel, dépolarisation lente qui précède le potentiel d'action ; sa dépolarisation est due à l'entrée de calcium. Le potentiel d'action du myocarde présente un plateau et une longue période réfractaire."
         }
       ]
     },
@@ -612,6 +724,38 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Entre l’onde P et le complexe QRS, le segment PQ correspond au passage du courant de dépolarisation des oreillettes vers les ventricules, à travers la zone auriculo-ventriculaire (nœud septal)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'électrocardiogramme",
+          "stepTheme": "Retenir : relier l'électrocardiogramme",
+          "stepBadge": "Retenir : relier l'électrocardiogramme",
+          "paragraphText": "Chaque onde de l'électrocardiogramme correspond à un événement du cœur.\nAvant de continuer, vérifie que tu sais relier chaque onde à sa signification, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l04_fonctionnement_coeur_p03_relier",
+            "type": "match",
+            "prompt": "Révolution cardiaque et électrocardiogramme : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Onde P",
+                "right": "Dépolarisation des oreillettes"
+              },
+              {
+                "left": "Complexe QRS",
+                "right": "Dépolarisation des ventricules"
+              },
+              {
+                "left": "Onde T",
+                "right": "Repolarisation des ventricules"
+              },
+              {
+                "left": "Systole auriculaire",
+                "right": "Contraction des oreillettes"
+              }
+            ],
+            "explanation": "L'onde P traduit la dépolarisation des oreillettes et précède leur contraction (systole auriculaire). Le complexe QRS traduit la dépolarisation des ventricules et précède la systole ventriculaire. L'onde T correspond à la repolarisation des ventricules."
+          }
         }
       ],
       "exercises": [
@@ -692,6 +836,30 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Entre l’onde P et le complexe QRS, le segment PQ correspond au passage du courant de dépolarisation des oreillettes vers les ventricules, à travers la zone auriculo-ventriculaire (nœud septal)."
+        },
+        {
+          "id": "terminale_d_svt_l04_fonctionnement_coeur_p03_relier",
+          "type": "match",
+          "prompt": "Révolution cardiaque et électrocardiogramme : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Onde P",
+              "right": "Dépolarisation des oreillettes"
+            },
+            {
+              "left": "Complexe QRS",
+              "right": "Dépolarisation des ventricules"
+            },
+            {
+              "left": "Onde T",
+              "right": "Repolarisation des ventricules"
+            },
+            {
+              "left": "Systole auriculaire",
+              "right": "Contraction des oreillettes"
+            }
+          ],
+          "explanation": "L'onde P traduit la dépolarisation des oreillettes et précède leur contraction (systole auriculaire). Le complexe QRS traduit la dépolarisation des ventricules et précède la systole ventriculaire. L'onde T correspond à la repolarisation des ventricules."
         }
       ]
     },
@@ -839,6 +1007,38 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Interprétation de la première série d’expériences sur les nerfs moteurs."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les nerfs moteurs du cœur",
+          "stepTheme": "Retenir : relier les nerfs moteurs du cœur",
+          "stepBadge": "Retenir : relier les nerfs moteurs du cœur",
+          "paragraphText": "Deux types de nerfs modifient le rythme cardiaque en sens opposé.\nAvant de continuer, vérifie que tu sais relier chaque expérience à son résultat, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l04_fonctionnement_coeur_p04_relier",
+            "type": "match",
+            "prompt": "Nerfs parasympathiques et orthosympathiques du cœur : relie chaque expérience à son résultat.",
+            "pairs": [
+              {
+                "left": "Stimulation du nerf vague",
+                "right": "Ralentissement : bradycardie"
+              },
+              {
+                "left": "Section du nerf vague",
+                "right": "Accélération du rythme"
+              },
+              {
+                "left": "Stimulation de l'orthosympathique",
+                "right": "Accélération : tachycardie"
+              },
+              {
+                "left": "Section de l'orthosympathique",
+                "right": "Ralentissement du rythme"
+              }
+            ],
+            "explanation": "Le nerf vague (parasympathique) est un frein : le stimuler ralentit le cœur (bradycardie), le couper l'accélère. L'orthosympathique est un accélérateur : le stimuler accélère le cœur (tachycardie), le couper le ralentit. Ce sont des fibres antagonistes."
+          }
         }
       ],
       "exercises": [
@@ -919,6 +1119,30 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Interprétation de la première série d’expériences sur les nerfs moteurs."
+        },
+        {
+          "id": "terminale_d_svt_l04_fonctionnement_coeur_p04_relier",
+          "type": "match",
+          "prompt": "Nerfs parasympathiques et orthosympathiques du cœur : relie chaque expérience à son résultat.",
+          "pairs": [
+            {
+              "left": "Stimulation du nerf vague",
+              "right": "Ralentissement : bradycardie"
+            },
+            {
+              "left": "Section du nerf vague",
+              "right": "Accélération du rythme"
+            },
+            {
+              "left": "Stimulation de l'orthosympathique",
+              "right": "Accélération : tachycardie"
+            },
+            {
+              "left": "Section de l'orthosympathique",
+              "right": "Ralentissement du rythme"
+            }
+          ],
+          "explanation": "Le nerf vague (parasympathique) est un frein : le stimuler ralentit le cœur (bradycardie), le couper l'accélère. L'orthosympathique est un accélérateur : le stimuler accélère le cœur (tachycardie), le couper le ralentit. Ce sont des fibres antagonistes."
         }
       ]
     },
@@ -1067,6 +1291,38 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Fin de la description du mécanisme de régulation dans la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la régulation nerveuse",
+          "stepTheme": "Retenir : relier la régulation nerveuse",
+          "stepBadge": "Retenir : relier la régulation nerveuse",
+          "paragraphText": "Une boucle nerveuse ramène la pression artérielle à la normale.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l04_fonctionnement_coeur_p05_relier",
+            "type": "match",
+            "prompt": "Régulation nerveuse du rythme cardiaque : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Barorécepteurs",
+                "right": "Sensibles à la pression artérielle"
+              },
+              {
+                "left": "Nerfs de Héring et de Cyon",
+                "right": "Nerfs sensitifs"
+              },
+              {
+                "left": "Centre cardio-modérateur",
+                "right": "Dans le bulbe rachidien"
+              },
+              {
+                "left": "Pression qui augmente",
+                "right": "Le rythme cardiaque ralentit"
+              }
+            ],
+            "explanation": "Les barorécepteurs, sensibles à la pression artérielle, envoient des messages par les nerfs sensitifs de Héring et de Cyon vers le centre cardio-modérateur du bulbe. Si la pression augmente, ce centre agit par le nerf vague : le cœur ralentit et la pression revient à la normale."
+          }
         }
       ],
       "exercises": [
@@ -1147,6 +1403,30 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Fin de la description du mécanisme de régulation dans la leçon."
+        },
+        {
+          "id": "terminale_d_svt_l04_fonctionnement_coeur_p05_relier",
+          "type": "match",
+          "prompt": "Régulation nerveuse du rythme cardiaque : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Barorécepteurs",
+              "right": "Sensibles à la pression artérielle"
+            },
+            {
+              "left": "Nerfs de Héring et de Cyon",
+              "right": "Nerfs sensitifs"
+            },
+            {
+              "left": "Centre cardio-modérateur",
+              "right": "Dans le bulbe rachidien"
+            },
+            {
+              "left": "Pression qui augmente",
+              "right": "Le rythme cardiaque ralentit"
+            }
+          ],
+          "explanation": "Les barorécepteurs, sensibles à la pression artérielle, envoient des messages par les nerfs sensitifs de Héring et de Cyon vers le centre cardio-modérateur du bulbe. Si la pression augmente, ce centre agit par le nerf vague : le cœur ralentit et la pression revient à la normale."
         }
       ]
     },
@@ -1294,6 +1574,38 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Interprétation de l’échappement dans la partie sur les substances chimiques."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les médiateurs du cœur",
+          "stepTheme": "Retenir : relier les médiateurs du cœur",
+          "stepBadge": "Retenir : relier les médiateurs du cœur",
+          "paragraphText": "L'expérience de Loewi a révélé des médiateurs chimiques.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l04_fonctionnement_coeur_p06_relier",
+            "type": "match",
+            "prompt": "Expérience de Loewi et médiateurs chimiques du cœur : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Nerf vague du cœur A excité",
+                "right": "Le cœur B s'arrête aussi"
+              },
+              {
+                "left": "Acétylcholine",
+                "right": "Ralentit le cœur"
+              },
+              {
+                "left": "Adrénaline",
+                "right": "Accélère le cœur"
+              },
+              {
+                "left": "Atropine",
+                "right": "Bloque l'action du nerf vague"
+              }
+            ],
+            "explanation": "Dans l'expérience de Loewi, l'arrêt du cœur A par excitation du nerf vague se transmet au cœur B par le liquide : une substance chimique est en jeu. L'acétylcholine ralentit le cœur, l'adrénaline l'accélère. L'atropine inhibe l'action des substances des nerfs vagues."
+          }
         }
       ],
       "exercises": [
@@ -1374,6 +1686,30 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Interprétation de l’échappement dans la partie sur les substances chimiques."
+        },
+        {
+          "id": "terminale_d_svt_l04_fonctionnement_coeur_p06_relier",
+          "type": "match",
+          "prompt": "Expérience de Loewi et médiateurs chimiques du cœur : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Nerf vague du cœur A excité",
+              "right": "Le cœur B s'arrête aussi"
+            },
+            {
+              "left": "Acétylcholine",
+              "right": "Ralentit le cœur"
+            },
+            {
+              "left": "Adrénaline",
+              "right": "Accélère le cœur"
+            },
+            {
+              "left": "Atropine",
+              "right": "Bloque l'action du nerf vague"
+            }
+          ],
+          "explanation": "Dans l'expérience de Loewi, l'arrêt du cœur A par excitation du nerf vague se transmet au cœur B par le liquide : une substance chimique est en jeu. L'acétylcholine ralentit le cœur, l'adrénaline l'accélère. L'atropine inhibe l'action des substances des nerfs vagues."
         }
       ]
     }

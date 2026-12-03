@@ -157,6 +157,38 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Phrase de la leçon sur la composition des filaments épais."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la structure du muscle",
+          "stepTheme": "Retenir : relier la structure du muscle",
+          "stepBadge": "Retenir : relier la structure du muscle",
+          "paragraphText": "Le muscle s'organise du faisceau jusqu'aux filaments.\nAvant de continuer, vérifie que tu sais relier chaque mot à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p01_relier",
+            "type": "match",
+            "prompt": "Structure du muscle strié squelettique : relie chaque mot à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Fibre musculaire",
+                "right": "Cellule géante à plusieurs noyaux"
+              },
+              {
+                "left": "Sarcomère",
+                "right": "Portion entre deux stries Z"
+              },
+              {
+                "left": "Filaments épais",
+                "right": "Myosine uniquement"
+              },
+              {
+                "left": "Filaments fins",
+                "right": "Agencement de trois protéines"
+              }
+            ],
+            "explanation": "Le muscle est fait de faisceaux de fibres ; chaque fibre est une cellule géante allongée à plusieurs noyaux. Le sarcomère est compris entre deux stries Z. Les filaments épais sont faits uniquement de myosine ; les filaments fins associent trois protéines, dont l'actine."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Phrase de la leçon sur la composition des filaments épais."
+        },
+        {
+          "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p01_relier",
+          "type": "match",
+          "prompt": "Structure du muscle strié squelettique : relie chaque mot à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Fibre musculaire",
+              "right": "Cellule géante à plusieurs noyaux"
+            },
+            {
+              "left": "Sarcomère",
+              "right": "Portion entre deux stries Z"
+            },
+            {
+              "left": "Filaments épais",
+              "right": "Myosine uniquement"
+            },
+            {
+              "left": "Filaments fins",
+              "right": "Agencement de trois protéines"
+            }
+          ],
+          "explanation": "Le muscle est fait de faisceaux de fibres ; chaque fibre est une cellule géante allongée à plusieurs noyaux. Le sarcomère est compris entre deux stries Z. Les filaments épais sont faits uniquement de myosine ; les filaments fins associent trois protéines, dont l'actine."
         }
       ]
     },
@@ -385,6 +441,38 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Interprétation de la phase de détachement dans la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les phases de la contraction",
+          "stepTheme": "Retenir : relier les phases de la contraction",
+          "stepBadge": "Retenir : relier les phases de la contraction",
+          "paragraphText": "La contraction suit un cycle précis commandé par le calcium et l'ATP.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p02_relier",
+            "type": "match",
+            "prompt": "Mécanisme de la contraction du muscle strié : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Au repos",
+                "right": "La tropomyosine masque les sites"
+              },
+              {
+                "left": "Ions calcium",
+                "right": "Démasquent les sites de l'actine"
+              },
+              {
+                "left": "Hydrolyse de l'ATP",
+                "right": "Pivotement et glissement"
+              },
+              {
+                "left": "Nouvel ATP sur la myosine",
+                "right": "Détachement du pont actomyosine"
+              }
+            ],
+            "explanation": "Au repos, la tropomyosine masque les sites de fixation de l'actine. Le calcium les démasque, ce qui permet l'attachement. L'hydrolyse de l'ATP fait pivoter les têtes de myosine : l'actine glisse. Un nouvel ATP rompt le pont actomyosine. La longueur des filaments ne change pas."
+          }
         }
       ],
       "exercises": [
@@ -465,6 +553,30 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Interprétation de la phase de détachement dans la leçon."
+        },
+        {
+          "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p02_relier",
+          "type": "match",
+          "prompt": "Mécanisme de la contraction du muscle strié : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Au repos",
+              "right": "La tropomyosine masque les sites"
+            },
+            {
+              "left": "Ions calcium",
+              "right": "Démasquent les sites de l'actine"
+            },
+            {
+              "left": "Hydrolyse de l'ATP",
+              "right": "Pivotement et glissement"
+            },
+            {
+              "left": "Nouvel ATP sur la myosine",
+              "right": "Détachement du pont actomyosine"
+            }
+          ],
+          "explanation": "Au repos, la tropomyosine masque les sites de fixation de l'actine. Le calcium les démasque, ce qui permet l'attachement. L'hydrolyse de l'ATP fait pivoter les têtes de myosine : l'actine glisse. Un nouvel ATP rompt le pont actomyosine. La longueur des filaments ne change pas."
         }
       ]
     },
@@ -612,6 +724,38 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Interprétation des résultats sur le potentiel de membrane musculaire."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les enregistrements du muscle",
+          "stepTheme": "Retenir : relier les enregistrements du muscle",
+          "stepBadge": "Retenir : relier les enregistrements du muscle",
+          "paragraphText": "La contraction a un aspect électrique et un aspect mécanique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p03_relier",
+            "type": "match",
+            "prompt": "Phénomènes électriques et mécaniques du muscle : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Électromyogramme",
+                "right": "Potentiel d'action musculaire"
+              },
+              {
+                "left": "Myogramme",
+                "right": "Enregistrement de la contraction"
+              },
+              {
+                "left": "Phases du myogramme",
+                "right": "Latence, contraction, relâchement"
+              },
+              {
+                "left": "Ordre dans le temps",
+                "right": "Électrique avant mécanique"
+              }
+            ],
+            "explanation": "L'électromyogramme enregistre le potentiel d'action musculaire ; le myogramme enregistre la secousse, en trois phases : latence, contraction, relâchement. Le potentiel d'action se place dans le temps de latence : le phénomène électrique précède et déclenche le phénomène mécanique."
+          }
         }
       ],
       "exercises": [
@@ -692,6 +836,30 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Interprétation des résultats sur le potentiel de membrane musculaire."
+        },
+        {
+          "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p03_relier",
+          "type": "match",
+          "prompt": "Phénomènes électriques et mécaniques du muscle : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Électromyogramme",
+              "right": "Potentiel d'action musculaire"
+            },
+            {
+              "left": "Myogramme",
+              "right": "Enregistrement de la contraction"
+            },
+            {
+              "left": "Phases du myogramme",
+              "right": "Latence, contraction, relâchement"
+            },
+            {
+              "left": "Ordre dans le temps",
+              "right": "Électrique avant mécanique"
+            }
+          ],
+          "explanation": "L'électromyogramme enregistre le potentiel d'action musculaire ; le myogramme enregistre la secousse, en trois phases : latence, contraction, relâchement. Le potentiel d'action se place dans le temps de latence : le phénomène électrique précède et déclenche le phénomène mécanique."
         }
       ]
     },
@@ -839,6 +1007,38 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Description de la réponse comparée d’un muscle normal et d’un muscle fatigué."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les réponses aux stimulations",
+          "stepTheme": "Retenir : relier les réponses aux stimulations",
+          "stepBadge": "Retenir : relier les réponses aux stimulations",
+          "paragraphText": "La forme du myogramme dépend du moment des stimulations.\nAvant de continuer, vérifie que tu sais relier chaque cas à la courbe obtenue, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p04_relier",
+            "type": "match",
+            "prompt": "Stimulations successives d'un muscle : relie chaque cas à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Stimulations pendant le relâchement",
+                "right": "Tétanos imparfait en dents de scie"
+              },
+              {
+                "left": "Stimulations pendant la contraction",
+                "right": "Tétanos parfait en plateau"
+              },
+              {
+                "left": "2e stimulation après la secousse",
+                "right": "Deux secousses séparées"
+              },
+              {
+                "left": "Muscle entier",
+                "right": "Obéit à la sommation"
+              }
+            ],
+            "explanation": "Une stimulation portée après la fin de la secousse donne deux secousses séparées. Des stimulations pendant le relâchement donnent un tétanos imparfait en dents de scie ; pendant la contraction, un tétanos parfait en plateau. Le muscle obéit à la sommation, la fibre au tout ou rien."
+          }
         }
       ],
       "exercises": [
@@ -919,6 +1119,30 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Description de la réponse comparée d’un muscle normal et d’un muscle fatigué."
+        },
+        {
+          "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p04_relier",
+          "type": "match",
+          "prompt": "Stimulations successives d'un muscle : relie chaque cas à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Stimulations pendant le relâchement",
+              "right": "Tétanos imparfait en dents de scie"
+            },
+            {
+              "left": "Stimulations pendant la contraction",
+              "right": "Tétanos parfait en plateau"
+            },
+            {
+              "left": "2e stimulation après la secousse",
+              "right": "Deux secousses séparées"
+            },
+            {
+              "left": "Muscle entier",
+              "right": "Obéit à la sommation"
+            }
+          ],
+          "explanation": "Une stimulation portée après la fin de la secousse donne deux secousses séparées. Des stimulations pendant le relâchement donnent un tétanos imparfait en dents de scie ; pendant la contraction, un tétanos parfait en plateau. Le muscle obéit à la sommation, la fibre au tout ou rien."
         }
       ]
     },
@@ -1066,6 +1290,38 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Ligne des protides du tableau de mesure des constituants du muscle."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'énergie de la contraction",
+          "stepTheme": "Retenir : relier l'énergie de la contraction",
+          "stepBadge": "Retenir : relier l'énergie de la contraction",
+          "paragraphText": "Le tableau des mesures montre comment le muscle gère son ATP.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p05_relier",
+            "type": "match",
+            "prompt": "Énergie de la contraction et voies rapides : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "ATP constant en activité",
+                "right": "Aussitôt régénéré"
+              },
+              {
+                "left": "Glycogène en activité",
+                "right": "Diminue"
+              },
+              {
+                "left": "Voie de la myokinase",
+                "right": "2 ADP → ATP + AMP"
+              },
+              {
+                "left": "Voie de la phosphocréatinase",
+                "right": "ADP + phosphocréatine → ATP + créatine"
+              }
+            ],
+            "explanation": "L'ATP reste constant parce qu'il est régénéré dès qu'il est hydrolysé. Le glycogène diminue car il est décomposé en glucose. Les voies rapides régénèrent l'ATP : myokinase (2 ADP → ATP + AMP) et phosphocréatinase (ADP + phosphocréatine → ATP + créatine)."
+          }
         }
       ],
       "exercises": [
@@ -1146,6 +1402,30 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Ligne des protides du tableau de mesure des constituants du muscle."
+        },
+        {
+          "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p05_relier",
+          "type": "match",
+          "prompt": "Énergie de la contraction et voies rapides : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "ATP constant en activité",
+              "right": "Aussitôt régénéré"
+            },
+            {
+              "left": "Glycogène en activité",
+              "right": "Diminue"
+            },
+            {
+              "left": "Voie de la myokinase",
+              "right": "2 ADP → ATP + AMP"
+            },
+            {
+              "left": "Voie de la phosphocréatinase",
+              "right": "ADP + phosphocréatine → ATP + créatine"
+            }
+          ],
+          "explanation": "L'ATP reste constant parce qu'il est régénéré dès qu'il est hydrolysé. Le glycogène diminue car il est décomposé en glucose. Les voies rapides régénèrent l'ATP : myokinase (2 ADP → ATP + AMP) et phosphocréatinase (ADP + phosphocréatine → ATP + créatine)."
         }
       ]
     },
@@ -1293,6 +1573,38 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Équation bilan donnée à la fin de la partie sur les voies lentes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les voies lentes",
+          "stepTheme": "Retenir : relier les voies lentes",
+          "stepBadge": "Retenir : relier les voies lentes",
+          "paragraphText": "Le devenir de l'acide pyruvique dépend de la présence d'oxygène.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p06_relier",
+            "type": "match",
+            "prompt": "Voies lentes de régénération de l'ATP dans le muscle strié : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Glycolyse",
+                "right": "Glucose → deux acides pyruviques"
+              },
+              {
+                "left": "Fermentation lactique",
+                "right": "Voie anaérobie, dans le hyaloplasme"
+              },
+              {
+                "left": "Cycle de Krebs",
+                "right": "Voie aérobie, dans la mitochondrie"
+              },
+              {
+                "left": "Bilan total de la respiration",
+                "right": "38 ATP"
+              }
+            ],
+            "explanation": "La glycolyse dégrade le glucose en deux acides pyruviques. Sans oxygène, ils restent dans le hyaloplasme et donnent l'acide lactique (fermentation lactique). Avec oxygène, ils entrent dans la mitochondrie et subissent le cycle de Krebs. La respiration cellulaire rapporte 38 ATP au total."
+          }
         }
       ],
       "exercises": [
@@ -1373,6 +1685,30 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Équation bilan donnée à la fin de la partie sur les voies lentes."
+        },
+        {
+          "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p06_relier",
+          "type": "match",
+          "prompt": "Voies lentes de régénération de l'ATP dans le muscle strié : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Glycolyse",
+              "right": "Glucose → deux acides pyruviques"
+            },
+            {
+              "left": "Fermentation lactique",
+              "right": "Voie anaérobie, dans le hyaloplasme"
+            },
+            {
+              "left": "Cycle de Krebs",
+              "right": "Voie aérobie, dans la mitochondrie"
+            },
+            {
+              "left": "Bilan total de la respiration",
+              "right": "38 ATP"
+            }
+          ],
+          "explanation": "La glycolyse dégrade le glucose en deux acides pyruviques. Sans oxygène, ils restent dans le hyaloplasme et donnent l'acide lactique (fermentation lactique). Avec oxygène, ils entrent dans la mitochondrie et subissent le cycle de Krebs. La respiration cellulaire rapporte 38 ATP au total."
         }
       ]
     }
