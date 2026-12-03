@@ -157,6 +157,38 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L’analyse mentionne les pertes en vie humaine, animale et végétale."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les manifestations internes du globe",
+          "stepTheme": "Retenir : relier les manifestations internes du globe",
+          "stepBadge": "Retenir : relier les manifestations internes du globe",
+          "paragraphText": "Une éruption rejette des produits solides, liquides et gazeux.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p01_relier",
+            "type": "match",
+            "prompt": "Séismes, volcans et leurs conséquences : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Séisme et volcan",
+                "right": "Manifestations de l'activité interne du globe"
+              },
+              {
+                "left": "Coulée de laves",
+                "right": "Produit liquide d'une éruption"
+              },
+              {
+                "left": "Bombes volcaniques et cendres",
+                "right": "Produits solides d'une éruption"
+              },
+              {
+                "left": "Maisons et routes détruites",
+                "right": "Dégâts sur les infrastructures"
+              }
+            ],
+            "explanation": "Séismes et volcans traduisent l'activité interne du globe. Une éruption rejette des produits liquides (coulées de laves), solides (bombes, cendres) et gazeux. Les conséquences touchent les infrastructures (habitations, routes), l'environnement (raz de marée) et les êtres vivants (pertes en vies humaines, animales et végétales)."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L’analyse mentionne les pertes en vie humaine, animale et végétale."
+        },
+        {
+          "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p01_relier",
+          "type": "match",
+          "prompt": "Séismes, volcans et leurs conséquences : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Séisme et volcan",
+              "right": "Manifestations de l'activité interne du globe"
+            },
+            {
+              "left": "Coulée de laves",
+              "right": "Produit liquide d'une éruption"
+            },
+            {
+              "left": "Bombes volcaniques et cendres",
+              "right": "Produits solides d'une éruption"
+            },
+            {
+              "left": "Maisons et routes détruites",
+              "right": "Dégâts sur les infrastructures"
+            }
+          ],
+          "explanation": "Séismes et volcans traduisent l'activité interne du globe. Une éruption rejette des produits liquides (coulées de laves), solides (bombes, cendres) et gazeux. Les conséquences touchent les infrastructures (habitations, routes), l'environnement (raz de marée) et les êtres vivants (pertes en vies humaines, animales et végétales)."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La magnitude se mesure à partir de l’échelle de Richter."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les ondes sismiques",
+          "stepTheme": "Retenir : relier les ondes sismiques",
+          "stepBadge": "Retenir : relier les ondes sismiques",
+          "paragraphText": "Sur un sismogramme, l'ordre d'arrivée des ondes ne change jamais.\nAvant de continuer, vérifie que tu sais relier chaque onde à sa caractéristique, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p02_relier",
+            "type": "match",
+            "prompt": "Les ondes sismiques et le séisme : relie chaque élément à sa caractéristique.",
+            "pairs": [
+              {
+                "left": "Onde P",
+                "right": "Compression, la plus rapide, arrive en premier"
+              },
+              {
+                "left": "Onde S",
+                "right": "Cisaillement, arrive en deuxième"
+              },
+              {
+                "left": "Onde L",
+                "right": "Superficielle, la plus lente, arrive en dernier"
+              },
+              {
+                "left": "Épicentre",
+                "right": "En surface, à la verticale du foyer"
+              }
+            ],
+            "explanation": "L'ordre d'arrivée est P, puis S, puis L. L'onde P comprime les particules dans son sens de propagation et traverse solides et liquides ; l'onde S les déplace perpendiculairement ; l'onde L reste dans les couches superficielles. Le foyer (hypocentre) est en profondeur, l'épicentre en surface juste au-dessus."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La magnitude se mesure à partir de l’échelle de Richter."
+        },
+        {
+          "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p02_relier",
+          "type": "match",
+          "prompt": "Les ondes sismiques et le séisme : relie chaque élément à sa caractéristique.",
+          "pairs": [
+            {
+              "left": "Onde P",
+              "right": "Compression, la plus rapide, arrive en premier"
+            },
+            {
+              "left": "Onde S",
+              "right": "Cisaillement, arrive en deuxième"
+            },
+            {
+              "left": "Onde L",
+              "right": "Superficielle, la plus lente, arrive en dernier"
+            },
+            {
+              "left": "Épicentre",
+              "right": "En surface, à la verticale du foyer"
+            }
+          ],
+          "explanation": "L'ordre d'arrivée est P, puis S, puis L. L'onde P comprime les particules dans son sens de propagation et traverse solides et liquides ; l'onde S les déplace perpendiculairement ; l'onde L reste dans les couches superficielles. Le foyer (hypocentre) est en profondeur, l'épicentre en surface juste au-dessus."
         }
       ]
     },
@@ -611,6 +723,38 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La vitesse constante des ondes L révèle des couches superficielles homogènes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les hodographes",
+          "stepTheme": "Retenir : relier les hodographes",
+          "stepBadge": "Retenir : relier les hodographes",
+          "paragraphText": "La forme de l'hodographe renseigne sur le milieu traversé.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p03_relier",
+            "type": "match",
+            "prompt": "La propagation des ondes et les hodographes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Hodographe",
+                "right": "Courbe vitesse–distance à l'épicentre"
+              },
+              {
+                "left": "Onde L",
+                "right": "Hodographe droit, vitesse constante"
+              },
+              {
+                "left": "Ondes P et S",
+                "right": "Hodographes curvilignes"
+              },
+              {
+                "left": "Vitesse des ondes sismiques",
+                "right": "Varie selon le milieu traversé"
+              }
+            ],
+            "explanation": "L'hodographe de l'onde L est une droite : sa vitesse est constante, car les couches superficielles sont homogènes. Les hodographes de P et S sont courbes : leur vitesse augmente avec la distance épicentrale, car elles traversent des milieux de plus en plus denses. La vitesse dépend donc de la nature du milieu."
+          }
         }
       ],
       "exercises": [
@@ -691,6 +835,30 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La vitesse constante des ondes L révèle des couches superficielles homogènes."
+        },
+        {
+          "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p03_relier",
+          "type": "match",
+          "prompt": "La propagation des ondes et les hodographes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Hodographe",
+              "right": "Courbe vitesse–distance à l'épicentre"
+            },
+            {
+              "left": "Onde L",
+              "right": "Hodographe droit, vitesse constante"
+            },
+            {
+              "left": "Ondes P et S",
+              "right": "Hodographes curvilignes"
+            },
+            {
+              "left": "Vitesse des ondes sismiques",
+              "right": "Varie selon le milieu traversé"
+            }
+          ],
+          "explanation": "L'hodographe de l'onde L est une droite : sa vitesse est constante, car les couches superficielles sont homogènes. Les hodographes de P et S sont courbes : leur vitesse augmente avec la distance épicentrale, car elles traversent des milieux de plus en plus denses. La vitesse dépend donc de la nature du milieu."
         }
       ]
     },
@@ -838,6 +1006,38 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le manteau inférieur s’étend de 750 km à 2900 km de profondeur."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la croûte et le manteau",
+          "stepTheme": "Retenir : relier la croûte et le manteau",
+          "stepBadge": "Retenir : relier la croûte et le manteau",
+          "paragraphText": "Une chute brutale de vitesse signale un changement de milieu.\nAvant de continuer, vérifie que tu sais relier chaque couche ou limite à sa description, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p04_relier",
+            "type": "match",
+            "prompt": "Croûte, discontinuité de Mohorovicic et manteau : relie chaque couche ou limite à sa description.",
+            "pairs": [
+              {
+                "left": "Discontinuité de Mohorovicic",
+                "right": "Limite croûte–manteau, vers 70 km"
+              },
+              {
+                "left": "Lithosphère",
+                "right": "Croûte et haut du manteau, rigide"
+              },
+              {
+                "left": "Asthénosphère",
+                "right": "Bas visqueux du manteau supérieur"
+              },
+              {
+                "left": "Mésosphère",
+                "right": "Manteau inférieur, de 750 à 2900 km"
+              }
+            ],
+            "explanation": "À 70 km, la vitesse des ondes P et S chute : c'est la discontinuité de Mohorovicic, entre la croûte et le manteau. Le manteau supérieur va de 70 à 750 km : sa partie haute forme avec la croûte la lithosphère rigide, sa partie basse visqueuse est l'asthénosphère. Le manteau inférieur, ou mésosphère, solide, va de 750 à 2900 km."
+          }
         }
       ],
       "exercises": [
@@ -918,6 +1118,30 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le manteau inférieur s’étend de 750 km à 2900 km de profondeur."
+        },
+        {
+          "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p04_relier",
+          "type": "match",
+          "prompt": "Croûte, discontinuité de Mohorovicic et manteau : relie chaque couche ou limite à sa description.",
+          "pairs": [
+            {
+              "left": "Discontinuité de Mohorovicic",
+              "right": "Limite croûte–manteau, vers 70 km"
+            },
+            {
+              "left": "Lithosphère",
+              "right": "Croûte et haut du manteau, rigide"
+            },
+            {
+              "left": "Asthénosphère",
+              "right": "Bas visqueux du manteau supérieur"
+            },
+            {
+              "left": "Mésosphère",
+              "right": "Manteau inférieur, de 750 à 2900 km"
+            }
+          ],
+          "explanation": "À 70 km, la vitesse des ondes P et S chute : c'est la discontinuité de Mohorovicic, entre la croûte et le manteau. Le manteau supérieur va de 70 à 750 km : sa partie haute forme avec la croûte la lithosphère rigide, sa partie basse visqueuse est l'asthénosphère. Le manteau inférieur, ou mésosphère, solide, va de 750 à 2900 km."
         }
       ]
     },
@@ -1065,6 +1289,38 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La graine est l’autre nom du noyau interne, solide, distinct du noyau externe liquide."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les couches du noyau",
+          "stepTheme": "Retenir : relier les couches du noyau",
+          "stepBadge": "Retenir : relier les couches du noyau",
+          "paragraphText": "Les ondes S ne traversent pas les liquides.\nAvant de continuer, vérifie que tu sais relier chaque couche ou limite à sa description, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p05_relier",
+            "type": "match",
+            "prompt": "Le noyau terrestre et ses limites : relie chaque couche ou limite à sa description.",
+            "pairs": [
+              {
+                "left": "Discontinuité de Gutenberg",
+                "right": "Limite manteau–noyau à 2900 km"
+              },
+              {
+                "left": "Noyau externe",
+                "right": "Liquide, de 2900 à 5100 km"
+              },
+              {
+                "left": "Discontinuité de Lehmann",
+                "right": "Limite entre les deux noyaux à 5100 km"
+              },
+              {
+                "left": "Noyau interne ou graine",
+                "right": "Solide : les ondes S réapparaissent"
+              }
+            ],
+            "explanation": "À 2900 km (Gutenberg), la vitesse des ondes P chute et les ondes S disparaissent : le noyau externe est liquide. À 5100 km (Lehmann) commence le noyau interne, ou graine, où les ondes S réapparaissent : il est solide."
+          }
         }
       ],
       "exercises": [
@@ -1145,6 +1401,30 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La graine est l’autre nom du noyau interne, solide, distinct du noyau externe liquide."
+        },
+        {
+          "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p05_relier",
+          "type": "match",
+          "prompt": "Le noyau terrestre et ses limites : relie chaque couche ou limite à sa description.",
+          "pairs": [
+            {
+              "left": "Discontinuité de Gutenberg",
+              "right": "Limite manteau–noyau à 2900 km"
+            },
+            {
+              "left": "Noyau externe",
+              "right": "Liquide, de 2900 à 5100 km"
+            },
+            {
+              "left": "Discontinuité de Lehmann",
+              "right": "Limite entre les deux noyaux à 5100 km"
+            },
+            {
+              "left": "Noyau interne ou graine",
+              "right": "Solide : les ondes S réapparaissent"
+            }
+          ],
+          "explanation": "À 2900 km (Gutenberg), la vitesse des ondes P chute et les ondes S disparaissent : le noyau externe est liquide. À 5100 km (Lehmann) commence le noyau interne, ou graine, où les ondes S réapparaissent : il est solide."
         }
       ]
     }
