@@ -157,6 +157,38 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La migration rend les spermatozoïdes rescapés capacitants : ils acquièrent le pouvoir fécondant."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la migration des gamètes",
+          "stepTheme": "Retenir : relier la migration des gamètes",
+          "stepBadge": "Retenir : relier la migration des gamètes",
+          "paragraphText": "Peu de spermatozoïdes arrivent au rendez-vous.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l05_fecondation_mammiferes_p01_relier",
+            "type": "match",
+            "prompt": "La migration des gamètes chez les mammifères : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ampoule de la trompe",
+                "right": "Lieu de rencontre des gamètes"
+              },
+              {
+                "left": "Capacitation",
+                "right": "Acquisition du pouvoir fécondant"
+              },
+              {
+                "left": "Glaire cervicale",
+                "right": "Élimine les spermatozoïdes anormaux"
+              },
+              {
+                "left": "Cils vibratiles de la trompe",
+                "right": "Poussent l'ovocyte II"
+              }
+            ],
+            "explanation": "L'ovocyte II, capté par le pavillon, est poussé dans la trompe par les cils vibratiles. Les spermatozoïdes remontent vagin, col, utérus et trompe : l'acidité du vagin, la glaire cervicale et les cellules phagocytaires de l'utérus en éliminent beaucoup. Les rescapés deviennent capacitants et rencontrent l'ovocyte II dans l'ampoule."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La migration rend les spermatozoïdes rescapés capacitants : ils acquièrent le pouvoir fécondant."
+        },
+        {
+          "id": "premiere_c_svt_l05_fecondation_mammiferes_p01_relier",
+          "type": "match",
+          "prompt": "La migration des gamètes chez les mammifères : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ampoule de la trompe",
+              "right": "Lieu de rencontre des gamètes"
+            },
+            {
+              "left": "Capacitation",
+              "right": "Acquisition du pouvoir fécondant"
+            },
+            {
+              "left": "Glaire cervicale",
+              "right": "Élimine les spermatozoïdes anormaux"
+            },
+            {
+              "left": "Cils vibratiles de la trompe",
+              "right": "Poussent l'ovocyte II"
+            }
+          ],
+          "explanation": "L'ovocyte II, capté par le pavillon, est poussé dans la trompe par les cils vibratiles. Les spermatozoïdes remontent vagin, col, utérus et trompe : l'acidité du vagin, la glaire cervicale et les cellules phagocytaires de l'utérus en éliminent beaucoup. Les rescapés deviennent capacitants et rencontrent l'ovocyte II dans l'ampoule."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le second globule polaire n’apparaît qu’à la fin de la méiose, déclenchée par la fécondation : la cellule est un ovule."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la pénétration et l'activation",
+          "stepTheme": "Retenir : relier la pénétration et l'activation",
+          "stepBadge": "Retenir : relier la pénétration et l'activation",
+          "paragraphText": "Un seul spermatozoïde entre, la porte se ferme ensuite.\nAvant de continuer, vérifie que tu sais relier chaque élément à son rôle, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l05_fecondation_mammiferes_p02_relier",
+            "type": "match",
+            "prompt": "Rencontre, pénétration et activation de l'ovocyte II : relie chaque élément à son rôle.",
+            "pairs": [
+              {
+                "left": "Corona radiata",
+                "right": "Cellules folliculaires autour de l'ovocyte II"
+              },
+              {
+                "left": "Enzymes de l'acrosome",
+                "right": "Perforent la zone pellucide"
+              },
+              {
+                "left": "Granules corticaux",
+                "right": "Forment la membrane de fécondation"
+              },
+              {
+                "left": "Activation de l'ovocyte II",
+                "right": "Reprise et achèvement de la méiose"
+              }
+            ],
+            "explanation": "Les cellules de la corona radiata se rétractent et amènent les spermatozoïdes vers l'ovocyte II. Les enzymes de l'acrosome percent la zone pellucide. Dès qu'un spermatozoïde pénètre, les granules corticaux forment la membrane de fécondation, qui empêche la polyspermie, et l'ovocyte II achève sa méiose : il devient ovule."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le second globule polaire n’apparaît qu’à la fin de la méiose, déclenchée par la fécondation : la cellule est un ovule."
+        },
+        {
+          "id": "premiere_c_svt_l05_fecondation_mammiferes_p02_relier",
+          "type": "match",
+          "prompt": "Rencontre, pénétration et activation de l'ovocyte II : relie chaque élément à son rôle.",
+          "pairs": [
+            {
+              "left": "Corona radiata",
+              "right": "Cellules folliculaires autour de l'ovocyte II"
+            },
+            {
+              "left": "Enzymes de l'acrosome",
+              "right": "Perforent la zone pellucide"
+            },
+            {
+              "left": "Granules corticaux",
+              "right": "Forment la membrane de fécondation"
+            },
+            {
+              "left": "Activation de l'ovocyte II",
+              "right": "Reprise et achèvement de la méiose"
+            }
+          ],
+          "explanation": "Les cellules de la corona radiata se rétractent et amènent les spermatozoïdes vers l'ovocyte II. Les enzymes de l'acrosome percent la zone pellucide. Dès qu'un spermatozoïde pénètre, les granules corticaux forment la membrane de fécondation, qui empêche la polyspermie, et l'ovocyte II achève sa méiose : il devient ovule."
         }
       ]
     },
@@ -611,6 +723,38 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "C’est la définition de synthèse de la partie I."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier pronucléi et caryogamie",
+          "stepTheme": "Retenir : relier pronucléi et caryogamie",
+          "stepBadge": "Retenir : relier pronucléi et caryogamie",
+          "paragraphText": "La cellule œuf ne se divise qu'après la fusion des noyaux.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l05_fecondation_mammiferes_p03_relier",
+            "type": "match",
+            "prompt": "Pronucléi, caryogamie et cellule œuf : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Pronucléi",
+                "right": "Noyaux gonflés des deux gamètes"
+              },
+              {
+                "left": "Caryogamie",
+                "right": "Fusion des pronucléi"
+              },
+              {
+                "left": "Zygote",
+                "right": "Cellule œuf diploïde"
+              },
+              {
+                "left": "Première division de la cellule œuf",
+                "right": "Donne le stade deux cellules"
+              }
+            ],
+            "explanation": "Après la pénétration, les noyaux haploïdes de l'ovule et du spermatozoïde gonflent : ce sont les pronucléi. Ils se rapprochent puis fusionnent : c'est la caryogamie, qui donne une cellule œuf, ou zygote, diploïde. Ce n'est qu'ensuite que la cellule œuf se divise et passe au stade deux cellules."
+          }
         }
       ],
       "exercises": [
@@ -691,6 +835,30 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "C’est la définition de synthèse de la partie I."
+        },
+        {
+          "id": "premiere_c_svt_l05_fecondation_mammiferes_p03_relier",
+          "type": "match",
+          "prompt": "Pronucléi, caryogamie et cellule œuf : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Pronucléi",
+              "right": "Noyaux gonflés des deux gamètes"
+            },
+            {
+              "left": "Caryogamie",
+              "right": "Fusion des pronucléi"
+            },
+            {
+              "left": "Zygote",
+              "right": "Cellule œuf diploïde"
+            },
+            {
+              "left": "Première division de la cellule œuf",
+              "right": "Donne le stade deux cellules"
+            }
+          ],
+          "explanation": "Après la pénétration, les noyaux haploïdes de l'ovule et du spermatozoïde gonflent : ce sont les pronucléi. Ils se rapprochent puis fusionnent : c'est la caryogamie, qui donne une cellule œuf, ou zygote, diploïde. Ce n'est qu'ensuite que la cellule œuf se divise et passe au stade deux cellules."
         }
       ]
     },
@@ -838,6 +1006,38 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les résultats de la partie II notent d’abord l’obtention d’un nouvel individu."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'importance de la fécondation",
+          "stepTheme": "Retenir : relier l'importance de la fécondation",
+          "stepBadge": "Retenir : relier l'importance de la fécondation",
+          "paragraphText": "Même caryotype, mais jamais deux individus identiques.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l05_fecondation_mammiferes_p04_relier",
+            "type": "match",
+            "prompt": "L'importance de la fécondation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Rétablissement de la diploïdie",
+                "right": "Réunion des chromosomes des deux gamètes"
+              },
+              {
+                "left": "Méiose et fécondation",
+                "right": "Permanence du caryotype de l'espèce"
+              },
+              {
+                "left": "Polymorphisme",
+                "right": "Individus tous différents"
+              },
+              {
+                "left": "Chromosomes sexuels du zygote",
+                "right": "Déterminent le sexe de l'individu"
+              }
+            ],
+            "explanation": "La fécondation réunit les chromosomes des deux gamètes haploïdes : la diploïdie est rétablie. Avec la méiose, elle assure la permanence du caryotype. Elle crée aussi le polymorphisme, détermine le sexe et assure la pérennité de l'espèce."
+          }
         }
       ],
       "exercises": [
@@ -918,6 +1118,30 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les résultats de la partie II notent d’abord l’obtention d’un nouvel individu."
+        },
+        {
+          "id": "premiere_c_svt_l05_fecondation_mammiferes_p04_relier",
+          "type": "match",
+          "prompt": "L'importance de la fécondation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Rétablissement de la diploïdie",
+              "right": "Réunion des chromosomes des deux gamètes"
+            },
+            {
+              "left": "Méiose et fécondation",
+              "right": "Permanence du caryotype de l'espèce"
+            },
+            {
+              "left": "Polymorphisme",
+              "right": "Individus tous différents"
+            },
+            {
+              "left": "Chromosomes sexuels du zygote",
+              "right": "Déterminent le sexe de l'individu"
+            }
+          ],
+          "explanation": "La fécondation réunit les chromosomes des deux gamètes haploïdes : la diploïdie est rétablie. Avec la méiose, elle assure la permanence du caryotype. Elle crée aussi le polymorphisme, détermine le sexe et assure la pérennité de l'espèce."
         }
       ]
     },
@@ -1065,6 +1289,38 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Pendant la migration, l’acidité du vagin, la glaire et les phagocytes éliminent la plupart des spermatozoïdes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier VIH et problèmes de fécondation",
+          "stepTheme": "Retenir : relier VIH et problèmes de fécondation",
+          "stepBadge": "Retenir : relier VIH et problèmes de fécondation",
+          "paragraphText": "Le risque de transmission ne s'arrête pas à la naissance.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l05_fecondation_mammiferes_p05_relier",
+            "type": "match",
+            "prompt": "Transmission du VIH de la mère à l'enfant et fécondation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Transmission mère-enfant du VIH",
+                "right": "Se fait par voie sanguine"
+              },
+              {
+                "left": "Moments à risque pour l'enfant",
+                "right": "Grossesse, accouchement, allaitement"
+              },
+              {
+                "left": "Trompes obstruées",
+                "right": "Stérilité : les gamètes ne se rencontrent pas"
+              },
+              {
+                "left": "Spermatozoïdes dans les voies génitales",
+                "right": "Étape de la migration des gamètes"
+              }
+            ],
+            "explanation": "Sans précaution, une mère séropositive peut transmettre le VIH à son enfant par voie sanguine, pendant la grossesse, pendant l'accouchement ou plus tard par l'allaitement. Par ailleurs, des trompes bouchées empêchent la rencontre de l'ovocyte II et des spermatozoïdes, donc la fécondation."
+          }
         }
       ],
       "exercises": [
@@ -1145,6 +1401,30 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Pendant la migration, l’acidité du vagin, la glaire et les phagocytes éliminent la plupart des spermatozoïdes."
+        },
+        {
+          "id": "premiere_c_svt_l05_fecondation_mammiferes_p05_relier",
+          "type": "match",
+          "prompt": "Transmission du VIH de la mère à l'enfant et fécondation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Transmission mère-enfant du VIH",
+              "right": "Se fait par voie sanguine"
+            },
+            {
+              "left": "Moments à risque pour l'enfant",
+              "right": "Grossesse, accouchement, allaitement"
+            },
+            {
+              "left": "Trompes obstruées",
+              "right": "Stérilité : les gamètes ne se rencontrent pas"
+            },
+            {
+              "left": "Spermatozoïdes dans les voies génitales",
+              "right": "Étape de la migration des gamètes"
+            }
+          ],
+          "explanation": "Sans précaution, une mère séropositive peut transmettre le VIH à son enfant par voie sanguine, pendant la grossesse, pendant l'accouchement ou plus tard par l'allaitement. Par ailleurs, des trompes bouchées empêchent la rencontre de l'ovocyte II et des spermatozoïdes, donc la fécondation."
         }
       ]
     }

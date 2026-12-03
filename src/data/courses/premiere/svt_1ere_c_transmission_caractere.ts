@@ -157,6 +157,38 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Hétérozygote : deux allèles différents au même locus."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier gène, locus et allèles",
+          "stepTheme": "Retenir : relier gène, locus et allèles",
+          "stepBadge": "Retenir : relier gène, locus et allèles",
+          "paragraphText": "Le système ABO sert d'exemple pour tout le vocabulaire.\nAvant de continuer, vérifie que tu sais relier chaque mot à sa définition, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p01_relier",
+            "type": "match",
+            "prompt": "Gène, locus et allèles dans le système ABO : relie chaque élément à sa définition.",
+            "pairs": [
+              {
+                "left": "Gène",
+                "right": "Portion d'ADN qui gouverne un caractère"
+              },
+              {
+                "left": "Locus",
+                "right": "Emplacement d'un gène sur le chromosome"
+              },
+              {
+                "left": "Allèles",
+                "right": "Formes différentes d'un même gène"
+              },
+              {
+                "left": "Allèle O",
+                "right": "Ne produit aucun agglutinogène"
+              }
+            ],
+            "explanation": "Un gène est une portion d'ADN responsable d'un caractère ; son emplacement est le locus. Les allèles A, B et O sont des formes du même gène, au même locus. L'allèle A produit l'agglutinogène A, l'allèle B l'agglutinogène B, l'allèle O aucun : ces agglutinogènes sur les hématies déterminent le groupe sanguin."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Hétérozygote : deux allèles différents au même locus."
+        },
+        {
+          "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p01_relier",
+          "type": "match",
+          "prompt": "Gène, locus et allèles dans le système ABO : relie chaque élément à sa définition.",
+          "pairs": [
+            {
+              "left": "Gène",
+              "right": "Portion d'ADN qui gouverne un caractère"
+            },
+            {
+              "left": "Locus",
+              "right": "Emplacement d'un gène sur le chromosome"
+            },
+            {
+              "left": "Allèles",
+              "right": "Formes différentes d'un même gène"
+            },
+            {
+              "left": "Allèle O",
+              "right": "Ne produit aucun agglutinogène"
+            }
+          ],
+          "explanation": "Un gène est une portion d'ADN responsable d'un caractère ; son emplacement est le locus. Les allèles A, B et O sont des formes du même gène, au même locus. L'allèle A produit l'agglutinogène A, l'allèle B l'agglutinogène B, l'allèle O aucun : ces agglutinogènes sur les hématies déterminent le groupe sanguin."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le monohybridisme est la transmission d’un seul caractère héréditaire chez les diploïdes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le vocabulaire du monohybridisme",
+          "stepTheme": "Retenir : relier le vocabulaire du monohybridisme",
+          "stepBadge": "Retenir : relier le vocabulaire du monohybridisme",
+          "paragraphText": "Les symboles des allèles suivent une règle précise.\nAvant de continuer, vérifie que tu sais relier chaque mot à sa définition, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p02_relier",
+            "type": "match",
+            "prompt": "Le vocabulaire du monohybridisme : relie chaque élément à sa définition.",
+            "pairs": [
+              {
+                "left": "Phénotype",
+                "right": "Forme observable d'un caractère"
+              },
+              {
+                "left": "Génotype",
+                "right": "S'écrit avec les symboles des allèles"
+              },
+              {
+                "left": "Hétérozygote",
+                "right": "Deux allèles différents du gène"
+              },
+              {
+                "left": "Allèle récessif",
+                "right": "Noté en minuscule"
+              }
+            ],
+            "explanation": "Le phénotype est la forme visible d'un caractère, écrite entre crochets ; le génotype s'écrit avec les symboles des allèles. Un homozygote a deux allèles identiques, un hétérozygote deux allèles différents. On prend l'initiale du phénotype récessif : minuscule pour le récessif, majuscule pour le dominant."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le monohybridisme est la transmission d’un seul caractère héréditaire chez les diploïdes."
+        },
+        {
+          "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p02_relier",
+          "type": "match",
+          "prompt": "Le vocabulaire du monohybridisme : relie chaque élément à sa définition.",
+          "pairs": [
+            {
+              "left": "Phénotype",
+              "right": "Forme observable d'un caractère"
+            },
+            {
+              "left": "Génotype",
+              "right": "S'écrit avec les symboles des allèles"
+            },
+            {
+              "left": "Hétérozygote",
+              "right": "Deux allèles différents du gène"
+            },
+            {
+              "left": "Allèle récessif",
+              "right": "Noté en minuscule"
+            }
+          ],
+          "explanation": "Le phénotype est la forme visible d'un caractère, écrite entre crochets ; le génotype s'écrit avec les symboles des allèles. Un homozygote a deux allèles identiques, un hétérozygote deux allèles différents. On prend l'initiale du phénotype récessif : minuscule pour le récessif, majuscule pour le dominant."
         }
       ]
     },
@@ -611,6 +723,38 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Les résultats théoriques de l’échiquier sont conformes aux résultats expérimentaux."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la dominance complète",
+          "stepTheme": "Retenir : relier la dominance complète",
+          "stepBadge": "Retenir : relier la dominance complète",
+          "paragraphText": "Une F2 en trois quarts, un quart signe la dominance complète.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p03_relier",
+            "type": "match",
+            "prompt": "Souris grises et blanches : la F1 est toute grise, la F2 donne 54 gris et 18 blancs. Relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "F1 homogène",
+                "right": "Parents de lignée pure"
+              },
+              {
+                "left": "F2 : 54 gris et 18 blancs",
+                "right": "$\\frac{3}{4}$ gris et $\\frac{1}{4}$ blanc"
+              },
+              {
+                "left": "Uniformité des hybrides de F1",
+                "right": "Première loi de Mendel"
+              },
+              {
+                "left": "Échiquier de croisement",
+                "right": "Donne les proportions théoriques"
+              }
+            ],
+            "explanation": "Une F1 homogène vient de parents de lignée pure, donc homozygotes : c'est la première loi de Mendel. En F2, 54 gris sur 72 souris font $\\frac{54}{72} = \\frac{3}{4}$, et 18 blancs font $\\frac{1}{4}$ : un gène autosomal avec dominance complète du gris. L'échiquier de croisement confirme ces proportions."
+          }
         }
       ],
       "exercises": [
@@ -691,6 +835,30 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Les résultats théoriques de l’échiquier sont conformes aux résultats expérimentaux."
+        },
+        {
+          "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p03_relier",
+          "type": "match",
+          "prompt": "Souris grises et blanches : la F1 est toute grise, la F2 donne 54 gris et 18 blancs. Relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "F1 homogène",
+              "right": "Parents de lignée pure"
+            },
+            {
+              "left": "F2 : 54 gris et 18 blancs",
+              "right": "$\\frac{3}{4}$ gris et $\\frac{1}{4}$ blanc"
+            },
+            {
+              "left": "Uniformité des hybrides de F1",
+              "right": "Première loi de Mendel"
+            },
+            {
+              "left": "Échiquier de croisement",
+              "right": "Donne les proportions théoriques"
+            }
+          ],
+          "explanation": "Une F1 homogène vient de parents de lignée pure, donc homozygotes : c'est la première loi de Mendel. En F2, 54 gris sur 72 souris font $\\frac{54}{72} = \\frac{3}{4}$, et 18 blancs font $\\frac{1}{4}$ : un gène autosomal avec dominance complète du gris. L'échiquier de croisement confirme ces proportions."
         }
       ]
     },
@@ -838,6 +1006,38 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le bilan inscrit sous l’échiquier du troisième croisement donne deux moitiés."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le test-cross",
+          "stepTheme": "Retenir : relier le test-cross",
+          "stepBadge": "Retenir : relier le test-cross",
+          "paragraphText": "Le test-cross révèle les gamètes de l'individu testé.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p04_relier",
+            "type": "match",
+            "prompt": "Souris : un hybride gris croisé avec une souris blanche donne 36 gris et 37 blancs. Relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Test-cross",
+                "right": "Hybride × homozygote récessif"
+              },
+              {
+                "left": "36 gris et 37 blancs",
+                "right": "Environ $\\frac{1}{2}$ et $\\frac{1}{2}$"
+              },
+              {
+                "left": "Proportions du test-cross",
+                "right": "Reflètent les gamètes de l'hybride"
+              },
+              {
+                "left": "F2 d'hybrides, dominance complète",
+                "right": "$\\frac{3}{4}$ et $\\frac{1}{4}$"
+              }
+            ],
+            "explanation": "Le test-cross croise un hybride avec un homozygote récessif, qui ne donne que des gamètes récessifs. La descendance reflète donc directement les gamètes de l'hybride : moitié gris, moitié blancs (36 et 37). À ne pas confondre avec la F2 d'hybrides, qui donne $\\frac{3}{4}$ et $\\frac{1}{4}$."
+          }
         }
       ],
       "exercises": [
@@ -918,6 +1118,30 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le bilan inscrit sous l’échiquier du troisième croisement donne deux moitiés."
+        },
+        {
+          "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p04_relier",
+          "type": "match",
+          "prompt": "Souris : un hybride gris croisé avec une souris blanche donne 36 gris et 37 blancs. Relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Test-cross",
+              "right": "Hybride × homozygote récessif"
+            },
+            {
+              "left": "36 gris et 37 blancs",
+              "right": "Environ $\\frac{1}{2}$ et $\\frac{1}{2}$"
+            },
+            {
+              "left": "Proportions du test-cross",
+              "right": "Reflètent les gamètes de l'hybride"
+            },
+            {
+              "left": "F2 d'hybrides, dominance complète",
+              "right": "$\\frac{3}{4}$ et $\\frac{1}{4}$"
+            }
+          ],
+          "explanation": "Le test-cross croise un hybride avec un homozygote récessif, qui ne donne que des gamètes récessifs. La descendance reflète donc directement les gamètes de l'hybride : moitié gris, moitié blancs (36 et 37). À ne pas confondre avec la F2 d'hybrides, qui donne $\\frac{3}{4}$ et $\\frac{1}{4}$."
         }
       ]
     },
@@ -1065,6 +1289,38 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le bilan inscrit sous l’échiquier du deuxième croisement donne ces trois proportions."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la codominance",
+          "stepTheme": "Retenir : relier la codominance",
+          "stepBadge": "Retenir : relier la codominance",
+          "paragraphText": "Sans dominance, l'hybride a un phénotype intermédiaire.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p05_relier",
+            "type": "match",
+            "prompt": "Belle de nuit : rouges × blanches de lignée pure donnent une F1 rose, puis une F2 à trois phénotypes. Relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Codominance",
+                "right": "Aucun allèle ne domine l'autre"
+              },
+              {
+                "left": "F1 de la belle de nuit",
+                "right": "Toutes roses"
+              },
+              {
+                "left": "F2 de la belle de nuit",
+                "right": "1 rouge pour 2 roses pour 1 blanche"
+              },
+              {
+                "left": "Génotype des fleurs roses",
+                "right": "BR"
+              }
+            ],
+            "explanation": "En codominance, l'hybride a un phénotype intermédiaire : la F1 est rose. Chaque allèle prend l'initiale de son phénotype en majuscule : R pour rouge, B pour blanc, BR pour rose. Les roses croisées entre elles sont hétérozygotes : la F2 donne $\\frac{1}{4}$ rouges, $\\frac{1}{2}$ roses et $\\frac{1}{4}$ blanches."
+          }
         }
       ],
       "exercises": [
@@ -1145,6 +1401,30 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le bilan inscrit sous l’échiquier du deuxième croisement donne ces trois proportions."
+        },
+        {
+          "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p05_relier",
+          "type": "match",
+          "prompt": "Belle de nuit : rouges × blanches de lignée pure donnent une F1 rose, puis une F2 à trois phénotypes. Relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Codominance",
+              "right": "Aucun allèle ne domine l'autre"
+            },
+            {
+              "left": "F1 de la belle de nuit",
+              "right": "Toutes roses"
+            },
+            {
+              "left": "F2 de la belle de nuit",
+              "right": "1 rouge pour 2 roses pour 1 blanche"
+            },
+            {
+              "left": "Génotype des fleurs roses",
+              "right": "BR"
+            }
+          ],
+          "explanation": "En codominance, l'hybride a un phénotype intermédiaire : la F1 est rose. Chaque allèle prend l'initiale de son phénotype en majuscule : R pour rouge, B pour blanc, BR pour rose. Les roses croisées entre elles sont hétérozygotes : la F2 donne $\\frac{1}{4}$ rouges, $\\frac{1}{2}$ roses et $\\frac{1}{4}$ blanches."
         }
       ]
     }
