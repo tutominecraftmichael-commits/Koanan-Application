@@ -183,6 +183,38 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L'ANADER est une structure créée par l'État : c'est un atout institutionnel. Le relief, le climat et les sols sont naturels."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les conditions agricoles",
+          "stepTheme": "Retenir : relier les conditions agricoles",
+          "stepBadge": "Retenir : relier les conditions agricoles",
+          "paragraphText": "Nature, main-d'œuvre et État soutiennent l'agriculture.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p01_relier",
+            "type": "match",
+            "prompt": "Les conditions du développement agricole : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Secteur primaire",
+                "right": "Exploiter les ressources naturelles"
+              },
+              {
+                "left": "Actifs dans l'agriculture",
+                "right": "Plus de 60 %"
+              },
+              {
+                "left": "IRCC",
+                "right": "Recherche sur le café et le cacao"
+              },
+              {
+                "left": "Prix garanti",
+                "right": "Le planteur sait ce qu'il gagnera"
+              }
+            ],
+            "explanation": "Le secteur primaire exploite les ressources naturelles. L'agriculture profite d'un relief plat, d'un climat favorable et d'une main-d'œuvre abondante (plus de 60 % des actifs). L'État a créé des instituts de recherche (IRCC pour café et cacao), des structures d'encadrement et garanti les prix."
+          }
         }
       ],
       "exercises": [
@@ -276,6 +308,30 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'ANADER est une structure créée par l'État : c'est un atout institutionnel. Le relief, le climat et les sols sont naturels."
+        },
+        {
+          "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p01_relier",
+          "type": "match",
+          "prompt": "Les conditions du développement agricole : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Secteur primaire",
+              "right": "Exploiter les ressources naturelles"
+            },
+            {
+              "left": "Actifs dans l'agriculture",
+              "right": "Plus de 60 %"
+            },
+            {
+              "left": "IRCC",
+              "right": "Recherche sur le café et le cacao"
+            },
+            {
+              "left": "Prix garanti",
+              "right": "Le planteur sait ce qu'il gagnera"
+            }
+          ],
+          "explanation": "Le secteur primaire exploite les ressources naturelles. L'agriculture profite d'un relief plat, d'un climat favorable et d'une main-d'œuvre abondante (plus de 60 % des actifs). L'État a créé des instituts de recherche (IRCC pour café et cacao), des structures d'encadrement et garanti les prix."
         }
       ]
     },
@@ -444,6 +500,38 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le coton est une plante basse (herbacée) cultivée au nord ; il est égrené, transformé et exporté."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier régions et cultures",
+          "stepTheme": "Retenir : relier régions et cultures",
+          "stepBadge": "Retenir : relier régions et cultures",
+          "paragraphText": "Le sud et le nord ne cultivent pas les mêmes plantes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p02_relier",
+            "type": "match",
+            "prompt": "Les régions et les types de cultures : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Cultures arborées",
+                "right": "Cacao, café, hévéa"
+              },
+              {
+                "left": "Cultures herbacées",
+                "right": "Maïs, arachide, coton"
+              },
+              {
+                "left": "Anacardier",
+                "right": "Un arbre qui pousse surtout au nord"
+              },
+              {
+                "left": "Cultures vivrières",
+                "right": "Nourrir la population"
+              }
+            ],
+            "explanation": "Au sud forestier, les cultures arborées : cacao, café, hévéa, palmier à huile. Au nord des savanes, les cultures herbacées : maïs, arachide, coton, riz, mil, mais aussi des arbres comme l'anacardier, le karité et le manguier. Les cultures vivrières nourrissent la population ; les cultures d'exportation sont vendues."
+          }
         }
       ],
       "exercises": [
@@ -537,6 +625,30 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le coton est une plante basse (herbacée) cultivée au nord ; il est égrené, transformé et exporté."
+        },
+        {
+          "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p02_relier",
+          "type": "match",
+          "prompt": "Les régions et les types de cultures : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Cultures arborées",
+              "right": "Cacao, café, hévéa"
+            },
+            {
+              "left": "Cultures herbacées",
+              "right": "Maïs, arachide, coton"
+            },
+            {
+              "left": "Anacardier",
+              "right": "Un arbre qui pousse surtout au nord"
+            },
+            {
+              "left": "Cultures vivrières",
+              "right": "Nourrir la population"
+            }
+          ],
+          "explanation": "Au sud forestier, les cultures arborées : cacao, café, hévéa, palmier à huile. Au nord des savanes, les cultures herbacées : maïs, arachide, coton, riz, mil, mais aussi des arbres comme l'anacardier, le karité et le manguier. Les cultures vivrières nourrissent la population ; les cultures d'exportation sont vendues."
         }
       ]
     },
@@ -706,6 +818,38 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les DUS sont des recettes fiscales tirées de l'agriculture. Le relief et le climat sont des conditions naturelles, pas des recettes."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'importance de l'agriculture",
+          "stepTheme": "Retenir : relier l'importance de l'agriculture",
+          "stepBadge": "Retenir : relier l'importance de l'agriculture",
+          "paragraphText": "L'agriculture emploie et rapporte des devises.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p03_relier",
+            "type": "match",
+            "prompt": "L'importance de l'agriculture : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Cacao",
+                "right": "1er producteur mondial"
+              },
+              {
+                "left": "Part des actifs agricoles",
+                "right": "Environ 66 %"
+              },
+              {
+                "left": "Part des recettes d'exportation",
+                "right": "Environ 70 %"
+              },
+              {
+                "left": "DUS",
+                "right": "Taxes sur certains produits exportés"
+              }
+            ],
+            "explanation": "Le pays est le 1er producteur mondial de cacao (environ 40 %) et de noix de cajou. L'agriculture occupe environ 66 % des actifs et fournit environ 70 % des recettes d'exportation. L'État prélève les droits uniques de sortie (DUS) sur le café, le cacao ou le bois exportés."
+          }
         }
       ],
       "exercises": [
@@ -799,6 +943,30 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les DUS sont des recettes fiscales tirées de l'agriculture. Le relief et le climat sont des conditions naturelles, pas des recettes."
+        },
+        {
+          "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p03_relier",
+          "type": "match",
+          "prompt": "L'importance de l'agriculture : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Cacao",
+              "right": "1er producteur mondial"
+            },
+            {
+              "left": "Part des actifs agricoles",
+              "right": "Environ 66 %"
+            },
+            {
+              "left": "Part des recettes d'exportation",
+              "right": "Environ 70 %"
+            },
+            {
+              "left": "DUS",
+              "right": "Taxes sur certains produits exportés"
+            }
+          ],
+          "explanation": "Le pays est le 1er producteur mondial de cacao (environ 40 %) et de noix de cajou. L'agriculture occupe environ 66 % des actifs et fournit environ 70 % des recettes d'exportation. L'État prélève les droits uniques de sortie (DUS) sur le café, le cacao ou le bois exportés."
         }
       ]
     },
@@ -966,6 +1134,38 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La surexploitation a réduit la forêt de 16 millions d'hectares à moins de 3 millions : la ressource s'épuise."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier élevage, pêche et forêt",
+          "stepTheme": "Retenir : relier élevage, pêche et forêt",
+          "stepBadge": "Retenir : relier élevage, pêche et forêt",
+          "paragraphText": "Ces productions ne couvrent pas les besoins, et la forêt recule.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p04_relier",
+            "type": "match",
+            "prompt": "Élevage, pêche et exploitation forestière : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Région la plus favorable à l'élevage",
+                "right": "Le nord"
+              },
+              {
+                "left": "Gros bétail",
+                "right": "Les bovins"
+              },
+              {
+                "left": "Pêche industrielle",
+                "right": "En haute mer, par des compagnies"
+              },
+              {
+                "left": "Massif forestier aujourd'hui",
+                "right": "Moins de 3 millions d'hectares"
+              }
+            ],
+            "explanation": "L'élevage se pratique surtout au nord : gros bétail (bovins), petit bétail (ovins, caprins), volaille ; il ne couvre pas la consommation nationale. La pêche est industrielle (haute mer) ou artisanale. L'exploitation abusive du bois a réduit la forêt de 16 millions d'hectares en 1960 à moins de 3 millions."
+          }
         }
       ],
       "exercises": [
@@ -1059,6 +1259,30 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La surexploitation a réduit la forêt de 16 millions d'hectares à moins de 3 millions : la ressource s'épuise."
+        },
+        {
+          "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p04_relier",
+          "type": "match",
+          "prompt": "Élevage, pêche et exploitation forestière : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Région la plus favorable à l'élevage",
+              "right": "Le nord"
+            },
+            {
+              "left": "Gros bétail",
+              "right": "Les bovins"
+            },
+            {
+              "left": "Pêche industrielle",
+              "right": "En haute mer, par des compagnies"
+            },
+            {
+              "left": "Massif forestier aujourd'hui",
+              "right": "Moins de 3 millions d'hectares"
+            }
+          ],
+          "explanation": "L'élevage se pratique surtout au nord : gros bétail (bovins), petit bétail (ovins, caprins), volaille ; il ne couvre pas la consommation nationale. La pêche est industrielle (haute mer) ou artisanale. L'exploitation abusive du bois a réduit la forêt de 16 millions d'hectares en 1960 à moins de 3 millions."
         }
       ]
     },
@@ -1226,6 +1450,38 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "On remplace d'abord les importations, puis on régionalise, la crise fait stagner l'industrie, et 1994 ouvre la reprise."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les phases de l'industrie",
+          "stepTheme": "Retenir : relier les phases de l'industrie",
+          "stepBadge": "Retenir : relier les phases de l'industrie",
+          "paragraphText": "L'industrialisation a connu quatre phases.\nAvant de continuer, vérifie que tu sais relier chaque phase à ses dates, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p05_relier",
+            "type": "match",
+            "prompt": "Les phases de l'industrialisation : relie chaque phase à ses dates.",
+            "pairs": [
+              {
+                "left": "Import-substitution",
+                "right": "1960-1970"
+              },
+              {
+                "left": "Régionalisation industrielle",
+                "right": "1970-1980"
+              },
+              {
+                "left": "Stagnation",
+                "right": "1980-1994"
+              },
+              {
+                "left": "Reprise après la dévaluation du franc CFA",
+                "right": "Depuis 1994"
+              }
+            ],
+            "explanation": "1960-1970 : import-substitution, produire sur place ce qu'on importait. 1970-1980 : régionalisation, des usines à l'intérieur du pays. 1980-1994 : stagnation. Depuis 1994 et la dévaluation du franc CFA : reprise. Les industries agroalimentaires prédominent ; les premières industries étaient textiles."
+          }
         }
       ],
       "exercises": [
@@ -1319,6 +1575,30 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "On remplace d'abord les importations, puis on régionalise, la crise fait stagner l'industrie, et 1994 ouvre la reprise."
+        },
+        {
+          "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p05_relier",
+          "type": "match",
+          "prompt": "Les phases de l'industrialisation : relie chaque phase à ses dates.",
+          "pairs": [
+            {
+              "left": "Import-substitution",
+              "right": "1960-1970"
+            },
+            {
+              "left": "Régionalisation industrielle",
+              "right": "1970-1980"
+            },
+            {
+              "left": "Stagnation",
+              "right": "1980-1994"
+            },
+            {
+              "left": "Reprise après la dévaluation du franc CFA",
+              "right": "Depuis 1994"
+            }
+          ],
+          "explanation": "1960-1970 : import-substitution, produire sur place ce qu'on importait. 1970-1980 : régionalisation, des usines à l'intérieur du pays. 1980-1994 : stagnation. Depuis 1994 et la dévaluation du franc CFA : reprise. Les industries agroalimentaires prédominent ; les premières industries étaient textiles."
         }
       ]
     },
@@ -1486,6 +1766,38 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La concentration à Abidjan montre une répartition inégale sur le territoire."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les caractères de l'industrie",
+          "stepTheme": "Retenir : relier les caractères de l'industrie",
+          "stepBadge": "Retenir : relier les caractères de l'industrie",
+          "paragraphText": "Une industrie légère, concentrée dans un seul grand foyer.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p06_relier",
+            "type": "match",
+            "prompt": "Les foyers et l'importance de l'industrie : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Industrie légère",
+                "right": "Transforme pour la consommation"
+              },
+              {
+                "left": "Industrie lourde",
+                "right": "Sidérurgie, métallurgie de base"
+              },
+              {
+                "left": "Actifs dans l'industrie",
+                "right": "14 %"
+              },
+              {
+                "left": "Cacao transformé sur place (2015)",
+                "right": "35 %"
+              }
+            ],
+            "explanation": "L'industrie est surtout légère : elle transforme des produits pour la consommation (boissons, textile, huile), alors que l'industrie lourde (sidérurgie) est presque absente. Environ 70 % des industries sont dans le premier foyer du pays. Elle emploie 14 % des actifs et produit environ 30 % du PIB. En 2015, 35 % du cacao est transformé sur place."
+          }
         }
       ],
       "exercises": [
@@ -1579,6 +1891,30 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La concentration à Abidjan montre une répartition inégale sur le territoire."
+        },
+        {
+          "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p06_relier",
+          "type": "match",
+          "prompt": "Les foyers et l'importance de l'industrie : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Industrie légère",
+              "right": "Transforme pour la consommation"
+            },
+            {
+              "left": "Industrie lourde",
+              "right": "Sidérurgie, métallurgie de base"
+            },
+            {
+              "left": "Actifs dans l'industrie",
+              "right": "14 %"
+            },
+            {
+              "left": "Cacao transformé sur place (2015)",
+              "right": "35 %"
+            }
+          ],
+          "explanation": "L'industrie est surtout légère : elle transforme des produits pour la consommation (boissons, textile, huile), alors que l'industrie lourde (sidérurgie) est presque absente. Environ 70 % des industries sont dans le premier foyer du pays. Elle emploie 14 % des actifs et produit environ 30 % du PIB. En 2015, 35 % du cacao est transformé sur place."
         }
       ]
     },
@@ -1747,6 +2083,38 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Les droits et taxes perçus à l'entrée et à la sortie des marchandises sont des recettes de l'État."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la balance commerciale",
+          "stepTheme": "Retenir : relier la balance commerciale",
+          "stepBadge": "Retenir : relier la balance commerciale",
+          "paragraphText": "Balance commerciale = exportations − importations.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p07_relier",
+            "type": "match",
+            "prompt": "Le commerce et la balance commerciale (exemple 2010 : exportations 5 063,15 et importations 3 881,17 milliards F CFA) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Exportations",
+                "right": "Ventes à l'étranger"
+              },
+              {
+                "left": "Importations",
+                "right": "Achats à l'étranger"
+              },
+              {
+                "left": "Balance commerciale en 2010",
+                "right": "+1 181,98 milliards F CFA"
+              },
+              {
+                "left": "Balance positive",
+                "right": "Excédentaire"
+              }
+            ],
+            "explanation": "Les exportations sont les ventes à l'étranger, les importations les achats. Balance commerciale = exportations − importations. En 2010 : 5 063,15 − 3 881,17 = 1 181,98 milliards F CFA. Elle est positive, donc excédentaire. Attention : on compare des valeurs, pas des tonnages."
+          }
         }
       ],
       "exercises": [
@@ -1840,6 +2208,30 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Les droits et taxes perçus à l'entrée et à la sortie des marchandises sont des recettes de l'État."
+        },
+        {
+          "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p07_relier",
+          "type": "match",
+          "prompt": "Le commerce et la balance commerciale (exemple 2010 : exportations 5 063,15 et importations 3 881,17 milliards F CFA) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Exportations",
+              "right": "Ventes à l'étranger"
+            },
+            {
+              "left": "Importations",
+              "right": "Achats à l'étranger"
+            },
+            {
+              "left": "Balance commerciale en 2010",
+              "right": "+1 181,98 milliards F CFA"
+            },
+            {
+              "left": "Balance positive",
+              "right": "Excédentaire"
+            }
+          ],
+          "explanation": "Les exportations sont les ventes à l'étranger, les importations les achats. Balance commerciale = exportations − importations. En 2010 : 5 063,15 − 3 881,17 = 1 181,98 milliards F CFA. Elle est positive, donc excédentaire. Attention : on compare des valeurs, pas des tonnages."
         }
       ]
     },
@@ -2007,6 +2399,38 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L'aquaculture (élevage de poissons) et une pêche mieux équipée augmentent la production nationale."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier tourisme et transports",
+          "stepTheme": "Retenir : relier tourisme et transports",
+          "stepBadge": "Retenir : relier tourisme et transports",
+          "paragraphText": "Le tourisme valorise la nature et la culture ; les transports relient.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p08_relier",
+            "type": "match",
+            "prompt": "Le tourisme et les transports : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Atout naturel du tourisme",
+                "right": "Plages, lagunes, parcs nationaux"
+              },
+              {
+                "left": "Atout culturel du tourisme",
+                "right": "Une soixantaine de peuples"
+              },
+              {
+                "left": "Tourisme en 2016",
+                "right": "Environ 7,5 % du PIB"
+              },
+              {
+                "left": "Réseau routier",
+                "right": "Environ 68 000 km"
+              }
+            ],
+            "explanation": "Le tourisme s'appuie sur des atouts naturels (plages, lagunes, parcs nationaux) et culturels (une soixantaine de peuples, fêtes, art culinaire) ; en 2016, il pèse environ 7,5 % du PIB. Le réseau routier (environ 68 000 km, dont 6 000 bitumés) est parmi les plus performants de la sous-région ; s'y ajoutent rail, aéroports et ports."
+          }
         }
       ],
       "exercises": [
@@ -2100,6 +2524,30 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L'aquaculture (élevage de poissons) et une pêche mieux équipée augmentent la production nationale."
+        },
+        {
+          "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p08_relier",
+          "type": "match",
+          "prompt": "Le tourisme et les transports : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Atout naturel du tourisme",
+              "right": "Plages, lagunes, parcs nationaux"
+            },
+            {
+              "left": "Atout culturel du tourisme",
+              "right": "Une soixantaine de peuples"
+            },
+            {
+              "left": "Tourisme en 2016",
+              "right": "Environ 7,5 % du PIB"
+            },
+            {
+              "left": "Réseau routier",
+              "right": "Environ 68 000 km"
+            }
+          ],
+          "explanation": "Le tourisme s'appuie sur des atouts naturels (plages, lagunes, parcs nationaux) et culturels (une soixantaine de peuples, fêtes, art culinaire) ; en 2016, il pèse environ 7,5 % du PIB. Le réseau routier (environ 68 000 km, dont 6 000 bitumés) est parmi les plus performants de la sous-région ; s'y ajoutent rail, aéroports et ports."
         }
       ]
     }
