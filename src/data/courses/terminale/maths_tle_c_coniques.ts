@@ -56,7 +56,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p01_q1",
             "type": "mcq",
             "prompt": "Qu'est-ce qu'une conique de foyer $F$, de directrice $(D)$ et d'excentricité $e$ ?",
-            "options": ["L'ensemble des points $M$ tels que $\\frac{MF}{MH} = e$", "L'ensemble des points $M$ tels que $MF = MH$", "Le cercle de centre $F$ et de rayon $e$", "La droite passant par $F$ et perpendiculaire à $(D)$"],
+            "options": [
+              "L'ensemble des points $M$ tels que $\\frac{MF}{MH} = e$",
+              "L'ensemble des points $M$ tels que $MF = MH$",
+              "Le cercle de centre $F$ et de rayon $e$",
+              "La droite passant par $F$ et perpendiculaire à $(D)$"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "Une conique est l'ensemble des points $M$ tels que $\\frac{MF}{MH} = e$, où $H$ est le projeté orthogonal de $M$ sur la directrice $(D)$."
           }
@@ -72,7 +77,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p01_q2",
             "type": "mcq",
             "prompt": "Une conique a pour excentricité $e = 2$. Quelle est sa nature ?",
-            "options": ["Une parabole", "Une ellipse", "Une hyperbole", "Un cercle"],
+            "options": [
+              "Une parabole",
+              "Une ellipse",
+              "Une hyperbole",
+              "Un cercle"
+            ],
             "correctAnswerIndex": 2,
             "explanation": "Si $e > 1$, la conique est une hyperbole."
           }
@@ -88,7 +98,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p01_q3",
             "type": "mcq",
             "prompt": "Qu'est-ce que l'axe focal d'une conique ?",
-            "options": ["La directrice $(D)$", "La droite passant par $F$ et perpendiculaire à $(D)$", "La droite passant par $F$ et parallèle à $(D)$", "La tangente à la conique en son sommet"],
+            "options": [
+              "La directrice $(D)$",
+              "La droite passant par $F$ et perpendiculaire à $(D)$",
+              "La droite passant par $F$ et parallèle à $(D)$",
+              "La tangente à la conique en son sommet"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "L'axe focal est la droite passant par le foyer $F$ et perpendiculaire à la directrice $(D)$ : la conique est symétrique par rapport à cet axe."
           }
@@ -104,7 +119,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p01_q4",
             "type": "mcq",
             "prompt": "Soit une conique d'excentricité $e = \\frac{1}{3}$, de foyer $F(2 ; 3)$ et de directrice $(D) : x = -4$. Quel est l'un de ses sommets ?",
-            "options": ["$(\\frac{1}{2} ; 3)$", "$(2 ; 3)$", "$(-4 ; 3)$", "$(3 ; 2)$"],
+            "options": [
+              "$(\\frac{1}{2} ; 3)$",
+              "$(2 ; 3)$",
+              "$(-4 ; 3)$",
+              "$(3 ; 2)$"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "Avec $K(-4 ; 3)$, le sommet $A = \\text{bar}\\{(F ; 1), (K ; \\frac{1}{3})\\} = \\frac{F + \\frac{1}{3}K}{1 + \\frac{1}{3}} = (\\frac{1}{2} ; 3)$."
           }
@@ -120,7 +140,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p01_q5",
             "type": "mcq",
             "prompt": "Une conique a pour excentricité $e = \\frac{1}{3}$. Quelle est sa nature ?",
-            "options": ["Une parabole", "Une ellipse", "Une hyperbole", "Un cercle"],
+            "options": [
+              "Une parabole",
+              "Une ellipse",
+              "Une hyperbole",
+              "Un cercle"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "Comme $0 < \\frac{1}{3} < 1$, la conique est une ellipse."
           }
@@ -136,7 +161,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p01_q6",
             "type": "mcq",
             "prompt": "Parmi ces excentricités, laquelle correspond à une parabole ?",
-            "options": ["$e = \\frac{1}{3}$", "$e = 2$", "$e = 1$", "$e = \\frac{1}{2}$"],
+            "options": [
+              "$e = \\frac{1}{3}$",
+              "$e = 2$",
+              "$e = 1$",
+              "$e = \\frac{1}{2}$"
+            ],
             "correctAnswerIndex": 2,
             "explanation": "La parabole correspond à $e = 1$ exactement."
           }
@@ -147,7 +177,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p01_q1",
           "type": "mcq",
           "prompt": "Qu'est-ce qu'une conique de foyer $F$, de directrice $(D)$ et d'excentricité $e$ ?",
-          "options": ["L'ensemble des points $M$ tels que $\\frac{MF}{MH} = e$", "L'ensemble des points $M$ tels que $MF = MH$", "Le cercle de centre $F$ et de rayon $e$", "La droite passant par $F$ et perpendiculaire à $(D)$"],
+          "options": [
+            "L'ensemble des points $M$ tels que $\\frac{MF}{MH} = e$",
+            "L'ensemble des points $M$ tels que $MF = MH$",
+            "Le cercle de centre $F$ et de rayon $e$",
+            "La droite passant par $F$ et perpendiculaire à $(D)$"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "Une conique est l'ensemble des points $M$ tels que $\\frac{MF}{MH} = e$, où $H$ est le projeté orthogonal de $M$ sur la directrice $(D)$."
         },
@@ -155,7 +190,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p01_q2",
           "type": "mcq",
           "prompt": "Une conique a pour excentricité $e = 2$. Quelle est sa nature ?",
-          "options": ["Une parabole", "Une ellipse", "Une hyperbole", "Un cercle"],
+          "options": [
+            "Une parabole",
+            "Une ellipse",
+            "Une hyperbole",
+            "Un cercle"
+          ],
           "correctAnswerIndex": 2,
           "explanation": "Si $e > 1$, la conique est une hyperbole."
         },
@@ -163,7 +203,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p01_q3",
           "type": "mcq",
           "prompt": "Qu'est-ce que l'axe focal d'une conique ?",
-          "options": ["La directrice $(D)$", "La droite passant par $F$ et perpendiculaire à $(D)$", "La droite passant par $F$ et parallèle à $(D)$", "La tangente à la conique en son sommet"],
+          "options": [
+            "La directrice $(D)$",
+            "La droite passant par $F$ et perpendiculaire à $(D)$",
+            "La droite passant par $F$ et parallèle à $(D)$",
+            "La tangente à la conique en son sommet"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "L'axe focal est la droite passant par le foyer $F$ et perpendiculaire à la directrice $(D)$ : la conique est symétrique par rapport à cet axe."
         },
@@ -171,7 +216,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p01_q4",
           "type": "mcq",
           "prompt": "Soit une conique d'excentricité $e = \\frac{1}{3}$, de foyer $F(2 ; 3)$ et de directrice $(D) : x = -4$. Quel est l'un de ses sommets ?",
-          "options": ["$(\\frac{1}{2} ; 3)$", "$(2 ; 3)$", "$(-4 ; 3)$", "$(3 ; 2)$"],
+          "options": [
+            "$(\\frac{1}{2} ; 3)$",
+            "$(2 ; 3)$",
+            "$(-4 ; 3)$",
+            "$(3 ; 2)$"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "Avec $K(-4 ; 3)$, le sommet $A = \\text{bar}\\{(F ; 1), (K ; \\frac{1}{3})\\} = \\frac{F + \\frac{1}{3}K}{1 + \\frac{1}{3}} = (\\frac{1}{2} ; 3)$."
         },
@@ -179,7 +229,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p01_q5",
           "type": "mcq",
           "prompt": "Une conique a pour excentricité $e = \\frac{1}{3}$. Quelle est sa nature ?",
-          "options": ["Une parabole", "Une ellipse", "Une hyperbole", "Un cercle"],
+          "options": [
+            "Une parabole",
+            "Une ellipse",
+            "Une hyperbole",
+            "Un cercle"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "Comme $0 < \\frac{1}{3} < 1$, la conique est une ellipse."
         },
@@ -187,7 +242,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p01_q6",
           "type": "mcq",
           "prompt": "Parmi ces excentricités, laquelle correspond à une parabole ?",
-          "options": ["$e = \\frac{1}{3}$", "$e = 2$", "$e = 1$", "$e = \\frac{1}{2}$"],
+          "options": [
+            "$e = \\frac{1}{3}$",
+            "$e = 2$",
+            "$e = 1$",
+            "$e = \\frac{1}{2}$"
+          ],
           "correctAnswerIndex": 2,
           "explanation": "La parabole correspond à $e = 1$ exactement."
         }
@@ -229,7 +289,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p02_q1",
             "type": "mcq",
             "prompt": "Quand un point $M$ est-il à l'intérieur d'une conique d'excentricité $e$ ?",
-            "options": ["Quand $MF > e \\times MH$", "Quand $MF < e \\times MH$", "Quand $MF = e \\times MH$", "Quand $M$ est sur la directrice"],
+            "options": [
+              "Quand $MF > e \\times MH$",
+              "Quand $MF < e \\times MH$",
+              "Quand $MF = e \\times MH$",
+              "Quand $M$ est sur la directrice"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "L'intérieur est défini par $MF < e \\times MH$."
           }
@@ -245,7 +310,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p02_q2",
             "type": "mcq",
             "prompt": "Un point $M$ vérifie $MF = 6$ et $MH = 2$ pour une conique d'excentricité $e = 2$. Où est-il ?",
-            "options": ["À l'intérieur", "Sur la conique", "À l'extérieur", "Sur la directrice"],
+            "options": [
+              "À l'intérieur",
+              "Sur la conique",
+              "À l'extérieur",
+              "Sur la directrice"
+            ],
             "correctAnswerIndex": 2,
             "explanation": "$e \\times MH = 2 \\times 2 = 4$ et $MF = 6 > 4$ : le point est à l'extérieur."
           }
@@ -261,7 +331,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p02_q3",
             "type": "mcq",
             "prompt": "Pour une conique d'excentricité $e = \\frac{1}{3}$, un point $M$ vérifie $MF = 1$ et $MH = 3$. Où est-il ?",
-            "options": ["À l'intérieur", "À l'extérieur", "Sur la conique", "Sur l'axe focal"],
+            "options": [
+              "À l'intérieur",
+              "À l'extérieur",
+              "Sur la conique",
+              "Sur l'axe focal"
+            ],
             "correctAnswerIndex": 2,
             "explanation": "$e \\times MH = \\frac{1}{3} \\times 3 = 1 = MF$ : le point est sur la conique."
           }
@@ -277,7 +352,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p02_q4",
             "type": "mcq",
             "prompt": "Où se trouve le foyer $F$ par rapport à sa conique ?",
-            "options": ["À l'extérieur", "Sur la conique", "À l'intérieur", "Sur la directrice"],
+            "options": [
+              "À l'extérieur",
+              "Sur la conique",
+              "À l'intérieur",
+              "Sur la directrice"
+            ],
             "correctAnswerIndex": 2,
             "explanation": "Pour $M = F$, $MF = 0 < e \\times MH$ (car $FH > 0$) : le foyer est à l'intérieur de la conique."
           }
@@ -293,7 +373,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p02_q5",
             "type": "mcq",
             "prompt": "Pour une conique d'excentricité $e = 2$, un point $M$ vérifie $MF = 3$ et $MH = 2$. Où est-il ?",
-            "options": ["À l'extérieur, car $MF > MH$", "À l'intérieur, car $MF = 3 < e \\times MH = 4$", "Sur la conique, car $MF = 3$", "On ne peut pas le savoir"],
+            "options": [
+              "À l'extérieur, car $MF > MH$",
+              "À l'intérieur, car $MF = 3 < e \\times MH = 4$",
+              "Sur la conique, car $MF = 3$",
+              "On ne peut pas le savoir"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "Il faut comparer $MF = 3$ à $e \\times MH = 2 \\times 2 = 4$ : $3 < 4$, donc le point est à l'intérieur."
           }
@@ -309,7 +394,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p02_q6",
             "type": "mcq",
             "prompt": "Pour une ellipse, comment est la région intérieure ?",
-            "options": ["Non bornée", "Bornée : c'est la région délimitée par l'ellipse", "Vide", "Réduite au foyer"],
+            "options": [
+              "Non bornée",
+              "Bornée : c'est la région délimitée par l'ellipse",
+              "Vide",
+              "Réduite au foyer"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "L'ellipse est une courbe fermée : son intérieur est une région bornée."
           }
@@ -320,7 +410,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p02_q1",
           "type": "mcq",
           "prompt": "Quand un point $M$ est-il à l'intérieur d'une conique d'excentricité $e$ ?",
-          "options": ["Quand $MF > e \\times MH$", "Quand $MF < e \\times MH$", "Quand $MF = e \\times MH$", "Quand $M$ est sur la directrice"],
+          "options": [
+            "Quand $MF > e \\times MH$",
+            "Quand $MF < e \\times MH$",
+            "Quand $MF = e \\times MH$",
+            "Quand $M$ est sur la directrice"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "L'intérieur est défini par $MF < e \\times MH$."
         },
@@ -328,7 +423,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p02_q2",
           "type": "mcq",
           "prompt": "Un point $M$ vérifie $MF = 6$ et $MH = 2$ pour une conique d'excentricité $e = 2$. Où est-il ?",
-          "options": ["À l'intérieur", "Sur la conique", "À l'extérieur", "Sur la directrice"],
+          "options": [
+            "À l'intérieur",
+            "Sur la conique",
+            "À l'extérieur",
+            "Sur la directrice"
+          ],
           "correctAnswerIndex": 2,
           "explanation": "$e \\times MH = 2 \\times 2 = 4$ et $MF = 6 > 4$ : le point est à l'extérieur."
         },
@@ -336,7 +436,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p02_q3",
           "type": "mcq",
           "prompt": "Pour une conique d'excentricité $e = \\frac{1}{3}$, un point $M$ vérifie $MF = 1$ et $MH = 3$. Où est-il ?",
-          "options": ["À l'intérieur", "À l'extérieur", "Sur la conique", "Sur l'axe focal"],
+          "options": [
+            "À l'intérieur",
+            "À l'extérieur",
+            "Sur la conique",
+            "Sur l'axe focal"
+          ],
           "correctAnswerIndex": 2,
           "explanation": "$e \\times MH = \\frac{1}{3} \\times 3 = 1 = MF$ : le point est sur la conique."
         },
@@ -344,7 +449,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p02_q4",
           "type": "mcq",
           "prompt": "Où se trouve le foyer $F$ par rapport à sa conique ?",
-          "options": ["À l'extérieur", "Sur la conique", "À l'intérieur", "Sur la directrice"],
+          "options": [
+            "À l'extérieur",
+            "Sur la conique",
+            "À l'intérieur",
+            "Sur la directrice"
+          ],
           "correctAnswerIndex": 2,
           "explanation": "Pour $M = F$, $MF = 0 < e \\times MH$ (car $FH > 0$) : le foyer est à l'intérieur de la conique."
         },
@@ -352,7 +462,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p02_q5",
           "type": "mcq",
           "prompt": "Pour une conique d'excentricité $e = 2$, un point $M$ vérifie $MF = 3$ et $MH = 2$. Où est-il ?",
-          "options": ["À l'extérieur, car $MF > MH$", "À l'intérieur, car $MF = 3 < e \\times MH = 4$", "Sur la conique, car $MF = 3$", "On ne peut pas le savoir"],
+          "options": [
+            "À l'extérieur, car $MF > MH$",
+            "À l'intérieur, car $MF = 3 < e \\times MH = 4$",
+            "Sur la conique, car $MF = 3$",
+            "On ne peut pas le savoir"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "Il faut comparer $MF = 3$ à $e \\times MH = 2 \\times 2 = 4$ : $3 < 4$, donc le point est à l'intérieur."
         },
@@ -360,7 +475,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p02_q6",
           "type": "mcq",
           "prompt": "Pour une ellipse, comment est la région intérieure ?",
-          "options": ["Non bornée", "Bornée : c'est la région délimitée par l'ellipse", "Vide", "Réduite au foyer"],
+          "options": [
+            "Non bornée",
+            "Bornée : c'est la région délimitée par l'ellipse",
+            "Vide",
+            "Réduite au foyer"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "L'ellipse est une courbe fermée : son intérieur est une région bornée."
         }
@@ -407,7 +527,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p03_q1",
             "type": "mcq",
             "prompt": "Que représente le paramètre $p$ d'une parabole ?",
-            "options": ["La distance du foyer à la directrice", "La distance du sommet au foyer", "L'excentricité de la parabole", "La longueur de l'axe focal"],
+            "options": [
+              "La distance du foyer à la directrice",
+              "La distance du sommet au foyer",
+              "L'excentricité de la parabole",
+              "La longueur de l'axe focal"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "$p = KF$ est la distance du foyer à la directrice. Le sommet est à $\\frac{p}{2}$ du foyer."
           }
@@ -423,7 +548,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p03_q2",
             "type": "mcq",
             "prompt": "La parabole $y^2 = 8x$ a pour foyer et pour directrice :",
-            "options": ["$F(2 ; 0)$ et $(D) : x = -2$", "$F(4 ; 0)$ et $(D) : x = -4$", "$F(0 ; 2)$ et $(D) : y = -2$", "$F(8 ; 0)$ et $(D) : x = -8$"],
+            "options": [
+              "$F(2 ; 0)$ et $(D) : x = -2$",
+              "$F(4 ; 0)$ et $(D) : x = -4$",
+              "$F(0 ; 2)$ et $(D) : y = -2$",
+              "$F(8 ; 0)$ et $(D) : x = -8$"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "$2p = 8$ donc $p = 4$ : le foyer est $F(\\frac{p}{2} ; 0) = F(2 ; 0)$ et la directrice est $x = -\\frac{p}{2} = -2$."
           }
@@ -439,7 +569,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p03_q3",
             "type": "mcq",
             "prompt": "La parabole $x^2 = -5y$ a pour foyer :",
-            "options": ["$F(0 ; \\frac{5}{4})$", "$F(0 ; -\\frac{5}{4})$", "$F(-\\frac{5}{4} ; 0)$", "$F(\\frac{5}{4} ; 0)$"],
+            "options": [
+              "$F(0 ; \\frac{5}{4})$",
+              "$F(0 ; -\\frac{5}{4})$",
+              "$F(-\\frac{5}{4} ; 0)$",
+              "$F(\\frac{5}{4} ; 0)$"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "$2p = -5$ donc $p = -\\frac{5}{2}$ : le foyer est $F(0 ; \\frac{p}{2}) = F(0 ; -\\frac{5}{4})$."
           }
@@ -455,7 +590,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p03_q4",
             "type": "mcq",
             "prompt": "Pour la parabole $y^2 + 4x = 0$, quelle est la directrice ?",
-            "options": ["$x = -1$", "$x = 1$", "$y = 1$", "$y = -1$"],
+            "options": [
+              "$x = -1$",
+              "$x = 1$",
+              "$y = 1$",
+              "$y = -1$"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "$y^2 = -4x$ donne $p = -2$ : la directrice est $x = -\\frac{p}{2} = 1$."
           }
@@ -472,7 +612,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p03_q5",
             "type": "mcq",
             "prompt": "L'affirmation « la parabole $x = \\frac{1}{2}y^2$ a pour foyer $(\\frac{1}{4} ; 0)$ et pour directrice $x = -\\frac{1}{4}$ » est-elle vraie ?",
-            "options": ["Vrai", "Faux : le foyer est $(\\frac{1}{2} ; 0)$ et la directrice est $x = -\\frac{1}{2}$", "Faux : le foyer est $(0 ; \\frac{1}{2})$", "Faux : cette courbe n'est pas une parabole"],
+            "options": [
+              "Vrai",
+              "Faux : le foyer est $(\\frac{1}{2} ; 0)$ et la directrice est $x = -\\frac{1}{2}$",
+              "Faux : le foyer est $(0 ; \\frac{1}{2})$",
+              "Faux : cette courbe n'est pas une parabole"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "$x = \\frac{1}{2}y^2$ donne $y^2 = 2x$ donc $p = 1$ : le foyer est $(\\frac{1}{2} ; 0)$ et la directrice est $x = -\\frac{1}{2}$. L'affirmation du livre est fausse."
           }
@@ -488,7 +633,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p03_q6",
             "type": "mcq",
             "prompt": "La parabole $x^2 = -5y$ a pour directrice :",
-            "options": ["$y = -\\frac{5}{4}$", "$y = \\frac{5}{4}$", "$x = -\\frac{5}{4}$", "$x = \\frac{5}{4}$"],
+            "options": [
+              "$y = -\\frac{5}{4}$",
+              "$y = \\frac{5}{4}$",
+              "$x = -\\frac{5}{4}$",
+              "$x = \\frac{5}{4}$"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "$2p = -5$ donc $p = -\\frac{5}{2}$ : la directrice est $y = -\\frac{p}{2} = \\frac{5}{4}$. Attention : c'est une droite horizontale, d'équation $y = \\frac{5}{4}$ (le livre écrit par erreur $x = -\\frac{5}{4}$)."
           }
@@ -499,7 +649,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p03_q1",
           "type": "mcq",
           "prompt": "Que représente le paramètre $p$ d'une parabole ?",
-          "options": ["La distance du foyer à la directrice", "La distance du sommet au foyer", "L'excentricité de la parabole", "La longueur de l'axe focal"],
+          "options": [
+            "La distance du foyer à la directrice",
+            "La distance du sommet au foyer",
+            "L'excentricité de la parabole",
+            "La longueur de l'axe focal"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "$p = KF$ est la distance du foyer à la directrice. Le sommet est à $\\frac{p}{2}$ du foyer."
         },
@@ -507,7 +662,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p03_q2",
           "type": "mcq",
           "prompt": "La parabole $y^2 = 8x$ a pour foyer et pour directrice :",
-          "options": ["$F(2 ; 0)$ et $(D) : x = -2$", "$F(4 ; 0)$ et $(D) : x = -4$", "$F(0 ; 2)$ et $(D) : y = -2$", "$F(8 ; 0)$ et $(D) : x = -8$"],
+          "options": [
+            "$F(2 ; 0)$ et $(D) : x = -2$",
+            "$F(4 ; 0)$ et $(D) : x = -4$",
+            "$F(0 ; 2)$ et $(D) : y = -2$",
+            "$F(8 ; 0)$ et $(D) : x = -8$"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "$2p = 8$ donc $p = 4$ : le foyer est $F(\\frac{p}{2} ; 0) = F(2 ; 0)$ et la directrice est $x = -\\frac{p}{2} = -2$."
         },
@@ -515,7 +675,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p03_q3",
           "type": "mcq",
           "prompt": "La parabole $x^2 = -5y$ a pour foyer :",
-          "options": ["$F(0 ; \\frac{5}{4})$", "$F(0 ; -\\frac{5}{4})$", "$F(-\\frac{5}{4} ; 0)$", "$F(\\frac{5}{4} ; 0)$"],
+          "options": [
+            "$F(0 ; \\frac{5}{4})$",
+            "$F(0 ; -\\frac{5}{4})$",
+            "$F(-\\frac{5}{4} ; 0)$",
+            "$F(\\frac{5}{4} ; 0)$"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "$2p = -5$ donc $p = -\\frac{5}{2}$ : le foyer est $F(0 ; \\frac{p}{2}) = F(0 ; -\\frac{5}{4})$."
         },
@@ -523,7 +688,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p03_q4",
           "type": "mcq",
           "prompt": "Pour la parabole $y^2 + 4x = 0$, quelle est la directrice ?",
-          "options": ["$x = -1$", "$x = 1$", "$y = 1$", "$y = -1$"],
+          "options": [
+            "$x = -1$",
+            "$x = 1$",
+            "$y = 1$",
+            "$y = -1$"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "$y^2 = -4x$ donne $p = -2$ : la directrice est $x = -\\frac{p}{2} = 1$."
         },
@@ -531,7 +701,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p03_q5",
           "type": "mcq",
           "prompt": "L'affirmation « la parabole $x = \\frac{1}{2}y^2$ a pour foyer $(\\frac{1}{4} ; 0)$ et pour directrice $x = -\\frac{1}{4}$ » est-elle vraie ?",
-          "options": ["Vrai", "Faux : le foyer est $(\\frac{1}{2} ; 0)$ et la directrice est $x = -\\frac{1}{2}$", "Faux : le foyer est $(0 ; \\frac{1}{2})$", "Faux : cette courbe n'est pas une parabole"],
+          "options": [
+            "Vrai",
+            "Faux : le foyer est $(\\frac{1}{2} ; 0)$ et la directrice est $x = -\\frac{1}{2}$",
+            "Faux : le foyer est $(0 ; \\frac{1}{2})$",
+            "Faux : cette courbe n'est pas une parabole"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "$x = \\frac{1}{2}y^2$ donne $y^2 = 2x$ donc $p = 1$ : le foyer est $(\\frac{1}{2} ; 0)$ et la directrice est $x = -\\frac{1}{2}$. L'affirmation du livre est fausse."
         },
@@ -539,7 +714,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p03_q6",
           "type": "mcq",
           "prompt": "La parabole $x^2 = -5y$ a pour directrice :",
-          "options": ["$y = -\\frac{5}{4}$", "$y = \\frac{5}{4}$", "$x = -\\frac{5}{4}$", "$x = \\frac{5}{4}$"],
+          "options": [
+            "$y = -\\frac{5}{4}$",
+            "$y = \\frac{5}{4}$",
+            "$x = -\\frac{5}{4}$",
+            "$x = \\frac{5}{4}$"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "$2p = -5$ donc $p = -\\frac{5}{2}$ : la directrice est $y = -\\frac{p}{2} = \\frac{5}{4}$. Attention : c'est une droite horizontale, d'équation $y = \\frac{5}{4}$ (le livre écrit par erreur $x = -\\frac{5}{4}$)."
         }
@@ -587,7 +767,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p04_q1",
             "type": "mcq",
             "prompt": "Quelle est l'équation réduite d'une ellipse de centre $O$ ?",
-            "options": ["$\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$", "$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$", "$y^2 = 2px$", "$x^2 + y^2 = a^2$"],
+            "options": [
+              "$\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$",
+              "$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$",
+              "$y^2 = 2px$",
+              "$x^2 + y^2 = a^2$"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "L'ellipse a pour équation $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$. Le signe − donnerait une hyperbole."
           }
@@ -603,7 +788,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p04_q2",
             "type": "mcq",
             "prompt": "Pour une ellipse, quelle relation relie $a$, $b$ et $c$ ?",
-            "options": ["$b^2 = c^2 - a^2$", "$b^2 = a^2 - c^2$", "$c^2 = a^2 + b^2$", "$a^2 = b^2 - c^2$"],
+            "options": [
+              "$b^2 = c^2 - a^2$",
+              "$b^2 = a^2 - c^2$",
+              "$c^2 = a^2 + b^2$",
+              "$a^2 = b^2 - c^2$"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "Pour une ellipse, $b^2 = a^2 - c^2$ : le demi-grand axe $a$ est le plus grand des trois nombres."
           }
@@ -619,7 +809,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p04_q3",
             "type": "mcq",
             "prompt": "Pour l'ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$, quelle est l'excentricité ?",
-            "options": ["$e = \\frac{3}{5}$", "$e = \\frac{4}{5}$", "$e = \\frac{5}{4}$", "$e = \\frac{5}{3}$"],
+            "options": [
+              "$e = \\frac{3}{5}$",
+              "$e = \\frac{4}{5}$",
+              "$e = \\frac{5}{4}$",
+              "$e = \\frac{5}{3}$"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "$a = 5$, $b = 3$ donc $c = \\sqrt{25 - 9} = 4$ et $e = \\frac{c}{a} = \\frac{4}{5}$."
           }
@@ -636,7 +831,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p04_q4",
             "type": "mcq",
             "prompt": "Pour l'hyperbole $\\frac{x^2}{4} - y^2 = 1$, quelles sont les directrices ?",
-            "options": ["$x = \\pm \\frac{4\\sqrt{5}}{5}$", "$x = \\pm 4$", "$y = \\pm \\frac{4\\sqrt{5}}{5}$", "$x = \\pm \\frac{\\sqrt{5}}{2}$"],
+            "options": [
+              "$x = \\pm \\frac{4\\sqrt{5}}{5}$",
+              "$x = \\pm 4$",
+              "$y = \\pm \\frac{4\\sqrt{5}}{5}$",
+              "$x = \\pm \\frac{\\sqrt{5}}{2}$"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "$a = 2$, $c = \\sqrt{5}$ donc les directrices sont $x = \\pm \\frac{a^2}{c} = \\pm \\frac{4}{\\sqrt{5}} = \\pm \\frac{4\\sqrt{5}}{5}$."
           }
@@ -652,7 +852,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p04_q5",
             "type": "mcq",
             "prompt": "Quelle hyperbole de centre $O$ a pour directrice $(D) : x = \\frac{9}{5}$ ?",
-            "options": ["$\\frac{x^2}{16} - \\frac{y^2}{9} = 1$", "$\\frac{x^2}{9} - \\frac{y^2}{4} = 1$", "$\\frac{y^2}{16} - \\frac{x^2}{9} = 1$", "$\\frac{x^2}{9} - \\frac{y^2}{16} = 1$"],
+            "options": [
+              "$\\frac{x^2}{16} - \\frac{y^2}{9} = 1$",
+              "$\\frac{x^2}{9} - \\frac{y^2}{4} = 1$",
+              "$\\frac{y^2}{16} - \\frac{x^2}{9} = 1$",
+              "$\\frac{x^2}{9} - \\frac{y^2}{16} = 1$"
+            ],
             "correctAnswerIndex": 3,
             "explanation": "Pour $\\frac{x^2}{9} - \\frac{y^2}{16} = 1$, on a $a = 3$, $b = 4$, $c = 5$ et la directrice est $x = \\frac{a^2}{c} = \\frac{9}{5}$."
           }
@@ -668,7 +873,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p04_q6",
             "type": "mcq",
             "prompt": "Un foyer de l'ellipse $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$ est :",
-            "options": ["$F(3 ; 0)$", "$F(-\\sqrt{5} ; 0)$", "$F(0 ; 3)$", "$F(\\sqrt{13} ; 0)$"],
+            "options": [
+              "$F(3 ; 0)$",
+              "$F(-\\sqrt{5} ; 0)$",
+              "$F(0 ; 3)$",
+              "$F(\\sqrt{13} ; 0)$"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "$a = 3$, $b = 2$ donc $c = \\sqrt{9 - 4} = \\sqrt{5}$ : les foyers sont $(\\pm \\sqrt{5} ; 0)$."
           }
@@ -679,7 +889,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p04_q1",
           "type": "mcq",
           "prompt": "Quelle est l'équation réduite d'une ellipse de centre $O$ ?",
-          "options": ["$\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$", "$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$", "$y^2 = 2px$", "$x^2 + y^2 = a^2$"],
+          "options": [
+            "$\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$",
+            "$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$",
+            "$y^2 = 2px$",
+            "$x^2 + y^2 = a^2$"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "L'ellipse a pour équation $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$. Le signe − donnerait une hyperbole."
         },
@@ -687,7 +902,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p04_q2",
           "type": "mcq",
           "prompt": "Pour une ellipse, quelle relation relie $a$, $b$ et $c$ ?",
-          "options": ["$b^2 = c^2 - a^2$", "$b^2 = a^2 - c^2$", "$c^2 = a^2 + b^2$", "$a^2 = b^2 - c^2$"],
+          "options": [
+            "$b^2 = c^2 - a^2$",
+            "$b^2 = a^2 - c^2$",
+            "$c^2 = a^2 + b^2$",
+            "$a^2 = b^2 - c^2$"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "Pour une ellipse, $b^2 = a^2 - c^2$ : le demi-grand axe $a$ est le plus grand des trois nombres."
         },
@@ -695,7 +915,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p04_q3",
           "type": "mcq",
           "prompt": "Pour l'ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$, quelle est l'excentricité ?",
-          "options": ["$e = \\frac{3}{5}$", "$e = \\frac{4}{5}$", "$e = \\frac{5}{4}$", "$e = \\frac{5}{3}$"],
+          "options": [
+            "$e = \\frac{3}{5}$",
+            "$e = \\frac{4}{5}$",
+            "$e = \\frac{5}{4}$",
+            "$e = \\frac{5}{3}$"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "$a = 5$, $b = 3$ donc $c = \\sqrt{25 - 9} = 4$ et $e = \\frac{c}{a} = \\frac{4}{5}$."
         },
@@ -703,7 +928,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p04_q4",
           "type": "mcq",
           "prompt": "Pour l'hyperbole $\\frac{x^2}{4} - y^2 = 1$, quelles sont les directrices ?",
-          "options": ["$x = \\pm \\frac{4\\sqrt{5}}{5}$", "$x = \\pm 4$", "$y = \\pm \\frac{4\\sqrt{5}}{5}$", "$x = \\pm \\frac{\\sqrt{5}}{2}$"],
+          "options": [
+            "$x = \\pm \\frac{4\\sqrt{5}}{5}$",
+            "$x = \\pm 4$",
+            "$y = \\pm \\frac{4\\sqrt{5}}{5}$",
+            "$x = \\pm \\frac{\\sqrt{5}}{2}$"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "$a = 2$, $c = \\sqrt{5}$ donc les directrices sont $x = \\pm \\frac{a^2}{c} = \\pm \\frac{4}{\\sqrt{5}} = \\pm \\frac{4\\sqrt{5}}{5}$."
         },
@@ -711,7 +941,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p04_q5",
           "type": "mcq",
           "prompt": "Quelle hyperbole de centre $O$ a pour directrice $(D) : x = \\frac{9}{5}$ ?",
-          "options": ["$\\frac{x^2}{16} - \\frac{y^2}{9} = 1$", "$\\frac{x^2}{9} - \\frac{y^2}{4} = 1$", "$\\frac{y^2}{16} - \\frac{x^2}{9} = 1$", "$\\frac{x^2}{9} - \\frac{y^2}{16} = 1$"],
+          "options": [
+            "$\\frac{x^2}{16} - \\frac{y^2}{9} = 1$",
+            "$\\frac{x^2}{9} - \\frac{y^2}{4} = 1$",
+            "$\\frac{y^2}{16} - \\frac{x^2}{9} = 1$",
+            "$\\frac{x^2}{9} - \\frac{y^2}{16} = 1$"
+          ],
           "correctAnswerIndex": 3,
           "explanation": "Pour $\\frac{x^2}{9} - \\frac{y^2}{16} = 1$, on a $a = 3$, $b = 4$, $c = 5$ et la directrice est $x = \\frac{a^2}{c} = \\frac{9}{5}$."
         },
@@ -719,7 +954,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p04_q6",
           "type": "mcq",
           "prompt": "Un foyer de l'ellipse $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$ est :",
-          "options": ["$F(3 ; 0)$", "$F(-\\sqrt{5} ; 0)$", "$F(0 ; 3)$", "$F(\\sqrt{13} ; 0)$"],
+          "options": [
+            "$F(3 ; 0)$",
+            "$F(-\\sqrt{5} ; 0)$",
+            "$F(0 ; 3)$",
+            "$F(\\sqrt{13} ; 0)$"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "$a = 3$, $b = 2$ donc $c = \\sqrt{9 - 4} = \\sqrt{5}$ : les foyers sont $(\\pm \\sqrt{5} ; 0)$."
         }
@@ -766,7 +1006,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p05_q1",
             "type": "mcq",
             "prompt": "Pour la parabole $y^2 = 2ax$ avec $a > 0$, quels sont le foyer et la directrice ?",
-            "options": ["$F(\\frac{a}{2} ; 0)$ et $(D) : x = -\\frac{a}{2}$", "$F(0 ; \\frac{a}{2})$ et $(D) : y = -\\frac{a}{2}$", "$F(-\\frac{a}{2} ; 0)$ et $(D) : x = \\frac{a}{2}$", "$F(a ; 0)$ et $(D) : x = -a$"],
+            "options": [
+              "$F(\\frac{a}{2} ; 0)$ et $(D) : x = -\\frac{a}{2}$",
+              "$F(0 ; \\frac{a}{2})$ et $(D) : y = -\\frac{a}{2}$",
+              "$F(-\\frac{a}{2} ; 0)$ et $(D) : x = \\frac{a}{2}$",
+              "$F(a ; 0)$ et $(D) : x = -a$"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "Pour $y^2 = 2ax$, le foyer est $F(\\frac{a}{2} ; 0)$ et la directrice est $x = -\\frac{a}{2}$."
           }
@@ -782,7 +1027,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p05_q2",
             "type": "mcq",
             "prompt": "L'ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ vérifie $a < b$. Où est son axe focal ?",
-            "options": ["Sur l'axe des abscisses", "Sur l'axe des ordonnées", "Sur la droite $y = x$", "Elle n'a pas d'axe focal"],
+            "options": [
+              "Sur l'axe des abscisses",
+              "Sur l'axe des ordonnées",
+              "Sur la droite $y = x$",
+              "Elle n'a pas d'axe focal"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "Si $a < b$, le demi-grand axe est sur l'axe des ordonnées : l'axe focal est vertical."
           }
@@ -798,7 +1048,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p05_q3",
             "type": "mcq",
             "prompt": "Quelles sont les asymptotes de l'hyperbole $\\frac{x^2}{9} - \\frac{y^2}{16} = 1$ ?",
-            "options": ["$y = \\pm \\frac{3}{4}x$", "$y = \\pm \\frac{4}{3}x$", "$y = \\pm \\frac{9}{16}x$", "$y = \\pm \\frac{16}{9}x$"],
+            "options": [
+              "$y = \\pm \\frac{3}{4}x$",
+              "$y = \\pm \\frac{4}{3}x$",
+              "$y = \\pm \\frac{9}{16}x$",
+              "$y = \\pm \\frac{16}{9}x$"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "Ici $a = 3$ et $b = 4$ : les asymptotes sont $y = \\pm \\frac{b}{a}x = \\pm \\frac{4}{3}x$."
           }
@@ -815,7 +1070,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p05_q4",
             "type": "mcq",
             "prompt": "L'affirmation « l'ellipse $\\frac{x^2}{\\frac{9}{4}} + \\frac{y^2}{9} = 1$ a pour excentricité $e = \\frac{\\sqrt{3}}{4}$ » est-elle vraie ?",
-            "options": ["Vrai", "Faux : $e = \\frac{\\sqrt{3}}{2}$", "Faux : $e = \\frac{1}{2}$", "Faux : $e = \\frac{\\sqrt{3}}{3}$"],
+            "options": [
+              "Vrai",
+              "Faux : $e = \\frac{\\sqrt{3}}{2}$",
+              "Faux : $e = \\frac{1}{2}$",
+              "Faux : $e = \\frac{\\sqrt{3}}{3}$"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "Le demi-grand axe est $a = 3$, $c = \\sqrt{9 - \\frac{9}{4}} = \\frac{3\\sqrt{3}}{2}$ donc $e = \\frac{c}{a} = \\frac{\\sqrt{3}}{2}$. L'affirmation du livre est fausse."
           }
@@ -831,7 +1091,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p05_q5",
             "type": "mcq",
             "prompt": "Quelle est l'équation cartésienne de l'ellipse $\\frac{(x + 1)^2}{9} + \\frac{(y - 2)^2}{4} = 1$ ?",
-            "options": ["$4x^2 + 9y^2 + 8x - 36y + 4 = 0$", "$4x^2 + 9y^2 - 8x + 36y + 4 = 0$", "$9x^2 + 4y^2 + 8x - 36y + 4 = 0$", "$4x^2 + 9y^2 + 8x - 36y - 4 = 0$"],
+            "options": [
+              "$4x^2 + 9y^2 + 8x - 36y + 4 = 0$",
+              "$4x^2 + 9y^2 - 8x + 36y + 4 = 0$",
+              "$9x^2 + 4y^2 + 8x - 36y + 4 = 0$",
+              "$4x^2 + 9y^2 + 8x - 36y - 4 = 0$"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "En multipliant par 36 : $4(x + 1)^2 + 9(y - 2)^2 = 36$, soit $4x^2 + 9y^2 + 8x - 36y + 4 = 0$."
           }
@@ -847,7 +1112,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p05_q6",
             "type": "mcq",
             "prompt": "Quelles sont les directrices de l'ellipse $\\frac{x^2}{\\frac{9}{4}} + \\frac{y^2}{9} = 1$ ?",
-            "options": ["$y = \\pm \\sqrt{3}$", "$y = \\pm 2\\sqrt{3}$", "$x = \\pm 2\\sqrt{3}$", "$y = \\pm \\frac{\\sqrt{3}}{2}$"],
+            "options": [
+              "$y = \\pm \\sqrt{3}$",
+              "$y = \\pm 2\\sqrt{3}$",
+              "$x = \\pm 2\\sqrt{3}$",
+              "$y = \\pm \\frac{\\sqrt{3}}{2}$"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "$a = 3$, $c = \\frac{3\\sqrt{3}}{2}$ donc les directrices sont $y = \\pm \\frac{a^2}{c} = \\pm \\frac{9}{\\frac{3\\sqrt{3}}{2}} = \\pm 2\\sqrt{3}$."
           }
@@ -858,7 +1128,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p05_q1",
           "type": "mcq",
           "prompt": "Pour la parabole $y^2 = 2ax$ avec $a > 0$, quels sont le foyer et la directrice ?",
-          "options": ["$F(\\frac{a}{2} ; 0)$ et $(D) : x = -\\frac{a}{2}$", "$F(0 ; \\frac{a}{2})$ et $(D) : y = -\\frac{a}{2}$", "$F(-\\frac{a}{2} ; 0)$ et $(D) : x = \\frac{a}{2}$", "$F(a ; 0)$ et $(D) : x = -a$"],
+          "options": [
+            "$F(\\frac{a}{2} ; 0)$ et $(D) : x = -\\frac{a}{2}$",
+            "$F(0 ; \\frac{a}{2})$ et $(D) : y = -\\frac{a}{2}$",
+            "$F(-\\frac{a}{2} ; 0)$ et $(D) : x = \\frac{a}{2}$",
+            "$F(a ; 0)$ et $(D) : x = -a$"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "Pour $y^2 = 2ax$, le foyer est $F(\\frac{a}{2} ; 0)$ et la directrice est $x = -\\frac{a}{2}$."
         },
@@ -866,7 +1141,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p05_q2",
           "type": "mcq",
           "prompt": "L'ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ vérifie $a < b$. Où est son axe focal ?",
-          "options": ["Sur l'axe des abscisses", "Sur l'axe des ordonnées", "Sur la droite $y = x$", "Elle n'a pas d'axe focal"],
+          "options": [
+            "Sur l'axe des abscisses",
+            "Sur l'axe des ordonnées",
+            "Sur la droite $y = x$",
+            "Elle n'a pas d'axe focal"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "Si $a < b$, le demi-grand axe est sur l'axe des ordonnées : l'axe focal est vertical."
         },
@@ -874,7 +1154,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p05_q3",
           "type": "mcq",
           "prompt": "Quelles sont les asymptotes de l'hyperbole $\\frac{x^2}{9} - \\frac{y^2}{16} = 1$ ?",
-          "options": ["$y = \\pm \\frac{3}{4}x$", "$y = \\pm \\frac{4}{3}x$", "$y = \\pm \\frac{9}{16}x$", "$y = \\pm \\frac{16}{9}x$"],
+          "options": [
+            "$y = \\pm \\frac{3}{4}x$",
+            "$y = \\pm \\frac{4}{3}x$",
+            "$y = \\pm \\frac{9}{16}x$",
+            "$y = \\pm \\frac{16}{9}x$"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "Ici $a = 3$ et $b = 4$ : les asymptotes sont $y = \\pm \\frac{b}{a}x = \\pm \\frac{4}{3}x$."
         },
@@ -882,7 +1167,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p05_q4",
           "type": "mcq",
           "prompt": "L'affirmation « l'ellipse $\\frac{x^2}{\\frac{9}{4}} + \\frac{y^2}{9} = 1$ a pour excentricité $e = \\frac{\\sqrt{3}}{4}$ » est-elle vraie ?",
-          "options": ["Vrai", "Faux : $e = \\frac{\\sqrt{3}}{2}$", "Faux : $e = \\frac{1}{2}$", "Faux : $e = \\frac{\\sqrt{3}}{3}$"],
+          "options": [
+            "Vrai",
+            "Faux : $e = \\frac{\\sqrt{3}}{2}$",
+            "Faux : $e = \\frac{1}{2}$",
+            "Faux : $e = \\frac{\\sqrt{3}}{3}$"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "Le demi-grand axe est $a = 3$, $c = \\sqrt{9 - \\frac{9}{4}} = \\frac{3\\sqrt{3}}{2}$ donc $e = \\frac{c}{a} = \\frac{\\sqrt{3}}{2}$. L'affirmation du livre est fausse."
         },
@@ -890,7 +1180,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p05_q5",
           "type": "mcq",
           "prompt": "Quelle est l'équation cartésienne de l'ellipse $\\frac{(x + 1)^2}{9} + \\frac{(y - 2)^2}{4} = 1$ ?",
-          "options": ["$4x^2 + 9y^2 + 8x - 36y + 4 = 0$", "$4x^2 + 9y^2 - 8x + 36y + 4 = 0$", "$9x^2 + 4y^2 + 8x - 36y + 4 = 0$", "$4x^2 + 9y^2 + 8x - 36y - 4 = 0$"],
+          "options": [
+            "$4x^2 + 9y^2 + 8x - 36y + 4 = 0$",
+            "$4x^2 + 9y^2 - 8x + 36y + 4 = 0$",
+            "$9x^2 + 4y^2 + 8x - 36y + 4 = 0$",
+            "$4x^2 + 9y^2 + 8x - 36y - 4 = 0$"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "En multipliant par 36 : $4(x + 1)^2 + 9(y - 2)^2 = 36$, soit $4x^2 + 9y^2 + 8x - 36y + 4 = 0$."
         },
@@ -898,7 +1193,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p05_q6",
           "type": "mcq",
           "prompt": "Quelles sont les directrices de l'ellipse $\\frac{x^2}{\\frac{9}{4}} + \\frac{y^2}{9} = 1$ ?",
-          "options": ["$y = \\pm \\sqrt{3}$", "$y = \\pm 2\\sqrt{3}$", "$x = \\pm 2\\sqrt{3}$", "$y = \\pm \\frac{\\sqrt{3}}{2}$"],
+          "options": [
+            "$y = \\pm \\sqrt{3}$",
+            "$y = \\pm 2\\sqrt{3}$",
+            "$x = \\pm 2\\sqrt{3}$",
+            "$y = \\pm \\frac{\\sqrt{3}}{2}$"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "$a = 3$, $c = \\frac{3\\sqrt{3}}{2}$ donc les directrices sont $y = \\pm \\frac{a^2}{c} = \\pm \\frac{9}{\\frac{3\\sqrt{3}}{2}} = \\pm 2\\sqrt{3}$."
         }
@@ -941,7 +1241,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p06_q1",
             "type": "mcq",
             "prompt": "Que permet la mise sous forme canonique d'une équation de conique ?",
-            "options": ["De calculer l'excentricité sans connaître les foyers", "De reconnaître la nature de la conique et de lire ses éléments caractéristiques", "De tracer la conique sans repère", "De trouver la directrice sans le foyer"],
+            "options": [
+              "De calculer l'excentricité sans connaître les foyers",
+              "De reconnaître la nature de la conique et de lire ses éléments caractéristiques",
+              "De tracer la conique sans repère",
+              "De trouver la directrice sans le foyer"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "La forme canonique donne la nature de la conique (ellipse, hyperbole ou parabole) et permet de lire directement le centre, les demi-axes et les foyers."
           }
@@ -957,7 +1262,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p06_q2",
             "type": "mcq",
             "prompt": "Quelle est la forme canonique de $3x^2 + 4y^2 + 6x - 9 = 0$ ?",
-            "options": ["$\\frac{(x + 1)^2}{4} + \\frac{y^2}{3} = 1$", "$\\frac{(x - 1)^2}{4} + \\frac{y^2}{3} = 1$", "$\\frac{(x + 1)^2}{3} + \\frac{y^2}{4} = 1$", "$\\frac{x^2}{4} + \\frac{y^2}{3} = 1$"],
+            "options": [
+              "$\\frac{(x + 1)^2}{4} + \\frac{y^2}{3} = 1$",
+              "$\\frac{(x - 1)^2}{4} + \\frac{y^2}{3} = 1$",
+              "$\\frac{(x + 1)^2}{3} + \\frac{y^2}{4} = 1$",
+              "$\\frac{x^2}{4} + \\frac{y^2}{3} = 1$"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "$3(x + 1)^2 + 4y^2 = 12$ : en divisant par 12, on obtient $\\frac{(x + 1)^2}{4} + \\frac{y^2}{3} = 1$."
           }
@@ -973,7 +1283,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p06_q3",
             "type": "mcq",
             "prompt": "Pour l'ellipse $\\frac{(x + 1)^2}{4} + \\frac{y^2}{3} = 1$, quels sont les foyers ?",
-            "options": ["$F(1 ; 0)$ et $F'(-3 ; 0)$", "$F(0 ; 0)$ et $F'(-2 ; 0)$", "$F(-1 ; 1)$ et $F'(-1 ; -1)$", "$F(2 ; 0)$ et $F'(-2 ; 0)$"],
+            "options": [
+              "$F(1 ; 0)$ et $F'(-3 ; 0)$",
+              "$F(0 ; 0)$ et $F'(-2 ; 0)$",
+              "$F(-1 ; 1)$ et $F'(-1 ; -1)$",
+              "$F(2 ; 0)$ et $F'(-2 ; 0)$"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "Le centre est $\\Omega(-1 ; 0)$ et $c = 1$ : les foyers sont $(-1 \\pm 1 ; 0)$, soit $F(0 ; 0)$ et $F'(-2 ; 0)$."
           }
@@ -989,7 +1304,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p06_q4",
             "type": "mcq",
             "prompt": "Quel est le centre de l'ellipse $\\frac{(x + 1)^2}{4} + \\frac{y^2}{3} = 1$ ?",
-            "options": ["$O(0 ; 0)$", "$\\Omega(1 ; 0)$", "$\\Omega(-1 ; 0)$", "$\\Omega(0 ; -1)$"],
+            "options": [
+              "$O(0 ; 0)$",
+              "$\\Omega(1 ; 0)$",
+              "$\\Omega(-1 ; 0)$",
+              "$\\Omega(0 ; -1)$"
+            ],
             "correctAnswerIndex": 2,
             "explanation": "La forme canonique est $\\frac{(x - x_0)^2}{a^2} + \\frac{(y - y_0)^2}{b^2} = 1$ : ici $x_0 = -1$ et $y_0 = 0$, donc le centre est $\\Omega(-1 ; 0)$."
           }
@@ -1005,7 +1325,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p06_q5",
             "type": "mcq",
             "prompt": "Quelles sont les directrices de l'ellipse $\\frac{(x + 1)^2}{4} + \\frac{y^2}{3} = 1$ ?",
-            "options": ["$x = 3$ et $x = -5$", "$x = 1$ et $x = -3$", "$y = 3$ et $y = -5$", "$x = 2$ et $x = -2$"],
+            "options": [
+              "$x = 3$ et $x = -5$",
+              "$x = 1$ et $x = -3$",
+              "$y = 3$ et $y = -5$",
+              "$x = 2$ et $x = -2$"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "Le centre est $\\Omega(-1 ; 0)$, $a = 2$, $c = 1$ : les directrices sont $x = -1 \\pm \\frac{4}{1}$, soit $x = 3$ et $x = -5$."
           }
@@ -1021,7 +1346,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l07_coniques_p06_q6",
             "type": "mcq",
             "prompt": "L'ellipse de la piscine a un demi-grand axe $a = 2$ à l'échelle $\\frac{1}{100}$. Quelle est la longueur réelle correspondante ?",
-            "options": ["$2$ unités", "$20$ unités", "$200$ unités", "$0,02$ unité"],
+            "options": [
+              "$2$ unités",
+              "$20$ unités",
+              "$200$ unités",
+              "$0,02$ unité"
+            ],
             "correctAnswerIndex": 2,
             "explanation": "À l'échelle $\\frac{1}{100}$, une unité du plan vaut $100$ unités réelles : $2 \\times 100 = 200$ unités."
           }
@@ -1032,7 +1362,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p06_q1",
           "type": "mcq",
           "prompt": "Que permet la mise sous forme canonique d'une équation de conique ?",
-          "options": ["De calculer l'excentricité sans connaître les foyers", "De reconnaître la nature de la conique et de lire ses éléments caractéristiques", "De tracer la conique sans repère", "De trouver la directrice sans le foyer"],
+          "options": [
+            "De calculer l'excentricité sans connaître les foyers",
+            "De reconnaître la nature de la conique et de lire ses éléments caractéristiques",
+            "De tracer la conique sans repère",
+            "De trouver la directrice sans le foyer"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "La forme canonique donne la nature de la conique (ellipse, hyperbole ou parabole) et permet de lire directement le centre, les demi-axes et les foyers."
         },
@@ -1040,7 +1375,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p06_q2",
           "type": "mcq",
           "prompt": "Quelle est la forme canonique de $3x^2 + 4y^2 + 6x - 9 = 0$ ?",
-          "options": ["$\\frac{(x + 1)^2}{4} + \\frac{y^2}{3} = 1$", "$\\frac{(x - 1)^2}{4} + \\frac{y^2}{3} = 1$", "$\\frac{(x + 1)^2}{3} + \\frac{y^2}{4} = 1$", "$\\frac{x^2}{4} + \\frac{y^2}{3} = 1$"],
+          "options": [
+            "$\\frac{(x + 1)^2}{4} + \\frac{y^2}{3} = 1$",
+            "$\\frac{(x - 1)^2}{4} + \\frac{y^2}{3} = 1$",
+            "$\\frac{(x + 1)^2}{3} + \\frac{y^2}{4} = 1$",
+            "$\\frac{x^2}{4} + \\frac{y^2}{3} = 1$"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "$3(x + 1)^2 + 4y^2 = 12$ : en divisant par 12, on obtient $\\frac{(x + 1)^2}{4} + \\frac{y^2}{3} = 1$."
         },
@@ -1048,7 +1388,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p06_q3",
           "type": "mcq",
           "prompt": "Pour l'ellipse $\\frac{(x + 1)^2}{4} + \\frac{y^2}{3} = 1$, quels sont les foyers ?",
-          "options": ["$F(1 ; 0)$ et $F'(-3 ; 0)$", "$F(0 ; 0)$ et $F'(-2 ; 0)$", "$F(-1 ; 1)$ et $F'(-1 ; -1)$", "$F(2 ; 0)$ et $F'(-2 ; 0)$"],
+          "options": [
+            "$F(1 ; 0)$ et $F'(-3 ; 0)$",
+            "$F(0 ; 0)$ et $F'(-2 ; 0)$",
+            "$F(-1 ; 1)$ et $F'(-1 ; -1)$",
+            "$F(2 ; 0)$ et $F'(-2 ; 0)$"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "Le centre est $\\Omega(-1 ; 0)$ et $c = 1$ : les foyers sont $(-1 \\pm 1 ; 0)$, soit $F(0 ; 0)$ et $F'(-2 ; 0)$."
         },
@@ -1056,7 +1401,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p06_q4",
           "type": "mcq",
           "prompt": "Quel est le centre de l'ellipse $\\frac{(x + 1)^2}{4} + \\frac{y^2}{3} = 1$ ?",
-          "options": ["$O(0 ; 0)$", "$\\Omega(1 ; 0)$", "$\\Omega(-1 ; 0)$", "$\\Omega(0 ; -1)$"],
+          "options": [
+            "$O(0 ; 0)$",
+            "$\\Omega(1 ; 0)$",
+            "$\\Omega(-1 ; 0)$",
+            "$\\Omega(0 ; -1)$"
+          ],
           "correctAnswerIndex": 2,
           "explanation": "La forme canonique est $\\frac{(x - x_0)^2}{a^2} + \\frac{(y - y_0)^2}{b^2} = 1$ : ici $x_0 = -1$ et $y_0 = 0$, donc le centre est $\\Omega(-1 ; 0)$."
         },
@@ -1064,7 +1414,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p06_q5",
           "type": "mcq",
           "prompt": "Quelles sont les directrices de l'ellipse $\\frac{(x + 1)^2}{4} + \\frac{y^2}{3} = 1$ ?",
-          "options": ["$x = 3$ et $x = -5$", "$x = 1$ et $x = -3$", "$y = 3$ et $y = -5$", "$x = 2$ et $x = -2$"],
+          "options": [
+            "$x = 3$ et $x = -5$",
+            "$x = 1$ et $x = -3$",
+            "$y = 3$ et $y = -5$",
+            "$x = 2$ et $x = -2$"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "Le centre est $\\Omega(-1 ; 0)$, $a = 2$, $c = 1$ : les directrices sont $x = -1 \\pm \\frac{4}{1}$, soit $x = 3$ et $x = -5$."
         },
@@ -1072,7 +1427,12 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l07_coniques_p06_q6",
           "type": "mcq",
           "prompt": "L'ellipse de la piscine a un demi-grand axe $a = 2$ à l'échelle $\\frac{1}{100}$. Quelle est la longueur réelle correspondante ?",
-          "options": ["$2$ unités", "$20$ unités", "$200$ unités", "$0,02$ unité"],
+          "options": [
+            "$2$ unités",
+            "$20$ unités",
+            "$200$ unités",
+            "$0,02$ unité"
+          ],
           "correctAnswerIndex": 2,
           "explanation": "À l'échelle $\\frac{1}{100}$, une unité du plan vaut $100$ unités réelles : $2 \\times 100 = 200$ unités."
         }

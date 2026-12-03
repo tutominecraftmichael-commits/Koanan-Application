@@ -10,7 +10,9 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
     "terminale_d"
   ],
   "order": 11,
-  "orderForGrades": {"terminale_c":11.5},
+  "orderForGrades": {
+    "terminale_c": 11.5
+  },
   "title": "Leçon 11 : Statistiques",
   "summary": "Série statistique double, tableaux de contingence et séries marginales, nuage de points et point moyen, covariance, coefficient de corrélation linéaire, droites de régression et estimation.",
   "contentVersion": 2,

@@ -10,7 +10,9 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
     "terminale_d"
   ],
   "order": 4,
-  "orderForGrades": {"terminale_c":4.5},
+  "orderForGrades": {
+    "terminale_c": 4.5
+  },
   "title": "Leçon 4 : Primitives",
   "summary": "Notion de primitive, ensemble des primitives, primitive vérifiant une condition initiale, primitives usuelles, opérations et compositions, et application à l'optimisation du coût d'un trajet.",
   "contentVersion": 2,

@@ -56,7 +56,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p01_q1",
             "type": "mcq",
             "prompt": "Soit $(P)$ un plan et $\\vec{u}$, $\\vec{v}$ deux vecteurs directeurs non colinéaires de $(P)$. Quand un vecteur non nul $\\vec{n}$ est-il normal à $(P)$ ?",
-            "options": ["Quand $\\vec{n}$ est colinéaire à $\\vec{u}$ et à $\\vec{v}$", "Quand $\\vec{n}$ est orthogonal à $\\vec{u}$ et à $\\vec{v}$", "Quand $\\vec{n}$ est orthogonal à $\\vec{u}$ seulement", "Quand $\\vec{n}$ appartient au plan $(P)$"],
+            "options": [
+              "Quand $\\vec{n}$ est colinéaire à $\\vec{u}$ et à $\\vec{v}$",
+              "Quand $\\vec{n}$ est orthogonal à $\\vec{u}$ et à $\\vec{v}$",
+              "Quand $\\vec{n}$ est orthogonal à $\\vec{u}$ seulement",
+              "Quand $\\vec{n}$ appartient au plan $(P)$"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "Un vecteur normal est orthogonal aux deux directeurs non colinéaires du plan : $\\vec{n} \\perp \\vec{u}$ et $\\vec{n} \\perp \\vec{v}$."
           }
@@ -72,7 +77,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p01_q2",
             "type": "mcq",
             "prompt": "Soit $\\vec{n}$ un vecteur normal à un plan $(P)$. Lequel de ces vecteurs est aussi normal à $(P)$ ?",
-            "options": ["$2\\vec{n}$", "Un vecteur orthogonal à $\\vec{n}$", "Un vecteur directeur de $(P)$", "Le vecteur nul"],
+            "options": [
+              "$2\\vec{n}$",
+              "Un vecteur orthogonal à $\\vec{n}$",
+              "Un vecteur directeur de $(P)$",
+              "Le vecteur nul"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "Tous les vecteurs non nuls colinéaires à $\\vec{n}$ sont normaux à $(P)$ : $2\\vec{n}$ l'est. Un vecteur directeur de $(P)$ est orthogonal à $\\vec{n}$, pas normal au plan."
           }
@@ -88,7 +98,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p01_q3",
             "type": "mcq",
             "prompt": "Soit $(P)$ le plan passant par $A$ et de vecteur normal $\\vec{n}$. Quand un point $M$ appartient-il à $(P)$ ?",
-            "options": ["Quand $\\overrightarrow{AM}$ est colinéaire à $\\vec{n}$", "Quand $\\overrightarrow{AM} \\cdot \\vec{n} = 0$", "Quand $\\overrightarrow{AM} \\cdot \\vec{n} = 1$", "Quand $M = A$ seulement"],
+            "options": [
+              "Quand $\\overrightarrow{AM}$ est colinéaire à $\\vec{n}$",
+              "Quand $\\overrightarrow{AM} \\cdot \\vec{n} = 0$",
+              "Quand $\\overrightarrow{AM} \\cdot \\vec{n} = 1$",
+              "Quand $M = A$ seulement"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "$M \\in (P)$ si et seulement si $\\overrightarrow{AM}$ est orthogonal à $\\vec{n}$, c'est-à-dire $\\overrightarrow{AM} \\cdot \\vec{n} = 0$."
           }
@@ -104,7 +119,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p01_q4",
             "type": "mcq",
             "prompt": "Dans un cube $ABCDEFGH$, quel vecteur est normal au plan $(ABC)$ ?",
-            "options": ["$\\overrightarrow{AB}$", "$\\overrightarrow{AE}$", "$\\overrightarrow{AC}$", "$\\overrightarrow{BD}$"],
+            "options": [
+              "$\\overrightarrow{AB}$",
+              "$\\overrightarrow{AE}$",
+              "$\\overrightarrow{AC}$",
+              "$\\overrightarrow{BD}$"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "$\\overrightarrow{AE}$ est orthogonal à $\\overrightarrow{AB}$ et à $\\overrightarrow{AD}$ (deux directeurs de $(ABC)$) : c'est un vecteur normal au plan $(ABC)$."
           }
@@ -120,7 +140,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p01_q5",
             "type": "mcq",
             "prompt": "Soit $\\vec{n}$ un vecteur normal à un plan $(P)$ et $\\vec{u}$ un vecteur directeur de $(P)$. Que vaut $\\vec{n} \\cdot \\vec{u}$ ?",
-            "options": ["$1$", "$0$", "$||\\vec{n}|| \\times ||\\vec{u}||$", "Il n'est pas défini"],
+            "options": [
+              "$1$",
+              "$0$",
+              "$||\\vec{n}|| \\times ||\\vec{u}||$",
+              "Il n'est pas défini"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "Un vecteur normal est orthogonal à tout vecteur du plan : $\\vec{n} \\cdot \\vec{u} = 0$."
           }
@@ -136,7 +161,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p01_q6",
             "type": "mcq",
             "prompt": "Quelle est l'équation du plan passant par $A(1 ; 2 ; 3)$ et de vecteur normal $\\vec{n}(2 ; -1 ; 4)$ ?",
-            "options": ["$2x - y + 4z - 12 = 0$", "$2x - y + 4z + 12 = 0$", "$x + 2y + 3z = 0$", "$2x + y - 4z = 0$"],
+            "options": [
+              "$2x - y + 4z - 12 = 0$",
+              "$2x - y + 4z + 12 = 0$",
+              "$x + 2y + 3z = 0$",
+              "$2x + y - 4z = 0$"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "$M(x ; y ; z)$ appartient au plan si et seulement si $2(x - 1) - (y - 2) + 4(z - 3) = 0$, soit $2x - y + 4z - 12 = 0$."
           }
@@ -147,7 +177,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p01_q1",
           "type": "mcq",
           "prompt": "Soit $(P)$ un plan et $\\vec{u}$, $\\vec{v}$ deux vecteurs directeurs non colinéaires de $(P)$. Quand un vecteur non nul $\\vec{n}$ est-il normal à $(P)$ ?",
-          "options": ["Quand $\\vec{n}$ est colinéaire à $\\vec{u}$ et à $\\vec{v}$", "Quand $\\vec{n}$ est orthogonal à $\\vec{u}$ et à $\\vec{v}$", "Quand $\\vec{n}$ est orthogonal à $\\vec{u}$ seulement", "Quand $\\vec{n}$ appartient au plan $(P)$"],
+          "options": [
+            "Quand $\\vec{n}$ est colinéaire à $\\vec{u}$ et à $\\vec{v}$",
+            "Quand $\\vec{n}$ est orthogonal à $\\vec{u}$ et à $\\vec{v}$",
+            "Quand $\\vec{n}$ est orthogonal à $\\vec{u}$ seulement",
+            "Quand $\\vec{n}$ appartient au plan $(P)$"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "Un vecteur normal est orthogonal aux deux directeurs non colinéaires du plan : $\\vec{n} \\perp \\vec{u}$ et $\\vec{n} \\perp \\vec{v}$."
         },
@@ -155,7 +190,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p01_q2",
           "type": "mcq",
           "prompt": "Soit $\\vec{n}$ un vecteur normal à un plan $(P)$. Lequel de ces vecteurs est aussi normal à $(P)$ ?",
-          "options": ["$2\\vec{n}$", "Un vecteur orthogonal à $\\vec{n}$", "Un vecteur directeur de $(P)$", "Le vecteur nul"],
+          "options": [
+            "$2\\vec{n}$",
+            "Un vecteur orthogonal à $\\vec{n}$",
+            "Un vecteur directeur de $(P)$",
+            "Le vecteur nul"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "Tous les vecteurs non nuls colinéaires à $\\vec{n}$ sont normaux à $(P)$ : $2\\vec{n}$ l'est. Un vecteur directeur de $(P)$ est orthogonal à $\\vec{n}$, pas normal au plan."
         },
@@ -163,7 +203,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p01_q3",
           "type": "mcq",
           "prompt": "Soit $(P)$ le plan passant par $A$ et de vecteur normal $\\vec{n}$. Quand un point $M$ appartient-il à $(P)$ ?",
-          "options": ["Quand $\\overrightarrow{AM}$ est colinéaire à $\\vec{n}$", "Quand $\\overrightarrow{AM} \\cdot \\vec{n} = 0$", "Quand $\\overrightarrow{AM} \\cdot \\vec{n} = 1$", "Quand $M = A$ seulement"],
+          "options": [
+            "Quand $\\overrightarrow{AM}$ est colinéaire à $\\vec{n}$",
+            "Quand $\\overrightarrow{AM} \\cdot \\vec{n} = 0$",
+            "Quand $\\overrightarrow{AM} \\cdot \\vec{n} = 1$",
+            "Quand $M = A$ seulement"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "$M \\in (P)$ si et seulement si $\\overrightarrow{AM}$ est orthogonal à $\\vec{n}$, c'est-à-dire $\\overrightarrow{AM} \\cdot \\vec{n} = 0$."
         },
@@ -171,7 +216,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p01_q4",
           "type": "mcq",
           "prompt": "Dans un cube $ABCDEFGH$, quel vecteur est normal au plan $(ABC)$ ?",
-          "options": ["$\\overrightarrow{AB}$", "$\\overrightarrow{AE}$", "$\\overrightarrow{AC}$", "$\\overrightarrow{BD}$"],
+          "options": [
+            "$\\overrightarrow{AB}$",
+            "$\\overrightarrow{AE}$",
+            "$\\overrightarrow{AC}$",
+            "$\\overrightarrow{BD}$"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "$\\overrightarrow{AE}$ est orthogonal à $\\overrightarrow{AB}$ et à $\\overrightarrow{AD}$ (deux directeurs de $(ABC)$) : c'est un vecteur normal au plan $(ABC)$."
         },
@@ -179,7 +229,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p01_q5",
           "type": "mcq",
           "prompt": "Soit $\\vec{n}$ un vecteur normal à un plan $(P)$ et $\\vec{u}$ un vecteur directeur de $(P)$. Que vaut $\\vec{n} \\cdot \\vec{u}$ ?",
-          "options": ["$1$", "$0$", "$||\\vec{n}|| \\times ||\\vec{u}||$", "Il n'est pas défini"],
+          "options": [
+            "$1$",
+            "$0$",
+            "$||\\vec{n}|| \\times ||\\vec{u}||$",
+            "Il n'est pas défini"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "Un vecteur normal est orthogonal à tout vecteur du plan : $\\vec{n} \\cdot \\vec{u} = 0$."
         },
@@ -187,7 +242,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p01_q6",
           "type": "mcq",
           "prompt": "Quelle est l'équation du plan passant par $A(1 ; 2 ; 3)$ et de vecteur normal $\\vec{n}(2 ; -1 ; 4)$ ?",
-          "options": ["$2x - y + 4z - 12 = 0$", "$2x - y + 4z + 12 = 0$", "$x + 2y + 3z = 0$", "$2x + y - 4z = 0$"],
+          "options": [
+            "$2x - y + 4z - 12 = 0$",
+            "$2x - y + 4z + 12 = 0$",
+            "$x + 2y + 3z = 0$",
+            "$2x + y - 4z = 0$"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "$M(x ; y ; z)$ appartient au plan si et seulement si $2(x - 1) - (y - 2) + 4(z - 3) = 0$, soit $2x - y + 4z - 12 = 0$."
         }
@@ -230,7 +290,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p02_q1",
             "type": "mcq",
             "prompt": "Laquelle de ces équations est celle d'un plan ?",
-            "options": ["$x^2 + y^2 = 4$", "$2x - y + 3z - 5 = 0$", "$xy + z = 0$", "$x + y = 5$ dans l'espace"],
+            "options": [
+              "$x^2 + y^2 = 4$",
+              "$2x - y + 3z - 5 = 0$",
+              "$xy + z = 0$",
+              "$x + y = 5$ dans l'espace"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "L'équation d'un plan est de la forme $ax + by + cz + d = 0$ : c'est $2x - y + 3z - 5 = 0$."
           }
@@ -246,7 +311,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p02_q2",
             "type": "mcq",
             "prompt": "Quel est un vecteur normal au plan $(P) : 2x + y + 2z - 6 = 0$ ?",
-            "options": ["$\\vec{n}(2 ; 1 ; 2)$", "$\\vec{n}(2 ; 1 ; -6)$", "$\\vec{n}(1 ; 2 ; 2)$", "$\\vec{n}(6 ; 2 ; 1)$"],
+            "options": [
+              "$\\vec{n}(2 ; 1 ; 2)$",
+              "$\\vec{n}(2 ; 1 ; -6)$",
+              "$\\vec{n}(1 ; 2 ; 2)$",
+              "$\\vec{n}(6 ; 2 ; 1)$"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "Les coefficients de $x$, $y$ et $z$ donnent le vecteur normal : $\\vec{n}(2 ; 1 ; 2)$. Le terme constant $-6$ n'en fait pas partie."
           }
@@ -262,7 +332,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p02_q3",
             "type": "mcq",
             "prompt": "Quelle est l'équation du plan passant par l'origine $O$ et de vecteur normal $\\vec{n}(1 ; -2 ; -3)$ ?",
-            "options": ["$x - 2y - 3z = 0$", "$x - 2y - 3z + 1 = 0$", "$x + 2y + 3z = 0$", "$-x + 2y + 3z = 0$"],
+            "options": [
+              "$x - 2y - 3z = 0$",
+              "$x - 2y - 3z + 1 = 0$",
+              "$x + 2y + 3z = 0$",
+              "$-x + 2y + 3z = 0$"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "L'équation est $1 \\times (x - 0) - 2 \\times (y - 0) - 3 \\times (z - 0) = 0$, soit $x - 2y - 3z = 0$."
           }
@@ -278,7 +353,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p02_q4",
             "type": "mcq",
             "prompt": "Le point $C(2 ; 4 ; -5)$ appartient-il au plan $(P) : x - 4y - 2z + 4 = 0$ ?",
-            "options": ["Oui, car $2 - 16 + 10 + 4 = 0$", "Non, car $2 - 16 + 10 + 4 = 4$", "Non, car le plan ne contient aucun point", "On ne peut pas le vérifier sans le vecteur normal"],
+            "options": [
+              "Oui, car $2 - 16 + 10 + 4 = 0$",
+              "Non, car $2 - 16 + 10 + 4 = 4$",
+              "Non, car le plan ne contient aucun point",
+              "On ne peut pas le vérifier sans le vecteur normal"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "En remplaçant $x$, $y$ et $z$ par les coordonnées de $C$ : $2 - 4 \\times 4 - 2 \\times (-5) + 4 = 2 - 16 + 10 + 4 = 0$. Le point $C$ appartient au plan."
           }
@@ -294,7 +374,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p02_q5",
             "type": "mcq",
             "prompt": "Le plan $(P)$ a pour équation $2x + y + 2z - 6 = 0$. Lequel de ces vecteurs n'est PAS normal à $(P)$ ?",
-            "options": ["$(2 ; 1 ; 2)$", "$(4 ; 2 ; 4)$", "$(-2 ; -1 ; -2)$", "$(2 ; 1 ; -6)$"],
+            "options": [
+              "$(2 ; 1 ; 2)$",
+              "$(4 ; 2 ; 4)$",
+              "$(-2 ; -1 ; -2)$",
+              "$(2 ; 1 ; -6)$"
+            ],
             "correctAnswerIndex": 3,
             "explanation": "Le vecteur normal est $(2 ; 1 ; 2)$ (ou tout vecteur colinéaire) : $(2 ; 1 ; -6)$ utilise le terme constant $-6$ comme troisième coordonnée, ce qui est faux."
           }
@@ -310,7 +395,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p02_q6",
             "type": "mcq",
             "prompt": "Laquelle de ces équations définit le même plan que $x - 2y - 3z = 0$ ?",
-            "options": ["$x - 2y - 3z + 1 = 0$", "$2x - 4y - 6z = 0$", "$x + 2y + 3z = 0$", "$-x - 2y - 3z = 0$"],
+            "options": [
+              "$x - 2y - 3z + 1 = 0$",
+              "$2x - 4y - 6z = 0$",
+              "$x + 2y + 3z = 0$",
+              "$-x - 2y - 3z = 0$"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "$2x - 4y - 6z = 0$ est le double de $x - 2y - 3z = 0$ : c'est le même plan."
           }
@@ -321,7 +411,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p02_q1",
           "type": "mcq",
           "prompt": "Laquelle de ces équations est celle d'un plan ?",
-          "options": ["$x^2 + y^2 = 4$", "$2x - y + 3z - 5 = 0$", "$xy + z = 0$", "$x + y = 5$ dans l'espace"],
+          "options": [
+            "$x^2 + y^2 = 4$",
+            "$2x - y + 3z - 5 = 0$",
+            "$xy + z = 0$",
+            "$x + y = 5$ dans l'espace"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "L'équation d'un plan est de la forme $ax + by + cz + d = 0$ : c'est $2x - y + 3z - 5 = 0$."
         },
@@ -329,7 +424,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p02_q2",
           "type": "mcq",
           "prompt": "Quel est un vecteur normal au plan $(P) : 2x + y + 2z - 6 = 0$ ?",
-          "options": ["$\\vec{n}(2 ; 1 ; 2)$", "$\\vec{n}(2 ; 1 ; -6)$", "$\\vec{n}(1 ; 2 ; 2)$", "$\\vec{n}(6 ; 2 ; 1)$"],
+          "options": [
+            "$\\vec{n}(2 ; 1 ; 2)$",
+            "$\\vec{n}(2 ; 1 ; -6)$",
+            "$\\vec{n}(1 ; 2 ; 2)$",
+            "$\\vec{n}(6 ; 2 ; 1)$"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "Les coefficients de $x$, $y$ et $z$ donnent le vecteur normal : $\\vec{n}(2 ; 1 ; 2)$. Le terme constant $-6$ n'en fait pas partie."
         },
@@ -337,7 +437,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p02_q3",
           "type": "mcq",
           "prompt": "Quelle est l'équation du plan passant par l'origine $O$ et de vecteur normal $\\vec{n}(1 ; -2 ; -3)$ ?",
-          "options": ["$x - 2y - 3z = 0$", "$x - 2y - 3z + 1 = 0$", "$x + 2y + 3z = 0$", "$-x + 2y + 3z = 0$"],
+          "options": [
+            "$x - 2y - 3z = 0$",
+            "$x - 2y - 3z + 1 = 0$",
+            "$x + 2y + 3z = 0$",
+            "$-x + 2y + 3z = 0$"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "L'équation est $1 \\times (x - 0) - 2 \\times (y - 0) - 3 \\times (z - 0) = 0$, soit $x - 2y - 3z = 0$."
         },
@@ -345,7 +450,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p02_q4",
           "type": "mcq",
           "prompt": "Le point $C(2 ; 4 ; -5)$ appartient-il au plan $(P) : x - 4y - 2z + 4 = 0$ ?",
-          "options": ["Oui, car $2 - 16 + 10 + 4 = 0$", "Non, car $2 - 16 + 10 + 4 = 4$", "Non, car le plan ne contient aucun point", "On ne peut pas le vérifier sans le vecteur normal"],
+          "options": [
+            "Oui, car $2 - 16 + 10 + 4 = 0$",
+            "Non, car $2 - 16 + 10 + 4 = 4$",
+            "Non, car le plan ne contient aucun point",
+            "On ne peut pas le vérifier sans le vecteur normal"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "En remplaçant $x$, $y$ et $z$ par les coordonnées de $C$ : $2 - 4 \\times 4 - 2 \\times (-5) + 4 = 2 - 16 + 10 + 4 = 0$. Le point $C$ appartient au plan."
         },
@@ -353,7 +463,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p02_q5",
           "type": "mcq",
           "prompt": "Le plan $(P)$ a pour équation $2x + y + 2z - 6 = 0$. Lequel de ces vecteurs n'est PAS normal à $(P)$ ?",
-          "options": ["$(2 ; 1 ; 2)$", "$(4 ; 2 ; 4)$", "$(-2 ; -1 ; -2)$", "$(2 ; 1 ; -6)$"],
+          "options": [
+            "$(2 ; 1 ; 2)$",
+            "$(4 ; 2 ; 4)$",
+            "$(-2 ; -1 ; -2)$",
+            "$(2 ; 1 ; -6)$"
+          ],
           "correctAnswerIndex": 3,
           "explanation": "Le vecteur normal est $(2 ; 1 ; 2)$ (ou tout vecteur colinéaire) : $(2 ; 1 ; -6)$ utilise le terme constant $-6$ comme troisième coordonnée, ce qui est faux."
         },
@@ -361,7 +476,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p02_q6",
           "type": "mcq",
           "prompt": "Laquelle de ces équations définit le même plan que $x - 2y - 3z = 0$ ?",
-          "options": ["$x - 2y - 3z + 1 = 0$", "$2x - 4y - 6z = 0$", "$x + 2y + 3z = 0$", "$-x - 2y - 3z = 0$"],
+          "options": [
+            "$x - 2y - 3z + 1 = 0$",
+            "$2x - 4y - 6z = 0$",
+            "$x + 2y + 3z = 0$",
+            "$-x - 2y - 3z = 0$"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "$2x - 4y - 6z = 0$ est le double de $x - 2y - 3z = 0$ : c'est le même plan."
         }
@@ -404,7 +524,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p03_q1",
             "type": "mcq",
             "prompt": "Qu'est-ce que la distance d'un point $A$ à un plan $(P)$ ?",
-            "options": ["La longueur du segment perpendiculaire mené de $A$ à $(P)$", "La distance de $A$ à n'importe quel point de $(P)$", "La longueur du plus long segment joignant $A$ à $(P)$", "La distance de $A$ à l'origine"],
+            "options": [
+              "La longueur du segment perpendiculaire mené de $A$ à $(P)$",
+              "La distance de $A$ à n'importe quel point de $(P)$",
+              "La longueur du plus long segment joignant $A$ à $(P)$",
+              "La distance de $A$ à l'origine"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "La distance de $A$ à $(P)$ est la longueur du segment perpendiculaire mené de $A$ au plan : c'est la plus courte distance."
           }
@@ -420,7 +545,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p03_q2",
             "type": "mcq",
             "prompt": "Quelle est la formule de la distance du point $A(x_0 ; y_0 ; z_0)$ au plan $(P) : ax + by + cz + d = 0$ ?",
-            "options": ["$\\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2 + c^2}}$", "$\\frac{|ax_0 + by_0 + cz_0|}{\\sqrt{a^2 + b^2 + c^2}}$", "$\\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2}}$", "$|ax_0 + by_0 + cz_0 + d|$"],
+            "options": [
+              "$\\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2 + c^2}}$",
+              "$\\frac{|ax_0 + by_0 + cz_0|}{\\sqrt{a^2 + b^2 + c^2}}$",
+              "$\\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2}}$",
+              "$|ax_0 + by_0 + cz_0 + d|$"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "La formule complète est $\\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2 + c^2}}$ : le numérateur contient le terme $+d$ et le dénominateur est $\\sqrt{a^2 + b^2 + c^2}$."
           }
@@ -436,7 +566,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p03_q3",
             "type": "mcq",
             "prompt": "Quelle est la distance du point $M(2 ; 1 ; 3)$ au plan $(P) : 2x + y - z + 10 = 0$ ?",
-            "options": ["$\\frac{12}{\\sqrt{6}} = 2\\sqrt{6}$", "$\\frac{2}{\\sqrt{6}}$", "$12$", "$\\sqrt{6}$"],
+            "options": [
+              "$\\frac{12}{\\sqrt{6}} = 2\\sqrt{6}$",
+              "$\\frac{2}{\\sqrt{6}}$",
+              "$12$",
+              "$\\sqrt{6}$"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "Le numérateur vaut $|2 \\times 2 + 1 - 3 + 10| = 12$ et le dénominateur $\\sqrt{2^2 + 1^2 + (-1)^2} = \\sqrt{6}$ : $d = \\frac{12}{\\sqrt{6}} = 2\\sqrt{6}$."
           }
@@ -453,7 +588,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p03_q4",
             "type": "mcq",
             "prompt": "Dans la formule $d(A ; (P)) = \\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2 + c^2}}$, que se passe-t-il si on oublie le $+d$ au numérateur ?",
-            "options": ["On obtient la même distance", "On obtient la distance au plan parallèle à $(P)$ passant par l'origine", "On obtient une distance négative", "La formule devient fausse seulement si $d = 0$"],
+            "options": [
+              "On obtient la même distance",
+              "On obtient la distance au plan parallèle à $(P)$ passant par l'origine",
+              "On obtient une distance négative",
+              "La formule devient fausse seulement si $d = 0$"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "Sans le $+d$, on calcule $|ax_0 + by_0 + cz_0| / \\sqrt{a^2 + b^2 + c^2}$, c'est-à-dire la distance au plan $ax + by + cz = 0$, parallèle à $(P)$ et passant par l'origine."
           }
@@ -469,7 +609,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p03_q5",
             "type": "mcq",
             "prompt": "Quand la distance d'un point $A$ à un plan $(P)$ est-elle nulle ?",
-            "options": ["Quand $A$ est l'origine", "Quand $A$ appartient au plan $(P)$", "Quand le plan passe par l'origine", "Jamais, une distance est toujours strictement positive"],
+            "options": [
+              "Quand $A$ est l'origine",
+              "Quand $A$ appartient au plan $(P)$",
+              "Quand le plan passe par l'origine",
+              "Jamais, une distance est toujours strictement positive"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "$d(A ; (P)) = 0$ si et seulement si le numérateur est nul, c'est-à-dire si les coordonnées de $A$ vérifient l'équation du plan : $A \\in (P)$."
           }
@@ -485,7 +630,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p03_q6",
             "type": "mcq",
             "prompt": "Quelle est la distance du point $M(1 ; 2 ; 3)$ au plan $(P) : 2x + y - z + 10 = 0$ ?",
-            "options": ["$\\frac{11\\sqrt{6}}{6}$", "$\\frac{13\\sqrt{6}}{6}$", "$2\\sqrt{6}$", "$\\frac{5\\sqrt{6}}{2}$"],
+            "options": [
+              "$\\frac{11\\sqrt{6}}{6}$",
+              "$\\frac{13\\sqrt{6}}{6}$",
+              "$2\\sqrt{6}$",
+              "$\\frac{5\\sqrt{6}}{2}$"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "Le numérateur vaut $|2 + 2 - 3 + 10| = 11$ et le dénominateur $\\sqrt{6}$ : $d = \\frac{11}{\\sqrt{6}} = \\frac{11\\sqrt{6}}{6}$."
           }
@@ -496,7 +646,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p03_q1",
           "type": "mcq",
           "prompt": "Qu'est-ce que la distance d'un point $A$ à un plan $(P)$ ?",
-          "options": ["La longueur du segment perpendiculaire mené de $A$ à $(P)$", "La distance de $A$ à n'importe quel point de $(P)$", "La longueur du plus long segment joignant $A$ à $(P)$", "La distance de $A$ à l'origine"],
+          "options": [
+            "La longueur du segment perpendiculaire mené de $A$ à $(P)$",
+            "La distance de $A$ à n'importe quel point de $(P)$",
+            "La longueur du plus long segment joignant $A$ à $(P)$",
+            "La distance de $A$ à l'origine"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "La distance de $A$ à $(P)$ est la longueur du segment perpendiculaire mené de $A$ au plan : c'est la plus courte distance."
         },
@@ -504,7 +659,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p03_q2",
           "type": "mcq",
           "prompt": "Quelle est la formule de la distance du point $A(x_0 ; y_0 ; z_0)$ au plan $(P) : ax + by + cz + d = 0$ ?",
-          "options": ["$\\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2 + c^2}}$", "$\\frac{|ax_0 + by_0 + cz_0|}{\\sqrt{a^2 + b^2 + c^2}}$", "$\\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2}}$", "$|ax_0 + by_0 + cz_0 + d|$"],
+          "options": [
+            "$\\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2 + c^2}}$",
+            "$\\frac{|ax_0 + by_0 + cz_0|}{\\sqrt{a^2 + b^2 + c^2}}$",
+            "$\\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2}}$",
+            "$|ax_0 + by_0 + cz_0 + d|$"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "La formule complète est $\\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2 + c^2}}$ : le numérateur contient le terme $+d$ et le dénominateur est $\\sqrt{a^2 + b^2 + c^2}$."
         },
@@ -512,7 +672,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p03_q3",
           "type": "mcq",
           "prompt": "Quelle est la distance du point $M(2 ; 1 ; 3)$ au plan $(P) : 2x + y - z + 10 = 0$ ?",
-          "options": ["$\\frac{12}{\\sqrt{6}} = 2\\sqrt{6}$", "$\\frac{2}{\\sqrt{6}}$", "$12$", "$\\sqrt{6}$"],
+          "options": [
+            "$\\frac{12}{\\sqrt{6}} = 2\\sqrt{6}$",
+            "$\\frac{2}{\\sqrt{6}}$",
+            "$12$",
+            "$\\sqrt{6}$"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "Le numérateur vaut $|2 \\times 2 + 1 - 3 + 10| = 12$ et le dénominateur $\\sqrt{2^2 + 1^2 + (-1)^2} = \\sqrt{6}$ : $d = \\frac{12}{\\sqrt{6}} = 2\\sqrt{6}$."
         },
@@ -520,7 +685,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p03_q4",
           "type": "mcq",
           "prompt": "Dans la formule $d(A ; (P)) = \\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2 + c^2}}$, que se passe-t-il si on oublie le $+d$ au numérateur ?",
-          "options": ["On obtient la même distance", "On obtient la distance au plan parallèle à $(P)$ passant par l'origine", "On obtient une distance négative", "La formule devient fausse seulement si $d = 0$"],
+          "options": [
+            "On obtient la même distance",
+            "On obtient la distance au plan parallèle à $(P)$ passant par l'origine",
+            "On obtient une distance négative",
+            "La formule devient fausse seulement si $d = 0$"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "Sans le $+d$, on calcule $|ax_0 + by_0 + cz_0| / \\sqrt{a^2 + b^2 + c^2}$, c'est-à-dire la distance au plan $ax + by + cz = 0$, parallèle à $(P)$ et passant par l'origine."
         },
@@ -528,7 +698,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p03_q5",
           "type": "mcq",
           "prompt": "Quand la distance d'un point $A$ à un plan $(P)$ est-elle nulle ?",
-          "options": ["Quand $A$ est l'origine", "Quand $A$ appartient au plan $(P)$", "Quand le plan passe par l'origine", "Jamais, une distance est toujours strictement positive"],
+          "options": [
+            "Quand $A$ est l'origine",
+            "Quand $A$ appartient au plan $(P)$",
+            "Quand le plan passe par l'origine",
+            "Jamais, une distance est toujours strictement positive"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "$d(A ; (P)) = 0$ si et seulement si le numérateur est nul, c'est-à-dire si les coordonnées de $A$ vérifient l'équation du plan : $A \\in (P)$."
         },
@@ -536,7 +711,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p03_q6",
           "type": "mcq",
           "prompt": "Quelle est la distance du point $M(1 ; 2 ; 3)$ au plan $(P) : 2x + y - z + 10 = 0$ ?",
-          "options": ["$\\frac{11\\sqrt{6}}{6}$", "$\\frac{13\\sqrt{6}}{6}$", "$2\\sqrt{6}$", "$\\frac{5\\sqrt{6}}{2}$"],
+          "options": [
+            "$\\frac{11\\sqrt{6}}{6}$",
+            "$\\frac{13\\sqrt{6}}{6}$",
+            "$2\\sqrt{6}$",
+            "$\\frac{5\\sqrt{6}}{2}$"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "Le numérateur vaut $|2 + 2 - 3 + 10| = 11$ et le dénominateur $\\sqrt{6}$ : $d = \\frac{11}{\\sqrt{6}} = \\frac{11\\sqrt{6}}{6}$."
         }
@@ -579,7 +759,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p04_q1",
             "type": "mcq",
             "prompt": "Quelle est une représentation paramétrique de la droite passant par $A(2 ; 3 ; 0)$ et de vecteur directeur $\\vec{u}(-1 ; -1 ; 1)$ ?",
-            "options": ["$x = 2 - t$, $y = 3 - t$, $z = t$", "$x = 2 + t$, $y = 3 + t$, $z = -t$", "$x = -1 + 2t$, $y = -1 + 3t$, $z = 1$", "$x = 2 - t$, $y = 3 + t$, $z = t$"],
+            "options": [
+              "$x = 2 - t$, $y = 3 - t$, $z = t$",
+              "$x = 2 + t$, $y = 3 + t$, $z = -t$",
+              "$x = -1 + 2t$, $y = -1 + 3t$, $z = 1$",
+              "$x = 2 - t$, $y = 3 + t$, $z = t$"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "On a $x = 2 + t \\times (-1) = 2 - t$, $y = 3 + t \\times (-1) = 3 - t$ et $z = 0 + t \\times 1 = t$."
           }
@@ -595,7 +780,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p04_q2",
             "type": "mcq",
             "prompt": "La droite $(D)$ a pour représentation $x = 2 - t$, $y = 3 - t$, $z = t$. Le point $B(1 ; 2 ; 1)$ appartient-il à $(D)$ ?",
-            "options": ["Non, car $t$ vaut $1$, $1$ et $2$", "Oui, car les trois équations donnent $t = 1$", "Non, car $t$ n'existe pas", "Oui, car $B$ est sur la droite $(AB)$"],
+            "options": [
+              "Non, car $t$ vaut $1$, $1$ et $2$",
+              "Oui, car les trois équations donnent $t = 1$",
+              "Non, car $t$ n'existe pas",
+              "Oui, car $B$ est sur la droite $(AB)$"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "On a $2 - t = 1$ donc $t = 1$, $3 - t = 2$ donc $t = 1$, et $t = 1$ : les trois équations donnent le même $t = 1$, donc $B$ appartient à $(D)$."
           }
@@ -611,7 +801,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p04_q3",
             "type": "mcq",
             "prompt": "La droite $(D)$ a pour représentation $x = 2 - t$, $y = 3 - t$, $z = t$. Le point $C(0 ; 1 ; 1)$ appartient-il à $(D)$ ?",
-            "options": ["Oui, car $t = 2$ dans les deux premières équations", "Non, car les trois équations ne donnent pas le même $t$ ($2$, $2$ et $1$)", "Oui, car $C$ est sur la droite $(AC)$", "Non, car $t$ doit être positif"],
+            "options": [
+              "Oui, car $t = 2$ dans les deux premières équations",
+              "Non, car les trois équations ne donnent pas le même $t$ ($2$, $2$ et $1$)",
+              "Oui, car $C$ est sur la droite $(AC)$",
+              "Non, car $t$ doit être positif"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "On a $2 - t = 0$ donc $t = 2$, $3 - t = 1$ donc $t = 2$, mais $t = 1$ pour la troisième équation : les valeurs diffèrent, donc $C$ n'appartient pas à $(D)$."
           }
@@ -627,7 +822,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p04_q4",
             "type": "mcq",
             "prompt": "La droite $(D)$ a pour représentation $x = 2 - t$, $y = 3 - t$, $z = t$. Laquelle de ces représentations définit la même droite ?",
-            "options": ["$x = 1 + s$, $y = 2 + s$, $z = 1 - s$", "$x = 2 + s$, $y = 3 + s$, $z = s$", "$x = 2 - s$, $y = 3 - s$, $z = -s$", "$x = 1 - s$, $y = 2 + s$, $z = 1 + s$"],
+            "options": [
+              "$x = 1 + s$, $y = 2 + s$, $z = 1 - s$",
+              "$x = 2 + s$, $y = 3 + s$, $z = s$",
+              "$x = 2 - s$, $y = 3 - s$, $z = -s$",
+              "$x = 1 - s$, $y = 2 + s$, $z = 1 + s$"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "Le point $(1 ; 2 ; 1)$ appartient à $(D)$ (pour $t = 1$) et le vecteur $(1 ; 1 ; -1)$ est colinéaire à $(-1 ; -1 ; 1)$ : la représentation $x = 1 + s$, $y = 2 + s$, $z = 1 - s$ définit la même droite."
           }
@@ -643,7 +843,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p04_q5",
             "type": "mcq",
             "prompt": "Soit $(D)$ une droite de vecteur directeur $\\vec{u}(-1 ; -1 ; 1)$. Lequel de ces vecteurs est aussi un vecteur directeur de $(D)$ ?",
-            "options": ["$(1 ; 1 ; 1)$", "$(2 ; 2 ; -2)$", "$(-1 ; 1 ; 1)$", "$(0 ; 0 ; 0)$"],
+            "options": [
+              "$(1 ; 1 ; 1)$",
+              "$(2 ; 2 ; -2)$",
+              "$(-1 ; 1 ; 1)$",
+              "$(0 ; 0 ; 0)$"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "$(2 ; 2 ; -2) = -2 \\times (-1 ; -1 ; 1)$ est colinéaire à $\\vec{u}$ : c'est aussi un vecteur directeur de $(D)$."
           }
@@ -659,7 +864,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p04_q6",
             "type": "mcq",
             "prompt": "La droite $(D)$ a pour représentation $x = 2 - t$, $y = 3 - t$, $z = t$. Quel point obtient-on pour $t = 2$ ?",
-            "options": ["$(0 ; 1 ; 2)$", "$(4 ; 5 ; 2)$", "$(2 ; 3 ; 0)$", "$(1 ; 2 ; 1)$"],
+            "options": [
+              "$(0 ; 1 ; 2)$",
+              "$(4 ; 5 ; 2)$",
+              "$(2 ; 3 ; 0)$",
+              "$(1 ; 2 ; 1)$"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "Pour $t = 2$ : $x = 2 - 2 = 0$, $y = 3 - 2 = 1$, $z = 2$. Le point est $(0 ; 1 ; 2)$."
           }
@@ -670,7 +880,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p04_q1",
           "type": "mcq",
           "prompt": "Quelle est une représentation paramétrique de la droite passant par $A(2 ; 3 ; 0)$ et de vecteur directeur $\\vec{u}(-1 ; -1 ; 1)$ ?",
-          "options": ["$x = 2 - t$, $y = 3 - t$, $z = t$", "$x = 2 + t$, $y = 3 + t$, $z = -t$", "$x = -1 + 2t$, $y = -1 + 3t$, $z = 1$", "$x = 2 - t$, $y = 3 + t$, $z = t$"],
+          "options": [
+            "$x = 2 - t$, $y = 3 - t$, $z = t$",
+            "$x = 2 + t$, $y = 3 + t$, $z = -t$",
+            "$x = -1 + 2t$, $y = -1 + 3t$, $z = 1$",
+            "$x = 2 - t$, $y = 3 + t$, $z = t$"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "On a $x = 2 + t \\times (-1) = 2 - t$, $y = 3 + t \\times (-1) = 3 - t$ et $z = 0 + t \\times 1 = t$."
         },
@@ -678,7 +893,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p04_q2",
           "type": "mcq",
           "prompt": "La droite $(D)$ a pour représentation $x = 2 - t$, $y = 3 - t$, $z = t$. Le point $B(1 ; 2 ; 1)$ appartient-il à $(D)$ ?",
-          "options": ["Non, car $t$ vaut $1$, $1$ et $2$", "Oui, car les trois équations donnent $t = 1$", "Non, car $t$ n'existe pas", "Oui, car $B$ est sur la droite $(AB)$"],
+          "options": [
+            "Non, car $t$ vaut $1$, $1$ et $2$",
+            "Oui, car les trois équations donnent $t = 1$",
+            "Non, car $t$ n'existe pas",
+            "Oui, car $B$ est sur la droite $(AB)$"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "On a $2 - t = 1$ donc $t = 1$, $3 - t = 2$ donc $t = 1$, et $t = 1$ : les trois équations donnent le même $t = 1$, donc $B$ appartient à $(D)$."
         },
@@ -686,7 +906,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p04_q3",
           "type": "mcq",
           "prompt": "La droite $(D)$ a pour représentation $x = 2 - t$, $y = 3 - t$, $z = t$. Le point $C(0 ; 1 ; 1)$ appartient-il à $(D)$ ?",
-          "options": ["Oui, car $t = 2$ dans les deux premières équations", "Non, car les trois équations ne donnent pas le même $t$ ($2$, $2$ et $1$)", "Oui, car $C$ est sur la droite $(AC)$", "Non, car $t$ doit être positif"],
+          "options": [
+            "Oui, car $t = 2$ dans les deux premières équations",
+            "Non, car les trois équations ne donnent pas le même $t$ ($2$, $2$ et $1$)",
+            "Oui, car $C$ est sur la droite $(AC)$",
+            "Non, car $t$ doit être positif"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "On a $2 - t = 0$ donc $t = 2$, $3 - t = 1$ donc $t = 2$, mais $t = 1$ pour la troisième équation : les valeurs diffèrent, donc $C$ n'appartient pas à $(D)$."
         },
@@ -694,7 +919,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p04_q4",
           "type": "mcq",
           "prompt": "La droite $(D)$ a pour représentation $x = 2 - t$, $y = 3 - t$, $z = t$. Laquelle de ces représentations définit la même droite ?",
-          "options": ["$x = 1 + s$, $y = 2 + s$, $z = 1 - s$", "$x = 2 + s$, $y = 3 + s$, $z = s$", "$x = 2 - s$, $y = 3 - s$, $z = -s$", "$x = 1 - s$, $y = 2 + s$, $z = 1 + s$"],
+          "options": [
+            "$x = 1 + s$, $y = 2 + s$, $z = 1 - s$",
+            "$x = 2 + s$, $y = 3 + s$, $z = s$",
+            "$x = 2 - s$, $y = 3 - s$, $z = -s$",
+            "$x = 1 - s$, $y = 2 + s$, $z = 1 + s$"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "Le point $(1 ; 2 ; 1)$ appartient à $(D)$ (pour $t = 1$) et le vecteur $(1 ; 1 ; -1)$ est colinéaire à $(-1 ; -1 ; 1)$ : la représentation $x = 1 + s$, $y = 2 + s$, $z = 1 - s$ définit la même droite."
         },
@@ -702,7 +932,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p04_q5",
           "type": "mcq",
           "prompt": "Soit $(D)$ une droite de vecteur directeur $\\vec{u}(-1 ; -1 ; 1)$. Lequel de ces vecteurs est aussi un vecteur directeur de $(D)$ ?",
-          "options": ["$(1 ; 1 ; 1)$", "$(2 ; 2 ; -2)$", "$(-1 ; 1 ; 1)$", "$(0 ; 0 ; 0)$"],
+          "options": [
+            "$(1 ; 1 ; 1)$",
+            "$(2 ; 2 ; -2)$",
+            "$(-1 ; 1 ; 1)$",
+            "$(0 ; 0 ; 0)$"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "$(2 ; 2 ; -2) = -2 \\times (-1 ; -1 ; 1)$ est colinéaire à $\\vec{u}$ : c'est aussi un vecteur directeur de $(D)$."
         },
@@ -710,7 +945,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p04_q6",
           "type": "mcq",
           "prompt": "La droite $(D)$ a pour représentation $x = 2 - t$, $y = 3 - t$, $z = t$. Quel point obtient-on pour $t = 2$ ?",
-          "options": ["$(0 ; 1 ; 2)$", "$(4 ; 5 ; 2)$", "$(2 ; 3 ; 0)$", "$(1 ; 2 ; 1)$"],
+          "options": [
+            "$(0 ; 1 ; 2)$",
+            "$(4 ; 5 ; 2)$",
+            "$(2 ; 3 ; 0)$",
+            "$(1 ; 2 ; 1)$"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "Pour $t = 2$ : $x = 2 - 2 = 0$, $y = 3 - 2 = 1$, $z = 2$. Le point est $(0 ; 1 ; 2)$."
         }
@@ -753,7 +993,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p05_q1",
             "type": "mcq",
             "prompt": "Quelles sont les trois positions relatives possibles de deux droites de l'espace ?",
-            "options": ["Parallèles, sécantes ou non coplanaires", "Parallèles ou perpendiculaires seulement", "Sécantes ou confondues seulement", "Parallèles, sécantes ou orthogonales"],
+            "options": [
+              "Parallèles, sécantes ou non coplanaires",
+              "Parallèles ou perpendiculaires seulement",
+              "Sécantes ou confondues seulement",
+              "Parallèles, sécantes ou orthogonales"
+            ],
             "correctAnswerIndex": 0,
             "explanation": "Deux droites de l'espace sont parallèles, sécantes ou non coplanaires. L'orthogonalité n'est pas une position relative : deux droites orthogonales peuvent être sécantes ou non coplanaires."
           }
@@ -769,7 +1014,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p05_q2",
             "type": "mcq",
             "prompt": "Soient $(D)$ de vecteur directeur $\\vec{u}(1 ; 2 ; 3)$ et $(D')$ de vecteur directeur $\\vec{u'}(2 ; 4 ; 6)$. Que peut-on dire de $(D)$ et $(D')$ ?",
-            "options": ["Elles sont sécantes", "Elles sont non coplanaires", "Elles sont parallèles", "Elles sont orthogonales"],
+            "options": [
+              "Elles sont sécantes",
+              "Elles sont non coplanaires",
+              "Elles sont parallèles",
+              "Elles sont orthogonales"
+            ],
             "correctAnswerIndex": 2,
             "explanation": "$\\vec{u'} = 2\\vec{u}$ : les directeurs sont colinéaires, donc les droites sont parallèles (confondues ou strictement parallèles selon qu'elles ont un point commun)."
           }
@@ -785,7 +1035,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p05_q3",
             "type": "mcq",
             "prompt": "Deux droites ont des vecteurs directeurs non colinéaires et un point commun $A$. Que peut-on dire d'elles ?",
-            "options": ["Elles sont parallèles", "Elles sont sécantes en $A$", "Elles sont non coplanaires", "Elles sont confondues"],
+            "options": [
+              "Elles sont parallèles",
+              "Elles sont sécantes en $A$",
+              "Elles sont non coplanaires",
+              "Elles sont confondues"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "Des directeurs non colinéaires et un point commun : les droites sont sécantes en ce point $A$."
           }
@@ -801,7 +1056,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p05_q4",
             "type": "mcq",
             "prompt": "Deux droites non coplanaires ont des vecteurs directeurs orthogonaux. Sont-elles perpendiculaires ?",
-            "options": ["Oui, car leurs directeurs sont orthogonaux", "Non : perpendiculaires exige qu'elles soient sécantes, ce qui n'est pas le cas", "Oui, car elles ne sont pas parallèles", "Non : deux droites non coplanaires ne peuvent pas être orthogonales"],
+            "options": [
+              "Oui, car leurs directeurs sont orthogonaux",
+              "Non : perpendiculaires exige qu'elles soient sécantes, ce qui n'est pas le cas",
+              "Oui, car elles ne sont pas parallèles",
+              "Non : deux droites non coplanaires ne peuvent pas être orthogonales"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "Perpendiculaires signifie sécantes et orthogonales. Deux droites non coplanaires ne se coupent pas : elles sont orthogonales mais pas perpendiculaires."
           }
@@ -817,7 +1077,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p05_q5",
             "type": "mcq",
             "prompt": "Quand deux droites sont-elles non coplanaires ?",
-            "options": ["Quand elles sont parallèles", "Quand elles se coupent en un point", "Quand elles ne sont ni parallèles ni sécantes", "Quand leurs directeurs sont colinéaires"],
+            "options": [
+              "Quand elles sont parallèles",
+              "Quand elles se coupent en un point",
+              "Quand elles ne sont ni parallèles ni sécantes",
+              "Quand leurs directeurs sont colinéaires"
+            ],
             "correctAnswerIndex": 2,
             "explanation": "Non coplanaires signifie ni parallèles ni sécantes : aucun plan ne contient les deux droites."
           }
@@ -833,7 +1098,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p05_q6",
             "type": "mcq",
             "prompt": "Dans l'espace, les droites $(D')$ et $(D'')$ ont en commun le seul point $A(1 ; 0 ; 1)$. Que peut-on dire de $(D')$ et $(D'')$ ?",
-            "options": ["Elles sont parallèles", "Elles sont sécantes en $A(1 ; 0 ; 1)$", "Elles sont non coplanaires", "Elles sont confondues"],
+            "options": [
+              "Elles sont parallèles",
+              "Elles sont sécantes en $A(1 ; 0 ; 1)$",
+              "Elles sont non coplanaires",
+              "Elles sont confondues"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "Elles ont le point commun $A(1 ; 0 ; 1)$ : elles sont sécantes en $A$."
           }
@@ -844,7 +1114,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p05_q1",
           "type": "mcq",
           "prompt": "Quelles sont les trois positions relatives possibles de deux droites de l'espace ?",
-          "options": ["Parallèles, sécantes ou non coplanaires", "Parallèles ou perpendiculaires seulement", "Sécantes ou confondues seulement", "Parallèles, sécantes ou orthogonales"],
+          "options": [
+            "Parallèles, sécantes ou non coplanaires",
+            "Parallèles ou perpendiculaires seulement",
+            "Sécantes ou confondues seulement",
+            "Parallèles, sécantes ou orthogonales"
+          ],
           "correctAnswerIndex": 0,
           "explanation": "Deux droites de l'espace sont parallèles, sécantes ou non coplanaires. L'orthogonalité n'est pas une position relative : deux droites orthogonales peuvent être sécantes ou non coplanaires."
         },
@@ -852,7 +1127,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p05_q2",
           "type": "mcq",
           "prompt": "Soient $(D)$ de vecteur directeur $\\vec{u}(1 ; 2 ; 3)$ et $(D')$ de vecteur directeur $\\vec{u'}(2 ; 4 ; 6)$. Que peut-on dire de $(D)$ et $(D')$ ?",
-          "options": ["Elles sont sécantes", "Elles sont non coplanaires", "Elles sont parallèles", "Elles sont orthogonales"],
+          "options": [
+            "Elles sont sécantes",
+            "Elles sont non coplanaires",
+            "Elles sont parallèles",
+            "Elles sont orthogonales"
+          ],
           "correctAnswerIndex": 2,
           "explanation": "$\\vec{u'} = 2\\vec{u}$ : les directeurs sont colinéaires, donc les droites sont parallèles (confondues ou strictement parallèles selon qu'elles ont un point commun)."
         },
@@ -860,7 +1140,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p05_q3",
           "type": "mcq",
           "prompt": "Deux droites ont des vecteurs directeurs non colinéaires et un point commun $A$. Que peut-on dire d'elles ?",
-          "options": ["Elles sont parallèles", "Elles sont sécantes en $A$", "Elles sont non coplanaires", "Elles sont confondues"],
+          "options": [
+            "Elles sont parallèles",
+            "Elles sont sécantes en $A$",
+            "Elles sont non coplanaires",
+            "Elles sont confondues"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "Des directeurs non colinéaires et un point commun : les droites sont sécantes en ce point $A$."
         },
@@ -868,7 +1153,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p05_q4",
           "type": "mcq",
           "prompt": "Deux droites non coplanaires ont des vecteurs directeurs orthogonaux. Sont-elles perpendiculaires ?",
-          "options": ["Oui, car leurs directeurs sont orthogonaux", "Non : perpendiculaires exige qu'elles soient sécantes, ce qui n'est pas le cas", "Oui, car elles ne sont pas parallèles", "Non : deux droites non coplanaires ne peuvent pas être orthogonales"],
+          "options": [
+            "Oui, car leurs directeurs sont orthogonaux",
+            "Non : perpendiculaires exige qu'elles soient sécantes, ce qui n'est pas le cas",
+            "Oui, car elles ne sont pas parallèles",
+            "Non : deux droites non coplanaires ne peuvent pas être orthogonales"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "Perpendiculaires signifie sécantes et orthogonales. Deux droites non coplanaires ne se coupent pas : elles sont orthogonales mais pas perpendiculaires."
         },
@@ -876,7 +1166,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p05_q5",
           "type": "mcq",
           "prompt": "Quand deux droites sont-elles non coplanaires ?",
-          "options": ["Quand elles sont parallèles", "Quand elles se coupent en un point", "Quand elles ne sont ni parallèles ni sécantes", "Quand leurs directeurs sont colinéaires"],
+          "options": [
+            "Quand elles sont parallèles",
+            "Quand elles se coupent en un point",
+            "Quand elles ne sont ni parallèles ni sécantes",
+            "Quand leurs directeurs sont colinéaires"
+          ],
           "correctAnswerIndex": 2,
           "explanation": "Non coplanaires signifie ni parallèles ni sécantes : aucun plan ne contient les deux droites."
         },
@@ -884,7 +1179,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p05_q6",
           "type": "mcq",
           "prompt": "Dans l'espace, les droites $(D')$ et $(D'')$ ont en commun le seul point $A(1 ; 0 ; 1)$. Que peut-on dire de $(D')$ et $(D'')$ ?",
-          "options": ["Elles sont parallèles", "Elles sont sécantes en $A(1 ; 0 ; 1)$", "Elles sont non coplanaires", "Elles sont confondues"],
+          "options": [
+            "Elles sont parallèles",
+            "Elles sont sécantes en $A(1 ; 0 ; 1)$",
+            "Elles sont non coplanaires",
+            "Elles sont confondues"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "Elles ont le point commun $A(1 ; 0 ; 1)$ : elles sont sécantes en $A$."
         }
@@ -933,7 +1233,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p06_q1",
             "type": "mcq",
             "prompt": "Soit $(D)$ de vecteur directeur $\\vec{u}$ et $(P)$ de vecteur normal $\\vec{n}$. Quand $(D)$ est-elle parallèle à $(P)$ ?",
-            "options": ["Quand $\\vec{u} \\cdot \\vec{n} \\neq 0$", "Quand $\\vec{u} \\cdot \\vec{n} = 0$", "Quand $\\vec{u}$ et $\\vec{n}$ sont colinéaires", "Quand $(D)$ coupe $(P)$ en un point"],
+            "options": [
+              "Quand $\\vec{u} \\cdot \\vec{n} \\neq 0$",
+              "Quand $\\vec{u} \\cdot \\vec{n} = 0$",
+              "Quand $\\vec{u}$ et $\\vec{n}$ sont colinéaires",
+              "Quand $(D)$ coupe $(P)$ en un point"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "$(D)$ est parallèle à $(P)$ si et seulement si $\\vec{u} \\cdot \\vec{n} = 0$ : le directeur est alors orthogonal au normal, donc parallèle au plan."
           }
@@ -949,7 +1254,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p06_q2",
             "type": "mcq",
             "prompt": "La droite $(D)$ a un directeur $\\vec{u}$ avec $\\vec{u} \\cdot \\vec{n} = 0$, où $\\vec{n}$ est le normal du plan $(P)$. Un point $A$ de $(D)$ appartient à $(P)$. Que peut-on dire de $(D)$ ?",
-            "options": ["Elle est strictement parallèle à $(P)$", "Elle est incluse dans $(P)$", "Elle est sécante à $(P)$", "Elle est perpendiculaire à $(P)$"],
+            "options": [
+              "Elle est strictement parallèle à $(P)$",
+              "Elle est incluse dans $(P)$",
+              "Elle est sécante à $(P)$",
+              "Elle est perpendiculaire à $(P)$"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "Le directeur est orthogonal au normal (droite parallèle au plan) et un point de la droite est dans le plan : la droite est incluse dans le plan."
           }
@@ -965,7 +1275,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p06_q3",
             "type": "mcq",
             "prompt": "Le point $A(1 ; 1 ; \\frac{1}{2})$ appartient-il au plan $(P) : 2x + y + 2z - 4 = 0$ ?",
-            "options": ["Non, car $2 + 1 + 1 - 4 = 0$ est faux", "Oui, car $2 \\times 1 + 1 + 2 \\times \\frac{1}{2} - 4 = 0$", "Non, car $A$ est sur la droite $(D)$", "On ne peut pas le vérifier"],
+            "options": [
+              "Non, car $2 + 1 + 1 - 4 = 0$ est faux",
+              "Oui, car $2 \\times 1 + 1 + 2 \\times \\frac{1}{2} - 4 = 0$",
+              "Non, car $A$ est sur la droite $(D)$",
+              "On ne peut pas le vérifier"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "En remplaçant : $2 \\times 1 + 1 + 2 \\times \\frac{1}{2} - 4 = 2 + 1 + 1 - 4 = 0$. Le point $A$ appartient au plan."
           }
@@ -981,7 +1296,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p06_q4",
             "type": "mcq",
             "prompt": "Soient $(P)$ et $(P')$ deux plans de vecteurs normaux $\\vec{n}$ et $\\vec{n'}$ non colinéaires. Que peut-on dire d'eux ?",
-            "options": ["Ils sont parallèles", "Ils sont sécants suivant une droite", "Ils sont confondus", "Ils n'ont aucun point commun"],
+            "options": [
+              "Ils sont parallèles",
+              "Ils sont sécants suivant une droite",
+              "Ils sont confondus",
+              "Ils n'ont aucun point commun"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "Des normaux non colinéaires signifient que les plans ne sont pas parallèles : ils sont sécants suivant une droite."
           }
@@ -998,7 +1318,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p06_q5",
             "type": "mcq",
             "prompt": "La figure du manuel étiquette les deux cas (droite parallèle et droite sécante à un plan) avec $\\vec{u} \\cdot \\vec{n} = 0$. Que faut-il en penser ?",
-            "options": ["C'est correct : les deux cas vérifient $\\vec{u} \\cdot \\vec{n} = 0$", "C'est une erreur : le cas sécant devrait être $\\vec{u} \\cdot \\vec{n} \\neq 0$", "C'est correct : le produit scalaire est toujours nul", "C'est une erreur : le cas parallèle devrait être $\\vec{u} \\cdot \\vec{n} \\neq 0$"],
+            "options": [
+              "C'est correct : les deux cas vérifient $\\vec{u} \\cdot \\vec{n} = 0$",
+              "C'est une erreur : le cas sécant devrait être $\\vec{u} \\cdot \\vec{n} \\neq 0$",
+              "C'est correct : le produit scalaire est toujours nul",
+              "C'est une erreur : le cas parallèle devrait être $\\vec{u} \\cdot \\vec{n} \\neq 0$"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "Une droite sécante au plan vérifie $\\vec{u} \\cdot \\vec{n} \\neq 0$ : la figure du manuel comporte une erreur d'étiquetage, signalée telle quelle."
           }
@@ -1014,7 +1339,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p06_q6",
             "type": "mcq",
             "prompt": "Les plans $(P) : 2x + y + 2z - 6 = 0$ et $(P') : 2x - 2y - z + 3 = 0$ sont-ils perpendiculaires ?",
-            "options": ["Non, car $\\vec{n} \\cdot \\vec{n'} = 4$", "Oui, car $\\vec{n} \\cdot \\vec{n'} = 4 - 2 - 2 = 0$", "Non, car leurs normaux sont colinéaires", "Oui, car ils ont le même terme constant"],
+            "options": [
+              "Non, car $\\vec{n} \\cdot \\vec{n'} = 4$",
+              "Oui, car $\\vec{n} \\cdot \\vec{n'} = 4 - 2 - 2 = 0$",
+              "Non, car leurs normaux sont colinéaires",
+              "Oui, car ils ont le même terme constant"
+            ],
             "correctAnswerIndex": 1,
             "explanation": "$\\vec{n} \\cdot \\vec{n'} = 2 \\times 2 + 1 \\times (-2) + 2 \\times (-1) = 4 - 2 - 2 = 0$ : les normaux sont orthogonaux, donc les plans sont perpendiculaires."
           }
@@ -1025,7 +1355,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p06_q1",
           "type": "mcq",
           "prompt": "Soit $(D)$ de vecteur directeur $\\vec{u}$ et $(P)$ de vecteur normal $\\vec{n}$. Quand $(D)$ est-elle parallèle à $(P)$ ?",
-          "options": ["Quand $\\vec{u} \\cdot \\vec{n} \\neq 0$", "Quand $\\vec{u} \\cdot \\vec{n} = 0$", "Quand $\\vec{u}$ et $\\vec{n}$ sont colinéaires", "Quand $(D)$ coupe $(P)$ en un point"],
+          "options": [
+            "Quand $\\vec{u} \\cdot \\vec{n} \\neq 0$",
+            "Quand $\\vec{u} \\cdot \\vec{n} = 0$",
+            "Quand $\\vec{u}$ et $\\vec{n}$ sont colinéaires",
+            "Quand $(D)$ coupe $(P)$ en un point"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "$(D)$ est parallèle à $(P)$ si et seulement si $\\vec{u} \\cdot \\vec{n} = 0$ : le directeur est alors orthogonal au normal, donc parallèle au plan."
         },
@@ -1033,7 +1368,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p06_q2",
           "type": "mcq",
           "prompt": "La droite $(D)$ a un directeur $\\vec{u}$ avec $\\vec{u} \\cdot \\vec{n} = 0$, où $\\vec{n}$ est le normal du plan $(P)$. Un point $A$ de $(D)$ appartient à $(P)$. Que peut-on dire de $(D)$ ?",
-          "options": ["Elle est strictement parallèle à $(P)$", "Elle est incluse dans $(P)$", "Elle est sécante à $(P)$", "Elle est perpendiculaire à $(P)$"],
+          "options": [
+            "Elle est strictement parallèle à $(P)$",
+            "Elle est incluse dans $(P)$",
+            "Elle est sécante à $(P)$",
+            "Elle est perpendiculaire à $(P)$"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "Le directeur est orthogonal au normal (droite parallèle au plan) et un point de la droite est dans le plan : la droite est incluse dans le plan."
         },
@@ -1041,7 +1381,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p06_q3",
           "type": "mcq",
           "prompt": "Le point $A(1 ; 1 ; \\frac{1}{2})$ appartient-il au plan $(P) : 2x + y + 2z - 4 = 0$ ?",
-          "options": ["Non, car $2 + 1 + 1 - 4 = 0$ est faux", "Oui, car $2 \\times 1 + 1 + 2 \\times \\frac{1}{2} - 4 = 0$", "Non, car $A$ est sur la droite $(D)$", "On ne peut pas le vérifier"],
+          "options": [
+            "Non, car $2 + 1 + 1 - 4 = 0$ est faux",
+            "Oui, car $2 \\times 1 + 1 + 2 \\times \\frac{1}{2} - 4 = 0$",
+            "Non, car $A$ est sur la droite $(D)$",
+            "On ne peut pas le vérifier"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "En remplaçant : $2 \\times 1 + 1 + 2 \\times \\frac{1}{2} - 4 = 2 + 1 + 1 - 4 = 0$. Le point $A$ appartient au plan."
         },
@@ -1049,7 +1394,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p06_q4",
           "type": "mcq",
           "prompt": "Soient $(P)$ et $(P')$ deux plans de vecteurs normaux $\\vec{n}$ et $\\vec{n'}$ non colinéaires. Que peut-on dire d'eux ?",
-          "options": ["Ils sont parallèles", "Ils sont sécants suivant une droite", "Ils sont confondus", "Ils n'ont aucun point commun"],
+          "options": [
+            "Ils sont parallèles",
+            "Ils sont sécants suivant une droite",
+            "Ils sont confondus",
+            "Ils n'ont aucun point commun"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "Des normaux non colinéaires signifient que les plans ne sont pas parallèles : ils sont sécants suivant une droite."
         },
@@ -1057,7 +1407,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p06_q5",
           "type": "mcq",
           "prompt": "La figure du manuel étiquette les deux cas (droite parallèle et droite sécante à un plan) avec $\\vec{u} \\cdot \\vec{n} = 0$. Que faut-il en penser ?",
-          "options": ["C'est correct : les deux cas vérifient $\\vec{u} \\cdot \\vec{n} = 0$", "C'est une erreur : le cas sécant devrait être $\\vec{u} \\cdot \\vec{n} \\neq 0$", "C'est correct : le produit scalaire est toujours nul", "C'est une erreur : le cas parallèle devrait être $\\vec{u} \\cdot \\vec{n} \\neq 0$"],
+          "options": [
+            "C'est correct : les deux cas vérifient $\\vec{u} \\cdot \\vec{n} = 0$",
+            "C'est une erreur : le cas sécant devrait être $\\vec{u} \\cdot \\vec{n} \\neq 0$",
+            "C'est correct : le produit scalaire est toujours nul",
+            "C'est une erreur : le cas parallèle devrait être $\\vec{u} \\cdot \\vec{n} \\neq 0$"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "Une droite sécante au plan vérifie $\\vec{u} \\cdot \\vec{n} \\neq 0$ : la figure du manuel comporte une erreur d'étiquetage, signalée telle quelle."
         },
@@ -1065,7 +1420,12 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p06_q6",
           "type": "mcq",
           "prompt": "Les plans $(P) : 2x + y + 2z - 6 = 0$ et $(P') : 2x - 2y - z + 3 = 0$ sont-ils perpendiculaires ?",
-          "options": ["Non, car $\\vec{n} \\cdot \\vec{n'} = 4$", "Oui, car $\\vec{n} \\cdot \\vec{n'} = 4 - 2 - 2 = 0$", "Non, car leurs normaux sont colinéaires", "Oui, car ils ont le même terme constant"],
+          "options": [
+            "Non, car $\\vec{n} \\cdot \\vec{n'} = 4$",
+            "Oui, car $\\vec{n} \\cdot \\vec{n'} = 4 - 2 - 2 = 0$",
+            "Non, car leurs normaux sont colinéaires",
+            "Oui, car ils ont le même terme constant"
+          ],
           "correctAnswerIndex": 1,
           "explanation": "$\\vec{n} \\cdot \\vec{n'} = 2 \\times 2 + 1 \\times (-2) + 2 \\times (-1) = 4 - 2 - 2 = 0$ : les normaux sont orthogonaux, donc les plans sont perpendiculaires."
         }
