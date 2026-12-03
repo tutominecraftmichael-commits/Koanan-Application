@@ -162,6 +162,38 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
             "correctAnswerIndex": 1,
             "explanation": "C'est l'opinion du groupe de SILUE, opposée à celle du groupe d'AYA."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier déconcentration et décentralisation",
+          "stepTheme": "Retenir : relier déconcentration et décentralisation",
+          "stepBadge": "Retenir : relier déconcentration et décentralisation",
+          "paragraphText": "L'administration du pays repose sur deux principes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p01_relier",
+            "type": "match",
+            "prompt": "L'organisation administrative du pays : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Déconcentration",
+                "right": "Pouvoir confié à des agents nommés"
+              },
+              {
+                "left": "Décentralisation",
+                "right": "Compétences transférées à des collectivités"
+              },
+              {
+                "left": "Préfets et sous-préfets",
+                "right": "Agents nommés, non élus"
+              },
+              {
+                "left": "Districts, régions, départements",
+                "right": "Circonscriptions déconcentrées"
+              }
+            ],
+            "explanation": "La déconcentration transfère une partie du pouvoir central à des agents nommés de l'État, comme les préfets et sous-préfets, dans des circonscriptions hiérarchisées : districts, régions, départements, sous-préfectures, villages. La décentralisation, elle, transfère des compétences à des collectivités dirigées par des élus."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est l'opinion du groupe de SILUE, opposée à celle du groupe d'AYA."
+        },
+        {
+          "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p01_relier",
+          "type": "match",
+          "prompt": "L'organisation administrative du pays : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Déconcentration",
+              "right": "Pouvoir confié à des agents nommés"
+            },
+            {
+              "left": "Décentralisation",
+              "right": "Compétences transférées à des collectivités"
+            },
+            {
+              "left": "Préfets et sous-préfets",
+              "right": "Agents nommés, non élus"
+            },
+            {
+              "left": "Districts, régions, départements",
+              "right": "Circonscriptions déconcentrées"
+            }
+          ],
+          "explanation": "La déconcentration transfère une partie du pouvoir central à des agents nommés de l'État, comme les préfets et sous-préfets, dans des circonscriptions hiérarchisées : districts, régions, départements, sous-préfectures, villages. La décentralisation, elle, transfère des compétences à des collectivités dirigées par des élus."
         }
       ]
     },
@@ -390,6 +446,38 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
             "correctAnswerIndex": 1,
             "explanation": "C'est l'objectif formulé dans la leçon : infrastructures et équipements pour un développement équilibré."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les objectifs de la déconcentration",
+          "stepTheme": "Retenir : relier les objectifs de la déconcentration",
+          "stepBadge": "Retenir : relier les objectifs de la déconcentration",
+          "paragraphText": "La déconcentration rapproche l'administration des populations.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p02_relier",
+            "type": "match",
+            "prompt": "Les objectifs de la déconcentration : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Rapprocher l'administration",
+                "right": "Premier objectif de la déconcentration"
+              },
+              {
+                "left": "Décisions du pouvoir central",
+                "right": "Appliquées sur tout le territoire"
+              },
+              {
+                "left": "Problèmes des régions",
+                "right": "Identifiés avec les populations"
+              },
+              {
+                "left": "Infrastructures et équipements",
+                "right": "Développement équilibré des régions"
+              }
+            ],
+            "explanation": "La déconcentration rapproche l'administration des populations et allège les tâches du pouvoir central. Elle diffuse et fait appliquer ses décisions sur tout le territoire, identifie les problèmes des régions avec les populations et dote les régions en infrastructures pour un développement équilibré, sans favoriser certaines régions."
+          }
         }
       ],
       "exercises": [
@@ -470,6 +558,30 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est l'objectif formulé dans la leçon : infrastructures et équipements pour un développement équilibré."
+        },
+        {
+          "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p02_relier",
+          "type": "match",
+          "prompt": "Les objectifs de la déconcentration : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Rapprocher l'administration",
+              "right": "Premier objectif de la déconcentration"
+            },
+            {
+              "left": "Décisions du pouvoir central",
+              "right": "Appliquées sur tout le territoire"
+            },
+            {
+              "left": "Problèmes des régions",
+              "right": "Identifiés avec les populations"
+            },
+            {
+              "left": "Infrastructures et équipements",
+              "right": "Développement équilibré des régions"
+            }
+          ],
+          "explanation": "La déconcentration rapproche l'administration des populations et allège les tâches du pouvoir central. Elle diffuse et fait appliquer ses décisions sur tout le territoire, identifie les problèmes des régions avec les populations et dote les régions en infrastructures pour un développement équilibré, sans favoriser certaines régions."
         }
       ]
     },
@@ -618,6 +730,38 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
             "correctAnswerIndex": 2,
             "explanation": "Le préfet est nommé par décret présidentiel, sur proposition du ministre de l'intérieur : c'est une autorité nommée, propre à la déconcentration."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les échelons déconcentrés",
+          "stepTheme": "Retenir : relier les échelons déconcentrés",
+          "stepBadge": "Retenir : relier les échelons déconcentrés",
+          "paragraphText": "Chaque échelon déconcentré a son rôle et son responsable.\nAvant de continuer, vérifie que tu sais relier chaque échelon à ce qui le caractérise, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p03_relier",
+            "type": "match",
+            "prompt": "Le fonctionnement des structures déconcentrées : relie chaque échelon à ce qui le caractérise.",
+            "pairs": [
+              {
+                "left": "District",
+                "right": "Premier échelon, regroupe des régions"
+              },
+              {
+                "left": "Département",
+                "right": "Échelon relais, administré par un préfet"
+              },
+              {
+                "left": "Sous-préfecture",
+                "right": "Entre le département et le village"
+              },
+              {
+                "left": "Chef de village",
+                "right": "Choisi par ses pairs, non élu"
+              }
+            ],
+            "explanation": "Le district, premier échelon, regroupe des régions. La région coordonne les actions de développement. Le département, échelon relais, est administré par un préfet nommé par décret. La sous-préfecture fait le lien avec le village, dont le chef est choisi par ses pairs puis reconnu par arrêté préfectoral."
+          }
         }
       ],
       "exercises": [
@@ -698,6 +842,30 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le préfet est nommé par décret présidentiel, sur proposition du ministre de l'intérieur : c'est une autorité nommée, propre à la déconcentration."
+        },
+        {
+          "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p03_relier",
+          "type": "match",
+          "prompt": "Le fonctionnement des structures déconcentrées : relie chaque échelon à ce qui le caractérise.",
+          "pairs": [
+            {
+              "left": "District",
+              "right": "Premier échelon, regroupe des régions"
+            },
+            {
+              "left": "Département",
+              "right": "Échelon relais, administré par un préfet"
+            },
+            {
+              "left": "Sous-préfecture",
+              "right": "Entre le département et le village"
+            },
+            {
+              "left": "Chef de village",
+              "right": "Choisi par ses pairs, non élu"
+            }
+          ],
+          "explanation": "Le district, premier échelon, regroupe des régions. La région coordonne les actions de développement. Le département, échelon relais, est administré par un préfet nommé par décret. La sous-préfecture fait le lien avec le village, dont le chef est choisi par ses pairs puis reconnu par arrêté préfectoral."
         }
       ]
     },
@@ -845,6 +1013,38 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
             "correctAnswerIndex": 1,
             "explanation": "Elle figure dans la liste des objectifs des collectivités décentralisées."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la décentralisation",
+          "stepTheme": "Retenir : relier la décentralisation",
+          "stepBadge": "Retenir : relier la décentralisation",
+          "paragraphText": "La décentralisation transfère des compétences à des collectivités.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p04_relier",
+            "type": "match",
+            "prompt": "La décentralisation, définition et objectifs : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Décentralisation",
+                "right": "Transfert de compétences de l'État"
+              },
+              {
+                "left": "Collectivités décentralisées",
+                "right": "Autonomes mais contrôlées par l'État"
+              },
+              {
+                "left": "But de la décentralisation",
+                "right": "Développement local participatif"
+              },
+              {
+                "left": "Populations locales",
+                "right": "Participent à la gestion des affaires"
+              }
+            ],
+            "explanation": "La décentralisation transfère des compétences de l'État vers des collectivités dotées de la personnalité juridique. Autonomes, elles restent sous le contrôle du pouvoir central. Le but est un développement local participatif : les populations participent à la gestion des affaires locales."
+          }
         }
       ],
       "exercises": [
@@ -925,6 +1125,30 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           ],
           "correctAnswerIndex": 1,
           "explanation": "Elle figure dans la liste des objectifs des collectivités décentralisées."
+        },
+        {
+          "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p04_relier",
+          "type": "match",
+          "prompt": "La décentralisation, définition et objectifs : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Décentralisation",
+              "right": "Transfert de compétences de l'État"
+            },
+            {
+              "left": "Collectivités décentralisées",
+              "right": "Autonomes mais contrôlées par l'État"
+            },
+            {
+              "left": "But de la décentralisation",
+              "right": "Développement local participatif"
+            },
+            {
+              "left": "Populations locales",
+              "right": "Participent à la gestion des affaires"
+            }
+          ],
+          "explanation": "La décentralisation transfère des compétences de l'État vers des collectivités dotées de la personnalité juridique. Autonomes, elles restent sous le contrôle du pouvoir central. Le but est un développement local participatif : les populations participent à la gestion des affaires locales."
         }
       ]
     },
@@ -1072,6 +1296,38 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
             "correctAnswerIndex": 0,
             "explanation": "La leçon cite directeurs techniques, secrétaire général de mairie et directeur général du conseil régional."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les collectivités territoriales",
+          "stepTheme": "Retenir : relier les collectivités territoriales",
+          "stepBadge": "Retenir : relier les collectivités territoriales",
+          "paragraphText": "Régions et communes sont administrées par des élus.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p05_relier",
+            "type": "match",
+            "prompt": "L'organisation des collectivités territoriales : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Régions et communes",
+                "right": "Collectivités territoriales"
+              },
+              {
+                "left": "Conseils",
+                "right": "Organes de délibération"
+              },
+              {
+                "left": "Poids démographique",
+                "right": "Critère de création d'une collectivité"
+              },
+              {
+                "left": "Fonctionnaires",
+                "right": "Mis à disposition par l'État"
+              }
+            ],
+            "explanation": "Selon les lois de 2012 et 2014, les collectivités territoriales sont les régions et les communes. Librement administrées, elles ont la personnalité juridique et l'autonomie financière, des conseils qui délibèrent et des organes exécutifs. Leur création dépend du poids démographique et du niveau d'équipement ; l'État met des fonctionnaires à leur disposition."
+          }
         }
       ],
       "exercises": [
@@ -1152,6 +1408,30 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           ],
           "correctAnswerIndex": 0,
           "explanation": "La leçon cite directeurs techniques, secrétaire général de mairie et directeur général du conseil régional."
+        },
+        {
+          "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p05_relier",
+          "type": "match",
+          "prompt": "L'organisation des collectivités territoriales : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Régions et communes",
+              "right": "Collectivités territoriales"
+            },
+            {
+              "left": "Conseils",
+              "right": "Organes de délibération"
+            },
+            {
+              "left": "Poids démographique",
+              "right": "Critère de création d'une collectivité"
+            },
+            {
+              "left": "Fonctionnaires",
+              "right": "Mis à disposition par l'État"
+            }
+          ],
+          "explanation": "Selon les lois de 2012 et 2014, les collectivités territoriales sont les régions et les communes. Librement administrées, elles ont la personnalité juridique et l'autonomie financière, des conseils qui délibèrent et des organes exécutifs. Leur création dépend du poids démographique et du niveau d'équipement ; l'État met des fonctionnaires à leur disposition."
         }
       ]
     },
@@ -1300,6 +1580,38 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
             "correctAnswerIndex": 0,
             "explanation": "C'est l'attribution financière centrale que la leçon lui reconnaît."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les organes de la commune et de la région",
+          "stepTheme": "Retenir : relier les organes de la commune et de la région",
+          "stepBadge": "Retenir : relier les organes de la commune et de la région",
+          "paragraphText": "Dans une collectivité, le conseil délibère et l'exécutif administre.\nAvant de continuer, vérifie que tu sais relier chaque organe à son rôle, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p06_relier",
+            "type": "match",
+            "prompt": "La commune et la région décentralisées : relie chaque élément à son rôle.",
+            "pairs": [
+              {
+                "left": "Commune",
+                "right": "Regroupement de quartiers ou de villages"
+              },
+              {
+                "left": "Conseil municipal",
+                "right": "Adopte le budget de la commune"
+              },
+              {
+                "left": "Maire",
+                "right": "Exécute les délibérations du conseil"
+              },
+              {
+                "left": "Président du conseil régional",
+                "right": "Premier responsable de la région"
+              }
+            ],
+            "explanation": "La commune regroupe des quartiers ou des villages ; la leçon en compte 204. Le conseil municipal délibère et adopte le budget ; le maire administre au quotidien, prépare le budget, exécute les délibérations et ordonnance les recettes et les dépenses. Dans la région, le président du conseil régional est le premier responsable."
+          }
         }
       ],
       "exercises": [
@@ -1380,6 +1692,30 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           ],
           "correctAnswerIndex": 0,
           "explanation": "C'est l'attribution financière centrale que la leçon lui reconnaît."
+        },
+        {
+          "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p06_relier",
+          "type": "match",
+          "prompt": "La commune et la région décentralisées : relie chaque élément à son rôle.",
+          "pairs": [
+            {
+              "left": "Commune",
+              "right": "Regroupement de quartiers ou de villages"
+            },
+            {
+              "left": "Conseil municipal",
+              "right": "Adopte le budget de la commune"
+            },
+            {
+              "left": "Maire",
+              "right": "Exécute les délibérations du conseil"
+            },
+            {
+              "left": "Président du conseil régional",
+              "right": "Premier responsable de la région"
+            }
+          ],
+          "explanation": "La commune regroupe des quartiers ou des villages ; la leçon en compte 204. Le conseil municipal délibère et adopte le budget ; le maire administre au quotidien, prépare le budget, exécute les délibérations et ordonnance les recettes et les dépenses. Dans la région, le président du conseil régional est le premier responsable."
         }
       ]
     },
@@ -1528,6 +1864,38 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
             "correctAnswerIndex": 1,
             "explanation": "Ce sont les trois catégories nommées par la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les insuffisances administratives",
+          "stepTheme": "Retenir : relier les insuffisances administratives",
+          "stepBadge": "Retenir : relier les insuffisances administratives",
+          "paragraphText": "Déconcentration et décentralisation ont encore des insuffisances.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p07_relier",
+            "type": "match",
+            "prompt": "Les insuffisances de l'organisation administrative : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Disparités régionales",
+                "right": "Persistent malgré la déconcentration"
+              },
+              {
+                "left": "Mandats non limités",
+                "right": "Immobilisme des conseillers"
+              },
+              {
+                "left": "Transferts de compétences",
+                "right": "Trop lents, sources de confusion"
+              },
+              {
+                "left": "Création des districts",
+                "right": "Frein à la décentralisation"
+              }
+            ],
+            "explanation": "Côté déconcentration, les disparités régionales persistent et l'État est peu présent dans certains domaines. Côté décentralisation, les mandats non limités et le cumul des postes favorisent l'immobilisme, les transferts de compétences sont lents, la participation locale est faible, et la création des districts freine la décentralisation."
+          }
         }
       ],
       "exercises": [
@@ -1608,6 +1976,30 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           ],
           "correctAnswerIndex": 1,
           "explanation": "Ce sont les trois catégories nommées par la leçon."
+        },
+        {
+          "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p07_relier",
+          "type": "match",
+          "prompt": "Les insuffisances de l'organisation administrative : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Disparités régionales",
+              "right": "Persistent malgré la déconcentration"
+            },
+            {
+              "left": "Mandats non limités",
+              "right": "Immobilisme des conseillers"
+            },
+            {
+              "left": "Transferts de compétences",
+              "right": "Trop lents, sources de confusion"
+            },
+            {
+              "left": "Création des districts",
+              "right": "Frein à la décentralisation"
+            }
+          ],
+          "explanation": "Côté déconcentration, les disparités régionales persistent et l'État est peu présent dans certains domaines. Côté décentralisation, les mandats non limités et le cumul des postes favorisent l'immobilisme, les transferts de compétences sont lents, la participation locale est faible, et la création des districts freine la décentralisation."
         }
       ]
     }

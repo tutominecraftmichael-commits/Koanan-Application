@@ -161,6 +161,38 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Ce sont les quatre domaines énumérés par la leçon pour les années 1990."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'historique de la mondialisation",
+          "stepTheme": "Retenir : relier l'historique de la mondialisation",
+          "stepBadge": "Retenir : relier l'historique de la mondialisation",
+          "paragraphText": "La mondialisation est ancienne, mais elle s'est fortement accélérée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p01_relier",
+            "type": "match",
+            "prompt": "La définition et l'historique de la mondialisation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Mondialisation",
+                "right": "Interdépendance croissante des économies"
+              },
+              {
+                "left": "XVIe siècle",
+                "right": "Internationalisation du capitalisme"
+              },
+              {
+                "left": "1947",
+                "right": "Signature des accords du GATT"
+              },
+              {
+                "left": "Années 1980",
+                "right": "Explosion des échanges"
+              }
+            ],
+            "explanation": "La mondialisation est le processus d'interdépendance économique entre les régions du monde ; elle a aussi des dimensions culturelles, politiques et environnementales. L'internationalisation remonte au XVIe siècle, puis s'accentue : accords du GATT en 1947, explosion des échanges dans les années 1980 grâce aux moyens de communication."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Ce sont les quatre domaines énumérés par la leçon pour les années 1990."
+        },
+        {
+          "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p01_relier",
+          "type": "match",
+          "prompt": "La définition et l'historique de la mondialisation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Mondialisation",
+              "right": "Interdépendance croissante des économies"
+            },
+            {
+              "left": "XVIe siècle",
+              "right": "Internationalisation du capitalisme"
+            },
+            {
+              "left": "1947",
+              "right": "Signature des accords du GATT"
+            },
+            {
+              "left": "Années 1980",
+              "right": "Explosion des échanges"
+            }
+          ],
+          "explanation": "La mondialisation est le processus d'interdépendance économique entre les régions du monde ; elle a aussi des dimensions culturelles, politiques et environnementales. L'internationalisation remonte au XVIe siècle, puis s'accentue : accords du GATT en 1947, explosion des échanges dans les années 1980 grâce aux moyens de communication."
         }
       ]
     },
@@ -388,6 +444,38 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La présence de filiales dans plus d'un pays est le critère donné par l'activité."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le vocabulaire de la mondialisation",
+          "stepTheme": "Retenir : relier le vocabulaire de la mondialisation",
+          "stepBadge": "Retenir : relier le vocabulaire de la mondialisation",
+          "paragraphText": "Une économie mondialisée a son propre vocabulaire.\nAvant de continuer, vérifie que tu sais relier chaque mot à sa définition, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p02_relier",
+            "type": "match",
+            "prompt": "Le vocabulaire de la mondialisation : relie chaque mot à sa définition.",
+            "pairs": [
+              {
+                "left": "Répercussion immédiate",
+                "right": "Caractère essentiel d'une économie mondialisée"
+              },
+              {
+                "left": "Flux",
+                "right": "Transfert de biens, d'argent ou de personnes"
+              },
+              {
+                "left": "Délocalisation",
+                "right": "Déplacer une entreprise ou une activité"
+              },
+              {
+                "left": "Multinationale",
+                "right": "Filiales dans plus d'un pays"
+              }
+            ],
+            "explanation": "Dans une économie mondialisée, tout fait local se répercute immédiatement ailleurs : le paysan africain subit les variations des cours du café. Un flux est un transfert de biens, de services, d'argent ou de personnes ; une délocalisation déplace une entreprise ou une activité. Une multinationale possède des filiales dans plus d'un pays."
+          }
         }
       ],
       "exercises": [
@@ -468,6 +556,30 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La présence de filiales dans plus d'un pays est le critère donné par l'activité."
+        },
+        {
+          "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p02_relier",
+          "type": "match",
+          "prompt": "Le vocabulaire de la mondialisation : relie chaque mot à sa définition.",
+          "pairs": [
+            {
+              "left": "Répercussion immédiate",
+              "right": "Caractère essentiel d'une économie mondialisée"
+            },
+            {
+              "left": "Flux",
+              "right": "Transfert de biens, d'argent ou de personnes"
+            },
+            {
+              "left": "Délocalisation",
+              "right": "Déplacer une entreprise ou une activité"
+            },
+            {
+              "left": "Multinationale",
+              "right": "Filiales dans plus d'un pays"
+            }
+          ],
+          "explanation": "Dans une économie mondialisée, tout fait local se répercute immédiatement ailleurs : le paysan africain subit les variations des cours du café. Un flux est un transfert de biens, de services, d'argent ou de personnes ; une délocalisation déplace une entreprise ou une activité. Une multinationale possède des filiales dans plus d'un pays."
         }
       ]
     },
@@ -616,6 +728,38 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Route, port, aéroport et chemin de fer installés par la colonisation sont les marqueurs de ce facteur."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le facteur colonial",
+          "stepTheme": "Retenir : relier le facteur colonial",
+          "stepBadge": "Retenir : relier le facteur colonial",
+          "paragraphText": "La colonisation a préparé les échanges mondiaux.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p03_relier",
+            "type": "match",
+            "prompt": "La colonisation, premier facteur de la mondialisation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Route, port, chemin de fer",
+                "right": "Moyens de communication coloniaux"
+              },
+              {
+                "left": "UNILEVER et SCOA",
+                "right": "Comptoirs d'entreprises européennes"
+              },
+              {
+                "left": "Découverte du monde par l'Europe",
+                "right": "Mise en contact des continents"
+              },
+              {
+                "left": "Bilan de la colonisation",
+                "right": "Négatif, mais avec des apports"
+              }
+            ],
+            "explanation": "La colonisation a mis en contact toutes les parties du monde depuis la découverte du reste du monde par l'Europe. Elle a installé routes, ports, aéroports et chemins de fer, ainsi que des filiales et comptoirs européens comme UNILEVER ou la SCOA. La leçon rappelle d'abord ses conséquences négatives sur les colonisés."
+          }
         }
       ],
       "exercises": [
@@ -696,6 +840,30 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Route, port, aéroport et chemin de fer installés par la colonisation sont les marqueurs de ce facteur."
+        },
+        {
+          "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p03_relier",
+          "type": "match",
+          "prompt": "La colonisation, premier facteur de la mondialisation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Route, port, chemin de fer",
+              "right": "Moyens de communication coloniaux"
+            },
+            {
+              "left": "UNILEVER et SCOA",
+              "right": "Comptoirs d'entreprises européennes"
+            },
+            {
+              "left": "Découverte du monde par l'Europe",
+              "right": "Mise en contact des continents"
+            },
+            {
+              "left": "Bilan de la colonisation",
+              "right": "Négatif, mais avec des apports"
+            }
+          ],
+          "explanation": "La colonisation a mis en contact toutes les parties du monde depuis la découverte du reste du monde par l'Europe. Elle a installé routes, ports, aéroports et chemins de fer, ainsi que des filiales et comptoirs européens comme UNILEVER ou la SCOA. La leçon rappelle d'abord ses conséquences négatives sur les colonisés."
         }
       ]
     },
@@ -844,6 +1012,38 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Transports et informatique sont les deux volets du facteur technologique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les innovations technologiques",
+          "stepTheme": "Retenir : relier les innovations technologiques",
+          "stepBadge": "Retenir : relier les innovations technologiques",
+          "paragraphText": "Transports et télécommunications réduisent l'espace terrestre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p04_relier",
+            "type": "match",
+            "prompt": "Les innovations technologiques, facteur de la mondialisation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Révolution des transports",
+                "right": "Surtout après la Deuxième Guerre mondiale"
+              },
+              {
+                "left": "Avion",
+                "right": "Rayon d'action et vitesse améliorés"
+              },
+              {
+                "left": "Révolution informatique",
+                "right": "Télécommunications toujours plus performantes"
+              },
+              {
+                "left": "Progrès techniques",
+                "right": "Réduction de l'espace terrestre"
+              }
+            ],
+            "explanation": "Après la Deuxième Guerre mondiale, la révolution des transports apporte des gains de productivité : avions plus rapides au plus grand rayon d'action, TGV sur terre. La révolution informatique donne des télécommunications performantes (ordinateurs, fax, satellites). Ensemble, ces progrès réduisent remarquablement l'espace terrestre."
+          }
         }
       ],
       "exercises": [
@@ -924,6 +1124,30 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Transports et informatique sont les deux volets du facteur technologique."
+        },
+        {
+          "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p04_relier",
+          "type": "match",
+          "prompt": "Les innovations technologiques, facteur de la mondialisation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Révolution des transports",
+              "right": "Surtout après la Deuxième Guerre mondiale"
+            },
+            {
+              "left": "Avion",
+              "right": "Rayon d'action et vitesse améliorés"
+            },
+            {
+              "left": "Révolution informatique",
+              "right": "Télécommunications toujours plus performantes"
+            },
+            {
+              "left": "Progrès techniques",
+              "right": "Réduction de l'espace terrestre"
+            }
+          ],
+          "explanation": "Après la Deuxième Guerre mondiale, la révolution des transports apporte des gains de productivité : avions plus rapides au plus grand rayon d'action, TGV sur terre. La révolution informatique donne des télécommunications performantes (ordinateurs, fax, satellites). Ensemble, ces progrès réduisent remarquablement l'espace terrestre."
         }
       ]
     },
@@ -1072,6 +1296,38 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L'abolition des barrières entre membres est l'effet cité, avec l'exemple des échanges internes à l'Union européenne."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la libéralisation des échanges",
+          "stepTheme": "Retenir : relier la libéralisation des échanges",
+          "stepBadge": "Retenir : relier la libéralisation des échanges",
+          "paragraphText": "Les États ont réduit peu à peu les barrières douanières.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p05_relier",
+            "type": "match",
+            "prompt": "La libéralisation des échanges du GATT à l'OMC : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Libre-échange",
+                "right": "Aucune barrière à l'entrée des produits"
+              },
+              {
+                "left": "GATT",
+                "right": "Accord sur les tarifs douaniers et le commerce"
+              },
+              {
+                "left": "Kennedy Round",
+                "right": "Négociation de 1964 à 1967"
+              },
+              {
+                "left": "OMC",
+                "right": "Organisation mondiale du commerce"
+              }
+            ],
+            "explanation": "Le libre-échange supprime les barrières à l'entrée des produits. Le GATT, créé en 1947, organise la baisse des tarifs douaniers par de grandes négociations : Kennedy Round (1964-1967), Tokyo Round (1973-1979), Uruguay Round. L'OMC, Organisation mondiale du commerce, poursuit ce mouvement."
+          }
         }
       ],
       "exercises": [
@@ -1152,6 +1408,30 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'abolition des barrières entre membres est l'effet cité, avec l'exemple des échanges internes à l'Union européenne."
+        },
+        {
+          "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p05_relier",
+          "type": "match",
+          "prompt": "La libéralisation des échanges du GATT à l'OMC : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Libre-échange",
+              "right": "Aucune barrière à l'entrée des produits"
+            },
+            {
+              "left": "GATT",
+              "right": "Accord sur les tarifs douaniers et le commerce"
+            },
+            {
+              "left": "Kennedy Round",
+              "right": "Négociation de 1964 à 1967"
+            },
+            {
+              "left": "OMC",
+              "right": "Organisation mondiale du commerce"
+            }
+          ],
+          "explanation": "Le libre-échange supprime les barrières à l'entrée des produits. Le GATT, créé en 1947, organise la baisse des tarifs douaniers par de grandes négociations : Kennedy Round (1964-1967), Tokyo Round (1973-1979), Uruguay Round. L'OMC, Organisation mondiale du commerce, poursuit ce mouvement."
         }
       ]
     }
