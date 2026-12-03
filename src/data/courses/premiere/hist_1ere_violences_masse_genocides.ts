@@ -163,6 +163,38 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La répression coloniale en Côte d'Ivoire est un exemple de violence de masse, comme le massacre des civils pendant la Deuxième Guerre mondiale."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier violence de masse et génocide",
+          "stepTheme": "Retenir : relier violence de masse et génocide",
+          "stepBadge": "Retenir : relier violence de masse et génocide",
+          "paragraphText": "Toute violence de masse n'est pas un génocide.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p01_relier",
+            "type": "match",
+            "prompt": "Les violences de masse : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Violence de masse",
+                "right": "Victimes nombreuses, non ciblées à l'avance"
+              },
+              {
+                "left": "Génocide",
+                "right": "Extermination voulue d'un groupe précis"
+              },
+              {
+                "left": "Répression coloniale en Côte d'Ivoire",
+                "right": "Exemple de violence de masse"
+              },
+              {
+                "left": "Dégâts d'une violence de masse",
+                "right": "Énormes, humains et matériels"
+              }
+            ],
+            "explanation": "Une violence de masse touche un grand nombre de personnes, généralement sans préméditation et sans viser un groupe précis au préalable ; elle cause d'énormes dégâts humains et matériels. La leçon cite la répression pendant la colonisation en Côte d'Ivoire et le massacre des civils pendant la Deuxième Guerre mondiale. Le génocide, lui, est intentionnel et vise un groupe."
+          }
         }
       ],
       "exercises": [
@@ -243,6 +275,30 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La répression coloniale en Côte d'Ivoire est un exemple de violence de masse, comme le massacre des civils pendant la Deuxième Guerre mondiale."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p01_relier",
+          "type": "match",
+          "prompt": "Les violences de masse : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Violence de masse",
+              "right": "Victimes nombreuses, non ciblées à l'avance"
+            },
+            {
+              "left": "Génocide",
+              "right": "Extermination voulue d'un groupe précis"
+            },
+            {
+              "left": "Répression coloniale en Côte d'Ivoire",
+              "right": "Exemple de violence de masse"
+            },
+            {
+              "left": "Dégâts d'une violence de masse",
+              "right": "Énormes, humains et matériels"
+            }
+          ],
+          "explanation": "Une violence de masse touche un grand nombre de personnes, généralement sans préméditation et sans viser un groupe précis au préalable ; elle cause d'énormes dégâts humains et matériels. La leçon cite la répression pendant la colonisation en Côte d'Ivoire et le massacre des civils pendant la Deuxième Guerre mondiale. Le génocide, lui, est intentionnel et vise un groupe."
         }
       ]
     },
@@ -391,6 +447,38 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Entraver les naissances au sein du groupe est l’un des trois critères distinctifs listés."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la définition du génocide",
+          "stepTheme": "Retenir : relier la définition du génocide",
+          "stepBadge": "Retenir : relier la définition du génocide",
+          "paragraphText": "Le mot génocide a un auteur, une date et des critères.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p02_relier",
+            "type": "match",
+            "prompt": "Le génocide, Lemkin et ses critères : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Raphaël Lemkin",
+                "right": "Crée le mot génocide en 1944"
+              },
+              {
+                "left": "9 décembre 1948",
+                "right": "L'ONU adopte le terme"
+              },
+              {
+                "left": "En plus de la violence de masse",
+                "right": "Intention, planification, organisation"
+              },
+              {
+                "left": "Un seul critère distinctif",
+                "right": "Suffit pour parler de génocide"
+              }
+            ],
+            "explanation": "Le Polonais Raphaël Lemkin crée le mot génocide en 1944 ; l'ONU l'adopte le 9 décembre 1948. Le génocide est une violence de masse avec en plus l'intention, la planification et l'organisation d'exterminer un groupe (race, nationalité, religion…). Un seul critère distinctif vérifié suffit."
+          }
         }
       ],
       "exercises": [
@@ -471,6 +559,30 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Entraver les naissances au sein du groupe est l’un des trois critères distinctifs listés."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p02_relier",
+          "type": "match",
+          "prompt": "Le génocide, Lemkin et ses critères : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Raphaël Lemkin",
+              "right": "Crée le mot génocide en 1944"
+            },
+            {
+              "left": "9 décembre 1948",
+              "right": "L'ONU adopte le terme"
+            },
+            {
+              "left": "En plus de la violence de masse",
+              "right": "Intention, planification, organisation"
+            },
+            {
+              "left": "Un seul critère distinctif",
+              "right": "Suffit pour parler de génocide"
+            }
+          ],
+          "explanation": "Le Polonais Raphaël Lemkin crée le mot génocide en 1944 ; l'ONU l'adopte le 9 décembre 1948. Le génocide est une violence de masse avec en plus l'intention, la planification et l'organisation d'exterminer un groupe (race, nationalité, religion…). Un seul critère distinctif vérifié suffit."
         }
       ]
     },
@@ -618,6 +730,38 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Handicapés physiques et mentaux et homosexuels sont les deux groupes de populations nommés."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les origines de la Shoah",
+          "stepTheme": "Retenir : relier les origines de la Shoah",
+          "stepBadge": "Retenir : relier les origines de la Shoah",
+          "paragraphText": "La Shoah commence par un classement idéologique des populations.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p03_relier",
+            "type": "match",
+            "prompt": "Les origines de la Shoah : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Shoah",
+                "right": "Extermination des Juifs d'Europe par les nazis"
+              },
+              {
+                "left": "Aryens",
+                "right": "Peuple germanique dit supérieur"
+              },
+              {
+                "left": "Juifs, Slaves, Tziganes",
+                "right": "Désignés ennemis irréductibles"
+              },
+              {
+                "left": "1933",
+                "right": "Début des mesures contre ces groupes"
+              }
+            ],
+            "explanation": "La Shoah est l'extermination systématique des Juifs d'Europe par l'Allemagne nazie. L'idéologie nazie désigne les Juifs, les Slaves, les Tziganes et les handicapés comme ennemis irréductibles et race inférieure, face aux Aryens présentés comme supérieurs. Les mesures contre eux commencent dès 1933, bien avant les camps de 1942."
+          }
         }
       ],
       "exercises": [
@@ -698,6 +842,30 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Handicapés physiques et mentaux et homosexuels sont les deux groupes de populations nommés."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p03_relier",
+          "type": "match",
+          "prompt": "Les origines de la Shoah : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Shoah",
+              "right": "Extermination des Juifs d'Europe par les nazis"
+            },
+            {
+              "left": "Aryens",
+              "right": "Peuple germanique dit supérieur"
+            },
+            {
+              "left": "Juifs, Slaves, Tziganes",
+              "right": "Désignés ennemis irréductibles"
+            },
+            {
+              "left": "1933",
+              "right": "Début des mesures contre ces groupes"
+            }
+          ],
+          "explanation": "La Shoah est l'extermination systématique des Juifs d'Europe par l'Allemagne nazie. L'idéologie nazie désigne les Juifs, les Slaves, les Tziganes et les handicapés comme ennemis irréductibles et race inférieure, face aux Aryens présentés comme supérieurs. Les mesures contre eux commencent dès 1933, bien avant les camps de 1942."
         }
       ]
     },
@@ -846,6 +1014,38 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Battues, mutilées, stérilisées et soumises aux travaux forcés : ce sont des traitements subis dans les camps."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les lieux de la Shoah",
+          "stepTheme": "Retenir : relier les lieux de la Shoah",
+          "stepBadge": "Retenir : relier les lieux de la Shoah",
+          "paragraphText": "La Shoah est un crime organisé, avec des lieux différents selon leur fonction.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p04_relier",
+            "type": "match",
+            "prompt": "La Shoah, un crime organisé : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Solution finale",
+                "right": "Extermination des Juifs décidée fin 1941"
+              },
+              {
+                "left": "Buchenwald",
+                "right": "Camp de concentration"
+              },
+              {
+                "left": "Auschwitz",
+                "right": "Camp d'extermination"
+              },
+              {
+                "left": "Brandebourg",
+                "right": "Centre d'euthanasie"
+              }
+            ],
+            "explanation": "La solution finale, décidée à la fin de 1941, désigne l'extermination des Juifs ; la déportation commence en 1942. La leçon distingue les camps de concentration (Buchenwald, Flossenbürg, Mauthausen), les camps d'extermination (Chelmno, Auschwitz, Majdanek) et les centres d'euthanasie (Brandebourg, Sonnenstein, Bernbourg)."
+          }
         }
       ],
       "exercises": [
@@ -926,6 +1126,30 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Battues, mutilées, stérilisées et soumises aux travaux forcés : ce sont des traitements subis dans les camps."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p04_relier",
+          "type": "match",
+          "prompt": "La Shoah, un crime organisé : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Solution finale",
+              "right": "Extermination des Juifs décidée fin 1941"
+            },
+            {
+              "left": "Buchenwald",
+              "right": "Camp de concentration"
+            },
+            {
+              "left": "Auschwitz",
+              "right": "Camp d'extermination"
+            },
+            {
+              "left": "Brandebourg",
+              "right": "Centre d'euthanasie"
+            }
+          ],
+          "explanation": "La solution finale, décidée à la fin de 1941, désigne l'extermination des Juifs ; la déportation commence en 1942. La leçon distingue les camps de concentration (Buchenwald, Flossenbürg, Mauthausen), les camps d'extermination (Chelmno, Auschwitz, Majdanek) et les centres d'euthanasie (Brandebourg, Sonnenstein, Bernbourg)."
         }
       ]
     },
@@ -1074,6 +1298,38 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le génocide des Juifs est présenté comme le plus meurtrier dans la conclusion."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le bilan de la Shoah",
+          "stepTheme": "Retenir : relier le bilan de la Shoah",
+          "stepBadge": "Retenir : relier le bilan de la Shoah",
+          "paragraphText": "Le bilan de la Shoah se lit à l'échelle de l'Europe et pays par pays.\nAvant de continuer, vérifie que tu sais relier chaque chiffre à ce qu'il mesure, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p05_relier",
+            "type": "match",
+            "prompt": "Le bilan de la Shoah : relie chaque chiffre à ce qu'il mesure.",
+            "pairs": [
+              {
+                "left": "5 978 000",
+                "right": "Juifs d'Europe morts dans les camps"
+              },
+              {
+                "left": "72 pour cent",
+                "right": "Part de la communauté juive d'Europe tuée"
+              },
+              {
+                "left": "85 pour cent",
+                "right": "Victimes en Pologne"
+              },
+              {
+                "left": "82 pour cent",
+                "right": "Victimes en Tchécoslovaquie"
+              }
+            ],
+            "explanation": "Sur 8 300 000 Juifs vivant en Europe en 1939, 5 978 000 périssent dans les camps, soit 72 pour cent de la communauté juive d'Europe. Localement, c'est 85 pour cent en Pologne, 82 pour cent en Tchécoslovaquie et presque 90 pour cent dans les pays baltes."
+          }
         }
       ],
       "exercises": [
@@ -1154,6 +1410,30 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le génocide des Juifs est présenté comme le plus meurtrier dans la conclusion."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p05_relier",
+          "type": "match",
+          "prompt": "Le bilan de la Shoah : relie chaque chiffre à ce qu'il mesure.",
+          "pairs": [
+            {
+              "left": "5 978 000",
+              "right": "Juifs d'Europe morts dans les camps"
+            },
+            {
+              "left": "72 pour cent",
+              "right": "Part de la communauté juive d'Europe tuée"
+            },
+            {
+              "left": "85 pour cent",
+              "right": "Victimes en Pologne"
+            },
+            {
+              "left": "82 pour cent",
+              "right": "Victimes en Tchécoslovaquie"
+            }
+          ],
+          "explanation": "Sur 8 300 000 Juifs vivant en Europe en 1939, 5 978 000 périssent dans les camps, soit 72 pour cent de la communauté juive d'Europe. Localement, c'est 85 pour cent en Pologne, 82 pour cent en Tchécoslovaquie et presque 90 pour cent dans les pays baltes."
         }
       ]
     },
@@ -1302,6 +1582,38 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "80 ans de prison dont 50 ans pour génocide pour Rios Montt ; la perpétuité concerne Mladic."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la lutte contre les génocides",
+          "stepTheme": "Retenir : relier la lutte contre les génocides",
+          "stepBadge": "Retenir : relier la lutte contre les génocides",
+          "paragraphText": "On lutte contre les génocides par le droit, des tribunaux et des sanctions.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p06_relier",
+            "type": "match",
+            "prompt": "La lutte et la prévention contre les génocides : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "CPI, TPIR, TPIY",
+                "right": "Tribunaux pour juger les génocides"
+              },
+              {
+                "left": "Rios Montt (mai 2013)",
+                "right": "80 ans de prison, dont 50 pour génocide"
+              },
+              {
+                "left": "Mladic",
+                "right": "Perpétuité pour le massacre de Srebrenica"
+              },
+              {
+                "left": "Sanctions prévues",
+                "right": "Peine de mort, emprisonnements"
+              }
+            ],
+            "explanation": "La lutte passe par des textes (Déclaration universelle des droits de l'homme, droit international humanitaire, conventions) et par des tribunaux : Nuremberg, la CPI, le TPIR et le TPIY. Les sanctions vont de l'emprisonnement à la perpétuité ou à la peine de mort, avec des réparations. Rios Montt a été condamné à 80 ans de prison en mai 2013, Mladic à perpétuité pour Srebrenica."
+          }
         }
       ],
       "exercises": [
@@ -1382,6 +1694,30 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "80 ans de prison dont 50 ans pour génocide pour Rios Montt ; la perpétuité concerne Mladic."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p06_relier",
+          "type": "match",
+          "prompt": "La lutte et la prévention contre les génocides : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "CPI, TPIR, TPIY",
+              "right": "Tribunaux pour juger les génocides"
+            },
+            {
+              "left": "Rios Montt (mai 2013)",
+              "right": "80 ans de prison, dont 50 pour génocide"
+            },
+            {
+              "left": "Mladic",
+              "right": "Perpétuité pour le massacre de Srebrenica"
+            },
+            {
+              "left": "Sanctions prévues",
+              "right": "Peine de mort, emprisonnements"
+            }
+          ],
+          "explanation": "La lutte passe par des textes (Déclaration universelle des droits de l'homme, droit international humanitaire, conventions) et par des tribunaux : Nuremberg, la CPI, le TPIR et le TPIY. Les sanctions vont de l'emprisonnement à la perpétuité ou à la peine de mort, avec des réparations. Rios Montt a été condamné à 80 ans de prison en mai 2013, Mladic à perpétuité pour Srebrenica."
         }
       ]
     }

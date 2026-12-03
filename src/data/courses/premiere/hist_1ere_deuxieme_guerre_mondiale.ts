@@ -162,6 +162,38 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Deux ans : c’est la durée indiquée par la leçon pour le service militaire obligatoire rétabli."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le réarmement allemand",
+          "stepTheme": "Retenir : relier le réarmement allemand",
+          "stepBadge": "Retenir : relier le réarmement allemand",
+          "paragraphText": "Hitler rejette le traité de Versailles et réarme l'Allemagne.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p01_relier",
+            "type": "match",
+            "prompt": "Le rejet du traité de Versailles et le réarmement allemand : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Conférence de désarmement de 1933",
+                "right": "Boycottée par Hitler"
+              },
+              {
+                "left": "7 mars 1936",
+                "right": "Remilitarisation de la Rhénanie"
+              },
+              {
+                "left": "6600 avions",
+                "right": "Aviation allemande en 1938"
+              },
+              {
+                "left": "Service militaire obligatoire",
+                "right": "Rétabli à deux ans"
+              }
+            ],
+            "explanation": "Hitler boycotte la conférence de désarmement de 1933 et rétablit le service militaire obligatoire à deux ans. L'aviation militaire passe à plus de 4000 avions en 1936 et 6600 en 1938. Le 7 mars 1936, il remilitarise la Rhénanie."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Deux ans : c’est la durée indiquée par la leçon pour le service militaire obligatoire rétabli."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p01_relier",
+          "type": "match",
+          "prompt": "Le rejet du traité de Versailles et le réarmement allemand : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Conférence de désarmement de 1933",
+              "right": "Boycottée par Hitler"
+            },
+            {
+              "left": "7 mars 1936",
+              "right": "Remilitarisation de la Rhénanie"
+            },
+            {
+              "left": "6600 avions",
+              "right": "Aviation allemande en 1938"
+            },
+            {
+              "left": "Service militaire obligatoire",
+              "right": "Rétabli à deux ans"
+            }
+          ],
+          "explanation": "Hitler boycotte la conférence de désarmement de 1933 et rétablit le service militaire obligatoire à deux ans. L'aviation militaire passe à plus de 4000 avions en 1936 et 6600 en 1938. Le 7 mars 1936, il remilitarise la Rhénanie."
         }
       ]
     },
@@ -390,6 +446,38 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "107 sièges : c’est le résultat législatif cité par la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la crise et l'arrivée des nazis",
+          "stepTheme": "Retenir : relier la crise et l'arrivée des nazis",
+          "stepBadge": "Retenir : relier la crise et l'arrivée des nazis",
+          "paragraphText": "La crise de 1929 ouvre la voie au parti nazi.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p02_relier",
+            "type": "match",
+            "prompt": "La crise de 1929 et la montée du nazisme : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "24 octobre 1929",
+                "right": "Crash boursier de New York"
+              },
+              {
+                "left": "6 millions",
+                "right": "Chômeurs en Allemagne"
+              },
+              {
+                "left": "107 sièges",
+                "right": "Percée du parti nazi aux législatives"
+              },
+              {
+                "left": "30 janvier 1933",
+                "right": "Arrivée d'Hitler au pouvoir"
+              }
+            ],
+            "explanation": "La crise part du crash boursier de New York du 24 octobre 1929. Le retrait des capitaux américains plonge l'Allemagne dans le chômage : 6 millions de chômeurs. Le parti nazi obtient 107 sièges aux législatives, et Hitler, nommé chancelier, arrive au pouvoir le 30 janvier 1933."
+          }
         }
       ],
       "exercises": [
@@ -470,6 +558,30 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "107 sièges : c’est le résultat législatif cité par la leçon."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p02_relier",
+          "type": "match",
+          "prompt": "La crise de 1929 et la montée du nazisme : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "24 octobre 1929",
+              "right": "Crash boursier de New York"
+            },
+            {
+              "left": "6 millions",
+              "right": "Chômeurs en Allemagne"
+            },
+            {
+              "left": "107 sièges",
+              "right": "Percée du parti nazi aux législatives"
+            },
+            {
+              "left": "30 janvier 1933",
+              "right": "Arrivée d'Hitler au pouvoir"
+            }
+          ],
+          "explanation": "La crise part du crash boursier de New York du 24 octobre 1929. Le retrait des capitaux américains plonge l'Allemagne dans le chômage : 6 millions de chômeurs. Le parti nazi obtient 107 sièges aux législatives, et Hitler, nommé chancelier, arrive au pouvoir le 30 janvier 1933."
         }
       ]
     },
@@ -618,6 +730,38 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "12 mars 1938 pour l’Anschluss ; le 7 mars 1936 concerne la Rhénanie."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'espace vital et les annexions",
+          "stepTheme": "Retenir : relier l'espace vital et les annexions",
+          "stepBadge": "Retenir : relier l'espace vital et les annexions",
+          "paragraphText": "Au nom de l'espace vital, Hitler annexe des territoires.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p03_relier",
+            "type": "match",
+            "prompt": "L'espace vital, les annexions et l'Axe : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Espace vital",
+                "right": "Territoire voulu pour les Allemands"
+              },
+              {
+                "left": "Anschluss (12 mars 1938)",
+                "right": "Annexion de l'Autriche"
+              },
+              {
+                "left": "Sudètes",
+                "right": "Germanophones de Tchécoslovaquie"
+              },
+              {
+                "left": "Fascisme",
+                "right": "Régime de Mussolini en Italie"
+              }
+            ],
+            "explanation": "Hitler veut créer un espace vital pour les Allemands, qu'il présente comme la race aryenne. Le 12 mars 1938, il annexe l'Autriche (Anschluss), puis en octobre 1938 il exige les Sudètes, populations d'origine allemande de Tchécoslovaquie. L'Allemagne nazie, l'Italie fasciste de Mussolini et le Japon forment l'Axe."
+          }
         }
       ],
       "exercises": [
@@ -698,6 +842,30 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "12 mars 1938 pour l’Anschluss ; le 7 mars 1936 concerne la Rhénanie."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p03_relier",
+          "type": "match",
+          "prompt": "L'espace vital, les annexions et l'Axe : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Espace vital",
+              "right": "Territoire voulu pour les Allemands"
+            },
+            {
+              "left": "Anschluss (12 mars 1938)",
+              "right": "Annexion de l'Autriche"
+            },
+            {
+              "left": "Sudètes",
+              "right": "Germanophones de Tchécoslovaquie"
+            },
+            {
+              "left": "Fascisme",
+              "right": "Régime de Mussolini en Italie"
+            }
+          ],
+          "explanation": "Hitler veut créer un espace vital pour les Allemands, qu'il présente comme la race aryenne. Le 12 mars 1938, il annexe l'Autriche (Anschluss), puis en octobre 1938 il exige les Sudètes, populations d'origine allemande de Tchécoslovaquie. L'Allemagne nazie, l'Italie fasciste de Mussolini et le Japon forment l'Axe."
         }
       ]
     },
@@ -846,6 +1014,38 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La non-adhésion des États-Unis limite l’action de la SDN, selon la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la passivité des démocraties",
+          "stepTheme": "Retenir : relier la passivité des démocraties",
+          "stepBadge": "Retenir : relier la passivité des démocraties",
+          "paragraphText": "Face aux agressions fascistes, aucun front uni ne se forme.\nAvant de continuer, vérifie que tu sais relier chaque acteur à son attitude, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p04_relier",
+            "type": "match",
+            "prompt": "La passivité des démocraties face aux agressions fascistes : relie chaque acteur à son attitude.",
+            "pairs": [
+              {
+                "left": "Démocraties européennes",
+                "right": "Restent sans réaction"
+              },
+              {
+                "left": "États-Unis",
+                "right": "Ne veulent plus intervenir depuis 1929"
+              },
+              {
+                "left": "URSS",
+                "right": "Tenue à l'écart à cause du communisme"
+              },
+              {
+                "left": "SDN",
+                "right": "Affaiblie par l'absence américaine"
+              }
+            ],
+            "explanation": "Les démocraties européennes restent passives. Depuis la crise de 1929, les États-Unis ne veulent plus intervenir dans les affaires du monde et n'ont pas adhéré à la SDN, ce qui limite son action. Les Occidentaux se méfient de l'URSS communiste : aucun front commun ne se forme contre le fascisme."
+          }
         }
       ],
       "exercises": [
@@ -926,6 +1126,30 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La non-adhésion des États-Unis limite l’action de la SDN, selon la leçon."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p04_relier",
+          "type": "match",
+          "prompt": "La passivité des démocraties face aux agressions fascistes : relie chaque acteur à son attitude.",
+          "pairs": [
+            {
+              "left": "Démocraties européennes",
+              "right": "Restent sans réaction"
+            },
+            {
+              "left": "États-Unis",
+              "right": "Ne veulent plus intervenir depuis 1929"
+            },
+            {
+              "left": "URSS",
+              "right": "Tenue à l'écart à cause du communisme"
+            },
+            {
+              "left": "SDN",
+              "right": "Affaiblie par l'absence américaine"
+            }
+          ],
+          "explanation": "Les démocraties européennes restent passives. Depuis la crise de 1929, les États-Unis ne veulent plus intervenir dans les affaires du monde et n'ont pas adhéré à la SDN, ce qui limite son action. Les Occidentaux se méfient de l'URSS communiste : aucun front commun ne se forme contre le fascisme."
         }
       ]
     },
@@ -1074,6 +1298,38 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "1937 pour l’adhésion italienne au pacte Anti-Komintern, d’après la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les pactes et les camps",
+          "stepTheme": "Retenir : relier les pactes et les camps",
+          "stepBadge": "Retenir : relier les pactes et les camps",
+          "paragraphText": "Avant la guerre, des pactes forment l'Axe face aux futurs Alliés.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p05_relier",
+            "type": "match",
+            "prompt": "La formation des alliances avant la Deuxième Guerre mondiale : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Pacte d'acier",
+                "right": "Pacte militaire offensif de mai 1939"
+              },
+              {
+                "left": "Axe Rome-Berlin",
+                "right": "Union proclamée en novembre 1936"
+              },
+              {
+                "left": "Pacte Anti-Komintern",
+                "right": "Japon et Allemagne, puis l'Italie"
+              },
+              {
+                "left": "Winston Churchill",
+                "right": "Royaume-Uni, dans le camp des Alliés"
+              }
+            ],
+            "explanation": "L'axe Rome-Berlin est proclamé en novembre 1936 ; le pacte d'acier, signé le 22 mai 1939, est un pacte militaire offensif entre l'Allemagne et l'Italie. Le pacte Anti-Komintern lie le Japon et l'Allemagne, et l'Italie y adhère en 1937. Face à l'Axe (Hitler, Mussolini, Hirohito), les Alliés réunissent Churchill, de Gaulle, Staline et Roosevelt."
+          }
         }
       ],
       "exercises": [
@@ -1154,6 +1410,30 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "1937 pour l’adhésion italienne au pacte Anti-Komintern, d’après la leçon."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p05_relier",
+          "type": "match",
+          "prompt": "La formation des alliances avant la Deuxième Guerre mondiale : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Pacte d'acier",
+              "right": "Pacte militaire offensif de mai 1939"
+            },
+            {
+              "left": "Axe Rome-Berlin",
+              "right": "Union proclamée en novembre 1936"
+            },
+            {
+              "left": "Pacte Anti-Komintern",
+              "right": "Japon et Allemagne, puis l'Italie"
+            },
+            {
+              "left": "Winston Churchill",
+              "right": "Royaume-Uni, dans le camp des Alliés"
+            }
+          ],
+          "explanation": "L'axe Rome-Berlin est proclamé en novembre 1936 ; le pacte d'acier, signé le 22 mai 1939, est un pacte militaire offensif entre l'Allemagne et l'Italie. Le pacte Anti-Komintern lie le Japon et l'Allemagne, et l'Italie y adhère en 1937. Face à l'Axe (Hitler, Mussolini, Hirohito), les Alliés réunissent Churchill, de Gaulle, Staline et Roosevelt."
         }
       ]
     },
@@ -1302,6 +1582,38 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Intervention américaine et implication africaine rendent la guerre mondiale, selon la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le déclenchement de la guerre",
+          "stepTheme": "Retenir : relier le déclenchement de la guerre",
+          "stepBadge": "Retenir : relier le déclenchement de la guerre",
+          "paragraphText": "La crise polonaise de 1939 déclenche la guerre.\nAvant de continuer, vérifie que tu sais relier chaque date ou lieu à l'événement, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p06_relier",
+            "type": "match",
+            "prompt": "La crise polonaise et le déclenchement de la guerre : relie chaque date ou lieu à l'événement.",
+            "pairs": [
+              {
+                "left": "Dantzig",
+                "right": "Retour exigé par Hitler, simple prétexte"
+              },
+              {
+                "left": "Août 1939",
+                "right": "Pacte germano-soviétique"
+              },
+              {
+                "left": "1er septembre 1939",
+                "right": "Invasion de la Pologne"
+              },
+              {
+                "left": "3 septembre 1939",
+                "right": "La France et l'Angleterre déclarent la guerre"
+              }
+            ],
+            "explanation": "Hitler exige le retour de Dantzig et un passage à travers le corridor polonais. En août 1939, il signe avec l'URSS un pacte de non-agression qui prévoit le partage de la Pologne. Il envahit la Pologne le 1er septembre 1939 ; la France et l'Angleterre déclarent la guerre à l'Allemagne le 3 septembre."
+          }
         }
       ],
       "exercises": [
@@ -1382,6 +1694,30 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Intervention américaine et implication africaine rendent la guerre mondiale, selon la leçon."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p06_relier",
+          "type": "match",
+          "prompt": "La crise polonaise et le déclenchement de la guerre : relie chaque date ou lieu à l'événement.",
+          "pairs": [
+            {
+              "left": "Dantzig",
+              "right": "Retour exigé par Hitler, simple prétexte"
+            },
+            {
+              "left": "Août 1939",
+              "right": "Pacte germano-soviétique"
+            },
+            {
+              "left": "1er septembre 1939",
+              "right": "Invasion de la Pologne"
+            },
+            {
+              "left": "3 septembre 1939",
+              "right": "La France et l'Angleterre déclarent la guerre"
+            }
+          ],
+          "explanation": "Hitler exige le retour de Dantzig et un passage à travers le corridor polonais. En août 1939, il signe avec l'URSS un pacte de non-agression qui prévoit le partage de la Pologne. Il envahit la Pologne le 1er septembre 1939 ; la France et l'Angleterre déclarent la guerre à l'Allemagne le 3 septembre."
         }
       ]
     },
@@ -1530,6 +1866,38 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Nagasaki le 9 août 1945, trois jours après Hiroshima le 6 août."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le bilan humain",
+          "stepTheme": "Retenir : relier le bilan humain",
+          "stepBadge": "Retenir : relier le bilan humain",
+          "paragraphText": "La Deuxième Guerre mondiale est un immense traumatisme humain.\nAvant de continuer, vérifie que tu sais relier chaque chiffre à ce qu'il mesure, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p07_relier",
+            "type": "match",
+            "prompt": "Le bilan humain de la Deuxième Guerre mondiale : relie chaque chiffre à ce qu'il mesure.",
+            "pairs": [
+              {
+                "left": "50 à 60 millions",
+                "right": "Morts de la guerre dans le monde"
+              },
+              {
+                "left": "20 millions",
+                "right": "Morts en URSS"
+              },
+              {
+                "left": "30 millions",
+                "right": "Déplacés de guerre"
+              },
+              {
+                "left": "60000 morts",
+                "right": "Hiroshima, le 6 août 1945"
+              }
+            ],
+            "explanation": "La guerre fait entre 50 et 60 millions de morts, six fois plus que la première, dont la moitié de civils. L'URSS compte 20 millions de morts, l'Allemagne 2 millions et la France 1,4 million. On compte aussi 30 millions de déplacés. Hiroshima a 60000 morts le 6 août 1945, Nagasaki 40000 le 9 août."
+          }
         }
       ],
       "exercises": [
@@ -1610,6 +1978,30 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Nagasaki le 9 août 1945, trois jours après Hiroshima le 6 août."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p07_relier",
+          "type": "match",
+          "prompt": "Le bilan humain de la Deuxième Guerre mondiale : relie chaque chiffre à ce qu'il mesure.",
+          "pairs": [
+            {
+              "left": "50 à 60 millions",
+              "right": "Morts de la guerre dans le monde"
+            },
+            {
+              "left": "20 millions",
+              "right": "Morts en URSS"
+            },
+            {
+              "left": "30 millions",
+              "right": "Déplacés de guerre"
+            },
+            {
+              "left": "60000 morts",
+              "right": "Hiroshima, le 6 août 1945"
+            }
+          ],
+          "explanation": "La guerre fait entre 50 et 60 millions de morts, six fois plus que la première, dont la moitié de civils. L'URSS compte 20 millions de morts, l'Allemagne 2 millions et la France 1,4 million. On compte aussi 30 millions de déplacés. Hiroshima a 60000 morts le 6 août 1945, Nagasaki 40000 le 9 août."
         }
       ]
     },
@@ -1758,6 +2150,38 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les deux tiers des stocks d’or mondiaux : c’est la part attribuée aux Américains par la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les destructions matérielles",
+          "stepTheme": "Retenir : relier les destructions matérielles",
+          "stepBadge": "Retenir : relier les destructions matérielles",
+          "paragraphText": "La guerre ruine l'Europe pendant que d'autres puissances dominent.\nAvant de continuer, vérifie que tu sais relier chaque chiffre à ce qu'il mesure, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p08_relier",
+            "type": "match",
+            "prompt": "Les conséquences matérielles et économiques de la Deuxième Guerre mondiale : relie chaque chiffre à ce qu'il mesure.",
+            "pairs": [
+              {
+                "left": "1700 villes",
+                "right": "Détruites en URSS"
+              },
+              {
+                "left": "300000 maisons",
+                "right": "Complètement détruites en France"
+              },
+              {
+                "left": "10000 ponts",
+                "right": "Endommagés en France"
+              },
+              {
+                "left": "Deux tiers des stocks d'or",
+                "right": "Détenus par les Américains"
+              }
+            ],
+            "explanation": "L'URSS compte 1700 villes détruites, 6 millions de maisons et 70000 villages. La France a 300000 maisons complètement détruites, 37000 km de voies ferrées et 10000 ponts endommagés. L'Europe décline, tandis que les Américains détiennent les deux tiers des stocks d'or du monde."
+          }
         }
       ],
       "exercises": [
@@ -1838,6 +2262,30 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les deux tiers des stocks d’or mondiaux : c’est la part attribuée aux Américains par la leçon."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p08_relier",
+          "type": "match",
+          "prompt": "Les conséquences matérielles et économiques de la Deuxième Guerre mondiale : relie chaque chiffre à ce qu'il mesure.",
+          "pairs": [
+            {
+              "left": "1700 villes",
+              "right": "Détruites en URSS"
+            },
+            {
+              "left": "300000 maisons",
+              "right": "Complètement détruites en France"
+            },
+            {
+              "left": "10000 ponts",
+              "right": "Endommagés en France"
+            },
+            {
+              "left": "Deux tiers des stocks d'or",
+              "right": "Détenus par les Américains"
+            }
+          ],
+          "explanation": "L'URSS compte 1700 villes détruites, 6 millions de maisons et 70000 villages. La France a 300000 maisons complètement détruites, 37000 km de voies ferrées et 10000 ponts endommagés. L'Europe décline, tandis que les Américains détiennent les deux tiers des stocks d'or du monde."
         }
       ]
     },
@@ -1986,6 +2434,38 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L’effondrement des régimes fascistes est une conséquence, tandis que Rhénanie, Anschluss et montée nazie sont des causes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le nouvel ordre mondial",
+          "stepTheme": "Retenir : relier le nouvel ordre mondial",
+          "stepBadge": "Retenir : relier le nouvel ordre mondial",
+          "paragraphText": "Après 1945, le monde se réorganise.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p09_relier",
+            "type": "match",
+            "prompt": "Le nouvel ordre politique mondial après 1945 : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "ONU",
+                "right": "Créée à San Francisco en 1945"
+              },
+              {
+                "left": "Procès de Nuremberg",
+                "right": "Les nazis jugés pour crimes de guerre"
+              },
+              {
+                "left": "Berlin",
+                "right": "Divisé en quatre zones d'occupation"
+              },
+              {
+                "left": "États-Unis et URSS",
+                "right": "Les deux superpuissances"
+              }
+            ],
+            "explanation": "L'ONU est créée par les vainqueurs à San Francisco en 1945 pour maintenir la paix ; elle remplace la SDN de l'après 1918. Les nazis sont jugés à Nuremberg de novembre 1945 à octobre 1946. Berlin est divisé entre les États-Unis, la France, l'URSS et la Grande-Bretagne. Les États-Unis et l'URSS deviennent les deux superpuissances."
+          }
         }
       ],
       "exercises": [
@@ -2066,6 +2546,30 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L’effondrement des régimes fascistes est une conséquence, tandis que Rhénanie, Anschluss et montée nazie sont des causes."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p09_relier",
+          "type": "match",
+          "prompt": "Le nouvel ordre politique mondial après 1945 : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "ONU",
+              "right": "Créée à San Francisco en 1945"
+            },
+            {
+              "left": "Procès de Nuremberg",
+              "right": "Les nazis jugés pour crimes de guerre"
+            },
+            {
+              "left": "Berlin",
+              "right": "Divisé en quatre zones d'occupation"
+            },
+            {
+              "left": "États-Unis et URSS",
+              "right": "Les deux superpuissances"
+            }
+          ],
+          "explanation": "L'ONU est créée par les vainqueurs à San Francisco en 1945 pour maintenir la paix ; elle remplace la SDN de l'après 1918. Les nazis sont jugés à Nuremberg de novembre 1945 à octobre 1946. Berlin est divisé entre les États-Unis, la France, l'URSS et la Grande-Bretagne. Les États-Unis et l'URSS deviennent les deux superpuissances."
         }
       ]
     }

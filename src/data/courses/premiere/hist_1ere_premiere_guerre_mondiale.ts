@@ -162,6 +162,38 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La leçon date la perte de l’Alsace-Lorraine à la bataille de Sedan en 1870."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les rivalités territoriales",
+          "stepTheme": "Retenir : relier les rivalités territoriales",
+          "stepBadge": "Retenir : relier les rivalités territoriales",
+          "paragraphText": "Avant 1914, chaque grande puissance revendique un territoire tenu par une autre.\nAvant de continuer, vérifie que tu sais relier chaque territoire à la rivalité qu'il provoque, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p01_relier",
+            "type": "match",
+            "prompt": "Les rivalités politiques et territoriales avant 1914 : relie chaque territoire à la rivalité qu'il provoque.",
+            "pairs": [
+              {
+                "left": "Maroc (1905-1911)",
+                "right": "Rivalité entre la France et l'Allemagne"
+              },
+              {
+                "left": "Balkans (1909)",
+                "right": "Tension entre Russie et Autriche-Hongrie"
+              },
+              {
+                "left": "Bosphore et Dardanelles",
+                "right": "Voie de la Russie vers la Méditerranée"
+              },
+              {
+                "left": "Alsace-Lorraine",
+                "right": "Revendiquée par la France à l'Allemagne"
+              }
+            ],
+            "explanation": "De 1905 à 1911, la France et l'Allemagne se disputent le Maroc. En 1909, la Russie et l'Autriche-Hongrie s'opposent au sujet des Balkans. La Russie convoite les détroits du Bosphore et des Dardanelles pour accéder à la Méditerranée. La France réclame l'Alsace-Lorraine, perdue après Sedan ; l'Italie, elle, réclame les terres irrédentes."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La leçon date la perte de l’Alsace-Lorraine à la bataille de Sedan en 1870."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p01_relier",
+          "type": "match",
+          "prompt": "Les rivalités politiques et territoriales avant 1914 : relie chaque territoire à la rivalité qu'il provoque.",
+          "pairs": [
+            {
+              "left": "Maroc (1905-1911)",
+              "right": "Rivalité entre la France et l'Allemagne"
+            },
+            {
+              "left": "Balkans (1909)",
+              "right": "Tension entre Russie et Autriche-Hongrie"
+            },
+            {
+              "left": "Bosphore et Dardanelles",
+              "right": "Voie de la Russie vers la Méditerranée"
+            },
+            {
+              "left": "Alsace-Lorraine",
+              "right": "Revendiquée par la France à l'Allemagne"
+            }
+          ],
+          "explanation": "De 1905 à 1911, la France et l'Allemagne se disputent le Maroc. En 1909, la Russie et l'Autriche-Hongrie s'opposent au sujet des Balkans. La Russie convoite les détroits du Bosphore et des Dardanelles pour accéder à la Méditerranée. La France réclame l'Alsace-Lorraine, perdue après Sedan ; l'Italie, elle, réclame les terres irrédentes."
         }
       ]
     },
@@ -389,6 +445,38 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Inonder le marché de sa production industrielle est l’action attribuée à l’Allemagne dans la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les rivalités économiques",
+          "stepTheme": "Retenir : relier les rivalités économiques",
+          "stepBadge": "Retenir : relier les rivalités économiques",
+          "paragraphText": "La concurrence industrielle entre l'Angleterre et l'Allemagne devient une cause de guerre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p02_relier",
+            "type": "match",
+            "prompt": "Les rivalités économiques avant 1914 : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Weltpolitik",
+                "right": "Politique mondiale expansionniste allemande"
+              },
+              {
+                "left": "Jusqu'en 1900",
+                "right": "Monopole industriel de l'Angleterre"
+              },
+              {
+                "left": "À partir de 1906",
+                "right": "L'Angleterre perd son monopole"
+              },
+              {
+                "left": "Concurrence économique",
+                "right": "Cause lointaine de la guerre"
+              }
+            ],
+            "explanation": "La weltpolitik est la politique expansionniste de l'Allemagne. Jusqu'en 1900, l'Angleterre domine le marché mondial ; à partir de 1906, elle perd ce monopole au profit de l'Allemagne, qui inonde le marché de sa production. Cette concurrence est une cause lointaine de la guerre."
+          }
         }
       ],
       "exercises": [
@@ -469,6 +557,30 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Inonder le marché de sa production industrielle est l’action attribuée à l’Allemagne dans la leçon."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p02_relier",
+          "type": "match",
+          "prompt": "Les rivalités économiques avant 1914 : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Weltpolitik",
+              "right": "Politique mondiale expansionniste allemande"
+            },
+            {
+              "left": "Jusqu'en 1900",
+              "right": "Monopole industriel de l'Angleterre"
+            },
+            {
+              "left": "À partir de 1906",
+              "right": "L'Angleterre perd son monopole"
+            },
+            {
+              "left": "Concurrence économique",
+              "right": "Cause lointaine de la guerre"
+            }
+          ],
+          "explanation": "La weltpolitik est la politique expansionniste de l'Allemagne. Jusqu'en 1900, l'Angleterre domine le marché mondial ; à partir de 1906, elle perd ce monopole au profit de l'Allemagne, qui inonde le marché de sa production. Cette concurrence est une cause lointaine de la guerre."
         }
       ]
     },
@@ -617,6 +729,38 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "64 cuirassés pour la Grande-Bretagne contre 40 pour l’Allemagne : ce sont les chiffres de la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier alliances et armements",
+          "stepTheme": "Retenir : relier alliances et armements",
+          "stepBadge": "Retenir : relier alliances et armements",
+          "paragraphText": "Deux blocs rivaux se forment et s'arment sans cesse.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p03_relier",
+            "type": "match",
+            "prompt": "Les alliances et la course aux armements avant 1914 : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Triple Alliance",
+                "right": "Allemagne, Autriche-Hongrie, Italie"
+              },
+              {
+                "left": "Triple Entente",
+                "right": "France, Royaume-Uni, Russie"
+              },
+              {
+                "left": "Systèmes défensifs",
+                "right": "Intervenir si un membre est attaqué"
+              },
+              {
+                "left": "Grande-Bretagne",
+                "right": "64 cuirassés contre 40 pour l'Allemagne"
+              }
+            ],
+            "explanation": "La Triple Alliance (1879-1882) réunit l'Allemagne, l'Autriche-Hongrie et l'Italie ; la Triple Entente réunit la France, le Royaume-Uni et la Russie. Ces alliances défensives obligent à intervenir si un membre est attaqué. La course aux armements suit : 1 200 000 soldats russes, 64 cuirassés britanniques contre 40 allemands, la meilleure artillerie pour l'Autriche-Hongrie."
+          }
         }
       ],
       "exercises": [
@@ -697,6 +841,30 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "64 cuirassés pour la Grande-Bretagne contre 40 pour l’Allemagne : ce sont les chiffres de la leçon."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p03_relier",
+          "type": "match",
+          "prompt": "Les alliances et la course aux armements avant 1914 : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Triple Alliance",
+              "right": "Allemagne, Autriche-Hongrie, Italie"
+            },
+            {
+              "left": "Triple Entente",
+              "right": "France, Royaume-Uni, Russie"
+            },
+            {
+              "left": "Systèmes défensifs",
+              "right": "Intervenir si un membre est attaqué"
+            },
+            {
+              "left": "Grande-Bretagne",
+              "right": "64 cuirassés contre 40 pour l'Allemagne"
+            }
+          ],
+          "explanation": "La Triple Alliance (1879-1882) réunit l'Allemagne, l'Autriche-Hongrie et l'Italie ; la Triple Entente réunit la France, le Royaume-Uni et la Russie. Ces alliances défensives obligent à intervenir si un membre est attaqué. La course aux armements suit : 1 200 000 soldats russes, 64 cuirassés britanniques contre 40 allemands, la meilleure artillerie pour l'Autriche-Hongrie."
         }
       ]
     },
@@ -845,6 +1013,38 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La leçon cite les tutelles allemande, russe et austro-hongroise pour les Polonais."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les agitations nationalistes",
+          "stepTheme": "Retenir : relier les agitations nationalistes",
+          "stepBadge": "Retenir : relier les agitations nationalistes",
+          "paragraphText": "Des peuples soumis à un empire veulent former leur propre État.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p04_relier",
+            "type": "match",
+            "prompt": "Les agitations nationalistes avant 1914 : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Serbes",
+                "right": "Un État rassemblant les Slaves des Balkans"
+              },
+              {
+                "left": "Polonais",
+                "right": "Tutelle allemande, russe et austro-hongroise"
+              },
+              {
+                "left": "Fusion de 1867",
+                "right": "Autriche-Hongrie aux peuples très divers"
+              },
+              {
+                "left": "Agitations nationalistes",
+                "right": "Classées parmi les causes immédiates"
+              }
+            ],
+            "explanation": "Les Serbes veulent s'affranchir de l'Autriche-Hongrie et créer un État rassemblant Croates, Bosniaques, Serbes et Slovènes. Les Polonais veulent se libérer d'une triple tutelle. La fusion de 1867 réunit dans l'Autriche-Hongrie des peuples d'origines diverses. La leçon place les agitations nationalistes parmi les causes immédiates, et les rivalités économiques parmi les causes lointaines."
+          }
         }
       ],
       "exercises": [
@@ -925,6 +1125,30 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La leçon cite les tutelles allemande, russe et austro-hongroise pour les Polonais."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p04_relier",
+          "type": "match",
+          "prompt": "Les agitations nationalistes avant 1914 : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Serbes",
+              "right": "Un État rassemblant les Slaves des Balkans"
+            },
+            {
+              "left": "Polonais",
+              "right": "Tutelle allemande, russe et austro-hongroise"
+            },
+            {
+              "left": "Fusion de 1867",
+              "right": "Autriche-Hongrie aux peuples très divers"
+            },
+            {
+              "left": "Agitations nationalistes",
+              "right": "Classées parmi les causes immédiates"
+            }
+          ],
+          "explanation": "Les Serbes veulent s'affranchir de l'Autriche-Hongrie et créer un État rassemblant Croates, Bosniaques, Serbes et Slovènes. Les Polonais veulent se libérer d'une triple tutelle. La fusion de 1867 réunit dans l'Autriche-Hongrie des peuples d'origines diverses. La leçon place les agitations nationalistes parmi les causes immédiates, et les rivalités économiques parmi les causes lointaines."
         }
       ]
     },
@@ -1073,6 +1297,38 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Gavrilo Princip, étudiant bosniaque de 19 ans, membre de la Main noire."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'attentat de Sarajevo",
+          "stepTheme": "Retenir : relier l'attentat de Sarajevo",
+          "stepBadge": "Retenir : relier l'attentat de Sarajevo",
+          "paragraphText": "L'attentat du 28 juin 1914 déclenche la crise.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p05_relier",
+            "type": "match",
+            "prompt": "L'attentat de Sarajevo et ses suites : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "François Ferdinand",
+                "right": "Héritier d'Autriche-Hongrie assassiné"
+              },
+              {
+                "left": "Gavrilo Princip",
+                "right": "Étudiant de 19 ans, auteur de l'attentat"
+              },
+              {
+                "left": "Main noire",
+                "right": "Organisation secrète de nationalistes serbes"
+              },
+              {
+                "left": "Ultimatum",
+                "right": "Adressé par l'Autriche-Hongrie à la Serbie"
+              }
+            ],
+            "explanation": "Le 28 juin 1914 à Sarajevo, l'archiduc François Ferdinand est assassiné par Gavrilo Princip, étudiant de 19 ans membre de la Main noire. L'Autriche-Hongrie adresse un ultimatum à la Serbie, puis le jeu des alliances généralise la guerre début août 1914."
+          }
         }
       ],
       "exercises": [
@@ -1153,6 +1409,30 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Gavrilo Princip, étudiant bosniaque de 19 ans, membre de la Main noire."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p05_relier",
+          "type": "match",
+          "prompt": "L'attentat de Sarajevo et ses suites : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "François Ferdinand",
+              "right": "Héritier d'Autriche-Hongrie assassiné"
+            },
+            {
+              "left": "Gavrilo Princip",
+              "right": "Étudiant de 19 ans, auteur de l'attentat"
+            },
+            {
+              "left": "Main noire",
+              "right": "Organisation secrète de nationalistes serbes"
+            },
+            {
+              "left": "Ultimatum",
+              "right": "Adressé par l'Autriche-Hongrie à la Serbie"
+            }
+          ],
+          "explanation": "Le 28 juin 1914 à Sarajevo, l'archiduc François Ferdinand est assassiné par Gavrilo Princip, étudiant de 19 ans membre de la Main noire. L'Autriche-Hongrie adresse un ultimatum à la Serbie, puis le jeu des alliances généralise la guerre début août 1914."
         }
       ]
     },
@@ -1301,6 +1581,38 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La France illustre les pertes dans la population active, présentées comme les plus lourdes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le bilan humain et économique",
+          "stepTheme": "Retenir : relier le bilan humain et économique",
+          "stepBadge": "Retenir : relier le bilan humain et économique",
+          "paragraphText": "La guerre laisse un désastre humain et une Europe ruinée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p06_relier",
+            "type": "match",
+            "prompt": "Le bilan humain et économique de la Première Guerre mondiale : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "8,5 millions",
+                "right": "Morts en Europe, militaires et civils"
+              },
+              {
+                "left": "20 millions",
+                "right": "Mutilés et blessés"
+              },
+              {
+                "left": "Crise de sous-production",
+                "right": "Chute de la production agricole et industrielle"
+              },
+              {
+                "left": "États-Unis et Japon",
+                "right": "Prennent le premier rang à l'Europe"
+              }
+            ],
+            "explanation": "La guerre fait 8,5 millions de morts en Europe et 20 millions de mutilés et de blessés ; la population active masculine est la plus touchée. L'Europe ruinée connaît une crise de sous-production et s'endette : elle perd le premier rang au profit des États-Unis et du Japon."
+          }
         }
       ],
       "exercises": [
@@ -1381,6 +1693,30 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La France illustre les pertes dans la population active, présentées comme les plus lourdes."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p06_relier",
+          "type": "match",
+          "prompt": "Le bilan humain et économique de la Première Guerre mondiale : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "8,5 millions",
+              "right": "Morts en Europe, militaires et civils"
+            },
+            {
+              "left": "20 millions",
+              "right": "Mutilés et blessés"
+            },
+            {
+              "left": "Crise de sous-production",
+              "right": "Chute de la production agricole et industrielle"
+            },
+            {
+              "left": "États-Unis et Japon",
+              "right": "Prennent le premier rang à l'Europe"
+            }
+          ],
+          "explanation": "La guerre fait 8,5 millions de morts en Europe et 20 millions de mutilés et de blessés ; la population active masculine est la plus touchée. L'Europe ruinée connaît une crise de sous-production et s'endette : elle perd le premier rang au profit des États-Unis et du Japon."
         }
       ]
     },
@@ -1529,6 +1865,38 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le Togo fait partie des colonies africaines perdues par l’Allemagne selon la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les conséquences politiques",
+          "stepTheme": "Retenir : relier les conséquences politiques",
+          "stepBadge": "Retenir : relier les conséquences politiques",
+          "paragraphText": "La paix redessine la carte et crée une organisation internationale.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p07_relier",
+            "type": "match",
+            "prompt": "Les conséquences politiques de la Première Guerre mondiale : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Diktat",
+                "right": "Nom allemand du traité de Versailles"
+              },
+              {
+                "left": "132 milliards de marks-or",
+                "right": "Réparations imposées à l'Allemagne"
+              },
+              {
+                "left": "SDN",
+                "right": "Créée en 1920 à l'initiative de Wilson"
+              },
+              {
+                "left": "Togo et Cameroun",
+                "right": "Colonies perdues par l'Allemagne"
+              }
+            ],
+            "explanation": "Signé le 28 juin 1919, le traité de Versailles est vu par l'Allemagne comme un diktat : elle doit payer 132 milliards de marks-or et perd ses colonies d'Afrique (Togo, Cameroun, Rwanda, Burundi…). La SDN, créée en 1920 à l'initiative de Wilson, n'a pas d'armée et les États-Unis n'y entrent pas."
+          }
         }
       ],
       "exercises": [
@@ -1609,6 +1977,30 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le Togo fait partie des colonies africaines perdues par l’Allemagne selon la leçon."
+        },
+        {
+          "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p07_relier",
+          "type": "match",
+          "prompt": "Les conséquences politiques de la Première Guerre mondiale : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Diktat",
+              "right": "Nom allemand du traité de Versailles"
+            },
+            {
+              "left": "132 milliards de marks-or",
+              "right": "Réparations imposées à l'Allemagne"
+            },
+            {
+              "left": "SDN",
+              "right": "Créée en 1920 à l'initiative de Wilson"
+            },
+            {
+              "left": "Togo et Cameroun",
+              "right": "Colonies perdues par l'Allemagne"
+            }
+          ],
+          "explanation": "Signé le 28 juin 1919, le traité de Versailles est vu par l'Allemagne comme un diktat : elle doit payer 132 milliards de marks-or et perd ses colonies d'Afrique (Togo, Cameroun, Rwanda, Burundi…). La SDN, créée en 1920 à l'initiative de Wilson, n'a pas d'armée et les États-Unis n'y entrent pas."
         }
       ]
     }

@@ -161,6 +161,38 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L'indirect rule est le système d'administration des Anglais."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'administration indirecte anglaise",
+          "stepTheme": "Retenir : relier l'administration indirecte anglaise",
+          "stepBadge": "Retenir : relier l'administration indirecte anglaise",
+          "paragraphText": "Les Anglais gouvernent leurs colonies avec un système bien à eux.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p01_relier",
+            "type": "match",
+            "prompt": "Le système anglais d'administration indirecte : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Indirect rule",
+                "right": "Gouverner avec les chefs traditionnels"
+              },
+              {
+                "left": "Lord Frédéric Lugard",
+                "right": "Inventeur du système, au Nigeria du Nord"
+              },
+              {
+                "left": "Émir du Nigeria du Nord",
+                "right": "Rend la justice et collecte les impôts"
+              },
+              {
+                "left": "Gold Coast",
+                "right": "Colonie anglaise"
+              }
+            ],
+            "explanation": "L'indirect rule, ou self-government, consiste à administrer la colonie en s'appuyant sur les chefs traditionnels et en respectant les institutions existantes. Lord Frédéric Lugard l'a mis au point au Nigeria du Nord, où l'émir rendait la justice et collectait les impôts. La Gold Coast était une colonie anglaise ; la Côte d'Ivoire, elle, était française."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L'indirect rule est le système d'administration des Anglais."
+        },
+        {
+          "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p01_relier",
+          "type": "match",
+          "prompt": "Le système anglais d'administration indirecte : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Indirect rule",
+              "right": "Gouverner avec les chefs traditionnels"
+            },
+            {
+              "left": "Lord Frédéric Lugard",
+              "right": "Inventeur du système, au Nigeria du Nord"
+            },
+            {
+              "left": "Émir du Nigeria du Nord",
+              "right": "Rend la justice et collecte les impôts"
+            },
+            {
+              "left": "Gold Coast",
+              "right": "Colonie anglaise"
+            }
+          ],
+          "explanation": "L'indirect rule, ou self-government, consiste à administrer la colonie en s'appuyant sur les chefs traditionnels et en respectant les institutions existantes. Lord Frédéric Lugard l'a mis au point au Nigeria du Nord, où l'émir rendait la justice et collectait les impôts. La Gold Coast était une colonie anglaise ; la Côte d'Ivoire, elle, était française."
         }
       ]
     },
@@ -388,6 +444,38 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Ce sont les quatre échelons nommés par la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'administration directe française",
+          "stepTheme": "Retenir : relier l'administration directe française",
+          "stepBadge": "Retenir : relier l'administration directe française",
+          "paragraphText": "La France administre ses colonies d'une tout autre façon que l'Angleterre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p02_relier",
+            "type": "match",
+            "prompt": "Le système français d'administration directe : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Administration directe",
+                "right": "Fonctionnaires nommés par la métropole"
+              },
+              {
+                "left": "Assimilation",
+                "right": "Faire du colonisé un citoyen français"
+              },
+              {
+                "left": "Commandant de cercle",
+                "right": "Homme clé qui commande et décide de tout"
+              },
+              {
+                "left": "Chefs traditionnels africains",
+                "right": "Simples exécutants des ordres"
+              }
+            ],
+            "explanation": "Dans l'administration directe, des fonctionnaires français nommés par la métropole administrent la colonie, selon une pyramide centralisée. L'assimilation vise à faire du colonisé un citoyen français soumis au code civil. Le Commandant de cercle dirige les forces militaires et décide de tout ; les chefs africains ne sont que des exécutants."
+          }
         }
       ],
       "exercises": [
@@ -468,6 +556,30 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Ce sont les quatre échelons nommés par la leçon."
+        },
+        {
+          "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p02_relier",
+          "type": "match",
+          "prompt": "Le système français d'administration directe : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Administration directe",
+              "right": "Fonctionnaires nommés par la métropole"
+            },
+            {
+              "left": "Assimilation",
+              "right": "Faire du colonisé un citoyen français"
+            },
+            {
+              "left": "Commandant de cercle",
+              "right": "Homme clé qui commande et décide de tout"
+            },
+            {
+              "left": "Chefs traditionnels africains",
+              "right": "Simples exécutants des ordres"
+            }
+          ],
+          "explanation": "Dans l'administration directe, des fonctionnaires français nommés par la métropole administrent la colonie, selon une pyramide centralisée. L'assimilation vise à faire du colonisé un citoyen français soumis au code civil. Le Commandant de cercle dirige les forces militaires et décide de tout ; les chefs africains ne sont que des exécutants."
         }
       ]
     },
@@ -615,6 +727,38 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est le principe de l'autofinancement rappelé par la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les moyens d'exploitation",
+          "stepTheme": "Retenir : relier les moyens d'exploitation",
+          "stepBadge": "Retenir : relier les moyens d'exploitation",
+          "paragraphText": "Pour exploiter la colonie, l'administration combine plusieurs moyens.\nAvant de continuer, vérifie que tu sais relier chaque moyen à ce qu'il désigne, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p03_relier",
+            "type": "match",
+            "prompt": "Les moyens d'exploitation de la colonie : relie chaque moyen à ce qu'il désigne.",
+            "pairs": [
+              {
+                "left": "Autofinancement",
+                "right": "La colonie paie elle-même sa mise en valeur"
+              },
+              {
+                "left": "Impôt de capitation",
+                "right": "Contribution obligatoire des colonisés"
+              },
+              {
+                "left": "Routes et chemins de fer",
+                "right": "Transporter les produits"
+              },
+              {
+                "left": "Travaux forcés",
+                "right": "Prestations obligatoires et gratuites"
+              }
+            ],
+            "explanation": "La métropole ne finance pas la mise en valeur : c'est l'autofinancement, avec l'impôt de capitation et les taxes douanières. Les routes et les chemins de fer relient les postes et transportent les produits. Les travaux forcés fournissent une main-d'œuvre gratuite, ivoirienne et étrangère."
+          }
         }
       ],
       "exercises": [
@@ -695,6 +839,30 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est le principe de l'autofinancement rappelé par la leçon."
+        },
+        {
+          "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p03_relier",
+          "type": "match",
+          "prompt": "Les moyens d'exploitation de la colonie : relie chaque moyen à ce qu'il désigne.",
+          "pairs": [
+            {
+              "left": "Autofinancement",
+              "right": "La colonie paie elle-même sa mise en valeur"
+            },
+            {
+              "left": "Impôt de capitation",
+              "right": "Contribution obligatoire des colonisés"
+            },
+            {
+              "left": "Routes et chemins de fer",
+              "right": "Transporter les produits"
+            },
+            {
+              "left": "Travaux forcés",
+              "right": "Prestations obligatoires et gratuites"
+            }
+          ],
+          "explanation": "La métropole ne finance pas la mise en valeur : c'est l'autofinancement, avec l'impôt de capitation et les taxes douanières. Les routes et les chemins de fer relient les postes et transportent les produits. Les travaux forcés fournissent une main-d'œuvre gratuite, ivoirienne et étrangère."
         }
       ]
     },
@@ -842,6 +1010,38 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est la caractérisation de la leçon : des cultures imposées et tournées vers l'exportation."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les domaines d'exploitation",
+          "stepTheme": "Retenir : relier les domaines d'exploitation",
+          "stepBadge": "Retenir : relier les domaines d'exploitation",
+          "paragraphText": "L'agriculture coloniale passe de l'économie de traite à l'économie de plantation.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p04_relier",
+            "type": "match",
+            "prompt": "Les domaines d'exploitation de la colonie : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Café",
+                "right": "Introduit en 1881"
+              },
+              {
+                "left": "Cacao",
+                "right": "Introduit en 1882"
+              },
+              {
+                "left": "Banane douce",
+                "right": "Introduite en 1930"
+              },
+              {
+                "left": "Savonneries et huileries",
+                "right": "Industrie de type artisanal"
+              }
+            ],
+            "explanation": "Les cultures de plantation sont introduites à des dates précises : le café en 1881, le cacao en 1882, la banane douce en 1930. Ce sont des cultures imposées, pas des cultures vivrières choisies. Le commerce d'import-export est aux mains de grandes sociétés européennes, et l'industrie reste artisanale (savonneries, huileries)."
+          }
         }
       ],
       "exercises": [
@@ -922,6 +1122,30 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est la caractérisation de la leçon : des cultures imposées et tournées vers l'exportation."
+        },
+        {
+          "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p04_relier",
+          "type": "match",
+          "prompt": "Les domaines d'exploitation de la colonie : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Café",
+              "right": "Introduit en 1881"
+            },
+            {
+              "left": "Cacao",
+              "right": "Introduit en 1882"
+            },
+            {
+              "left": "Banane douce",
+              "right": "Introduite en 1930"
+            },
+            {
+              "left": "Savonneries et huileries",
+              "right": "Industrie de type artisanal"
+            }
+          ],
+          "explanation": "Les cultures de plantation sont introduites à des dates précises : le café en 1881, le cacao en 1882, la banane douce en 1930. Ce sont des cultures imposées, pas des cultures vivrières choisies. Le commerce d'import-export est aux mains de grandes sociétés européennes, et l'industrie reste artisanale (savonneries, huileries)."
         }
       ]
     },
@@ -1069,6 +1293,38 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le territoire ivoirien a été déclaré colonie française en 1893, le 10 mars 1893 précisément."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier résistances et conséquences",
+          "stepTheme": "Retenir : relier résistances et conséquences",
+          "stepBadge": "Retenir : relier résistances et conséquences",
+          "paragraphText": "Les abus coloniaux provoquent des résistances, et la colonisation transforme la société.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p05_relier",
+            "type": "match",
+            "prompt": "Les résistances à la colonisation et ses conséquences : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Abus du colon",
+                "right": "Travaux forcés, corvées, injustices"
+              },
+              {
+                "left": "Boycott",
+                "right": "Refus d'acheter les produits européens"
+              },
+              {
+                "left": "Refus de la monnaie",
+                "right": "Utiliser plutôt les cauris"
+              },
+              {
+                "left": "Chefs traditionnels",
+                "right": "Perdent leur pouvoir"
+              }
+            ],
+            "explanation": "Les travaux forcés, les corvées et les injustices expliquent les résistances. La désobéissance prend des formes variées : boycott des produits européens, refus de vendre les produits, refus de la monnaie au profit des cauris. Parmi les conséquences : les chefs traditionnels perdent leur pouvoir, et naissent l'urbanisation et de nouvelles classes sociales."
+          }
         }
       ],
       "exercises": [
@@ -1149,6 +1405,30 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le territoire ivoirien a été déclaré colonie française en 1893, le 10 mars 1893 précisément."
+        },
+        {
+          "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p05_relier",
+          "type": "match",
+          "prompt": "Les résistances à la colonisation et ses conséquences : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Abus du colon",
+              "right": "Travaux forcés, corvées, injustices"
+            },
+            {
+              "left": "Boycott",
+              "right": "Refus d'acheter les produits européens"
+            },
+            {
+              "left": "Refus de la monnaie",
+              "right": "Utiliser plutôt les cauris"
+            },
+            {
+              "left": "Chefs traditionnels",
+              "right": "Perdent leur pouvoir"
+            }
+          ],
+          "explanation": "Les travaux forcés, les corvées et les injustices expliquent les résistances. La désobéissance prend des formes variées : boycott des produits européens, refus de vendre les produits, refus de la monnaie au profit des cauris. Parmi les conséquences : les chefs traditionnels perdent leur pouvoir, et naissent l'urbanisation et de nouvelles classes sociales."
         }
       ]
     }
