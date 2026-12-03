@@ -161,6 +161,38 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Leurs dates, XIXe et XXe siècles, les placent dans la période contemporaine définie par la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le cadre de la période contemporaine",
+          "stepTheme": "Retenir : relier le cadre de la période contemporaine",
+          "stepBadge": "Retenir : relier le cadre de la période contemporaine",
+          "paragraphText": "Deux réflexions : la science et la liberté.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p01_relier",
+            "type": "match",
+            "prompt": "Le cadre de la période contemporaine : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Période contemporaine",
+                "right": "Du XIXe siècle à nos jours"
+              },
+              {
+                "left": "Gaston Bachelard",
+                "right": "Épistémologie"
+              },
+              {
+                "left": "Jean-Paul Sartre",
+                "right": "Existentialisme"
+              },
+              {
+                "left": "Période moderne",
+                "right": "Du XVIe au XVIIIe siècle"
+              }
+            ],
+            "explanation": "La période contemporaine, dernière des quatre, va du XIXe siècle à nos jours. Elle réfléchit aux conditions de la connaissance scientifique (épistémologie de Bachelard) et à la liberté humaine (existentialisme de Sartre). Ne pas la confondre avec la période moderne, du XVIe au XVIIIe siècle."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Leurs dates, XIXe et XXe siècles, les placent dans la période contemporaine définie par la leçon."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p01_relier",
+          "type": "match",
+          "prompt": "Le cadre de la période contemporaine : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Période contemporaine",
+              "right": "Du XIXe siècle à nos jours"
+            },
+            {
+              "left": "Gaston Bachelard",
+              "right": "Épistémologie"
+            },
+            {
+              "left": "Jean-Paul Sartre",
+              "right": "Existentialisme"
+            },
+            {
+              "left": "Période moderne",
+              "right": "Du XVIe au XVIIIe siècle"
+            }
+          ],
+          "explanation": "La période contemporaine, dernière des quatre, va du XIXe siècle à nos jours. Elle réfléchit aux conditions de la connaissance scientifique (épistémologie de Bachelard) et à la liberté humaine (existentialisme de Sartre). Ne pas la confondre avec la période moderne, du XVIe au XVIIIe siècle."
         }
       ]
     },
@@ -389,6 +445,38 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Rien n'est donné et tout est construit : la connaissance scientifique naît d'un problème posé."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier Bachelard et l'opinion",
+          "stepTheme": "Retenir : relier Bachelard et l'opinion",
+          "stepBadge": "Retenir : relier Bachelard et l'opinion",
+          "paragraphText": "Pour Bachelard, il faut d'abord détruire l'opinion.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p02_relier",
+            "type": "match",
+            "prompt": "Bachelard, l'opinion et l'esprit scientifique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "L'opinion selon Bachelard",
+                "right": "Premier obstacle à surmonter"
+              },
+              {
+                "left": "L'opinion face aux objets",
+                "right": "Les désigne par leur utilité"
+              },
+              {
+                "left": "Rectifier l'opinion par endroits",
+                "right": "Ne suffit pas"
+              },
+              {
+                "left": "Toute connaissance scientifique",
+                "right": "Une réponse à une question"
+              }
+            ],
+            "explanation": "« La science s'oppose absolument à l'opinion » : l'opinion pense mal, désigne les objets par leur utilité et s'interdit de les connaître. Il ne suffit pas de la corriger, il faut la détruire. L'esprit scientifique sait poser des problèmes : toute connaissance répond à une question, rien n'est donné, tout est construit."
+          }
         }
       ],
       "exercises": [
@@ -469,6 +557,30 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Rien n'est donné et tout est construit : la connaissance scientifique naît d'un problème posé."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p02_relier",
+          "type": "match",
+          "prompt": "Bachelard, l'opinion et l'esprit scientifique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "L'opinion selon Bachelard",
+              "right": "Premier obstacle à surmonter"
+            },
+            {
+              "left": "L'opinion face aux objets",
+              "right": "Les désigne par leur utilité"
+            },
+            {
+              "left": "Rectifier l'opinion par endroits",
+              "right": "Ne suffit pas"
+            },
+            {
+              "left": "Toute connaissance scientifique",
+              "right": "Une réponse à une question"
+            }
+          ],
+          "explanation": "« La science s'oppose absolument à l'opinion » : l'opinion pense mal, désigne les objets par leur utilité et s'interdit de les connaître. Il ne suffit pas de la corriger, il faut la détruire. L'esprit scientifique sait poser des problèmes : toute connaissance répond à une question, rien n'est donné, tout est construit."
         }
       ]
     },
@@ -617,6 +729,38 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Connaissance « approchée » : le titre même, cité dans la bibliographie de la leçon, résume la thèse épistémologique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'épistémologie bachelardienne",
+          "stepTheme": "Retenir : relier l'épistémologie bachelardienne",
+          "stepBadge": "Retenir : relier l'épistémologie bachelardienne",
+          "paragraphText": "La science avance par ruptures.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p03_relier",
+            "type": "match",
+            "prompt": "L'épistémologie de Bachelard : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Épistémologie bachelardienne",
+                "right": "Étude de l'élaboration de la science"
+              },
+              {
+                "left": "Vérité scientifique",
+                "right": "Toujours approchée, jamais achevée"
+              },
+              {
+                "left": "Progrès scientifique",
+                "right": "Par ruptures, pas par accumulation"
+              },
+              {
+                "left": "Préjugés et habitudes mentales",
+                "right": "Ce contre quoi la science lutte"
+              }
+            ],
+            "explanation": "L'épistémologie bachelardienne étudie comment se construit la connaissance scientifique. La vérité y est dynamique : toujours approchée, jamais définitive. La science progresse par ruptures, en luttant contre les préjugés et en se remettant sans cesse en cause, non par accumulation continue."
+          }
         }
       ],
       "exercises": [
@@ -697,6 +841,30 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Connaissance « approchée » : le titre même, cité dans la bibliographie de la leçon, résume la thèse épistémologique."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p03_relier",
+          "type": "match",
+          "prompt": "L'épistémologie de Bachelard : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Épistémologie bachelardienne",
+              "right": "Étude de l'élaboration de la science"
+            },
+            {
+              "left": "Vérité scientifique",
+              "right": "Toujours approchée, jamais achevée"
+            },
+            {
+              "left": "Progrès scientifique",
+              "right": "Par ruptures, pas par accumulation"
+            },
+            {
+              "left": "Préjugés et habitudes mentales",
+              "right": "Ce contre quoi la science lutte"
+            }
+          ],
+          "explanation": "L'épistémologie bachelardienne étudie comment se construit la connaissance scientifique. La vérité y est dynamique : toujours approchée, jamais définitive. La science progresse par ruptures, en luttant contre les préjugés et en se remettant sans cesse en cause, non par accumulation continue."
         }
       ]
     },
@@ -845,6 +1013,38 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Existence, surgissement, puis définition de soi : c'est la séquence exacte du texte cité."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier Sartre et l'existence",
+          "stepTheme": "Retenir : relier Sartre et l'existence",
+          "stepBadge": "Retenir : relier Sartre et l'existence",
+          "paragraphText": "L'objet a une essence avant d'exister, l'homme non.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p04_relier",
+            "type": "match",
+            "prompt": "Sartre : « l'existence précède l'essence » : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Coupe-papier",
+                "right": "Son essence précède son existence"
+              },
+              {
+                "left": "Homme de l'existentialisme athée",
+                "right": "Son existence précède son essence"
+              },
+              {
+                "left": "Dieu créateur",
+                "right": "Comparé à un artisan supérieur"
+              },
+              {
+                "left": "L'homme d'abord",
+                "right": "N'est rien, puis se fait"
+              }
+            ],
+            "explanation": "L'artisan conçoit le coupe-papier avant de le fabriquer : son essence précède son existence. Si l'on imagine Dieu comme un artisan supérieur, l'homme serait fait sur un modèle. Mais pour l'existentialisme athée, l'homme existe d'abord, surgit dans le monde et se définit ensuite : il n'est rien, puis il se fait."
+          }
         }
       ],
       "exercises": [
@@ -925,6 +1125,30 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Existence, surgissement, puis définition de soi : c'est la séquence exacte du texte cité."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p04_relier",
+          "type": "match",
+          "prompt": "Sartre : « l'existence précède l'essence » : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Coupe-papier",
+              "right": "Son essence précède son existence"
+            },
+            {
+              "left": "Homme de l'existentialisme athée",
+              "right": "Son existence précède son essence"
+            },
+            {
+              "left": "Dieu créateur",
+              "right": "Comparé à un artisan supérieur"
+            },
+            {
+              "left": "L'homme d'abord",
+              "right": "N'est rien, puis se fait"
+            }
+          ],
+          "explanation": "L'artisan conçoit le coupe-papier avant de le fabriquer : son essence précède son existence. Si l'on imagine Dieu comme un artisan supérieur, l'homme serait fait sur un modèle. Mais pour l'existentialisme athée, l'homme existe d'abord, surgit dans le monde et se définit ensuite : il n'est rien, puis il se fait."
         }
       ]
     },
@@ -1073,6 +1297,38 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "C'est la définition donnée dans l'extrait de L'Être et le Néant (1943) proposé en exercice."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier existentialisme et essentialisme",
+          "stepTheme": "Retenir : relier existentialisme et essentialisme",
+          "stepBadge": "Retenir : relier existentialisme et essentialisme",
+          "paragraphText": "Parler d'essence ne fait pas de Sartre un essentialiste.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p05_relier",
+            "type": "match",
+            "prompt": "Existentialisme et essentialisme : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Existentialisme",
+                "right": "L'homme, par sa liberté, est une valeur"
+              },
+              {
+                "left": "Deux tendances de l'existentialisme",
+                "right": "Chrétienne et athée"
+              },
+              {
+                "left": "Essentialisme",
+                "right": "Une essence humaine avant l'existence"
+              },
+              {
+                "left": "« Situation » chez Sartre",
+                "right": "Contingence de la liberté dans le monde"
+              }
+            ],
+            "explanation": "L'existentialisme fait de l'homme, par sa liberté, une valeur fondamentale ; il a une tendance chrétienne et une tendance athée. L'essentialisme pose au contraire une essence humaine antérieure à l'existence. Dans L'Être et le Néant, Sartre appelle « situation » la contingence de la liberté dans le monde."
+          }
         }
       ],
       "exercises": [
@@ -1153,6 +1409,30 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "C'est la définition donnée dans l'extrait de L'Être et le Néant (1943) proposé en exercice."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p05_relier",
+          "type": "match",
+          "prompt": "Existentialisme et essentialisme : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Existentialisme",
+              "right": "L'homme, par sa liberté, est une valeur"
+            },
+            {
+              "left": "Deux tendances de l'existentialisme",
+              "right": "Chrétienne et athée"
+            },
+            {
+              "left": "Essentialisme",
+              "right": "Une essence humaine avant l'existence"
+            },
+            {
+              "left": "« Situation » chez Sartre",
+              "right": "Contingence de la liberté dans le monde"
+            }
+          ],
+          "explanation": "L'existentialisme fait de l'homme, par sa liberté, une valeur fondamentale ; il a une tendance chrétienne et une tendance athée. L'essentialisme pose au contraire une essence humaine antérieure à l'existence. Dans L'Être et le Néant, Sartre appelle « situation » la contingence de la liberté dans le monde."
         }
       ]
     }
