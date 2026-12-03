@@ -170,6 +170,38 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Limiter $k$ à l’intervalle fermé de $0$ à $1$ ne garde que les points situés entre $A$ et $B$ : c’est le segment."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier colinéarité, droites et segments",
+          "stepTheme": "Retenir : relier colinéarité, droites et segments",
+          "stepBadge": "Retenir : relier colinéarité, droites et segments",
+          "paragraphText": "Selon les valeurs permises pour $k$, la même relation décrit une droite, une demi-droite ou un segment.\nAvant de continuer, vérifie que tu sais relier chaque relation à l'ensemble qu'elle décrit, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p01_relier",
+            "type": "match",
+            "prompt": "$ABCD$ est un parallélogramme, $I$ le milieu de $[AB]$, et $M$ vérifie $\\overrightarrow{AM} = k\\overrightarrow{AB}$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\overrightarrow{AI}$ en fonction de $\\overrightarrow{DC}$",
+                "right": "$\\overrightarrow{AI} = \\frac{1}{2}\\overrightarrow{DC}$"
+              },
+              {
+                "left": "$k$ réel quelconque",
+                "right": "La droite $(AB)$"
+              },
+              {
+                "left": "$k \\geq 0$",
+                "right": "La demi-droite $[AB)$"
+              },
+              {
+                "left": "$0 \\leq k \\leq 1$",
+                "right": "Le segment $[AB]$"
+              }
+            ],
+            "explanation": "$\\overrightarrow{AI} = \\frac{1}{2}\\overrightarrow{AB}$ et $\\overrightarrow{AB} = \\overrightarrow{DC}$, donc $\\overrightarrow{AI}$ et $\\overrightarrow{DC}$ sont colinéaires de coefficient $\\frac{1}{2}$. Pour $\\overrightarrow{AM} = k\\overrightarrow{AB}$ : tous les réels donnent la droite, $k \\geq 0$ la demi-droite d'origine $A$, $0 \\leq k \\leq 1$ le segment."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Limiter $k$ à l’intervalle fermé de $0$ à $1$ ne garde que les points situés entre $A$ et $B$ : c’est le segment."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p01_relier",
+          "type": "match",
+          "prompt": "$ABCD$ est un parallélogramme, $I$ le milieu de $[AB]$, et $M$ vérifie $\\overrightarrow{AM} = k\\overrightarrow{AB}$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\overrightarrow{AI}$ en fonction de $\\overrightarrow{DC}$",
+              "right": "$\\overrightarrow{AI} = \\frac{1}{2}\\overrightarrow{DC}$"
+            },
+            {
+              "left": "$k$ réel quelconque",
+              "right": "La droite $(AB)$"
+            },
+            {
+              "left": "$k \\geq 0$",
+              "right": "La demi-droite $[AB)$"
+            },
+            {
+              "left": "$0 \\leq k \\leq 1$",
+              "right": "Le segment $[AB]$"
+            }
+          ],
+          "explanation": "$\\overrightarrow{AI} = \\frac{1}{2}\\overrightarrow{AB}$ et $\\overrightarrow{AB} = \\overrightarrow{DC}$, donc $\\overrightarrow{AI}$ et $\\overrightarrow{DC}$ sont colinéaires de coefficient $\\frac{1}{2}$. Pour $\\overrightarrow{AM} = k\\overrightarrow{AB}$ : tous les réels donnent la droite, $k \\geq 0$ la demi-droite d'origine $A$, $0 \\leq k \\leq 1$ le segment."
         }
       ]
     },
@@ -406,6 +462,38 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Les arêtes issues d’un sommet du cube ont des directions deux à deux orthogonales."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier orthogonalité et perpendicularité",
+          "stepTheme": "Retenir : relier orthogonalité et perpendicularité",
+          "stepBadge": "Retenir : relier orthogonalité et perpendicularité",
+          "paragraphText": "Dans l'espace, deux droites orthogonales ne se coupent pas forcément.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p02_relier",
+            "type": "match",
+            "prompt": "Vecteurs et droites orthogonaux dans l'espace (pavé droit $ABCDEFGH$, cube) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\vec{u} \\perp \\vec{v}$",
+                "right": "L'un est nul ou directions orthogonales"
+              },
+              {
+                "left": "Droites orthogonales et sécantes",
+                "right": "Droites perpendiculaires"
+              },
+              {
+                "left": "Droite $(DH)$ du pavé droit",
+                "right": "Orthogonale au plan de la base"
+              },
+              {
+                "left": "Trois arêtes d'un cube issues d'un sommet",
+                "right": "Deux à deux orthogonales"
+              }
+            ],
+            "explanation": "Deux vecteurs sont orthogonaux si l'un est nul ou si leurs directions sont orthogonales. Dans le pavé droit, $(DH)$ est orthogonale au plan de la base, donc à $(BC)$, sans la couper : orthogonales ne veut pas dire perpendiculaires."
+          }
         }
       ],
       "exercises": [
@@ -486,6 +574,30 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Les arêtes issues d’un sommet du cube ont des directions deux à deux orthogonales."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p02_relier",
+          "type": "match",
+          "prompt": "Vecteurs et droites orthogonaux dans l'espace (pavé droit $ABCDEFGH$, cube) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\vec{u} \\perp \\vec{v}$",
+              "right": "L'un est nul ou directions orthogonales"
+            },
+            {
+              "left": "Droites orthogonales et sécantes",
+              "right": "Droites perpendiculaires"
+            },
+            {
+              "left": "Droite $(DH)$ du pavé droit",
+              "right": "Orthogonale au plan de la base"
+            },
+            {
+              "left": "Trois arêtes d'un cube issues d'un sommet",
+              "right": "Deux à deux orthogonales"
+            }
+          ],
+          "explanation": "Deux vecteurs sont orthogonaux si l'un est nul ou si leurs directions sont orthogonales. Dans le pavé droit, $(DH)$ est orthogonale au plan de la base, donc à $(BC)$, sans la couper : orthogonales ne veut pas dire perpendiculaires."
         }
       ]
     },
@@ -650,6 +762,38 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Deux vecteurs définissent toujours un plan contenant des représentants de chacun : ils sont toujours coplanaires."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier plans et vecteurs coplanaires",
+          "stepTheme": "Retenir : relier plans et vecteurs coplanaires",
+          "stepBadge": "Retenir : relier plans et vecteurs coplanaires",
+          "paragraphText": "Un plan se construit avec un point et deux vecteurs non colinéaires.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p03_relier",
+            "type": "match",
+            "prompt": "Point $A$, vecteurs $\\vec{u}$ et $\\vec{v}$ non colinéaires, vecteur $\\vec{w}$ de l'espace : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\overrightarrow{AM} = \\lambda\\vec{u} + \\mu\\vec{v}$",
+                "right": "Plan $P(A, \\vec{u}, \\vec{v})$"
+              },
+              {
+                "left": "$\\lambda\\vec{u} + \\mu\\vec{v}$",
+                "right": "Combinaison linéaire de $\\vec{u}$ et $\\vec{v}$"
+              },
+              {
+                "left": "Vecteurs coplanaires",
+                "right": "Représentants dans un même plan"
+              },
+              {
+                "left": "$\\vec{w} = \\lambda\\vec{u} + \\mu\\vec{v}$",
+                "right": "$\\vec{u}$, $\\vec{v}$, $\\vec{w}$ coplanaires"
+              }
+            ],
+            "explanation": "Les points $M$ tels que $\\overrightarrow{AM}$ est une combinaison linéaire de $\\vec{u}$ et $\\vec{v}$ forment le plan $P(A, \\vec{u}, \\vec{v})$. Trois vecteurs sont coplanaires s'ils ont des représentants dans un même plan ; avec $\\vec{u}$, $\\vec{v}$ non colinéaires, c'est le cas exactement quand $\\vec{w}$ est leur combinaison."
+          }
         }
       ],
       "exercises": [
@@ -730,6 +874,30 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Deux vecteurs définissent toujours un plan contenant des représentants de chacun : ils sont toujours coplanaires."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p03_relier",
+          "type": "match",
+          "prompt": "Point $A$, vecteurs $\\vec{u}$ et $\\vec{v}$ non colinéaires, vecteur $\\vec{w}$ de l'espace : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\overrightarrow{AM} = \\lambda\\vec{u} + \\mu\\vec{v}$",
+              "right": "Plan $P(A, \\vec{u}, \\vec{v})$"
+            },
+            {
+              "left": "$\\lambda\\vec{u} + \\mu\\vec{v}$",
+              "right": "Combinaison linéaire de $\\vec{u}$ et $\\vec{v}$"
+            },
+            {
+              "left": "Vecteurs coplanaires",
+              "right": "Représentants dans un même plan"
+            },
+            {
+              "left": "$\\vec{w} = \\lambda\\vec{u} + \\mu\\vec{v}$",
+              "right": "$\\vec{u}$, $\\vec{v}$, $\\vec{w}$ coplanaires"
+            }
+          ],
+          "explanation": "Les points $M$ tels que $\\overrightarrow{AM}$ est une combinaison linéaire de $\\vec{u}$ et $\\vec{v}$ forment le plan $P(A, \\vec{u}, \\vec{v})$. Trois vecteurs sont coplanaires s'ils ont des représentants dans un même plan ; avec $\\vec{u}$, $\\vec{v}$ non colinéaires, c'est le cas exactement quand $\\vec{w}$ est leur combinaison."
         }
       ]
     },
@@ -894,6 +1062,38 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "On calcule $1 + 3 \\times 2 = 7$, $2 + 3 \\times (-1) = -1$ et $-1 + 3 \\times 3 = 8$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier bases et calculs de coordonnées",
+          "stepTheme": "Retenir : relier bases et calculs de coordonnées",
+          "stepBadge": "Retenir : relier bases et calculs de coordonnées",
+          "paragraphText": "Dans une base, on calcule coordonnée par coordonnée.\nAvant de continuer, vérifie que tu sais relier chaque vecteur à ses coordonnées, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p04_relier",
+            "type": "match",
+            "prompt": "Base $(\\vec{i}, \\vec{j}, \\vec{k})$, $\\vec{u}(2 ; -1 ; 3)$ et $\\vec{v}(1 ; 2 ; -1)$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Trois vecteurs non coplanaires",
+                "right": "Une base de l'espace"
+              },
+              {
+                "left": "$3\\vec{i} - 2\\vec{j} + 4\\vec{k}$",
+                "right": "Coordonnées $(3 ; -2 ; 4)$"
+              },
+              {
+                "left": "$\\vec{u} - 2\\vec{v}$",
+                "right": "$(0 ; -5 ; 5)$"
+              },
+              {
+                "left": "$\\vec{v} + 3\\vec{u}$",
+                "right": "$(7 ; -1 ; 8)$"
+              }
+            ],
+            "explanation": "Une base est un triplet de vecteurs non coplanaires ; les coefficients uniques de la décomposition sont les coordonnées. $\\vec{u} - 2\\vec{v} = (2 - 2 ; -1 - 4 ; 3 + 2) = (0 ; -5 ; 5)$ et $\\vec{v} + 3\\vec{u} = (1 + 6 ; 2 - 3 ; -1 + 9) = (7 ; -1 ; 8)$."
+          }
         }
       ],
       "exercises": [
@@ -974,6 +1174,30 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "On calcule $1 + 3 \\times 2 = 7$, $2 + 3 \\times (-1) = -1$ et $-1 + 3 \\times 3 = 8$."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p04_relier",
+          "type": "match",
+          "prompt": "Base $(\\vec{i}, \\vec{j}, \\vec{k})$, $\\vec{u}(2 ; -1 ; 3)$ et $\\vec{v}(1 ; 2 ; -1)$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Trois vecteurs non coplanaires",
+              "right": "Une base de l'espace"
+            },
+            {
+              "left": "$3\\vec{i} - 2\\vec{j} + 4\\vec{k}$",
+              "right": "Coordonnées $(3 ; -2 ; 4)$"
+            },
+            {
+              "left": "$\\vec{u} - 2\\vec{v}$",
+              "right": "$(0 ; -5 ; 5)$"
+            },
+            {
+              "left": "$\\vec{v} + 3\\vec{u}$",
+              "right": "$(7 ; -1 ; 8)$"
+            }
+          ],
+          "explanation": "Une base est un triplet de vecteurs non coplanaires ; les coefficients uniques de la décomposition sont les coordonnées. $\\vec{u} - 2\\vec{v} = (2 - 2 ; -1 - 4 ; 3 + 2) = (0 ; -5 ; 5)$ et $\\vec{v} + 3\\vec{u} = (1 + 6 ; 2 - 3 ; -1 + 9) = (7 ; -1 ; 8)$."
         }
       ]
     },
@@ -1138,6 +1362,38 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Comme dans le plan, on fait la différence des coordonnées de l’extrémité et de l’origine du vecteur."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier bases, repères et coordonnées",
+          "stepTheme": "Retenir : relier bases, repères et coordonnées",
+          "stepBadge": "Retenir : relier bases, repères et coordonnées",
+          "paragraphText": "Un repère, c'est une origine plus une base ; orthonormé demande en plus des vecteurs de norme $1$.\nAvant de continuer, vérifie que tu sais relier chaque notion à sa définition, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p05_relier",
+            "type": "match",
+            "prompt": "Bases et repères de l'espace, points $A(x_A ; y_A ; z_A)$ et $B(x_B ; y_B ; z_B)$ : relie chaque notion à sa définition ou à sa formule.",
+            "pairs": [
+              {
+                "left": "Base orthogonale",
+                "right": "Trois vecteurs deux à deux orthogonaux"
+              },
+              {
+                "left": "Base orthonormée",
+                "right": "Orthogonale, vecteurs de norme $1$"
+              },
+              {
+                "left": "Repère de l'espace",
+                "right": "Un point $O$ et une base"
+              },
+              {
+                "left": "Coordonnées de $\\overrightarrow{AB}$",
+                "right": "$(x_B - x_A ; y_B - y_A ; z_B - z_A)$"
+              }
+            ],
+            "explanation": "Une base orthonormée est orthogonale et faite de vecteurs unitaires. Un repère est formé d'une origine $O$ et d'une base ; les coordonnées de $M$ sont celles de $\\overrightarrow{OM}$, et celles de $\\overrightarrow{AB}$ s'obtiennent par « $B$ moins $A$ »."
+          }
         }
       ],
       "exercises": [
@@ -1218,6 +1474,30 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Comme dans le plan, on fait la différence des coordonnées de l’extrémité et de l’origine du vecteur."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p05_relier",
+          "type": "match",
+          "prompt": "Bases et repères de l'espace, points $A(x_A ; y_A ; z_A)$ et $B(x_B ; y_B ; z_B)$ : relie chaque notion à sa définition ou à sa formule.",
+          "pairs": [
+            {
+              "left": "Base orthogonale",
+              "right": "Trois vecteurs deux à deux orthogonaux"
+            },
+            {
+              "left": "Base orthonormée",
+              "right": "Orthogonale, vecteurs de norme $1$"
+            },
+            {
+              "left": "Repère de l'espace",
+              "right": "Un point $O$ et une base"
+            },
+            {
+              "left": "Coordonnées de $\\overrightarrow{AB}$",
+              "right": "$(x_B - x_A ; y_B - y_A ; z_B - z_A)$"
+            }
+          ],
+          "explanation": "Une base orthonormée est orthogonale et faite de vecteurs unitaires. Un repère est formé d'une origine $O$ et d'une base ; les coordonnées de $M$ sont celles de $\\overrightarrow{OM}$, et celles de $\\overrightarrow{AB}$ s'obtiennent par « $B$ moins $A$ »."
         }
       ]
     },
@@ -1385,6 +1665,38 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "On calcule $1 \\times 2 + 2 \\times (-1) + (-3) \\times 2 = 2 - 2 - 6 = -6$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier produits scalaires du tétraèdre",
+          "stepTheme": "Retenir : relier produits scalaires du tétraèdre",
+          "stepBadge": "Retenir : relier produits scalaires du tétraèdre",
+          "paragraphText": "Le signe du produit scalaire suit l'angle : aigu positif, obtus négatif, droit nul.\nAvant de continuer, vérifie que tu sais relier chaque produit scalaire à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p06_relier",
+            "type": "match",
+            "prompt": "Tétraèdre régulier $ABCD$ de côté $a$, et base orthonormée de l'espace : relie chaque produit scalaire à sa valeur.",
+            "pairs": [
+              {
+                "left": "$\\overrightarrow{AB} \\cdot \\overrightarrow{AC}$",
+                "right": "$\\frac{a^2}{2}$"
+              },
+              {
+                "left": "$\\overrightarrow{AB} \\cdot \\overrightarrow{BC}$",
+                "right": "$-\\frac{a^2}{2}$"
+              },
+              {
+                "left": "$\\overrightarrow{AB} \\cdot \\overrightarrow{CD}$",
+                "right": "$0$"
+              },
+              {
+                "left": "$(1 ; 2 ; -3) \\cdot (2 ; -1 ; 2)$",
+                "right": "$-6$"
+              }
+            ],
+            "explanation": "Les faces sont équilatérales : $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = a \\times a \\times \\cos 60° = \\frac{a^2}{2}$, et $\\overrightarrow{AB} \\cdot \\overrightarrow{BC} = a^2 \\cos 120° = -\\frac{a^2}{2}$. Les arêtes opposées sont orthogonales. En coordonnées : $2 - 2 - 6 = -6$."
+          }
         }
       ],
       "exercises": [
@@ -1465,6 +1777,30 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "On calcule $1 \\times 2 + 2 \\times (-1) + (-3) \\times 2 = 2 - 2 - 6 = -6$."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p06_relier",
+          "type": "match",
+          "prompt": "Tétraèdre régulier $ABCD$ de côté $a$, et base orthonormée de l'espace : relie chaque produit scalaire à sa valeur.",
+          "pairs": [
+            {
+              "left": "$\\overrightarrow{AB} \\cdot \\overrightarrow{AC}$",
+              "right": "$\\frac{a^2}{2}$"
+            },
+            {
+              "left": "$\\overrightarrow{AB} \\cdot \\overrightarrow{BC}$",
+              "right": "$-\\frac{a^2}{2}$"
+            },
+            {
+              "left": "$\\overrightarrow{AB} \\cdot \\overrightarrow{CD}$",
+              "right": "$0$"
+            },
+            {
+              "left": "$(1 ; 2 ; -3) \\cdot (2 ; -1 ; 2)$",
+              "right": "$-6$"
+            }
+          ],
+          "explanation": "Les faces sont équilatérales : $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = a \\times a \\times \\cos 60° = \\frac{a^2}{2}$, et $\\overrightarrow{AB} \\cdot \\overrightarrow{BC} = a^2 \\cos 120° = -\\frac{a^2}{2}$. Les arêtes opposées sont orthogonales. En coordonnées : $2 - 2 - 6 = -6$."
         }
       ]
     },
@@ -1625,6 +1961,38 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Les équations donnent la deuxième coordonnée opposée de la première et la troisième double de la première : c’est la forme annoncée par le premier élève, qui a raison."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier distances et orthogonalité en coordonnées",
+          "stepTheme": "Retenir : relier distances et orthogonalité en coordonnées",
+          "stepBadge": "Retenir : relier distances et orthogonalité en coordonnées",
+          "paragraphText": "Distance égale norme de $\\overrightarrow{AB}$ ; orthogonalité égale produit scalaire nul.\nAvant de continuer, vérifie que tu sais relier chaque calcul à son résultat, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p07_relier",
+            "type": "match",
+            "prompt": "Repère orthonormé de l'espace : relie chaque calcul à son résultat.",
+            "pairs": [
+              {
+                "left": "Distance de $(2 ; 3 ; 1)$ à $(-1 ; 2 ; 1)$",
+                "right": "$\\sqrt{10}$"
+              },
+              {
+                "left": "$(1 ; -2 ; 3) \\cdot (-1 ; 1 ; -2)$",
+                "right": "$-9$"
+              },
+              {
+                "left": "$(2 ; 1 ; 0) \\cdot (-1 ; 2 ; 4)$",
+                "right": "$0$ : vecteurs orthogonaux"
+              },
+              {
+                "left": "Orthogonal à $(2 ; 1 ; 0)$ et $(-1 ; 2 ; 4)$",
+                "right": "$(1 ; -2 ; \\frac{5}{4})$"
+              }
+            ],
+            "explanation": "$\\overrightarrow{AB}(-3 ; -1 ; 0)$ donne $AB = \\sqrt{9 + 1 + 0} = \\sqrt{10}$. $-1 - 2 - 6 = -9$. $-2 + 2 + 0 = 0$. Pour $(1 ; -2 ; \\frac{5}{4})$ : $2 - 2 + 0 = 0$ et $-1 - 4 + 5 = 0$."
+          }
         }
       ],
       "exercises": [
@@ -1705,6 +2073,30 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Les équations donnent la deuxième coordonnée opposée de la première et la troisième double de la première : c’est la forme annoncée par le premier élève, qui a raison."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p07_relier",
+          "type": "match",
+          "prompt": "Repère orthonormé de l'espace : relie chaque calcul à son résultat.",
+          "pairs": [
+            {
+              "left": "Distance de $(2 ; 3 ; 1)$ à $(-1 ; 2 ; 1)$",
+              "right": "$\\sqrt{10}$"
+            },
+            {
+              "left": "$(1 ; -2 ; 3) \\cdot (-1 ; 1 ; -2)$",
+              "right": "$-9$"
+            },
+            {
+              "left": "$(2 ; 1 ; 0) \\cdot (-1 ; 2 ; 4)$",
+              "right": "$0$ : vecteurs orthogonaux"
+            },
+            {
+              "left": "Orthogonal à $(2 ; 1 ; 0)$ et $(-1 ; 2 ; 4)$",
+              "right": "$(1 ; -2 ; \\frac{5}{4})$"
+            }
+          ],
+          "explanation": "$\\overrightarrow{AB}(-3 ; -1 ; 0)$ donne $AB = \\sqrt{9 + 1 + 0} = \\sqrt{10}$. $-1 - 2 - 6 = -9$. $-2 + 2 + 0 = 0$. Pour $(1 ; -2 ; \\frac{5}{4})$ : $2 - 2 + 0 = 0$ et $-1 - 4 + 5 = 0$."
         }
       ]
     }
