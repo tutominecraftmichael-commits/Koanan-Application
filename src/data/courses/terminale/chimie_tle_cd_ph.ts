@@ -171,6 +171,38 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Toute solution aqueuse contient H₃O⁺ et OH⁻."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les propriétés de l'eau",
+          "stepTheme": "Retenir : relier les propriétés de l'eau",
+          "stepBadge": "Retenir : relier les propriétés de l'eau",
+          "paragraphText": "L'eau n'est pas seulement un solvant : elle produit elle-même des ions.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l06_ph_p01_relier",
+            "type": "match",
+            "prompt": "Propriétés de l'eau : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Autoprotolyse de l'eau",
+                "right": "2 H₂O ⇌ H₃O⁺ + OH⁻"
+              },
+              {
+                "left": "Produit ionique Ke",
+                "right": "[H₃O⁺] × [OH⁻]"
+              },
+              {
+                "left": "Ke à 25 °C",
+                "right": "10⁻¹⁴"
+              },
+              {
+                "left": "Ke dépend de",
+                "right": "La température seulement"
+              }
+            ],
+            "explanation": "Par autoprotolyse, deux molécules d'eau donnent H₃O⁺ et OH⁻ : toute solution aqueuse contient ces deux ions. Leur produit Ke = [H₃O⁺] × [OH⁻] ne dépend que de la température : 10⁻¹⁴ à 25 °C, mais 9,6 × 10⁻¹⁴ à 60 °C."
+          }
         }
       ],
       "exercises": [
@@ -251,6 +283,30 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Toute solution aqueuse contient H₃O⁺ et OH⁻."
+        },
+        {
+          "id": "terminale_c_chimie_l06_ph_p01_relier",
+          "type": "match",
+          "prompt": "Propriétés de l'eau : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Autoprotolyse de l'eau",
+              "right": "2 H₂O ⇌ H₃O⁺ + OH⁻"
+            },
+            {
+              "left": "Produit ionique Ke",
+              "right": "[H₃O⁺] × [OH⁻]"
+            },
+            {
+              "left": "Ke à 25 °C",
+              "right": "10⁻¹⁴"
+            },
+            {
+              "left": "Ke dépend de",
+              "right": "La température seulement"
+            }
+          ],
+          "explanation": "Par autoprotolyse, deux molécules d'eau donnent H₃O⁺ et OH⁻ : toute solution aqueuse contient ces deux ions. Leur produit Ke = [H₃O⁺] × [OH⁻] ne dépend que de la température : 10⁻¹⁴ à 25 °C, mais 9,6 × 10⁻¹⁴ à 60 °C."
         }
       ]
     },
@@ -413,6 +469,38 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "CX = [X]·M, car la masse dissoute par litre vaut n/V × M."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier dissolution et concentrations",
+          "stepTheme": "Retenir : relier dissolution et concentrations",
+          "stepBadge": "Retenir : relier dissolution et concentrations",
+          "paragraphText": "La dissolution se fait en trois étapes, et les concentrations se calculent avec deux formules.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l06_ph_p02_relier",
+            "type": "match",
+            "prompt": "Dissolution d'un composé ionique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Dissociation",
+                "right": "Rupture du cristal ionique par l'eau"
+              },
+              {
+                "left": "Hydratation",
+                "right": "Les ions s'entourent de molécules d'eau"
+              },
+              {
+                "left": "Dispersion",
+                "right": "Les ions se répartissent dans la solution"
+              },
+              {
+                "left": "Concentration massique Cm",
+                "right": "C × M"
+              }
+            ],
+            "explanation": "L'eau dissocie le cristal (dissociation), entoure chaque ion (hydratation) puis les répartit dans toute la solution (dispersion). La concentration molaire vaut C = n/V et la concentration massique Cm = m/V = C × M."
+          }
         }
       ],
       "exercises": [
@@ -493,6 +581,30 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "CX = [X]·M, car la masse dissoute par litre vaut n/V × M."
+        },
+        {
+          "id": "terminale_c_chimie_l06_ph_p02_relier",
+          "type": "match",
+          "prompt": "Dissolution d'un composé ionique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Dissociation",
+              "right": "Rupture du cristal ionique par l'eau"
+            },
+            {
+              "left": "Hydratation",
+              "right": "Les ions s'entourent de molécules d'eau"
+            },
+            {
+              "left": "Dispersion",
+              "right": "Les ions se répartissent dans la solution"
+            },
+            {
+              "left": "Concentration massique Cm",
+              "right": "C × M"
+            }
+          ],
+          "explanation": "L'eau dissocie le cristal (dissociation), entoure chaque ion (hydratation) puis les répartit dans toute la solution (dispersion). La concentration molaire vaut C = n/V et la concentration massique Cm = m/V = C × M."
         }
       ]
     },
@@ -646,6 +758,38 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L'espèce en grande quantité, ici l'eau, est le solvant ; l'hydroxyde de sodium dissous est le soluté."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées de l'électroneutralité",
+          "stepTheme": "Retenir : relier les idées de l'électroneutralité",
+          "stepBadge": "Retenir : relier les idées de l'électroneutralité",
+          "paragraphText": "Une solution est toujours électriquement neutre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l06_ph_p03_relier",
+            "type": "match",
+            "prompt": "Électroneutralité d'une solution : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Électroneutralité",
+                "right": "Autant de charges + que de charges −"
+              },
+              {
+                "left": "Ion Ca²⁺ dans le bilan",
+                "right": "Compte deux fois : 2[Ca²⁺]"
+              },
+              {
+                "left": "Ions à ne jamais oublier",
+                "right": "H₃O⁺ et OH⁻ de l'eau"
+              },
+              {
+                "left": "Solution basique",
+                "right": "Reste électriquement neutre"
+              }
+            ],
+            "explanation": "Dans toute solution, la somme des charges positives égale celle des charges négatives ; chaque concentration est multipliée par la charge de l'ion (2[Ca²⁺]). On n'oublie pas H₃O⁺ et OH⁻. Une solution basique ou acide reste neutre électriquement."
+          }
         }
       ],
       "exercises": [
@@ -726,6 +870,30 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L'espèce en grande quantité, ici l'eau, est le solvant ; l'hydroxyde de sodium dissous est le soluté."
+        },
+        {
+          "id": "terminale_c_chimie_l06_ph_p03_relier",
+          "type": "match",
+          "prompt": "Électroneutralité d'une solution : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Électroneutralité",
+              "right": "Autant de charges + que de charges −"
+            },
+            {
+              "left": "Ion Ca²⁺ dans le bilan",
+              "right": "Compte deux fois : 2[Ca²⁺]"
+            },
+            {
+              "left": "Ions à ne jamais oublier",
+              "right": "H₃O⁺ et OH⁻ de l'eau"
+            },
+            {
+              "left": "Solution basique",
+              "right": "Reste électriquement neutre"
+            }
+          ],
+          "explanation": "Dans toute solution, la somme des charges positives égale celle des charges négatives ; chaque concentration est multipliée par la charge de l'ion (2[Ca²⁺]). On n'oublie pas H₃O⁺ et OH⁻. Une solution basique ou acide reste neutre électriquement."
         }
       ]
     },
@@ -888,6 +1056,38 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "pH = −log(3 × 10⁻³) ≈ 2,52."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les formules du pH",
+          "stepTheme": "Retenir : relier les formules du pH",
+          "stepBadge": "Retenir : relier les formules du pH",
+          "paragraphText": "Le pH se calcule dans les deux sens.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l06_ph_p04_relier",
+            "type": "match",
+            "prompt": "Le pH d'une solution aqueuse à 25 °C : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "pH",
+                "right": "−log[H₃O⁺]"
+              },
+              {
+                "left": "[H₃O⁺]",
+                "right": "10^(−pH)"
+              },
+              {
+                "left": "Connaissant [OH⁻]",
+                "right": "[H₃O⁺] = Ke/[OH⁻]"
+              },
+              {
+                "left": "Mesure précise du pH",
+                "right": "Le pH-mètre"
+              }
+            ],
+            "explanation": "pH = −log[H₃O⁺] et, réciproquement, [H₃O⁺] = 10^(−pH). Si l'on connaît [OH⁻], on passe par Ke : [H₃O⁺] = Ke/[OH⁻], jamais pH = −log[OH⁻]. Le pH-mètre mesure précisément ; le papier pH donne un ordre d'idée."
+          }
         }
       ],
       "exercises": [
@@ -968,6 +1168,30 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "pH = −log(3 × 10⁻³) ≈ 2,52."
+        },
+        {
+          "id": "terminale_c_chimie_l06_ph_p04_relier",
+          "type": "match",
+          "prompt": "Le pH d'une solution aqueuse à 25 °C : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "pH",
+              "right": "−log[H₃O⁺]"
+            },
+            {
+              "left": "[H₃O⁺]",
+              "right": "10^(−pH)"
+            },
+            {
+              "left": "Connaissant [OH⁻]",
+              "right": "[H₃O⁺] = Ke/[OH⁻]"
+            },
+            {
+              "left": "Mesure précise du pH",
+              "right": "Le pH-mètre"
+            }
+          ],
+          "explanation": "pH = −log[H₃O⁺] et, réciproquement, [H₃O⁺] = 10^(−pH). Si l'on connaît [OH⁻], on passe par Ke : [H₃O⁺] = Ke/[OH⁻], jamais pH = −log[OH⁻]. Le pH-mètre mesure précisément ; le papier pH donne un ordre d'idée."
         }
       ]
     },
@@ -1115,6 +1339,38 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "On distingue les plantes alcalinophiles, adaptées aux sols basiques, des acidophiles et des neutrophiles."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier pH et nature de la solution",
+          "stepTheme": "Retenir : relier pH et nature de la solution",
+          "stepBadge": "Retenir : relier pH et nature de la solution",
+          "paragraphText": "À 25 °C, le pH suffit pour dire si une solution est acide, neutre ou basique.\nAvant de continuer, vérifie que tu sais conclure dans chaque cas, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l06_ph_p05_relier",
+            "type": "match",
+            "prompt": "Solutions aqueuses à 25 °C : relie chaque cas à la nature de la solution.",
+            "pairs": [
+              {
+                "left": "pH < 7",
+                "right": "Acide : [H₃O⁺] > [OH⁻]"
+              },
+              {
+                "left": "pH = 7",
+                "right": "Neutre : [H₃O⁺] = [OH⁻]"
+              },
+              {
+                "left": "pH > 7",
+                "right": "Basique : [H₃O⁺] < [OH⁻]"
+              },
+              {
+                "left": "Jus de citron (pH = 2,3)",
+                "right": "Acide, mais contient aussi des OH⁻"
+              }
+            ],
+            "explanation": "À 25 °C : pH < 7 acide ([H₃O⁺] > [OH⁻]), pH = 7 neutre, pH > 7 basique. Même une solution acide comme le jus de citron (pH = 2,3) contient un peu d'ions OH⁻, à cause de l'autoprotolyse de l'eau."
+          }
         }
       ],
       "exercises": [
@@ -1195,6 +1451,30 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "On distingue les plantes alcalinophiles, adaptées aux sols basiques, des acidophiles et des neutrophiles."
+        },
+        {
+          "id": "terminale_c_chimie_l06_ph_p05_relier",
+          "type": "match",
+          "prompt": "Solutions aqueuses à 25 °C : relie chaque cas à la nature de la solution.",
+          "pairs": [
+            {
+              "left": "pH < 7",
+              "right": "Acide : [H₃O⁺] > [OH⁻]"
+            },
+            {
+              "left": "pH = 7",
+              "right": "Neutre : [H₃O⁺] = [OH⁻]"
+            },
+            {
+              "left": "pH > 7",
+              "right": "Basique : [H₃O⁺] < [OH⁻]"
+            },
+            {
+              "left": "Jus de citron (pH = 2,3)",
+              "right": "Acide, mais contient aussi des OH⁻"
+            }
+          ],
+          "explanation": "À 25 °C : pH < 7 acide ([H₃O⁺] > [OH⁻]), pH = 7 neutre, pH > 7 basique. Même une solution acide comme le jus de citron (pH = 2,3) contient un peu d'ions OH⁻, à cause de l'autoprotolyse de l'eau."
         }
       ]
     },
@@ -1354,6 +1634,38 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Chaque FeCl₂ libère deux ions Cl⁻ : [Cl⁻] = 2C = 2 mol/L."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les concentrations des ions",
+          "stepTheme": "Retenir : relier les concentrations des ions",
+          "stepBadge": "Retenir : relier les concentrations des ions",
+          "paragraphText": "L'équation de dissociation fixe les concentrations des ions.\nAvant de continuer, vérifie que tu sais les déduire, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l06_ph_p06_relier",
+            "type": "match",
+            "prompt": "Solution de sel de concentration C : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "FeCl₂ dans l'eau",
+                "right": "Fe²⁺ + 2 Cl⁻"
+              },
+              {
+                "left": "[Cl⁻] dans FeCl₂ à C",
+                "right": "2C"
+              },
+              {
+                "left": "Quantité de matière dissoute",
+                "right": "n = m/M"
+              },
+              {
+                "left": "Mélange de deux solutions",
+                "right": "On divise par le volume total"
+              }
+            ],
+            "explanation": "FeCl₂ → Fe²⁺ + 2 Cl⁻ : pour une solution de concentration C, [Fe²⁺] = C et [Cl⁻] = 2C. On calcule la quantité dissoute par n = m/M. Après un mélange, les concentrations se calculent avec le volume total."
+          }
         }
       ],
       "exercises": [
@@ -1434,6 +1746,30 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Chaque FeCl₂ libère deux ions Cl⁻ : [Cl⁻] = 2C = 2 mol/L."
+        },
+        {
+          "id": "terminale_c_chimie_l06_ph_p06_relier",
+          "type": "match",
+          "prompt": "Solution de sel de concentration C : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "FeCl₂ dans l'eau",
+              "right": "Fe²⁺ + 2 Cl⁻"
+            },
+            {
+              "left": "[Cl⁻] dans FeCl₂ à C",
+              "right": "2C"
+            },
+            {
+              "left": "Quantité de matière dissoute",
+              "right": "n = m/M"
+            },
+            {
+              "left": "Mélange de deux solutions",
+              "right": "On divise par le volume total"
+            }
+          ],
+          "explanation": "FeCl₂ → Fe²⁺ + 2 Cl⁻ : pour une solution de concentration C, [Fe²⁺] = C et [Cl⁻] = 2C. On calcule la quantité dissoute par n = m/M. Après un mélange, les concentrations se calculent avec le volume total."
         }
       ]
     }

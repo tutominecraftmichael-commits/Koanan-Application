@@ -166,6 +166,38 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'eau est la base du couple H₃O⁺/H₂O et l'acide du couple H₂O/OH⁻ : elle est amphotère."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les définitions de Brönsted",
+          "stepTheme": "Retenir : relier les définitions de Brönsted",
+          "stepBadge": "Retenir : relier les définitions de Brönsted",
+          "paragraphText": "Acides et bases se définissent par l'échange d'un proton.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l09_couple_acide_base_p01_relier",
+            "type": "match",
+            "prompt": "Acides et bases selon Brönsted : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Acide",
+                "right": "Espèce qui peut libérer un proton H⁺"
+              },
+              {
+                "left": "Base",
+                "right": "Espèce qui peut capter un proton H⁺"
+              },
+              {
+                "left": "Couple acide/base",
+                "right": "Deux espèces qui diffèrent d'un H⁺"
+              },
+              {
+                "left": "Espèce amphotère",
+                "right": "L'eau, acide ou base selon le cas"
+              }
+            ],
+            "explanation": "Selon Brönsted, un acide libère un proton H⁺ et une base en capte un. Un couple acide/base (noté Acide/Base) réunit deux espèces conjuguées qui diffèrent d'un H⁺. L'eau, base dans H₃O⁺/H₂O et acide dans H₂O/OH⁻, est amphotère."
+          }
         }
       ],
       "exercises": [
@@ -246,6 +278,30 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'eau est la base du couple H₃O⁺/H₂O et l'acide du couple H₂O/OH⁻ : elle est amphotère."
+        },
+        {
+          "id": "terminale_c_chimie_l09_couple_acide_base_p01_relier",
+          "type": "match",
+          "prompt": "Acides et bases selon Brönsted : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Acide",
+              "right": "Espèce qui peut libérer un proton H⁺"
+            },
+            {
+              "left": "Base",
+              "right": "Espèce qui peut capter un proton H⁺"
+            },
+            {
+              "left": "Couple acide/base",
+              "right": "Deux espèces qui diffèrent d'un H⁺"
+            },
+            {
+              "left": "Espèce amphotère",
+              "right": "L'eau, acide ou base selon le cas"
+            }
+          ],
+          "explanation": "Selon Brönsted, un acide libère un proton H⁺ et une base en capte un. Un couple acide/base (noté Acide/Base) réunit deux espèces conjuguées qui diffèrent d'un H⁺. L'eau, base dans H₃O⁺/H₂O et acide dans H₂O/OH⁻, est amphotère."
         }
       ]
     },
@@ -409,6 +465,38 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le tableau donne Ka = 6,3 × 10⁻¹⁰ (pKa = 9,2) pour le couple ion ammonium/ammoniac."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les formules de Ka et pKa",
+          "stepTheme": "Retenir : relier les formules de Ka et pKa",
+          "stepBadge": "Retenir : relier les formules de Ka et pKa",
+          "paragraphText": "Ka et pKa caractérisent chaque couple acide/base.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l09_couple_acide_base_p02_relier",
+            "type": "match",
+            "prompt": "Couple acide A / base B : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ka",
+                "right": "[B]·[H₃O⁺]/[A]"
+              },
+              {
+                "left": "pKa",
+                "right": "−log Ka"
+              },
+              {
+                "left": "pH d'un mélange A + B",
+                "right": "pKa + log([B]/[A])"
+              },
+              {
+                "left": "Ka dépend de",
+                "right": "La température"
+              }
+            ],
+            "explanation": "Ka = [B]·[H₃O⁺]/[A], sans unité et dépendant de la température ; pKa = −log Ka, donc Ka = 10^(−pKa). On en déduit pH = pKa + log([B]/[A]). Attention à ne pas inverser A (dénominateur) et B (numérateur)."
+          }
         }
       ],
       "exercises": [
@@ -489,6 +577,30 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le tableau donne Ka = 6,3 × 10⁻¹⁰ (pKa = 9,2) pour le couple ion ammonium/ammoniac."
+        },
+        {
+          "id": "terminale_c_chimie_l09_couple_acide_base_p02_relier",
+          "type": "match",
+          "prompt": "Couple acide A / base B : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ka",
+              "right": "[B]·[H₃O⁺]/[A]"
+            },
+            {
+              "left": "pKa",
+              "right": "−log Ka"
+            },
+            {
+              "left": "pH d'un mélange A + B",
+              "right": "pKa + log([B]/[A])"
+            },
+            {
+              "left": "Ka dépend de",
+              "right": "La température"
+            }
+          ],
+          "explanation": "Ka = [B]·[H₃O⁺]/[A], sans unité et dépendant de la température ; pKa = −log Ka, donc Ka = 10^(−pKa). On en déduit pH = pKa + log([B]/[A]). Attention à ne pas inverser A (dénominateur) et B (numérateur)."
         }
       ]
     },
@@ -642,6 +754,38 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Par identification, l'ordonnée à l'origine β = pKa = 4,75, d'où Ka = 10^(−4,75) ≈ 1,78 × 10⁻⁵."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la méthode de mesure du pKa",
+          "stepTheme": "Retenir : relier la méthode de mesure du pKa",
+          "stepBadge": "Retenir : relier la méthode de mesure du pKa",
+          "paragraphText": "On peut déterminer un pKa en mélangeant un acide et sa base conjuguée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l09_couple_acide_base_p03_relier",
+            "type": "match",
+            "prompt": "Mélange d'acide éthanoïque (Ca, Va) et d'éthanoate de sodium (Cb, Vb) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "[B] dans le mélange",
+                "right": "Cb·Vb/(Va + Vb)"
+              },
+              {
+                "left": "pKa",
+                "right": "pH − log([B]/[A])"
+              },
+              {
+                "left": "Condition de validité",
+                "right": "[B]/[A] entre 1/10 et 10"
+              },
+              {
+                "left": "Droite pH = f(log(Vb/Va))",
+                "right": "Son ordonnée à l'origine donne le pKa"
+              }
+            ],
+            "explanation": "Tout se passe comme si l'acide et sa base ne réagissaient pas : [B] = Cb·Vb/(Va + Vb) et [A] = Ca·Va/(Va + Vb). Si leur rapport reste entre 1/10 et 10, pKa = pH − log([B]/[A]). Graphiquement, la droite pH = f(log(Vb/Va)) a pour ordonnée à l'origine le pKa."
+          }
         }
       ],
       "exercises": [
@@ -722,6 +866,30 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Par identification, l'ordonnée à l'origine β = pKa = 4,75, d'où Ka = 10^(−4,75) ≈ 1,78 × 10⁻⁵."
+        },
+        {
+          "id": "terminale_c_chimie_l09_couple_acide_base_p03_relier",
+          "type": "match",
+          "prompt": "Mélange d'acide éthanoïque (Ca, Va) et d'éthanoate de sodium (Cb, Vb) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "[B] dans le mélange",
+              "right": "Cb·Vb/(Va + Vb)"
+            },
+            {
+              "left": "pKa",
+              "right": "pH − log([B]/[A])"
+            },
+            {
+              "left": "Condition de validité",
+              "right": "[B]/[A] entre 1/10 et 10"
+            },
+            {
+              "left": "Droite pH = f(log(Vb/Va))",
+              "right": "Son ordonnée à l'origine donne le pKa"
+            }
+          ],
+          "explanation": "Tout se passe comme si l'acide et sa base ne réagissaient pas : [B] = Cb·Vb/(Va + Vb) et [A] = Ca·Va/(Va + Vb). Si leur rapport reste entre 1/10 et 10, pKa = pH − log([B]/[A]). Graphiquement, la droite pH = f(log(Vb/Va)) a pour ordonnée à l'origine le pKa."
         }
       ]
     },
@@ -874,6 +1042,38 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le BBT vire du jaune au bleu entre pH 6 et pH 7,6."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier pH et espèce prédominante",
+          "stepTheme": "Retenir : relier pH et espèce prédominante",
+          "stepBadge": "Retenir : relier pH et espèce prédominante",
+          "paragraphText": "Comparer le pH au pKa dit quelle forme du couple domine.\nAvant de continuer, vérifie que tu sais conclure dans chaque cas, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l09_couple_acide_base_p04_relier",
+            "type": "match",
+            "prompt": "Couple acide/base de constante pKa : relie chaque cas à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "pH < pKa",
+                "right": "L'acide prédomine"
+              },
+              {
+                "left": "pH > pKa",
+                "right": "La base prédomine"
+              },
+              {
+                "left": "pH = pKa",
+                "right": "[A] = [B]"
+              },
+              {
+                "left": "Zone de virage d'un indicateur",
+                "right": "pKai − 1 à pKai + 1"
+              }
+            ],
+            "explanation": "Si pH < pKa, l'acide prédomine ; si pH > pKa, c'est la base ; à pH = pKa, les deux formes sont en quantités égales. Un indicateur coloré change de teinte dans sa zone de virage, entre pKai − 1 et pKai + 1."
+          }
         }
       ],
       "exercises": [
@@ -954,6 +1154,30 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le BBT vire du jaune au bleu entre pH 6 et pH 7,6."
+        },
+        {
+          "id": "terminale_c_chimie_l09_couple_acide_base_p04_relier",
+          "type": "match",
+          "prompt": "Couple acide/base de constante pKa : relie chaque cas à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "pH < pKa",
+              "right": "L'acide prédomine"
+            },
+            {
+              "left": "pH > pKa",
+              "right": "La base prédomine"
+            },
+            {
+              "left": "pH = pKa",
+              "right": "[A] = [B]"
+            },
+            {
+              "left": "Zone de virage d'un indicateur",
+              "right": "pKai − 1 à pKai + 1"
+            }
+          ],
+          "explanation": "Si pH < pKa, l'acide prédomine ; si pH > pKa, c'est la base ; à pH = pKa, les deux formes sont en quantités égales. Un indicateur coloré change de teinte dans sa zone de virage, entre pKai − 1 et pKai + 1."
         }
       ]
     },
@@ -1101,6 +1325,38 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "[H₃O⁺] = 10⁻¹¹·³ ≈ 5 × 10⁻¹² mol/L ; Ka = [CH₃NH₂][H₃O⁺]/[CH₃NH₃⁺] = 8 × 10⁻³ × 5 × 10⁻¹² / 2 × 10⁻³ = 2 × 10⁻¹¹, d'où pKa = 10,7."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier force et constantes",
+          "stepTheme": "Retenir : relier force et constantes",
+          "stepBadge": "Retenir : relier force et constantes",
+          "paragraphText": "Ka et pKa permettent de comparer la force des acides et des bases faibles.\nAvant de continuer, vérifie que tu sais conclure dans chaque cas, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l09_couple_acide_base_p05_relier",
+            "type": "match",
+            "prompt": "Force des acides et des bases faibles : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Acide le plus fort",
+                "right": "Le plus grand Ka (plus petit pKa)"
+              },
+              {
+                "left": "Base la plus forte",
+                "right": "Couple au plus grand pKa"
+              },
+              {
+                "left": "HCOOH comparé à CH₃COOH",
+                "right": "Acide plus fort"
+              },
+              {
+                "left": "CH₃NH₂ comparée à NH₃",
+                "right": "Base plus forte"
+              }
+            ],
+            "explanation": "Un acide faible est d'autant plus fort que son Ka est grand (pKa petit) : l'acide méthanoïque (Ka = 1,8 × 10⁻⁴) est plus fort que l'acide éthanoïque. Une base est d'autant plus forte que le pKa de son couple est grand : la méthylamine (pKa = 10,7) est plus forte que l'ammoniac (9,2)."
+          }
         }
       ],
       "exercises": [
@@ -1181,6 +1437,30 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "[H₃O⁺] = 10⁻¹¹·³ ≈ 5 × 10⁻¹² mol/L ; Ka = [CH₃NH₂][H₃O⁺]/[CH₃NH₃⁺] = 8 × 10⁻³ × 5 × 10⁻¹² / 2 × 10⁻³ = 2 × 10⁻¹¹, d'où pKa = 10,7."
+        },
+        {
+          "id": "terminale_c_chimie_l09_couple_acide_base_p05_relier",
+          "type": "match",
+          "prompt": "Force des acides et des bases faibles : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Acide le plus fort",
+              "right": "Le plus grand Ka (plus petit pKa)"
+            },
+            {
+              "left": "Base la plus forte",
+              "right": "Couple au plus grand pKa"
+            },
+            {
+              "left": "HCOOH comparé à CH₃COOH",
+              "right": "Acide plus fort"
+            },
+            {
+              "left": "CH₃NH₂ comparée à NH₃",
+              "right": "Base plus forte"
+            }
+          ],
+          "explanation": "Un acide faible est d'autant plus fort que son Ka est grand (pKa petit) : l'acide méthanoïque (Ka = 1,8 × 10⁻⁴) est plus fort que l'acide éthanoïque. Une base est d'autant plus forte que le pKa de son couple est grand : la méthylamine (pKa = 10,7) est plus forte que l'ammoniac (9,2)."
         }
       ]
     },
@@ -1328,6 +1608,38 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "[H₃O⁺] = [CH₃COO⁻] = 10⁻²·⁹ ≈ 1,26 × 10⁻³ mol/L et [CH₃COOH] ≈ 0,1 − 0,00126 = 9,87 × 10⁻² mol/L : Ka = (1,26 × 10⁻³)² / 9,87 × 10⁻² ≈ 1,61 × 10⁻⁵, pKa ≈ 4,8."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la classification dans l'eau",
+          "stepTheme": "Retenir : relier la classification dans l'eau",
+          "stepBadge": "Retenir : relier la classification dans l'eau",
+          "paragraphText": "Dans l'eau, les acides forts et les bases fortes sont nivelés.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l09_couple_acide_base_p06_relier",
+            "type": "match",
+            "prompt": "Classification des couples dans l'eau : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Acide le plus fort dans l'eau",
+                "right": "H₃O⁺"
+              },
+              {
+                "left": "Base la plus forte dans l'eau",
+                "right": "OH⁻"
+              },
+              {
+                "left": "Base conjuguée d'un acide fort",
+                "right": "Indifférente dans l'eau"
+              },
+              {
+                "left": "Base conjuguée d'un acide faible",
+                "right": "Base faible"
+              }
+            ],
+            "explanation": "Un acide fort réagit totalement avec l'eau : dans l'eau, il ne reste que H₃O⁺, l'acide le plus fort possible. De même, OH⁻ est la base la plus forte. La base conjuguée d'un acide fort est indifférente ; celle d'un acide faible est une base faible."
+          }
         }
       ],
       "exercises": [
@@ -1408,6 +1720,30 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "[H₃O⁺] = [CH₃COO⁻] = 10⁻²·⁹ ≈ 1,26 × 10⁻³ mol/L et [CH₃COOH] ≈ 0,1 − 0,00126 = 9,87 × 10⁻² mol/L : Ka = (1,26 × 10⁻³)² / 9,87 × 10⁻² ≈ 1,61 × 10⁻⁵, pKa ≈ 4,8."
+        },
+        {
+          "id": "terminale_c_chimie_l09_couple_acide_base_p06_relier",
+          "type": "match",
+          "prompt": "Classification des couples dans l'eau : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Acide le plus fort dans l'eau",
+              "right": "H₃O⁺"
+            },
+            {
+              "left": "Base la plus forte dans l'eau",
+              "right": "OH⁻"
+            },
+            {
+              "left": "Base conjuguée d'un acide fort",
+              "right": "Indifférente dans l'eau"
+            },
+            {
+              "left": "Base conjuguée d'un acide faible",
+              "right": "Base faible"
+            }
+          ],
+          "explanation": "Un acide fort réagit totalement avec l'eau : dans l'eau, il ne reste que H₃O⁺, l'acide le plus fort possible. De même, OH⁻ est la base la plus forte. La base conjuguée d'un acide fort est indifférente ; celle d'un acide faible est une base faible."
         }
       ]
     }

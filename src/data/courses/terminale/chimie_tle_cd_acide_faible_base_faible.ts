@@ -165,6 +165,38 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La double flèche traduit l'équilibre : la réaction est limitée, donc partielle."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées de l'acide faible",
+          "stepTheme": "Retenir : relier les idées de l'acide faible",
+          "stepBadge": "Retenir : relier les idées de l'acide faible",
+          "paragraphText": "L'acide éthanoïque est l'exemple de référence d'acide faible.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l08_acide_faible_base_faible_p01_relier",
+            "type": "match",
+            "prompt": "L'acide éthanoïque : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Acide faible",
+                "right": "Réaction partielle avec l'eau"
+              },
+              {
+                "left": "Acide éthanoïque pur",
+                "right": "Ne conduit pas le courant"
+              },
+              {
+                "left": "Flèche de l'équation avec l'eau",
+                "right": "Double flèche ⇌"
+              },
+              {
+                "left": "Acide faible concentré",
+                "right": "Reste un acide faible"
+              }
+            ],
+            "explanation": "Un acide faible ne réagit que partiellement avec l'eau : on écrit CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺. Pur, l'acide éthanoïque ne contient pas d'ions et ne conduit pas. Faible ne veut pas dire dilué : la force ne dépend pas de la concentration."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La double flèche traduit l'équilibre : la réaction est limitée, donc partielle."
+        },
+        {
+          "id": "terminale_c_chimie_l08_acide_faible_base_faible_p01_relier",
+          "type": "match",
+          "prompt": "L'acide éthanoïque : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Acide faible",
+              "right": "Réaction partielle avec l'eau"
+            },
+            {
+              "left": "Acide éthanoïque pur",
+              "right": "Ne conduit pas le courant"
+            },
+            {
+              "left": "Flèche de l'équation avec l'eau",
+              "right": "Double flèche ⇌"
+            },
+            {
+              "left": "Acide faible concentré",
+              "right": "Reste un acide faible"
+            }
+          ],
+          "explanation": "Un acide faible ne réagit que partiellement avec l'eau : on écrit CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺. Pur, l'acide éthanoïque ne contient pas d'ions et ne conduit pas. Faible ne veut pas dire dilué : la force ne dépend pas de la concentration."
         }
       ]
     },
@@ -404,6 +460,38 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Dans S₁, [CH₃COOH] = 9,6 × 10⁻³ mol/L écrase les concentrations ioniques : la molécule domine."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la méthode d'étude quantitative",
+          "stepTheme": "Retenir : relier la méthode d'étude quantitative",
+          "stepBadge": "Retenir : relier la méthode d'étude quantitative",
+          "paragraphText": "L'étude quantitative d'un acide faible suit toujours la même méthode.\nAvant de continuer, vérifie que tu sais ce que donne chaque étape, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l08_acide_faible_base_faible_p02_relier",
+            "type": "match",
+            "prompt": "Solution d'acide éthanoïque de concentration Ca : relie chaque outil à la concentration qu'il donne.",
+            "pairs": [
+              {
+                "left": "Mesure du pH",
+                "right": "[H₃O⁺]"
+              },
+              {
+                "left": "Produit ionique Ke",
+                "right": "[OH⁻]"
+              },
+              {
+                "left": "Électroneutralité",
+                "right": "[CH₃COO⁻]"
+              },
+              {
+                "left": "Conservation de la matière",
+                "right": "[CH₃COOH]"
+              }
+            ],
+            "explanation": "On tire [H₃O⁺] = 10^(−pH), puis [OH⁻] = Ke/[H₃O⁺] ; l'électroneutralité [H₃O⁺] = [OH⁻] + [CH₃COO⁻] donne [CH₃COO⁻] ; la conservation Ca = [CH₃COO⁻] + [CH₃COOH] donne [CH₃COOH], l'espèce majoritaire."
+          }
         }
       ],
       "exercises": [
@@ -484,6 +572,30 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Dans S₁, [CH₃COOH] = 9,6 × 10⁻³ mol/L écrase les concentrations ioniques : la molécule domine."
+        },
+        {
+          "id": "terminale_c_chimie_l08_acide_faible_base_faible_p02_relier",
+          "type": "match",
+          "prompt": "Solution d'acide éthanoïque de concentration Ca : relie chaque outil à la concentration qu'il donne.",
+          "pairs": [
+            {
+              "left": "Mesure du pH",
+              "right": "[H₃O⁺]"
+            },
+            {
+              "left": "Produit ionique Ke",
+              "right": "[OH⁻]"
+            },
+            {
+              "left": "Électroneutralité",
+              "right": "[CH₃COO⁻]"
+            },
+            {
+              "left": "Conservation de la matière",
+              "right": "[CH₃COOH]"
+            }
+          ],
+          "explanation": "On tire [H₃O⁺] = 10^(−pH), puis [OH⁻] = Ke/[H₃O⁺] ; l'électroneutralité [H₃O⁺] = [OH⁻] + [CH₃COO⁻] donne [CH₃COO⁻] ; la conservation Ca = [CH₃COO⁻] + [CH₃COOH] donne [CH₃COOH], l'espèce majoritaire."
         }
       ]
     },
@@ -637,6 +749,38 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Un acide fort est totalement dissocié : toutes les molécules apportées sont ionisées, donc α = 1."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le coefficient d'ionisation",
+          "stepTheme": "Retenir : relier le coefficient d'ionisation",
+          "stepBadge": "Retenir : relier le coefficient d'ionisation",
+          "paragraphText": "Le coefficient d'ionisation mesure la part de l'acide qui a réagi.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l08_acide_faible_base_faible_p03_relier",
+            "type": "match",
+            "prompt": "Coefficient d'ionisation α : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "α",
+                "right": "Molécules ionisées / molécules apportées"
+              },
+              {
+                "left": "On dilue un acide faible",
+                "right": "α augmente"
+              },
+              {
+                "left": "α d'un acide fort",
+                "right": "1 (100 %)"
+              },
+              {
+                "left": "pH différent de −log C",
+                "right": "L'acide n'est pas fort"
+              }
+            ],
+            "explanation": "α est la fraction des molécules apportées qui se sont ionisées. Diluer un acide faible augmente α, sans jamais le rendre fort (α < 1). Un acide fort a α = 1. Si le pH mesuré diffère de −log C, l'acide est faible."
+          }
         }
       ],
       "exercises": [
@@ -717,6 +861,30 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Un acide fort est totalement dissocié : toutes les molécules apportées sont ionisées, donc α = 1."
+        },
+        {
+          "id": "terminale_c_chimie_l08_acide_faible_base_faible_p03_relier",
+          "type": "match",
+          "prompt": "Coefficient d'ionisation α : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "α",
+              "right": "Molécules ionisées / molécules apportées"
+            },
+            {
+              "left": "On dilue un acide faible",
+              "right": "α augmente"
+            },
+            {
+              "left": "α d'un acide fort",
+              "right": "1 (100 %)"
+            },
+            {
+              "left": "pH différent de −log C",
+              "right": "L'acide n'est pas fort"
+            }
+          ],
+          "explanation": "α est la fraction des molécules apportées qui se sont ionisées. Diluer un acide faible augmente α, sans jamais le rendre fort (α < 1). Un acide fort a α = 1. Si le pH mesuré diffère de −log C, l'acide est faible."
         }
       ]
     },
@@ -875,6 +1043,38 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La réaction CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻ produit des ions OH⁻ : la solution est basique (pH = 8,4 pour 10⁻² mol/L)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées de la base faible",
+          "stepTheme": "Retenir : relier les idées de la base faible",
+          "stepBadge": "Retenir : relier les idées de la base faible",
+          "paragraphText": "L'ion éthanoate montre ce qu'est une base faible.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l08_acide_faible_base_faible_p04_relier",
+            "type": "match",
+            "prompt": "L'éthanoate de sodium dans l'eau : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Dissolution de CH₃COONa",
+                "right": "Totale"
+              },
+              {
+                "left": "Réaction de CH₃COO⁻ avec l'eau",
+                "right": "Partielle"
+              },
+              {
+                "left": "Ions produits par cette réaction",
+                "right": "OH⁻ : la solution est basique"
+              },
+              {
+                "left": "Base faible",
+                "right": "Réaction partielle avec l'eau"
+              }
+            ],
+            "explanation": "Le sel se dissout totalement (CH₃COONa → CH₃COO⁻ + Na⁺), mais l'ion éthanoate ne réagit que partiellement avec l'eau : CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻. Il produit des OH⁻ : c'est une base faible et la solution est basique."
+          }
         }
       ],
       "exercises": [
@@ -955,6 +1155,30 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La réaction CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻ produit des ions OH⁻ : la solution est basique (pH = 8,4 pour 10⁻² mol/L)."
+        },
+        {
+          "id": "terminale_c_chimie_l08_acide_faible_base_faible_p04_relier",
+          "type": "match",
+          "prompt": "L'éthanoate de sodium dans l'eau : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Dissolution de CH₃COONa",
+              "right": "Totale"
+            },
+            {
+              "left": "Réaction de CH₃COO⁻ avec l'eau",
+              "right": "Partielle"
+            },
+            {
+              "left": "Ions produits par cette réaction",
+              "right": "OH⁻ : la solution est basique"
+            },
+            {
+              "left": "Base faible",
+              "right": "Réaction partielle avec l'eau"
+            }
+          ],
+          "explanation": "Le sel se dissout totalement (CH₃COONa → CH₃COO⁻ + Na⁺), mais l'ion éthanoate ne réagit que partiellement avec l'eau : CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻. Il produit des OH⁻ : c'est une base faible et la solution est basique."
         }
       ]
     },
@@ -1109,6 +1333,38 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "α ≈ 0,00025 (rapport de [OH⁻] à Cb) : la réaction avec l'eau est très partielle, l'ion éthanoate est une base faible."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'étude quantitative de la base",
+          "stepTheme": "Retenir : relier l'étude quantitative de la base",
+          "stepBadge": "Retenir : relier l'étude quantitative de la base",
+          "paragraphText": "La solution d'éthanoate de sodium s'étudie comme celle de l'acide faible.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l08_acide_faible_base_faible_p05_relier",
+            "type": "match",
+            "prompt": "Solution d'éthanoate de sodium de concentration Cb : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "[Na⁺]",
+                "right": "Cb (ion spectateur)"
+              },
+              {
+                "left": "[CH₃COOH]",
+                "right": "Égale à [OH⁻]"
+              },
+              {
+                "left": "α de la base",
+                "right": "[OH⁻]/Cb"
+              },
+              {
+                "left": "pH de la solution",
+                "right": "Basique mais modéré"
+              }
+            ],
+            "explanation": "La dissolution étant totale, [Na⁺] = Cb. Chaque ion éthanoate qui réagit donne une molécule CH₃COOH et un OH⁻ : [CH₃COOH] = [OH⁻], et α = [OH⁻]/Cb, très petit. Le pH (8,4 ici) est basique, mais bien moins que pour une base forte."
+          }
         }
       ],
       "exercises": [
@@ -1189,6 +1445,30 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "α ≈ 0,00025 (rapport de [OH⁻] à Cb) : la réaction avec l'eau est très partielle, l'ion éthanoate est une base faible."
+        },
+        {
+          "id": "terminale_c_chimie_l08_acide_faible_base_faible_p05_relier",
+          "type": "match",
+          "prompt": "Solution d'éthanoate de sodium de concentration Cb : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "[Na⁺]",
+              "right": "Cb (ion spectateur)"
+            },
+            {
+              "left": "[CH₃COOH]",
+              "right": "Égale à [OH⁻]"
+            },
+            {
+              "left": "α de la base",
+              "right": "[OH⁻]/Cb"
+            },
+            {
+              "left": "pH de la solution",
+              "right": "Basique mais modéré"
+            }
+          ],
+          "explanation": "La dissolution étant totale, [Na⁺] = Cb. Chaque ion éthanoate qui réagit donne une molécule CH₃COOH et un OH⁻ : [CH₃COOH] = [OH⁻], et α = [OH⁻]/Cb, très petit. Le pH (8,4 ici) est basique, mais bien moins que pour une base forte."
         }
       ]
     },
@@ -1347,6 +1627,38 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "CH₃NH₃⁺ + H₂O ⇌ CH₃NH₂ + H₃O⁺ : l'eau capte le proton de l'ion méthylammonium, elle joue le rôle de base."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées de l'équilibre chimique",
+          "stepTheme": "Retenir : relier les idées de l'équilibre chimique",
+          "stepBadge": "Retenir : relier les idées de l'équilibre chimique",
+          "paragraphText": "Les acides et bases faibles conduisent à un équilibre chimique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l08_acide_faible_base_faible_p06_relier",
+            "type": "match",
+            "prompt": "Équilibre chimique et couples faibles : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Équilibre chimique",
+                "right": "Deux réactions inverses qui se compensent"
+              },
+              {
+                "left": "Ion ammonium NH₄⁺",
+                "right": "Acide faible"
+              },
+              {
+                "left": "pH d'une base différent de 14 + log C",
+                "right": "La base est faible"
+              },
+              {
+                "left": "L'eau face à l'ion éthanoate",
+                "right": "Joue le rôle d'acide"
+              }
+            ],
+            "explanation": "À l'équilibre, la réaction directe et la réaction inverse se compensent : réactifs et produits coexistent. NH₄⁺ est un acide faible. Si le pH d'une base diffère de 14 + log C, elle est faible. Face à une base comme l'éthanoate, l'eau cède un proton : elle joue le rôle d'acide."
+          }
         }
       ],
       "exercises": [
@@ -1427,6 +1739,30 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "CH₃NH₃⁺ + H₂O ⇌ CH₃NH₂ + H₃O⁺ : l'eau capte le proton de l'ion méthylammonium, elle joue le rôle de base."
+        },
+        {
+          "id": "terminale_c_chimie_l08_acide_faible_base_faible_p06_relier",
+          "type": "match",
+          "prompt": "Équilibre chimique et couples faibles : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Équilibre chimique",
+              "right": "Deux réactions inverses qui se compensent"
+            },
+            {
+              "left": "Ion ammonium NH₄⁺",
+              "right": "Acide faible"
+            },
+            {
+              "left": "pH d'une base différent de 14 + log C",
+              "right": "La base est faible"
+            },
+            {
+              "left": "L'eau face à l'ion éthanoate",
+              "right": "Joue le rôle d'acide"
+            }
+          ],
+          "explanation": "À l'équilibre, la réaction directe et la réaction inverse se compensent : réactifs et produits coexistent. NH₄⁺ est un acide faible. Si le pH d'une base diffère de 14 + log C, elle est faible. Face à une base comme l'éthanoate, l'eau cède un proton : elle joue le rôle d'acide."
         }
       ]
     }

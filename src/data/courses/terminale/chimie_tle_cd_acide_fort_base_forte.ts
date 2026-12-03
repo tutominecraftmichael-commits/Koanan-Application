@@ -198,6 +198,38 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La réaction de HCl avec l'eau est totale : toutes les molécules HCl ont été transformées en ions H₃O⁺ et Cl⁻. L'eau, elle, est le solvant, donc elle est toujours présente."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées sur HCl",
+          "stepTheme": "Retenir : relier les idées sur HCl",
+          "stepBadge": "Retenir : relier les idées sur HCl",
+          "paragraphText": "Le chlorure d'hydrogène est l'exemple type d'acide fort.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l07_acide_fort_base_forte_p01_relier",
+            "type": "match",
+            "prompt": "Le chlorure d'hydrogène dans l'eau : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "HCl + H₂O",
+                "right": "H₃O⁺ + Cl⁻ (flèche simple)"
+              },
+              {
+                "left": "Dissolution de HCl",
+                "right": "Exothermique"
+              },
+              {
+                "left": "La lampe s'allume dans le circuit",
+                "right": "La solution contient des ions"
+              },
+              {
+                "left": "Molécules HCl restant en solution",
+                "right": "Aucune"
+              }
+            ],
+            "explanation": "HCl réagit totalement avec l'eau : HCl + H₂O → H₃O⁺ + Cl⁻, avec une flèche simple ; il ne reste aucune molécule HCl. La dissolution dégage de la chaleur, et la solution conduit le courant car elle contient des ions."
+          }
         }
       ],
       "exercises": [
@@ -291,6 +323,30 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La réaction de HCl avec l'eau est totale : toutes les molécules HCl ont été transformées en ions H₃O⁺ et Cl⁻. L'eau, elle, est le solvant, donc elle est toujours présente."
+        },
+        {
+          "id": "terminale_c_chimie_l07_acide_fort_base_forte_p01_relier",
+          "type": "match",
+          "prompt": "Le chlorure d'hydrogène dans l'eau : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "HCl + H₂O",
+              "right": "H₃O⁺ + Cl⁻ (flèche simple)"
+            },
+            {
+              "left": "Dissolution de HCl",
+              "right": "Exothermique"
+            },
+            {
+              "left": "La lampe s'allume dans le circuit",
+              "right": "La solution contient des ions"
+            },
+            {
+              "left": "Molécules HCl restant en solution",
+              "right": "Aucune"
+            }
+          ],
+          "explanation": "HCl réagit totalement avec l'eau : HCl + H₂O → H₃O⁺ + Cl⁻, avec une flèche simple ; il ne reste aucune molécule HCl. La dissolution dégage de la chaleur, et la solution conduit le courant car elle contient des ions."
         }
       ]
     },
@@ -479,6 +535,38 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "HBr est un acide fort : il a totalement réagi, il ne reste donc aucune molécule HBr. On trouve H₃O⁺, l'ion bromure Br⁻, les ions OH⁻ (très minoritaires) et l'eau. Br₂ (le dibrome) n'est pas formé."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les acides forts",
+          "stepTheme": "Retenir : relier les acides forts",
+          "stepBadge": "Retenir : relier les acides forts",
+          "paragraphText": "Il faut connaître les acides forts au programme et ce qui les caractérise.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l07_acide_fort_base_forte_p02_relier",
+            "type": "match",
+            "prompt": "Acides forts : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Acide fort",
+                "right": "Réaction totale avec l'eau"
+              },
+              {
+                "left": "HNO₃",
+                "right": "Acide nitrique, monoacide fort"
+              },
+              {
+                "left": "H₂SO₄",
+                "right": "Acide sulfurique, diacide fort"
+              },
+              {
+                "left": "HF",
+                "right": "Acide faible, malgré les apparences"
+              }
+            ],
+            "explanation": "Un acide fort réagit totalement avec l'eau : HA + H₂O → H₃O⁺ + A⁻. HCl, HBr, HI et HNO₃ sont des monoacides forts ; H₂SO₄ est un diacide fort. HF, qui ressemble à HCl, ne réagit que partiellement : c'est un acide faible."
+          }
         }
       ],
       "exercises": [
@@ -572,6 +660,30 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "HBr est un acide fort : il a totalement réagi, il ne reste donc aucune molécule HBr. On trouve H₃O⁺, l'ion bromure Br⁻, les ions OH⁻ (très minoritaires) et l'eau. Br₂ (le dibrome) n'est pas formé."
+        },
+        {
+          "id": "terminale_c_chimie_l07_acide_fort_base_forte_p02_relier",
+          "type": "match",
+          "prompt": "Acides forts : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Acide fort",
+              "right": "Réaction totale avec l'eau"
+            },
+            {
+              "left": "HNO₃",
+              "right": "Acide nitrique, monoacide fort"
+            },
+            {
+              "left": "H₂SO₄",
+              "right": "Acide sulfurique, diacide fort"
+            },
+            {
+              "left": "HF",
+              "right": "Acide faible, malgré les apparences"
+            }
+          ],
+          "explanation": "Un acide fort réagit totalement avec l'eau : HA + H₂O → H₃O⁺ + A⁻. HCl, HBr, HI et HNO₃ sont des monoacides forts ; H₂SO₄ est un diacide fort. HF, qui ressemble à HCl, ne réagit que partiellement : c'est un acide faible."
         }
       ]
     },
@@ -781,6 +893,38 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "[H₃O⁺] = $10^{-3,7} \\approx 2,0 \\times 10^{-4}$ mol·L⁻¹ et, par électroneutralité, [I⁻] ≈ [H₃O⁺]. La valeur $5,0 \\times 10^{-11}$ mol·L⁻¹ est celle de [OH⁻], pas celle de [I⁻]."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les formules du monoacide fort",
+          "stepTheme": "Retenir : relier les formules du monoacide fort",
+          "stepBadge": "Retenir : relier les formules du monoacide fort",
+          "paragraphText": "Le pH d'un monoacide fort se calcule directement à partir de sa concentration.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l07_acide_fort_base_forte_p03_relier",
+            "type": "match",
+            "prompt": "Monoacide fort de concentration Ca à 25 °C : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "pH",
+                "right": "−log Ca"
+              },
+              {
+                "left": "Ca connaissant le pH",
+                "right": "10^(−pH)"
+              },
+              {
+                "left": "Domaine de validité",
+                "right": "10⁻⁶ ≤ Ca ≤ 10⁻² mol/L"
+              },
+              {
+                "left": "Preuve qu'un acide est fort",
+                "right": "pH mesuré = −log C"
+              }
+            ],
+            "explanation": "Chaque molécule donne un H₃O⁺ : [H₃O⁺] = Ca, donc pH = −log Ca et Ca = 10^(−pH), valable pour 10⁻⁶ ≤ Ca ≤ 10⁻² mol/L. Si le pH mesuré est égal à −log C, l'acide est fort."
+          }
         }
       ],
       "exercises": [
@@ -874,6 +1018,30 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "[H₃O⁺] = $10^{-3,7} \\approx 2,0 \\times 10^{-4}$ mol·L⁻¹ et, par électroneutralité, [I⁻] ≈ [H₃O⁺]. La valeur $5,0 \\times 10^{-11}$ mol·L⁻¹ est celle de [OH⁻], pas celle de [I⁻]."
+        },
+        {
+          "id": "terminale_c_chimie_l07_acide_fort_base_forte_p03_relier",
+          "type": "match",
+          "prompt": "Monoacide fort de concentration Ca à 25 °C : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "pH",
+              "right": "−log Ca"
+            },
+            {
+              "left": "Ca connaissant le pH",
+              "right": "10^(−pH)"
+            },
+            {
+              "left": "Domaine de validité",
+              "right": "10⁻⁶ ≤ Ca ≤ 10⁻² mol/L"
+            },
+            {
+              "left": "Preuve qu'un acide est fort",
+              "right": "pH mesuré = −log C"
+            }
+          ],
+          "explanation": "Chaque molécule donne un H₃O⁺ : [H₃O⁺] = Ca, donc pH = −log Ca et Ca = 10^(−pH), valable pour 10⁻⁶ ≤ Ca ≤ 10⁻² mol/L. Si le pH mesuré est égal à −log C, l'acide est fort."
         }
       ]
     },
@@ -1073,6 +1241,38 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La soude se dissocie en Na⁺ et OH⁻. C'est l'ion hydroxyde OH⁻ qui donne le caractère basique ; Na⁺ est spectateur, et H₃O⁺ (ou H⁺) caractérise les acides."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les bases fortes",
+          "stepTheme": "Retenir : relier les bases fortes",
+          "stepBadge": "Retenir : relier les bases fortes",
+          "paragraphText": "Les bases fortes libèrent des ions hydroxyde de façon totale.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l07_acide_fort_base_forte_p04_relier",
+            "type": "match",
+            "prompt": "Bases fortes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "NaOH dans l'eau",
+                "right": "Na⁺ + OH⁻ (dissociation totale)"
+              },
+              {
+                "left": "Ion éthanolate C₂H₅O⁻",
+                "right": "Base forte de type B⁻"
+              },
+              {
+                "left": "Ca(OH)₂",
+                "right": "Dibase forte : 2 OH⁻ par entité"
+              },
+              {
+                "left": "Ion responsable du caractère basique",
+                "right": "OH⁻"
+              }
+            ],
+            "explanation": "Une base forte réagit totalement avec l'eau : NaOH → Na⁺ + OH⁻. Certaines sont des anions, comme l'éthanolate : B⁻ + H₂O → BH + OH⁻. Ca(OH)₂ libère deux OH⁻ par entité. C'est l'ion OH⁻ qui donne le caractère basique."
+          }
         }
       ],
       "exercises": [
@@ -1166,6 +1366,30 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La soude se dissocie en Na⁺ et OH⁻. C'est l'ion hydroxyde OH⁻ qui donne le caractère basique ; Na⁺ est spectateur, et H₃O⁺ (ou H⁺) caractérise les acides."
+        },
+        {
+          "id": "terminale_c_chimie_l07_acide_fort_base_forte_p04_relier",
+          "type": "match",
+          "prompt": "Bases fortes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "NaOH dans l'eau",
+              "right": "Na⁺ + OH⁻ (dissociation totale)"
+            },
+            {
+              "left": "Ion éthanolate C₂H₅O⁻",
+              "right": "Base forte de type B⁻"
+            },
+            {
+              "left": "Ca(OH)₂",
+              "right": "Dibase forte : 2 OH⁻ par entité"
+            },
+            {
+              "left": "Ion responsable du caractère basique",
+              "right": "OH⁻"
+            }
+          ],
+          "explanation": "Une base forte réagit totalement avec l'eau : NaOH → Na⁺ + OH⁻. Certaines sont des anions, comme l'éthanolate : B⁻ + H₂O → BH + OH⁻. Ca(OH)₂ libère deux OH⁻ par entité. C'est l'ion OH⁻ qui donne le caractère basique."
         }
       ]
     },
@@ -1375,6 +1599,38 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "[H₃O⁺] $= 10^{-14} / 10^{-2} = 10^{-12}$ mol·L⁻¹. On retrouve bien $pH = 12 = 14 + \\log(10^{-2})$. [H₃O⁺] n'est jamais nulle dans l'eau."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les formules de la monobase forte",
+          "stepTheme": "Retenir : relier les formules de la monobase forte",
+          "stepBadge": "Retenir : relier les formules de la monobase forte",
+          "paragraphText": "Le pH d'une monobase forte se calcule aussi directement.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l07_acide_fort_base_forte_p05_relier",
+            "type": "match",
+            "prompt": "Monobase forte de concentration Cb à 25 °C : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "pH",
+                "right": "14 + log Cb"
+              },
+              {
+                "left": "Cb connaissant le pH",
+                "right": "10^(pH − 14)"
+              },
+              {
+                "left": "Masse de soluté à dissoudre",
+                "right": "m = M·C·V"
+              },
+              {
+                "left": "[OH⁻]",
+                "right": "Cb"
+              }
+            ],
+            "explanation": "Une monobase forte libère un OH⁻ par entité : [OH⁻] = Cb et pH = 14 + log Cb, d'où Cb = 10^(pH − 14) (et non 10^(14 − pH)). Pour préparer la solution, on dissout m = M·C·V de soluté."
+          }
         }
       ],
       "exercises": [
@@ -1468,6 +1724,30 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "[H₃O⁺] $= 10^{-14} / 10^{-2} = 10^{-12}$ mol·L⁻¹. On retrouve bien $pH = 12 = 14 + \\log(10^{-2})$. [H₃O⁺] n'est jamais nulle dans l'eau."
+        },
+        {
+          "id": "terminale_c_chimie_l07_acide_fort_base_forte_p05_relier",
+          "type": "match",
+          "prompt": "Monobase forte de concentration Cb à 25 °C : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "pH",
+              "right": "14 + log Cb"
+            },
+            {
+              "left": "Cb connaissant le pH",
+              "right": "10^(pH − 14)"
+            },
+            {
+              "left": "Masse de soluté à dissoudre",
+              "right": "m = M·C·V"
+            },
+            {
+              "left": "[OH⁻]",
+              "right": "Cb"
+            }
+          ],
+          "explanation": "Une monobase forte libère un OH⁻ par entité : [OH⁻] = Cb et pH = 14 + log Cb, d'où Cb = 10^(pH − 14) (et non 10^(14 − pH)). Pour préparer la solution, on dissout m = M·C·V de soluté."
         }
       ]
     },
@@ -1679,6 +1959,38 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le pH d'un mélange de deux bases fortes est compris entre leurs pH, ici entre 12 et 12,18. Seule la valeur 12,08 convient. 24,18 est la somme des pH et 0,18 leur différence : le pH n'est ni additif ni soustractif."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier dilutions et mélanges",
+          "stepTheme": "Retenir : relier dilutions et mélanges",
+          "stepBadge": "Retenir : relier dilutions et mélanges",
+          "paragraphText": "Dans une dilution ou un mélange, on raisonne toujours sur les quantités de matière.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l07_acide_fort_base_forte_p06_relier",
+            "type": "match",
+            "prompt": "Dilutions et mélanges de solutions fortes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Dilution",
+                "right": "C₁V₁ = C₂V₂"
+              },
+              {
+                "left": "[H₃O⁺] d'un mélange de deux acides forts",
+                "right": "(C₁V₁ + C₂V₂)/(V₁ + V₂)"
+              },
+              {
+                "left": "Ce qu'on additionne",
+                "right": "Les quantités de matière"
+              },
+              {
+                "left": "Ce qu'on n'additionne jamais",
+                "right": "Les pH"
+              }
+            ],
+            "explanation": "La dilution conserve la quantité de soluté : C₁V₁ = C₂V₂. Pour un mélange de deux acides forts, on additionne les quantités de H₃O⁺ puis on divise par le volume total. On n'additionne jamais les concentrations ni les pH."
+          }
         }
       ],
       "exercises": [
@@ -1772,6 +2084,30 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le pH d'un mélange de deux bases fortes est compris entre leurs pH, ici entre 12 et 12,18. Seule la valeur 12,08 convient. 24,18 est la somme des pH et 0,18 leur différence : le pH n'est ni additif ni soustractif."
+        },
+        {
+          "id": "terminale_c_chimie_l07_acide_fort_base_forte_p06_relier",
+          "type": "match",
+          "prompt": "Dilutions et mélanges de solutions fortes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Dilution",
+              "right": "C₁V₁ = C₂V₂"
+            },
+            {
+              "left": "[H₃O⁺] d'un mélange de deux acides forts",
+              "right": "(C₁V₁ + C₂V₂)/(V₁ + V₂)"
+            },
+            {
+              "left": "Ce qu'on additionne",
+              "right": "Les quantités de matière"
+            },
+            {
+              "left": "Ce qu'on n'additionne jamais",
+              "right": "Les pH"
+            }
+          ],
+          "explanation": "La dilution conserve la quantité de soluté : C₁V₁ = C₂V₂. Pour un mélange de deux acides forts, on additionne les quantités de H₃O⁺ puis on divise par le volume total. On n'additionne jamais les concentrations ni les pH."
         }
       ]
     },
@@ -2000,6 +2336,38 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Un acide fort est corrosif et sa réaction avec une base forte est exothermique, avec un risque de projections. Gants et lunettes protègent la peau et les yeux."
           }
+        },
+        {
+          "stepNumber": 9,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les réflexes du sujet type BAC",
+          "stepTheme": "Retenir : relier les réflexes du sujet type BAC",
+          "stepBadge": "Retenir : relier les réflexes du sujet type BAC",
+          "paragraphText": "Un sujet de BAC sur les acides forts mobilise toujours les mêmes réflexes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l07_acide_fort_base_forte_p07_relier",
+            "type": "match",
+            "prompt": "Mélange d'acides forts (sujet type BAC) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Quantité d'un gaz dissous",
+                "right": "n = v/Vm"
+              },
+              {
+                "left": "Volume du gaz dissous",
+                "right": "Ne s'ajoute pas au volume de solution"
+              },
+              {
+                "left": "Ions Cl⁻, NO₃⁻, Br⁻",
+                "right": "Ions spectateurs"
+              },
+              {
+                "left": "[OH⁻] dans le mélange",
+                "right": "Ke/[H₃O⁺]"
+              }
+            ],
+            "explanation": "La quantité d'un gaz dissous vaut n = v/Vm, mais son volume ne s'ajoute pas à celui de la solution. Les anions des acides forts sont spectateurs : leur quantité ne change pas. [OH⁻] se calcule par le produit ionique : Ke/[H₃O⁺]."
+          }
         }
       ],
       "exercises": [
@@ -2106,6 +2474,30 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Un acide fort est corrosif et sa réaction avec une base forte est exothermique, avec un risque de projections. Gants et lunettes protègent la peau et les yeux."
+        },
+        {
+          "id": "terminale_c_chimie_l07_acide_fort_base_forte_p07_relier",
+          "type": "match",
+          "prompt": "Mélange d'acides forts (sujet type BAC) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Quantité d'un gaz dissous",
+              "right": "n = v/Vm"
+            },
+            {
+              "left": "Volume du gaz dissous",
+              "right": "Ne s'ajoute pas au volume de solution"
+            },
+            {
+              "left": "Ions Cl⁻, NO₃⁻, Br⁻",
+              "right": "Ions spectateurs"
+            },
+            {
+              "left": "[OH⁻] dans le mélange",
+              "right": "Ke/[H₃O⁺]"
+            }
+          ],
+          "explanation": "La quantité d'un gaz dissous vaut n = v/Vm, mais son volume ne s'ajoute pas à celui de la solution. Les anions des acides forts sont spectateurs : leur quantité ne change pas. [OH⁻] se calcule par le produit ionique : Ke/[H₃O⁺]."
         }
       ]
     }
