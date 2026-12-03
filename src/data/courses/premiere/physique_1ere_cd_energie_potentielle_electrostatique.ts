@@ -170,6 +170,38 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
             "correctAnswerIndex": 1,
             "explanation": "Sur une surface équipotentielle, VA = VB donc W = q·(VA − VB) = 0 : le déplacement est perpendiculaire au champ."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le travail électrostatique",
+          "stepTheme": "Retenir : relier le travail électrostatique",
+          "stepBadge": "Retenir : relier le travail électrostatique",
+          "paragraphText": "Dans un champ uniforme, le travail ne dépend pas du chemin.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p01_relier",
+            "type": "match",
+            "prompt": "Travail d'une force électrostatique dans un champ uniforme (exemple : charge de $8 \\times 10^{-8}$ C dans un champ de $10^{5}$ V/m) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Force électrostatique",
+                "right": "$\\vec{F} = q\\vec{E}$"
+              },
+              {
+                "left": "Travail de A vers B",
+                "right": "$q\\,\\vec{E} \\cdot \\overrightarrow{AB}$"
+              },
+              {
+                "left": "Force sur la charge de l'exemple",
+                "right": "$8 \\times 10^{-3}$ N"
+              },
+              {
+                "left": "Déplacement sur une équipotentielle",
+                "right": "Travail nul"
+              }
+            ],
+            "explanation": "La force électrostatique vaut $\\vec{F} = q\\vec{E}$ ; son travail de A vers B est $q\\,\\vec{E} \\cdot \\overrightarrow{AB}$, indépendant du chemin suivi. Exemple : $F = 8 \\times 10^{-8} \\times 10^{5} = 8 \\times 10^{-3}$ N. Sur une équipotentielle, le déplacement est perpendiculaire au champ : travail nul."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           ],
           "correctAnswerIndex": 1,
           "explanation": "Sur une surface équipotentielle, VA = VB donc W = q·(VA − VB) = 0 : le déplacement est perpendiculaire au champ."
+        },
+        {
+          "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p01_relier",
+          "type": "match",
+          "prompt": "Travail d'une force électrostatique dans un champ uniforme (exemple : charge de $8 \\times 10^{-8}$ C dans un champ de $10^{5}$ V/m) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Force électrostatique",
+              "right": "$\\vec{F} = q\\vec{E}$"
+            },
+            {
+              "left": "Travail de A vers B",
+              "right": "$q\\,\\vec{E} \\cdot \\overrightarrow{AB}$"
+            },
+            {
+              "left": "Force sur la charge de l'exemple",
+              "right": "$8 \\times 10^{-3}$ N"
+            },
+            {
+              "left": "Déplacement sur une équipotentielle",
+              "right": "Travail nul"
+            }
+          ],
+          "explanation": "La force électrostatique vaut $\\vec{F} = q\\vec{E}$ ; son travail de A vers B est $q\\,\\vec{E} \\cdot \\overrightarrow{AB}$, indépendant du chemin suivi. Exemple : $F = 8 \\times 10^{-8} \\times 10^{5} = 8 \\times 10^{-3}$ N. Sur une équipotentielle, le déplacement est perpendiculaire au champ : travail nul."
         }
       ]
     },
@@ -408,6 +464,38 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
             "correctAnswerIndex": 0,
             "explanation": "UAB = E × d' = 120 × 0,02 = 2,4 V."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier potentiel et champ",
+          "stepTheme": "Retenir : relier potentiel et champ",
+          "stepBadge": "Retenir : relier potentiel et champ",
+          "paragraphText": "Le champ descend les potentiels.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p02_relier",
+            "type": "match",
+            "prompt": "Différence de potentiel et champ entre deux plaques (exemple : d = 5 cm, U = 6 V ; A à 1 cm de P, B à 2 cm de N) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$U_{AB}$",
+                "right": "$V_A - V_B$"
+              },
+              {
+                "left": "Sens de $\\vec{E}$",
+                "right": "Vers les potentiels décroissants"
+              },
+              {
+                "left": "Champ entre les plaques",
+                "right": "120 V/m"
+              },
+              {
+                "left": "$U_{AB}$ dans l'exemple",
+                "right": "2,4 V"
+              }
+            ],
+            "explanation": "$U_{AB} = V_A - V_B$. Le champ pointe vers les potentiels décroissants ; les équipotentielles lui sont perpendiculaires. $E = \\frac{U}{d} = \\frac{6}{0{,}05} = 120$ V/m. A et B sont distants de $5 - 1 - 2 = 2$ cm le long du champ : $U_{AB} = 120 \\times 0{,}02 = 2{,}4$ V."
+          }
         }
       ],
       "exercises": [
@@ -488,6 +576,30 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           ],
           "correctAnswerIndex": 0,
           "explanation": "UAB = E × d' = 120 × 0,02 = 2,4 V."
+        },
+        {
+          "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p02_relier",
+          "type": "match",
+          "prompt": "Différence de potentiel et champ entre deux plaques (exemple : d = 5 cm, U = 6 V ; A à 1 cm de P, B à 2 cm de N) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$U_{AB}$",
+              "right": "$V_A - V_B$"
+            },
+            {
+              "left": "Sens de $\\vec{E}$",
+              "right": "Vers les potentiels décroissants"
+            },
+            {
+              "left": "Champ entre les plaques",
+              "right": "120 V/m"
+            },
+            {
+              "left": "$U_{AB}$ dans l'exemple",
+              "right": "2,4 V"
+            }
+          ],
+          "explanation": "$U_{AB} = V_A - V_B$. Le champ pointe vers les potentiels décroissants ; les équipotentielles lui sont perpendiculaires. $E = \\frac{U}{d} = \\frac{6}{0{,}05} = 120$ V/m. A et B sont distants de $5 - 1 - 2 = 2$ cm le long du champ : $U_{AB} = 120 \\times 0{,}02 = 2{,}4$ V."
         }
       ]
     },
@@ -646,6 +758,38 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
             "correctAnswerIndex": 1,
             "explanation": "La charge de l'électron est négative : q = −e = −1,6·10⁻¹⁹ C. En un point de potentiel positif, son énergie potentielle est donc négative."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier énergie potentielle et travail",
+          "stepTheme": "Retenir : relier énergie potentielle et travail",
+          "stepBadge": "Retenir : relier énergie potentielle et travail",
+          "paragraphText": "Le travail est égal à la diminution de l'énergie potentielle.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p03_relier",
+            "type": "match",
+            "prompt": "Énergie potentielle électrostatique (exemple : un électron va de B vers A avec $U_{AB} = 2{,}4$ V) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$W_{A \\to B}$",
+                "right": "$q \\times U_{AB}$"
+              },
+              {
+                "left": "$E_p(M)$",
+                "right": "$q \\times V_M$"
+              },
+              {
+                "left": "Travail sur l'électron, en joules",
+                "right": "$3{,}84 \\times 10^{-19}$ J"
+              },
+              {
+                "left": "Charge de l'électron",
+                "right": "$-e = -1{,}6 \\times 10^{-19}$ C"
+              }
+            ],
+            "explanation": "$W_{A \\to B} = q \\times U_{AB}$ et $E_p(M) = q \\times V_M$ : le travail est égal à la diminution de l'énergie potentielle. Pour l'électron de B vers A : $W = (-e)(U_{BA}) = e \\times U_{AB} = 1{,}6 \\times 10^{-19} \\times 2{,}4 = 3{,}84 \\times 10^{-19}$ J, soit 2,4 eV. Ne pas oublier le signe de q."
+          }
         }
       ],
       "exercises": [
@@ -726,6 +870,30 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           ],
           "correctAnswerIndex": 1,
           "explanation": "La charge de l'électron est négative : q = −e = −1,6·10⁻¹⁹ C. En un point de potentiel positif, son énergie potentielle est donc négative."
+        },
+        {
+          "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p03_relier",
+          "type": "match",
+          "prompt": "Énergie potentielle électrostatique (exemple : un électron va de B vers A avec $U_{AB} = 2{,}4$ V) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$W_{A \\to B}$",
+              "right": "$q \\times U_{AB}$"
+            },
+            {
+              "left": "$E_p(M)$",
+              "right": "$q \\times V_M$"
+            },
+            {
+              "left": "Travail sur l'électron, en joules",
+              "right": "$3{,}84 \\times 10^{-19}$ J"
+            },
+            {
+              "left": "Charge de l'électron",
+              "right": "$-e = -1{,}6 \\times 10^{-19}$ C"
+            }
+          ],
+          "explanation": "$W_{A \\to B} = q \\times U_{AB}$ et $E_p(M) = q \\times V_M$ : le travail est égal à la diminution de l'énergie potentielle. Pour l'électron de B vers A : $W = (-e)(U_{BA}) = e \\times U_{AB} = 1{,}6 \\times 10^{-19} \\times 2{,}4 = 3{,}84 \\times 10^{-19}$ J, soit 2,4 eV. Ne pas oublier le signe de q."
         }
       ]
     },
@@ -884,6 +1052,38 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
             "correctAnswerIndex": 3,
             "explanation": "Le champ n'est uniforme qu'entre des armatures planes et parallèles."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier énergie mécanique et électronvolt",
+          "stepTheme": "Retenir : relier énergie mécanique et électronvolt",
+          "stepBadge": "Retenir : relier énergie mécanique et électronvolt",
+          "paragraphText": "Pour les particules, on compte souvent l'énergie en électronvolts.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p04_relier",
+            "type": "match",
+            "prompt": "Énergie mécanique d'une particule chargée et électronvolt : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$E_M$ d'une particule chargée",
+                "right": "$\\frac{1}{2}mv^2 + qV$"
+              },
+              {
+                "left": "1 eV",
+                "right": "$1{,}6 \\times 10^{-19}$ J"
+              },
+              {
+                "left": "Passer des eV aux joules",
+                "right": "Multiplier par $1{,}6 \\times 10^{-19}$"
+              },
+              {
+                "left": "Champ uniforme dans un condensateur",
+                "right": "Seulement avec des armatures planes et parallèles"
+              }
+            ],
+            "explanation": "L'énergie mécanique d'une particule chargée vaut $E_M = \\frac{1}{2}mv^2 + qV$. L'électronvolt est l'énergie d'une charge élémentaire qui traverse 1 V : $1\\ \\text{eV} = 1{,}6 \\times 10^{-19}$ J. Pour convertir des eV en joules, on multiplie par $1{,}6 \\times 10^{-19}$. Le champ n'est uniforme qu'entre armatures planes et parallèles."
+          }
         }
       ],
       "exercises": [
@@ -964,6 +1164,30 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le champ n'est uniforme qu'entre des armatures planes et parallèles."
+        },
+        {
+          "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p04_relier",
+          "type": "match",
+          "prompt": "Énergie mécanique d'une particule chargée et électronvolt : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$E_M$ d'une particule chargée",
+              "right": "$\\frac{1}{2}mv^2 + qV$"
+            },
+            {
+              "left": "1 eV",
+              "right": "$1{,}6 \\times 10^{-19}$ J"
+            },
+            {
+              "left": "Passer des eV aux joules",
+              "right": "Multiplier par $1{,}6 \\times 10^{-19}$"
+            },
+            {
+              "left": "Champ uniforme dans un condensateur",
+              "right": "Seulement avec des armatures planes et parallèles"
+            }
+          ],
+          "explanation": "L'énergie mécanique d'une particule chargée vaut $E_M = \\frac{1}{2}mv^2 + qV$. L'électronvolt est l'énergie d'une charge élémentaire qui traverse 1 V : $1\\ \\text{eV} = 1{,}6 \\times 10^{-19}$ J. Pour convertir des eV en joules, on multiplie par $1{,}6 \\times 10^{-19}$. Le champ n'est uniforme qu'entre armatures planes et parallèles."
         }
       ]
     },
@@ -1122,6 +1346,38 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
             "correctAnswerIndex": 3,
             "explanation": "tan α = |q|E/(mg) = 10⁻³ / 0,01 = 0,1, donc α ≈ 5,71°."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le pendule entre deux plaques",
+          "stepTheme": "Retenir : relier le pendule entre deux plaques",
+          "stepBadge": "Retenir : relier le pendule entre deux plaques",
+          "paragraphText": "On compare la force électrostatique au poids.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p05_relier",
+            "type": "match",
+            "prompt": "Le pendule électrostatique entre deux plaques ($|U| = 10^{4}$ V, d = 10 cm, masse 1 g, qE = $8 \\times 10^{-3}$ N, mg = 0,01 N) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Valeur du champ",
+                "right": "$10^{5}$ V/m"
+              },
+              {
+                "left": "$\\tan\\alpha$ à l'équilibre",
+                "right": "$\\frac{qE}{mg}$"
+              },
+              {
+                "left": "Angle d'inclinaison",
+                "right": "Environ 38,66°"
+              },
+              {
+                "left": "Tension du fil",
+                "right": "$\\frac{mg}{\\cos\\alpha} \\approx 0{,}013$ N"
+              }
+            ],
+            "explanation": "$E = \\frac{|U|}{d} = \\frac{10^{4}}{0{,}10} = 10^{5}$ V/m. À l'équilibre, la somme des forces est nulle : $\\tan\\alpha = \\frac{qE}{mg} = \\frac{8 \\times 10^{-3}}{0{,}01} = 0{,}8$, d'où $\\alpha \\approx 38{,}66°$. Tension : $T = \\frac{mg}{\\cos\\alpha} = \\frac{0{,}01}{0{,}781} \\approx 0{,}013$ N."
+          }
         }
       ],
       "exercises": [
@@ -1202,6 +1458,30 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           ],
           "correctAnswerIndex": 3,
           "explanation": "tan α = |q|E/(mg) = 10⁻³ / 0,01 = 0,1, donc α ≈ 5,71°."
+        },
+        {
+          "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p05_relier",
+          "type": "match",
+          "prompt": "Le pendule électrostatique entre deux plaques ($|U| = 10^{4}$ V, d = 10 cm, masse 1 g, qE = $8 \\times 10^{-3}$ N, mg = 0,01 N) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Valeur du champ",
+              "right": "$10^{5}$ V/m"
+            },
+            {
+              "left": "$\\tan\\alpha$ à l'équilibre",
+              "right": "$\\frac{qE}{mg}$"
+            },
+            {
+              "left": "Angle d'inclinaison",
+              "right": "Environ 38,66°"
+            },
+            {
+              "left": "Tension du fil",
+              "right": "$\\frac{mg}{\\cos\\alpha} \\approx 0{,}013$ N"
+            }
+          ],
+          "explanation": "$E = \\frac{|U|}{d} = \\frac{10^{4}}{0{,}10} = 10^{5}$ V/m. À l'équilibre, la somme des forces est nulle : $\\tan\\alpha = \\frac{qE}{mg} = \\frac{8 \\times 10^{-3}}{0{,}01} = 0{,}8$, d'où $\\alpha \\approx 38{,}66°$. Tension : $T = \\frac{mg}{\\cos\\alpha} = \\frac{0{,}01}{0{,}781} \\approx 0{,}013$ N."
         }
       ]
     }
