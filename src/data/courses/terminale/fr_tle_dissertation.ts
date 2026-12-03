@@ -163,6 +163,38 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est l'explication en contexte du mot clé « plaisir » dans l'application de la leçon sur le sujet 2."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'analyse du sujet",
+          "stepTheme": "Retenir : relier l'analyse du sujet",
+          "stepBadge": "Retenir : relier l'analyse du sujet",
+          "paragraphText": "Avant de chercher des idées, on analyse le sujet.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p01_relier",
+            "type": "match",
+            "prompt": "Analyser un sujet de dissertation littéraire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Information du sujet",
+                "right": "Le thème et la thèse de l'auteur"
+              },
+              {
+                "left": "Consigne du sujet",
+                "right": "La tâche ; elle oriente le plan"
+              },
+              {
+                "left": "Mots clés",
+                "right": "Expliqués en contexte"
+              },
+              {
+                "left": "Après l'explication des mots clés",
+                "right": "Reformuler et poser la problématique"
+              }
+            ],
+            "explanation": "L'information porte le thème et la thèse de l'auteur ; la consigne dit la tâche et permet de choisir le plan. On explique les mots clés en contexte, puis on reformule le sujet et on pose le problème qu'il soulève. Ne confonds pas la citation et la consigne."
+          }
         }
       ],
       "exercises": [
@@ -243,6 +275,30 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est l'explication en contexte du mot clé « plaisir » dans l'application de la leçon sur le sujet 2."
+        },
+        {
+          "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p01_relier",
+          "type": "match",
+          "prompt": "Analyser un sujet de dissertation littéraire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Information du sujet",
+              "right": "Le thème et la thèse de l'auteur"
+            },
+            {
+              "left": "Consigne du sujet",
+              "right": "La tâche ; elle oriente le plan"
+            },
+            {
+              "left": "Mots clés",
+              "right": "Expliqués en contexte"
+            },
+            {
+              "left": "Après l'explication des mots clés",
+              "right": "Reformuler et poser la problématique"
+            }
+          ],
+          "explanation": "L'information porte le thème et la thèse de l'auteur ; la consigne dit la tâche et permet de choisir le plan. On explique les mots clés en contexte, puis on reformule le sujet et on pose le problème qu'il soulève. Ne confonds pas la citation et la consigne."
         }
       ]
     },
@@ -392,6 +448,38 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Rebelle illustre l'exposition des aspects néfastes des pratiques socio-culturelles : la dénonciation de l'excision des filles."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la recherche des idées",
+          "stepTheme": "Retenir : relier la recherche des idées",
+          "stepBadge": "Retenir : relier la recherche des idées",
+          "paragraphText": "On cherche librement, mais sans quitter le sujet.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p02_relier",
+            "type": "match",
+            "prompt": "Rechercher les idées d'une dissertation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Recherche des idées",
+                "right": "Arguments trouvés pêle-mêle"
+              },
+              {
+                "left": "Repères contre le hors-sujet",
+                "right": "Thèse, problématique, champ de recherche"
+              },
+              {
+                "left": "Champ de recherche",
+                "right": "Oriente le choix des œuvres"
+              },
+              {
+                "left": "Classer et rédiger pendant la recherche",
+                "right": "Trop tôt : c'est une erreur"
+              }
+            ],
+            "explanation": "On trouve d'abord des arguments pêle-mêle. Pour éviter le hors-sujet, on garde sous les yeux la thèse, la problématique et le champ de recherche, qui dit dans quelles œuvres puiser (roman, poésie, théâtre…). Le classement viendra au moment du plan."
+          }
         }
       ],
       "exercises": [
@@ -472,6 +560,30 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Rebelle illustre l'exposition des aspects néfastes des pratiques socio-culturelles : la dénonciation de l'excision des filles."
+        },
+        {
+          "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p02_relier",
+          "type": "match",
+          "prompt": "Rechercher les idées d'une dissertation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Recherche des idées",
+              "right": "Arguments trouvés pêle-mêle"
+            },
+            {
+              "left": "Repères contre le hors-sujet",
+              "right": "Thèse, problématique, champ de recherche"
+            },
+            {
+              "left": "Champ de recherche",
+              "right": "Oriente le choix des œuvres"
+            },
+            {
+              "left": "Classer et rédiger pendant la recherche",
+              "right": "Trop tôt : c'est une erreur"
+            }
+          ],
+          "explanation": "On trouve d'abord des arguments pêle-mêle. Pour éviter le hors-sujet, on garde sous les yeux la thèse, la problématique et le champ de recherche, qui dit dans quelles œuvres puiser (roman, poésie, théâtre…). Le classement viendra au moment du plan."
         }
       ]
     },
@@ -619,6 +731,38 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'Île aux trésors est cité pour le plaisir lié à l'aventure : un rôle de divertissement, donc dans l'antithèse."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le plan",
+          "stepTheme": "Retenir : relier le plan",
+          "stepBadge": "Retenir : relier le plan",
+          "paragraphText": "Le plan regroupe, hiérarchise, et suit la consigne.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p03_relier",
+            "type": "match",
+            "prompt": "Élaborer le plan d'une dissertation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« Expliquez et discutez »",
+                "right": "Plan dialectique"
+              },
+              {
+                "left": "Thèse",
+                "right": "Justifie la pensée de l'auteur"
+              },
+              {
+                "left": "Antithèse",
+                "right": "Montre les limites de la thèse"
+              },
+              {
+                "left": "Idées convergentes",
+                "right": "Regroupées sous un même titre"
+              }
+            ],
+            "explanation": "On regroupe les idées convergentes sous des titres et on les hiérarchise. Le verbe de la consigne choisit le plan : « expliquez et discutez » impose le plan dialectique. La thèse justifie la pensée de l'auteur ; l'antithèse en montre les limites."
+          }
         }
       ],
       "exercises": [
@@ -699,6 +843,30 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'Île aux trésors est cité pour le plaisir lié à l'aventure : un rôle de divertissement, donc dans l'antithèse."
+        },
+        {
+          "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p03_relier",
+          "type": "match",
+          "prompt": "Élaborer le plan d'une dissertation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« Expliquez et discutez »",
+              "right": "Plan dialectique"
+            },
+            {
+              "left": "Thèse",
+              "right": "Justifie la pensée de l'auteur"
+            },
+            {
+              "left": "Antithèse",
+              "right": "Montre les limites de la thèse"
+            },
+            {
+              "left": "Idées convergentes",
+              "right": "Regroupées sous un même titre"
+            }
+          ],
+          "explanation": "On regroupe les idées convergentes sous des titres et on les hiérarchise. Le verbe de la consigne choisit le plan : « expliquez et discutez » impose le plan dialectique. La thèse justifie la pensée de l'auteur ; l'antithèse en montre les limites."
         }
       ]
     },
@@ -848,6 +1016,38 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le « tanga sud » est opposé au « tanga nord » des riches : c'est le cadre de vie de la majorité pauvre et indigente."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le paragraphe argumentatif",
+          "stepTheme": "Retenir : relier le paragraphe argumentatif",
+          "stepBadge": "Retenir : relier le paragraphe argumentatif",
+          "paragraphText": "Chaque paragraphe suit le même schéma en quatre temps.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p04_relier",
+            "type": "match",
+            "prompt": "Rédiger le développement d'une dissertation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Début du paragraphe",
+                "right": "L'idée directrice"
+              },
+              {
+                "left": "L'exemple",
+                "right": "Inséré et expliqué"
+              },
+              {
+                "left": "Fin du paragraphe",
+                "right": "Phrase conclusive qui annonce la suite"
+              },
+              {
+                "left": "Entre deux grandes parties",
+                "right": "Une transition"
+              }
+            ],
+            "explanation": "Un paragraphe présente l'idée directrice, l'explique, insère un exemple et l'explique, puis se ferme par une phrase conclusive. Un titre d'œuvre cité sans explication ne vaut rien. Entre deux grandes parties, une transition résume et annonce."
+          }
         }
       ],
       "exercises": [
@@ -928,6 +1128,30 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le « tanga sud » est opposé au « tanga nord » des riches : c'est le cadre de vie de la majorité pauvre et indigente."
+        },
+        {
+          "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p04_relier",
+          "type": "match",
+          "prompt": "Rédiger le développement d'une dissertation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Début du paragraphe",
+              "right": "L'idée directrice"
+            },
+            {
+              "left": "L'exemple",
+              "right": "Inséré et expliqué"
+            },
+            {
+              "left": "Fin du paragraphe",
+              "right": "Phrase conclusive qui annonce la suite"
+            },
+            {
+              "left": "Entre deux grandes parties",
+              "right": "Une transition"
+            }
+          ],
+          "explanation": "Un paragraphe présente l'idée directrice, l'explique, insère un exemple et l'explique, puis se ferme par une phrase conclusive. Un titre d'œuvre cité sans explication ne vaut rien. Entre deux grandes parties, une transition résume et annonce."
         }
       ]
     },
@@ -1077,6 +1301,38 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'exemple de la leçon ouvre par la citation de Césaire, qui précise le rôle de l'écrivain et débouche sur le sujet de Le Clézio."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier introduction et conclusion",
+          "stepTheme": "Retenir : relier introduction et conclusion",
+          "stepBadge": "Retenir : relier introduction et conclusion",
+          "paragraphText": "Introduction et conclusion tiennent chacune en un seul paragraphe.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p05_relier",
+            "type": "match",
+            "prompt": "Introduction et conclusion de la dissertation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Introduction",
+                "right": "Un paragraphe en quatre étapes"
+              },
+              {
+                "left": "Première étape de l'introduction",
+                "right": "La perspective générale"
+              },
+              {
+                "left": "Dernière étape de l'introduction",
+                "right": "L'annonce du plan"
+              },
+              {
+                "left": "Conclusion",
+                "right": "Bilan, opinion personnelle, ouverture"
+              }
+            ],
+            "explanation": "L'introduction tient en un paragraphe : perspective générale, annonce du sujet, problématique, annonce du plan. La conclusion, en un paragraphe aussi, fait le bilan, donne une opinion personnelle et ouvre la réflexion. On ne saute aucune étape."
+          }
         }
       ],
       "exercises": [
@@ -1157,6 +1413,30 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'exemple de la leçon ouvre par la citation de Césaire, qui précise le rôle de l'écrivain et débouche sur le sujet de Le Clézio."
+        },
+        {
+          "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p05_relier",
+          "type": "match",
+          "prompt": "Introduction et conclusion de la dissertation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Introduction",
+              "right": "Un paragraphe en quatre étapes"
+            },
+            {
+              "left": "Première étape de l'introduction",
+              "right": "La perspective générale"
+            },
+            {
+              "left": "Dernière étape de l'introduction",
+              "right": "L'annonce du plan"
+            },
+            {
+              "left": "Conclusion",
+              "right": "Bilan, opinion personnelle, ouverture"
+            }
+          ],
+          "explanation": "L'introduction tient en un paragraphe : perspective générale, annonce du sujet, problématique, annonce du plan. La conclusion, en un paragraphe aussi, fait le bilan, donne une opinion personnelle et ouvre la réflexion. On ne saute aucune étape."
         }
       ]
     }
