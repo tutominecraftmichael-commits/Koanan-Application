@@ -162,6 +162,38 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Descartes définit l'homme par la pensée consciente."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la conscience",
+          "stepTheme": "Retenir : relier la conscience",
+          "stepBadge": "Retenir : relier la conscience",
+          "paragraphText": "La conscience distingue l'homme des autres êtres.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p01_relier",
+            "type": "match",
+            "prompt": "L'homme, un être de conscience : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Essence",
+                "right": "Ce qu'un être est fondamentalement"
+              },
+              {
+                "left": "Conscience",
+                "right": "Se connaître, connaître le monde, juger"
+              },
+              {
+                "left": "« Je pense, donc je suis »",
+                "right": "Descartes"
+              },
+              {
+                "left": "Dimension morale de la conscience",
+                "right": "Juger ses actes"
+              }
+            ],
+            "explanation": "Connaître l'homme, c'est dégager son essence. La conscience permet de se connaître, de connaître le monde et de juger : dimension psychologique et dimension morale. Descartes, en doutant de tout, découvre qu'il pense : « Je pense, donc je suis »."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Descartes définit l'homme par la pensée consciente."
+        },
+        {
+          "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p01_relier",
+          "type": "match",
+          "prompt": "L'homme, un être de conscience : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Essence",
+              "right": "Ce qu'un être est fondamentalement"
+            },
+            {
+              "left": "Conscience",
+              "right": "Se connaître, connaître le monde, juger"
+            },
+            {
+              "left": "« Je pense, donc je suis »",
+              "right": "Descartes"
+            },
+            {
+              "left": "Dimension morale de la conscience",
+              "right": "Juger ses actes"
+            }
+          ],
+          "explanation": "Connaître l'homme, c'est dégager son essence. La conscience permet de se connaître, de connaître le monde et de juger : dimension psychologique et dimension morale. Descartes, en doutant de tout, découvre qu'il pense : « Je pense, donc je suis »."
         }
       ]
     },
@@ -389,6 +445,38 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Faire des choix, c'est la marque de la liberté."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier conscience morale et mémoire",
+          "stepTheme": "Retenir : relier conscience morale et mémoire",
+          "stepBadge": "Retenir : relier conscience morale et mémoire",
+          "paragraphText": "La conscience juge le bien et le mal, et elle retient le passé.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p02_relier",
+            "type": "match",
+            "prompt": "Conscience morale et mémoire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Conscience morale",
+                "right": "Distinguer le bien et le mal"
+              },
+              {
+                "left": "« Conscience ! Conscience ! Instinct divin »",
+                "right": "Rousseau"
+              },
+              {
+                "left": "« Toute conscience est donc mémoire »",
+                "right": "Bergson"
+              },
+              {
+                "left": "Mémoire",
+                "right": "Conserver et restituer le passé"
+              }
+            ],
+            "explanation": "La conscience morale juge nos actes ; Rousseau l'appelle « instinct divin ». La mémoire conserve et restitue ce qui a été acquis. Pour Bergson, toute conscience est mémoire : elle retient le passé et y choisit ce qui est utile pour agir, ce qui suppose la liberté."
+          }
         }
       ],
       "exercises": [
@@ -469,6 +557,30 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Faire des choix, c'est la marque de la liberté."
+        },
+        {
+          "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p02_relier",
+          "type": "match",
+          "prompt": "Conscience morale et mémoire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Conscience morale",
+              "right": "Distinguer le bien et le mal"
+            },
+            {
+              "left": "« Conscience ! Conscience ! Instinct divin »",
+              "right": "Rousseau"
+            },
+            {
+              "left": "« Toute conscience est donc mémoire »",
+              "right": "Bergson"
+            },
+            {
+              "left": "Mémoire",
+              "right": "Conserver et restituer le passé"
+            }
+          ],
+          "explanation": "La conscience morale juge nos actes ; Rousseau l'appelle « instinct divin ». La mémoire conserve et restitue ce qui a été acquis. Pour Bergson, toute conscience est mémoire : elle retient le passé et y choisit ce qui est utile pour agir, ce qui suppose la liberté."
         }
       ]
     },
@@ -616,6 +728,38 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Leibniz montre que nous percevons beaucoup sans en avoir conscience."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier liberté et responsabilité",
+          "stepTheme": "Retenir : relier liberté et responsabilité",
+          "stepBadge": "Retenir : relier liberté et responsabilité",
+          "paragraphText": "Être libre, c'est aussi répondre de ses actes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p03_relier",
+            "type": "match",
+            "prompt": "L'homme, un être de liberté : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Liberté",
+                "right": "S'autodéterminer sans contrainte"
+              },
+              {
+                "left": "Responsabilité",
+                "right": "Répondre de ses actes"
+              },
+              {
+                "left": "Agir sous la colère ou la drogue",
+                "right": "Ce n'est pas être libre"
+              },
+              {
+                "left": "Les « petites perceptions »",
+                "right": "Leibniz"
+              }
+            ],
+            "explanation": "La liberté est la capacité de s'autodéterminer ; elle va avec la responsabilité, car on ne répond que d'un acte libre. La liberté n'est pas le caprice : sous la colère ou la drogue, la volonté est vaincue. Leibniz, avec les « petites perceptions », annonce l'inconscient."
+          }
         }
       ],
       "exercises": [
@@ -696,6 +840,30 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Leibniz montre que nous percevons beaucoup sans en avoir conscience."
+        },
+        {
+          "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p03_relier",
+          "type": "match",
+          "prompt": "L'homme, un être de liberté : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Liberté",
+              "right": "S'autodéterminer sans contrainte"
+            },
+            {
+              "left": "Responsabilité",
+              "right": "Répondre de ses actes"
+            },
+            {
+              "left": "Agir sous la colère ou la drogue",
+              "right": "Ce n'est pas être libre"
+            },
+            {
+              "left": "Les « petites perceptions »",
+              "right": "Leibniz"
+            }
+          ],
+          "explanation": "La liberté est la capacité de s'autodéterminer ; elle va avec la responsabilité, car on ne répond que d'un acte libre. La liberté n'est pas le caprice : sous la colère ou la drogue, la volonté est vaincue. Leibniz, avec les « petites perceptions », annonce l'inconscient."
         }
       ]
     },
@@ -842,6 +1010,38 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le lapsus est une des manifestations de l'inconscient."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'inconscient",
+          "stepTheme": "Retenir : relier l'inconscient",
+          "stepBadge": "Retenir : relier l'inconscient",
+          "paragraphText": "Freud montre que la conscience n'est pas tout le psychisme.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p04_relier",
+            "type": "match",
+            "prompt": "La découverte de l'inconscient : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Inconscient selon Freud",
+                "right": "Désirs refoulés hors de la conscience"
+              },
+              {
+                "left": "Refoulement",
+                "right": "Repousser des désirs inacceptables"
+              },
+              {
+                "left": "Le rêve",
+                "right": "« Voie royale » vers l'inconscient"
+              },
+              {
+                "left": "« Le moi n'est pas maître dans sa propre maison »",
+                "right": "Freud"
+              }
+            ],
+            "explanation": "L'inconscient est l'ensemble des désirs refoulés qui agissent à notre insu. Le refoulement repousse les désirs jugés inacceptables. Le rêve, les lapsus, les actes manqués le manifestent ; le rêve est la « voie royale ». Freud : « Le moi n'est pas maître dans sa propre maison »."
+          }
         }
       ],
       "exercises": [
@@ -922,6 +1122,30 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le lapsus est une des manifestations de l'inconscient."
+        },
+        {
+          "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p04_relier",
+          "type": "match",
+          "prompt": "La découverte de l'inconscient : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Inconscient selon Freud",
+              "right": "Désirs refoulés hors de la conscience"
+            },
+            {
+              "left": "Refoulement",
+              "right": "Repousser des désirs inacceptables"
+            },
+            {
+              "left": "Le rêve",
+              "right": "« Voie royale » vers l'inconscient"
+            },
+            {
+              "left": "« Le moi n'est pas maître dans sa propre maison »",
+              "right": "Freud"
+            }
+          ],
+          "explanation": "L'inconscient est l'ensemble des désirs refoulés qui agissent à notre insu. Le refoulement repousse les désirs jugés inacceptables. Le rêve, les lapsus, les actes manqués le manifestent ; le rêve est la « voie royale ». Freud : « Le moi n'est pas maître dans sa propre maison »."
         }
       ]
     },
@@ -1069,6 +1293,38 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Pour Freud, la plus grande part du psychisme est inconsciente."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le déterminisme psychologique",
+          "stepTheme": "Retenir : relier le déterminisme psychologique",
+          "stepBadge": "Retenir : relier le déterminisme psychologique",
+          "paragraphText": "Si l'inconscient décide, la liberté devient douteuse.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p05_relier",
+            "type": "match",
+            "prompt": "Violence et déterminisme psychologique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« La conscience règne mais ne gouverne pas »",
+                "right": "Paul Valéry"
+              },
+              {
+                "left": "Déterminisme psychologique",
+                "right": "Nos actes viennent de forces psychiques"
+              },
+              {
+                "left": "« Malaise dans la civilisation »",
+                "right": "Freud et l'agressivité humaine"
+              },
+              {
+                "left": "Le psychisme après Freud",
+                "right": "Pas seulement la conscience"
+              }
+            ],
+            "explanation": "Le déterminisme psychologique fait venir nos actes de forces psychiques indépendantes de nos choix. Valéry : la conscience règne mais ne gouverne pas. Freud décrit l'agressivité humaine dans « Malaise dans la civilisation ». Après lui, le psychisme comprend aussi l'inconscient."
+          }
         }
       ],
       "exercises": [
@@ -1149,6 +1405,30 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Pour Freud, la plus grande part du psychisme est inconsciente."
+        },
+        {
+          "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p05_relier",
+          "type": "match",
+          "prompt": "Violence et déterminisme psychologique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« La conscience règne mais ne gouverne pas »",
+              "right": "Paul Valéry"
+            },
+            {
+              "left": "Déterminisme psychologique",
+              "right": "Nos actes viennent de forces psychiques"
+            },
+            {
+              "left": "« Malaise dans la civilisation »",
+              "right": "Freud et l'agressivité humaine"
+            },
+            {
+              "left": "Le psychisme après Freud",
+              "right": "Pas seulement la conscience"
+            }
+          ],
+          "explanation": "Le déterminisme psychologique fait venir nos actes de forces psychiques indépendantes de nos choix. Valéry : la conscience règne mais ne gouverne pas. Freud décrit l'agressivité humaine dans « Malaise dans la civilisation ». Après lui, le psychisme comprend aussi l'inconscient."
         }
       ]
     },
@@ -1296,6 +1576,38 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L'homme réunit conscience, liberté et une part d'inconscient."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la responsabilité maintenue",
+          "stepTheme": "Retenir : relier la responsabilité maintenue",
+          "stepBadge": "Retenir : relier la responsabilité maintenue",
+          "paragraphText": "Même influencé par l'inconscient, l'homme doit assumer ses actes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p06_relier",
+            "type": "match",
+            "prompt": "L'homme reste responsable : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« Condamné à être libre »",
+                "right": "Sartre"
+              },
+              {
+                "left": "Mauvaise foi",
+                "right": "Se mentir pour fuir sa liberté"
+              },
+              {
+                "left": "Le freudisme, « art d'inventer »",
+                "right": "Alain"
+              },
+              {
+                "left": "L'homme selon la leçon",
+                "right": "Un être complexe"
+              }
+            ],
+            "explanation": "Pour Sartre, l'homme est condamné à être libre : même ne pas choisir est un choix, et invoquer l'inconscient est de la mauvaise foi. Alain refuse de faire de l'inconscient une puissance toute-puissante. L'homme est complexe : tantôt libre, tantôt déterminé."
+          }
         }
       ],
       "exercises": [
@@ -1376,6 +1688,30 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'homme réunit conscience, liberté et une part d'inconscient."
+        },
+        {
+          "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p06_relier",
+          "type": "match",
+          "prompt": "L'homme reste responsable : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« Condamné à être libre »",
+              "right": "Sartre"
+            },
+            {
+              "left": "Mauvaise foi",
+              "right": "Se mentir pour fuir sa liberté"
+            },
+            {
+              "left": "Le freudisme, « art d'inventer »",
+              "right": "Alain"
+            },
+            {
+              "left": "L'homme selon la leçon",
+              "right": "Un être complexe"
+            }
+          ],
+          "explanation": "Pour Sartre, l'homme est condamné à être libre : même ne pas choisir est un choix, et invoquer l'inconscient est de la mauvaise foi. Alain refuse de faire de l'inconscient une puissance toute-puissante. L'homme est complexe : tantôt libre, tantôt déterminé."
         }
       ]
     },
@@ -1501,6 +1837,38 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Une bonne conclusion tient compte des deux axes."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le sujet type",
+          "stepTheme": "Retenir : relier le sujet type",
+          "stepBadge": "Retenir : relier le sujet type",
+          "paragraphText": "Un sujet se traite en définissant, en posant le problème, puis en deux axes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p07_relier",
+            "type": "match",
+            "prompt": "Sujet : « L'inconscient abolit-il la responsabilité ? » : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Abolir",
+                "right": "Supprimer, rendre illusoire"
+              },
+              {
+                "left": "Problème",
+                "right": "L'inconscient excuse-t-il nos actes ?"
+              },
+              {
+                "left": "Axe 1",
+                "right": "L'inconscient agit sur nos actes"
+              },
+              {
+                "left": "Axe 2",
+                "right": "La responsabilité demeure"
+              }
+            ],
+            "explanation": "On définit d'abord les termes (abolir : supprimer). Problème : l'inconscient rend-il la responsabilité illusoire ? Axe 1 : il agit sur nos actes (Freud). Axe 2 : il fait partie de nous, nous devons l'assumer (Sartre). Conclusion : il explique, mais n'excuse pas."
+          }
         }
       ],
       "exercises": [
@@ -1568,6 +1936,30 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Une bonne conclusion tient compte des deux axes."
+        },
+        {
+          "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p07_relier",
+          "type": "match",
+          "prompt": "Sujet : « L'inconscient abolit-il la responsabilité ? » : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Abolir",
+              "right": "Supprimer, rendre illusoire"
+            },
+            {
+              "left": "Problème",
+              "right": "L'inconscient excuse-t-il nos actes ?"
+            },
+            {
+              "left": "Axe 1",
+              "right": "L'inconscient agit sur nos actes"
+            },
+            {
+              "left": "Axe 2",
+              "right": "La responsabilité demeure"
+            }
+          ],
+          "explanation": "On définit d'abord les termes (abolir : supprimer). Problème : l'inconscient rend-il la responsabilité illusoire ? Axe 1 : il agit sur nos actes (Freud). Axe 2 : il fait partie de nous, nous devons l'assumer (Sartre). Conclusion : il explique, mais n'excuse pas."
         }
       ]
     }

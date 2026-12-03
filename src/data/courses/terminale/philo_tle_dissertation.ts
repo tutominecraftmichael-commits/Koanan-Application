@@ -163,6 +163,38 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Plaindre, c'est avoir pitié, de la compassion."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la compréhension du sujet",
+          "stepTheme": "Retenir : relier la compréhension du sujet",
+          "stepBadge": "Retenir : relier la compréhension du sujet",
+          "paragraphText": "Avant d'écrire, on comprend le sujet.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_methodologie_l01_dissertation_p01_relier",
+            "type": "match",
+            "prompt": "Comprendre un sujet de dissertation philosophique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Dissertation philosophique",
+                "right": "Dégager et analyser un problème"
+              },
+              {
+                "left": "Étude parcellaire",
+                "right": "Définir les mots essentiels du sujet"
+              },
+              {
+                "left": "Reformulation",
+                "right": "Réécrire sans altérer le sens"
+              },
+              {
+                "left": "« condamner » remplacé par « admirer »",
+                "right": "Contresens"
+              }
+            ],
+            "explanation": "La dissertation dégage le problème central d'un sujet et l'analyse. On commence par l'étude parcellaire (définir les mots selon le contexte), puis on reformule le sujet pour le rendre explicite, sans le trahir : remplacer « condamner » par « admirer » serait un contresens."
+          }
         }
       ],
       "exercises": [
@@ -243,6 +275,30 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Plaindre, c'est avoir pitié, de la compassion."
+        },
+        {
+          "id": "terminale_philo_methodologie_l01_dissertation_p01_relier",
+          "type": "match",
+          "prompt": "Comprendre un sujet de dissertation philosophique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Dissertation philosophique",
+              "right": "Dégager et analyser un problème"
+            },
+            {
+              "left": "Étude parcellaire",
+              "right": "Définir les mots essentiels du sujet"
+            },
+            {
+              "left": "Reformulation",
+              "right": "Réécrire sans altérer le sens"
+            },
+            {
+              "left": "« condamner » remplacé par « admirer »",
+              "right": "Contresens"
+            }
+          ],
+          "explanation": "La dissertation dégage le problème central d'un sujet et l'analyse. On commence par l'étude parcellaire (définir les mots selon le contexte), puis on reformule le sujet pour le rendre explicite, sans le trahir : remplacer « condamner » par « admirer » serait un contresens."
         }
       ]
     },
@@ -390,6 +446,38 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Étude parcellaire, reformulation, puis problème : on avance du sens vers la question."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la problématisation",
+          "stepTheme": "Retenir : relier la problématisation",
+          "stepBadge": "Retenir : relier la problématisation",
+          "paragraphText": "Le problème est la question centrale ; ses aspects annoncent le plan.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_methodologie_l01_dissertation_p02_relier",
+            "type": "match",
+            "prompt": "Problématiser le sujet « Doit-on condamner le progrès technique ? » : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Problème",
+                "right": "Difficulté centrale du sujet"
+              },
+              {
+                "left": "Aspects du problème",
+                "right": "Questions qui annoncent les axes"
+              },
+              {
+                "left": "Thème de ce sujet",
+                "right": "La technique"
+              },
+              {
+                "left": "Problème de ce sujet",
+                "right": "La technique est-elle nuisible ?"
+              }
+            ],
+            "explanation": "Le problème naît d'une contradiction ou d'un paradoxe : la technique développe, mais elle peut nuire. Le thème dit de quoi on parle (la technique) ; le problème pose une question qui fait débat. Les aspects du problème sont des questions qui annoncent les axes du développement."
+          }
         }
       ],
       "exercises": [
@@ -470,6 +558,30 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Étude parcellaire, reformulation, puis problème : on avance du sens vers la question."
+        },
+        {
+          "id": "terminale_philo_methodologie_l01_dissertation_p02_relier",
+          "type": "match",
+          "prompt": "Problématiser le sujet « Doit-on condamner le progrès technique ? » : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Problème",
+              "right": "Difficulté centrale du sujet"
+            },
+            {
+              "left": "Aspects du problème",
+              "right": "Questions qui annoncent les axes"
+            },
+            {
+              "left": "Thème de ce sujet",
+              "right": "La technique"
+            },
+            {
+              "left": "Problème de ce sujet",
+              "right": "La technique est-elle nuisible ?"
+            }
+          ],
+          "explanation": "Le problème naît d'une contradiction ou d'un paradoxe : la technique développe, mais elle peut nuire. Le thème dit de quoi on parle (la technique) ; le problème pose une question qui fait débat. Les aspects du problème sont des questions qui annoncent les axes du développement."
         }
       ]
     },
@@ -617,6 +729,38 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "On a une amorce et un problème, mais pas les questions qui annoncent les axes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'introduction",
+          "stepTheme": "Retenir : relier l'introduction",
+          "stepBadge": "Retenir : relier l'introduction",
+          "paragraphText": "L'introduction pose le problème ; elle n'y répond pas.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_methodologie_l01_dissertation_p03_relier",
+            "type": "match",
+            "prompt": "Rédiger l'introduction de la dissertation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Amorce",
+                "right": "Un constat général qui amène le sujet"
+              },
+              {
+                "left": "« Pourtant », « Cependant »",
+                "right": "Font apparaître la difficulté"
+              },
+              {
+                "left": "Fin de l'introduction",
+                "right": "Les aspects du problème, en questions"
+              },
+              {
+                "left": "Répondre dès l'introduction",
+                "right": "Une erreur"
+              }
+            ],
+            "explanation": "L'introduction comprend l'amorce (un constat), le problème (une contradiction, souvent introduite par « pourtant » ou « cependant ») et les aspects du problème, sous forme de questions. Elle ne donne pas la réponse : c'est le rôle du développement et de la conclusion."
+          }
         }
       ],
       "exercises": [
@@ -697,6 +841,30 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "On a une amorce et un problème, mais pas les questions qui annoncent les axes."
+        },
+        {
+          "id": "terminale_philo_methodologie_l01_dissertation_p03_relier",
+          "type": "match",
+          "prompt": "Rédiger l'introduction de la dissertation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Amorce",
+              "right": "Un constat général qui amène le sujet"
+            },
+            {
+              "left": "« Pourtant », « Cependant »",
+              "right": "Font apparaître la difficulté"
+            },
+            {
+              "left": "Fin de l'introduction",
+              "right": "Les aspects du problème, en questions"
+            },
+            {
+              "left": "Répondre dès l'introduction",
+              "right": "Une erreur"
+            }
+          ],
+          "explanation": "L'introduction comprend l'amorce (un constat), le problème (une contradiction, souvent introduite par « pourtant » ou « cependant ») et les aspects du problème, sous forme de questions. Elle ne donne pas la réponse : c'est le rôle du développement et de la conclusion."
         }
       ]
     },
@@ -843,6 +1011,38 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La citation illustre et renforce un argument ; elle ne le remplace pas."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier développement et conclusion",
+          "stepTheme": "Retenir : relier développement et conclusion",
+          "stepBadge": "Retenir : relier développement et conclusion",
+          "paragraphText": "Le développement argumente ; la conclusion répond.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_methodologie_l01_dissertation_p04_relier",
+            "type": "match",
+            "prompt": "Développer et conclure la dissertation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Développement",
+                "right": "Résout le problème par des axes argumentés"
+              },
+              {
+                "left": "Transition",
+                "right": "Fait passer d'un axe à l'autre"
+              },
+              {
+                "left": "« L'homme est un loup pour l'homme »",
+                "right": "Hobbes"
+              },
+              {
+                "left": "Conclusion",
+                "right": "Réponse claire au problème posé"
+              }
+            ],
+            "explanation": "Le développement résout le problème avec des axes, des arguments et des références, reliés par des transitions. Une citation, comme celle de Hobbes, doit servir un argument énoncé avant elle. La conclusion fait le bilan et répond clairement au problème de l'introduction."
+          }
         }
       ],
       "exercises": [
@@ -923,6 +1123,30 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La citation illustre et renforce un argument ; elle ne le remplace pas."
+        },
+        {
+          "id": "terminale_philo_methodologie_l01_dissertation_p04_relier",
+          "type": "match",
+          "prompt": "Développer et conclure la dissertation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Développement",
+              "right": "Résout le problème par des axes argumentés"
+            },
+            {
+              "left": "Transition",
+              "right": "Fait passer d'un axe à l'autre"
+            },
+            {
+              "left": "« L'homme est un loup pour l'homme »",
+              "right": "Hobbes"
+            },
+            {
+              "left": "Conclusion",
+              "right": "Réponse claire au problème posé"
+            }
+          ],
+          "explanation": "Le développement résout le problème avec des axes, des arguments et des références, reliés par des transitions. Une citation, comme celle de Hobbes, doit servir un argument énoncé avant elle. La conclusion fait le bilan et répond clairement au problème de l'introduction."
         }
       ]
     },
@@ -1069,6 +1293,38 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Marx montre qu'en transformant la nature, l'homme se transforme lui-même."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les sujets types",
+          "stepTheme": "Retenir : relier les sujets types",
+          "stepBadge": "Retenir : relier les sujets types",
+          "paragraphText": "Un bon plan oppose deux axes nourris de références précises.\nAvant de continuer, vérifie que tu sais relier chaque référence à sa position, de tête.",
+          "exercise": {
+            "id": "terminale_philo_methodologie_l01_dissertation_p05_relier",
+            "type": "match",
+            "prompt": "Sujets types : le travail humanise-t-il ? la pluralité des cultures est-elle un obstacle ? : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Marx, « Le Capital »",
+                "right": "Le travail humanise"
+              },
+              {
+                "left": "Marx, « Manuscrits de 1844 »",
+                "right": "Le travail aliène l'ouvrier"
+              },
+              {
+                "left": "Lévi-Strauss",
+                "right": "Tendance à rejeter les autres cultures"
+              },
+              {
+                "left": "« Marier des mondes différents est excellent »",
+                "right": "Césaire"
+              }
+            ],
+            "explanation": "Dans « Le Capital », Marx montre qu'en transformant la nature, l'homme se transforme : le travail humanise. Dans les « Manuscrits de 1844 », la division du travail aliène l'ouvrier. Lévi-Strauss décrit la tendance à rejeter les autres cultures ; Césaire voit au contraire une richesse dans leur rencontre."
+          }
         }
       ],
       "exercises": [
@@ -1149,6 +1405,30 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Marx montre qu'en transformant la nature, l'homme se transforme lui-même."
+        },
+        {
+          "id": "terminale_philo_methodologie_l01_dissertation_p05_relier",
+          "type": "match",
+          "prompt": "Sujets types : le travail humanise-t-il ? la pluralité des cultures est-elle un obstacle ? : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Marx, « Le Capital »",
+              "right": "Le travail humanise"
+            },
+            {
+              "left": "Marx, « Manuscrits de 1844 »",
+              "right": "Le travail aliène l'ouvrier"
+            },
+            {
+              "left": "Lévi-Strauss",
+              "right": "Tendance à rejeter les autres cultures"
+            },
+            {
+              "left": "« Marier des mondes différents est excellent »",
+              "right": "Césaire"
+            }
+          ],
+          "explanation": "Dans « Le Capital », Marx montre qu'en transformant la nature, l'homme se transforme : le travail humanise. Dans les « Manuscrits de 1844 », la division du travail aliène l'ouvrier. Lévi-Strauss décrit la tendance à rejeter les autres cultures ; Césaire voit au contraire une richesse dans leur rencontre."
         }
       ]
     }

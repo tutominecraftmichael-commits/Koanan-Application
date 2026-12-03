@@ -161,6 +161,38 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Beaucoup de religions, dont les religions africaines, reconnaissent Dieu."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier Dieu et la religion",
+          "stepTheme": "Retenir : relier Dieu et la religion",
+          "stepBadge": "Retenir : relier Dieu et la religion",
+          "paragraphText": "La religion unit une communauté autour du sacré.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p01_relier",
+            "type": "match",
+            "prompt": "Dieu, fondement de la religion : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Religion selon Durkheim",
+                "right": "Croyances et pratiques liées au sacré"
+              },
+              {
+                "left": "Omnipotent",
+                "right": "Tout-puissant"
+              },
+              {
+                "left": "Omniscient",
+                "right": "Qui sait tout"
+              },
+              {
+                "left": "Transcendant",
+                "right": "Au-delà du monde et de l'homme"
+              }
+            ],
+            "explanation": "Pour Durkheim, la religion est un système de croyances et de pratiques relatives au sacré, qui unit une communauté. Dieu est omnipotent (tout-puissant), omniscient (il sait tout), transcendant (au-delà du monde). Seul l'homme pratique la religion."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Beaucoup de religions, dont les religions africaines, reconnaissent Dieu."
+        },
+        {
+          "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p01_relier",
+          "type": "match",
+          "prompt": "Dieu, fondement de la religion : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Religion selon Durkheim",
+              "right": "Croyances et pratiques liées au sacré"
+            },
+            {
+              "left": "Omnipotent",
+              "right": "Tout-puissant"
+            },
+            {
+              "left": "Omniscient",
+              "right": "Qui sait tout"
+            },
+            {
+              "left": "Transcendant",
+              "right": "Au-delà du monde et de l'homme"
+            }
+          ],
+          "explanation": "Pour Durkheim, la religion est un système de croyances et de pratiques relatives au sacré, qui unit une communauté. Dieu est omnipotent (tout-puissant), omniscient (il sait tout), transcendant (au-delà du monde). Seul l'homme pratique la religion."
         }
       ]
     },
@@ -388,6 +444,38 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Kant critique les preuves, pas la foi : Dieu reste nécessaire à la morale."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les critiques",
+          "stepTheme": "Retenir : relier les critiques",
+          "stepBadge": "Retenir : relier les critiques",
+          "paragraphText": "Avoir l'idée de Dieu ne prouve pas qu'il existe.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p02_relier",
+            "type": "match",
+            "prompt": "Les critiques de l'existence de Dieu : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Kant",
+                "right": "L'idée de Dieu ne prouve pas son existence"
+              },
+              {
+                "left": "« La théologie est une anthropologie »",
+                "right": "Feuerbach"
+              },
+              {
+                "left": "Athée",
+                "right": "Nie l'existence de Dieu"
+              },
+              {
+                "left": "Agnostique",
+                "right": "Pense qu'on ne peut pas savoir"
+              }
+            ],
+            "explanation": "Kant distingue l'idée de Dieu et son existence : la première ne prouve pas la seconde, mais Kant n'est pas athée. Feuerbach : l'homme projette en Dieu ses propres qualités. L'athée nie Dieu ; l'agnostique pense qu'on ne peut pas savoir. Le problème du mal nourrit aussi ces critiques."
+          }
         }
       ],
       "exercises": [
@@ -468,6 +556,30 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Kant critique les preuves, pas la foi : Dieu reste nécessaire à la morale."
+        },
+        {
+          "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p02_relier",
+          "type": "match",
+          "prompt": "Les critiques de l'existence de Dieu : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Kant",
+              "right": "L'idée de Dieu ne prouve pas son existence"
+            },
+            {
+              "left": "« La théologie est une anthropologie »",
+              "right": "Feuerbach"
+            },
+            {
+              "left": "Athée",
+              "right": "Nie l'existence de Dieu"
+            },
+            {
+              "left": "Agnostique",
+              "right": "Pense qu'on ne peut pas savoir"
+            }
+          ],
+          "explanation": "Kant distingue l'idée de Dieu et son existence : la première ne prouve pas la seconde, mais Kant n'est pas athée. Feuerbach : l'homme projette en Dieu ses propres qualités. L'athée nie Dieu ; l'agnostique pense qu'on ne peut pas savoir. Le problème du mal nourrit aussi ces critiques."
         }
       ]
     },
@@ -614,6 +726,38 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Freud reconnaît la fonction consolante de la religion, tout en la jugeant illusoire."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les rôles de la religion",
+          "stepTheme": "Retenir : relier les rôles de la religion",
+          "stepBadge": "Retenir : relier les rôles de la religion",
+          "paragraphText": "La religion relie, rassemble et apaise.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p03_relier",
+            "type": "match",
+            "prompt": "Les rôles sociaux de la religion : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Religare",
+                "right": "Relier"
+              },
+              {
+                "left": "Lien vertical",
+                "right": "De l'homme à Dieu"
+              },
+              {
+                "left": "La religion « cimenta les fondements des sociétés »",
+                "right": "Proudhon"
+              },
+              {
+                "left": "Freud et la religion",
+                "right": "Rôle consolant, mais illusion"
+              }
+            ],
+            "explanation": "« Religion » est rapproché de religare, « relier » : lien vertical avec Dieu, lien horizontal entre les hommes. Pour Proudhon, la religion a cimenté les sociétés ; Bergson lui donne une triple fonction. Freud reconnaît qu'elle console, mais la juge illusoire."
+          }
         }
       ],
       "exercises": [
@@ -694,6 +838,30 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Freud reconnaît la fonction consolante de la religion, tout en la jugeant illusoire."
+        },
+        {
+          "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p03_relier",
+          "type": "match",
+          "prompt": "Les rôles sociaux de la religion : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Religare",
+              "right": "Relier"
+            },
+            {
+              "left": "Lien vertical",
+              "right": "De l'homme à Dieu"
+            },
+            {
+              "left": "La religion « cimenta les fondements des sociétés »",
+              "right": "Proudhon"
+            },
+            {
+              "left": "Freud et la religion",
+              "right": "Rôle consolant, mais illusion"
+            }
+          ],
+          "explanation": "« Religion » est rapproché de religare, « relier » : lien vertical avec Dieu, lien horizontal entre les hommes. Pour Proudhon, la religion a cimenté les sociétés ; Bergson lui donne une triple fonction. Freud reconnaît qu'elle console, mais la juge illusoire."
         }
       ]
     },
@@ -840,6 +1008,38 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Auto = soi-même ; nomos = loi. L'autonomie, c'est obéir à la loi que ma raison se donne."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier religion et liberté",
+          "stepTheme": "Retenir : relier religion et liberté",
+          "stepBadge": "Retenir : relier religion et liberté",
+          "paragraphText": "Une obligation morale suppose un sujet libre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p04_relier",
+            "type": "match",
+            "prompt": "Religion et liberté : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Aliénation",
+                "right": "Être dépossédé de soi-même"
+              },
+              {
+                "left": "Impératif catégorique",
+                "right": "Commandement moral sans condition"
+              },
+              {
+                "left": "Autonomie",
+                "right": "Se donner sa loi par la raison"
+              },
+              {
+                "left": "Hétéronomie",
+                "right": "Recevoir sa loi de l'extérieur"
+              }
+            ],
+            "explanation": "Pour ses critiques (Marx, Feuerbach), la religion aliène l'homme. Mais une obligation morale suppose la liberté : on choisit de s'y soumettre. Chez Kant, l'impératif catégorique commande sans condition ; la morale est autonome (loi de la raison), non hétéronome (peur, intérêt)."
+          }
         }
       ],
       "exercises": [
@@ -920,6 +1120,30 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Auto = soi-même ; nomos = loi. L'autonomie, c'est obéir à la loi que ma raison se donne."
+        },
+        {
+          "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p04_relier",
+          "type": "match",
+          "prompt": "Religion et liberté : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Aliénation",
+              "right": "Être dépossédé de soi-même"
+            },
+            {
+              "left": "Impératif catégorique",
+              "right": "Commandement moral sans condition"
+            },
+            {
+              "left": "Autonomie",
+              "right": "Se donner sa loi par la raison"
+            },
+            {
+              "left": "Hétéronomie",
+              "right": "Recevoir sa loi de l'extérieur"
+            }
+          ],
+          "explanation": "Pour ses critiques (Marx, Feuerbach), la religion aliène l'homme. Mais une obligation morale suppose la liberté : on choisit de s'y soumettre. Chez Kant, l'impératif catégorique commande sans condition ; la morale est autonome (loi de la raison), non hétéronome (peur, intérêt)."
         }
       ]
     },
@@ -1067,6 +1291,38 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Une conclusion nuancée distingue la foi et ses dérives."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le sujet sur la religion",
+          "stepTheme": "Retenir : relier le sujet sur la religion",
+          "stepBadge": "Retenir : relier le sujet sur la religion",
+          "paragraphText": "Ce n'est pas la foi qu'il faut redouter, mais ce qui la déforme.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p05_relier",
+            "type": "match",
+            "prompt": "Sujet : « Faut-il redouter la religion ? » : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ce qu'il faut redouter",
+                "right": "Le fanatisme, pas la foi"
+              },
+              {
+                "left": "« Si vous gagnez, vous gagnez tout »",
+                "right": "Le pari de Pascal"
+              },
+              {
+                "left": "Bergson",
+                "right": "La religion répond à l'angoisse de la mort"
+              },
+              {
+                "left": "« De la religion civile »",
+                "right": "« Du contrat social », livre IV, chap. 8"
+              }
+            ],
+            "explanation": "La religion édifie : elle répond à l'angoisse de la mort (Bergson), unit la société, donne un sens à la vie ; Pascal propose de parier qu'il existe. Mais le fanatisme et le dogmatisme la déforment. Le texte de Rousseau est au livre IV, chapitre 8, du « Contrat social »."
+          }
         }
       ],
       "exercises": [
@@ -1147,6 +1403,30 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Une conclusion nuancée distingue la foi et ses dérives."
+        },
+        {
+          "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p05_relier",
+          "type": "match",
+          "prompt": "Sujet : « Faut-il redouter la religion ? » : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ce qu'il faut redouter",
+              "right": "Le fanatisme, pas la foi"
+            },
+            {
+              "left": "« Si vous gagnez, vous gagnez tout »",
+              "right": "Le pari de Pascal"
+            },
+            {
+              "left": "Bergson",
+              "right": "La religion répond à l'angoisse de la mort"
+            },
+            {
+              "left": "« De la religion civile »",
+              "right": "« Du contrat social », livre IV, chap. 8"
+            }
+          ],
+          "explanation": "La religion édifie : elle répond à l'angoisse de la mort (Bergson), unit la société, donne un sens à la vie ; Pascal propose de parier qu'il existe. Mais le fanatisme et le dogmatisme la déforment. Le texte de Rousseau est au livre IV, chapitre 8, du « Contrat social »."
         }
       ]
     }

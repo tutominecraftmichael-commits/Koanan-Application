@@ -162,6 +162,38 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La réponse de l'auteur au problème, c'est sa thèse."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'introduction du commentaire",
+          "stepTheme": "Retenir : relier l'introduction du commentaire",
+          "stepBadge": "Retenir : relier l'introduction du commentaire",
+          "paragraphText": "Le commentaire explique puis évalue un texte.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_methodologie_l02_commentaire_texte_p01_relier",
+            "type": "match",
+            "prompt": "Le commentaire de texte philosophique et son introduction : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Commenter un texte",
+                "right": "L'expliquer puis l'évaluer"
+              },
+              {
+                "left": "Éléments de l'introduction",
+                "right": "Thème, problème, thèse"
+              },
+              {
+                "left": "Thème",
+                "right": "Ce dont parle le texte"
+              },
+              {
+                "left": "Thèse",
+                "right": "Ce que l'auteur pense du thème"
+              }
+            ],
+            "explanation": "Commenter, c'est expliquer puis évaluer. L'introduction présente le thème, le problème et la thèse. Chez Épictète, le thème est la tenue du philosophe ; la thèse, ce qu'il en pense : il faut soigner sa tenue. Ne confonds pas le sujet du texte et la position de l'auteur."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La réponse de l'auteur au problème, c'est sa thèse."
+        },
+        {
+          "id": "terminale_philo_methodologie_l02_commentaire_texte_p01_relier",
+          "type": "match",
+          "prompt": "Le commentaire de texte philosophique et son introduction : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Commenter un texte",
+              "right": "L'expliquer puis l'évaluer"
+            },
+            {
+              "left": "Éléments de l'introduction",
+              "right": "Thème, problème, thèse"
+            },
+            {
+              "left": "Thème",
+              "right": "Ce dont parle le texte"
+            },
+            {
+              "left": "Thèse",
+              "right": "Ce que l'auteur pense du thème"
+            }
+          ],
+          "explanation": "Commenter, c'est expliquer puis évaluer. L'introduction présente le thème, le problème et la thèse. Chez Épictète, le thème est la tenue du philosophe ; la thèse, ce qu'il en pense : il faut soigner sa tenue. Ne confonds pas le sujet du texte et la position de l'auteur."
         }
       ]
     },
@@ -391,6 +447,38 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Une intention exprime un but avec un verbe d'action : rejeter, montrer…"
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les notions clés",
+          "stepTheme": "Retenir : relier les notions clés",
+          "stepBadge": "Retenir : relier les notions clés",
+          "paragraphText": "Chaque notion clé correspond à une question à poser au texte.\nAvant de continuer, vérifie que tu sais relier chaque notion à sa définition, de tête.",
+          "exercise": {
+            "id": "terminale_philo_methodologie_l02_commentaire_texte_p02_relier",
+            "type": "match",
+            "prompt": "Les notions clés du commentaire de texte : relie chaque notion à sa définition.",
+            "pairs": [
+              {
+                "left": "Intention",
+                "right": "Ce que l'auteur veut faire"
+              },
+              {
+                "left": "Enjeu",
+                "right": "Ce qu'il y a à gagner ou à perdre"
+              },
+              {
+                "left": "Structure logique",
+                "right": "Découpage du texte en mouvements"
+              },
+              {
+                "left": "Démarche argumentative",
+                "right": "Manière de traiter le problème"
+              }
+            ],
+            "explanation": "L'intention est l'objectif de l'auteur (convaincre, critiquer…), à distinguer de la thèse, qui est sa position. L'enjeu est ce qui se gagne ou se perd dans la réponse. La structure logique découpe le texte en mouvements ; la démarche peut être explicative, polémique, comparative."
+          }
         }
       ],
       "exercises": [
@@ -471,6 +559,30 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Une intention exprime un but avec un verbe d'action : rejeter, montrer…"
+        },
+        {
+          "id": "terminale_philo_methodologie_l02_commentaire_texte_p02_relier",
+          "type": "match",
+          "prompt": "Les notions clés du commentaire de texte : relie chaque notion à sa définition.",
+          "pairs": [
+            {
+              "left": "Intention",
+              "right": "Ce que l'auteur veut faire"
+            },
+            {
+              "left": "Enjeu",
+              "right": "Ce qu'il y a à gagner ou à perdre"
+            },
+            {
+              "left": "Structure logique",
+              "right": "Découpage du texte en mouvements"
+            },
+            {
+              "left": "Démarche argumentative",
+              "right": "Manière de traiter le problème"
+            }
+          ],
+          "explanation": "L'intention est l'objectif de l'auteur (convaincre, critiquer…), à distinguer de la thèse, qui est sa position. L'enjeu est ce qui se gagne ou se perd dans la réponse. La structure logique découpe le texte en mouvements ; la démarche peut être explicative, polémique, comparative."
         }
       ]
     },
@@ -618,6 +730,38 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La transition assure la continuité de l'explication."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'étude ordonnée",
+          "stepTheme": "Retenir : relier l'étude ordonnée",
+          "stepBadge": "Retenir : relier l'étude ordonnée",
+          "paragraphText": "Expliquer, ce n'est pas répéter.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_methodologie_l02_commentaire_texte_p03_relier",
+            "type": "match",
+            "prompt": "L'étude ordonnée du commentaire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Étude ordonnée",
+                "right": "Explication mouvement par mouvement"
+              },
+              {
+                "left": "Paraphrase",
+                "right": "Répéter le texte sans l'expliquer"
+              },
+              {
+                "left": "Contresens",
+                "right": "Comprendre l'inverse de l'auteur"
+              },
+              {
+                "left": "Transition",
+                "right": "Résume un mouvement, annonce le suivant"
+              }
+            ],
+            "explanation": "L'étude ordonnée suit la structure logique : pour chaque mouvement, une idée principale et des idées secondaires. On évite la paraphrase (répéter), le contresens (comprendre l'inverse) et le non-sens. Une transition relie chaque mouvement au suivant."
+          }
         }
       ],
       "exercises": [
@@ -698,6 +842,30 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La transition assure la continuité de l'explication."
+        },
+        {
+          "id": "terminale_philo_methodologie_l02_commentaire_texte_p03_relier",
+          "type": "match",
+          "prompt": "L'étude ordonnée du commentaire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Étude ordonnée",
+              "right": "Explication mouvement par mouvement"
+            },
+            {
+              "left": "Paraphrase",
+              "right": "Répéter le texte sans l'expliquer"
+            },
+            {
+              "left": "Contresens",
+              "right": "Comprendre l'inverse de l'auteur"
+            },
+            {
+              "left": "Transition",
+              "right": "Résume un mouvement, annonce le suivant"
+            }
+          ],
+          "explanation": "L'étude ordonnée suit la structure logique : pour chaque mouvement, une idée principale et des idées secondaires. On évite la paraphrase (répéter), le contresens (comprendre l'inverse) et le non-sens. Une transition relie chaque mouvement au suivant."
         }
       ]
     },
@@ -844,6 +1012,38 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "On résume le débat, puis on tranche."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'intérêt philosophique",
+          "stepTheme": "Retenir : relier l'intérêt philosophique",
+          "stepBadge": "Retenir : relier l'intérêt philosophique",
+          "paragraphText": "L'intérêt philosophique évalue la forme, puis le fond.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_methodologie_l02_commentaire_texte_p04_relier",
+            "type": "match",
+            "prompt": "L'intérêt philosophique et la conclusion (texte d'Épictète) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Critique interne",
+                "right": "Évalue la forme du texte"
+              },
+              {
+                "left": "Critique externe",
+                "right": "Évalue le fond : justifier puis dépasser"
+              },
+              {
+                "left": "Diogène le cynique face à Épictète",
+                "right": "Mépriser le corps élève l'esprit"
+              },
+              {
+                "left": "Conclusion du commentaire",
+                "right": "Bilan du débat et prise de position"
+              }
+            ],
+            "explanation": "La critique interne juge la cohérence et la force de l'argumentation ; la critique externe juge la thèse : on la justifie, puis on la dépasse avec des positions opposées, comme Diogène pour qui mépriser le corps élève l'esprit. La conclusion fait le bilan et prend position."
+          }
         }
       ],
       "exercises": [
@@ -924,6 +1124,30 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "On résume le débat, puis on tranche."
+        },
+        {
+          "id": "terminale_philo_methodologie_l02_commentaire_texte_p04_relier",
+          "type": "match",
+          "prompt": "L'intérêt philosophique et la conclusion (texte d'Épictète) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Critique interne",
+              "right": "Évalue la forme du texte"
+            },
+            {
+              "left": "Critique externe",
+              "right": "Évalue le fond : justifier puis dépasser"
+            },
+            {
+              "left": "Diogène le cynique face à Épictète",
+              "right": "Mépriser le corps élève l'esprit"
+            },
+            {
+              "left": "Conclusion du commentaire",
+              "right": "Bilan du débat et prise de position"
+            }
+          ],
+          "explanation": "La critique interne juge la cohérence et la force de l'argumentation ; la critique externe juge la thèse : on la justifie, puis on la dépasse avec des positions opposées, comme Diogène pour qui mépriser le corps élève l'esprit. La conclusion fait le bilan et prend position."
         }
       ]
     },
@@ -1072,6 +1296,38 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La conclusion fait le bilan du débat, puis tranche avec un argument."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les références",
+          "stepTheme": "Retenir : relier les références",
+          "stepBadge": "Retenir : relier les références",
+          "paragraphText": "Pour justifier ou dépasser une thèse, il faut des références précises.\nAvant de continuer, vérifie que tu sais relier chaque auteur à sa position, de tête.",
+          "exercise": {
+            "id": "terminale_philo_methodologie_l02_commentaire_texte_p05_relier",
+            "type": "match",
+            "prompt": "Entraînement : textes de Hountondji et de Hume : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Socrate, Jaspers",
+                "right": "La philosophie comme questionnement"
+              },
+              {
+                "left": "Hegel",
+                "right": "La philosophie comme système"
+              },
+              {
+                "left": "Freud, « L'avenir d'une illusion »",
+                "right": "La religion est une illusion"
+              },
+              {
+                "left": "Thème du texte de Hume",
+                "right": "Le rôle de la religion"
+              }
+            ],
+            "explanation": "Pour défendre Hountondji (la philosophie n'est pas un système), on cite Socrate et Jaspers ; pour le dépasser, Hegel. Le texte de Hume porte sur le rôle de la religion ; on le dépasse avec Freud, pour qui les doctrines religieuses sont des illusions."
+          }
         }
       ],
       "exercises": [
@@ -1152,6 +1408,30 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La conclusion fait le bilan du débat, puis tranche avec un argument."
+        },
+        {
+          "id": "terminale_philo_methodologie_l02_commentaire_texte_p05_relier",
+          "type": "match",
+          "prompt": "Entraînement : textes de Hountondji et de Hume : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Socrate, Jaspers",
+              "right": "La philosophie comme questionnement"
+            },
+            {
+              "left": "Hegel",
+              "right": "La philosophie comme système"
+            },
+            {
+              "left": "Freud, « L'avenir d'une illusion »",
+              "right": "La religion est une illusion"
+            },
+            {
+              "left": "Thème du texte de Hume",
+              "right": "Le rôle de la religion"
+            }
+          ],
+          "explanation": "Pour défendre Hountondji (la philosophie n'est pas un système), on cite Socrate et Jaspers ; pour le dépasser, Hegel. Le texte de Hume porte sur le rôle de la religion ; on le dépasse avec Freud, pour qui les doctrines religieuses sont des illusions."
         }
       ]
     }
