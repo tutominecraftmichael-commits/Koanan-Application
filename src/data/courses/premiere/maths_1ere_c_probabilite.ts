@@ -157,6 +157,38 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Un résultat possible pris isolément est une éventualité."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le vocabulaire des probabilités",
+          "stepTheme": "Retenir : relier le vocabulaire des probabilités",
+          "stepBadge": "Retenir : relier le vocabulaire des probabilités",
+          "paragraphText": "Une expérience aléatoire a des résultats connus mais imprévisibles.\nAvant de continuer, vérifie que tu sais relier chaque mot à sa définition, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l10_probabilite_p01_relier",
+            "type": "match",
+            "prompt": "Expérience aléatoire, univers et éventualités : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Expérience aléatoire",
+                "right": "Résultat imprévisible, résultats possibles connus"
+              },
+              {
+                "left": "Éventualité",
+                "right": "Un résultat possible"
+              },
+              {
+                "left": "Univers",
+                "right": "Ensemble de toutes les éventualités"
+              },
+              {
+                "left": "Lancer de deux pièces",
+                "right": "Univers de $4$ éventualités"
+              }
+            ],
+            "explanation": "On ne connaît pas d'avance le résultat d'une expérience aléatoire, mais on connaît tous les résultats possibles. Chacun est une éventualité ; leur ensemble est l'univers. Pour un dé : $\\{1 ; 2 ; 3 ; 4 ; 5 ; 6\\}$. Pour deux pièces : $(P, P)$, $(P, F)$, $(F, P)$, $(F, F)$."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Un résultat possible pris isolément est une éventualité."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l10_probabilite_p01_relier",
+          "type": "match",
+          "prompt": "Expérience aléatoire, univers et éventualités : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Expérience aléatoire",
+              "right": "Résultat imprévisible, résultats possibles connus"
+            },
+            {
+              "left": "Éventualité",
+              "right": "Un résultat possible"
+            },
+            {
+              "left": "Univers",
+              "right": "Ensemble de toutes les éventualités"
+            },
+            {
+              "left": "Lancer de deux pièces",
+              "right": "Univers de $4$ éventualités"
+            }
+          ],
+          "explanation": "On ne connaît pas d'avance le résultat d'une expérience aléatoire, mais on connaît tous les résultats possibles. Chacun est une éventualité ; leur ensemble est l'univers. Pour un dé : $\\{1 ; 2 ; 3 ; 4 ; 5 ; 6\\}$. Pour deux pièces : $(P, P)$, $(P, F)$, $(F, P)$, $(F, F)$."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L’événement impossible est l’ensemble vide : il ne contient aucune éventualité."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les types d'événements",
+          "stepTheme": "Retenir : relier les types d'événements",
+          "stepBadge": "Retenir : relier les types d'événements",
+          "paragraphText": "Tout événement est une partie de l'univers.\nAvant de continuer, vérifie que tu sais relier chaque type d'événement à ce qu'il est, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l10_probabilite_p02_relier",
+            "type": "match",
+            "prompt": "Les événements d'un univers $U$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Événement élémentaire",
+                "right": "Un singleton"
+              },
+              {
+                "left": "Événement impossible",
+                "right": "L'ensemble vide"
+              },
+              {
+                "left": "Événement certain",
+                "right": "L'univers $U$ tout entier"
+              },
+              {
+                "left": "L'éventualité $e_i$ réalise $A$",
+                "right": "$e_i \\in A$"
+              }
+            ],
+            "explanation": "Un événement est une partie de $U$. Élémentaire : une seule éventualité. Impossible : aucune, c'est l'ensemble vide. Certain : c'est $U$ tout entier. Une éventualité réalise $A$ lorsqu'elle appartient à $A$ : au dé, $4$ réalise « obtenir un nombre pair »."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L’événement impossible est l’ensemble vide : il ne contient aucune éventualité."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l10_probabilite_p02_relier",
+          "type": "match",
+          "prompt": "Les événements d'un univers $U$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Événement élémentaire",
+              "right": "Un singleton"
+            },
+            {
+              "left": "Événement impossible",
+              "right": "L'ensemble vide"
+            },
+            {
+              "left": "Événement certain",
+              "right": "L'univers $U$ tout entier"
+            },
+            {
+              "left": "L'éventualité $e_i$ réalise $A$",
+              "right": "$e_i \\in A$"
+            }
+          ],
+          "explanation": "Un événement est une partie de $U$. Élémentaire : une seule éventualité. Impossible : aucune, c'est l'ensemble vide. Certain : c'est $U$ tout entier. Une éventualité réalise $A$ lorsqu'elle appartient à $A$ : au dé, $4$ réalise « obtenir un nombre pair »."
         }
       ]
     },
@@ -622,6 +734,38 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La réunion demande au moins l’un des deux événements, le cas commun compris."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les opérations sur les événements",
+          "stepTheme": "Retenir : relier les opérations sur les événements",
+          "stepBadge": "Retenir : relier les opérations sur les événements",
+          "paragraphText": "« Et », « ou » et « contraire » se traduisent par des opérations sur les ensembles.\nAvant de continuer, vérifie que tu sais relier chaque événement à son écriture, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l10_probabilite_p03_relier",
+            "type": "match",
+            "prompt": "Opérations sur les événements $A$ et $B$ d'un univers $U$ : relie chaque élément à son écriture.",
+            "pairs": [
+              {
+                "left": "« $A$ et $B$ »",
+                "right": "$A \\cap B$"
+              },
+              {
+                "left": "« $A$ ou $B$ »",
+                "right": "$A \\cup B$"
+              },
+              {
+                "left": "$A$ et $B$ incompatibles",
+                "right": "$A \\cap B = \\emptyset$"
+              },
+              {
+                "left": "Contraire $\\overline{A}$",
+                "right": "Avec $A$ : réunion $U$, intersection vide"
+              }
+            ],
+            "explanation": "« Et » correspond à l'intersection, « ou » à la réunion, et le « ou » est inclusif : une éventualité qui réalise $A$ et $B$ réalise aussi $A \\cup B$. Deux événements sans éventualité commune sont incompatibles. Le contraire complète $A$ dans $U$ sans le recouper."
+          }
         }
       ],
       "exercises": [
@@ -702,6 +846,30 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La réunion demande au moins l’un des deux événements, le cas commun compris."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l10_probabilite_p03_relier",
+          "type": "match",
+          "prompt": "Opérations sur les événements $A$ et $B$ d'un univers $U$ : relie chaque élément à son écriture.",
+          "pairs": [
+            {
+              "left": "« $A$ et $B$ »",
+              "right": "$A \\cap B$"
+            },
+            {
+              "left": "« $A$ ou $B$ »",
+              "right": "$A \\cup B$"
+            },
+            {
+              "left": "$A$ et $B$ incompatibles",
+              "right": "$A \\cap B = \\emptyset$"
+            },
+            {
+              "left": "Contraire $\\overline{A}$",
+              "right": "Avec $A$ : réunion $U$, intersection vide"
+            }
+          ],
+          "explanation": "« Et » correspond à l'intersection, « ou » à la réunion, et le « ou » est inclusif : une éventualité qui réalise $A$ et $B$ réalise aussi $A \\cup B$. Deux événements sans éventualité commune sont incompatibles. Le contraire complète $A$ dans $U$ sans le recouper."
         }
       ]
     },
@@ -858,6 +1026,38 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Sans cas commun, le terme correctif $P(A \\cap B)$ est nul."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les propriétés des probabilités",
+          "stepTheme": "Retenir : relier les propriétés des probabilités",
+          "stepBadge": "Retenir : relier les propriétés des probabilités",
+          "paragraphText": "Une probabilité vérifie quelques règles de calcul.\nAvant de continuer, vérifie que tu sais relier chaque élément à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l10_probabilite_p04_relier",
+            "type": "match",
+            "prompt": "Probabilité d'un événement et propriétés : relie chaque élément à sa valeur ou à sa formule.",
+            "pairs": [
+              {
+                "left": "$P(\\overline{A})$",
+                "right": "$1 - P(A)$"
+              },
+              {
+                "left": "$P(A \\cup B)$",
+                "right": "$P(A) + P(B) - P(A \\cap B)$"
+              },
+              {
+                "left": "$P(\\emptyset)$",
+                "right": "$0$"
+              },
+              {
+                "left": "« Nombre pair » au dé non truqué",
+                "right": "$\\frac{3}{6} = \\frac{1}{2}$"
+              }
+            ],
+            "explanation": "$P(A)$ est la somme des probabilités de ses éventualités. $P(\\overline{A}) = 1 - P(A)$ et $P(\\emptyset) = 0$. Pour la réunion, on retire l'intersection comptée deux fois. Au dé non truqué, « pair » $= \\{2 ; 4 ; 6\\}$ : $3 \\times \\frac{1}{6} = \\frac{1}{2}$."
+          }
         }
       ],
       "exercises": [
@@ -938,6 +1138,30 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Sans cas commun, le terme correctif $P(A \\cap B)$ est nul."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l10_probabilite_p04_relier",
+          "type": "match",
+          "prompt": "Probabilité d'un événement et propriétés : relie chaque élément à sa valeur ou à sa formule.",
+          "pairs": [
+            {
+              "left": "$P(\\overline{A})$",
+              "right": "$1 - P(A)$"
+            },
+            {
+              "left": "$P(A \\cup B)$",
+              "right": "$P(A) + P(B) - P(A \\cap B)$"
+            },
+            {
+              "left": "$P(\\emptyset)$",
+              "right": "$0$"
+            },
+            {
+              "left": "« Nombre pair » au dé non truqué",
+              "right": "$\\frac{3}{6} = \\frac{1}{2}$"
+            }
+          ],
+          "explanation": "$P(A)$ est la somme des probabilités de ses éventualités. $P(\\overline{A}) = 1 - P(A)$ et $P(\\emptyset) = 0$. Pour la réunion, on retire l'intersection comptée deux fois. Au dé non truqué, « pair » $= \\{2 ; 4 ; 6\\}$ : $3 \\times \\frac{1}{6} = \\frac{1}{2}$."
         }
       ]
     },
@@ -1091,6 +1315,38 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "C’est $P(U)$, et $P(U) = 1$ par définition d’une probabilité."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'équiprobabilité",
+          "stepTheme": "Retenir : relier l'équiprobabilité",
+          "stepBadge": "Retenir : relier l'équiprobabilité",
+          "paragraphText": "En équiprobabilité, toutes les éventualités ont la même chance.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l10_probabilite_p05_relier",
+            "type": "match",
+            "prompt": "L'équiprobabilité : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Équiprobabilité avec $\\mathrm{Card}(U) = n$",
+                "right": "Chaque éventualité a la probabilité $\\frac{1}{n}$"
+              },
+              {
+                "left": "Une face d'un dé équilibré",
+                "right": "Probabilité $\\frac{1}{6}$"
+              },
+              {
+                "left": "« Équilibré », « indiscernable au toucher »",
+                "right": "Indices d'équiprobabilité"
+              },
+              {
+                "left": "Dé truqué",
+                "right": "Pas d'équiprobabilité"
+              }
+            ],
+            "explanation": "Si toutes les éventualités ont la même probabilité, chacune vaut $\\frac{1}{n}$, avec $n = \\mathrm{Card}(U)$ : $\\frac{1}{6}$ pour une face d'un dé équilibré. Les mots « équilibré », « parfait », « même chance », « indiscernable » signalent l'équiprobabilité ; un dé truqué ne l'est pas."
+          }
         }
       ],
       "exercises": [
@@ -1171,6 +1427,30 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "C’est $P(U)$, et $P(U) = 1$ par définition d’une probabilité."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l10_probabilite_p05_relier",
+          "type": "match",
+          "prompt": "L'équiprobabilité : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Équiprobabilité avec $\\mathrm{Card}(U) = n$",
+              "right": "Chaque éventualité a la probabilité $\\frac{1}{n}$"
+            },
+            {
+              "left": "Une face d'un dé équilibré",
+              "right": "Probabilité $\\frac{1}{6}$"
+            },
+            {
+              "left": "« Équilibré », « indiscernable au toucher »",
+              "right": "Indices d'équiprobabilité"
+            },
+            {
+              "left": "Dé truqué",
+              "right": "Pas d'équiprobabilité"
+            }
+          ],
+          "explanation": "Si toutes les éventualités ont la même probabilité, chacune vaut $\\frac{1}{n}$, avec $n = \\mathrm{Card}(U)$ : $\\frac{1}{6}$ pour une face d'un dé équilibré. Les mots « équilibré », « parfait », « même chance », « indiscernable » signalent l'équiprobabilité ; un dé truqué ne l'est pas."
         }
       ]
     },
@@ -1323,6 +1603,38 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Il y a $9$ couples favorables parmi les $36$ couples possibles, soit $0{,}25$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les calculs de probabilités",
+          "stepTheme": "Retenir : relier les calculs de probabilités",
+          "stepBadge": "Retenir : relier les calculs de probabilités",
+          "paragraphText": "En équiprobabilité, on divise les cas favorables par les cas possibles.\nAvant de continuer, vérifie que tu sais relier chaque situation à sa probabilité, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l10_probabilite_p06_relier",
+            "type": "match",
+            "prompt": "Calculs de probabilités : relie chaque situation à sa probabilité.",
+            "pairs": [
+              {
+                "left": "Multiple de $3$ au dé équilibré",
+                "right": "$\\frac{2}{6} = \\frac{1}{3}$"
+              },
+              {
+                "left": "$P(A) = 0{,}33$, $P(B) = 0{,}15$, $P(A \\cap B) = 0{,}09$",
+                "right": "$P(A \\cup B) = 0{,}39$"
+              },
+              {
+                "left": "Perdre : $4$ secteurs sur $8$ équiprobables",
+                "right": "$\\frac{4}{8} = 0{,}5$"
+              },
+              {
+                "left": "$9$ couples favorables sur $36$",
+                "right": "$\\frac{9}{36} = \\frac{1}{4}$"
+              }
+            ],
+            "explanation": "$P(A) = \\frac{\\mathrm{Card}(A)}{\\mathrm{Card}(U)}$ en équiprobabilité : $\\{3 ; 6\\}$ donne $\\frac{2}{6}$. Réunion : $0{,}33 + 0{,}15 - 0{,}09 = 0{,}39$. Roue : $4$ secteurs blancs sur $8$, soit $0{,}5$. Deux dés : $36$ couples, $9$ favorables, soit $\\frac{1}{4}$."
+          }
         }
       ],
       "exercises": [
@@ -1403,6 +1715,30 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Il y a $9$ couples favorables parmi les $36$ couples possibles, soit $0{,}25$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l10_probabilite_p06_relier",
+          "type": "match",
+          "prompt": "Calculs de probabilités : relie chaque situation à sa probabilité.",
+          "pairs": [
+            {
+              "left": "Multiple de $3$ au dé équilibré",
+              "right": "$\\frac{2}{6} = \\frac{1}{3}$"
+            },
+            {
+              "left": "$P(A) = 0{,}33$, $P(B) = 0{,}15$, $P(A \\cap B) = 0{,}09$",
+              "right": "$P(A \\cup B) = 0{,}39$"
+            },
+            {
+              "left": "Perdre : $4$ secteurs sur $8$ équiprobables",
+              "right": "$\\frac{4}{8} = 0{,}5$"
+            },
+            {
+              "left": "$9$ couples favorables sur $36$",
+              "right": "$\\frac{9}{36} = \\frac{1}{4}$"
+            }
+          ],
+          "explanation": "$P(A) = \\frac{\\mathrm{Card}(A)}{\\mathrm{Card}(U)}$ en équiprobabilité : $\\{3 ; 6\\}$ donne $\\frac{2}{6}$. Réunion : $0{,}33 + 0{,}15 - 0{,}09 = 0{,}39$. Roue : $4$ secteurs blancs sur $8$, soit $0{,}5$. Deux dés : $36$ couples, $9$ favorables, soit $\\frac{1}{4}$."
         }
       ]
     }

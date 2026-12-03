@@ -157,6 +157,38 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La remarque de la leçon interdit de conclure au parallélisme dans l’espace."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les droites orthogonales",
+          "stepTheme": "Retenir : relier les droites orthogonales",
+          "stepBadge": "Retenir : relier les droites orthogonales",
+          "paragraphText": "Dans l'espace, deux droites orthogonales ne se coupent pas forcément.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p01_relier",
+            "type": "match",
+            "prompt": "Droites orthogonales de l'espace, dans le cube $ABCDEFGH$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Droites orthogonales",
+                "right": "Parallèles à deux droites perpendiculaires"
+              },
+              {
+                "left": "Droites perpendiculaires",
+                "right": "Orthogonales et sécantes"
+              },
+              {
+                "left": "$(AE)$ et $(DC)$",
+                "right": "Orthogonales sans être sécantes"
+              },
+              {
+                "left": "Deux droites orthogonales à une troisième",
+                "right": "Pas forcément parallèles"
+              }
+            ],
+            "explanation": "Deux droites sont orthogonales si leurs parallèles menées par un même point sont perpendiculaires ; « perpendiculaires » est réservé aux droites orthogonales et sécantes. Dans le cube, $(AE)$ et $(DC)$ sont orthogonales sans se couper. Dans l'espace, deux orthogonales à une même droite ne sont pas forcément parallèles."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La remarque de la leçon interdit de conclure au parallélisme dans l’espace."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p01_relier",
+          "type": "match",
+          "prompt": "Droites orthogonales de l'espace, dans le cube $ABCDEFGH$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Droites orthogonales",
+              "right": "Parallèles à deux droites perpendiculaires"
+            },
+            {
+              "left": "Droites perpendiculaires",
+              "right": "Orthogonales et sécantes"
+            },
+            {
+              "left": "$(AE)$ et $(DC)$",
+              "right": "Orthogonales sans être sécantes"
+            },
+            {
+              "left": "Deux droites orthogonales à une troisième",
+              "right": "Pas forcément parallèles"
+            }
+          ],
+          "explanation": "Deux droites sont orthogonales si leurs parallèles menées par un même point sont perpendiculaires ; « perpendiculaires » est réservé aux droites orthogonales et sécantes. Dans le cube, $(AE)$ et $(DC)$ sont orthogonales sans se couper. Dans l'espace, deux orthogonales à une même droite ne sont pas forcément parallèles."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Par le point $A$ passe un seul plan perpendiculaire à $(AD)$ : c’est le plan $(ABE)$, car $(AD)$ est orthogonale à $(AB)$ et à $(AE)$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier droite et plan orthogonaux",
+          "stepTheme": "Retenir : relier droite et plan orthogonaux",
+          "stepBadge": "Retenir : relier droite et plan orthogonaux",
+          "paragraphText": "Une droite perpendiculaire à un plan se prouve avec deux droites sécantes du plan.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p02_relier",
+            "type": "match",
+            "prompt": "Droites et plans orthogonaux, dans le cube $ABCDEFGH$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Droite perpendiculaire à un plan",
+                "right": "Orthogonale à deux droites sécantes du plan"
+              },
+              {
+                "left": "Propriété fondamentale",
+                "right": "Orthogonale à toute droite du plan"
+              },
+              {
+                "left": "$(DH)$ et le plan $(EGH)$",
+                "right": "Perpendiculaires"
+              },
+              {
+                "left": "Par un point, perpendiculaire à un plan",
+                "right": "Une seule droite possible"
+              }
+            ],
+            "explanation": "Pour montrer qu'une droite est perpendiculaire à un plan, il suffit de deux droites sécantes du plan : $(DH) \\perp (HE)$ et $(DH) \\perp (HG)$, donc $(DH) \\perp (EGH)$. Elle est alors orthogonale à toute droite du plan, comme $(EG)$. Par un point passe une unique perpendiculaire à un plan."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Par le point $A$ passe un seul plan perpendiculaire à $(AD)$ : c’est le plan $(ABE)$, car $(AD)$ est orthogonale à $(AB)$ et à $(AE)$."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p02_relier",
+          "type": "match",
+          "prompt": "Droites et plans orthogonaux, dans le cube $ABCDEFGH$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Droite perpendiculaire à un plan",
+              "right": "Orthogonale à deux droites sécantes du plan"
+            },
+            {
+              "left": "Propriété fondamentale",
+              "right": "Orthogonale à toute droite du plan"
+            },
+            {
+              "left": "$(DH)$ et le plan $(EGH)$",
+              "right": "Perpendiculaires"
+            },
+            {
+              "left": "Par un point, perpendiculaire à un plan",
+              "right": "Une seule droite possible"
+            }
+          ],
+          "explanation": "Pour montrer qu'une droite est perpendiculaire à un plan, il suffit de deux droites sécantes du plan : $(DH) \\perp (HE)$ et $(DH) \\perp (HG)$, donc $(DH) \\perp (EGH)$. Elle est alors orthogonale à toute droite du plan, comme $(EG)$. Par un point passe une unique perpendiculaire à un plan."
         }
       ]
     },
@@ -611,6 +723,38 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La propriété 7 porte sur deux plans et une même droite."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier droites, plans et parallélisme",
+          "stepTheme": "Retenir : relier droites, plans et parallélisme",
+          "stepBadge": "Retenir : relier droites, plans et parallélisme",
+          "paragraphText": "Une perpendiculaire commune entraîne le parallélisme.\nAvant de continuer, vérifie que tu sais relier chaque situation à sa conclusion, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p03_relier",
+            "type": "match",
+            "prompt": "Propriétés des droites et plans orthogonaux, dans le cube $ABCDEFGH$ : relie chaque situation à sa conclusion.",
+            "pairs": [
+              {
+                "left": "Deux droites perpendiculaires à un même plan",
+                "right": "Droites parallèles"
+              },
+              {
+                "left": "Deux plans perpendiculaires à une même droite",
+                "right": "Plans parallèles"
+              },
+              {
+                "left": "Droite perpendiculaire à l'un de deux plans parallèles",
+                "right": "Perpendiculaire à l'autre"
+              },
+              {
+                "left": "$(DH)$ et $(BF)$",
+                "right": "Perpendiculaires au plan $(FGH)$"
+              }
+            ],
+            "explanation": "Deux droites perpendiculaires à un même plan sont parallèles ; deux plans perpendiculaires à une même droite sont parallèles. Une droite perpendiculaire à un plan l'est aussi à tout plan parallèle. Dans le cube, $(DH)$ et $(BF)$ sont perpendiculaires au plan $(FGH)$, donc parallèles."
+          }
         }
       ],
       "exercises": [
@@ -691,6 +835,30 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La propriété 7 porte sur deux plans et une même droite."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p03_relier",
+          "type": "match",
+          "prompt": "Propriétés des droites et plans orthogonaux, dans le cube $ABCDEFGH$ : relie chaque situation à sa conclusion.",
+          "pairs": [
+            {
+              "left": "Deux droites perpendiculaires à un même plan",
+              "right": "Droites parallèles"
+            },
+            {
+              "left": "Deux plans perpendiculaires à une même droite",
+              "right": "Plans parallèles"
+            },
+            {
+              "left": "Droite perpendiculaire à l'un de deux plans parallèles",
+              "right": "Perpendiculaire à l'autre"
+            },
+            {
+              "left": "$(DH)$ et $(BF)$",
+              "right": "Perpendiculaires au plan $(FGH)$"
+            }
+          ],
+          "explanation": "Deux droites perpendiculaires à un même plan sont parallèles ; deux plans perpendiculaires à une même droite sont parallèles. Une droite perpendiculaire à un plan l'est aussi à tout plan parallèle. Dans le cube, $(DH)$ et $(BF)$ sont perpendiculaires au plan $(FGH)$, donc parallèles."
         }
       ]
     },
@@ -838,6 +1006,38 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Les deux plans se coupent suivant $(AE)$, droite perpendiculaire au plan $(ABC)$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les plans perpendiculaires",
+          "stepTheme": "Retenir : relier les plans perpendiculaires",
+          "stepBadge": "Retenir : relier les plans perpendiculaires",
+          "paragraphText": "Deux plans perpendiculaires se reconnaissent grâce à une droite témoin.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p04_relier",
+            "type": "match",
+            "prompt": "Plans perpendiculaires, dans la pyramide régulière $SABCD$ de hauteur $[SO]$ et le cube $ABCDEFGH$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Deux plans perpendiculaires",
+                "right": "L'un contient une droite orthogonale à l'autre"
+              },
+              {
+                "left": "$(SDB)$ et $(ABD)$",
+                "right": "Perpendiculaires grâce à $(SO)$"
+              },
+              {
+                "left": "Plan perpendiculaire à deux plans sécants",
+                "right": "Perpendiculaire à leur intersection"
+              },
+              {
+                "left": "$(ACE)$ et $(DEH)$, sécants suivant $(AE)$",
+                "right": "Perpendiculaires au plan $(ABC)$"
+              }
+            ],
+            "explanation": "Deux plans sont perpendiculaires si l'un contient une droite orthogonale à l'autre : $(SO) \\subset (SDB)$ et $(SO) \\perp (ABD)$. Un plan est perpendiculaire à deux plans sécants si et seulement s'il l'est à leur droite d'intersection : $(AE) \\perp (ABC)$, donc $(ACE)$ et $(DEH)$ sont perpendiculaires à $(ABC)$."
+          }
         }
       ],
       "exercises": [
@@ -918,6 +1118,30 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Les deux plans se coupent suivant $(AE)$, droite perpendiculaire au plan $(ABC)$."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p04_relier",
+          "type": "match",
+          "prompt": "Plans perpendiculaires, dans la pyramide régulière $SABCD$ de hauteur $[SO]$ et le cube $ABCDEFGH$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Deux plans perpendiculaires",
+              "right": "L'un contient une droite orthogonale à l'autre"
+            },
+            {
+              "left": "$(SDB)$ et $(ABD)$",
+              "right": "Perpendiculaires grâce à $(SO)$"
+            },
+            {
+              "left": "Plan perpendiculaire à deux plans sécants",
+              "right": "Perpendiculaire à leur intersection"
+            },
+            {
+              "left": "$(ACE)$ et $(DEH)$, sécants suivant $(AE)$",
+              "right": "Perpendiculaires au plan $(ABC)$"
+            }
+          ],
+          "explanation": "Deux plans sont perpendiculaires si l'un contient une droite orthogonale à l'autre : $(SO) \\subset (SDB)$ et $(SO) \\perp (ABD)$. Un plan est perpendiculaire à deux plans sécants si et seulement s'il l'est à leur droite d'intersection : $(AE) \\perp (ABC)$, donc $(ACE)$ et $(DEH)$ sont perpendiculaires à $(ABC)$."
         }
       ]
     },
@@ -1065,6 +1289,38 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le point et son projeté sont confondus : la distance est nulle."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les projections orthogonales",
+          "stepTheme": "Retenir : relier les projections orthogonales",
+          "stepBadge": "Retenir : relier les projections orthogonales",
+          "paragraphText": "Le projeté orthogonal est le pied de la perpendiculaire.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p05_relier",
+            "type": "match",
+            "prompt": "Projections orthogonales, dans le cube $ABCDEFGH$ avec $p$ la projection orthogonale sur le plan $(EHD)$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Projeté de $A$ sur un plan",
+                "right": "Pied de la perpendiculaire au plan par $A$"
+              },
+              {
+                "left": "$AH$, avec $H$ projeté de $A$",
+                "right": "Plus courte distance de $A$ au plan"
+              },
+              {
+                "left": "$p(B)$",
+                "right": "Le point $A$"
+              },
+              {
+                "left": "Point déjà dans le plan",
+                "right": "Son propre projeté"
+              }
+            ],
+            "explanation": "La perpendiculaire au plan passant par $A$ coupe le plan en $H$, projeté orthogonal de $A$ ; $AH < AM$ pour tout autre point $M$ du plan. Sur le plan $(EHD)$, $p(B) = A$ et $p(G) = H$. Un point du plan est son propre projeté, à distance nulle."
+          }
         }
       ],
       "exercises": [
@@ -1145,6 +1401,30 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le point et son projeté sont confondus : la distance est nulle."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p05_relier",
+          "type": "match",
+          "prompt": "Projections orthogonales, dans le cube $ABCDEFGH$ avec $p$ la projection orthogonale sur le plan $(EHD)$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Projeté de $A$ sur un plan",
+              "right": "Pied de la perpendiculaire au plan par $A$"
+            },
+            {
+              "left": "$AH$, avec $H$ projeté de $A$",
+              "right": "Plus courte distance de $A$ au plan"
+            },
+            {
+              "left": "$p(B)$",
+              "right": "Le point $A$"
+            },
+            {
+              "left": "Point déjà dans le plan",
+              "right": "Son propre projeté"
+            }
+          ],
+          "explanation": "La perpendiculaire au plan passant par $A$ coupe le plan en $H$, projeté orthogonal de $A$ ; $AH < AM$ pour tout autre point $M$ du plan. Sur le plan $(EHD)$, $p(B) = A$ et $p(G) = H$. Un point du plan est son propre projeté, à distance nulle."
         }
       ]
     },
@@ -1292,6 +1572,38 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le segment s’écrase sur le pied commun de ses points : un singleton."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les images par projection",
+          "stepTheme": "Retenir : relier les images par projection",
+          "stepBadge": "Retenir : relier les images par projection",
+          "paragraphText": "La perpendicularité de la droite au plan décide de la forme de l'image.\nAvant de continuer, vérifie que tu sais relier chaque élément à son image, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p06_relier",
+            "type": "match",
+            "prompt": "Images par une projection orthogonale sur un plan, dans le cube $ABCDEFGH$ projeté sur $(EHD)$ : relie chaque élément à son image.",
+            "pairs": [
+              {
+                "left": "Droite perpendiculaire au plan",
+                "right": "Un singleton"
+              },
+              {
+                "left": "Droite non perpendiculaire au plan",
+                "right": "Une droite"
+              },
+              {
+                "left": "Milieu de $[AB]$, $(AB)$ non perpendiculaire",
+                "right": "Milieu de l'image de $[AB]$"
+              },
+              {
+                "left": "La droite $(EF)$",
+                "right": "Le point $E$"
+              }
+            ],
+            "explanation": "Une droite perpendiculaire au plan se projette en un seul point ; sinon, son image est une droite, et celle d'un segment est un segment. Le milieu se conserve quand la droite n'est pas perpendiculaire au plan. $(EF)$ est perpendiculaire au plan $(EHD)$ : tous ses points se projettent en $E$."
+          }
         }
       ],
       "exercises": [
@@ -1372,6 +1684,30 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le segment s’écrase sur le pied commun de ses points : un singleton."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p06_relier",
+          "type": "match",
+          "prompt": "Images par une projection orthogonale sur un plan, dans le cube $ABCDEFGH$ projeté sur $(EHD)$ : relie chaque élément à son image.",
+          "pairs": [
+            {
+              "left": "Droite perpendiculaire au plan",
+              "right": "Un singleton"
+            },
+            {
+              "left": "Droite non perpendiculaire au plan",
+              "right": "Une droite"
+            },
+            {
+              "left": "Milieu de $[AB]$, $(AB)$ non perpendiculaire",
+              "right": "Milieu de l'image de $[AB]$"
+            },
+            {
+              "left": "La droite $(EF)$",
+              "right": "Le point $E$"
+            }
+          ],
+          "explanation": "Une droite perpendiculaire au plan se projette en un seul point ; sinon, son image est une droite, et celle d'un segment est un segment. Le milieu se conserve quand la droite n'est pas perpendiculaire au plan. $(EF)$ est perpendiculaire au plan $(EHD)$ : tous ses points se projettent en $E$."
         }
       ]
     }
