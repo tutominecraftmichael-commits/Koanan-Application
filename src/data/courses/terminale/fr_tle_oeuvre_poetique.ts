@@ -162,6 +162,38 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le corpus intitule ce texte de Hugo, tiré des Contemplations, poème lyrique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la poésie lyrique",
+          "stepTheme": "Retenir : relier la poésie lyrique",
+          "stepBadge": "Retenir : relier la poésie lyrique",
+          "paragraphText": "La poésie lyrique est la poésie du cœur.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p01_relier",
+            "type": "match",
+            "prompt": "La poésie et la poésie lyrique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Poésie lyrique",
+                "right": "Exprime émotions et sentiments"
+              },
+              {
+                "left": "Thèmes lyriques",
+                "right": "Amour, mort, nostalgie, fuite du temps"
+              },
+              {
+                "left": "Marques du lyrisme",
+                "right": "Première personne, apostrophes"
+              },
+              {
+                "left": "Ponctuation expressive",
+                "right": "Révèle l'émotion du poète"
+              }
+            ],
+            "explanation": "La poésie lyrique exprime les émotions, les sentiments et les espoirs du poète. Ses thèmes sont l'amour, la mort, la nostalgie, la fuite du temps. On la reconnaît à la première personne, aux apostrophes et à une ponctuation expressive, qui n'est jamais neutre."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le corpus intitule ce texte de Hugo, tiré des Contemplations, poème lyrique."
+        },
+        {
+          "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p01_relier",
+          "type": "match",
+          "prompt": "La poésie et la poésie lyrique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Poésie lyrique",
+              "right": "Exprime émotions et sentiments"
+            },
+            {
+              "left": "Thèmes lyriques",
+              "right": "Amour, mort, nostalgie, fuite du temps"
+            },
+            {
+              "left": "Marques du lyrisme",
+              "right": "Première personne, apostrophes"
+            },
+            {
+              "left": "Ponctuation expressive",
+              "right": "Révèle l'émotion du poète"
+            }
+          ],
+          "explanation": "La poésie lyrique exprime les émotions, les sentiments et les espoirs du poète. Ses thèmes sont l'amour, la mort, la nostalgie, la fuite du temps. On la reconnaît à la première personne, aux apostrophes et à une ponctuation expressive, qui n'est jamais neutre."
         }
       ]
     },
@@ -390,6 +446,38 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Ces deux œuvres d'Homère sont citées comme exemples dans la partie sur la poésie épique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier épique et didactique",
+          "stepTheme": "Retenir : relier épique et didactique",
+          "stepBadge": "Retenir : relier épique et didactique",
+          "paragraphText": "L'une célèbre des héros, l'autre veut instruire.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p02_relier",
+            "type": "match",
+            "prompt": "La poésie épique et la poésie didactique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Poésie épique",
+                "right": "Long poème qui célèbre des héros"
+              },
+              {
+                "left": "Poésie didactique",
+                "right": "Veut instruire le lecteur"
+              },
+              {
+                "left": "Thèmes épiques",
+                "right": "Guerre, bravoure, courage, nation"
+              },
+              {
+                "left": "Marques de l'épique",
+                "right": "Troisième personne, merveilleux"
+              }
+            ],
+            "explanation": "L'épique raconte des événements lointains et célèbre des héros, dans un style grandiloquent (« Les Lusiades »). Le didactique déclare vouloir instruire (les « Fables »). La troisième personne marque l'épique, mais aussi le didactique : elle ne suffit pas pour conclure."
+          }
         }
       ],
       "exercises": [
@@ -470,6 +558,30 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Ces deux œuvres d'Homère sont citées comme exemples dans la partie sur la poésie épique."
+        },
+        {
+          "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p02_relier",
+          "type": "match",
+          "prompt": "La poésie épique et la poésie didactique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Poésie épique",
+              "right": "Long poème qui célèbre des héros"
+            },
+            {
+              "left": "Poésie didactique",
+              "right": "Veut instruire le lecteur"
+            },
+            {
+              "left": "Thèmes épiques",
+              "right": "Guerre, bravoure, courage, nation"
+            },
+            {
+              "left": "Marques de l'épique",
+              "right": "Troisième personne, merveilleux"
+            }
+          ],
+          "explanation": "L'épique raconte des événements lointains et célèbre des héros, dans un style grandiloquent (« Les Lusiades »). Le didactique déclare vouloir instruire (les « Fables »). La troisième personne marque l'épique, mais aussi le didactique : elle ne suffit pas pour conclure."
         }
       ]
     },
@@ -618,6 +730,38 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "C'est l'exemple placé à la fin de la définition de la poésie satirique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la poésie satirique",
+          "stepTheme": "Retenir : relier la poésie satirique",
+          "stepBadge": "Retenir : relier la poésie satirique",
+          "paragraphText": "La satire critique en faisant rire de l'adversaire.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p03_relier",
+            "type": "match",
+            "prompt": "La poésie satirique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Poème satirique",
+                "right": "Critique les vices et les ridicules"
+              },
+              {
+                "left": "Ses armes",
+                "right": "Caricature et exagération"
+              },
+              {
+                "left": "Thèmes satiriques",
+                "right": "Société, politique, institutions"
+              },
+              {
+                "left": "« Ô sauveur, ô héros » dans « Les Châtiments »",
+                "right": "Un faux éloge, ironique"
+              }
+            ],
+            "explanation": "Le poème satirique critique les vices et les ridicules des hommes ; il dévalorise l'adversaire en le caricaturant et en exagérant. Il traite de la société, de la politique, des institutions. Dans « Les Châtiments », « Ô sauveur, ô héros » est ironique : un faux éloge."
+          }
         }
       ],
       "exercises": [
@@ -698,6 +842,30 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "C'est l'exemple placé à la fin de la définition de la poésie satirique."
+        },
+        {
+          "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p03_relier",
+          "type": "match",
+          "prompt": "La poésie satirique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Poème satirique",
+              "right": "Critique les vices et les ridicules"
+            },
+            {
+              "left": "Ses armes",
+              "right": "Caricature et exagération"
+            },
+            {
+              "left": "Thèmes satiriques",
+              "right": "Société, politique, institutions"
+            },
+            {
+              "left": "« Ô sauveur, ô héros » dans « Les Châtiments »",
+              "right": "Un faux éloge, ironique"
+            }
+          ],
+          "explanation": "Le poème satirique critique les vices et les ridicules des hommes ; il dévalorise l'adversaire en le caricaturant et en exagérant. Il traite de la société, de la politique, des institutions. Dans « Les Châtiments », « Ô sauveur, ô héros » est ironique : un faux éloge."
         }
       ]
     },
@@ -845,6 +1013,38 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "C'est l'exemple placé à la fin de la définition de la poésie engagée."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier Parnasse et engagement",
+          "stepTheme": "Retenir : relier Parnasse et engagement",
+          "stepBadge": "Retenir : relier Parnasse et engagement",
+          "paragraphText": "Le Parnasse rejette le moi ; la poésie engagée défend une cause.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p04_relier",
+            "type": "match",
+            "prompt": "La poésie parnassienne et la poésie engagée : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Poésie parnassienne",
+                "right": "Rejet du moi : « l'art pour l'art »"
+              },
+              {
+                "left": "Poésie engagée",
+                "right": "Défend ou combat une cause"
+              },
+              {
+                "left": "Thèmes parnassiens",
+                "right": "Mythes, nature, pittoresque, exotisme"
+              },
+              {
+                "left": "Vocabulaire de l'engagement",
+                "right": "Violence, misère, souffrance"
+              }
+            ],
+            "explanation": "Le Parnasse réagit contre le romantisme : il rejette le moi pour une poésie impersonnelle, « l'art pour l'art », tournée vers les mythes, la nature, l'exotisme. La poésie engagée, comme le « Cahier d'un retour au pays natal » de Césaire, défend une cause par le pouvoir des mots."
+          }
         }
       ],
       "exercises": [
@@ -925,6 +1125,30 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "C'est l'exemple placé à la fin de la définition de la poésie engagée."
+        },
+        {
+          "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p04_relier",
+          "type": "match",
+          "prompt": "La poésie parnassienne et la poésie engagée : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Poésie parnassienne",
+              "right": "Rejet du moi : « l'art pour l'art »"
+            },
+            {
+              "left": "Poésie engagée",
+              "right": "Défend ou combat une cause"
+            },
+            {
+              "left": "Thèmes parnassiens",
+              "right": "Mythes, nature, pittoresque, exotisme"
+            },
+            {
+              "left": "Vocabulaire de l'engagement",
+              "right": "Violence, misère, souffrance"
+            }
+          ],
+          "explanation": "Le Parnasse réagit contre le romantisme : il rejette le moi pour une poésie impersonnelle, « l'art pour l'art », tournée vers les mythes, la nature, l'exotisme. La poésie engagée, comme le « Cahier d'un retour au pays natal » de Césaire, défend une cause par le pouvoir des mots."
         }
       ]
     },
@@ -1072,6 +1296,38 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La leçon donne les Fables comme exemple de la poésie didactique, qui vise à instruire."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier poètes et genres",
+          "stepTheme": "Retenir : relier poètes et genres",
+          "stepBadge": "Retenir : relier poètes et genres",
+          "paragraphText": "Chaque genre poétique a ses auteurs de référence.\nAvant de continuer, vérifie que tu sais relier chaque œuvre à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p05_relier",
+            "type": "match",
+            "prompt": "Repères : quelques poètes et genres poétiques : relie chaque œuvre à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« La Ronde des jours »",
+                "right": "Bernard Dadié"
+              },
+              {
+                "left": "« Ethiopiques »",
+                "right": "Léopold Sédar Senghor"
+              },
+              {
+                "left": "« Pigments »",
+                "right": "Léon Gontran Damas"
+              },
+              {
+                "left": "Les « Fables » de La Fontaine",
+                "right": "Poésie didactique"
+              }
+            ],
+            "explanation": "« La Ronde des jours » est de Bernard Dadié, « Ethiopiques » de Senghor, « Pigments » de Damas. Les « Fables » de La Fontaine illustrent la poésie didactique. Un même auteur peut illustrer plusieurs genres : Hugo est lyrique dans « Les Contemplations », satirique dans « Les Châtiments »."
+          }
         }
       ],
       "exercises": [
@@ -1152,6 +1408,30 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La leçon donne les Fables comme exemple de la poésie didactique, qui vise à instruire."
+        },
+        {
+          "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p05_relier",
+          "type": "match",
+          "prompt": "Repères : quelques poètes et genres poétiques : relie chaque œuvre à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« La Ronde des jours »",
+              "right": "Bernard Dadié"
+            },
+            {
+              "left": "« Ethiopiques »",
+              "right": "Léopold Sédar Senghor"
+            },
+            {
+              "left": "« Pigments »",
+              "right": "Léon Gontran Damas"
+            },
+            {
+              "left": "Les « Fables » de La Fontaine",
+              "right": "Poésie didactique"
+            }
+          ],
+          "explanation": "« La Ronde des jours » est de Bernard Dadié, « Ethiopiques » de Senghor, « Pigments » de Damas. Les « Fables » de La Fontaine illustrent la poésie didactique. Un même auteur peut illustrer plusieurs genres : Hugo est lyrique dans « Les Contemplations », satirique dans « Les Châtiments »."
         }
       ]
     },
@@ -1300,6 +1580,38 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "C'est l'axe formulé à la fin de l'introduction à l'étude de l'œuvre poétique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier « Les Fleurs du mal »",
+          "stepTheme": "Retenir : relier « Les Fleurs du mal »",
+          "stepBadge": "Retenir : relier « Les Fleurs du mal »",
+          "paragraphText": "L'introduction présente l'auteur, le recueil, le contexte et l'axe d'étude.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p06_relier",
+            "type": "match",
+            "prompt": "Introduire « Les Fleurs du mal » : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« Les Fleurs du mal »",
+                "right": "Recueil de Baudelaire, paru en 1857"
+              },
+              {
+                "left": "Symbolisme",
+                "right": "Symboles et pouvoir suggestif du langage"
+              },
+              {
+                "left": "Dandysme",
+                "right": "Culte de soi, goût de l'extravagance"
+              },
+              {
+                "left": "Axe d'étude",
+                "right": "La quête de l'ailleurs"
+              }
+            ],
+            "explanation": "« Les Fleurs du mal » est un recueil de poèmes de Baudelaire, paru en 1857 (six sections en 1861). Le Symbolisme met l'accent sur la valeur suggestive du langage ; le Dandysme est un culte de soi. Dans le contexte du mal du siècle et du spleen, l'axe d'étude est la quête de l'ailleurs."
+          }
         }
       ],
       "exercises": [
@@ -1380,6 +1692,30 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "C'est l'axe formulé à la fin de l'introduction à l'étude de l'œuvre poétique."
+        },
+        {
+          "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p06_relier",
+          "type": "match",
+          "prompt": "Introduire « Les Fleurs du mal » : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« Les Fleurs du mal »",
+              "right": "Recueil de Baudelaire, paru en 1857"
+            },
+            {
+              "left": "Symbolisme",
+              "right": "Symboles et pouvoir suggestif du langage"
+            },
+            {
+              "left": "Dandysme",
+              "right": "Culte de soi, goût de l'extravagance"
+            },
+            {
+              "left": "Axe d'étude",
+              "right": "La quête de l'ailleurs"
+            }
+          ],
+          "explanation": "« Les Fleurs du mal » est un recueil de poèmes de Baudelaire, paru en 1857 (six sections en 1861). Le Symbolisme met l'accent sur la valeur suggestive du langage ; le Dandysme est un culte de soi. Dans le contexte du mal du siècle et du spleen, l'axe d'étude est la quête de l'ailleurs."
         }
       ]
     }

@@ -162,6 +162,38 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Après le passé simple « donna », le présent « tire » rend l'action passée plus vivante : c'est un présent de narration."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les temps du récit",
+          "stepTheme": "Retenir : relier les temps du récit",
+          "stepBadge": "Retenir : relier les temps du récit",
+          "paragraphText": "Chaque temps du récit a sa valeur.\nAvant de continuer, vérifie que tu sais relier chaque temps à sa valeur, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p01_relier",
+            "type": "match",
+            "prompt": "Le système du récit : présent de narration, passé simple et imparfait : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Présent de narration",
+                "right": "Rend les faits passés plus vivants"
+              },
+              {
+                "left": "Passé simple",
+                "right": "Action brève et achevée"
+              },
+              {
+                "left": "Imparfait",
+                "right": "Durée, description, répétition"
+              },
+              {
+                "left": "Textes du système du récit",
+                "right": "Romans, contes, biographies"
+              }
+            ],
+            "explanation": "Le système du récit concerne les romans, contes, épopées, biographies, textes d'historiens. Le présent de narration rend vivants des faits passés (« Hier, je sors faire des courses »). Le passé simple présente une action brève et achevée ; l'imparfait, une durée, une description ou une répétition."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Après le passé simple « donna », le présent « tire » rend l'action passée plus vivante : c'est un présent de narration."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p01_relier",
+          "type": "match",
+          "prompt": "Le système du récit : présent de narration, passé simple et imparfait : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Présent de narration",
+              "right": "Rend les faits passés plus vivants"
+            },
+            {
+              "left": "Passé simple",
+              "right": "Action brève et achevée"
+            },
+            {
+              "left": "Imparfait",
+              "right": "Durée, description, répétition"
+            },
+            {
+              "left": "Textes du système du récit",
+              "right": "Romans, contes, biographies"
+            }
+          ],
+          "explanation": "Le système du récit concerne les romans, contes, épopées, biographies, textes d'historiens. Le présent de narration rend vivants des faits passés (« Hier, je sors faire des courses »). Le passé simple présente une action brève et achevée ; l'imparfait, une durée, une description ou une répétition."
         }
       ]
     },
@@ -390,6 +446,38 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Auxiliaire être à l'imparfait (« s'étaient ») et participe passé (« annoncés ») : c'est un plus-que-parfait, marque d'antériorité."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'antériorité",
+          "stepTheme": "Retenir : relier l'antériorité",
+          "stepBadge": "Retenir : relier l'antériorité",
+          "paragraphText": "Plus-que-parfait et passé antérieur marquent tous deux l'antériorité.\nAvant de continuer, vérifie que tu sais relier chaque temps à sa valeur, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p02_relier",
+            "type": "match",
+            "prompt": "L'antériorité dans le récit : relie chaque temps à sa valeur.",
+            "pairs": [
+              {
+                "left": "Plus-que-parfait",
+                "right": "Antériorité, moment indéterminé"
+              },
+              {
+                "left": "Passé antérieur",
+                "right": "Antériorité, moment déterminé"
+              },
+              {
+                "left": "Passé composé",
+                "right": "Passé par rapport au moment où l'on parle"
+              },
+              {
+                "left": "Couple de temps du récit",
+                "right": "Imparfait et passé simple"
+              }
+            ],
+            "explanation": "Le plus-que-parfait marque une action antérieure à un moment indéterminé, souvent avant un imparfait ; le passé antérieur, à un moment déterminé, avant un passé simple. Le passé composé situe l'action par rapport au moment où l'on parle. Les temps vont souvent par couples."
+          }
         }
       ],
       "exercises": [
@@ -470,6 +558,30 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Auxiliaire être à l'imparfait (« s'étaient ») et participe passé (« annoncés ») : c'est un plus-que-parfait, marque d'antériorité."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p02_relier",
+          "type": "match",
+          "prompt": "L'antériorité dans le récit : relie chaque temps à sa valeur.",
+          "pairs": [
+            {
+              "left": "Plus-que-parfait",
+              "right": "Antériorité, moment indéterminé"
+            },
+            {
+              "left": "Passé antérieur",
+              "right": "Antériorité, moment déterminé"
+            },
+            {
+              "left": "Passé composé",
+              "right": "Passé par rapport au moment où l'on parle"
+            },
+            {
+              "left": "Couple de temps du récit",
+              "right": "Imparfait et passé simple"
+            }
+          ],
+          "explanation": "Le plus-que-parfait marque une action antérieure à un moment indéterminé, souvent avant un imparfait ; le passé antérieur, à un moment déterminé, avant un passé simple. Le passé composé situe l'action par rapport au moment où l'on parle. Les temps vont souvent par couples."
         }
       ]
     },
@@ -618,6 +730,38 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "« Dans une semaine » situe le départ dans l'avenir : le présent a ici une valeur de futur proche."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les valeurs du présent",
+          "stepTheme": "Retenir : relier les valeurs du présent",
+          "stepBadge": "Retenir : relier les valeurs du présent",
+          "paragraphText": "Le présent du discours n'a pas qu'une seule valeur.\nAvant de continuer, vérifie que tu sais relier chaque phrase à sa valeur, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p03_relier",
+            "type": "match",
+            "prompt": "Le système du discours et les valeurs du présent : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Système du discours",
+                "right": "Essais, théâtre, poèmes lyriques"
+              },
+              {
+                "left": "« Je vous remercie »",
+                "right": "Présent d'énonciation"
+              },
+              {
+                "left": "« La terre tourne autour du soleil »",
+                "right": "Vérité générale"
+              },
+              {
+                "left": "« Je pars dans une semaine »",
+                "right": "Futur proche"
+              }
+            ],
+            "explanation": "Le discours (essais, théâtre, poèmes lyriques, manifestes) situe l'énoncé par rapport au moment où l'on parle, avec le présent, le passé composé et le futur. Le présent peut dire l'action en cours, une vérité générale, ou un futur proche marqué par un indice comme « dans une semaine »."
+          }
         }
       ],
       "exercises": [
@@ -698,6 +842,30 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "« Dans une semaine » situe le départ dans l'avenir : le présent a ici une valeur de futur proche."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p03_relier",
+          "type": "match",
+          "prompt": "Le système du discours et les valeurs du présent : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Système du discours",
+              "right": "Essais, théâtre, poèmes lyriques"
+            },
+            {
+              "left": "« Je vous remercie »",
+              "right": "Présent d'énonciation"
+            },
+            {
+              "left": "« La terre tourne autour du soleil »",
+              "right": "Vérité générale"
+            },
+            {
+              "left": "« Je pars dans une semaine »",
+              "right": "Futur proche"
+            }
+          ],
+          "explanation": "Le discours (essais, théâtre, poèmes lyriques, manifestes) situe l'énoncé par rapport au moment où l'on parle, avec le présent, le passé composé et le futur. Le présent peut dire l'action en cours, une vérité générale, ou un futur proche marqué par un indice comme « dans une semaine »."
         }
       ]
     },
@@ -846,6 +1014,38 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le subjonctif apparaît souvent après un verbe comme vouloir, désirer ou craindre, dans une subordonnée en « que »."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les modes",
+          "stepTheme": "Retenir : relier les modes",
+          "stepBadge": "Retenir : relier les modes",
+          "paragraphText": "Chaque mode a son déclencheur.\nAvant de continuer, vérifie que tu sais relier chaque phrase à son mode, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p04_relier",
+            "type": "match",
+            "prompt": "Les modes : subjonctif, conditionnel et impératif : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« Il désire que je sorte »",
+                "right": "Subjonctif"
+              },
+              {
+                "left": "« Si je révisais, je réussirais »",
+                "right": "Conditionnel"
+              },
+              {
+                "left": "Valeurs de l'impératif",
+                "right": "Ordre, conseil, demande, interdiction"
+              },
+              {
+                "left": "Déclencheur du subjonctif",
+                "right": "Verbe de volonté suivi de « que »"
+              }
+            ],
+            "explanation": "Après un verbe de volonté comme « désirer » suivi de « que », on emploie le subjonctif. « Je réussirais » est un conditionnel, soumis à la condition « si je révisais », pas un futur. L'impératif exprime l'ordre, le conseil, la demande ou l'interdiction."
+          }
         }
       ],
       "exercises": [
@@ -926,6 +1126,30 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le subjonctif apparaît souvent après un verbe comme vouloir, désirer ou craindre, dans une subordonnée en « que »."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p04_relier",
+          "type": "match",
+          "prompt": "Les modes : subjonctif, conditionnel et impératif : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« Il désire que je sorte »",
+              "right": "Subjonctif"
+            },
+            {
+              "left": "« Si je révisais, je réussirais »",
+              "right": "Conditionnel"
+            },
+            {
+              "left": "Valeurs de l'impératif",
+              "right": "Ordre, conseil, demande, interdiction"
+            },
+            {
+              "left": "Déclencheur du subjonctif",
+              "right": "Verbe de volonté suivi de « que »"
+            }
+          ],
+          "explanation": "Après un verbe de volonté comme « désirer » suivi de « que », on emploie le subjonctif. « Je réussirais » est un conditionnel, soumis à la condition « si je révisais », pas un futur. L'impératif exprime l'ordre, le conseil, la demande ou l'interdiction."
         }
       ]
     },
@@ -1074,6 +1298,38 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Séparer narration et paroles permet de rattacher chaque temps à son système."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier récit et discours en contexte",
+          "stepTheme": "Retenir : relier récit et discours en contexte",
+          "stepBadge": "Retenir : relier récit et discours en contexte",
+          "paragraphText": "Dans un texte mixte, on sépare la narration des paroles.\nAvant de continuer, vérifie que tu sais relier chaque verbe à sa valeur, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p05_relier",
+            "type": "match",
+            "prompt": "Extrait d'« Une ténébreuse affaire » de Balzac (Michu et sa femme) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« siffla », « accourut »",
+                "right": "Passé simple : actions brèves"
+              },
+              {
+                "left": "« démontrait », « inspirait »",
+                "right": "Imparfait : description durable"
+              },
+              {
+                "left": "« est », « rôde », « dit » dans les paroles",
+                "right": "Présent du discours"
+              },
+              {
+                "left": "« demanda Michu à sa femme »",
+                "right": "Récit : il introduit le dialogue"
+              }
+            ],
+            "explanation": "La narration relève du récit : passé simple pour les actions brèves (« siffla », « accourut »), imparfait pour la terreur durable. Les paroles relèvent du discours, au présent. « Demanda » n'appartient pas aux paroles : c'est le narrateur qui introduit le dialogue."
+          }
         }
       ],
       "exercises": [
@@ -1154,6 +1410,30 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Séparer narration et paroles permet de rattacher chaque temps à son système."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p05_relier",
+          "type": "match",
+          "prompt": "Extrait d'« Une ténébreuse affaire » de Balzac (Michu et sa femme) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« siffla », « accourut »",
+              "right": "Passé simple : actions brèves"
+            },
+            {
+              "left": "« démontrait », « inspirait »",
+              "right": "Imparfait : description durable"
+            },
+            {
+              "left": "« est », « rôde », « dit » dans les paroles",
+              "right": "Présent du discours"
+            },
+            {
+              "left": "« demanda Michu à sa femme »",
+              "right": "Récit : il introduit le dialogue"
+            }
+          ],
+          "explanation": "La narration relève du récit : passé simple pour les actions brèves (« siffla », « accourut »), imparfait pour la terreur durable. Les paroles relèvent du discours, au présent. « Demanda » n'appartient pas aux paroles : c'est le narrateur qui introduit le dialogue."
         }
       ]
     }

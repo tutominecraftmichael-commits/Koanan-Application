@@ -161,6 +161,38 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Clément WINSAVI a écrit ce texte pour convaincre les femmes et les hommes de conserver leur teint naturel."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les questions de compréhension",
+          "stepTheme": "Retenir : relier les questions de compréhension",
+          "stepBadge": "Retenir : relier les questions de compréhension",
+          "paragraphText": "Avant tout résumé, trois questions : thème, thèse, visée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p01_relier",
+            "type": "match",
+            "prompt": "Questions de compréhension du résumé de texte : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Thème",
+                "right": "De quoi parle le texte"
+              },
+              {
+                "left": "Thèse",
+                "right": "Ce que l'auteur défend"
+              },
+              {
+                "left": "Visée argumentative",
+                "right": "L'effet que l'auteur veut produire"
+              },
+              {
+                "left": "Thème du texte de Clément Winsavi",
+                "right": "La dépigmentation"
+              }
+            ],
+            "explanation": "Le thème dit de quoi parle le texte, en quelques mots ; la thèse est le point de vue défendu, en une phrase ; la visée est l'effet recherché sur le lecteur. Pour le texte de Clément Winsavi, le thème est la dépigmentation."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Clément WINSAVI a écrit ce texte pour convaincre les femmes et les hommes de conserver leur teint naturel."
+        },
+        {
+          "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p01_relier",
+          "type": "match",
+          "prompt": "Questions de compréhension du résumé de texte : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Thème",
+              "right": "De quoi parle le texte"
+            },
+            {
+              "left": "Thèse",
+              "right": "Ce que l'auteur défend"
+            },
+            {
+              "left": "Visée argumentative",
+              "right": "L'effet que l'auteur veut produire"
+            },
+            {
+              "left": "Thème du texte de Clément Winsavi",
+              "right": "La dépigmentation"
+            }
+          ],
+          "explanation": "Le thème dit de quoi parle le texte, en quelques mots ; la thèse est le point de vue défendu, en une phrase ; la visée est l'effet recherché sur le lecteur. Pour le texte de Clément Winsavi, le thème est la dépigmentation."
         }
       ]
     },
@@ -389,6 +445,38 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "« La traversée » évoque le voyage des migrants ; les autres mots relèvent de la dépigmentation."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier situation et stratégie",
+          "stepTheme": "Retenir : relier situation et stratégie",
+          "stepBadge": "Retenir : relier situation et stratégie",
+          "paragraphText": "La stratégie argumentative se lit dans les indices du texte.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p02_relier",
+            "type": "match",
+            "prompt": "Situation d'argumentation et stratégie argumentative : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Situation d'argumentation",
+                "right": "Thème, thèse et visée"
+              },
+              {
+                "left": "Stratégie argumentative",
+                "right": "Procédés pour défendre un point de vue"
+              },
+              {
+                "left": "Indices d'énonciation",
+                "right": "Pronoms personnels et possessifs"
+              },
+              {
+                "left": "« mais », « or »",
+                "right": "Opposition"
+              }
+            ],
+            "explanation": "La situation d'argumentation réunit thème, thèse et visée. La stratégie argumentative regroupe les procédés de l'auteur : indices d'énonciation (pronoms, possessifs), indices de temps, connecteurs, structure. Tous les connecteurs n'ont pas la même valeur : « mais » et « or » opposent."
+          }
         }
       ],
       "exercises": [
@@ -469,6 +557,30 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "« La traversée » évoque le voyage des migrants ; les autres mots relèvent de la dépigmentation."
+        },
+        {
+          "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p02_relier",
+          "type": "match",
+          "prompt": "Situation d'argumentation et stratégie argumentative : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Situation d'argumentation",
+              "right": "Thème, thèse et visée"
+            },
+            {
+              "left": "Stratégie argumentative",
+              "right": "Procédés pour défendre un point de vue"
+            },
+            {
+              "left": "Indices d'énonciation",
+              "right": "Pronoms personnels et possessifs"
+            },
+            {
+              "left": "« mais », « or »",
+              "right": "Opposition"
+            }
+          ],
+          "explanation": "La situation d'argumentation réunit thème, thèse et visée. La stratégie argumentative regroupe les procédés de l'auteur : indices d'énonciation (pronoms, possessifs), indices de temps, connecteurs, structure. Tous les connecteurs n'ont pas la même valeur : « mais » et « or » opposent."
         }
       ]
     },
@@ -617,6 +729,38 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le paragraphe affirme que la dépigmentation a des conséquences et que la beauté recherchée se dégrade : c'est l'idée essentielle."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la sélection des idées",
+          "stepTheme": "Retenir : relier la sélection des idées",
+          "stepBadge": "Retenir : relier la sélection des idées",
+          "paragraphText": "Résumer, c'est d'abord trier.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p03_relier",
+            "type": "match",
+            "prompt": "Sélectionner les idées essentielles et leur enchaînement : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ce qu'on supprime",
+                "right": "Exemples, digressions, répétitions"
+              },
+              {
+                "left": "Ce qu'on conserve",
+                "right": "Les idées essentielles"
+              },
+              {
+                "left": "Entre deux idées essentielles",
+                "right": "Un connecteur logique"
+              },
+              {
+                "left": "Longueur du résumé",
+                "right": "Le quart du texte"
+              }
+            ],
+            "explanation": "On supprime exemples, digressions, commentaires, parenthèses, répétitions, citations et expansions ; on garde les idées qui portent le raisonnement. On les relie par des connecteurs logiques. Tout garder fait échouer le résumé, qui doit tenir au quart du texte."
+          }
         }
       ],
       "exercises": [
@@ -697,6 +841,30 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le paragraphe affirme que la dépigmentation a des conséquences et que la beauté recherchée se dégrade : c'est l'idée essentielle."
+        },
+        {
+          "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p03_relier",
+          "type": "match",
+          "prompt": "Sélectionner les idées essentielles et leur enchaînement : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ce qu'on supprime",
+              "right": "Exemples, digressions, répétitions"
+            },
+            {
+              "left": "Ce qu'on conserve",
+              "right": "Les idées essentielles"
+            },
+            {
+              "left": "Entre deux idées essentielles",
+              "right": "Un connecteur logique"
+            },
+            {
+              "left": "Longueur du résumé",
+              "right": "Le quart du texte"
+            }
+          ],
+          "explanation": "On supprime exemples, digressions, commentaires, parenthèses, répétitions, citations et expansions ; on garde les idées qui portent le raisonnement. On les relie par des connecteurs logiques. Tout garder fait échouer le résumé, qui doit tenir au quart du texte."
         }
       ]
     },
@@ -845,6 +1013,38 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "« Symbole de beauté et de réussite sociale » reprend, avec d'autres mots, le critère de beauté et l'aisance sociale ; la première proposition recopie le texte."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la reformulation",
+          "stepTheme": "Retenir : relier la reformulation",
+          "stepBadge": "Retenir : relier la reformulation",
+          "paragraphText": "Reformuler, c'est dire la même chose autrement.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p04_relier",
+            "type": "match",
+            "prompt": "Reformuler les idées essentielles : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Reformuler",
+                "right": "Ses propres mots, le même sens"
+              },
+              {
+                "left": "« préférer l'exode »",
+                "right": "« préfèrent émigrer »"
+              },
+              {
+                "left": "Une longue énumération",
+                "right": "Un mot englobant"
+              },
+              {
+                "left": "Recopier les phrases du texte",
+                "right": "Ce n'est pas reformuler"
+              }
+            ],
+            "explanation": "On reformule avec ses propres mots sans altérer le sens : synonymes (« préférer l'exode » devient « préfèrent émigrer »), mots englobants pour les énumérations, phrases simplifiées. Recopier n'est pas reformuler, et changer le sens n'est plus être fidèle."
+          }
         }
       ],
       "exercises": [
@@ -925,6 +1125,30 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "« Symbole de beauté et de réussite sociale » reprend, avec d'autres mots, le critère de beauté et l'aisance sociale ; la première proposition recopie le texte."
+        },
+        {
+          "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p04_relier",
+          "type": "match",
+          "prompt": "Reformuler les idées essentielles : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Reformuler",
+              "right": "Ses propres mots, le même sens"
+            },
+            {
+              "left": "« préférer l'exode »",
+              "right": "« préfèrent émigrer »"
+            },
+            {
+              "left": "Une longue énumération",
+              "right": "Un mot englobant"
+            },
+            {
+              "left": "Recopier les phrases du texte",
+              "right": "Ce n'est pas reformuler"
+            }
+          ],
+          "explanation": "On reformule avec ses propres mots sans altérer le sens : synonymes (« préférer l'exode » devient « préfèrent émigrer »), mots englobants pour les énumérations, phrases simplifiées. Recopier n'est pas reformuler, et changer le sens n'est plus être fidèle."
         }
       ]
     },
@@ -1073,6 +1297,38 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "194 se situe entre 180 et 220 : la longueur respecte le quart avec sa marge de tolérance."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la rédaction du résumé",
+          "stepTheme": "Retenir : relier la rédaction du résumé",
+          "stepBadge": "Retenir : relier la rédaction du résumé",
+          "paragraphText": "Le résumé obéit à des contraintes précises de longueur et de présentation.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05_relier",
+            "type": "match",
+            "prompt": "Rédiger le résumé au quart de sa longueur : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Texte de 801 mots",
+                "right": "Résumé d'environ 200 mots"
+              },
+              {
+                "left": "Marge de tolérance",
+                "right": "Plus ou moins 10 %"
+              },
+              {
+                "left": "Présentation",
+                "right": "Un seul bloc, sans paragraphes"
+              },
+              {
+                "left": "Style télégraphique",
+                "right": "À éviter"
+              }
+            ],
+            "explanation": "Le résumé fait le quart du texte : 801 mots donnent environ 200 mots, avec une marge de plus ou moins 10 %, soit 20 mots. On respecte l'ordre des idées et le système énonciatif, on écrit des phrases complètes et l'on présente le tout en un seul bloc."
+          }
         }
       ],
       "exercises": [
@@ -1153,6 +1409,30 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "194 se situe entre 180 et 220 : la longueur respecte le quart avec sa marge de tolérance."
+        },
+        {
+          "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05_relier",
+          "type": "match",
+          "prompt": "Rédiger le résumé au quart de sa longueur : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Texte de 801 mots",
+              "right": "Résumé d'environ 200 mots"
+            },
+            {
+              "left": "Marge de tolérance",
+              "right": "Plus ou moins 10 %"
+            },
+            {
+              "left": "Présentation",
+              "right": "Un seul bloc, sans paragraphes"
+            },
+            {
+              "left": "Style télégraphique",
+              "right": "À éviter"
+            }
+          ],
+          "explanation": "Le résumé fait le quart du texte : 801 mots donnent environ 200 mots, avec une marge de plus ou moins 10 %, soit 20 mots. On respecte l'ordre des idées et le système énonciatif, on écrit des phrases complètes et l'on présente le tout en un seul bloc."
         }
       ]
     }
