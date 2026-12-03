@@ -73,8 +73,101 @@ function energyAt(player, nowMs) {
   return Math.min(ENERGY_MAX, player.energy + units);
 }
 
-const statsRef = (db, uid) => db.collection('duel_stats').doc(uid);
+export const statsRef = (db, uid) => db.collection('duel_stats').doc(uid);
 const statsToday = (s, nowMs) => (s?.day === dayKeyOf(nowMs) ? Math.max(0, Number(s.rewardedWins) || 0) : 0);
+
+/**
+ * Charges d'une partie sur la fiche de ligue (mêmes règles qu'XP à gogo).
+ * Renvoie { ok:false } s'il n'y a pas assez de charges, sinon { ok:true, patch } (patch null : rien à retirer).
+ */
+export function energyPatch(pSnap, nowMs, { unlimited = false, enforce = true } = {}) {
+  if (unlimited || !enforce || !pSnap?.exists) return { ok: true, patch: null };
+  const p = pSnap.data();
+  const energy = energyAt(p, nowMs);
+  if (energy < ENERGY_COST) return { ok: false, patch: null };
+  const base = Number.isFinite(p.energy) && p.energyAt && energy < ENERGY_MAX
+    ? p.energyAt + Math.floor((nowMs - p.energyAt) / ENERGY_UNIT_MS) * ENERGY_UNIT_MS
+    : nowMs;
+  return { ok: true, patch: { energy: energy - ENERGY_COST, energyAt: base } };
+}
+
+/** Ce que les autres voient d'un élève dans la course : prénom, classe, personnage (skins achetés seulement). */
+export async function profileOf(db, uid) {
+  const [u, p] = await Promise.all([db.collection('users').doc(uid).get(), leagueCol(db, 'league_players').doc(uid).get()]);
+  const ud = u.exists ? u.data() : {};
+  const pd = p.exists ? p.data() : {};
+  return {
+    name: publicName(pd.displayName || ud.studentName || ud.userAccount?.name || '') || 'Élève KONAN',
+    classLabel: String(pd.classLabel || '').slice(0, 20),
+    avatarConfig: sanitizeAvatarConfig(ud.avatarConfig, { owned: ud.unlockedItems || [] }) || pd.avatarConfig || null,
+  };
+}
+
+/**
+ * Écritures de fin de partie pour UN élève (toutes les lectures sont faites avant, comme l'exige Firestore) :
+ * statistiques, et pour le gagnant +5 pièces et +5 XP (5 victoires récompensées par jour) et le fantôme.
+ */
+export function writeResult(tx, db, { uid, won, nowMs, sSnap, uSnap, pSnap, ghost = null }) {
+  const stats = sSnap?.exists ? sSnap.data() : {};
+  const rewardedToday = statsToday(stats, nowMs);
+  const paid = won && rewardedToday < DUEL_DAILY_REWARDED_WINS;
+  const run = won ? (Number(stats.run) || 0) + 1 : 0;
+  const next = {
+    day: dayKeyOf(nowMs),
+    rewardedWins: rewardedToday + (paid ? 1 : 0),
+    totalWins: (Number(stats.totalWins) || 0) + (won ? 1 : 0),
+    totalGames: (Number(stats.totalGames) || 0) + 1,
+    run,
+    best: Math.max(Number(stats.best) || 0, run),
+    updatedAt: nowMs,
+  };
+  tx.set(statsRef(db, uid), next);
+  const userRef = db.collection('users').doc(uid);
+  const playerRef = leagueCol(db, 'league_players').doc(uid);
+  let gold = null;
+  if (paid) {
+    const u = uSnap?.exists ? uSnap.data() : {};
+    const hasGold = typeof u.gold === 'number' && Number.isFinite(u.gold);
+    gold = (hasGold ? Math.max(0, Math.floor(u.gold)) : INITIAL_GOLD) + DUEL_WIN_COINS;
+    tx.set(userRef, hasGold
+      ? { gold: FieldValue.increment(DUEL_WIN_COINS), goldUpdatedAt: new Date(nowMs).toISOString() }
+      : { gold, goldUpdatedAt: new Date(nowMs).toISOString() }, { merge: true });
+    // XP de la ligue (même passage à la nouvelle semaine que la synchronisation : nouveau groupe)
+    if (pSnap?.exists) {
+      const p = pSnap.data();
+      const weekId = weekIdOf(nowMs);
+      const sameWeek = p.weekId === weekId;
+      tx.update(playerRef, {
+        weekId,
+        weekXp: (sameWeek ? Number(p.weekXp) || 0 : 0) + DUEL_WIN_XP,
+        totalXp: (Number(p.totalXp) || 0) + DUEL_WIN_XP,
+        xpReachedAt: nowMs,
+        ...(sameWeek ? {} : { groupId: null }),
+      });
+    }
+  }
+  // La partie gagnée devient un fantôme pour les autres élèves (prénom, classe et personnage seulement)
+  if (won && ghost?.id && Array.isArray(ghost.moves) && Number.isFinite(ghost.finishMs)) {
+    const p = pSnap?.exists ? pSnap.data() : {};
+    const u = uSnap?.exists ? uSnap.data() : {};
+    tx.set(db.collection('duel_ghosts').doc(ghost.id), {
+      uid,
+      name: publicName(p.displayName || u.studentName || u.userAccount?.name || '') || 'Élève KONAN',
+      classLabel: String(p.classLabel || '').slice(0, 20),
+      avatarConfig: sanitizeAvatarConfig(u.avatarConfig, { owned: u.unlockedItems || [] }) || p.avatarConfig || null,
+      moves: ghost.moves,
+      finishMs: ghost.finishMs,
+      createdAt: nowMs,
+    });
+  }
+  return {
+    rewards: { xp: paid ? DUEL_WIN_XP : 0, coins: paid ? DUEL_WIN_COINS : 0 },
+    gold,
+    rewardedToday: next.rewardedWins,
+    totalWins: next.totalWins,
+    bestRun: next.best,
+  };
+}
 
 /** Ouvre une partie : charges, choix de l'adversaire. */
 export async function startDuel(db, uid, { nowMs = Date.now(), unlimited = false, enforceEnergy = true, rnd = Math.random } = {}) {
@@ -104,15 +197,9 @@ export async function startDuel(db, uid, { nowMs = Date.now(), unlimited = false
   const playerRef = leagueCol(db, 'league_players').doc(uid);
   const out = await db.runTransaction(async (tx) => {
     const [pSnap, sSnap] = await Promise.all([tx.get(playerRef), tx.get(statsRef(db, uid))]);
-    if (!unlimited && enforceEnergy && pSnap.exists) {
-      const p = pSnap.data();
-      const energy = energyAt(p, nowMs);
-      if (energy < ENERGY_COST) return { error: 'NO_ENERGY' };
-      const base = Number.isFinite(p.energy) && p.energyAt && energy < ENERGY_MAX
-        ? p.energyAt + Math.floor((nowMs - p.energyAt) / ENERGY_UNIT_MS) * ENERGY_UNIT_MS
-        : nowMs;
-      tx.update(playerRef, { energy: energy - ENERGY_COST, energyAt: base });
-    }
+    const charge = energyPatch(pSnap, nowMs, { unlimited, enforce: enforceEnergy });
+    if (!charge.ok) return { error: 'NO_ENERGY' };
+    if (charge.patch) tx.update(playerRef, charge.patch);
     tx.set(matchRef, { uid, startedAt: nowMs, status: 'open', opponent });
     return { rewardedToday: statsToday(sSnap.exists ? sSnap.data() : null, nowMs) };
   });
@@ -158,70 +245,18 @@ export async function finishDuel(db, uid, { matchId, moves: rawMoves, abandoned 
     else if (Number.isFinite(oppFinish) && replay.finishMs >= oppFinish) reason = 'OPPONENT_FIRST';
     else won = true;
 
-    const stats = sSnap.exists ? sSnap.data() : {};
-    const today = dayKeyOf(nowMs);
-    const rewardedToday = statsToday(stats, nowMs);
-    const paid = won && rewardedToday < DUEL_DAILY_REWARDED_WINS;
-    const run = won ? (Number(stats.run) || 0) + 1 : 0;
-    const nextStats = {
-      day: today,
-      rewardedWins: rewardedToday + (paid ? 1 : 0),
-      totalWins: (Number(stats.totalWins) || 0) + (won ? 1 : 0),
-      totalGames: (Number(stats.totalGames) || 0) + 1,
-      run,
-      best: Math.max(Number(stats.best) || 0, run),
-      updatedAt: nowMs,
-    };
-    tx.set(statsRef(db, uid), nextStats);
     tx.update(matchRef, { status: 'done', finishedAt: nowMs, won, reason, myFinishMs: replay.finishMs ?? null, movesCount: (replay.moves || []).length });
-
-    let gold = null;
-    if (paid) {
-      const u = uSnap.exists ? uSnap.data() : {};
-      const hasGold = typeof u.gold === 'number' && Number.isFinite(u.gold);
-      gold = (hasGold ? Math.max(0, Math.floor(u.gold)) : INITIAL_GOLD) + DUEL_WIN_COINS;
-      tx.set(userRef, hasGold
-        ? { gold: FieldValue.increment(DUEL_WIN_COINS), goldUpdatedAt: new Date(nowMs).toISOString() }
-        : { gold, goldUpdatedAt: new Date(nowMs).toISOString() }, { merge: true });
-      // XP de la ligue (même passage à la nouvelle semaine que la synchronisation : nouveau groupe)
-      if (pSnap.exists) {
-        const p = pSnap.data();
-        const weekId = weekIdOf(nowMs);
-        const sameWeek = p.weekId === weekId;
-        tx.update(playerRef, {
-          weekId,
-          weekXp: (sameWeek ? Number(p.weekXp) || 0 : 0) + DUEL_WIN_XP,
-          totalXp: (Number(p.totalXp) || 0) + DUEL_WIN_XP,
-          xpReachedAt: nowMs,
-          ...(sameWeek ? {} : { groupId: null }),
-        });
-      }
-    }
-    // La partie gagnée devient un fantôme pour les autres élèves (prénom, classe et personnage seulement)
-    if (won) {
-      const p = pSnap.exists ? pSnap.data() : {};
-      const u = uSnap.exists ? uSnap.data() : {};
-      tx.set(db.collection('duel_ghosts').doc(id), {
-        uid,
-        name: publicName(p.displayName || u.studentName || u.userAccount?.name || '') || 'Élève KONAN',
-        classLabel: String(p.classLabel || '').slice(0, 20),
-        avatarConfig: sanitizeAvatarConfig(u.avatarConfig, { owned: u.unlockedItems || [] }) || p.avatarConfig || null,
-        moves: replay.moves,
-        finishMs: replay.finishMs,
-        createdAt: nowMs,
-      });
-    }
+    const res = writeResult(tx, db, {
+      uid, won, nowMs, sSnap, uSnap, pSnap,
+      ghost: won ? { id, moves: replay.moves, finishMs: replay.finishMs } : null,
+    });
     return {
       won,
       reason,
       myFinishMs: replay.finishMs ?? null,
       opponentFinishMs: Number.isFinite(oppFinish) ? oppFinish : null,
-      rewards: { xp: paid ? DUEL_WIN_XP : 0, coins: paid ? DUEL_WIN_COINS : 0 },
-      gold,
-      rewardedToday: nextStats.rewardedWins,
       dailyCap: DUEL_DAILY_REWARDED_WINS,
-      totalWins: nextStats.totalWins,
-      bestRun: nextStats.best,
+      ...res,
     };
   }, { maxAttempts: 5 });
   return result;

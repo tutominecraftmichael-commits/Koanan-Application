@@ -153,6 +153,15 @@ service cloud.firestore {
     }
 
     // =========================================================================
+    // Course aux Questions en direct (2026-12-03) : chacun des DEUX joueurs peut LIRE sa partie pour la
+    // suivre en temps réel ; personne ne peut écrire (le serveur est l'arbitre de chaque coup).
+    // =========================================================================
+    match /duel_live/{matchId} {
+      allow read: if request.auth != null && request.auth.uid in resource.data.players;
+      allow write: if false;
+    }
+
+    // =========================================================================
     // 6. RÈGLE PAR DÉFAUT : FERMETURE COMPLÈTE DE TOUTE AUTRE COLLECTION
     // =========================================================================
     match /{document=**} {

@@ -113,6 +113,10 @@ export async function deleteAccountData(uid) {
   // Course aux Questions : parties et « fantômes » (prénom, classe, personnage) de l'élève
   await deleteWhere(db, db.collection('duel_ghosts').where('uid', '==', uid));
   await deleteWhere(db, db.collection('duel_matches').where('uid', '==', uid));
+  await db.collection('duel_queue').doc(uid).delete();
+  await deleteWhere(db, db.collection('duel_invites').where('from', '==', uid));
+  await deleteWhere(db, db.collection('duel_invites').where('to', '==', uid));
+  await deleteWhere(db, db.collection('duel_live').where('players', 'array-contains', uid));
   await db.collection('push_queue').doc(`device_${uid}`).delete();
   await deleteWhere(db, db.collection('push_queue').where('userId', '==', uid));
 

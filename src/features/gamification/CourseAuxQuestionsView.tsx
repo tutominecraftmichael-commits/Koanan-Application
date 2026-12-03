@@ -21,7 +21,11 @@ import { getChapterSubCategory, getStudentProgressMap } from '../../lib/curricul
 import { shuffleExerciseOptions } from '../../lib/curriculum/optionShuffle';
 import { buildExerciseSeries, studiedChapters, unlockedSubjects, type SeriesQuestion } from '../../lib/gamification/exerciseSeriesPool';
 import { ENERGY_COST, ENERGY_MAX, ENERGY_UNIT_MS, energyNow, hasUnlimitedEnergy } from '../../lib/gamification/gamification';
-import { duelFinishApi, duelStartApi, duelStatsApi, type DuelFinishResult, type DuelOpponent, type DuelStartResult } from '../../services/friendsApi';
+import {
+  duelFinishApi, duelInviteApi, duelInviteCancelApi, duelInviteRespondApi, duelInviteStatusApi, duelLiveStateApi, duelPlayApi, duelReactApi,
+  duelSearchApi, duelSearchCancelApi, duelStartApi, duelStatsApi, fetchFriends,
+  type DuelFinishResult, type DuelInvite, type DuelLiveView, type DuelStartResult, type FriendCard,
+} from '../../services/friendsApi';
 import {
   intensifyRaceMusic, isRaceMuted, raceSfx, setRaceMuted, startRaceMusic, stopRaceMusic, unlockRaceAudio,
 } from '../../lib/sound/raceSounds';
@@ -46,7 +50,10 @@ export interface CourseAuxQuestionsViewProps {
   onUpgrade: () => void;
 }
 
-type Screen = 'home' | 'search' | 'vs' | 'race' | 'results';
+type Screen = 'home' | 'search' | 'friends' | 'invite' | 'vs' | 'race' | 'results';
+/** Adversaire affiché : élève en direct, fantôme d'une vraie partie, ou entraînement KONAN. */
+interface Opp { kind: 'live' | 'ghost' | 'training'; name: string; classLabel: string; avatarConfig: AvatarConfig | null; playedAt: number | null }
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const reduceMotion = () => typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 const vibrate = (p: number | number[]) => { try { navigator.vibrate?.(p); } catch { /* facultatif */ } };
 const fmtWait = (ms: number) => { const m = Math.max(1, Math.ceil(ms / 60000)); return m >= 60 ? `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, '0')}` : `${m} min`; };
@@ -90,7 +97,7 @@ const CSS = `
 .cq-btn:active:not(:disabled) { transform: translateY(4px); border-bottom-width: 2px; }
 `;
 
-const OppFace: React.FC<{ opp: DuelOpponent; size: number }> = ({ opp, size }) => (opp.kind === 'training'
+const OppFace: React.FC<{ opp: Opp; size: number }> = ({ opp, size }) => (opp.kind === 'training'
   ? <span className="inline-flex items-center justify-center rounded-full bg-sky-100 dark:bg-sky-900/60 overflow-hidden shrink-0" style={{ width: size, height: size }}><KonanMascot pose="idle" size={Math.round(size * 0.86)} /></span>
   : <AvatarV2 config={opp.avatarConfig} seed={`ghost-${opp.name}`} size={size} />);
 
@@ -205,10 +212,17 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
   const [now, setNow] = useState(() => Date.now());
   const [stats, setStats] = useState({ rewardedToday: 0, dailyCap: 5, totalWins: 0, bestRun: 0 });
   const [message, setMessage] = useState('');
-  const [match, setMatch] = useState<DuelStartResult | null>(null);
+  // Partie en cours : adversaire affiché + données du mode (fantôme rejoué, ou direct arbitré par le serveur)
+  const [opp, setOpp] = useState<Opp | null>(null);
+  const [mode, setMode] = useState<'ghost' | 'live'>('ghost');
+  const ghost = useRef<DuelStartResult | null>(null);
+  const live = useRef<{ matchId: string; me: number; startLocal: number; kind: 'random' | 'friend'; friend?: FriendCard } | null>(null);
+  const [invites, setInvites] = useState<DuelInvite[]>([]);
+  const [friendList, setFriendList] = useState<FriendCard[] | null>(null);
+  const [inviting, setInviting] = useState<{ friend: FriendCard; inviteId: string; left: number } | null>(null);
   const [slotFace, setSlotFace] = useState<React.ReactNode>(null);
   const [count, setCount] = useState<string | null>(null);
-  const [result, setResult] = useState<{ server: DuelFinishResult | null; localWin: boolean; forfeit: boolean; ok: number; ko: number; best: number; avg: number; myCell: number } | null>(null);
+  const [result, setResult] = useState<{ server: DuelFinishResult | null; localWin: boolean; forfeit: boolean; ok: number; ko: number; best: number; avg: number; myCell: number; note: string } | null>(null);
   const [ending, setEnding] = useState<string | null>(null);
   const fx = useParticles();
   const unlimited = hasUnlimitedEnergy(planTier);
@@ -218,7 +232,18 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
   const meFace = useMemo(() => <AvatarV2 config={avatarConfig} seed={avatarSeed} size={38} />, [avatarConfig, avatarSeed]);
 
   useEffect(() => { if (screen !== 'home') return; const t = setInterval(() => setNow(Date.now()), 30_000); return () => clearInterval(t); }, [screen]);
-  useEffect(() => { void duelStatsApi().then((r) => { if (r.ok && r.data) setStats(r.data); }); }, []);
+  // Accueil : statistiques + défis reçus d'amis (revérifiés toutes les 4 s tant que l'accueil est ouvert)
+  useEffect(() => {
+    if (screen !== 'home') return;
+    const load = () => void duelStatsApi().then((r) => {
+      if (!r.ok || !r.data) return;
+      setStats({ rewardedToday: r.data.rewardedToday, dailyCap: r.data.dailyCap, totalWins: r.data.totalWins, bestRun: r.data.bestRun });
+      setInvites(r.data.invites || []);
+    });
+    load();
+    const t = setInterval(load, 4000);
+    return () => clearInterval(t);
+  }, [screen]);
   useEffect(() => () => stopRaceMusic(), []);
 
   // Questions : leçons déjà faites (même verrou qu'XP à gogo)
@@ -241,46 +266,139 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
 
   /* ---------- Recherche → VS → compte à rebours ---------- */
   const cancelled = useRef(false);
-  const startSearch = async () => {
+  const noEnergyMsg = () => `Plus assez de charges (${ENERGY_COST} ⚡ requises). Prochaine partie dans ${fmtWait(waitMs)}.`;
+  const preflight = (): boolean => {
     unlockRaceAudio(); raceSfx.tap(); setMessage('');
-    if (!canPay) { raceSfx.wrong(); setMessage(`Plus assez de charges (${ENERGY_COST} ⚡ requises). Prochaine partie dans ${fmtWait(waitMs)}.`); return; }
-    if (buildQuestions().length < 10) { setMessage('Pas encore assez de questions : termine quelques mini-leçons de plus.'); return; }
-    cancelled.current = false; setScreen('search'); setSlotFace(null);
-    const minWait = new Promise((r) => setTimeout(r, 1800 + Math.random() * 1200));
-    const r = await duelStartApi();
-    await minWait;
-    if (cancelled.current) return;
-    if (!r.ok || !r.data) {
-      setScreen('home');
-      setMessage(r.error === 'NO_ENERGY' ? `Plus assez de charges (${ENERGY_COST} ⚡ requises).` : 'Connexion impossible pour le moment. Vérifie ta connexion et réessaie.');
-      return;
-    }
-    onSpend();
-    const m = r.data;
-    // Machine à sous de visages qui ralentit puis s'arrête sur l'adversaire
-    const faces = Array.from({ length: 9 }, (_, i) => <AvatarV2 key={i} config={defaultAvatarForSeed(`slot-${Date.now()}-${i}`)} seed={`slot${i}`} size={96} />);
-    let i = 0; let delay = 70;
+    if (!canPay) { raceSfx.wrong(); setMessage(noEnergyMsg()); return false; }
+    if (buildQuestions().length < 10) { setMessage('Pas encore assez de questions : termine quelques mini-leçons de plus.'); return false; }
+    return true;
+  };
+  const backHome = (msg = '') => { cancelled.current = true; setScreen('home'); setMessage(msg); setNow(Date.now()); };
+
+  /** Machine à sous de visages qui ralentit puis s'arrête sur l'adversaire. */
+  const spinTo = (target: Opp, quick: boolean) => new Promise<void>((resolve) => {
+    const faces = Array.from({ length: quick ? 6 : 9 }, (_, i) => <AvatarV2 key={i} config={defaultAvatarForSeed(`slot-${Date.now()}-${i}`)} seed={`slot${i}`} size={96} />);
+    let i = 0; let delay = quick ? 60 : 70;
     const spin = () => {
-      if (cancelled.current) return;
+      if (cancelled.current) return resolve();
       if (i < faces.length) { setSlotFace(faces[i]); raceSfx.tick(); i++; delay *= 1.18; setTimeout(spin, delay); return; }
-      setSlotFace(<OppFace opp={m.opponent} size={96} />); raceSfx.found(); vibrate(40);
-      setMatch(m);
-      setTimeout(() => { if (!cancelled.current) goVs(); }, 900);
+      setSlotFace(<OppFace opp={target} size={96} />); raceSfx.found(); vibrate(40);
+      resolve();
     };
     spin();
-  };
-  const goVs = () => {
+  });
+
+  /** Écran VS puis 3-2-1-GO ; en direct, le « GO » tombe à l'heure de départ fixée par le serveur. */
+  const goVs = (goAtLocal?: number) => {
     setScreen('vs'); raceSfx.whoosh(); setTimeout(() => { raceSfx.slam(); vibrate(60); }, 470);
+    const goAt = goAtLocal ?? Date.now() + 1700 + 3 * 800;
     const steps = ['3', '2', '1', 'GO !'];
-    steps.forEach((s, k) => setTimeout(() => { setCount(s); if (k < 3) raceSfx.beep(false); else { raceSfx.beep(true); raceSfx.go(); } }, 1700 + k * 800));
-    setTimeout(() => { setCount(null); setScreen('race'); }, 1700 + steps.length * 800 + 150);
+    steps.forEach((s, k) => setTimeout(() => { setCount(s); if (k < 3) raceSfx.beep(false); else { raceSfx.beep(true); raceSfx.go(); } }, Math.max(0, goAt - (3 - k) * 800 - Date.now())));
+    setTimeout(() => { setCount(null); setScreen('race'); }, Math.max(150, goAt + 150 - Date.now()));
+  };
+
+  /** Rejoint une partie en direct (trouvée en partie rapide ou acceptée entre amis). */
+  const joinLive = async (matchId: string, friend?: FriendCard) => {
+    const r = await duelLiveStateApi(matchId);
+    if (!r.ok || !r.data) { backHome('Connexion impossible pour le moment. Vérifie ta connexion et réessaie.'); return; }
+    const v = r.data;
+    const offset = v.serverNow - Date.now();
+    const other = v.profiles[1 - v.me] || { name: 'Élève KONAN', classLabel: '', avatarConfig: null };
+    const target: Opp = { kind: 'live', name: other.name, classLabel: other.classLabel, avatarConfig: other.avatarConfig, playedAt: null };
+    onSpend();
+    live.current = { matchId, me: v.me, startLocal: v.startAt - offset, kind: v.kind, friend };
+    ghost.current = null; setMode('live'); setOpp(target);
+    setScreen('search');
+    await spinTo(target, true);
+    if (!cancelled.current) setTimeout(() => goVs(live.current?.startLocal), 500);
+  };
+
+  /** Personne en ligne : course contre le fantôme d'une vraie partie (ou l'entraînement KONAN). */
+  const startGhost = async () => {
+    const r = await duelStartApi();
+    if (cancelled.current) return;
+    if (!r.ok || !r.data) { backHome(r.error === 'NO_ENERGY' ? noEnergyMsg() : 'Connexion impossible pour le moment. Vérifie ta connexion et réessaie.'); return; }
+    onSpend();
+    const m = r.data;
+    ghost.current = m; live.current = null; setMode('ghost');
+    const target: Opp = { ...m.opponent };
+    setOpp(target);
+    await spinTo(target, false);
+    if (!cancelled.current) setTimeout(() => { if (!cancelled.current) goVs(); }, 900);
+  };
+
+  /** Partie rapide : un vrai élève en ligne pendant 20 s, sinon un fantôme. */
+  const startSearch = async () => {
+    if (!preflight()) return;
+    cancelled.current = false; setScreen('search'); setSlotFace(null); setOpp(null);
+    const t0 = Date.now();
+    while (!cancelled.current && Date.now() - t0 < 20_000) {
+      const r = await duelSearchApi();
+      if (cancelled.current) break;
+      if (r.ok && r.data?.matched && r.data.matchId) { await joinLive(r.data.matchId); return; }
+      if (!r.ok) {
+        if (r.error === 'NO_ENERGY') { backHome(noEnergyMsg()); return; }
+        break; // serveur du direct injoignable : on passe au fantôme
+      }
+      await sleep(1500);
+    }
+    if (cancelled.current) { void duelSearchCancelApi(); return; }
+    const c = await duelSearchCancelApi();
+    if (c.ok && c.data?.matched && c.data.matchId) { await joinLive(c.data.matchId); return; }
+    await startGhost();
+  };
+  const cancelSearch = () => { cancelled.current = true; raceSfx.tap(); void duelSearchCancelApi(); setScreen('home'); };
+
+  /* ---------- Défier un ami ---------- */
+  const openFriends = async () => {
+    if (!preflight()) return;
+    setScreen('friends'); setFriendList(null);
+    const r = await fetchFriends();
+    setFriendList(r.ok && r.data ? r.data.friends : []);
+  };
+  const inviteFriend = async (f: FriendCard) => {
+    if (!preflight()) return;
+    const r = await duelInviteApi(f.konanId);
+    if (!r.ok || !r.data) { setMessage(r.error === 'NO_ENERGY' ? noEnergyMsg() : r.error === 'NOT_FRIENDS' ? 'Vous n’êtes plus amis.' : 'Impossible d’envoyer le défi pour le moment.'); setScreen('home'); return; }
+    const inviteId = r.data.inviteId;
+    cancelled.current = false; setInviting({ friend: f, inviteId, left: 60 }); setScreen('invite');
+    const t0 = Date.now();
+    while (!cancelled.current && Date.now() - t0 < 61_000) {
+      await sleep(1500);
+      if (cancelled.current) return;
+      setInviting((x) => (x ? { ...x, left: Math.max(0, 60 - Math.round((Date.now() - t0) / 1000)) } : x));
+      const s = await duelInviteStatusApi(inviteId);
+      if (!s.ok || !s.data) continue;
+      if (s.data.status === 'accepted' && s.data.matchId) { await joinLive(s.data.matchId, f); return; }
+      if (s.data.status === 'declined') { backHome(`${f.name} a refusé le défi.`); return; }
+      if (s.data.status === 'expired' || s.data.status === 'cancelled') break;
+    }
+    if (!cancelled.current) backHome(`${f.name} n’a pas répondu à temps. Réessaie plus tard !`);
+  };
+  const cancelInvite = async () => {
+    cancelled.current = true; raceSfx.tap();
+    const id = inviting?.inviteId; setInviting(null); setScreen('home');
+    if (id) { const r = await duelInviteCancelApi(id); if (r.ok && r.data?.matchId) { cancelled.current = false; await joinLive(r.data.matchId); } }
+  };
+  const answerInvite = async (inv: DuelInvite, accept: boolean) => {
+    unlockRaceAudio(); raceSfx.tap(); setInvites((l) => l.filter((x) => x.inviteId !== inv.inviteId));
+    if (accept && !canPay) { setMessage(noEnergyMsg()); return; }
+    if (accept && buildQuestions().length < 10) { setMessage('Pas encore assez de questions : termine quelques mini-leçons de plus.'); return; }
+    const r = await duelInviteRespondApi(inv.inviteId, accept);
+    if (!accept) return;
+    if (!r.ok || !r.data?.matchId) { setMessage(r.error === 'INVITE_EXPIRED' ? 'Ce défi a expiré.' : r.error === 'NO_ENERGY' ? noEnergyMsg() : 'Impossible de rejoindre la partie.'); return; }
+    cancelled.current = false; setScreen('search'); setSlotFace(null);
+    await joinLive(r.data.matchId);
   };
 
   /* ---------- Course ---------- */
   const svgRef = useRef<SVGSVGElement | null>(null);
   const meRef = useRef<SVGGElement | null>(null);
   const oppRef = useRef<SVGGElement | null>(null);
-  const race = useRef({ me: 0, opp: 0, over: false, combo: 0, best: 0, ok: 0, ko: 0, times: [] as number[], qStart: 0, start: 0, moves: [] as [number, number][], lead: 0, stretch: false, timers: [] as ReturnType<typeof setTimeout>[], reactCd: 0 });
+  const race = useRef({ me: 0, opp: 0, over: false, combo: 0, best: 0, ok: 0, ko: 0, times: [] as number[], qStart: 0, start: 0, moves: [] as [number, number][], lead: 0, stretch: false, timers: [] as ReturnType<typeof setTimeout>[], reactCd: 0,
+    // En direct : position réelle de l'adversaire (le pion la rattrape case par case), coups envoyés pas encore confirmés
+    oppTarget: 0, oppBusy: false, pending: 0,
+    applyView: null as null | ((v: Pick<DuelLiveView, 'pos' | 'status' | 'winner' | 'reason' | 'reaction' | 'rewards'>) => void) });
   const [questions, setQuestions] = useState<SeriesQuestion[]>([]);
   const [qi, setQi] = useState(0);
   const [answer, setAnswer] = useState<{ chosen: number; good: boolean } | null>(null);
@@ -324,35 +442,99 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
   const refreshLead = () => {
     const R = race.current; const lead = Math.sign(R.me - R.opp);
     part('me', 'crown')?.setAttribute('opacity', lead > 0 ? '1' : '0'); part('opp', 'crown')?.setAttribute('opacity', lead < 0 ? '1' : '0');
-    if (lead !== 0 && lead !== R.lead) { raceSfx.lead(lead > 0); setStatus(lead > 0 ? { text: 'Tu passes en tête !', tone: 'me' } : { text: `${match?.opponent.name || 'L’adversaire'} passe devant !`, tone: 'opp' }); }
+    if (lead !== 0 && lead !== R.lead) { raceSfx.lead(lead > 0); setStatus(lead > 0 ? { text: 'Tu passes en tête !', tone: 'me' } : { text: `${opp?.name || 'L’adversaire'} passe devant !`, tone: 'opp' }); }
     if (lead !== 0) R.lead = lead;
     if (!R.stretch && Math.max(R.me, R.opp) >= 12) { R.stretch = true; intensifyRaceMusic(); raceSfx.stretch(); setBanner(true); const t = setTimeout(() => setBanner(false), 2200); R.timers.push(t); }
     setHud({ me: R.me, opp: R.opp, combo: R.combo });
   };
 
-  // Démarrage de la course : questions, pions au départ, fantôme rejoué seconde par seconde
+  // Démarrage de la course : questions, pions au départ ; puis fantôme rejoué, ou partie en direct suivie
   useEffect(() => {
-    if (screen !== 'race' || !match) return;
+    if (screen !== 'race' || !opp) return;
     const R = race.current;
-    Object.assign(R, { me: 0, opp: 0, over: false, combo: 0, best: 0, ok: 0, ko: 0, times: [], start: performance.now(), moves: [], lead: 0, stretch: false, timers: [], reactCd: 0 });
+    Object.assign(R, { me: 0, opp: 0, over: false, combo: 0, best: 0, ok: 0, ko: 0, times: [], start: performance.now(), moves: [], lead: 0, stretch: false, timers: [], reactCd: 0, oppTarget: 0, oppBusy: false, pending: 0, applyView: null });
     setQuestions(buildQuestions()); setQi(0); setAnswer(null); setHud({ me: 0, opp: 0, combo: 0 }); setStatus(null); setBanner(false);
     setPos('me', ...at('me', 0)); setPos('opp', ...at('opp', 0));
     R.qStart = performance.now();
     startRaceMusic();
     part('opp', 'think')?.setAttribute('opacity', '1');
-    let pos = 0;
-    for (const [t, d] of match.opponentMoves) {
-      const timer = setTimeout(() => {
-        if (R.over) return;
-        const from = pos; pos = Math.max(0, pos + d); R.opp = pos;
-        if (d < 0 && Math.random() < 0.35) say('opp', 'Aïe !');
-        if (pos !== from) { (d > 0 ? raceSfx.stepOpp : raceSfx.backOpp)(); hop('opp', from, pos, () => { refreshLead(); if (pos >= CELLS) finish(false); }); }
-      }, t);
-      R.timers.push(timer);
+
+    if (mode === 'ghost' && ghost.current) {
+      let pos = 0;
+      for (const [t, d] of ghost.current.opponentMoves) {
+        const timer = setTimeout(() => {
+          if (R.over) return;
+          const from = pos; pos = Math.max(0, pos + d); R.opp = pos;
+          if (d < 0 && Math.random() < 0.35) say('opp', 'Aïe !');
+          if (pos !== from) { (d > 0 ? raceSfx.stepOpp : raceSfx.backOpp)(); hop('opp', from, pos, () => { refreshLead(); if (pos >= CELLS) finish(false); }); }
+        }, t);
+        R.timers.push(timer);
+      }
+      return () => { R.timers.forEach(clearTimeout); };
     }
-    return () => { R.timers.forEach(clearTimeout); };
+
+    // ----- En direct : la partie est suivie en temps réel (ou demandée au serveur chaque seconde) -----
+    const L = live.current;
+    if (!L) return undefined;
+    const me = L.me; const o = 1 - me;
+    let stopped = false; let unsub: () => void = () => {}; let poll: ReturnType<typeof setInterval> | null = null;
+    let lastReactAt = Date.now(); let lastOppChange = Date.now();
+    // Le pion adverse avance case par case jusqu'à sa position réelle
+    const stepOppToward = () => {
+      if (R.oppBusy || R.opp === R.oppTarget || R.over) return;
+      R.oppBusy = true;
+      const from = R.opp; const d = R.oppTarget > from ? 1 : -1; R.opp = from + d;
+      (d > 0 ? raceSfx.stepOpp : raceSfx.backOpp)();
+      if (d < 0 && Math.random() < 0.35) say('opp', 'Aïe !');
+      hop('opp', from, R.opp, () => { R.oppBusy = false; refreshLead(); stepOppToward(); });
+    };
+    const applyView = (v: Pick<DuelLiveView, 'pos' | 'status' | 'winner' | 'reason' | 'reaction' | 'rewards'>) => {
+      if (stopped) return;
+      const target = Math.max(0, Math.min(CELLS, Number(v.pos?.[o]) || 0));
+      if (target !== R.oppTarget) { R.oppTarget = target; lastOppChange = Date.now(); stepOppToward(); }
+      const mine = Math.max(0, Math.min(CELLS, Number(v.pos?.[me]) || 0));
+      if (!R.pending && mine !== R.me && !R.over) { R.me = mine; setPos('me', ...at('me', mine)); refreshLead(); }
+      if (v.reaction && v.reaction.i === o && v.reaction.at > lastReactAt) { lastReactAt = v.reaction.at; say('opp', v.reaction.text); }
+      if (v.status === 'done') void finishLive(v);
+    };
+    R.applyView = applyView;
+    const startPolling = () => {
+      if (poll || stopped) return;
+      poll = setInterval(async () => { const r = await duelLiveStateApi(L.matchId); if (r.ok && r.data) applyView(r.data); }, 1000);
+    };
+    void (async () => {
+      try {
+        const fs = await import('firebase/firestore');
+        const { db } = await import('../../lib/firebase');
+        if (!db || stopped) throw new Error('NO_DB');
+        unsub = fs.onSnapshot(fs.doc(db, 'duel_live', L.matchId), (s) => {
+          const d = s.data() as Record<string, any> | undefined;
+          if (d) applyView({ pos: d.pos, status: d.status, winner: d.winner ?? null, reason: d.reason || '', reaction: d.reaction || null, rewards: d.rewards?.[me] || null });
+        }, () => startPolling()); // règles pas encore publiées, réseau coupé… : on demande au serveur
+      } catch {
+        startPolling();
+      }
+    })();
+    // Adversaire parti (plus aucune réponse depuis 46 s) : on réclame la victoire au serveur, qui vérifie
+    const idle = setInterval(() => {
+      if (R.over || Date.now() - lastOppChange < 46_000) return;
+      lastOppChange = Date.now();
+      void duelPlayApi(L.matchId, 'claim').then((r) => { if (r.ok && r.data) applyView(r.data); });
+    }, 5000);
+    return () => { stopped = true; unsub(); if (poll) clearInterval(poll); clearInterval(idle); R.timers.forEach(clearTimeout); R.applyView = null; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [screen, match]);
+  }, [screen, opp, mode]);
+
+  /** En direct : la réponse part au serveur, qui déplace le pion pour de vrai (et peut déclarer l'arrivée). */
+  const sendLiveMove = (delta: 1 | -1) => {
+    const L = live.current; const R = race.current;
+    if (mode !== 'live' || !L) return;
+    R.pending++;
+    void duelPlayApi(L.matchId, 'move', delta).then((r) => {
+      R.pending = Math.max(0, R.pending - 1);
+      if (r.ok && r.data) R.applyView?.(r.data);
+    });
+  };
 
   const choose = (optIndex: number, el?: HTMLElement | null) => {
     const R = race.current; const q = questions[qi];
@@ -365,11 +547,20 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
       R.ok++; R.combo++; R.best = Math.max(R.best, R.combo); raceSfx.correct(R.combo); vibrate(15);
       if (rect) fx.sparks(rect.left + rect.width / 2, rect.top + rect.height / 2, '#22B455');
       const from = R.me; R.me = Math.min(CELLS, R.me + 1); R.moves.push([Math.round(nowT - R.start), 1]);
+      sendLiveMove(1);
       setTimeout(() => raceSfx.step(), 60);
-      hop('me', from, R.me, () => { refreshLead(); if (R.me >= CELLS) finish(true); else setTimeout(nextQ, 260); });
+      // En direct, c'est le serveur qui déclare l'arrivée (réponse ou suivi en temps réel)
+      hop('me', from, R.me, () => {
+        refreshLead();
+        if (R.me < CELLS) { setTimeout(nextQ, 260); return; }
+        if (mode === 'ghost') { void finish(true); return; }
+        // Arrivée pas (encore) confirmée par le serveur (réseau, coup refusé) : la course continue
+        setTimeout(() => { if (!race.current.over) nextQ(); }, 2500);
+      });
     } else {
       R.ko++; R.combo = 0; raceSfx.wrong(); vibrate([30, 40, 30]);
       const from = R.me; R.me = Math.max(0, R.me - 1); R.moves.push([Math.round(nowT - R.start), -1]);
+      sendLiveMove(-1);
       if (R.me !== from) setTimeout(() => { raceSfx.back(); hop('me', from, R.me, refreshLead); }, 250);
       else refreshLead();
       setTimeout(nextQ, 1350);
@@ -392,16 +583,11 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
     return () => window.removeEventListener('keydown', onKey);
   }, [screen]);
 
-  const finish = async (localWin: boolean, forfeit = false) => {
-    const R = race.current; if (R.over || !match) return;
-    R.over = true; R.timers.forEach(clearTimeout); stopRaceMusic(); part('opp', 'think')?.setAttribute('opacity', '0');
-    setEnding(forfeit ? 'Abandon' : 'Partie terminée'); raceSfx.over(); vibrate(80);
-    const req = duelFinishApi(match.matchId, R.moves, forfeit);
-    const [r] = await Promise.all([req, new Promise((res) => setTimeout(res, 1650))]);
-    setEnding(null);
-    const server = r.ok && r.data ? r.data : null;
+  /** Écran de résultats (commun aux deux modes), une fois le verdict du serveur connu. */
+  const showResults = (server: DuelFinishResult | null, localWin: boolean, forfeit: boolean, note = '') => {
+    const R = race.current;
     const avg = R.times.length ? R.times.reduce((a, b) => a + b, 0) / R.times.length / 1000 : 0;
-    setResult({ server, localWin, forfeit, ok: R.ok, ko: R.ko, best: R.best, avg, myCell: R.me });
+    setResult({ server, localWin, forfeit, ok: R.ok, ko: R.ko, best: R.best, avg, myCell: R.me, note });
     setScreen('results');
     const won = server ? server.won : false;
     if (server) {
@@ -409,6 +595,55 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
       onFinished({ won, xp: server.rewards.xp, coins: server.rewards.coins, gold: server.gold });
     }
     if (won) { raceSfx.win(); fx.confetti(); vibrate([40, 60, 40, 60, 120]); } else raceSfx.lose();
+  };
+  const endRace = (label: string) => {
+    const R = race.current;
+    R.over = true; R.timers.forEach(clearTimeout); stopRaceMusic(); part('opp', 'think')?.setAttribute('opacity', '0');
+    setEnding(label); raceSfx.over(); vibrate(80);
+  };
+
+  /** Fin d'une course contre un fantôme : le serveur rejoue la course et rend son verdict. */
+  const finish = async (localWin: boolean, forfeit = false) => {
+    const R = race.current; const g = ghost.current;
+    if (R.over || !g) return;
+    endRace(forfeit ? 'Abandon' : 'Partie terminée');
+    const [r] = await Promise.all([duelFinishApi(g.matchId, R.moves, forfeit), sleep(1650)]);
+    setEnding(null);
+    showResults(r.ok && r.data ? r.data : null, localWin, forfeit);
+  };
+
+  /** Fin d'une course en direct : verdict déjà rendu par le serveur (arrivée, abandon, adversaire parti). */
+  const finishLive = async (v: Pick<DuelLiveView, 'winner' | 'reason' | 'rewards'>) => {
+    const R = race.current; const L = live.current;
+    if (R.over || !L) return;
+    const won = v.winner === L.me;
+    const forfeit = v.reason === 'FORFEIT' && !won;
+    endRace(forfeit ? 'Abandon' : 'Partie terminée');
+    await sleep(1650);
+    setEnding(null);
+    const rw = v.rewards;
+    const server: DuelFinishResult = {
+      won, reason: v.reason, myFinishMs: null, opponentFinishMs: null,
+      rewards: { xp: rw?.xp || 0, coins: rw?.coins || 0 }, gold: rw?.gold ?? null,
+      rewardedToday: rw?.rewardedToday ?? stats.rewardedToday, dailyCap: rw?.dailyCap ?? stats.dailyCap,
+      totalWins: rw?.totalWins ?? stats.totalWins, bestRun: rw?.bestRun ?? stats.bestRun,
+    };
+    const note = won && v.reason === 'FORFEIT' ? `${opp?.name || 'Ton adversaire'} a abandonné la course.`
+      : won && v.reason === 'OPPONENT_LEFT' ? `${opp?.name || 'Ton adversaire'} a quitté la course.`
+        : v.reason === 'EXPIRED' ? 'La partie a duré trop longtemps : elle est annulée.' : '';
+    showResults(server, won, forfeit, note);
+  };
+
+  /** Abandon : en direct, le serveur donne la victoire à l'autre joueur. */
+  const forfeit = async () => {
+    setQuitAsk(false);
+    const L = live.current;
+    if (mode === 'live' && L) {
+      const r = await duelPlayApi(L.matchId, 'forfeit');
+      void finishLive(r.ok && r.data ? r.data : { winner: 1 - L.me, reason: 'FORFEIT', rewards: null });
+      return;
+    }
+    void finish(false, true);
   };
 
   /* ------------------------------------------------------------------ Rendu */
@@ -418,8 +653,10 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
       {muted ? <VolumeX className="w-5 h-5" /> : <Volume2 className="w-5 h-5" />}
     </button>
   );
-  const oppName = match?.opponent.name || '';
-  const oppSub = match ? (match.opponent.kind === 'training' ? 'Entraînement' : `Fantôme · partie ${playedAgo(match.opponent.playedAt)}`) : '';
+  const oppName = opp?.name || '';
+  const oppSub = !opp ? '' : opp.kind === 'training' ? 'Entraînement'
+    : opp.kind === 'ghost' ? `Fantôme · partie ${playedAgo(opp.playedAt)}`
+      : live.current?.kind === 'friend' ? 'Ami · en direct' : 'En direct';
 
   return (
     <div className="fixed inset-0 z-[85] bg-[#EAF3FC] dark:bg-[#081122] overflow-y-auto overscroll-contain text-slate-900 dark:text-white" style={{ fontFamily: "Nunito, system-ui, sans-serif" }}>
@@ -444,6 +681,17 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
                 <h1 className="m-0 text-[28px] font-black text-white leading-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.7)]">Course aux Questions</h1>
               </div>
             </div>
+            {invites.map((inv) => (
+              <div key={inv.inviteId} className="rounded-[20px] border-2 border-fuchsia-400 bg-fuchsia-50 dark:bg-fuchsia-500/10 p-3 flex items-center gap-3">
+                <AvatarV2 config={inv.from.avatarConfig} seed={`inv-${inv.from.name}`} size={46} />
+                <div className="flex-1 min-w-0">
+                  <b className="block text-sm font-black truncate">{inv.from.name} te défie !</b>
+                  <span className="text-xs font-bold text-slate-600 dark:text-slate-300">Course aux Questions en direct</span>
+                </div>
+                <button type="button" onClick={() => void answerInvite(inv, false)} className="cq-btn px-3 min-h-[40px] rounded-xl border-2 border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900 text-xs font-black cursor-pointer" style={{ borderBottomWidth: 4 }}>Refuser</button>
+                <button type="button" onClick={() => void answerInvite(inv, true)} className="cq-btn px-3 min-h-[40px] rounded-xl border-2 border-fuchsia-700 bg-fuchsia-500 text-white text-xs font-black cursor-pointer" style={{ borderBottomWidth: 4 }}>Accepter</button>
+              </div>
+            ))}
             <div className="grid grid-cols-3 gap-2 text-center">
               {[['+1', 'Bonne réponse', 'text-emerald-600 dark:text-emerald-400'], ['−1', 'Erreur', 'text-rose-600 dark:text-rose-400'], ['15', 'Case d’arrivée', 'text-amber-600 dark:text-amber-300']].map(([v, l, c]) => (
                 <div key={l} className="rounded-2xl border-2 border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900 py-2.5"><b className={`block text-2xl font-black leading-none ${c}`}>{v}</b><span className="text-xs font-extrabold text-slate-600 dark:text-slate-300">{l}</span></div>
@@ -459,8 +707,9 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
                 <span className="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-white/25 text-sm normal-case">{unlimited ? '∞' : <>−{ENERGY_COST}</>}<Zap className="w-3.5 h-3.5 fill-current" /></span>
               </button>
             )}
-            <button type="button" disabled className={`${btn} bg-white dark:bg-slate-900 border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-200`}>
-              <Users className="w-5 h-5" />Défier un ami<span className="px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-xs">Bientôt</span>
+            <button type="button" disabled={locked} onClick={() => void openFriends()} className={`${btn} bg-white dark:bg-slate-900 border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-100`}>
+              <Users className="w-5 h-5" />Défier un ami
+              <span className="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-amber-50 dark:bg-amber-500/15 text-amber-700 dark:text-amber-300 text-sm">{unlimited ? '∞' : <>−{ENERGY_COST}</>}<Zap className="w-3.5 h-3.5 fill-current" /></span>
             </button>
             {message && (
               <div className="rounded-2xl border-2 border-rose-300 bg-rose-50 dark:bg-rose-500/10 dark:border-rose-400/40 p-3 text-sm font-bold text-rose-900 dark:text-rose-100 space-y-2">
@@ -488,11 +737,47 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
               </div>
             </div>
             <p className="m-0 text-sm font-bold text-slate-600 dark:text-slate-300">KONAN cherche un adversaire de ton niveau…</p>
-            <button type="button" onClick={() => { cancelled.current = true; raceSfx.tap(); setScreen('home'); }} className={`${btn} mt-2 bg-white dark:bg-slate-900 border-slate-200 dark:border-white/10`} disabled={Boolean(match && slotFace)}>Annuler</button>
+            <button type="button" onClick={cancelSearch} className={`${btn} mt-2 bg-white dark:bg-slate-900 border-slate-200 dark:border-white/10`} disabled={Boolean(opp && slotFace)}>Annuler</button>
           </div>
         )}
 
-        {screen === 'vs' && match && (
+        {screen === 'friends' && (
+          <div className="cq-screen flex flex-col gap-3">
+            <div className="flex items-center gap-2">
+              <button type="button" onClick={() => { raceSfx.tap(); setScreen('home'); }} aria-label="Retour" className="cq-btn w-11 h-11 rounded-2xl border-2 border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900 flex items-center justify-center cursor-pointer"><ArrowLeft className="w-5 h-5" /></button>
+              <h2 className="m-0 flex-1 text-2xl font-black">Défier un ami</h2>{muteBtn}
+            </div>
+            <section className="rounded-[22px] border-2 border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900 p-3 flex flex-col gap-2">
+              {friendList === null && <p className="m-0 p-3 text-sm font-bold text-slate-500">Je charge tes amis…</p>}
+              {friendList?.length === 0 && <p className="m-0 p-3 text-sm font-bold text-slate-600 dark:text-slate-300">Tu n’as pas encore d’amis sur KONAN. Ajoute-en avec leur ID KONAN depuis ton profil, puis reviens les défier !</p>}
+              {friendList?.map((f) => (
+                <div key={f.konanId} className="flex items-center gap-3 rounded-2xl border-2 border-slate-200 dark:border-white/10 p-2">
+                  <AvatarV2 config={f.avatarConfig || null} seed={f.konanId} size={46} />
+                  <div className="flex-1 min-w-0"><b className="block truncate">{f.name}</b><span className="text-xs font-bold text-slate-500">{f.konanId}</span></div>
+                  <button type="button" onClick={() => void inviteFriend(f)} className="cq-btn px-3.5 min-h-[44px] rounded-xl border-2 border-fuchsia-700 bg-fuchsia-500 text-white text-sm font-black cursor-pointer" style={{ borderBottomWidth: 4 }}>Défier</button>
+                </div>
+              ))}
+            </section>
+            <p className="m-0 text-center text-xs font-bold text-slate-500 dark:text-slate-400">Ton ami reçoit une notification et a 60 secondes pour accepter.</p>
+          </div>
+        )}
+
+        {screen === 'invite' && inviting && (
+          <div className="cq-screen rounded-[22px] border-2 border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900 p-4 flex flex-col items-center gap-2 text-center">
+            <h2 className="m-0 text-2xl font-black">Défi envoyé !</h2>
+            <div className="relative h-[200px] w-full grid place-items-center">
+              {['', 'd1', 'd2'].map((d) => <span key={d} className={`cq-ring ${d} absolute w-[110px] h-[110px] rounded-full border-4 border-fuchsia-500 opacity-0`} />)}
+              <div className="relative flex items-center gap-5">
+                <span className="rounded-full ring-[5px] ring-white dark:ring-slate-900 shadow-[0_0_0_9px_#1C8DF0]"><AvatarV2 config={avatarConfig} seed={avatarSeed} size={88} /></span>
+                <span className="rounded-full ring-[5px] ring-white dark:ring-slate-900 shadow-[0_0_0_9px_#E8457E]"><AvatarV2 config={inviting.friend.avatarConfig || null} seed={inviting.friend.konanId} size={88} /></span>
+              </div>
+            </div>
+            <p className="m-0 text-sm font-bold text-slate-600 dark:text-slate-300">En attente de <b>{inviting.friend.name}</b>… <span className="tabular-nums">{inviting.left} s</span></p>
+            <button type="button" onClick={() => void cancelInvite()} className={`${btn} mt-2 bg-white dark:bg-slate-900 border-slate-200 dark:border-white/10`}>Annuler le défi</button>
+          </div>
+        )}
+
+        {screen === 'vs' && opp && (
           <div className="cq-screen">
             <div className="cq-shake relative h-[330px] rounded-[26px] overflow-hidden">
               <div className="cq-vsl absolute inset-0 grid content-center justify-items-start gap-2 pl-5 text-white bg-gradient-to-br from-[#1C8DF0] to-[#0B5FA8]" style={{ clipPath: 'polygon(0 0, 62% 0, 38% 100%, 0 100%)' }}>
@@ -500,8 +785,8 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
                 <b className="text-2xl font-black leading-none">{playerName || 'Toi'}</b><span className="text-xs font-extrabold opacity-90 max-w-[150px]">{playerClass}</span>
               </div>
               <div className="cq-vsr absolute inset-0 grid content-center justify-items-end gap-2 pr-5 text-white text-right bg-gradient-to-br from-[#E8457E] to-[#A62457]" style={{ clipPath: 'polygon(62% 0, 100% 0, 100% 100%, 38% 100%)' }}>
-                <span className="rounded-full ring-[5px] ring-white shadow-xl"><OppFace opp={match.opponent} size={108} /></span>
-                <b className="text-2xl font-black leading-none">{oppName}</b><span className="text-xs font-extrabold opacity-90 max-w-[150px]">{[match.opponent.classLabel, oppSub].filter(Boolean).join(' · ')}</span>
+                <span className="rounded-full ring-[5px] ring-white shadow-xl"><OppFace opp={opp} size={108} /></span>
+                <b className="text-2xl font-black leading-none">{oppName}</b><span className="text-xs font-extrabold opacity-90 max-w-[150px]">{[opp.classLabel, oppSub].filter(Boolean).join(' · ')}</span>
               </div>
               <div className="cq-vsmid absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-6xl font-black text-amber-400 [text-shadow:0_4px_0_#7a4a00,0_0_24px_rgba(255,190,60,.8)]">VS</div>
               {count && <div className="absolute inset-0 grid place-items-center bg-[rgba(5,10,25,.45)]"><span key={count} className={`cq-count text-[110px] font-black leading-none ${count === 'GO !' ? 'text-amber-400' : 'text-white'} [text-shadow:0_6px_0_rgba(0,0,0,.3)]`}>{count}</span></div>}
@@ -509,16 +794,16 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
           </div>
         )}
 
-        {screen === 'race' && match && (
+        {screen === 'race' && opp && (
           <div className="flex flex-col gap-2.5">
             <div className="grid grid-cols-[auto_minmax(0,1fr)_minmax(0,1fr)_auto] gap-2 items-center">
               <button type="button" onClick={() => setQuitAsk(true)} aria-label="Abandonner la partie" className="cq-btn w-11 h-11 rounded-2xl border-2 border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900 flex items-center justify-center cursor-pointer"><X className="w-5 h-5" /></button>
               <div className="flex items-center gap-2 rounded-2xl border-2 border-sky-500 bg-white dark:bg-slate-900 px-2 py-1.5 min-w-0"><AvatarV2 config={avatarConfig} seed={avatarSeed} size={34} /><div className="min-w-0"><b className="block text-[13px] leading-tight truncate">{playerName || 'Toi'}</b><span className="text-sm font-black text-sky-700 dark:text-sky-300 tabular-nums">{hud.me}/{CELLS}</span></div></div>
-              <div className="flex items-center gap-2 rounded-2xl border-2 border-pink-500 bg-white dark:bg-slate-900 px-2 py-1.5 min-w-0"><OppFace opp={match.opponent} size={34} /><div className="min-w-0"><b className="block text-[13px] leading-tight truncate">{oppName}</b><span className="text-sm font-black text-pink-700 dark:text-pink-300 tabular-nums">{hud.opp}/{CELLS}</span></div></div>
+              <div className="flex items-center gap-2 rounded-2xl border-2 border-pink-500 bg-white dark:bg-slate-900 px-2 py-1.5 min-w-0"><OppFace opp={opp} size={34} /><div className="min-w-0"><b className="block text-[13px] leading-tight truncate">{oppName}</b><span className="text-sm font-black text-pink-700 dark:text-pink-300 tabular-nums">{hud.opp}/{CELLS}</span></div></div>
               {muteBtn}
             </div>
             <div className="relative rounded-[24px] overflow-hidden border-2 border-slate-200 dark:border-white/10 bg-[#9ED98F]">
-              <Board me={meFace} opp={<OppFace opp={match.opponent} size={38} />} meRef={meRef} oppRef={oppRef} svgRef={svgRef} />
+              <Board me={meFace} opp={<OppFace opp={opp} size={38} />} meRef={meRef} oppRef={oppRef} svgRef={svgRef} />
               {banner && <div className="cq-banner absolute left-1/2 top-3 -translate-x-1/2 whitespace-nowrap rounded-full bg-amber-400 px-4 py-1.5 text-lg font-black text-[#3B2400] shadow-[0_4px_0_#C77700]">Dernière ligne droite !</div>}
               {status && <div className={`absolute left-1/2 bottom-2 -translate-x-1/2 whitespace-nowrap rounded-full bg-white px-3.5 py-1 text-sm font-black shadow-[0_3px_0_#C3D2E3] ${status.tone === 'me' ? 'text-sky-700' : status.tone === 'opp' ? 'text-pink-700' : 'text-rose-700'}`} aria-live="polite">{status.text}</div>}
             </div>
@@ -548,7 +833,7 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
             )}
             <div className="flex gap-2 justify-center flex-wrap">
               {['Bien joué !', 'Aïe !', 'Allez !'].map((r) => (
-                <button key={r} type="button" onClick={() => { const t = Date.now(); if (t < race.current.reactCd) return; race.current.reactCd = t + 1500; raceSfx.react(); say('me', r); }} className="cq-btn min-h-[40px] px-3.5 rounded-2xl border-2 border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900 text-sm font-black cursor-pointer" style={{ borderBottomWidth: 4 }}>{r}</button>
+                <button key={r} type="button" onClick={() => { const t = Date.now(); if (t < race.current.reactCd) return; race.current.reactCd = t + 1500; raceSfx.react(); say('me', r); if (mode === 'live' && live.current) void duelReactApi(live.current.matchId, r); }} className="cq-btn min-h-[40px] px-3.5 rounded-2xl border-2 border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900 text-sm font-black cursor-pointer" style={{ borderBottomWidth: 4 }}>{r}</button>
               ))}
             </div>
           </div>
@@ -569,7 +854,7 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
                   <span className={`${won ? 'cq-jump' : 'cq-sad'} relative inline-block rounded-full ${won ? 'shadow-[0_0_0_5px_#fff,0_0_0_10px_#FFB020]' : 'shadow-[0_0_0_5px_#fff,0_0_0_10px_#D5E1EE]'}`}><AvatarV2 config={avatarConfig} seed={avatarSeed} size={104} /></span>
                 </div>
                 <h2 className={`m-0 text-[44px] font-black leading-none ${won ? 'text-amber-600 dark:text-amber-300' : 'text-slate-500 dark:text-slate-400'}`}>{won ? 'Victoire !' : result.forfeit ? 'Abandon' : 'Défaite'}</h2>
-                <p className="m-0 text-sm font-bold text-slate-600 dark:text-slate-300">{won ? `Tu as franchi l’arrivée avant ${oppName} !` : tip}</p>
+                <p className="m-0 text-sm font-bold text-slate-600 dark:text-slate-300">{result.note || (won ? `Tu as franchi l’arrivée avant ${oppName} !` : tip)}</p>
                 {!result.server && <p className="m-0 text-xs font-bold text-rose-700 dark:text-rose-300">Résultat non enregistré : pas de connexion avec le serveur. Aucune récompense cette fois.</p>}
                 {result.server && result.localWin && !won && <p className="m-0 text-xs font-bold text-slate-500">L’arbitre de KONAN n’a pas validé cette arrivée.</p>}
                 {won && result.server && (
@@ -587,10 +872,15 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
                   ))}
                 </div>
               </section>
-              <button type="button" onClick={() => { setMatch(null); setResult(null); void startSearch(); }} className={`${btn} ${won ? 'bg-amber-400 border-amber-600 text-[#3B2400]' : 'bg-sky-500 border-sky-700 text-white'} text-lg uppercase tracking-wide`}>
-                Rejouer <span className="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-black/10 text-sm normal-case">{unlimited ? '∞' : <>−{ENERGY_COST}</>}<Zap className="w-3.5 h-3.5 fill-current" /></span>
+              {live.current?.friend && (
+                <button type="button" onClick={() => { const f = live.current?.friend; setOpp(null); setResult(null); if (f) void inviteFriend(f); }} className={`${btn} bg-fuchsia-500 border-fuchsia-700 text-white text-lg uppercase tracking-wide`}>
+                  Revanche contre {live.current.friend.name} <span className="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-black/10 text-sm normal-case">{unlimited ? '∞' : <>−{ENERGY_COST}</>}<Zap className="w-3.5 h-3.5 fill-current" /></span>
+                </button>
+              )}
+              <button type="button" onClick={() => { setOpp(null); setResult(null); void startSearch(); }} className={`${btn} ${won ? 'bg-amber-400 border-amber-600 text-[#3B2400]' : 'bg-sky-500 border-sky-700 text-white'} text-lg uppercase tracking-wide`}>
+                {live.current?.friend ? 'Partie rapide' : 'Rejouer'} <span className="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-black/10 text-sm normal-case">{unlimited ? '∞' : <>−{ENERGY_COST}</>}<Zap className="w-3.5 h-3.5 fill-current" /></span>
               </button>
-              <button type="button" onClick={() => { raceSfx.tap(); setMatch(null); setResult(null); setScreen('home'); setNow(Date.now()); }} className={`${btn} bg-white dark:bg-slate-900 border-slate-200 dark:border-white/10`}>Menu du jeu</button>
+              <button type="button" onClick={() => { raceSfx.tap(); setOpp(null); setResult(null); setScreen('home'); setNow(Date.now()); }} className={`${btn} bg-white dark:bg-slate-900 border-slate-200 dark:border-white/10`}>Menu du jeu</button>
             </div>
           );
         })()}
@@ -607,7 +897,7 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
             <h2 className="m-0 text-2xl font-black">Abandonner la partie ?</h2>
             <p className="m-0 text-sm font-bold text-slate-600 dark:text-slate-300">{oppName} gagnera la course, et tu n’auras aucune récompense.</p>
             <button type="button" onClick={() => { raceSfx.tap(); setQuitAsk(false); }} className={`${btn} bg-sky-500 border-sky-700 text-white`}>Continuer à jouer</button>
-            <button type="button" onClick={() => { setQuitAsk(false); void finish(false, true); }} className={`${btn} bg-rose-500 border-rose-700 text-white`}>Abandonner</button>
+            <button type="button" onClick={() => void forfeit()} className={`${btn} bg-rose-500 border-rose-700 text-white`}>Abandonner</button>
           </section>
         </div>
       )}
