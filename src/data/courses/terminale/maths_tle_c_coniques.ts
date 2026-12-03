@@ -170,6 +170,38 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La parabole correspond à $e = 1$ exactement."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'excentricité et la nature",
+          "stepTheme": "Retenir : relier l'excentricité et la nature",
+          "stepBadge": "Retenir : relier l'excentricité et la nature",
+          "paragraphText": "Une conique est définie par un foyer, une directrice et une excentricité.\nAvant de continuer, vérifie que tu sais relier chaque valeur à la conique obtenue, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l07_coniques_p01_relier",
+            "type": "match",
+            "prompt": "Conique de foyer $F$, de directrice $(D)$ et d'excentricité $e$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$e = 1$",
+                "right": "Parabole"
+              },
+              {
+                "left": "$0 < e < 1$",
+                "right": "Ellipse"
+              },
+              {
+                "left": "$e > 1$",
+                "right": "Hyperbole"
+              },
+              {
+                "left": "Axe focal",
+                "right": "Passe par $F$, perpendiculaire à $(D)$"
+              }
+            ],
+            "explanation": "La conique est l'ensemble des points $M$ tels que $\\frac{MF}{MH} = e$. Si $e = 1$, c'est une parabole ; si $0 < e < 1$, une ellipse ; si $e > 1$, une hyperbole. L'axe focal passe par $F$ perpendiculairement à $(D)$ ; c'est un axe de symétrie."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La parabole correspond à $e = 1$ exactement."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l07_coniques_p01_relier",
+          "type": "match",
+          "prompt": "Conique de foyer $F$, de directrice $(D)$ et d'excentricité $e$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$e = 1$",
+              "right": "Parabole"
+            },
+            {
+              "left": "$0 < e < 1$",
+              "right": "Ellipse"
+            },
+            {
+              "left": "$e > 1$",
+              "right": "Hyperbole"
+            },
+            {
+              "left": "Axe focal",
+              "right": "Passe par $F$, perpendiculaire à $(D)$"
+            }
+          ],
+          "explanation": "La conique est l'ensemble des points $M$ tels que $\\frac{MF}{MH} = e$. Si $e = 1$, c'est une parabole ; si $0 < e < 1$, une ellipse ; si $e > 1$, une hyperbole. L'axe focal passe par $F$ perpendiculairement à $(D)$ ; c'est un axe de symétrie."
         }
       ]
     },
@@ -403,6 +459,38 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'ellipse est une courbe fermée : son intérieur est une région bornée."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le régionnement",
+          "stepTheme": "Retenir : relier le régionnement",
+          "stepBadge": "Retenir : relier le régionnement",
+          "paragraphText": "Une conique partage le plan en deux régions.\nAvant de continuer, vérifie que tu sais relier chaque condition à la position du point, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l07_coniques_p02_relier",
+            "type": "match",
+            "prompt": "Position d'un point $M$ par rapport à une conique d'excentricité $e$ : relie chaque condition à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$MF < e \\times MH$",
+                "right": "$M$ à l'intérieur"
+              },
+              {
+                "left": "$MF > e \\times MH$",
+                "right": "$M$ à l'extérieur"
+              },
+              {
+                "left": "$MF = e \\times MH$",
+                "right": "$M$ sur la conique"
+              },
+              {
+                "left": "Le foyer $F$",
+                "right": "Toujours à l'intérieur"
+              }
+            ],
+            "explanation": "On compare $MF$ à $e \\times MH$, sans oublier le facteur $e$. Si $MF < e \\times MH$, $M$ est à l'intérieur ; si $MF > e \\times MH$, à l'extérieur ; s'il y a égalité, sur la conique. Le foyer est à l'intérieur, car $MF = 0$ pour $M = F$."
+          }
         }
       ],
       "exercises": [
@@ -483,6 +571,30 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'ellipse est une courbe fermée : son intérieur est une région bornée."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l07_coniques_p02_relier",
+          "type": "match",
+          "prompt": "Position d'un point $M$ par rapport à une conique d'excentricité $e$ : relie chaque condition à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$MF < e \\times MH$",
+              "right": "$M$ à l'intérieur"
+            },
+            {
+              "left": "$MF > e \\times MH$",
+              "right": "$M$ à l'extérieur"
+            },
+            {
+              "left": "$MF = e \\times MH$",
+              "right": "$M$ sur la conique"
+            },
+            {
+              "left": "Le foyer $F$",
+              "right": "Toujours à l'intérieur"
+            }
+          ],
+          "explanation": "On compare $MF$ à $e \\times MH$, sans oublier le facteur $e$. Si $MF < e \\times MH$, $M$ est à l'intérieur ; si $MF > e \\times MH$, à l'extérieur ; s'il y a égalité, sur la conique. Le foyer est à l'intérieur, car $MF = 0$ pour $M = F$."
         }
       ]
     },
@@ -642,6 +754,38 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "$2p = -5$ donc $p = -\\frac{5}{2}$ : la directrice est $y = -\\frac{p}{2} = \\frac{5}{4}$. Attention : c'est une droite horizontale, d'équation $y = \\frac{5}{4}$ (le livre écrit par erreur $x = -\\frac{5}{4}$)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la parabole",
+          "stepTheme": "Retenir : relier la parabole",
+          "stepBadge": "Retenir : relier la parabole",
+          "paragraphText": "La parabole a une équation réduite simple.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l07_coniques_p03_relier",
+            "type": "match",
+            "prompt": "Équation réduite de la parabole $y^2 = 2px$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Paramètre $p$",
+                "right": "Distance du foyer à la directrice"
+              },
+              {
+                "left": "Foyer",
+                "right": "$F\\left(\\frac{p}{2} ; 0\\right)$"
+              },
+              {
+                "left": "Directrice",
+                "right": "$x = -\\frac{p}{2}$"
+              },
+              {
+                "left": "Sommet",
+                "right": "L'origine $O$"
+              }
+            ],
+            "explanation": "Le paramètre $p$ est la distance du foyer à la directrice. Pour $y^2 = 2px$, le sommet est $O$, le foyer $F\\left(\\frac{p}{2} ; 0\\right)$ et la directrice $x = -\\frac{p}{2}$. Pour $x^2 = 2py$, on échange les rôles de $x$ et $y$."
+          }
         }
       ],
       "exercises": [
@@ -722,6 +866,30 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "$2p = -5$ donc $p = -\\frac{5}{2}$ : la directrice est $y = -\\frac{p}{2} = \\frac{5}{4}$. Attention : c'est une droite horizontale, d'équation $y = \\frac{5}{4}$ (le livre écrit par erreur $x = -\\frac{5}{4}$)."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l07_coniques_p03_relier",
+          "type": "match",
+          "prompt": "Équation réduite de la parabole $y^2 = 2px$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Paramètre $p$",
+              "right": "Distance du foyer à la directrice"
+            },
+            {
+              "left": "Foyer",
+              "right": "$F\\left(\\frac{p}{2} ; 0\\right)$"
+            },
+            {
+              "left": "Directrice",
+              "right": "$x = -\\frac{p}{2}$"
+            },
+            {
+              "left": "Sommet",
+              "right": "L'origine $O$"
+            }
+          ],
+          "explanation": "Le paramètre $p$ est la distance du foyer à la directrice. Pour $y^2 = 2px$, le sommet est $O$, le foyer $F\\left(\\frac{p}{2} ; 0\\right)$ et la directrice $x = -\\frac{p}{2}$. Pour $x^2 = 2py$, on échange les rôles de $x$ et $y$."
         }
       ]
     },
@@ -882,6 +1050,38 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "$a = 3$, $b = 2$ donc $c = \\sqrt{9 - 4} = \\sqrt{5}$ : les foyers sont $(\\pm \\sqrt{5} ; 0)$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les coniques à centre",
+          "stepTheme": "Retenir : relier les coniques à centre",
+          "stepBadge": "Retenir : relier les coniques à centre",
+          "paragraphText": "L'ellipse et l'hyperbole ont des équations réduites très proches.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l07_coniques_p04_relier",
+            "type": "match",
+            "prompt": "Équations réduites des coniques à centre : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ellipse",
+                "right": "$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, $b^2 = a^2 - c^2$"
+              },
+              {
+                "left": "Hyperbole",
+                "right": "$\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$, $b^2 = c^2 - a^2$"
+              },
+              {
+                "left": "Excentricité",
+                "right": "$e = \\frac{c}{a}$"
+              },
+              {
+                "left": "Ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$",
+                "right": "$c = 4$"
+              }
+            ],
+            "explanation": "L'ellipse s'écrit $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ avec $b^2 = a^2 - c^2$ ; l'hyperbole $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ avec $b^2 = c^2 - a^2$. Dans les deux cas, $e = \\frac{c}{a}$. Pour $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$ : $c = \\sqrt{25 - 9} = 4$."
+          }
         }
       ],
       "exercises": [
@@ -962,6 +1162,30 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "$a = 3$, $b = 2$ donc $c = \\sqrt{9 - 4} = \\sqrt{5}$ : les foyers sont $(\\pm \\sqrt{5} ; 0)$."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l07_coniques_p04_relier",
+          "type": "match",
+          "prompt": "Équations réduites des coniques à centre : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ellipse",
+              "right": "$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, $b^2 = a^2 - c^2$"
+            },
+            {
+              "left": "Hyperbole",
+              "right": "$\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$, $b^2 = c^2 - a^2$"
+            },
+            {
+              "left": "Excentricité",
+              "right": "$e = \\frac{c}{a}$"
+            },
+            {
+              "left": "Ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$",
+              "right": "$c = 4$"
+            }
+          ],
+          "explanation": "L'ellipse s'écrit $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ avec $b^2 = a^2 - c^2$ ; l'hyperbole $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ avec $b^2 = c^2 - a^2$. Dans les deux cas, $e = \\frac{c}{a}$. Pour $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$ : $c = \\sqrt{25 - 9} = 4$."
         }
       ]
     },
@@ -1121,6 +1345,38 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "$a = 3$, $c = \\frac{3\\sqrt{3}}{2}$ donc les directrices sont $y = \\pm \\frac{a^2}{c} = \\pm \\frac{9}{\\frac{3\\sqrt{3}}{2}} = \\pm 2\\sqrt{3}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les éléments caractéristiques",
+          "stepTheme": "Retenir : relier les éléments caractéristiques",
+          "stepBadge": "Retenir : relier les éléments caractéristiques",
+          "paragraphText": "Chaque conique a ses foyers, ses directrices et parfois ses asymptotes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l07_coniques_p05_relier",
+            "type": "match",
+            "prompt": "Éléments caractéristiques des coniques d'axe focal horizontal : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Foyers d'une ellipse",
+                "right": "$(\\pm c ; 0)$"
+              },
+              {
+                "left": "Directrices d'une ellipse",
+                "right": "$x = \\pm \\frac{a^2}{c}$"
+              },
+              {
+                "left": "Asymptotes d'une hyperbole",
+                "right": "$y = \\pm \\frac{b}{a} x$"
+              },
+              {
+                "left": "Foyer de la parabole $y^2 = 2ax$",
+                "right": "$\\left(\\frac{a}{2} ; 0\\right)$"
+              }
+            ],
+            "explanation": "Pour une ellipse d'axe focal horizontal, les foyers sont $(\\pm c ; 0)$ et les directrices $x = \\pm \\frac{a^2}{c}$. L'hyperbole a deux asymptotes $y = \\pm \\frac{b}{a} x$. La parabole $y^2 = 2ax$ a pour foyer $\\left(\\frac{a}{2} ; 0\\right)$."
+          }
         }
       ],
       "exercises": [
@@ -1201,6 +1457,30 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "$a = 3$, $c = \\frac{3\\sqrt{3}}{2}$ donc les directrices sont $y = \\pm \\frac{a^2}{c} = \\pm \\frac{9}{\\frac{3\\sqrt{3}}{2}} = \\pm 2\\sqrt{3}$."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l07_coniques_p05_relier",
+          "type": "match",
+          "prompt": "Éléments caractéristiques des coniques d'axe focal horizontal : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Foyers d'une ellipse",
+              "right": "$(\\pm c ; 0)$"
+            },
+            {
+              "left": "Directrices d'une ellipse",
+              "right": "$x = \\pm \\frac{a^2}{c}$"
+            },
+            {
+              "left": "Asymptotes d'une hyperbole",
+              "right": "$y = \\pm \\frac{b}{a} x$"
+            },
+            {
+              "left": "Foyer de la parabole $y^2 = 2ax$",
+              "right": "$\\left(\\frac{a}{2} ; 0\\right)$"
+            }
+          ],
+          "explanation": "Pour une ellipse d'axe focal horizontal, les foyers sont $(\\pm c ; 0)$ et les directrices $x = \\pm \\frac{a^2}{c}$. L'hyperbole a deux asymptotes $y = \\pm \\frac{b}{a} x$. La parabole $y^2 = 2ax$ a pour foyer $\\left(\\frac{a}{2} ; 0\\right)$."
         }
       ]
     },
@@ -1355,6 +1635,38 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "À l'échelle $\\frac{1}{100}$, une unité du plan vaut $100$ unités réelles : $2 \\times 100 = 200$ unités."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la piscine elliptique",
+          "stepTheme": "Retenir : relier la piscine elliptique",
+          "stepBadge": "Retenir : relier la piscine elliptique",
+          "paragraphText": "Une équation développée se ramène à une forme canonique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l07_coniques_p06_relier",
+            "type": "match",
+            "prompt": "Ellipse $\\frac{(x + 1)^2}{4} + \\frac{y^2}{3} = 1$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Centre",
+                "right": "$\\Omega(-1 ; 0)$"
+              },
+              {
+                "left": "$a$ et $b$",
+                "right": "$2$ et $\\sqrt{3}$"
+              },
+              {
+                "left": "$c$",
+                "right": "$1$"
+              },
+              {
+                "left": "Directrices",
+                "right": "$x = 3$ et $x = -5$"
+              }
+            ],
+            "explanation": "On obtient la forme canonique en complétant les carrés. Ici le centre est $\\Omega(-1 ; 0)$, pas l'origine. $a = 2$, $b = \\sqrt{3}$ et $c = \\sqrt{4 - 3} = 1$. Les directrices sont $x = -1 \\pm \\frac{a^2}{c} = -1 \\pm 4$, soit $x = 3$ et $x = -5$."
+          }
         }
       ],
       "exercises": [
@@ -1435,6 +1747,30 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "À l'échelle $\\frac{1}{100}$, une unité du plan vaut $100$ unités réelles : $2 \\times 100 = 200$ unités."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l07_coniques_p06_relier",
+          "type": "match",
+          "prompt": "Ellipse $\\frac{(x + 1)^2}{4} + \\frac{y^2}{3} = 1$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Centre",
+              "right": "$\\Omega(-1 ; 0)$"
+            },
+            {
+              "left": "$a$ et $b$",
+              "right": "$2$ et $\\sqrt{3}$"
+            },
+            {
+              "left": "$c$",
+              "right": "$1$"
+            },
+            {
+              "left": "Directrices",
+              "right": "$x = 3$ et $x = -5$"
+            }
+          ],
+          "explanation": "On obtient la forme canonique en complétant les carrés. Ici le centre est $\\Omega(-1 ; 0)$, pas l'origine. $a = 2$, $b = \\sqrt{3}$ et $c = \\sqrt{4 - 3} = 1$. Les directrices sont $x = -1 \\pm \\frac{a^2}{c} = -1 \\pm 4$, soit $x = 3$ et $x = -5$."
         }
       ]
     }

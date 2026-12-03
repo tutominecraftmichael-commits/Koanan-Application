@@ -170,6 +170,38 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "$M(x ; y ; z)$ appartient au plan si et seulement si $2(x - 1) - (y - 2) + 4(z - 3) = 0$, soit $2x - y + 4z - 12 = 0$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le vecteur normal",
+          "stepTheme": "Retenir : relier le vecteur normal",
+          "stepBadge": "Retenir : relier le vecteur normal",
+          "paragraphText": "Un vecteur normal caractérise la direction d'un plan.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p01_relier",
+            "type": "match",
+            "prompt": "Vecteur normal à un plan $(P)$ passant par $A$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Vecteur normal $\\vec{n}$",
+                "right": "Orthogonal à tout vecteur du plan"
+              },
+              {
+                "left": "$M \\in (P)$",
+                "right": "$\\overrightarrow{AM} \\cdot \\vec{n} = 0$"
+              },
+              {
+                "left": "Nombre de vecteurs normaux",
+                "right": "Une infinité, tous colinéaires"
+              },
+              {
+                "left": "Point $A$ et vecteur $\\vec{n}$ donnés",
+                "right": "Un seul plan"
+              }
+            ],
+            "explanation": "Un vecteur normal est orthogonal à tous les vecteurs du plan ; il en existe une infinité, tous colinéaires. $M$ appartient au plan si et seulement si $\\overrightarrow{AM} \\cdot \\vec{n} = 0$. Un point et un vecteur normal déterminent un unique plan."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "$M(x ; y ; z)$ appartient au plan si et seulement si $2(x - 1) - (y - 2) + 4(z - 3) = 0$, soit $2x - y + 4z - 12 = 0$."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p01_relier",
+          "type": "match",
+          "prompt": "Vecteur normal à un plan $(P)$ passant par $A$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Vecteur normal $\\vec{n}$",
+              "right": "Orthogonal à tout vecteur du plan"
+            },
+            {
+              "left": "$M \\in (P)$",
+              "right": "$\\overrightarrow{AM} \\cdot \\vec{n} = 0$"
+            },
+            {
+              "left": "Nombre de vecteurs normaux",
+              "right": "Une infinité, tous colinéaires"
+            },
+            {
+              "left": "Point $A$ et vecteur $\\vec{n}$ donnés",
+              "right": "Un seul plan"
+            }
+          ],
+          "explanation": "Un vecteur normal est orthogonal à tous les vecteurs du plan ; il en existe une infinité, tous colinéaires. $M$ appartient au plan si et seulement si $\\overrightarrow{AM} \\cdot \\vec{n} = 0$. Un point et un vecteur normal déterminent un unique plan."
         }
       ]
     },
@@ -404,6 +460,38 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "$2x - 4y - 6z = 0$ est le double de $x - 2y - 3z = 0$ : c'est le même plan."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'équation d'un plan",
+          "stepTheme": "Retenir : relier l'équation d'un plan",
+          "stepBadge": "Retenir : relier l'équation d'un plan",
+          "paragraphText": "Le vecteur normal se lit directement sur l'équation cartésienne.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p02_relier",
+            "type": "match",
+            "prompt": "Équation cartésienne d'un plan : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$(P) : ax + by + cz + d = 0$",
+                "right": "Normal $\\vec{n}(a ; b ; c)$"
+              },
+              {
+                "left": "Plan par $A$, normal $\\vec{n}(a ; b ; c)$",
+                "right": "$a(x - x_A) + b(y - y_A) + c(z - z_A) = 0$"
+              },
+              {
+                "left": "Deux équations proportionnelles",
+                "right": "Le même plan"
+              },
+              {
+                "left": "Terme constant $d$",
+                "right": "Pas une coordonnée du normal"
+              }
+            ],
+            "explanation": "Le plan $ax + by + cz + d = 0$ a pour vecteur normal $\\vec{n}(a ; b ; c)$ ; $d$ n'en fait pas partie. Le plan passant par $A$ de normal $\\vec{n}(a ; b ; c)$ a pour équation $a(x - x_A) + b(y - y_A) + c(z - z_A) = 0$. Deux équations proportionnelles décrivent le même plan."
+          }
         }
       ],
       "exercises": [
@@ -484,6 +572,30 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "$2x - 4y - 6z = 0$ est le double de $x - 2y - 3z = 0$ : c'est le même plan."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p02_relier",
+          "type": "match",
+          "prompt": "Équation cartésienne d'un plan : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$(P) : ax + by + cz + d = 0$",
+              "right": "Normal $\\vec{n}(a ; b ; c)$"
+            },
+            {
+              "left": "Plan par $A$, normal $\\vec{n}(a ; b ; c)$",
+              "right": "$a(x - x_A) + b(y - y_A) + c(z - z_A) = 0$"
+            },
+            {
+              "left": "Deux équations proportionnelles",
+              "right": "Le même plan"
+            },
+            {
+              "left": "Terme constant $d$",
+              "right": "Pas une coordonnée du normal"
+            }
+          ],
+          "explanation": "Le plan $ax + by + cz + d = 0$ a pour vecteur normal $\\vec{n}(a ; b ; c)$ ; $d$ n'en fait pas partie. Le plan passant par $A$ de normal $\\vec{n}(a ; b ; c)$ a pour équation $a(x - x_A) + b(y - y_A) + c(z - z_A) = 0$. Deux équations proportionnelles décrivent le même plan."
         }
       ]
     },
@@ -639,6 +751,38 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le numérateur vaut $|2 + 2 - 3 + 10| = 11$ et le dénominateur $\\sqrt{6}$ : $d = \\frac{11}{\\sqrt{6}} = \\frac{11\\sqrt{6}}{6}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la distance à un plan",
+          "stepTheme": "Retenir : relier la distance à un plan",
+          "stepBadge": "Retenir : relier la distance à un plan",
+          "paragraphText": "La distance d'un point à un plan se calcule avec une formule.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p03_relier",
+            "type": "match",
+            "prompt": "Distance du point $A(x_0 ; y_0 ; z_0)$ au plan $(P) : ax + by + cz + d = 0$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Numérateur",
+                "right": "$|ax_0 + by_0 + cz_0 + d|$"
+              },
+              {
+                "left": "Dénominateur",
+                "right": "$\\sqrt{a^2 + b^2 + c^2}$"
+              },
+              {
+                "left": "Distance nulle",
+                "right": "$A$ appartient au plan"
+              },
+              {
+                "left": "Distance de $A$ au plan",
+                "right": "Longueur de la perpendiculaire"
+              }
+            ],
+            "explanation": "$d(A ; (P)) = \\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2 + c^2}}$ : on remplace les coordonnées, on prend la valeur absolue (avec le terme $d$) et on divise par la norme du vecteur normal. C'est la longueur de la perpendiculaire ; elle est nulle si et seulement si $A$ est dans le plan."
+          }
         }
       ],
       "exercises": [
@@ -719,6 +863,30 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le numérateur vaut $|2 + 2 - 3 + 10| = 11$ et le dénominateur $\\sqrt{6}$ : $d = \\frac{11}{\\sqrt{6}} = \\frac{11\\sqrt{6}}{6}$."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p03_relier",
+          "type": "match",
+          "prompt": "Distance du point $A(x_0 ; y_0 ; z_0)$ au plan $(P) : ax + by + cz + d = 0$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Numérateur",
+              "right": "$|ax_0 + by_0 + cz_0 + d|$"
+            },
+            {
+              "left": "Dénominateur",
+              "right": "$\\sqrt{a^2 + b^2 + c^2}$"
+            },
+            {
+              "left": "Distance nulle",
+              "right": "$A$ appartient au plan"
+            },
+            {
+              "left": "Distance de $A$ au plan",
+              "right": "Longueur de la perpendiculaire"
+            }
+          ],
+          "explanation": "$d(A ; (P)) = \\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2 + c^2}}$ : on remplace les coordonnées, on prend la valeur absolue (avec le terme $d$) et on divise par la norme du vecteur normal. C'est la longueur de la perpendiculaire ; elle est nulle si et seulement si $A$ est dans le plan."
         }
       ]
     },
@@ -873,6 +1041,38 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Pour $t = 2$ : $x = 2 - 2 = 0$, $y = 3 - 2 = 1$, $z = 2$. Le point est $(0 ; 1 ; 2)$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la représentation paramétrique",
+          "stepTheme": "Retenir : relier la représentation paramétrique",
+          "stepBadge": "Retenir : relier la représentation paramétrique",
+          "paragraphText": "Une droite de l'espace se décrit avec un paramètre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p04_relier",
+            "type": "match",
+            "prompt": "Droite $x = 2 - t$, $y = 3 - t$, $z = t$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Point obtenu pour $t = 0$",
+                "right": "$(2 ; 3 ; 0)$"
+              },
+              {
+                "left": "Point obtenu pour $t = 2$",
+                "right": "$(0 ; 1 ; 2)$"
+              },
+              {
+                "left": "Vecteur directeur",
+                "right": "$\\vec{u}(-1 ; -1 ; 1)$"
+              },
+              {
+                "left": "Tester un point",
+                "right": "Même $t$ dans les trois équations"
+              }
+            ],
+            "explanation": "Les coefficients de $t$ donnent le vecteur directeur $\\vec{u}(-1 ; -1 ; 1)$, et $t = 0$ donne le point de départ $(2 ; 3 ; 0)$. Pour $t = 2$, on obtient $(0 ; 1 ; 2)$. Un point appartient à la droite si les trois équations donnent la même valeur de $t$."
+          }
         }
       ],
       "exercises": [
@@ -953,6 +1153,30 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Pour $t = 2$ : $x = 2 - 2 = 0$, $y = 3 - 2 = 1$, $z = 2$. Le point est $(0 ; 1 ; 2)$."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p04_relier",
+          "type": "match",
+          "prompt": "Droite $x = 2 - t$, $y = 3 - t$, $z = t$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Point obtenu pour $t = 0$",
+              "right": "$(2 ; 3 ; 0)$"
+            },
+            {
+              "left": "Point obtenu pour $t = 2$",
+              "right": "$(0 ; 1 ; 2)$"
+            },
+            {
+              "left": "Vecteur directeur",
+              "right": "$\\vec{u}(-1 ; -1 ; 1)$"
+            },
+            {
+              "left": "Tester un point",
+              "right": "Même $t$ dans les trois équations"
+            }
+          ],
+          "explanation": "Les coefficients de $t$ donnent le vecteur directeur $\\vec{u}(-1 ; -1 ; 1)$, et $t = 0$ donne le point de départ $(2 ; 3 ; 0)$. Pour $t = 2$, on obtient $(0 ; 1 ; 2)$. Un point appartient à la droite si les trois équations donnent la même valeur de $t$."
         }
       ]
     },
@@ -1107,6 +1331,38 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Elles ont le point commun $A(1 ; 0 ; 1)$ : elles sont sécantes en $A$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les positions de deux droites",
+          "stepTheme": "Retenir : relier les positions de deux droites",
+          "stepBadge": "Retenir : relier les positions de deux droites",
+          "paragraphText": "Deux droites de l'espace peuvent occuper trois positions.\nAvant de continuer, vérifie que tu sais relier chaque condition à la position, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p05_relier",
+            "type": "match",
+            "prompt": "Positions relatives de deux droites de l'espace : relie chaque condition à la position correspondante.",
+            "pairs": [
+              {
+                "left": "Directeurs colinéaires",
+                "right": "Droites parallèles"
+              },
+              {
+                "left": "Un point commun, directeurs non colinéaires",
+                "right": "Droites sécantes"
+              },
+              {
+                "left": "Ni parallèles ni sécantes",
+                "right": "Droites non coplanaires"
+              },
+              {
+                "left": "Directeurs orthogonaux",
+                "right": "Orthogonales, pas forcément sécantes"
+              }
+            ],
+            "explanation": "Deux droites de directeurs colinéaires sont parallèles. Si elles ont un point commun sans être parallèles, elles sont sécantes. Sinon, elles sont non coplanaires. Des droites orthogonales ne se coupent pas forcément : perpendiculaires veut dire orthogonales et sécantes."
+          }
         }
       ],
       "exercises": [
@@ -1187,6 +1443,30 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Elles ont le point commun $A(1 ; 0 ; 1)$ : elles sont sécantes en $A$."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p05_relier",
+          "type": "match",
+          "prompt": "Positions relatives de deux droites de l'espace : relie chaque condition à la position correspondante.",
+          "pairs": [
+            {
+              "left": "Directeurs colinéaires",
+              "right": "Droites parallèles"
+            },
+            {
+              "left": "Un point commun, directeurs non colinéaires",
+              "right": "Droites sécantes"
+            },
+            {
+              "left": "Ni parallèles ni sécantes",
+              "right": "Droites non coplanaires"
+            },
+            {
+              "left": "Directeurs orthogonaux",
+              "right": "Orthogonales, pas forcément sécantes"
+            }
+          ],
+          "explanation": "Deux droites de directeurs colinéaires sont parallèles. Si elles ont un point commun sans être parallèles, elles sont sécantes. Sinon, elles sont non coplanaires. Des droites orthogonales ne se coupent pas forcément : perpendiculaires veut dire orthogonales et sécantes."
         }
       ]
     },
@@ -1348,6 +1628,38 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "$\\vec{n} \\cdot \\vec{n'} = 2 \\times 2 + 1 \\times (-2) + 2 \\times (-1) = 4 - 2 - 2 = 0$ : les normaux sont orthogonaux, donc les plans sont perpendiculaires."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier droites et plans",
+          "stepTheme": "Retenir : relier droites et plans",
+          "stepBadge": "Retenir : relier droites et plans",
+          "paragraphText": "Le produit scalaire et la colinéarité décident des positions relatives.\nAvant de continuer, vérifie que tu sais relier chaque condition à la position, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p06_relier",
+            "type": "match",
+            "prompt": "Droite de directeur $\\vec{u}$ et plans de normaux $\\vec{n}$, $\\vec{n'}$ : relie chaque condition à la position correspondante.",
+            "pairs": [
+              {
+                "left": "$\\vec{u} \\cdot \\vec{n} = 0$",
+                "right": "Droite parallèle au plan"
+              },
+              {
+                "left": "$\\vec{u} \\cdot \\vec{n} \\neq 0$",
+                "right": "Droite sécante au plan"
+              },
+              {
+                "left": "$\\vec{n}$ et $\\vec{n'}$ colinéaires",
+                "right": "Plans parallèles"
+              },
+              {
+                "left": "$\\vec{n} \\cdot \\vec{n'} = 0$",
+                "right": "Plans perpendiculaires"
+              }
+            ],
+            "explanation": "Si $\\vec{u} \\cdot \\vec{n} = 0$, la droite est parallèle au plan (incluse ou strictement parallèle) ; sinon, elle le coupe. Deux plans de normaux colinéaires sont parallèles ; sinon, ils sont sécants, et perpendiculaires si leurs normaux sont orthogonaux."
+          }
         }
       ],
       "exercises": [
@@ -1428,6 +1740,30 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "$\\vec{n} \\cdot \\vec{n'} = 2 \\times 2 + 1 \\times (-2) + 2 \\times (-1) = 4 - 2 - 2 = 0$ : les normaux sont orthogonaux, donc les plans sont perpendiculaires."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p06_relier",
+          "type": "match",
+          "prompt": "Droite de directeur $\\vec{u}$ et plans de normaux $\\vec{n}$, $\\vec{n'}$ : relie chaque condition à la position correspondante.",
+          "pairs": [
+            {
+              "left": "$\\vec{u} \\cdot \\vec{n} = 0$",
+              "right": "Droite parallèle au plan"
+            },
+            {
+              "left": "$\\vec{u} \\cdot \\vec{n} \\neq 0$",
+              "right": "Droite sécante au plan"
+            },
+            {
+              "left": "$\\vec{n}$ et $\\vec{n'}$ colinéaires",
+              "right": "Plans parallèles"
+            },
+            {
+              "left": "$\\vec{n} \\cdot \\vec{n'} = 0$",
+              "right": "Plans perpendiculaires"
+            }
+          ],
+          "explanation": "Si $\\vec{u} \\cdot \\vec{n} = 0$, la droite est parallèle au plan (incluse ou strictement parallèle) ; sinon, elle le coupe. Deux plans de normaux colinéaires sont parallèles ; sinon, ils sont sécants, et perpendiculaires si leurs normaux sont orthogonaux."
         }
       ]
     }
