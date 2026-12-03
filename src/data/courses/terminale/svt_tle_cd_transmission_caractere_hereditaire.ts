@@ -10,7 +10,9 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
     "terminale_d"
   ],
   "order": 8,
-  "orderForGrades": {"terminale_d":11},
+  "orderForGrades": {
+    "terminale_d": 11
+  },
   "title": "Leçon 8 : La transmission d'un caractère héréditaire chez l'Homme",
   "summary": "À partir de pedigrees (albinisme, brachydactylie, groupes sanguins ABO, daltonisme), on démontre qu'un caractère héréditaire peut se transmettre chez l'Homme par un autosome ou par un hétérochromosome.",
   "contentVersion": 2,
@@ -160,6 +162,38 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
             "correctAnswerIndex": 1,
             "explanation": "Le bilan de l'échiquier de la leçon indique que toutes les filles sont normales sous cette hypothèse, ce que le pedigree contredit."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'albinisme",
+          "stepTheme": "Retenir : relier l'albinisme",
+          "stepBadge": "Retenir : relier l'albinisme",
+          "paragraphText": "L'étude d'un pedigree d'albinisme révèle comment se transmet ce caractère.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p01_relier",
+            "type": "match",
+            "prompt": "Pedigree d'une famille touchée par l'albinisme : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Albinisme",
+                "right": "Absence de synthèse de mélanine"
+              },
+              {
+                "left": "Parents normaux, enfant albinos",
+                "right": "Allèle récessif"
+              },
+              {
+                "left": "Fille albinos de ce couple",
+                "right": "Exclut le chromosome X"
+              },
+              {
+                "left": "Génotype d'un albinos",
+                "right": "a/a"
+              }
+            ],
+            "explanation": "L'albinisme est un défaut de pigmentation, faute de mélanine. Des parents normaux ont un enfant albinos : l'allèle est récessif et les parents sont A/a. Une fille albinos née de ce couple est impossible si le gène est sur X : l'allèle est porté par un autosome. Un albinos est a/a."
+          }
         }
       ],
       "exercises": [
@@ -240,6 +274,30 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le bilan de l'échiquier de la leçon indique que toutes les filles sont normales sous cette hypothèse, ce que le pedigree contredit."
+        },
+        {
+          "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p01_relier",
+          "type": "match",
+          "prompt": "Pedigree d'une famille touchée par l'albinisme : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Albinisme",
+              "right": "Absence de synthèse de mélanine"
+            },
+            {
+              "left": "Parents normaux, enfant albinos",
+              "right": "Allèle récessif"
+            },
+            {
+              "left": "Fille albinos de ce couple",
+              "right": "Exclut le chromosome X"
+            },
+            {
+              "left": "Génotype d'un albinos",
+              "right": "a/a"
+            }
+          ],
+          "explanation": "L'albinisme est un défaut de pigmentation, faute de mélanine. Des parents normaux ont un enfant albinos : l'allèle est récessif et les parents sont A/a. Une fille albinos née de ce couple est impossible si le gène est sur X : l'allèle est porté par un autosome. Un albinos est a/a."
         }
       ]
     },
@@ -387,6 +445,38 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
             "correctAnswerIndex": 1,
             "explanation": "L'anomalie se reconnaît à six orteils à chaque pied, et elle se transmet de génération en génération dans la famille."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la brachydactylie",
+          "stepTheme": "Retenir : relier la brachydactylie",
+          "stepBadge": "Retenir : relier la brachydactylie",
+          "paragraphText": "La brachydactylie se transmet d'une autre façon que l'albinisme.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p02_relier",
+            "type": "match",
+            "prompt": "Pedigree d'une famille touchée par la brachydactylie : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Brachydactylie",
+                "right": "Doigts ou orteils courts"
+              },
+              {
+                "left": "Enfant atteint, toujours un parent atteint",
+                "right": "Allèle dominant"
+              },
+              {
+                "left": "Symbole de l'allèle atteint",
+                "right": "N"
+              },
+              {
+                "left": "Parent atteint N/n",
+                "right": "Peut avoir des enfants normaux"
+              }
+            ],
+            "explanation": "La brachydactylie donne des doigts ou des orteils courts. Chaque enfant atteint a au moins un parent atteint et l'anomalie apparaît à chaque génération : l'allèle N est dominant. Un parent atteint hétérozygote N/n peut transmettre n et avoir des enfants normaux."
+          }
         }
       ],
       "exercises": [
@@ -467,6 +557,30 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'anomalie se reconnaît à six orteils à chaque pied, et elle se transmet de génération en génération dans la famille."
+        },
+        {
+          "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p02_relier",
+          "type": "match",
+          "prompt": "Pedigree d'une famille touchée par la brachydactylie : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Brachydactylie",
+              "right": "Doigts ou orteils courts"
+            },
+            {
+              "left": "Enfant atteint, toujours un parent atteint",
+              "right": "Allèle dominant"
+            },
+            {
+              "left": "Symbole de l'allèle atteint",
+              "right": "N"
+            },
+            {
+              "left": "Parent atteint N/n",
+              "right": "Peut avoir des enfants normaux"
+            }
+          ],
+          "explanation": "La brachydactylie donne des doigts ou des orteils courts. Chaque enfant atteint a au moins un parent atteint et l'anomalie apparaît à chaque génération : l'allèle N est dominant. Un parent atteint hétérozygote N/n peut transmettre n et avoir des enfants normaux."
         }
       ]
     },
@@ -614,6 +728,38 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
             "correctAnswerIndex": 1,
             "explanation": "L'interprétation de la leçon attribue à II1 l'allèle B du père I2 et l'allèle A de la mère I1."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le système ABO",
+          "stepTheme": "Retenir : relier le système ABO",
+          "stepBadge": "Retenir : relier le système ABO",
+          "paragraphText": "Les groupes sanguins illustrent le polyallélisme et la codominance.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p03_relier",
+            "type": "match",
+            "prompt": "Groupes sanguins ABO dans une famille : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Polyallélisme",
+                "right": "Plus de deux allèles d'un même gène"
+              },
+              {
+                "left": "Allèles A et B",
+                "right": "Codominants"
+              },
+              {
+                "left": "Groupe O",
+                "right": "Génotype O/O"
+              },
+              {
+                "left": "Parent A ayant un enfant O",
+                "right": "Génotype A/O"
+              }
+            ],
+            "explanation": "Le système ABO présente un polyallélisme : trois allèles pour un même gène. A et B sont codominants et s'expriment ensemble chez un individu AB. O est récessif : un individu O est O/O, et un parent A qui a un enfant O est forcément A/O."
+          }
         }
       ],
       "exercises": [
@@ -694,6 +840,30 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'interprétation de la leçon attribue à II1 l'allèle B du père I2 et l'allèle A de la mère I1."
+        },
+        {
+          "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p03_relier",
+          "type": "match",
+          "prompt": "Groupes sanguins ABO dans une famille : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Polyallélisme",
+              "right": "Plus de deux allèles d'un même gène"
+            },
+            {
+              "left": "Allèles A et B",
+              "right": "Codominants"
+            },
+            {
+              "left": "Groupe O",
+              "right": "Génotype O/O"
+            },
+            {
+              "left": "Parent A ayant un enfant O",
+              "right": "Génotype A/O"
+            }
+          ],
+          "explanation": "Le système ABO présente un polyallélisme : trois allèles pour un même gène. A et B sont codominants et s'expriment ensemble chez un individu AB. O est récessif : un individu O est O/O, et un parent A qui a un enfant O est forcément A/O."
         }
       ]
     },
@@ -841,6 +1011,38 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
             "correctAnswerIndex": 1,
             "explanation": "Dans les deux pedigrees, des parents normaux donnent un enfant atteint : l'allèle est récessif dans les deux cas, seul le chromosome porteur diffère."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le daltonisme",
+          "stepTheme": "Retenir : relier le daltonisme",
+          "stepBadge": "Retenir : relier le daltonisme",
+          "paragraphText": "Le daltonisme est un caractère lié au sexe.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p04_relier",
+            "type": "match",
+            "prompt": "Pedigree d'une famille touchée par le daltonisme : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Daltonisme",
+                "right": "Confusion du rouge et du vert"
+              },
+              {
+                "left": "Parents normaux, enfant daltonien",
+                "right": "Allèle récessif"
+              },
+              {
+                "left": "Femme daltonienne",
+                "right": "Transmet l'anomalie à tous ses fils"
+              },
+              {
+                "left": "Échiquier sous l'hypothèse X",
+                "right": "Concordant : gène lié à X"
+              }
+            ],
+            "explanation": "Le daltonisme est la confusion du rouge et du vert. Un enfant daltonien né de parents normaux montre que l'allèle est récessif. Une femme atteinte transmet l'anomalie à tous ses fils, et l'échiquier construit avec le gène sur X concorde avec le pedigree : l'allèle est porté par X."
+          }
         }
       ],
       "exercises": [
@@ -921,6 +1123,30 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           ],
           "correctAnswerIndex": 1,
           "explanation": "Dans les deux pedigrees, des parents normaux donnent un enfant atteint : l'allèle est récessif dans les deux cas, seul le chromosome porteur diffère."
+        },
+        {
+          "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p04_relier",
+          "type": "match",
+          "prompt": "Pedigree d'une famille touchée par le daltonisme : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Daltonisme",
+              "right": "Confusion du rouge et du vert"
+            },
+            {
+              "left": "Parents normaux, enfant daltonien",
+              "right": "Allèle récessif"
+            },
+            {
+              "left": "Femme daltonienne",
+              "right": "Transmet l'anomalie à tous ses fils"
+            },
+            {
+              "left": "Échiquier sous l'hypothèse X",
+              "right": "Concordant : gène lié à X"
+            }
+          ],
+          "explanation": "Le daltonisme est la confusion du rouge et du vert. Un enfant daltonien né de parents normaux montre que l'allèle est récessif. Une femme atteinte transmet l'anomalie à tous ses fils, et l'échiquier construit avec le gène sur X concorde avec le pedigree : l'allèle est porté par X."
         }
       ]
     },
@@ -1068,6 +1294,38 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
             "correctAnswerIndex": 2,
             "explanation": "Ils portent l'allèle sous forme masquée tout en étant normaux : ce sont des hétérozygotes, comme II1 et II2 dans le cas de l'albinisme."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les critères d'un pedigree",
+          "stepTheme": "Retenir : relier les critères d'un pedigree",
+          "stepBadge": "Retenir : relier les critères d'un pedigree",
+          "paragraphText": "Quelques critères suffisent pour analyser un pedigree.\nAvant de continuer, vérifie que tu sais relier chaque observation à sa conclusion, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_relier",
+            "type": "match",
+            "prompt": "Déterminer dominance ou récessivité sur un pedigree : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Pedigree",
+                "right": "Arbre d'une anomalie sur plusieurs générations"
+              },
+              {
+                "left": "Enfant atteint de parents normaux",
+                "right": "Allèle récessif"
+              },
+              {
+                "left": "Anomalie présente à chaque génération",
+                "right": "Indice d'allèle dominant"
+              },
+              {
+                "left": "Parents normaux d'un enfant atteint",
+                "right": "Hétérozygotes"
+              }
+            ],
+            "explanation": "Un pedigree représente une anomalie dans une famille sur plusieurs générations. Si deux parents normaux ont un enfant atteint, l'allèle est récessif et les parents sont hétérozygotes. Si chaque enfant atteint a un parent atteint, à chaque génération, l'allèle est dominant."
+          }
         }
       ],
       "exercises": [
@@ -1148,6 +1406,30 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           ],
           "correctAnswerIndex": 2,
           "explanation": "Ils portent l'allèle sous forme masquée tout en étant normaux : ce sont des hétérozygotes, comme II1 et II2 dans le cas de l'albinisme."
+        },
+        {
+          "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_relier",
+          "type": "match",
+          "prompt": "Déterminer dominance ou récessivité sur un pedigree : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Pedigree",
+              "right": "Arbre d'une anomalie sur plusieurs générations"
+            },
+            {
+              "left": "Enfant atteint de parents normaux",
+              "right": "Allèle récessif"
+            },
+            {
+              "left": "Anomalie présente à chaque génération",
+              "right": "Indice d'allèle dominant"
+            },
+            {
+              "left": "Parents normaux d'un enfant atteint",
+              "right": "Hétérozygotes"
+            }
+          ],
+          "explanation": "Un pedigree représente une anomalie dans une famille sur plusieurs générations. Si deux parents normaux ont un enfant atteint, l'allèle est récessif et les parents sont hétérozygotes. Si chaque enfant atteint a un parent atteint, à chaque génération, l'allèle est dominant."
         }
       ]
     },
@@ -1295,6 +1577,38 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
             "correctAnswerIndex": 1,
             "explanation": "On ne peut construire l'échiquier qu'avec les gamètes des parents : il faut donc savoir si l'allèle est dominant ou récessif et quel chromosome le porte, puis écrire les génotypes des parents, et enfin lire le génotype cherché dans l'échiquier."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la localisation du gène",
+          "stepTheme": "Retenir : relier la localisation du gène",
+          "stepBadge": "Retenir : relier la localisation du gène",
+          "paragraphText": "Un échiquier permet de savoir si un gène est porté par X.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p06_relier",
+            "type": "match",
+            "prompt": "Localiser le gène et écrire les génotypes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Bilan qui contredit le pedigree",
+                "right": "Gène porté par un autosome"
+              },
+              {
+                "left": "Bilan qui concorde avec le pedigree",
+                "right": "Gène lié au chromosome X"
+              },
+              {
+                "left": "Homozygote",
+                "right": "Porte deux fois le même allèle"
+              },
+              {
+                "left": "Phénotype récessif",
+                "right": "Toujours homozygote"
+              }
+            ],
+            "explanation": "On suppose le gène sur X et on construit l'échiquier. Si son bilan contredit le pedigree, le gène est sur un autosome ; s'il concorde, il est lié au chromosome X. Un homozygote porte deux fois le même allèle ; tout individu au phénotype récessif est homozygote."
+          }
         }
       ],
       "exercises": [
@@ -1375,6 +1689,30 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           ],
           "correctAnswerIndex": 1,
           "explanation": "On ne peut construire l'échiquier qu'avec les gamètes des parents : il faut donc savoir si l'allèle est dominant ou récessif et quel chromosome le porte, puis écrire les génotypes des parents, et enfin lire le génotype cherché dans l'échiquier."
+        },
+        {
+          "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p06_relier",
+          "type": "match",
+          "prompt": "Localiser le gène et écrire les génotypes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Bilan qui contredit le pedigree",
+              "right": "Gène porté par un autosome"
+            },
+            {
+              "left": "Bilan qui concorde avec le pedigree",
+              "right": "Gène lié au chromosome X"
+            },
+            {
+              "left": "Homozygote",
+              "right": "Porte deux fois le même allèle"
+            },
+            {
+              "left": "Phénotype récessif",
+              "right": "Toujours homozygote"
+            }
+          ],
+          "explanation": "On suppose le gène sur X et on construit l'échiquier. Si son bilan contredit le pedigree, le gène est sur un autosome ; s'il concorde, il est lié au chromosome X. Un homozygote porte deux fois le même allèle ; tout individu au phénotype récessif est homozygote."
         }
       ]
     }
