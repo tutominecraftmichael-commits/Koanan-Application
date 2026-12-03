@@ -162,6 +162,38 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La définition vise celui qui conduit la narration dans le récit : le narrateur, dont on compare le savoir à celui des personnages."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les trois focalisations",
+          "stepTheme": "Retenir : relier les trois focalisations",
+          "stepBadge": "Retenir : relier les trois focalisations",
+          "paragraphText": "Compare ce que sait le narrateur à ce que savent les personnages.\nAvant de continuer, vérifie que tu sais relier chaque comparaison à sa focalisation, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l06_focalisation_p01_relier",
+            "type": "match",
+            "prompt": "Définir la focalisation et ses trois types : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Narrateur < personnage",
+                "right": "Focalisation externe"
+              },
+              {
+                "left": "Narrateur = un personnage",
+                "right": "Focalisation interne"
+              },
+              {
+                "left": "Narrateur > personnages",
+                "right": "Focalisation zéro"
+              },
+              {
+                "left": "Focalisation",
+                "right": "Position de celui qui raconte"
+              }
+            ],
+            "explanation": "La focalisation, ou point de vue, précise la position de celui qui raconte : le narrateur, pas l'auteur. Le narrateur en sait moins que le personnage (externe), autant qu'un personnage (interne) ou plus que tous (zéro)."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La définition vise celui qui conduit la narration dans le récit : le narrateur, dont on compare le savoir à celui des personnages."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l06_focalisation_p01_relier",
+          "type": "match",
+          "prompt": "Définir la focalisation et ses trois types : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Narrateur < personnage",
+              "right": "Focalisation externe"
+            },
+            {
+              "left": "Narrateur = un personnage",
+              "right": "Focalisation interne"
+            },
+            {
+              "left": "Narrateur > personnages",
+              "right": "Focalisation zéro"
+            },
+            {
+              "left": "Focalisation",
+              "right": "Position de celui qui raconte"
+            }
+          ],
+          "explanation": "La focalisation, ou point de vue, précise la position de celui qui raconte : le narrateur, pas l'auteur. Le narrateur en sait moins que le personnage (externe), autant qu'un personnage (interne) ou plus que tous (zéro)."
         }
       ]
     },
@@ -391,6 +447,38 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le témoin externe ne voit que les apparences : sur le caractère et le passé, il ne peut que supposer."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la focalisation externe",
+          "stepTheme": "Retenir : relier la focalisation externe",
+          "stepBadge": "Retenir : relier la focalisation externe",
+          "paragraphText": "Le narrateur externe ne voit que l'extérieur.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l06_focalisation_p02_relier",
+            "type": "match",
+            "prompt": "La focalisation externe : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Narrateur externe",
+                "right": "Simple témoin de l'action"
+              },
+              {
+                "left": "Point de vue externe",
+                "right": "Neutre et objectif"
+              },
+              {
+                "left": "Ouverture de Bouvard et Pécuchet",
+                "right": "On ignore qui sont les personnages"
+              },
+              {
+                "left": "Effet sur le lecteur",
+                "right": "Tenu en attente"
+              }
+            ],
+            "explanation": "En focalisation externe, le narrateur, simple témoin, ne rapporte que les apparences, à la troisième personne, sans pensées ni sentiments : le point de vue est neutre et objectif. Dans l'ouverture de Bouvard et Pécuchet, on ignore qui sont les personnages : le lecteur reste en attente."
+          }
         }
       ],
       "exercises": [
@@ -471,6 +559,30 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le témoin externe ne voit que les apparences : sur le caractère et le passé, il ne peut que supposer."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l06_focalisation_p02_relier",
+          "type": "match",
+          "prompt": "La focalisation externe : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Narrateur externe",
+              "right": "Simple témoin de l'action"
+            },
+            {
+              "left": "Point de vue externe",
+              "right": "Neutre et objectif"
+            },
+            {
+              "left": "Ouverture de Bouvard et Pécuchet",
+              "right": "On ignore qui sont les personnages"
+            },
+            {
+              "left": "Effet sur le lecteur",
+              "right": "Tenu en attente"
+            }
+          ],
+          "explanation": "En focalisation externe, le narrateur, simple témoin, ne rapporte que les apparences, à la troisième personne, sans pensées ni sentiments : le point de vue est neutre et objectif. Dans l'ouverture de Bouvard et Pécuchet, on ignore qui sont les personnages : le lecteur reste en attente."
         }
       ]
     },
@@ -619,6 +731,38 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le narrateur interne en sait autant que le personnage focal : ses sensations et ses pensées à lui, pas celles de tous."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la focalisation interne",
+          "stepTheme": "Retenir : relier la focalisation interne",
+          "stepBadge": "Retenir : relier la focalisation interne",
+          "paragraphText": "Le narrateur interne voit par les yeux d'un personnage.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l06_focalisation_p03_relier",
+            "type": "match",
+            "prompt": "La focalisation interne : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Verbes de perception",
+                "right": "Indice de la focalisation interne"
+              },
+              {
+                "left": "Point de vue interne",
+                "right": "Subjectif"
+              },
+              {
+                "left": "« Frédéric distinguait l'ombre de ses cils »",
+                "right": "Regard d'un personnage"
+              },
+              {
+                "left": "Valeur d'emploi",
+                "right": "Émotion et complicité avec le personnage"
+              }
+            ],
+            "explanation": "En focalisation interne, narrateur et personnage se confondent : verbes de perception, sensations et pensées d'un seul personnage. Le point de vue est subjectif. Dans L'Éducation sentimentale, on voit par les yeux de Frédéric. Le lecteur ressent de l'émotion et partage le regard du personnage."
+          }
         }
       ],
       "exercises": [
@@ -699,6 +843,30 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le narrateur interne en sait autant que le personnage focal : ses sensations et ses pensées à lui, pas celles de tous."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l06_focalisation_p03_relier",
+          "type": "match",
+          "prompt": "La focalisation interne : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Verbes de perception",
+              "right": "Indice de la focalisation interne"
+            },
+            {
+              "left": "Point de vue interne",
+              "right": "Subjectif"
+            },
+            {
+              "left": "« Frédéric distinguait l'ombre de ses cils »",
+              "right": "Regard d'un personnage"
+            },
+            {
+              "left": "Valeur d'emploi",
+              "right": "Émotion et complicité avec le personnage"
+            }
+          ],
+          "explanation": "En focalisation interne, narrateur et personnage se confondent : verbes de perception, sensations et pensées d'un seul personnage. Le point de vue est subjectif. Dans L'Éducation sentimentale, on voit par les yeux de Frédéric. Le lecteur ressent de l'émotion et partage le regard du personnage."
         }
       ]
     },
@@ -848,6 +1016,38 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La leçon assimile focalisation zéro et point de vue omniscient : aucune limite de savoir pour le narrateur."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la focalisation zéro",
+          "stepTheme": "Retenir : relier la focalisation zéro",
+          "stepBadge": "Retenir : relier la focalisation zéro",
+          "paragraphText": "« Zéro » ne veut pas dire « aucun point de vue ».\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l06_focalisation_p04_relier",
+            "type": "match",
+            "prompt": "La focalisation zéro : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Narrateur omniscient",
+                "right": "Sait tout, même l'avenir"
+              },
+              {
+                "left": "Point de vue omniscient",
+                "right": "Subjectif et exhaustif"
+              },
+              {
+                "left": "La peste de Camus",
+                "right": "Le narrateur connaît même les rêves"
+              },
+              {
+                "left": "Le mot « zéro »",
+                "right": "Aucune limite au regard"
+              }
+            ],
+            "explanation": "En focalisation zéro, le narrateur omniscient connaît pensées, passé, présent, sentiments et avenir de tous les personnages, et des événements simultanés. Le point de vue est subjectif et exhaustif ; dans La peste, le narrateur connaît même les rêves de Rieux. « Zéro » signifie : aucune limite."
+          }
         }
       ],
       "exercises": [
@@ -928,6 +1128,30 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La leçon assimile focalisation zéro et point de vue omniscient : aucune limite de savoir pour le narrateur."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l06_focalisation_p04_relier",
+          "type": "match",
+          "prompt": "La focalisation zéro : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Narrateur omniscient",
+              "right": "Sait tout, même l'avenir"
+            },
+            {
+              "left": "Point de vue omniscient",
+              "right": "Subjectif et exhaustif"
+            },
+            {
+              "left": "La peste de Camus",
+              "right": "Le narrateur connaît même les rêves"
+            },
+            {
+              "left": "Le mot « zéro »",
+              "right": "Aucune limite au regard"
+            }
+          ],
+          "explanation": "En focalisation zéro, le narrateur omniscient connaît pensées, passé, présent, sentiments et avenir de tous les personnages, et des événements simultanés. Le point de vue est subjectif et exhaustif ; dans La peste, le narrateur connaît même les rêves de Rieux. « Zéro » signifie : aucune limite."
         }
       ]
     },
@@ -1076,6 +1300,38 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "On découpe l’extrait et on associe chaque passage à son type, preuve citée à l’appui."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les focalisations de Bel-Ami",
+          "stepTheme": "Retenir : relier les focalisations de Bel-Ami",
+          "stepBadge": "Retenir : relier les focalisations de Bel-Ami",
+          "paragraphText": "Un même texte peut changer de focalisation.\nAvant de continuer, vérifie que tu sais relier chaque passage à sa focalisation, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l06_focalisation_p05_relier",
+            "type": "match",
+            "prompt": "Extrait de Bel-Ami de Maupassant : relie chaque passage ou consigne à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« Duroy aperçut soudain… »",
+                "right": "Focalisation interne"
+              },
+              {
+                "left": "Le passé des deux paysans",
+                "right": "Focalisation zéro"
+              },
+              {
+                "left": "« Ils allaient, sans parler et vite »",
+                "right": "Focalisation externe"
+              },
+              {
+                "left": "Justifier une focalisation",
+                "right": "Citer le passage qui la prouve"
+              }
+            ],
+            "explanation": "Dans Bel-Ami, ce que Duroy aperçoit est en focalisation interne ; les lignes sur le passé des deux paysans, que seul un narrateur omniscient connaît, en focalisation zéro ; la fin, qui décrit seulement leur marche, en focalisation externe. On découpe le texte et on cite la preuve pour chaque passage."
+          }
         }
       ],
       "exercises": [
@@ -1156,6 +1412,30 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "On découpe l’extrait et on associe chaque passage à son type, preuve citée à l’appui."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l06_focalisation_p05_relier",
+          "type": "match",
+          "prompt": "Extrait de Bel-Ami de Maupassant : relie chaque passage ou consigne à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« Duroy aperçut soudain… »",
+              "right": "Focalisation interne"
+            },
+            {
+              "left": "Le passé des deux paysans",
+              "right": "Focalisation zéro"
+            },
+            {
+              "left": "« Ils allaient, sans parler et vite »",
+              "right": "Focalisation externe"
+            },
+            {
+              "left": "Justifier une focalisation",
+              "right": "Citer le passage qui la prouve"
+            }
+          ],
+          "explanation": "Dans Bel-Ami, ce que Duroy aperçoit est en focalisation interne ; les lignes sur le passé des deux paysans, que seul un narrateur omniscient connaît, en focalisation zéro ; la fin, qui décrit seulement leur marche, en focalisation externe. On découpe le texte et on cite la preuve pour chaque passage."
         }
       ]
     }

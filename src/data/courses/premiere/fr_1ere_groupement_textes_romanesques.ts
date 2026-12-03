@@ -139,6 +139,38 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
             "correctAnswerIndex": 0,
             "explanation": "Personnage, espace, temps et modes de narration : les éléments étudiés dans la séance."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le genre romanesque",
+          "stepTheme": "Retenir : relier le genre romanesque",
+          "stepBadge": "Retenir : relier le genre romanesque",
+          "paragraphText": "Le roman invente, mais il imite la réalité.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p01_relier",
+            "type": "match",
+            "prompt": "Le genre romanesque et le groupement de textes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Roman",
+                "right": "Genre d'imagination en prose"
+              },
+              {
+                "left": "Groupement de textes",
+                "right": "4 à 6 passages sur un thème commun"
+              },
+              {
+                "left": "Roman et réalité",
+                "right": "Il l'imite sans la reproduire"
+              },
+              {
+                "left": "Éléments fondamentaux du roman",
+                "right": "Personnage, espace, temps, narration"
+              }
+            ],
+            "explanation": "Le roman est un genre d'imagination en prose ; il imite la réalité et témoigne de la société de l'écrivain, sans être un reportage. Un groupement de textes réunit 4 à 6 passages autour d'un thème. On étudie le personnage, l'espace, le temps et la narration."
+          }
         }
       ],
       "exercises": [
@@ -206,6 +238,30 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           ],
           "correctAnswerIndex": 0,
           "explanation": "Personnage, espace, temps et modes de narration : les éléments étudiés dans la séance."
+        },
+        {
+          "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p01_relier",
+          "type": "match",
+          "prompt": "Le genre romanesque et le groupement de textes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Roman",
+              "right": "Genre d'imagination en prose"
+            },
+            {
+              "left": "Groupement de textes",
+              "right": "4 à 6 passages sur un thème commun"
+            },
+            {
+              "left": "Roman et réalité",
+              "right": "Il l'imite sans la reproduire"
+            },
+            {
+              "left": "Éléments fondamentaux du roman",
+              "right": "Personnage, espace, temps, narration"
+            }
+          ],
+          "explanation": "Le roman est un genre d'imagination en prose ; il imite la réalité et témoigne de la société de l'écrivain, sans être un reportage. Un groupement de textes réunit 4 à 6 passages autour d'un thème. On étudie le personnage, l'espace, le temps et la narration."
         }
       ]
     },
@@ -332,6 +388,38 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
             "correctAnswerIndex": 2,
             "explanation": "C’est le premier exemple de personnage donné par la leçon."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les personnages de roman",
+          "stepTheme": "Retenir : relier les personnages de roman",
+          "stepBadge": "Retenir : relier les personnages de roman",
+          "paragraphText": "Un personnage de roman est d'abord un être de papier.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p02_relier",
+            "type": "match",
+            "prompt": "Le personnage dans un roman : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Personnage romanesque",
+                "right": "Être de papier, fictif"
+              },
+              {
+                "left": "Comparses",
+                "right": "Personnages les moins importants"
+              },
+              {
+                "left": "Ibrahima Bakayoko",
+                "right": "Les Bouts de bois de Dieu"
+              },
+              {
+                "left": "Toto Ama Fleury",
+                "right": "Pour le bonheur des miens"
+              }
+            ],
+            "explanation": "Le personnage est un être de papier, né de l'imagination du romancier ; il oriente l'intrigue par ses actions. On distingue personnage principal, personnages secondaires et comparses. Exemples : Ibrahima Bakayoko (Sembène Ousmane), Toto Ama Fleury (Macaire Etty). Exceptions : autobiographie et roman historique."
+          }
         }
       ],
       "exercises": [
@@ -399,6 +487,30 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           ],
           "correctAnswerIndex": 2,
           "explanation": "C’est le premier exemple de personnage donné par la leçon."
+        },
+        {
+          "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p02_relier",
+          "type": "match",
+          "prompt": "Le personnage dans un roman : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Personnage romanesque",
+              "right": "Être de papier, fictif"
+            },
+            {
+              "left": "Comparses",
+              "right": "Personnages les moins importants"
+            },
+            {
+              "left": "Ibrahima Bakayoko",
+              "right": "Les Bouts de bois de Dieu"
+            },
+            {
+              "left": "Toto Ama Fleury",
+              "right": "Pour le bonheur des miens"
+            }
+          ],
+          "explanation": "Le personnage est un être de papier, né de l'imagination du romancier ; il oriente l'intrigue par ses actions. On distingue personnage principal, personnages secondaires et comparses. Exemples : Ibrahima Bakayoko (Sembène Ousmane), Toto Ama Fleury (Macaire Etty). Exceptions : autobiographie et roman historique."
         }
       ]
     },
@@ -525,6 +637,38 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
             "correctAnswerIndex": 1,
             "explanation": "Des repères précis de moment, de durée et de lieu donnent au lecteur l’impression que les faits ont vraiment eu lieu : ils ancrent le récit dans le réel."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'espace et le temps romanesques",
+          "stepTheme": "Retenir : relier l'espace et le temps romanesques",
+          "stepBadge": "Retenir : relier l'espace et le temps romanesques",
+          "paragraphText": "Le romancier peut allonger ou raccourcir le temps.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p03_relier",
+            "type": "match",
+            "prompt": "L'espace et le temps dans un roman : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Espace romanesque",
+                "right": "Univers fictif des personnages"
+              },
+              {
+                "left": "Thiès",
+                "right": "Espace réel des Bouts de bois de Dieu"
+              },
+              {
+                "left": "Temps romanesque",
+                "right": "Malléable : compressé ou dilaté"
+              },
+              {
+                "left": "« avant le chant du coq »",
+                "right": "Indicateur temporel"
+              }
+            ],
+            "explanation": "L'espace romanesque est un univers fictif décrit pour créer l'illusion du réel, parfois un lieu réel comme Thiès. Le temps est malléable : le romancier compresse ou dilate la durée. Des indicateurs comme « avant le chant du coq » ou « vers l'est » ancrent le récit."
+          }
         }
       ],
       "exercises": [
@@ -592,6 +736,30 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           ],
           "correctAnswerIndex": 1,
           "explanation": "Des repères précis de moment, de durée et de lieu donnent au lecteur l’impression que les faits ont vraiment eu lieu : ils ancrent le récit dans le réel."
+        },
+        {
+          "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p03_relier",
+          "type": "match",
+          "prompt": "L'espace et le temps dans un roman : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Espace romanesque",
+              "right": "Univers fictif des personnages"
+            },
+            {
+              "left": "Thiès",
+              "right": "Espace réel des Bouts de bois de Dieu"
+            },
+            {
+              "left": "Temps romanesque",
+              "right": "Malléable : compressé ou dilaté"
+            },
+            {
+              "left": "« avant le chant du coq »",
+              "right": "Indicateur temporel"
+            }
+          ],
+          "explanation": "L'espace romanesque est un univers fictif décrit pour créer l'illusion du réel, parfois un lieu réel comme Thiès. Le temps est malléable : le romancier compresse ou dilate la durée. Des indicateurs comme « avant le chant du coq » ou « vers l'est » ancrent le récit."
         }
       ]
     },
@@ -718,6 +886,38 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
             "correctAnswerIndex": 1,
             "explanation": "Connaître les pensées du personnage dépasse le rôle de témoin neutre : le narrateur sait tout, c’est la focalisation zéro."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier narrateur et focalisation dans le roman",
+          "stepTheme": "Retenir : relier narrateur et focalisation dans le roman",
+          "stepBadge": "Retenir : relier narrateur et focalisation dans le roman",
+          "paragraphText": "Le narrateur n'est pas l'auteur.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p04_relier",
+            "type": "match",
+            "prompt": "Les modes de narration dans un roman : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Narrateur",
+                "right": "Être fictif qui raconte"
+              },
+              {
+                "left": "Auteur",
+                "right": "Personne réelle qui écrit"
+              },
+              {
+                "left": "Focalisation zéro",
+                "right": "Le narrateur sait et voit tout"
+              },
+              {
+                "left": "Focalisation interne",
+                "right": "Mêmes sensations que le personnage"
+              }
+            ],
+            "explanation": "Le narrateur est un être fictif ; l'auteur, une personne réelle. En focalisation zéro, le narrateur sait tout ; en interne, il partage la vision et les sentiments d'un personnage ; en externe, il reste un témoin neutre. Ce qui compte, c'est ce que sait le narrateur, pas la personne grammaticale."
+          }
         }
       ],
       "exercises": [
@@ -785,6 +985,30 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           ],
           "correctAnswerIndex": 1,
           "explanation": "Connaître les pensées du personnage dépasse le rôle de témoin neutre : le narrateur sait tout, c’est la focalisation zéro."
+        },
+        {
+          "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p04_relier",
+          "type": "match",
+          "prompt": "Les modes de narration dans un roman : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Narrateur",
+              "right": "Être fictif qui raconte"
+            },
+            {
+              "left": "Auteur",
+              "right": "Personne réelle qui écrit"
+            },
+            {
+              "left": "Focalisation zéro",
+              "right": "Le narrateur sait et voit tout"
+            },
+            {
+              "left": "Focalisation interne",
+              "right": "Mêmes sensations que le personnage"
+            }
+          ],
+          "explanation": "Le narrateur est un être fictif ; l'auteur, une personne réelle. En focalisation zéro, le narrateur sait tout ; en interne, il partage la vision et les sentiments d'un personnage ; en externe, il reste un témoin neutre. Ce qui compte, c'est ce que sait le narrateur, pas la personne grammaticale."
         }
       ]
     },
@@ -911,6 +1135,38 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
             "correctAnswerIndex": 1,
             "explanation": "La première personne fictive est le cas prévu par la séance pour ce sous-genre."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier roman historique et autobiographique",
+          "stepTheme": "Retenir : relier roman historique et autobiographique",
+          "stepBadge": "Retenir : relier roman historique et autobiographique",
+          "paragraphText": "Un « je » ne suffit pas à faire une autobiographie.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p05_relier",
+            "type": "match",
+            "prompt": "Le roman historique et le roman autobiographique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Roman historique",
+                "right": "Sujet emprunté au passé"
+              },
+              {
+                "left": "Roman autobiographique",
+                "right": "Retrace la vie de l'auteur"
+              },
+              {
+                "left": "Soundjata ou l'épopée mandingue",
+                "right": "Djibril Tamsir Niane"
+              },
+              {
+                "left": "L'Enfant noir",
+                "right": "Camara Laye"
+              }
+            ],
+            "explanation": "Le roman historique emprunte son sujet au passé : La Princesse de Clèves, Soundjata ou l'épopée mandingue de Djibril Tamsir Niane. Le roman autobiographique retrace la vie de l'auteur, souvent à la première personne, comme L'Enfant noir de Camara Laye."
+          }
         }
       ],
       "exercises": [
@@ -978,6 +1234,30 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           ],
           "correctAnswerIndex": 1,
           "explanation": "La première personne fictive est le cas prévu par la séance pour ce sous-genre."
+        },
+        {
+          "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p05_relier",
+          "type": "match",
+          "prompt": "Le roman historique et le roman autobiographique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Roman historique",
+              "right": "Sujet emprunté au passé"
+            },
+            {
+              "left": "Roman autobiographique",
+              "right": "Retrace la vie de l'auteur"
+            },
+            {
+              "left": "Soundjata ou l'épopée mandingue",
+              "right": "Djibril Tamsir Niane"
+            },
+            {
+              "left": "L'Enfant noir",
+              "right": "Camara Laye"
+            }
+          ],
+          "explanation": "Le roman historique emprunte son sujet au passé : La Princesse de Clèves, Soundjata ou l'épopée mandingue de Djibril Tamsir Niane. Le roman autobiographique retrace la vie de l'auteur, souvent à la première personne, comme L'Enfant noir de Camara Laye."
         }
       ]
     },
@@ -1104,6 +1384,38 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
             "correctAnswerIndex": 2,
             "explanation": "Deux sortes d’analyses : l’analyse psychologique et l’analyse des mœurs."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les romans d'analyse",
+          "stepTheme": "Retenir : relier les romans d'analyse",
+          "stepBadge": "Retenir : relier les romans d'analyse",
+          "paragraphText": "L'un regarde l'intérieur des personnages, l'autre la société.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p06_relier",
+            "type": "match",
+            "prompt": "Le roman d'analyse psychologique et le roman d'analyse des mœurs : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Analyse psychologique",
+                "right": "État d'âme et passions des personnages"
+              },
+              {
+                "left": "Analyse des mœurs",
+                "right": "Modes de vie d'une société"
+              },
+              {
+                "left": "L'Aventure ambiguë",
+                "right": "Exemple d'analyse psychologique"
+              },
+              {
+                "left": "Rebelle de Fatou Kéita",
+                "right": "Exemple d'analyse des mœurs"
+              }
+            ],
+            "explanation": "Le roman d'analyse a deux branches : psychologique (états d'âme, passions, motivations des personnages), illustrée par L'Aventure ambiguë ; et des mœurs (modes de vie et comportements d'une société), illustrée par Rebelle de Fatou Kéita ou Le Glas de l'infortune de Regina Yaou."
+          }
         }
       ],
       "exercises": [
@@ -1171,6 +1483,30 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           ],
           "correctAnswerIndex": 2,
           "explanation": "Deux sortes d’analyses : l’analyse psychologique et l’analyse des mœurs."
+        },
+        {
+          "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p06_relier",
+          "type": "match",
+          "prompt": "Le roman d'analyse psychologique et le roman d'analyse des mœurs : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Analyse psychologique",
+              "right": "État d'âme et passions des personnages"
+            },
+            {
+              "left": "Analyse des mœurs",
+              "right": "Modes de vie d'une société"
+            },
+            {
+              "left": "L'Aventure ambiguë",
+              "right": "Exemple d'analyse psychologique"
+            },
+            {
+              "left": "Rebelle de Fatou Kéita",
+              "right": "Exemple d'analyse des mœurs"
+            }
+          ],
+          "explanation": "Le roman d'analyse a deux branches : psychologique (états d'âme, passions, motivations des personnages), illustrée par L'Aventure ambiguë ; et des mœurs (modes de vie et comportements d'une société), illustrée par Rebelle de Fatou Kéita ou Le Glas de l'infortune de Regina Yaou."
         }
       ]
     },
@@ -1297,6 +1633,38 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
             "correctAnswerIndex": 1,
             "explanation": "Libération de l’art appuyée sur l’oralité : la définition africaine du sous-genre."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le nouveau roman",
+          "stepTheme": "Retenir : relier le nouveau roman",
+          "stepBadge": "Retenir : relier le nouveau roman",
+          "paragraphText": "Dans le nouveau roman, l'écriture passe avant l'histoire.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p07_relier",
+            "type": "match",
+            "prompt": "Le nouveau roman : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Naissance du nouveau roman",
+                "right": "Années 1950-1960, en Occident"
+              },
+              {
+                "left": "Personnages du nouveau roman",
+                "right": "Souvent anonymes"
+              },
+              {
+                "left": "Nouveau roman africain",
+                "right": "S'appuie sur l'oralité"
+              },
+              {
+                "left": "Le Cavalier et son ombre",
+                "right": "Boubacar Boris Diop"
+              }
+            ],
+            "explanation": "Né dans les années 1950-1960, le nouveau roman remet en cause le héros et le roman traditionnel : personnages anonymes, thèmes banals, ordre du temps bouleversé, priorité à l'écriture. Le nouveau roman africain s'appuie sur l'oralité, comme Le Cavalier et son ombre de Boubacar Boris Diop."
+          }
         }
       ],
       "exercises": [
@@ -1364,6 +1732,30 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           ],
           "correctAnswerIndex": 1,
           "explanation": "Libération de l’art appuyée sur l’oralité : la définition africaine du sous-genre."
+        },
+        {
+          "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p07_relier",
+          "type": "match",
+          "prompt": "Le nouveau roman : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Naissance du nouveau roman",
+              "right": "Années 1950-1960, en Occident"
+            },
+            {
+              "left": "Personnages du nouveau roman",
+              "right": "Souvent anonymes"
+            },
+            {
+              "left": "Nouveau roman africain",
+              "right": "S'appuie sur l'oralité"
+            },
+            {
+              "left": "Le Cavalier et son ombre",
+              "right": "Boubacar Boris Diop"
+            }
+          ],
+          "explanation": "Né dans les années 1950-1960, le nouveau roman remet en cause le héros et le roman traditionnel : personnages anonymes, thèmes banals, ordre du temps bouleversé, priorité à l'écriture. Le nouveau roman africain s'appuie sur l'oralité, comme Le Cavalier et son ombre de Boubacar Boris Diop."
         }
       ]
     }
