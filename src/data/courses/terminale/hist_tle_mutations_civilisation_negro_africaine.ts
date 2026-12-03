@@ -162,6 +162,38 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
             "correctAnswerIndex": 3,
             "explanation": "La Reine-Mère est une figure clé des royaumes akan."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les sociétés étatiques",
+          "stepTheme": "Retenir : relier les sociétés étatiques",
+          "stepBadge": "Retenir : relier les sociétés étatiques",
+          "paragraphText": "Le roi est sacré, mais son pouvoir a des limites.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p01_relier",
+            "type": "match",
+            "prompt": "Les sociétés étatiques précoloniales : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Sociétés étatiques",
+                "right": "Royaumes et empires"
+              },
+              {
+                "left": "Arbre à palabres",
+                "right": "La population discute des problèmes"
+              },
+              {
+                "left": "Griots",
+                "right": "Gardiens de la mémoire"
+              },
+              {
+                "left": "Reine-Mère chez les Akan",
+                "right": "Conseille le roi avec les notables"
+              }
+            ],
+            "explanation": "Avant la colonisation, les sociétés étatiques sont des royaumes et des empires (Ghana, Mali, royaumes mossi, ashanti). Le roi, sacré, centralise le pouvoir, mais il est tempéré par l'arbre à palabres, les griots, gardiens de la mémoire, les chefs de terre et, chez les Akan, la Reine-Mère."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           ],
           "correctAnswerIndex": 3,
           "explanation": "La Reine-Mère est une figure clé des royaumes akan."
+        },
+        {
+          "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p01_relier",
+          "type": "match",
+          "prompt": "Les sociétés étatiques précoloniales : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Sociétés étatiques",
+              "right": "Royaumes et empires"
+            },
+            {
+              "left": "Arbre à palabres",
+              "right": "La population discute des problèmes"
+            },
+            {
+              "left": "Griots",
+              "right": "Gardiens de la mémoire"
+            },
+            {
+              "left": "Reine-Mère chez les Akan",
+              "right": "Conseille le roi avec les notables"
+            }
+          ],
+          "explanation": "Avant la colonisation, les sociétés étatiques sont des royaumes et des empires (Ghana, Mali, royaumes mossi, ashanti). Le roi, sacré, centralise le pouvoir, mais il est tempéré par l'arbre à palabres, les griots, gardiens de la mémoire, les chefs de terre et, chez les Akan, la Reine-Mère."
         }
       ]
     },
@@ -388,6 +444,38 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
             "correctAnswerIndex": 0,
             "explanation": "Un chef de village avec des notables : c'est une chefferie."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les sociétés sans État",
+          "stepTheme": "Retenir : relier les sociétés sans État",
+          "stepBadge": "Retenir : relier les sociétés sans État",
+          "paragraphText": "Sans État ne veut pas dire sans organisation.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p02_relier",
+            "type": "match",
+            "prompt": "Les sociétés sans État : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Chefferie",
+                "right": "Un chef aidé d'un conseil des notables"
+              },
+              {
+                "left": "Lignage",
+                "right": "Descendants d'un même ancêtre"
+              },
+              {
+                "left": "Classe d'âge",
+                "right": "Une génération qui exerce le pouvoir à son tour"
+              },
+              {
+                "left": "Pouvoir centralisé et armée",
+                "right": "Signe d'une société étatique"
+              }
+            ],
+            "explanation": "Les sociétés sans État sont des chefferies : un chef, souvent le plus âgé ou issu de la famille la plus ancienne, aidé d'un conseil des notables. Le lignage réunit les descendants d'un même ancêtre. Chez les lagunaires, les classes d'âge exercent les responsabilités à tour de rôle."
+          }
         }
       ],
       "exercises": [
@@ -468,6 +556,30 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           ],
           "correctAnswerIndex": 0,
           "explanation": "Un chef de village avec des notables : c'est une chefferie."
+        },
+        {
+          "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p02_relier",
+          "type": "match",
+          "prompt": "Les sociétés sans État : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Chefferie",
+              "right": "Un chef aidé d'un conseil des notables"
+            },
+            {
+              "left": "Lignage",
+              "right": "Descendants d'un même ancêtre"
+            },
+            {
+              "left": "Classe d'âge",
+              "right": "Une génération qui exerce le pouvoir à son tour"
+            },
+            {
+              "left": "Pouvoir centralisé et armée",
+              "right": "Signe d'une société étatique"
+            }
+          ],
+          "explanation": "Les sociétés sans État sont des chefferies : un chef, souvent le plus âgé ou issu de la famille la plus ancienne, aidé d'un conseil des notables. Le lignage réunit les descendants d'un même ancêtre. Chez les lagunaires, les classes d'âge exercent les responsabilités à tour de rôle."
         }
       ]
     },
@@ -615,6 +727,38 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
             "correctAnswerIndex": 3,
             "explanation": "Tombouctou, Gao et Djenné reliaient l'Afrique noire au monde arabe."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'économie de subsistance",
+          "stepTheme": "Retenir : relier l'économie de subsistance",
+          "stepBadge": "Retenir : relier l'économie de subsistance",
+          "paragraphText": "On produit d'abord pour vivre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p03_relier",
+            "type": "match",
+            "prompt": "Une économie de subsistance : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Économie de subsistance",
+                "right": "Produire pour les besoins, sans profit"
+              },
+              {
+                "left": "La terre",
+                "right": "Appartient en général à la collectivité"
+              },
+              {
+                "left": "Troc",
+                "right": "Échange d'un bien contre un autre"
+              },
+              {
+                "left": "Produits du grand commerce",
+                "right": "Or, cola, esclaves"
+              }
+            ],
+            "explanation": "L'économie de subsistance produit d'abord pour les besoins de la communauté. La terre appartient en général à la collectivité. Le troc, échange direct sans monnaie, est la forme la plus courante. Le grand commerce porte sur l'or, la cola et les esclaves, dans les villes sahéliennes."
+          }
         }
       ],
       "exercises": [
@@ -695,6 +839,30 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           ],
           "correctAnswerIndex": 3,
           "explanation": "Tombouctou, Gao et Djenné reliaient l'Afrique noire au monde arabe."
+        },
+        {
+          "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p03_relier",
+          "type": "match",
+          "prompt": "Une économie de subsistance : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Économie de subsistance",
+              "right": "Produire pour les besoins, sans profit"
+            },
+            {
+              "left": "La terre",
+              "right": "Appartient en général à la collectivité"
+            },
+            {
+              "left": "Troc",
+              "right": "Échange d'un bien contre un autre"
+            },
+            {
+              "left": "Produits du grand commerce",
+              "right": "Or, cola, esclaves"
+            }
+          ],
+          "explanation": "L'économie de subsistance produit d'abord pour les besoins de la communauté. La terre appartient en général à la collectivité. Le troc, échange direct sans monnaie, est la forme la plus courante. Le grand commerce porte sur l'or, la cola et les esclaves, dans les villes sahéliennes."
         }
       ]
     },
@@ -841,6 +1009,38 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
             "correctAnswerIndex": 2,
             "explanation": "Dans une caste, le métier se transmet de génération en génération."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la société précoloniale",
+          "stepTheme": "Retenir : relier la société précoloniale",
+          "stepBadge": "Retenir : relier la société précoloniale",
+          "paragraphText": "Une société solidaire, mais très hiérarchisée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p04_relier",
+            "type": "match",
+            "prompt": "Une société communautaire et hiérarchisée : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Dot",
+                "right": "Biens offerts pour sceller le mariage"
+              },
+              {
+                "left": "Gérontocratie",
+                "right": "Pouvoir exercé par les anciens"
+              },
+              {
+                "left": "Poro",
+                "right": "Une initiation des jeunes"
+              },
+              {
+                "left": "Caste",
+                "right": "Groupe professionnel héréditaire"
+              }
+            ],
+            "explanation": "L'individu appartient à sa famille, à son lignage, à son village. La dot scelle le mariage, qui unit deux familles. La gérontocratie donne le pouvoir aux anciens ; l'initiation, comme le Poro, fait passer les jeunes chez les adultes. Une caste est héréditaire : on y naît, comme les forgerons."
+          }
         }
       ],
       "exercises": [
@@ -921,6 +1121,30 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           ],
           "correctAnswerIndex": 2,
           "explanation": "Dans une caste, le métier se transmet de génération en génération."
+        },
+        {
+          "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p04_relier",
+          "type": "match",
+          "prompt": "Une société communautaire et hiérarchisée : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Dot",
+              "right": "Biens offerts pour sceller le mariage"
+            },
+            {
+              "left": "Gérontocratie",
+              "right": "Pouvoir exercé par les anciens"
+            },
+            {
+              "left": "Poro",
+              "right": "Une initiation des jeunes"
+            },
+            {
+              "left": "Caste",
+              "right": "Groupe professionnel héréditaire"
+            }
+          ],
+          "explanation": "L'individu appartient à sa famille, à son lignage, à son village. La dot scelle le mariage, qui unit deux familles. La gérontocratie donne le pouvoir aux anciens ; l'initiation, comme le Poro, fait passer les jeunes chez les adultes. Une caste est héréditaire : on y naît, comme les forgerons."
         }
       ]
     },
@@ -1068,6 +1292,38 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
             "correctAnswerIndex": 3,
             "explanation": "Sacrifices et libations entretiennent le lien avec les ancêtres."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les croyances traditionnelles",
+          "stepTheme": "Retenir : relier les croyances traditionnelles",
+          "stepBadge": "Retenir : relier les croyances traditionnelles",
+          "paragraphText": "Un Dieu créateur, des génies et des ancêtres.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p05_relier",
+            "type": "match",
+            "prompt": "Culture et croyances traditionnelles : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Littérature orale",
+                "right": "Transmise de bouche à oreille"
+              },
+              {
+                "left": "Animisme",
+                "right": "Une force vitale dans tous les êtres"
+              },
+              {
+                "left": "Dieu suprême",
+                "right": "Créateur unique de l'univers"
+              },
+              {
+                "left": "Les ancêtres",
+                "right": "Honorés par des sacrifices et libations"
+              }
+            ],
+            "explanation": "La littérature orale (contes, légendes, proverbes) se transmet de bouche à oreille. L'animisme croit à une force vitale dans tous les êtres. Les Africains reconnaissent un Dieu suprême créateur, à ne pas confondre avec les génies secondaires. Les ancêtres, honorés par des sacrifices et des libations, protègent la communauté."
+          }
         }
       ],
       "exercises": [
@@ -1148,6 +1404,30 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           ],
           "correctAnswerIndex": 3,
           "explanation": "Sacrifices et libations entretiennent le lien avec les ancêtres."
+        },
+        {
+          "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p05_relier",
+          "type": "match",
+          "prompt": "Culture et croyances traditionnelles : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Littérature orale",
+              "right": "Transmise de bouche à oreille"
+            },
+            {
+              "left": "Animisme",
+              "right": "Une force vitale dans tous les êtres"
+            },
+            {
+              "left": "Dieu suprême",
+              "right": "Créateur unique de l'univers"
+            },
+            {
+              "left": "Les ancêtres",
+              "right": "Honorés par des sacrifices et libations"
+            }
+          ],
+          "explanation": "La littérature orale (contes, légendes, proverbes) se transmet de bouche à oreille. L'animisme croit à une force vitale dans tous les êtres. Les Africains reconnaissent un Dieu suprême créateur, à ne pas confondre avec les génies secondaires. Les ancêtres, honorés par des sacrifices et des libations, protègent la communauté."
         }
       ]
     },
@@ -1295,6 +1575,38 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
             "correctAnswerIndex": 0,
             "explanation": "L'islam, présent avant la colonisation, s'accorde avec plusieurs coutumes africaines."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les facteurs des mutations",
+          "stepTheme": "Retenir : relier les facteurs des mutations",
+          "stepBadge": "Retenir : relier les facteurs des mutations",
+          "paragraphText": "Quatre moteurs transforment la société africaine.\nAvant de continuer, vérifie que tu sais relier chaque facteur à son effet, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p06_relier",
+            "type": "match",
+            "prompt": "Les facteurs des mutations de la civilisation négro-africaine : relie chaque facteur à son effet.",
+            "pairs": [
+              {
+                "left": "L'école occidentale",
+                "right": "Le savoir passe aux jeunes"
+              },
+              {
+                "left": "L'économie monétaire",
+                "right": "Les échanges se font avec de la monnaie"
+              },
+              {
+                "left": "L'urbanisation",
+                "right": "Des populations plus mobiles"
+              },
+              {
+                "left": "Le christianisme",
+                "right": "Introduit la monogamie"
+              }
+            ],
+            "explanation": "La colonisation est la cause principale des mutations. L'école donne le savoir aux jeunes, autrefois réservé aux anciens. L'économie monétaire s'installe avec les cultures d'exportation. Les routes et les villes rendent les populations mobiles. Le christianisme introduit la monogamie ; l'islam, lui, était là bien avant."
+          }
         }
       ],
       "exercises": [
@@ -1375,6 +1687,30 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'islam, présent avant la colonisation, s'accorde avec plusieurs coutumes africaines."
+        },
+        {
+          "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p06_relier",
+          "type": "match",
+          "prompt": "Les facteurs des mutations de la civilisation négro-africaine : relie chaque facteur à son effet.",
+          "pairs": [
+            {
+              "left": "L'école occidentale",
+              "right": "Le savoir passe aux jeunes"
+            },
+            {
+              "left": "L'économie monétaire",
+              "right": "Les échanges se font avec de la monnaie"
+            },
+            {
+              "left": "L'urbanisation",
+              "right": "Des populations plus mobiles"
+            },
+            {
+              "left": "Le christianisme",
+              "right": "Introduit la monogamie"
+            }
+          ],
+          "explanation": "La colonisation est la cause principale des mutations. L'école donne le savoir aux jeunes, autrefois réservé aux anciens. L'économie monétaire s'installe avec les cultures d'exportation. Les routes et les villes rendent les populations mobiles. Le christianisme introduit la monogamie ; l'islam, lui, était là bien avant."
         }
       ]
     },
@@ -1523,6 +1859,38 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
             "correctAnswerIndex": 3,
             "explanation": "La solidarité africaine reste vivante, notamment lors des grandes cérémonies."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la nouvelle société africaine",
+          "stepTheme": "Retenir : relier la nouvelle société africaine",
+          "stepBadge": "Retenir : relier la nouvelle société africaine",
+          "paragraphText": "Tout change, mais certaines valeurs résistent.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p07_relier",
+            "type": "match",
+            "prompt": "La nouvelle société africaine : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Frontières des États modernes",
+                "right": "Tracées par les colonisateurs"
+              },
+              {
+                "left": "Monétarisation",
+                "right": "Franc CFA, naira"
+              },
+              {
+                "left": "Les castes reculent",
+                "right": "Au profit des classes socioprofessionnelles"
+              },
+              {
+                "left": "Syncrétisme religieux",
+                "right": "Mélange de religions différentes"
+              }
+            ],
+            "explanation": "Les États modernes ont des frontières artificielles tracées par les colonisateurs. L'économie se monétarise (franc CFA, naira) ; les castes reculent au profit des classes socioprofessionnelles. Le syncrétisme mélange christianisme et croyances africaines, comme le harrisme. Des valeurs traditionnelles résistent."
+          }
         }
       ],
       "exercises": [
@@ -1603,6 +1971,30 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           ],
           "correctAnswerIndex": 3,
           "explanation": "La solidarité africaine reste vivante, notamment lors des grandes cérémonies."
+        },
+        {
+          "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p07_relier",
+          "type": "match",
+          "prompt": "La nouvelle société africaine : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Frontières des États modernes",
+              "right": "Tracées par les colonisateurs"
+            },
+            {
+              "left": "Monétarisation",
+              "right": "Franc CFA, naira"
+            },
+            {
+              "left": "Les castes reculent",
+              "right": "Au profit des classes socioprofessionnelles"
+            },
+            {
+              "left": "Syncrétisme religieux",
+              "right": "Mélange de religions différentes"
+            }
+          ],
+          "explanation": "Les États modernes ont des frontières artificielles tracées par les colonisateurs. L'économie se monétarise (franc CFA, naira) ; les castes reculent au profit des classes socioprofessionnelles. Le syncrétisme mélange christianisme et croyances africaines, comme le harrisme. Des valeurs traditionnelles résistent."
         }
       ]
     },
@@ -1728,6 +2120,38 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
             "correctAnswerIndex": 3,
             "explanation": "Le texte réfute l'idée coloniale d'une Afrique « primitive »."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le sujet sur les mutations",
+          "stepTheme": "Retenir : relier le sujet sur les mutations",
+          "stepBadge": "Retenir : relier le sujet sur les mutations",
+          "paragraphText": "Ni copie de l'Occident, ni société figée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p08_relier",
+            "type": "match",
+            "prompt": "Entraînement : apports occidentaux et valeurs ancestrales en Afrique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Un apport positif de l'Occident",
+                "right": "L'école et l'alphabétisation"
+              },
+              {
+                "left": "« Une civilisation corrompue »",
+                "right": "Culture africaine présentée comme primitive"
+              },
+              {
+                "left": "Leo Frobenius (1936)",
+                "right": "Des villes africaines bien aménagées"
+              },
+              {
+                "left": "Position nuancée",
+                "right": "Une civilisation qui change et garde ses valeurs"
+              }
+            ],
+            "explanation": "L'Occident a apporté l'école, la médecine et des techniques. Mais le colon a présenté la culture africaine comme primitive. Frobenius rapporte que les navigateurs des XVe-XVIIe siècles ont trouvé des villes bien aménagées. Réponse nuancée : une civilisation en mutation qui garde ses valeurs."
+          }
         }
       ],
       "exercises": [
@@ -1795,6 +2219,30 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le texte réfute l'idée coloniale d'une Afrique « primitive »."
+        },
+        {
+          "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p08_relier",
+          "type": "match",
+          "prompt": "Entraînement : apports occidentaux et valeurs ancestrales en Afrique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Un apport positif de l'Occident",
+              "right": "L'école et l'alphabétisation"
+            },
+            {
+              "left": "« Une civilisation corrompue »",
+              "right": "Culture africaine présentée comme primitive"
+            },
+            {
+              "left": "Leo Frobenius (1936)",
+              "right": "Des villes africaines bien aménagées"
+            },
+            {
+              "left": "Position nuancée",
+              "right": "Une civilisation qui change et garde ses valeurs"
+            }
+          ],
+          "explanation": "L'Occident a apporté l'école, la médecine et des techniques. Mais le colon a présenté la culture africaine comme primitive. Frobenius rapporte que les navigateurs des XVe-XVIIe siècles ont trouvé des villes bien aménagées. Réponse nuancée : une civilisation en mutation qui garde ses valeurs."
         }
       ]
     }

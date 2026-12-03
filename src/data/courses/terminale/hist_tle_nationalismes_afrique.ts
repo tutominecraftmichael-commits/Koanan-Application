@@ -162,6 +162,38 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le livre indique que le nationalisme africain est animé par les intellectuels de la diaspora avant le second conflit mondial."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier nationalisme et décolonisation",
+          "stepTheme": "Retenir : relier nationalisme et décolonisation",
+          "stepBadge": "Retenir : relier nationalisme et décolonisation",
+          "paragraphText": "Le nationalisme est une prise de conscience ; la décolonisation, son résultat.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p01_relier",
+            "type": "match",
+            "prompt": "Le nationalisme africain : définition et contexte : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Nationalisme",
+                "right": "Prise de conscience contre la domination"
+              },
+              {
+                "left": "Décolonisation",
+                "right": "Processus d'accession à l'indépendance"
+              },
+              {
+                "left": "Puissances coloniales en 1945",
+                "right": "Ébranlées et affaiblies"
+              },
+              {
+                "left": "Animateurs avant 1939",
+                "right": "Les intellectuels de la diaspora"
+              }
+            ],
+            "explanation": "Le nationalisme est la prise de conscience des peuples colonisés contre la domination impérialiste ; la décolonisation est le processus d'accession à l'indépendance. En 1945, les puissances européennes sont affaiblies. Né chez les intellectuels de la diaspora, le nationalisme africain se développe après 1945."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le livre indique que le nationalisme africain est animé par les intellectuels de la diaspora avant le second conflit mondial."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p01_relier",
+          "type": "match",
+          "prompt": "Le nationalisme africain : définition et contexte : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Nationalisme",
+              "right": "Prise de conscience contre la domination"
+            },
+            {
+              "left": "Décolonisation",
+              "right": "Processus d'accession à l'indépendance"
+            },
+            {
+              "left": "Puissances coloniales en 1945",
+              "right": "Ébranlées et affaiblies"
+            },
+            {
+              "left": "Animateurs avant 1939",
+              "right": "Les intellectuels de la diaspora"
+            }
+          ],
+          "explanation": "Le nationalisme est la prise de conscience des peuples colonisés contre la domination impérialiste ; la décolonisation est le processus d'accession à l'indépendance. En 1945, les puissances européennes sont affaiblies. Né chez les intellectuels de la diaspora, le nationalisme africain se développe après 1945."
         }
       ]
     },
@@ -391,6 +447,38 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L'URSS soutient l'anticolonialisme en vertu des principes du marxisme, qui prônent l'égalité des classes et des hommes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les facteurs externes",
+          "stepTheme": "Retenir : relier les facteurs externes",
+          "stepBadge": "Retenir : relier les facteurs externes",
+          "paragraphText": "Le monde d'après-guerre encourage la fin des empires.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p02_relier",
+            "type": "match",
+            "prompt": "Les facteurs externes (exogènes) des nationalismes africains : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "États-Unis",
+                "right": "Passé colonial et constitution de 1787"
+              },
+              {
+                "left": "Défaite française de 1940",
+                "right": "Les métropoles affaiblies"
+              },
+              {
+                "left": "Charte de l'ONU",
+                "right": "Proclame l'égalité des droits des peuples"
+              },
+              {
+                "left": "Conférence de Bandung",
+                "right": "1955"
+              }
+            ],
+            "explanation": "Les États-Unis, anciennement colonisés et fidèles à leur constitution de 1787, et l'URSS sont anticolonialistes. La défaite de la France en 1940 et les victoires japonaises affaiblissent les métropoles. La Charte de l'ONU proclame l'égalité des droits des peuples. Bandung (1955) unit les colonisés."
+          }
         }
       ],
       "exercises": [
@@ -471,6 +559,30 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'URSS soutient l'anticolonialisme en vertu des principes du marxisme, qui prônent l'égalité des classes et des hommes."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p02_relier",
+          "type": "match",
+          "prompt": "Les facteurs externes (exogènes) des nationalismes africains : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "États-Unis",
+              "right": "Passé colonial et constitution de 1787"
+            },
+            {
+              "left": "Défaite française de 1940",
+              "right": "Les métropoles affaiblies"
+            },
+            {
+              "left": "Charte de l'ONU",
+              "right": "Proclame l'égalité des droits des peuples"
+            },
+            {
+              "left": "Conférence de Bandung",
+              "right": "1955"
+            }
+          ],
+          "explanation": "Les États-Unis, anciennement colonisés et fidèles à leur constitution de 1787, et l'URSS sont anticolonialistes. La défaite de la France en 1940 et les victoires japonaises affaiblissent les métropoles. La Charte de l'ONU proclame l'égalité des droits des peuples. Bandung (1955) unit les colonisés."
         }
       ]
     },
@@ -617,6 +729,38 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le cours situe le contexte propice après la Seconde Guerre mondiale : les puissances coloniales sont affaiblies et les nationalismes montent dans les territoires colonisés."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les facteurs internes",
+          "stepTheme": "Retenir : relier les facteurs internes",
+          "stepBadge": "Retenir : relier les facteurs internes",
+          "paragraphText": "Les colonies elles-mêmes produisent la contestation.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p03_relier",
+            "type": "match",
+            "prompt": "Les facteurs internes (endogènes) des nationalismes africains : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Scolarisation occidentale",
+                "right": "Forme des élites qui demandent l'égalité"
+              },
+              {
+                "left": "Cultures d'exportation",
+                "right": "Font naître une bourgeoisie locale"
+              },
+              {
+                "left": "Travail forcé et corvées",
+                "right": "Contraintes du système colonial"
+              },
+              {
+                "left": "Les deux guerres",
+                "right": "Promesses de liberté non tenues"
+              }
+            ],
+            "explanation": "L'école forme des élites qui réclament l'égalité. Le café et le cacao font naître une bourgeoisie locale. Le travail forcé, les corvées et l'austérité fiscale révoltent. Pendant les deux guerres, les colonies fournissent hommes et ressources contre des promesses de liberté non tenues."
+          }
         }
       ],
       "exercises": [
@@ -697,6 +841,30 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cours situe le contexte propice après la Seconde Guerre mondiale : les puissances coloniales sont affaiblies et les nationalismes montent dans les territoires colonisés."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p03_relier",
+          "type": "match",
+          "prompt": "Les facteurs internes (endogènes) des nationalismes africains : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Scolarisation occidentale",
+              "right": "Forme des élites qui demandent l'égalité"
+            },
+            {
+              "left": "Cultures d'exportation",
+              "right": "Font naître une bourgeoisie locale"
+            },
+            {
+              "left": "Travail forcé et corvées",
+              "right": "Contraintes du système colonial"
+            },
+            {
+              "left": "Les deux guerres",
+              "right": "Promesses de liberté non tenues"
+            }
+          ],
+          "explanation": "L'école forme des élites qui réclament l'égalité. Le café et le cacao font naître une bourgeoisie locale. Le travail forcé, les corvées et l'austérité fiscale révoltent. Pendant les deux guerres, les colonies fournissent hommes et ressources contre des promesses de liberté non tenues."
         }
       ]
     },
@@ -847,6 +1015,38 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le livre associe aux syndicats la revendication de bons prix des produits (les meetings sont l'action des partis politiques)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier partis, syndicats et étudiants",
+          "stepTheme": "Retenir : relier partis, syndicats et étudiants",
+          "stepBadge": "Retenir : relier partis, syndicats et étudiants",
+          "paragraphText": "Chaque mouvement agit à sa façon.\nAvant de continuer, vérifie que tu sais relier chaque mouvement à son leader ou à son action, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p04_relier",
+            "type": "match",
+            "prompt": "Les mouvements politiques, syndicaux et estudiantins : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "CPP",
+                "right": "Kwame Nkrumah"
+              },
+              {
+                "left": "UGTAN",
+                "right": "Sékou Touré"
+              },
+              {
+                "left": "FEANF",
+                "right": "Association d'étudiants"
+              },
+              {
+                "left": "Action des syndicats",
+                "right": "Revendiquer de bons prix des produits"
+              }
+            ],
+            "explanation": "Les partis politiques (CPP de Nkrumah, PDCI-RDA d'Houphouët-Boigny) sensibilisent par des meetings. Les syndicats (SAA, UGTAN de Sékou Touré) revendiquent de bons prix et font grève. Les étudiants (FEANF, UEAO) publient des articles contre la colonisation."
+          }
         }
       ],
       "exercises": [
@@ -927,6 +1127,30 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le livre associe aux syndicats la revendication de bons prix des produits (les meetings sont l'action des partis politiques)."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p04_relier",
+          "type": "match",
+          "prompt": "Les mouvements politiques, syndicaux et estudiantins : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "CPP",
+              "right": "Kwame Nkrumah"
+            },
+            {
+              "left": "UGTAN",
+              "right": "Sékou Touré"
+            },
+            {
+              "left": "FEANF",
+              "right": "Association d'étudiants"
+            },
+            {
+              "left": "Action des syndicats",
+              "right": "Revendiquer de bons prix des produits"
+            }
+          ],
+          "explanation": "Les partis politiques (CPP de Nkrumah, PDCI-RDA d'Houphouët-Boigny) sensibilisent par des meetings. Les syndicats (SAA, UGTAN de Sékou Touré) revendiquent de bons prix et font grève. Les étudiants (FEANF, UEAO) publient des articles contre la colonisation."
         }
       ]
     },
@@ -1076,6 +1300,38 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le livre indique que les messianismes utilisent la Bible et introduisent des pratiques africaines dans les cultes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier religion et culture",
+          "stepTheme": "Retenir : relier religion et culture",
+          "stepBadge": "Retenir : relier religion et culture",
+          "paragraphText": "La contestation passe aussi par la foi et la littérature.\nAvant de continuer, vérifie que tu sais relier chaque mouvement à son fondateur, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p05_relier",
+            "type": "match",
+            "prompt": "Les mouvements religieux et culturels : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Harrisme",
+                "right": "William Wade Harris"
+              },
+              {
+                "left": "Kimbanguisme",
+                "right": "Simon Kimbangu"
+              },
+              {
+                "left": "Négritude",
+                "right": "Damas, Senghor, Césaire"
+              },
+              {
+                "left": "Mouvements messianiques",
+                "right": "La Bible et des pratiques africaines"
+              }
+            ],
+            "explanation": "Le harrisme (William Wade Harris) et le kimbanguisme (Simon Kimbangu, Congo belge) sont des mouvements messianiques : ils utilisent la Bible et introduisent des pratiques africaines. La négritude de Damas, Senghor et Césaire est un mouvement culturel, relayé par Présence Africaine."
+          }
         }
       ],
       "exercises": [
@@ -1156,6 +1412,30 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le livre indique que les messianismes utilisent la Bible et introduisent des pratiques africaines dans les cultes."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p05_relier",
+          "type": "match",
+          "prompt": "Les mouvements religieux et culturels : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Harrisme",
+              "right": "William Wade Harris"
+            },
+            {
+              "left": "Kimbanguisme",
+              "right": "Simon Kimbangu"
+            },
+            {
+              "left": "Négritude",
+              "right": "Damas, Senghor, Césaire"
+            },
+            {
+              "left": "Mouvements messianiques",
+              "right": "La Bible et des pratiques africaines"
+            }
+          ],
+          "explanation": "Le harrisme (William Wade Harris) et le kimbanguisme (Simon Kimbangu, Congo belge) sont des mouvements messianiques : ils utilisent la Bible et introduisent des pratiques africaines. La négritude de Damas, Senghor et Césaire est un mouvement culturel, relayé par Présence Africaine."
         }
       ]
     },
@@ -1303,6 +1583,38 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le travail forcé est aboli en 1946, par la loi Houphouët-Boigny du 5 avril 1946."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les acquis",
+          "stepTheme": "Retenir : relier les acquis",
+          "stepBadge": "Retenir : relier les acquis",
+          "paragraphText": "La lutte nationaliste obtient des acquis, mais à un prix.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p06_relier",
+            "type": "match",
+            "prompt": "Les conséquences de l'éveil nationaliste : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Loi du 20 février 1946",
+                "right": "Abolit le code de l'indigénat"
+              },
+              {
+                "left": "Loi-cadre",
+                "right": "23 juin 1956"
+              },
+              {
+                "left": "1960",
+                "right": "Dix-sept indépendances"
+              },
+              {
+                "left": "Un résultat négatif",
+                "right": "Arrestation des leaders"
+              }
+            ],
+            "explanation": "En 1946, la loi du 20 février abolit le code de l'indigénat et la loi Houphouët-Boigny supprime le travail forcé ; la constitution d'octobre crée l'Union française. La loi-cadre date du 23 juin 1956. En 1960, dix-sept pays deviennent indépendants. Mais des leaders sont arrêtés et déportés."
+          }
         }
       ],
       "exercises": [
@@ -1383,6 +1695,30 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le travail forcé est aboli en 1946, par la loi Houphouët-Boigny du 5 avril 1946."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p06_relier",
+          "type": "match",
+          "prompt": "Les conséquences de l'éveil nationaliste : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Loi du 20 février 1946",
+              "right": "Abolit le code de l'indigénat"
+            },
+            {
+              "left": "Loi-cadre",
+              "right": "23 juin 1956"
+            },
+            {
+              "left": "1960",
+              "right": "Dix-sept indépendances"
+            },
+            {
+              "left": "Un résultat négatif",
+              "right": "Arrestation des leaders"
+            }
+          ],
+          "explanation": "En 1946, la loi du 20 février abolit le code de l'indigénat et la loi Houphouët-Boigny supprime le travail forcé ; la constitution d'octobre crée l'Union française. La loi-cadre date du 23 juin 1956. En 1960, dix-sept pays deviennent indépendants. Mais des leaders sont arrêtés et déportés."
         }
       ]
     }
