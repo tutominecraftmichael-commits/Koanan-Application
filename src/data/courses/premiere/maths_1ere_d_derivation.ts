@@ -164,6 +164,38 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le taux simplifié $x + 1$ tend vers $0$ en $-1$ : $f'(-1) = 0$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier taux d'accroissement et nombres dérivés",
+          "stepTheme": "Retenir : relier taux d'accroissement et nombres dérivés",
+          "stepBadge": "Retenir : relier taux d'accroissement et nombres dérivés",
+          "paragraphText": "Le nombre dérivé existe seulement si la limite du taux d'accroissement est un nombre réel.\nAvant de continuer, vérifie que tu sais relier chaque fonction à son résultat, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l06_derivation_p01_relier",
+            "type": "match",
+            "prompt": "Nombre dérivé par la limite du taux d'accroissement $\\frac{f(x) - f(x_0)}{x - x_0}$ : relie chaque fonction et point au résultat.",
+            "pairs": [
+              {
+                "left": "$f'(x_0)$",
+                "right": "Limite finie du taux en $x_0$"
+              },
+              {
+                "left": "$x^2 - 2$ en $3$",
+                "right": "Nombre dérivé $6$"
+              },
+              {
+                "left": "$\\sqrt{x}$ en $0$",
+                "right": "Taux tendant vers $+\\infty$"
+              },
+              {
+                "left": "$x^2 + 2x - 3$ en $-1$",
+                "right": "Nombre dérivé $0$"
+              }
+            ],
+            "explanation": "Pour $x^2 - 2$ en $3$, le taux se simplifie en $x + 3$, qui tend vers $6$. Pour $x^2 + 2x - 3$ en $-1$, il se simplifie en $x + 1$, qui tend vers $0$. Pour $\\sqrt{x}$ en $0$, le taux $\\frac{1}{\\sqrt{x}}$ tend vers $+\\infty$ : pas de nombre dérivé."
+          }
         }
       ],
       "exercises": [
@@ -244,6 +276,30 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le taux simplifié $x + 1$ tend vers $0$ en $-1$ : $f'(-1) = 0$."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l06_derivation_p01_relier",
+          "type": "match",
+          "prompt": "Nombre dérivé par la limite du taux d'accroissement $\\frac{f(x) - f(x_0)}{x - x_0}$ : relie chaque fonction et point au résultat.",
+          "pairs": [
+            {
+              "left": "$f'(x_0)$",
+              "right": "Limite finie du taux en $x_0$"
+            },
+            {
+              "left": "$x^2 - 2$ en $3$",
+              "right": "Nombre dérivé $6$"
+            },
+            {
+              "left": "$\\sqrt{x}$ en $0$",
+              "right": "Taux tendant vers $+\\infty$"
+            },
+            {
+              "left": "$x^2 + 2x - 3$ en $-1$",
+              "right": "Nombre dérivé $0$"
+            }
+          ],
+          "explanation": "Pour $x^2 - 2$ en $3$, le taux se simplifie en $x + 3$, qui tend vers $6$. Pour $x^2 + 2x - 3$ en $-1$, il se simplifie en $x + 1$, qui tend vers $0$. Pour $\\sqrt{x}$ en $0$, le taux $\\frac{1}{\\sqrt{x}}$ tend vers $+\\infty$ : pas de nombre dérivé."
         }
       ]
     },
@@ -396,6 +452,38 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La formule $y = f'(x_0)(x - x_0) + f(x_0)$ utilise les deux valeurs au point."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier nombre dérivé et tangente",
+          "stepTheme": "Retenir : relier nombre dérivé et tangente",
+          "stepBadge": "Retenir : relier nombre dérivé et tangente",
+          "paragraphText": "Le nombre dérivé est la pente de la tangente ; l'image donne le point de contact.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l06_derivation_p02_relier",
+            "type": "match",
+            "prompt": "Tangente à la courbe d'une fonction $f$ dérivable au point d'abscisse $x_0$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Coefficient directeur de la tangente en $x_0$",
+                "right": "$f'(x_0)$"
+              },
+              {
+                "left": "$f(2) = -4$ et $f'(2) = -3$",
+                "right": "Tangente $y = -3x + 2$"
+              },
+              {
+                "left": "$f'(a) = 0$",
+                "right": "Tangente horizontale"
+              },
+              {
+                "left": "$f(x) = \\frac{1}{x}$ en $-2$",
+                "right": "$f'(-2) = -\\frac{1}{4}$"
+              }
+            ],
+            "explanation": "La tangente a pour équation $y = f'(x_0)(x - x_0) + f(x_0)$ : $y = -3(x - 2) - 4 = -3x + 2$. Un nombre dérivé nul donne une pente nulle, donc une tangente horizontale. $(\\frac{1}{x})' = -\\frac{1}{x^2}$ vaut $-\\frac{1}{4}$ en $-2$."
+          }
         }
       ],
       "exercises": [
@@ -476,6 +564,30 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La formule $y = f'(x_0)(x - x_0) + f(x_0)$ utilise les deux valeurs au point."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l06_derivation_p02_relier",
+          "type": "match",
+          "prompt": "Tangente à la courbe d'une fonction $f$ dérivable au point d'abscisse $x_0$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Coefficient directeur de la tangente en $x_0$",
+              "right": "$f'(x_0)$"
+            },
+            {
+              "left": "$f(2) = -4$ et $f'(2) = -3$",
+              "right": "Tangente $y = -3x + 2$"
+            },
+            {
+              "left": "$f'(a) = 0$",
+              "right": "Tangente horizontale"
+            },
+            {
+              "left": "$f(x) = \\frac{1}{x}$ en $-2$",
+              "right": "$f'(-2) = -\\frac{1}{4}$"
+            }
+          ],
+          "explanation": "La tangente a pour équation $y = f'(x_0)(x - x_0) + f(x_0)$ : $y = -3(x - 2) - 4 = -3x + 2$. Un nombre dérivé nul donne une pente nulle, donc une tangente horizontale. $(\\frac{1}{x})' = -\\frac{1}{x^2}$ vaut $-\\frac{1}{4}$ en $-2$."
         }
       ]
     },
@@ -628,6 +740,38 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Par la contraposée de la propriété, l’absence de continuité en $x_0$ interdit la dérivabilité en $x_0$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier dérivabilité et continuité",
+          "stepTheme": "Retenir : relier dérivabilité et continuité",
+          "stepBadge": "Retenir : relier dérivabilité et continuité",
+          "paragraphText": "La dérivabilité est plus exigeante que la continuité : une seule implication est vraie.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l06_derivation_p03_relier",
+            "type": "match",
+            "prompt": "Dérivabilité et continuité d'une fonction $f$ en un réel $x_0$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$f$ dérivable en $x_0$",
+                "right": "Alors $f$ continue en $x_0$"
+              },
+              {
+                "left": "« Continue implique dérivable »",
+                "right": "Affirmation fausse"
+              },
+              {
+                "left": "« Non continue implique non dérivable »",
+                "right": "Vraie : c'est la contraposée"
+              },
+              {
+                "left": "$\\sqrt{x}$ en $0$",
+                "right": "Continue mais non dérivable"
+              }
+            ],
+            "explanation": "Dérivable en $x_0$ implique continue en $x_0$, et sa contraposée dit que non continue implique non dérivable. La réciproque est fausse : la racine carrée est continue en $0$ sans y être dérivable."
+          }
         }
       ],
       "exercises": [
@@ -708,6 +852,30 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Par la contraposée de la propriété, l’absence de continuité en $x_0$ interdit la dérivabilité en $x_0$."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l06_derivation_p03_relier",
+          "type": "match",
+          "prompt": "Dérivabilité et continuité d'une fonction $f$ en un réel $x_0$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$f$ dérivable en $x_0$",
+              "right": "Alors $f$ continue en $x_0$"
+            },
+            {
+              "left": "« Continue implique dérivable »",
+              "right": "Affirmation fausse"
+            },
+            {
+              "left": "« Non continue implique non dérivable »",
+              "right": "Vraie : c'est la contraposée"
+            },
+            {
+              "left": "$\\sqrt{x}$ en $0$",
+              "right": "Continue mais non dérivable"
+            }
+          ],
+          "explanation": "Dérivable en $x_0$ implique continue en $x_0$, et sa contraposée dit que non continue implique non dérivable. La réciproque est fausse : la racine carrée est continue en $0$ sans y être dérivable."
         }
       ]
     },
@@ -871,6 +1039,38 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L’ensemble de dérivabilité du tableau est $\\mathbb{R}^*$ : le point $0$ en est exclu."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier fonctions de référence et dérivées",
+          "stepTheme": "Retenir : relier fonctions de référence et dérivées",
+          "stepBadge": "Retenir : relier fonctions de référence et dérivées",
+          "paragraphText": "Chaque dérivée de référence vient avec son ensemble de dérivabilité.\nAvant de continuer, vérifie que tu sais relier chaque fonction à sa dérivée, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l06_derivation_p04_relier",
+            "type": "match",
+            "prompt": "Dérivées des fonctions de référence, $n$ entier naturel non nul : relie chaque fonction à sa dérivée.",
+            "pairs": [
+              {
+                "left": "$x^n$ sur $\\mathbb{R}$",
+                "right": "$n x^{n - 1}$"
+              },
+              {
+                "left": "$\\sqrt{x}$ sur $]0 ; +\\infty[$",
+                "right": "$\\frac{1}{2\\sqrt{x}}$"
+              },
+              {
+                "left": "$\\cos x$ sur $\\mathbb{R}$",
+                "right": "$-\\sin x$"
+              },
+              {
+                "left": "$\\frac{1}{x}$ sur $\\mathbb{R}^*$",
+                "right": "$-\\frac{1}{x^2}$"
+              }
+            ],
+            "explanation": "$(x^n)' = nx^{n - 1}$. La racine carrée n'est dérivable que sur $]0 ; +\\infty[$. Le sinus a pour dérivée le cosinus, et le cosinus l'opposé du sinus. La fonction inverse se dérive sur $\\mathbb{R}^*$ seulement."
+          }
         }
       ],
       "exercises": [
@@ -951,6 +1151,30 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L’ensemble de dérivabilité du tableau est $\\mathbb{R}^*$ : le point $0$ en est exclu."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l06_derivation_p04_relier",
+          "type": "match",
+          "prompt": "Dérivées des fonctions de référence, $n$ entier naturel non nul : relie chaque fonction à sa dérivée.",
+          "pairs": [
+            {
+              "left": "$x^n$ sur $\\mathbb{R}$",
+              "right": "$n x^{n - 1}$"
+            },
+            {
+              "left": "$\\sqrt{x}$ sur $]0 ; +\\infty[$",
+              "right": "$\\frac{1}{2\\sqrt{x}}$"
+            },
+            {
+              "left": "$\\cos x$ sur $\\mathbb{R}$",
+              "right": "$-\\sin x$"
+            },
+            {
+              "left": "$\\frac{1}{x}$ sur $\\mathbb{R}^*$",
+              "right": "$-\\frac{1}{x^2}$"
+            }
+          ],
+          "explanation": "$(x^n)' = nx^{n - 1}$. La racine carrée n'est dérivable que sur $]0 ; +\\infty[$. Le sinus a pour dérivée le cosinus, et le cosinus l'opposé du sinus. La fonction inverse se dérive sur $\\mathbb{R}^*$ seulement."
         }
       ]
     },
@@ -1113,6 +1337,38 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le numérateur contient $v'$ avec un signe moins : sans $v'$, la formule est fausse."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier opérations et dérivées",
+          "stepTheme": "Retenir : relier opérations et dérivées",
+          "stepBadge": "Retenir : relier opérations et dérivées",
+          "paragraphText": "Produit et quotient ont leurs propres formules ; dans un quotient, l'ordre des termes compte.\nAvant de continuer, vérifie que tu sais relier chaque fonction à sa dérivée, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l06_derivation_p05_relier",
+            "type": "match",
+            "prompt": "Fonctions $u$ et $v$ dérivables, $v$ ne s'annulant pas, et $h(x) = \\sqrt{3x + 6}$ : relie chaque fonction à sa dérivée.",
+            "pairs": [
+              {
+                "left": "$(uv)'$",
+                "right": "$u'v + uv'$"
+              },
+              {
+                "left": "$(\\frac{u}{v})'$",
+                "right": "$\\frac{u'v - uv'}{v^2}$"
+              },
+              {
+                "left": "$(\\frac{1}{v})'$",
+                "right": "$\\frac{-v'}{v^2}$"
+              },
+              {
+                "left": "$h'(x)$",
+                "right": "$\\frac{3}{2\\sqrt{3x + 6}}$"
+              }
+            ],
+            "explanation": "Produit : on dérive chaque facteur à tour de rôle. Quotient : $u'v - uv'$ sur $v^2$. L'inverse garde $v'$ au numérateur : $-\\frac{v'}{v^2}$. Pour $\\sqrt{ax + b}$ : $\\frac{a}{2\\sqrt{ax + b}}$ avec $a = 3$."
+          }
         }
       ],
       "exercises": [
@@ -1193,6 +1449,30 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le numérateur contient $v'$ avec un signe moins : sans $v'$, la formule est fausse."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l06_derivation_p05_relier",
+          "type": "match",
+          "prompt": "Fonctions $u$ et $v$ dérivables, $v$ ne s'annulant pas, et $h(x) = \\sqrt{3x + 6}$ : relie chaque fonction à sa dérivée.",
+          "pairs": [
+            {
+              "left": "$(uv)'$",
+              "right": "$u'v + uv'$"
+            },
+            {
+              "left": "$(\\frac{u}{v})'$",
+              "right": "$\\frac{u'v - uv'}{v^2}$"
+            },
+            {
+              "left": "$(\\frac{1}{v})'$",
+              "right": "$\\frac{-v'}{v^2}$"
+            },
+            {
+              "left": "$h'(x)$",
+              "right": "$\\frac{3}{2\\sqrt{3x + 6}}$"
+            }
+          ],
+          "explanation": "Produit : on dérive chaque facteur à tour de rôle. Quotient : $u'v - uv'$ sur $v^2$. L'inverse garde $v'$ au numérateur : $-\\frac{v'}{v^2}$. Pour $\\sqrt{ax + b}$ : $\\frac{a}{2\\sqrt{ax + b}}$ avec $a = 3$."
         }
       ]
     },
@@ -1345,6 +1625,38 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Faux : la positivité de $f$ ne dit rien de ses variations ; par exemple $\\frac{1}{x}$ est positive et décroissante sur $]0 ; +\\infty[$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier signe de la dérivée et variations",
+          "stepTheme": "Retenir : relier signe de la dérivée et variations",
+          "stepBadge": "Retenir : relier signe de la dérivée et variations",
+          "paragraphText": "C'est le signe de la dérivée, et non celui de la fonction, qui décide des variations.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l06_derivation_p06_relier",
+            "type": "match",
+            "prompt": "Fonction $f$ dérivable sur un intervalle $K$, puis $f(x) = x^3 - 3x$ et $h(x) = \\frac{1}{3}x^3 - x^2 - 3x + 2$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$f' > 0$ sur $K$",
+                "right": "$f$ strictement croissante sur $K$"
+              },
+              {
+                "left": "$f' = 0$ sur $K$",
+                "right": "$f$ constante sur $K$"
+              },
+              {
+                "left": "$f'(x) = 3(x + 1)(x - 1)$",
+                "right": "$f$ décroissante sur $[-1 ; 1]$"
+              },
+              {
+                "left": "$h'(x) = (x + 1)(x - 3)$",
+                "right": "$h'$ négative entre $-1$ et $3$"
+              }
+            ],
+            "explanation": "Une dérivée strictement positive donne une fonction strictement croissante, une dérivée nulle une fonction constante. $3(x + 1)(x - 1)$ est négatif entre $-1$ et $1$ ; $(x + 1)(x - 3)$ est négatif entre ses racines $-1$ et $3$."
+          }
         }
       ],
       "exercises": [
@@ -1425,6 +1737,30 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Faux : la positivité de $f$ ne dit rien de ses variations ; par exemple $\\frac{1}{x}$ est positive et décroissante sur $]0 ; +\\infty[$."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l06_derivation_p06_relier",
+          "type": "match",
+          "prompt": "Fonction $f$ dérivable sur un intervalle $K$, puis $f(x) = x^3 - 3x$ et $h(x) = \\frac{1}{3}x^3 - x^2 - 3x + 2$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$f' > 0$ sur $K$",
+              "right": "$f$ strictement croissante sur $K$"
+            },
+            {
+              "left": "$f' = 0$ sur $K$",
+              "right": "$f$ constante sur $K$"
+            },
+            {
+              "left": "$f'(x) = 3(x + 1)(x - 1)$",
+              "right": "$f$ décroissante sur $[-1 ; 1]$"
+            },
+            {
+              "left": "$h'(x) = (x + 1)(x - 3)$",
+              "right": "$h'$ négative entre $-1$ et $3$"
+            }
+          ],
+          "explanation": "Une dérivée strictement positive donne une fonction strictement croissante, une dérivée nulle une fonction constante. $3(x + 1)(x - 1)$ est négatif entre $-1$ et $1$ ; $(x + 1)(x - 3)$ est négatif entre ses racines $-1$ et $3$."
         }
       ]
     },
@@ -1579,6 +1915,38 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La dérivée change de signe en $5$, de plus à moins : le maximum de l’aire, $12$ centimètres carrés, est atteint pour $x = 5$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier changements de signe et extremums",
+          "stepTheme": "Retenir : relier changements de signe et extremums",
+          "stepBadge": "Retenir : relier changements de signe et extremums",
+          "paragraphText": "Un extremum relatif demande deux choses : la dérivée s'annule et change de signe.\nAvant de continuer, vérifie que tu sais relier chaque situation à son extremum, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l06_derivation_p07_relier",
+            "type": "match",
+            "prompt": "Extremums relatifs, fonction $g(x) = \\frac{x^3}{x - 1}$ et rectangle inscrit d'aire $\\frac{12}{5}x(2 - \\frac{x}{5})$ pour $0 < x < 10$ : relie chaque situation à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$f'$ positive, nulle en $x_0$, puis négative",
+                "right": "Maximum relatif en $x_0$"
+              },
+              {
+                "left": "$f'$ négative, nulle en $x_0$, puis positive",
+                "right": "Minimum relatif en $x_0$"
+              },
+              {
+                "left": "Minimum de $g$ atteint en $\\frac{3}{2}$",
+                "right": "$\\frac{27}{4}$"
+              },
+              {
+                "left": "Aire du rectangle inscrit",
+                "right": "Maximale pour $x = 5$"
+              }
+            ],
+            "explanation": "Plus puis moins : la fonction monte puis descend, c'est un maximum ; moins puis plus, un minimum. $g(\\frac{3}{2}) = \\frac{27/8}{1/2} = \\frac{27}{4}$. L'aire croît sur $]0 ; 5[$ puis décroît sur $]5 ; 10[$ : elle est maximale pour $x = 5$."
+          }
         }
       ],
       "exercises": [
@@ -1659,6 +2027,30 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La dérivée change de signe en $5$, de plus à moins : le maximum de l’aire, $12$ centimètres carrés, est atteint pour $x = 5$."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l06_derivation_p07_relier",
+          "type": "match",
+          "prompt": "Extremums relatifs, fonction $g(x) = \\frac{x^3}{x - 1}$ et rectangle inscrit d'aire $\\frac{12}{5}x(2 - \\frac{x}{5})$ pour $0 < x < 10$ : relie chaque situation à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$f'$ positive, nulle en $x_0$, puis négative",
+              "right": "Maximum relatif en $x_0$"
+            },
+            {
+              "left": "$f'$ négative, nulle en $x_0$, puis positive",
+              "right": "Minimum relatif en $x_0$"
+            },
+            {
+              "left": "Minimum de $g$ atteint en $\\frac{3}{2}$",
+              "right": "$\\frac{27}{4}$"
+            },
+            {
+              "left": "Aire du rectangle inscrit",
+              "right": "Maximale pour $x = 5$"
+            }
+          ],
+          "explanation": "Plus puis moins : la fonction monte puis descend, c'est un maximum ; moins puis plus, un minimum. $g(\\frac{3}{2}) = \\frac{27/8}{1/2} = \\frac{27}{4}$. L'aire croît sur $]0 ; 5[$ puis décroît sur $]5 ; 10[$ : elle est maximale pour $x = 5$."
         }
       ]
     }

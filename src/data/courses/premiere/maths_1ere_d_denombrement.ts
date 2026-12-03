@@ -163,6 +163,38 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les éléments communs sont comptés dans $Card(A)$ et dans $Card(B)$ : on les retire une fois."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier réunion, intersection et effectifs",
+          "stepTheme": "Retenir : relier réunion, intersection et effectifs",
+          "stepBadge": "Retenir : relier réunion, intersection et effectifs",
+          "paragraphText": "Pour une réunion, on additionne puis on retire ce qui a été compté deux fois.\nAvant de continuer, vérifie que tu sais relier chaque élément à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l02_denombrement_p01_relier",
+            "type": "match",
+            "prompt": "$25$ élèves : $15$ font du handball, $10$ du basketball et $5$ les deux sports : relie chaque élément à sa valeur.",
+            "pairs": [
+              {
+                "left": "$Card(A \\cup B)$",
+                "right": "$Card(A) + Card(B) - Card(A \\cap B)$"
+              },
+              {
+                "left": "Élèves pratiquant au moins un sport",
+                "right": "$15 + 10 - 5 = 20$"
+              },
+              {
+                "left": "Élèves ne pratiquant aucun sport",
+                "right": "$25 - 20 = 5$"
+              },
+              {
+                "left": "Calcul $15 + 10$ sans correction",
+                "right": "Intersection comptée deux fois"
+              }
+            ],
+            "explanation": "Les $5$ élèves des deux sports sont dans les deux cardinaux : on les retire une fois, ce qui donne $20$ élèves sportifs. Il reste $25 - 20 = 5$ élèves sans sport."
+          }
         }
       ],
       "exercises": [
@@ -243,6 +275,30 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les éléments communs sont comptés dans $Card(A)$ et dans $Card(B)$ : on les retire une fois."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l02_denombrement_p01_relier",
+          "type": "match",
+          "prompt": "$25$ élèves : $15$ font du handball, $10$ du basketball et $5$ les deux sports : relie chaque élément à sa valeur.",
+          "pairs": [
+            {
+              "left": "$Card(A \\cup B)$",
+              "right": "$Card(A) + Card(B) - Card(A \\cap B)$"
+            },
+            {
+              "left": "Élèves pratiquant au moins un sport",
+              "right": "$15 + 10 - 5 = 20$"
+            },
+            {
+              "left": "Élèves ne pratiquant aucun sport",
+              "right": "$25 - 20 = 5$"
+            },
+            {
+              "left": "Calcul $15 + 10$ sans correction",
+              "right": "Intersection comptée deux fois"
+            }
+          ],
+          "explanation": "Les $5$ élèves des deux sports sont dans les deux cardinaux : on les retire une fois, ce qui donne $20$ élèves sportifs. Il reste $25 - 20 = 5$ élèves sans sport."
         }
       ]
     },
@@ -396,6 +452,38 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le complémentaire est défini « dans $E$ » : changer $E$ change le complémentaire."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier complémentaire et cardinaux",
+          "stepTheme": "Retenir : relier complémentaire et cardinaux",
+          "stepBadge": "Retenir : relier complémentaire et cardinaux",
+          "paragraphText": "Une partie et son complémentaire se partagent exactement l'ensemble de référence.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l02_denombrement_p02_relier",
+            "type": "match",
+            "prompt": "Partie $A$ d'un ensemble $E$ et son complémentaire $\\bar{A}$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$A \\cup \\bar{A}$",
+                "right": "$E$"
+              },
+              {
+                "left": "$A \\cap \\bar{A}$",
+                "right": "$\\emptyset$"
+              },
+              {
+                "left": "$Card(\\bar{A})$ si $Card(E) = 12$ et $Card(A) = 3$",
+                "right": "$9$"
+              },
+              {
+                "left": "Complémentaire des chiffres pairs dans $E$ des chiffres",
+                "right": "$\\{1 ; 3 ; 5 ; 7 ; 9\\}$"
+              }
+            ],
+            "explanation": "$A$ et $\\bar{A}$ ne se recoupent pas et recouvrent $E$, donc $Card(E) = Card(A) + Card(\\bar{A})$ : $12 - 3 = 9$. Dans $E = \\{0 ; 1 ; \\ldots ; 9\\}$, le complémentaire de $\\{0 ; 2 ; 4 ; 6 ; 8\\}$ est formé des chiffres impairs."
+          }
         }
       ],
       "exercises": [
@@ -476,6 +564,30 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le complémentaire est défini « dans $E$ » : changer $E$ change le complémentaire."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l02_denombrement_p02_relier",
+          "type": "match",
+          "prompt": "Partie $A$ d'un ensemble $E$ et son complémentaire $\\bar{A}$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$A \\cup \\bar{A}$",
+              "right": "$E$"
+            },
+            {
+              "left": "$A \\cap \\bar{A}$",
+              "right": "$\\emptyset$"
+            },
+            {
+              "left": "$Card(\\bar{A})$ si $Card(E) = 12$ et $Card(A) = 3$",
+              "right": "$9$"
+            },
+            {
+              "left": "Complémentaire des chiffres pairs dans $E$ des chiffres",
+              "right": "$\\{1 ; 3 ; 5 ; 7 ; 9\\}$"
+            }
+          ],
+          "explanation": "$A$ et $\\bar{A}$ ne se recoupent pas et recouvrent $E$, donc $Card(E) = Card(A) + Card(\\bar{A})$ : $12 - 3 = 9$. Dans $E = \\{0 ; 1 ; \\ldots ; 9\\}$, le complémentaire de $\\{0 ; 2 ; 4 ; 6 ; 8\\}$ est formé des chiffres impairs."
         }
       ]
     },
@@ -634,6 +746,38 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le premier élément $a$ est dans $A$ et le second $1$ est dans $B$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier produit cartésien et couples",
+          "stepTheme": "Retenir : relier produit cartésien et couples",
+          "stepBadge": "Retenir : relier produit cartésien et couples",
+          "paragraphText": "Pour un produit cartésien, on multiplie les cardinaux et l'ordre des éléments compte.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l02_denombrement_p03_relier",
+            "type": "match",
+            "prompt": "Produit cartésien $A \\times B$ de deux ensembles finis : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$Card(A \\times B)$",
+                "right": "$Card(A) \\times Card(B)$"
+              },
+              {
+                "left": "$A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$",
+                "right": "$12$ couples"
+              },
+              {
+                "left": "Ensembles de cardinaux $5$ et $8$",
+                "right": "$40$ couples"
+              },
+              {
+                "left": "$(a ; b)$ et $(b ; a)$",
+                "right": "Couples différents en général"
+              }
+            ],
+            "explanation": "$Card(A \\times B) = Card(A) \\times Card(B)$ : $3 \\times 4 = 12$ et $5 \\times 8 = 40$. Dans un couple, l'ordre compte : le premier élément vient de $A$, le second de $B$."
+          }
         }
       ],
       "exercises": [
@@ -714,6 +858,30 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le premier élément $a$ est dans $A$ et le second $1$ est dans $B$."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l02_denombrement_p03_relier",
+          "type": "match",
+          "prompt": "Produit cartésien $A \\times B$ de deux ensembles finis : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$Card(A \\times B)$",
+              "right": "$Card(A) \\times Card(B)$"
+            },
+            {
+              "left": "$A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$",
+              "right": "$12$ couples"
+            },
+            {
+              "left": "Ensembles de cardinaux $5$ et $8$",
+              "right": "$40$ couples"
+            },
+            {
+              "left": "$(a ; b)$ et $(b ; a)$",
+              "right": "Couples différents en général"
+            }
+          ],
+          "explanation": "$Card(A \\times B) = Card(A) \\times Card(B)$ : $3 \\times 4 = 12$ et $5 \\times 8 = 40$. Dans un couple, l'ordre compte : le premier élément vient de $A$, le second de $B$."
         }
       ]
     },
@@ -867,6 +1035,38 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Ce sont les quadruplets d’un ensemble à $10$ éléments : $10^4 = 10000$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier p-uplets et dénombrements",
+          "stepTheme": "Retenir : relier p-uplets et dénombrements",
+          "stepBadge": "Retenir : relier p-uplets et dénombrements",
+          "paragraphText": "Dans un $p$-uplet, l'ordre compte et un élément peut revenir.\nAvant de continuer, vérifie que tu sais relier chaque situation à son nombre, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l02_denombrement_p04_relier",
+            "type": "match",
+            "prompt": "$p$-uplets d'un ensemble fini, chiffres pris de $0$ à $9$ : relie chaque situation à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$p$-uplets d'un ensemble à $n$ éléments",
+                "right": "$n^p$"
+              },
+              {
+                "left": "Numéros de téléphone de $8$ chiffres",
+                "right": "$10^8$"
+              },
+              {
+                "left": "Codes secrets de $4$ chiffres",
+                "right": "$10^4 = 10\\ 000$"
+              },
+              {
+                "left": "Triplet $(4 ; 4 ; 0)$",
+                "right": "Valide : la répétition est permise"
+              }
+            ],
+            "explanation": "Chaque position offre $n$ choix, d'où $n^p$. Un numéro de $8$ chiffres est un $8$-uplet de $10$ chiffres, un code de $4$ chiffres un quadruplet. Un $p$-uplet peut répéter un élément, à condition que chaque composante soit dans $E$."
+          }
         }
       ],
       "exercises": [
@@ -947,6 +1147,30 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Ce sont les quadruplets d’un ensemble à $10$ éléments : $10^4 = 10000$."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l02_denombrement_p04_relier",
+          "type": "match",
+          "prompt": "$p$-uplets d'un ensemble fini, chiffres pris de $0$ à $9$ : relie chaque situation à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$p$-uplets d'un ensemble à $n$ éléments",
+              "right": "$n^p$"
+            },
+            {
+              "left": "Numéros de téléphone de $8$ chiffres",
+              "right": "$10^8$"
+            },
+            {
+              "left": "Codes secrets de $4$ chiffres",
+              "right": "$10^4 = 10\\ 000$"
+            },
+            {
+              "left": "Triplet $(4 ; 4 ; 0)$",
+              "right": "Valide : la répétition est permise"
+            }
+          ],
+          "explanation": "Chaque position offre $n$ choix, d'où $n^p$. Un numéro de $8$ chiffres est un $8$-uplet de $10$ chiffres, un code de $4$ chiffres un quadruplet. Un $p$-uplet peut répéter un élément, à condition que chaque composante soit dans $E$."
         }
       ]
     },
@@ -1100,6 +1324,38 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Choisir un arrangement d’un élément parmi $n$ revient à choisir cet élément : $n$ possibilités."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier arrangements et calculs",
+          "stepTheme": "Retenir : relier arrangements et calculs",
+          "stepBadge": "Retenir : relier arrangements et calculs",
+          "paragraphText": "Un arrangement : l'ordre compte, mais aucun élément ne se répète.\nAvant de continuer, vérifie que tu sais relier chaque élément à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l02_denombrement_p05_relier",
+            "type": "match",
+            "prompt": "Arrangements de $p$ éléments d'un ensemble à $n$ éléments : relie chaque élément à sa valeur ou à sa nature.",
+            "pairs": [
+              {
+                "left": "$A_n^p$",
+                "right": "$n(n - 1) \\ldots (n - p + 1)$"
+              },
+              {
+                "left": "$A_{10}^4$",
+                "right": "$10 \\times 9 \\times 8 \\times 7 = 5040$"
+              },
+              {
+                "left": "$A_7^5$",
+                "right": "$7 \\times 6 \\times 5 \\times 4 \\times 3 = 840$"
+              },
+              {
+                "left": "$(b ; 4 ; b)$",
+                "right": "Triplet mais pas arrangement"
+              }
+            ],
+            "explanation": "$A_n^p$ est le produit de $p$ entiers consécutifs dont le plus grand est $n$. $(b ; 4 ; b)$ répète $b$ : c'est un triplet, pas un arrangement. Par convention $A_n^0 = 1$, et $A_n^1 = n$."
+          }
         }
       ],
       "exercises": [
@@ -1180,6 +1436,30 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Choisir un arrangement d’un élément parmi $n$ revient à choisir cet élément : $n$ possibilités."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l02_denombrement_p05_relier",
+          "type": "match",
+          "prompt": "Arrangements de $p$ éléments d'un ensemble à $n$ éléments : relie chaque élément à sa valeur ou à sa nature.",
+          "pairs": [
+            {
+              "left": "$A_n^p$",
+              "right": "$n(n - 1) \\ldots (n - p + 1)$"
+            },
+            {
+              "left": "$A_{10}^4$",
+              "right": "$10 \\times 9 \\times 8 \\times 7 = 5040$"
+            },
+            {
+              "left": "$A_7^5$",
+              "right": "$7 \\times 6 \\times 5 \\times 4 \\times 3 = 840$"
+            },
+            {
+              "left": "$(b ; 4 ; b)$",
+              "right": "Triplet mais pas arrangement"
+            }
+          ],
+          "explanation": "$A_n^p$ est le produit de $p$ entiers consécutifs dont le plus grand est $n$. $(b ; 4 ; b)$ répète $b$ : c'est un triplet, pas un arrangement. Par convention $A_n^0 = 1$, et $A_n^1 = n$."
         }
       ]
     },
@@ -1338,6 +1618,38 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "$(6 ; 0 ; 1)$ contient chaque élément de l’ensemble exactement une fois."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier permutations et factorielles",
+          "stepTheme": "Retenir : relier permutations et factorielles",
+          "stepBadge": "Retenir : relier permutations et factorielles",
+          "paragraphText": "Une permutation range tous les éléments, chacun exactement une fois.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l02_denombrement_p06_relier",
+            "type": "match",
+            "prompt": "Permutations et factorielles, ensemble $\\{0 ; 1 ; 6\\}$ et lettres du mot KENDAL : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Mots formés avec les $6$ lettres de KENDAL",
+                "right": "$6! = 720$"
+              },
+              {
+                "left": "$A_n^p$ avec les factorielles",
+                "right": "$\\frac{n!}{(n - p)!}$"
+              },
+              {
+                "left": "$A_n^n$",
+                "right": "$n!$"
+              },
+              {
+                "left": "$(0 ; 0 ; 1)$",
+                "right": "Pas une permutation de $\\{0 ; 1 ; 6\\}$"
+              }
+            ],
+            "explanation": "Ranger $6$ lettres distinctes donne $6! = 720$ mots. $A_n^p = \\frac{n!}{(n - p)!}$ et $A_n^n = n!$. $(0 ; 0 ; 1)$ répète $0$ et oublie $6$ : ce n'est pas une permutation."
+          }
         }
       ],
       "exercises": [
@@ -1418,6 +1730,30 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "$(6 ; 0 ; 1)$ contient chaque élément de l’ensemble exactement une fois."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l02_denombrement_p06_relier",
+          "type": "match",
+          "prompt": "Permutations et factorielles, ensemble $\\{0 ; 1 ; 6\\}$ et lettres du mot KENDAL : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Mots formés avec les $6$ lettres de KENDAL",
+              "right": "$6! = 720$"
+            },
+            {
+              "left": "$A_n^p$ avec les factorielles",
+              "right": "$\\frac{n!}{(n - p)!}$"
+            },
+            {
+              "left": "$A_n^n$",
+              "right": "$n!$"
+            },
+            {
+              "left": "$(0 ; 0 ; 1)$",
+              "right": "Pas une permutation de $\\{0 ; 1 ; 6\\}$"
+            }
+          ],
+          "explanation": "Ranger $6$ lettres distinctes donne $6! = 720$ mots. $A_n^p = \\frac{n!}{(n - p)!}$ et $A_n^n = n!$. $(0 ; 0 ; 1)$ répète $0$ et oublie $6$ : ce n'est pas une permutation."
         }
       ]
     },
@@ -1576,6 +1912,38 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Un tirage simultané ne tient pas compte de l’ordre : c’est une combinaison."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier combinaisons et propriétés",
+          "stepTheme": "Retenir : relier combinaisons et propriétés",
+          "stepBadge": "Retenir : relier combinaisons et propriétés",
+          "paragraphText": "Une combinaison est un sous-ensemble : ni ordre, ni répétition.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l02_denombrement_p07_relier",
+            "type": "match",
+            "prompt": "Combinaisons de $p$ éléments parmi $n$, avec $0 < p < n$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$C_n^p$",
+                "right": "$\\frac{n!}{p!(n - p)!}$"
+              },
+              {
+                "left": "$C_{11}^5$",
+                "right": "$462$"
+              },
+              {
+                "left": "$C_n^{n - p}$",
+                "right": "Égal à $C_n^p$ par symétrie"
+              },
+              {
+                "left": "$C_{n - 1}^{p - 1} + C_{n - 1}^{p}$",
+                "right": "Égal à $C_n^p$ par Pascal"
+              }
+            ],
+            "explanation": "$C_n^p = \\frac{A_n^p}{p!}$ : on efface l'ordre. $C_{11}^5 = \\frac{11 \\times 10 \\times 9 \\times 8 \\times 7}{120} = 462$. Choisir $p$ éléments revient à choisir les $n - p$ restants (symétrie) ; la relation de Pascal construit le triangle."
+          }
         }
       ],
       "exercises": [
@@ -1656,6 +2024,30 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Un tirage simultané ne tient pas compte de l’ordre : c’est une combinaison."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l02_denombrement_p07_relier",
+          "type": "match",
+          "prompt": "Combinaisons de $p$ éléments parmi $n$, avec $0 < p < n$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$C_n^p$",
+              "right": "$\\frac{n!}{p!(n - p)!}$"
+            },
+            {
+              "left": "$C_{11}^5$",
+              "right": "$462$"
+            },
+            {
+              "left": "$C_n^{n - p}$",
+              "right": "Égal à $C_n^p$ par symétrie"
+            },
+            {
+              "left": "$C_{n - 1}^{p - 1} + C_{n - 1}^{p}$",
+              "right": "Égal à $C_n^p$ par Pascal"
+            }
+          ],
+          "explanation": "$C_n^p = \\frac{A_n^p}{p!}$ : on efface l'ordre. $C_{11}^5 = \\frac{11 \\times 10 \\times 9 \\times 8 \\times 7}{120} = 462$. Choisir $p$ éléments revient à choisir les $n - p$ restants (symétrie) ; la relation de Pascal construit le triangle."
         }
       ]
     },
@@ -1830,6 +2222,38 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Avec $16$ résultats contre $12$ et $6$, le tirage successif avec remise est le plus avantageux."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier types de tirages et modèles",
+          "stepTheme": "Retenir : relier types de tirages et modèles",
+          "stepBadge": "Retenir : relier types de tirages et modèles",
+          "paragraphText": "Le nombre de résultats dépend du type de tirage : simultané, sans remise ou avec remise.\nAvant de continuer, vérifie que tu sais relier chaque tirage à son modèle, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l02_denombrement_p08_relier",
+            "type": "match",
+            "prompt": "Tirages de $p$ éléments parmi $n$, puis binôme de Newton : relie chaque tirage ou développement à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Tirage simultané",
+                "right": "$C_n^p$ combinaisons"
+              },
+              {
+                "left": "Tirage successif sans remise",
+                "right": "$A_n^p$ arrangements"
+              },
+              {
+                "left": "Tirage successif avec remise",
+                "right": "$n^p$ listes"
+              },
+              {
+                "left": "Coefficients de $(3 + b)^4$",
+                "right": "$1$, $4$, $6$, $4$, $1$"
+              }
+            ],
+            "explanation": "Simultané : pas d'ordre, combinaison. Sans remise : ordre sans répétition, arrangement. Avec remise : $p$-uplet. Pour deux cartons parmi quatre : $6$, $12$ et $16$ résultats. Le binôme de Newton utilise les $C_4^k$ : $1$, $4$, $6$, $4$, $1$."
+          }
         }
       ],
       "exercises": [
@@ -1923,6 +2347,30 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Avec $16$ résultats contre $12$ et $6$, le tirage successif avec remise est le plus avantageux."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l02_denombrement_p08_relier",
+          "type": "match",
+          "prompt": "Tirages de $p$ éléments parmi $n$, puis binôme de Newton : relie chaque tirage ou développement à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Tirage simultané",
+              "right": "$C_n^p$ combinaisons"
+            },
+            {
+              "left": "Tirage successif sans remise",
+              "right": "$A_n^p$ arrangements"
+            },
+            {
+              "left": "Tirage successif avec remise",
+              "right": "$n^p$ listes"
+            },
+            {
+              "left": "Coefficients de $(3 + b)^4$",
+              "right": "$1$, $4$, $6$, $4$, $1$"
+            }
+          ],
+          "explanation": "Simultané : pas d'ordre, combinaison. Sans remise : ordre sans répétition, arrangement. Avec remise : $p$-uplet. Pour deux cartons parmi quatre : $6$, $12$ et $16$ résultats. Le binôme de Newton utilise les $C_4^k$ : $1$, $4$, $6$, $4$, $1$."
         }
       ]
     }
