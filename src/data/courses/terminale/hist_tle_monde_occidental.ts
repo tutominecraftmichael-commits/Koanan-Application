@@ -162,6 +162,38 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "L'Australie est une démocratie libérale capitaliste et développée."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le monde occidental",
+          "stepTheme": "Retenir : relier le monde occidental",
+          "stepBadge": "Retenir : relier le monde occidental",
+          "paragraphText": "L'Occident se définit par ses valeurs, pas par la carte.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p01_relier",
+            "type": "match",
+            "prompt": "Qu'est-ce que le monde occidental ? : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Monde occidental",
+                "right": "Démocratie libérale et capitalisme"
+              },
+              {
+                "left": "Pays occidentaux hors d'Europe",
+                "right": "Japon et Australie"
+              },
+              {
+                "left": "Adversaire pendant la guerre froide",
+                "right": "Le monde socialiste"
+              },
+              {
+                "left": "Idées qui pénètrent cet espace",
+                "right": "Libérales : liberté de l'individu"
+              }
+            ],
+            "explanation": "Le monde occidental réunit les pays riches qui partagent la démocratie libérale et le capitalisme : Amérique du Nord, Europe de l'Ouest, mais aussi Japon et Australie. Pendant la guerre froide, il s'opposait au monde socialiste. Il est pénétré d'idées libérales : liberté de l'individu et d'entreprendre."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "L'Australie est une démocratie libérale capitaliste et développée."
+        },
+        {
+          "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p01_relier",
+          "type": "match",
+          "prompt": "Qu'est-ce que le monde occidental ? : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Monde occidental",
+              "right": "Démocratie libérale et capitalisme"
+            },
+            {
+              "left": "Pays occidentaux hors d'Europe",
+              "right": "Japon et Australie"
+            },
+            {
+              "left": "Adversaire pendant la guerre froide",
+              "right": "Le monde socialiste"
+            },
+            {
+              "left": "Idées qui pénètrent cet espace",
+              "right": "Libérales : liberté de l'individu"
+            }
+          ],
+          "explanation": "Le monde occidental réunit les pays riches qui partagent la démocratie libérale et le capitalisme : Amérique du Nord, Europe de l'Ouest, mais aussi Japon et Australie. Pendant la guerre froide, il s'opposait au monde socialiste. Il est pénétré d'idées libérales : liberté de l'individu et d'entreprendre."
         }
       ]
     },
@@ -389,6 +445,38 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La démocratie vient d'Athènes ; le droit civil vient de Rome."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'héritage antique",
+          "stepTheme": "Retenir : relier l'héritage antique",
+          "stepBadge": "Retenir : relier l'héritage antique",
+          "paragraphText": "La Grèce, Rome et le christianisme ont légué des choses différentes.\nAvant de continuer, vérifie que tu sais relier chaque héritage à son origine, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p02_relier",
+            "type": "match",
+            "prompt": "L'héritage de la Grèce, de Rome et du christianisme : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "La Grèce (Athènes)",
+                "right": "La démocratie et la philosophie"
+              },
+              {
+                "left": "Rome",
+                "right": "Le droit et l'État"
+              },
+              {
+                "left": "Le judéo-christianisme",
+                "right": "Le monothéisme"
+              },
+              {
+                "left": "Clisthène",
+                "right": "Fonde la démocratie athénienne"
+              }
+            ],
+            "explanation": "La démocratie (dêmos, peuple ; kratos, pouvoir) naît à Athènes à la fin du VIe siècle avant J.-C., avec Clisthène ; Platon et Aristote fondent la philosophie. Rome lègue le droit civil et l'État. Le peuple juif crée le monothéisme ; le christianisme devient la religion dominante."
+          }
         }
       ],
       "exercises": [
@@ -469,6 +557,30 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La démocratie vient d'Athènes ; le droit civil vient de Rome."
+        },
+        {
+          "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p02_relier",
+          "type": "match",
+          "prompt": "L'héritage de la Grèce, de Rome et du christianisme : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "La Grèce (Athènes)",
+              "right": "La démocratie et la philosophie"
+            },
+            {
+              "left": "Rome",
+              "right": "Le droit et l'État"
+            },
+            {
+              "left": "Le judéo-christianisme",
+              "right": "Le monothéisme"
+            },
+            {
+              "left": "Clisthène",
+              "right": "Fonde la démocratie athénienne"
+            }
+          ],
+          "explanation": "La démocratie (dêmos, peuple ; kratos, pouvoir) naît à Athènes à la fin du VIe siècle avant J.-C., avec Clisthène ; Platon et Aristote fondent la philosophie. Rome lègue le droit civil et l'État. Le peuple juif crée le monothéisme ; le christianisme devient la religion dominante."
         }
       ]
     },
@@ -616,6 +728,38 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le libéralisme protège les libertés individuelles."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les révolutions modernes",
+          "stepTheme": "Retenir : relier les révolutions modernes",
+          "stepBadge": "Retenir : relier les révolutions modernes",
+          "paragraphText": "Trois pays font naître la démocratie libérale moderne.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p03_relier",
+            "type": "match",
+            "prompt": "L'héritage des temps modernes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Révolutions anglaises (XVIIe siècle)",
+                "right": "Le Parlement limite le roi"
+              },
+              {
+                "left": "1776",
+                "right": "Indépendance américaine"
+              },
+              {
+                "left": "1789",
+                "right": "Révolution française"
+              },
+              {
+                "left": "Libéralisme politique",
+                "right": "Défendre les libertés face au pouvoir"
+              }
+            ],
+            "explanation": "Au XVIIe siècle, les révolutions anglaises limitent le pouvoir du roi (Bill of Rights de 1689). En 1776, les colonies américaines proclament leur indépendance au nom de la liberté. En 1789, la Révolution française proclame la Déclaration des droits de l'homme. Le libéralisme politique défend les libertés de l'individu."
+          }
         }
       ],
       "exercises": [
@@ -696,6 +840,30 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le libéralisme protège les libertés individuelles."
+        },
+        {
+          "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p03_relier",
+          "type": "match",
+          "prompt": "L'héritage des temps modernes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Révolutions anglaises (XVIIe siècle)",
+              "right": "Le Parlement limite le roi"
+            },
+            {
+              "left": "1776",
+              "right": "Indépendance américaine"
+            },
+            {
+              "left": "1789",
+              "right": "Révolution française"
+            },
+            {
+              "left": "Libéralisme politique",
+              "right": "Défendre les libertés face au pouvoir"
+            }
+          ],
+          "explanation": "Au XVIIe siècle, les révolutions anglaises limitent le pouvoir du roi (Bill of Rights de 1689). En 1776, les colonies américaines proclament leur indépendance au nom de la liberté. En 1789, la Révolution française proclame la Déclaration des droits de l'homme. Le libéralisme politique défend les libertés de l'individu."
         }
       ]
     },
@@ -864,6 +1032,38 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La démocratie repose justement sur la séparation des pouvoirs."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les piliers de la démocratie",
+          "stepTheme": "Retenir : relier les piliers de la démocratie",
+          "stepBadge": "Retenir : relier les piliers de la démocratie",
+          "paragraphText": "Une démocratie libérale repose sur plusieurs piliers.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p04_relier",
+            "type": "match",
+            "prompt": "Les principes de la démocratie libérale : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Suffrage universel",
+                "right": "Vote de tous les citoyens adultes"
+              },
+              {
+                "left": "Pluralisme",
+                "right": "Plusieurs partis en concurrence"
+              },
+              {
+                "left": "Séparation des pouvoirs",
+                "right": "Exécutif, législatif, judiciaire distincts"
+              },
+              {
+                "left": "Constitution",
+                "right": "Loi fondamentale de l'État"
+              }
+            ],
+            "explanation": "La démocratie libérale repose sur la liberté, le suffrage universel (vote de tous les adultes), le pluralisme des partis, un Parlement qui vote les lois et contrôle le gouvernement, et la séparation des pouvoirs. La constitution est la loi fondamentale. Un président qui a tous les pouvoirs n'est pas démocratique."
+          }
         }
       ],
       "exercises": [
@@ -957,6 +1157,30 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La démocratie repose justement sur la séparation des pouvoirs."
+        },
+        {
+          "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p04_relier",
+          "type": "match",
+          "prompt": "Les principes de la démocratie libérale : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Suffrage universel",
+              "right": "Vote de tous les citoyens adultes"
+            },
+            {
+              "left": "Pluralisme",
+              "right": "Plusieurs partis en concurrence"
+            },
+            {
+              "left": "Séparation des pouvoirs",
+              "right": "Exécutif, législatif, judiciaire distincts"
+            },
+            {
+              "left": "Constitution",
+              "right": "Loi fondamentale de l'État"
+            }
+          ],
+          "explanation": "La démocratie libérale repose sur la liberté, le suffrage universel (vote de tous les adultes), le pluralisme des partis, un Parlement qui vote les lois et contrôle le gouvernement, et la séparation des pouvoirs. La constitution est la loi fondamentale. Un président qui a tous les pouvoirs n'est pas démocratique."
         }
       ]
     },
@@ -1104,6 +1328,38 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Un lobby cherche à influencer les décisions pour défendre ses intérêts."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les régimes politiques",
+          "stepTheme": "Retenir : relier les régimes politiques",
+          "stepBadge": "Retenir : relier les régimes politiques",
+          "paragraphText": "Les démocraties n'organisent pas toutes le pouvoir de la même façon.\nAvant de continuer, vérifie que tu sais relier chaque régime à un exemple, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p05_relier",
+            "type": "match",
+            "prompt": "Les régimes politiques des démocraties libérales : relie chaque régime à un exemple.",
+            "pairs": [
+              {
+                "left": "Régime présidentiel",
+                "right": "États-Unis"
+              },
+              {
+                "left": "Régime parlementaire",
+                "right": "Italie"
+              },
+              {
+                "left": "Monarchie parlementaire",
+                "right": "Royaume-Uni"
+              },
+              {
+                "left": "Régime semi-présidentiel",
+                "right": "France"
+              }
+            ],
+            "explanation": "Régime présidentiel (États-Unis) : le Parlement ne peut pas renverser le président. Régime parlementaire (Italie) : le gouvernement est responsable devant le Parlement. Monarchie parlementaire (Royaume-Uni, Japon) : le roi règne sans gouverner. La France est semi-présidentielle. Les lobbies sont une limite de la démocratie."
+          }
         }
       ],
       "exercises": [
@@ -1184,6 +1440,30 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Un lobby cherche à influencer les décisions pour défendre ses intérêts."
+        },
+        {
+          "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p05_relier",
+          "type": "match",
+          "prompt": "Les régimes politiques des démocraties libérales : relie chaque régime à un exemple.",
+          "pairs": [
+            {
+              "left": "Régime présidentiel",
+              "right": "États-Unis"
+            },
+            {
+              "left": "Régime parlementaire",
+              "right": "Italie"
+            },
+            {
+              "left": "Monarchie parlementaire",
+              "right": "Royaume-Uni"
+            },
+            {
+              "left": "Régime semi-présidentiel",
+              "right": "France"
+            }
+          ],
+          "explanation": "Régime présidentiel (États-Unis) : le Parlement ne peut pas renverser le président. Régime parlementaire (Italie) : le gouvernement est responsable devant le Parlement. Monarchie parlementaire (Royaume-Uni, Japon) : le roi règne sans gouverner. La France est semi-présidentielle. Les lobbies sont une limite de la démocratie."
         }
       ]
     },
@@ -1330,6 +1610,38 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le christianisme, sous ses différentes formes, reste majoritaire en Occident."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'économie occidentale",
+          "stepTheme": "Retenir : relier l'économie occidentale",
+          "stepBadge": "Retenir : relier l'économie occidentale",
+          "paragraphText": "Marché libre, consommation et christianisme marquent l'Occident.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p06_relier",
+            "type": "match",
+            "prompt": "Économie, société et culture occidentales : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Libéralisme économique",
+                "right": "Producteurs et consommateurs agissent librement"
+              },
+              {
+                "left": "Produit rare et très demandé",
+                "right": "Son prix monte"
+              },
+              {
+                "left": "L'entrepreneur capitaliste",
+                "right": "Possède les moyens de production"
+              },
+              {
+                "left": "Religion majoritaire en Occident",
+                "right": "Le christianisme"
+              }
+            ],
+            "explanation": "Le libéralisme économique laisse agir librement producteurs et consommateurs, selon la loi de l'offre et de la demande : un produit rare et très demandé voit son prix monter. L'entrepreneur possède les moyens de production et verse un salaire à l'ouvrier. Le christianisme est la religion majoritaire."
+          }
         }
       ],
       "exercises": [
@@ -1410,6 +1722,30 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le christianisme, sous ses différentes formes, reste majoritaire en Occident."
+        },
+        {
+          "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p06_relier",
+          "type": "match",
+          "prompt": "Économie, société et culture occidentales : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Libéralisme économique",
+              "right": "Producteurs et consommateurs agissent librement"
+            },
+            {
+              "left": "Produit rare et très demandé",
+              "right": "Son prix monte"
+            },
+            {
+              "left": "L'entrepreneur capitaliste",
+              "right": "Possède les moyens de production"
+            },
+            {
+              "left": "Religion majoritaire en Occident",
+              "right": "Le christianisme"
+            }
+          ],
+          "explanation": "Le libéralisme économique laisse agir librement producteurs et consommateurs, selon la loi de l'offre et de la demande : un produit rare et très demandé voit son prix monter. L'entrepreneur possède les moyens de production et verse un salaire à l'ouvrier. Le christianisme est la religion majoritaire."
         }
       ]
     },
@@ -1535,6 +1871,38 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Une bonne réponse reconnaît les atouts et les limites."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le sujet sur l'Occident",
+          "stepTheme": "Retenir : relier le sujet sur l'Occident",
+          "stepBadge": "Retenir : relier le sujet sur l'Occident",
+          "paragraphText": "Sur l'Occident, la bonne réponse reconnaît son influence et ses limites.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p07_relier",
+            "type": "match",
+            "prompt": "Entraînement : Lévi-Strauss (« Race et histoire », 1952) et la supériorité occidentale : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Un emprunt technique à l'Occident",
+                "right": "Le téléphone, Internet"
+              },
+              {
+                "left": "Nuance à l'influence occidentale",
+                "right": "Chaque peuple garde sa culture"
+              },
+              {
+                "left": "Gilets jaunes (2018-2019)",
+                "right": "Une dérive de la liberté de manifester"
+              },
+              {
+                "left": "La démocratie libérale",
+                "right": "Un bon modèle, mais pas parfait"
+              }
+            ],
+            "explanation": "Pour Lévi-Strauss, les civilisations empruntent à l'Occident ses techniques (téléphone, Internet) et son genre de vie. Mais chaque peuple garde sa culture, et d'autres sociétés émergent. Les violences des gilets jaunes montrent une dérive de la liberté de manifester : la démocratie libérale n'est pas parfaite."
+          }
         }
       ],
       "exercises": [
@@ -1602,6 +1970,30 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Une bonne réponse reconnaît les atouts et les limites."
+        },
+        {
+          "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p07_relier",
+          "type": "match",
+          "prompt": "Entraînement : Lévi-Strauss (« Race et histoire », 1952) et la supériorité occidentale : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Un emprunt technique à l'Occident",
+              "right": "Le téléphone, Internet"
+            },
+            {
+              "left": "Nuance à l'influence occidentale",
+              "right": "Chaque peuple garde sa culture"
+            },
+            {
+              "left": "Gilets jaunes (2018-2019)",
+              "right": "Une dérive de la liberté de manifester"
+            },
+            {
+              "left": "La démocratie libérale",
+              "right": "Un bon modèle, mais pas parfait"
+            }
+          ],
+          "explanation": "Pour Lévi-Strauss, les civilisations empruntent à l'Occident ses techniques (téléphone, Internet) et son genre de vie. Mais chaque peuple garde sa culture, et d'autres sociétés émergent. Les violences des gilets jaunes montrent une dérive de la liberté de manifester : la démocratie libérale n'est pas parfaite."
         }
       ]
     }

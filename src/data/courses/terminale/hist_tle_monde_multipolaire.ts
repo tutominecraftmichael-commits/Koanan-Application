@@ -161,6 +161,38 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La suprématie du dollar relève de la puissance économique ; l'armée et le budget du Pentagone relèvent de la puissance militaire, le siège au Conseil de sécurité de la puissance politique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'hyperpuissance américaine",
+          "stepTheme": "Retenir : relier l'hyperpuissance américaine",
+          "stepBadge": "Retenir : relier l'hyperpuissance américaine",
+          "paragraphText": "La puissance américaine touche tous les domaines.\nAvant de continuer, vérifie que tu sais relier chaque domaine à un exemple, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p01_relier",
+            "type": "match",
+            "prompt": "Les cinq domaines de l'hyperpuissance américaine : relie chaque domaine à un exemple.",
+            "pairs": [
+              {
+                "left": "Puissance militaire",
+                "right": "Premier budget de défense, le Pentagone"
+              },
+              {
+                "left": "Puissance économique",
+                "right": "Suprématie du dollar, Wall Street"
+              },
+              {
+                "left": "Puissance technologique",
+                "right": "Informatique et aérospatiale"
+              },
+              {
+                "left": "Puissance politique",
+                "right": "Membre permanent du Conseil de sécurité"
+              }
+            ],
+            "explanation": "Après 1991, les États-Unis sont la seule superpuissance. Militaire : première puissance nucléaire et armée la mieux équipée. Économique : dollar et Wall Street. Technologique : informatique, télécommunications, aérospatiale ; culturelle : cinéma et mode de vie. Politique : siège permanent au Conseil de sécurité."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La suprématie du dollar relève de la puissance économique ; l'armée et le budget du Pentagone relèvent de la puissance militaire, le siège au Conseil de sécurité de la puissance politique."
+        },
+        {
+          "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p01_relier",
+          "type": "match",
+          "prompt": "Les cinq domaines de l'hyperpuissance américaine : relie chaque domaine à un exemple.",
+          "pairs": [
+            {
+              "left": "Puissance militaire",
+              "right": "Premier budget de défense, le Pentagone"
+            },
+            {
+              "left": "Puissance économique",
+              "right": "Suprématie du dollar, Wall Street"
+            },
+            {
+              "left": "Puissance technologique",
+              "right": "Informatique et aérospatiale"
+            },
+            {
+              "left": "Puissance politique",
+              "right": "Membre permanent du Conseil de sécurité"
+            }
+          ],
+          "explanation": "Après 1991, les États-Unis sont la seule superpuissance. Militaire : première puissance nucléaire et armée la mieux équipée. Économique : dollar et Wall Street. Technologique : informatique, télécommunications, aérospatiale ; culturelle : cinéma et mode de vie. Politique : siège permanent au Conseil de sécurité."
         }
       ]
     },
@@ -390,6 +446,38 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le cours indique que le sentiment anti-américain grandit surtout dans les États arabes du Proche et du Moyen-Orient."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le gendarme du monde",
+          "stepTheme": "Retenir : relier le gendarme du monde",
+          "stepBadge": "Retenir : relier le gendarme du monde",
+          "paragraphText": "Dans les années 1990, les États-Unis interviennent partout.\nAvant de continuer, vérifie que tu sais relier chaque intervention à sa date, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p02_relier",
+            "type": "match",
+            "prompt": "Les États-Unis, gendarme du monde : relie chaque intervention à sa date.",
+            "pairs": [
+              {
+                "left": "Guerre du Golfe (Tempête du désert)",
+                "right": "1991"
+              },
+              {
+                "left": "Restore Hope en Somalie",
+                "right": "1993-1994"
+              },
+              {
+                "left": "Bosnie-Herzégovine, accords de Dayton",
+                "right": "1995"
+              },
+              {
+                "left": "Kosovo",
+                "right": "1999"
+              }
+            ],
+            "explanation": "Gendarme du monde : les États-Unis interviennent militairement, souvent sous couvert humanitaire. Golfe en 1991 après l'occupation du Koweït, Somalie en 1993-1994, Haïti en 1994, Bosnie en 1995 (accords de Dayton), Kosovo en 1999. Le sentiment anti-américain grandit, surtout au Moyen-Orient."
+          }
         }
       ],
       "exercises": [
@@ -470,6 +558,30 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cours indique que le sentiment anti-américain grandit surtout dans les États arabes du Proche et du Moyen-Orient."
+        },
+        {
+          "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p02_relier",
+          "type": "match",
+          "prompt": "Les États-Unis, gendarme du monde : relie chaque intervention à sa date.",
+          "pairs": [
+            {
+              "left": "Guerre du Golfe (Tempête du désert)",
+              "right": "1991"
+            },
+            {
+              "left": "Restore Hope en Somalie",
+              "right": "1993-1994"
+            },
+            {
+              "left": "Bosnie-Herzégovine, accords de Dayton",
+              "right": "1995"
+            },
+            {
+              "left": "Kosovo",
+              "right": "1999"
+            }
+          ],
+          "explanation": "Gendarme du monde : les États-Unis interviennent militairement, souvent sous couvert humanitaire. Golfe en 1991 après l'occupation du Koweït, Somalie en 1993-1994, Haïti en 1994, Bosnie en 1995 (accords de Dayton), Kosovo en 1999. Le sentiment anti-américain grandit, surtout au Moyen-Orient."
         }
       ]
     },
@@ -618,6 +730,38 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le livre définit le monde multipolaire comme une situation où plusieurs centres de pouvoirs influent et se concurrencent dans les relations internationales."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le tournant de 2001",
+          "stepTheme": "Retenir : relier le tournant de 2001",
+          "stepBadge": "Retenir : relier le tournant de 2001",
+          "paragraphText": "Le 11 septembre 2001 ouvre une nouvelle période.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p03_relier",
+            "type": "match",
+            "prompt": "L'affaiblissement du leadership américain après 2001 : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Attentats du 11 septembre 2001",
+                "right": "Ben Laden et Al-Qaïda"
+              },
+              {
+                "left": "Guerre préventive de 2003",
+                "right": "Contre le régime de Saddam Hussein"
+              },
+              {
+                "left": "Monde unipolaire",
+                "right": "1991-2001"
+              },
+              {
+                "left": "Monde multipolaire",
+                "right": "Plusieurs pôles d'influence"
+              }
+            ],
+            "explanation": "Les attentats du 11 septembre 2001 sont menés par Al-Qaïda d'Oussama Ben Laden. Les États-Unis ripostent, puis mènent en 2003 une guerre préventive contre l'Irak de Saddam Hussein. Le monde unipolaire (1991-2001) laisse place à un monde multipolaire, avec plusieurs pôles d'influence."
+          }
         }
       ],
       "exercises": [
@@ -698,6 +842,30 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le livre définit le monde multipolaire comme une situation où plusieurs centres de pouvoirs influent et se concurrencent dans les relations internationales."
+        },
+        {
+          "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p03_relier",
+          "type": "match",
+          "prompt": "L'affaiblissement du leadership américain après 2001 : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Attentats du 11 septembre 2001",
+              "right": "Ben Laden et Al-Qaïda"
+            },
+            {
+              "left": "Guerre préventive de 2003",
+              "right": "Contre le régime de Saddam Hussein"
+            },
+            {
+              "left": "Monde unipolaire",
+              "right": "1991-2001"
+            },
+            {
+              "left": "Monde multipolaire",
+              "right": "Plusieurs pôles d'influence"
+            }
+          ],
+          "explanation": "Les attentats du 11 septembre 2001 sont menés par Al-Qaïda d'Oussama Ben Laden. Les États-Unis ripostent, puis mènent en 2003 une guerre préventive contre l'Irak de Saddam Hussein. Le monde unipolaire (1991-2001) laisse place à un monde multipolaire, avec plusieurs pôles d'influence."
         }
       ]
     },
@@ -847,6 +1015,38 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Les dragons d'Asie sont la Corée du Sud, Taïwan, Singapour et Hong Kong (les tigres d'Asie sont la Thaïlande, la Malaisie, l'Indonésie, le Vietnam et les Philippines)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les nouveaux pôles",
+          "stepTheme": "Retenir : relier les nouveaux pôles",
+          "stepBadge": "Retenir : relier les nouveaux pôles",
+          "paragraphText": "De nouveaux regroupements pèsent dans le monde.\nAvant de continuer, vérifie que tu sais relier chaque organisation à sa date, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p04_relier",
+            "type": "match",
+            "prompt": "L'Union européenne, les BRICS et les autres pôles : relie chaque organisation à sa date de création.",
+            "pairs": [
+              {
+                "left": "Union européenne (traité de Maastricht)",
+                "right": "1992"
+              },
+              {
+                "left": "BRICS",
+                "right": "2006"
+              },
+              {
+                "left": "Organisation de coopération de Shanghai",
+                "right": "2001"
+              },
+              {
+                "left": "ASEAN Plus Trois",
+                "right": "1997"
+              }
+            ],
+            "explanation": "L'Union européenne naît du traité de Maastricht (1992) et compte 27 États depuis la sortie du Royaume-Uni en 2020 ; sa défense dépend encore beaucoup de l'OTAN. Les BRICS (Brésil, Russie, Inde, Chine, Afrique du Sud) datent de 2006, l'OCS de 2001, l'ASEAN Plus Trois de 1997."
+          }
         }
       ],
       "exercises": [
@@ -927,6 +1127,30 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les dragons d'Asie sont la Corée du Sud, Taïwan, Singapour et Hong Kong (les tigres d'Asie sont la Thaïlande, la Malaisie, l'Indonésie, le Vietnam et les Philippines)."
+        },
+        {
+          "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p04_relier",
+          "type": "match",
+          "prompt": "L'Union européenne, les BRICS et les autres pôles : relie chaque organisation à sa date de création.",
+          "pairs": [
+            {
+              "left": "Union européenne (traité de Maastricht)",
+              "right": "1992"
+            },
+            {
+              "left": "BRICS",
+              "right": "2006"
+            },
+            {
+              "left": "Organisation de coopération de Shanghai",
+              "right": "2001"
+            },
+            {
+              "left": "ASEAN Plus Trois",
+              "right": "1997"
+            }
+          ],
+          "explanation": "L'Union européenne naît du traité de Maastricht (1992) et compte 27 États depuis la sortie du Royaume-Uni en 2020 ; sa défense dépend encore beaucoup de l'OTAN. Les BRICS (Brésil, Russie, Inde, Chine, Afrique du Sud) datent de 2006, l'OCS de 2001, l'ASEAN Plus Trois de 1997."
         }
       ]
     },
@@ -1074,6 +1298,38 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le cours donne la Chine et la Russie comme les deux principaux rivaux des États-Unis dans le monde multipolaire."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la Russie et la Chine",
+          "stepTheme": "Retenir : relier la Russie et la Chine",
+          "stepBadge": "Retenir : relier la Russie et la Chine",
+          "paragraphText": "Deux grands rivaux des États-Unis.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p05_relier",
+            "type": "match",
+            "prompt": "La Russie et la Chine dans le monde multipolaire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Russie",
+                "right": "2e exportateur mondial d'armes (23 %)"
+              },
+              {
+                "left": "Chine",
+                "right": "2e puissance économique mondiale"
+              },
+              {
+                "left": "Soft Power",
+                "right": "Influence par l'attrait, sans la force"
+              },
+              {
+                "left": "Faiblesse politique de la Russie",
+                "right": "Pas de vrai contrepoids au pouvoir"
+              }
+            ],
+            "explanation": "La Russie, héritière de la superpuissance soviétique, est le 2e exportateur d'armes (23 %) et le 1er exportateur d'énergie ; elle a rompu avec le totalitarisme, mais sans vrai contrepoids au pouvoir présidentiel. La Chine, 2e puissance économique, s'impose par les marchés et le Soft Power. Elles coopèrent dans l'OCS."
+          }
         }
       ],
       "exercises": [
@@ -1154,6 +1410,30 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cours donne la Chine et la Russie comme les deux principaux rivaux des États-Unis dans le monde multipolaire."
+        },
+        {
+          "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p05_relier",
+          "type": "match",
+          "prompt": "La Russie et la Chine dans le monde multipolaire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Russie",
+              "right": "2e exportateur mondial d'armes (23 %)"
+            },
+            {
+              "left": "Chine",
+              "right": "2e puissance économique mondiale"
+            },
+            {
+              "left": "Soft Power",
+              "right": "Influence par l'attrait, sans la force"
+            },
+            {
+              "left": "Faiblesse politique de la Russie",
+              "right": "Pas de vrai contrepoids au pouvoir"
+            }
+          ],
+          "explanation": "La Russie, héritière de la superpuissance soviétique, est le 2e exportateur d'armes (23 %) et le 1er exportateur d'énergie ; elle a rompu avec le totalitarisme, mais sans vrai contrepoids au pouvoir présidentiel. La Chine, 2e puissance économique, s'impose par les marchés et le Soft Power. Elles coopèrent dans l'OCS."
         }
       ]
     },
@@ -1301,6 +1581,38 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le livre associe aux BRICS l'immensité des territoires avec des potentialités économiques énormes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les autres pôles",
+          "stepTheme": "Retenir : relier les autres pôles",
+          "stepBadge": "Retenir : relier les autres pôles",
+          "paragraphText": "Chaque pôle a ses forces et ses faiblesses.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p06_relier",
+            "type": "match",
+            "prompt": "L'Inde, le Brésil et le Moyen-Orient : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Inde",
+                "right": "Poids démographique et dynamisme économique"
+              },
+              {
+                "left": "Brésil",
+                "right": "Prédomine dans le MERCOSUR"
+              },
+              {
+                "left": "Moyen-Orient",
+                "right": "Instable : oppositions religieuses"
+              },
+              {
+                "left": "Union européenne",
+                "right": "Première puissance commerciale"
+              }
+            ],
+            "explanation": "L'Inde est émergente grâce à sa démographie et à son dynamisme économique. Le Brésil domine le MERCOSUR (1991) et agit en Haïti (MINUSTAH, 2004). Israël, l'Iran, la Turquie et l'Arabie Saoudite pèsent au Moyen-Orient, région instable. L'UE est la première puissance commerciale, les États-Unis la première militaire."
+          }
         }
       ],
       "exercises": [
@@ -1381,6 +1693,30 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le livre associe aux BRICS l'immensité des territoires avec des potentialités économiques énormes."
+        },
+        {
+          "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p06_relier",
+          "type": "match",
+          "prompt": "L'Inde, le Brésil et le Moyen-Orient : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Inde",
+              "right": "Poids démographique et dynamisme économique"
+            },
+            {
+              "left": "Brésil",
+              "right": "Prédomine dans le MERCOSUR"
+            },
+            {
+              "left": "Moyen-Orient",
+              "right": "Instable : oppositions religieuses"
+            },
+            {
+              "left": "Union européenne",
+              "right": "Première puissance commerciale"
+            }
+          ],
+          "explanation": "L'Inde est émergente grâce à sa démographie et à son dynamisme économique. Le Brésil domine le MERCOSUR (1991) et agit en Haïti (MINUSTAH, 2004). Israël, l'Iran, la Turquie et l'Arabie Saoudite pèsent au Moyen-Orient, région instable. L'UE est la première puissance commerciale, les États-Unis la première militaire."
         }
       ]
     }

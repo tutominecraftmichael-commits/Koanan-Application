@@ -163,6 +163,38 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le cours indique que les autochtones algériens sont mal représentés au Conseil de Gouvernement."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'Algérie coloniale",
+          "stepTheme": "Retenir : relier l'Algérie coloniale",
+          "stepBadge": "Retenir : relier l'Algérie coloniale",
+          "paragraphText": "L'Algérie n'est pas une colonie comme les autres : elle est rattachée à la France.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l03_algerie_independance_p01_relier",
+            "type": "match",
+            "prompt": "Le statut de l'Algérie coloniale : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "1830",
+                "right": "Conquête de l'Algérie"
+              },
+              {
+                "left": "1848",
+                "right": "Trois départements français"
+              },
+              {
+                "left": "Pieds-noirs",
+                "right": "Français installés en Algérie"
+              },
+              {
+                "left": "Colonie de peuplement",
+                "right": "Des Français s'y installent en nombre"
+              }
+            ],
+            "explanation": "L'Algérie est conquise en 1830. Le 9 décembre 1848, elle devient partie intégrante de la France, divisée en trois départements (Alger, Oran, Constantine). C'est une colonie de peuplement : environ un million de Pieds-noirs. Les Algériens vivent sous le code de l'indigénat, abrogé en 1944."
+          }
         }
       ],
       "exercises": [
@@ -243,6 +275,30 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cours indique que les autochtones algériens sont mal représentés au Conseil de Gouvernement."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l03_algerie_independance_p01_relier",
+          "type": "match",
+          "prompt": "Le statut de l'Algérie coloniale : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "1830",
+              "right": "Conquête de l'Algérie"
+            },
+            {
+              "left": "1848",
+              "right": "Trois départements français"
+            },
+            {
+              "left": "Pieds-noirs",
+              "right": "Français installés en Algérie"
+            },
+            {
+              "left": "Colonie de peuplement",
+              "right": "Des Français s'y installent en nombre"
+            }
+          ],
+          "explanation": "L'Algérie est conquise en 1830. Le 9 décembre 1848, elle devient partie intégrante de la France, divisée en trois départements (Alger, Oran, Constantine). C'est une colonie de peuplement : environ un million de Pieds-noirs. Les Algériens vivent sous le code de l'indigénat, abrogé en 1944."
         }
       ]
     },
@@ -391,6 +447,38 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Les colons possèdent les terres les plus fertiles et les meilleures ; les musulmans n'ont que les terres les moins fertiles."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les inégalités",
+          "stepTheme": "Retenir : relier les inégalités",
+          "stepBadge": "Retenir : relier les inégalités",
+          "paragraphText": "Deux populations vivent côte à côte, mais pas à égalité.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l03_algerie_independance_p02_relier",
+            "type": "match",
+            "prompt": "Les inégalités économiques et sociales en Algérie coloniale : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Musulmans autochtones",
+                "right": "Plus de huit millions, dans la misère"
+              },
+              {
+                "left": "Les colons",
+                "right": "Les terres les plus fertiles"
+              },
+              {
+                "left": "Après la Première Guerre mondiale",
+                "right": "Promesses d'égalité non tenues"
+              },
+              {
+                "left": "Naissance de la conscience nationale",
+                "right": "Intellectuels, ouvriers, anciens combattants"
+              }
+            ],
+            "explanation": "Les musulmans autochtones, plus de huit millions, vivent dans la misère, sur les terres les moins fertiles ; les colons ont les meilleures terres et des privilèges. La Première Guerre mondiale n'améliore rien. La conscience nationale naît chez les commerçants, les intellectuels, les ouvriers et les anciens combattants."
+          }
         }
       ],
       "exercises": [
@@ -471,6 +559,30 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les colons possèdent les terres les plus fertiles et les meilleures ; les musulmans n'ont que les terres les moins fertiles."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l03_algerie_independance_p02_relier",
+          "type": "match",
+          "prompt": "Les inégalités économiques et sociales en Algérie coloniale : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Musulmans autochtones",
+              "right": "Plus de huit millions, dans la misère"
+            },
+            {
+              "left": "Les colons",
+              "right": "Les terres les plus fertiles"
+            },
+            {
+              "left": "Après la Première Guerre mondiale",
+              "right": "Promesses d'égalité non tenues"
+            },
+            {
+              "left": "Naissance de la conscience nationale",
+              "right": "Intellectuels, ouvriers, anciens combattants"
+            }
+          ],
+          "explanation": "Les musulmans autochtones, plus de huit millions, vivent dans la misère, sur les terres les moins fertiles ; les colons ont les meilleures terres et des privilèges. La Première Guerre mondiale n'améliore rien. La conscience nationale naît chez les commerçants, les intellectuels, les ouvriers et les anciens combattants."
         }
       ]
     },
@@ -618,6 +730,38 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le Manifeste du peuple algérien du 10 février 1943 réclame la liberté et l'égalité absolue, ainsi que l'instruction gratuite et obligatoire."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les trois tendances",
+          "stepTheme": "Retenir : relier les trois tendances",
+          "stepBadge": "Retenir : relier les trois tendances",
+          "paragraphText": "Trois courants : identité, indépendance, assimilation.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l03_algerie_independance_p03_relier",
+            "type": "match",
+            "prompt": "Les trois tendances du nationalisme algérien : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ben Badis (Ouléma, 1931)",
+                "right": "Identité arabo-musulmane"
+              },
+              {
+                "left": "Messali Hadj",
+                "right": "Étoile Nord-africaine, puis PPA"
+              },
+              {
+                "left": "Ferhat Abbas",
+                "right": "D'abord l'assimilation"
+              },
+              {
+                "left": "Manifeste du peuple algérien",
+                "right": "10 février 1943"
+              }
+            ],
+            "explanation": "Les Ouléma de Ben Badis défendent l'identité arabo-musulmane : « L'Islam est ma religion, l'Arabe est ma langue, l'Algérie est ma patrie ». Messali Hadj (Étoile Nord-africaine 1927, PPA 1939, puis MTLD) réclame l'indépendance. Ferhat Abbas veut d'abord l'assimilation, puis publie le Manifeste du 10 février 1943."
+          }
         }
       ],
       "exercises": [
@@ -698,6 +842,30 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le Manifeste du peuple algérien du 10 février 1943 réclame la liberté et l'égalité absolue, ainsi que l'instruction gratuite et obligatoire."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l03_algerie_independance_p03_relier",
+          "type": "match",
+          "prompt": "Les trois tendances du nationalisme algérien : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ben Badis (Ouléma, 1931)",
+              "right": "Identité arabo-musulmane"
+            },
+            {
+              "left": "Messali Hadj",
+              "right": "Étoile Nord-africaine, puis PPA"
+            },
+            {
+              "left": "Ferhat Abbas",
+              "right": "D'abord l'assimilation"
+            },
+            {
+              "left": "Manifeste du peuple algérien",
+              "right": "10 février 1943"
+            }
+          ],
+          "explanation": "Les Ouléma de Ben Badis défendent l'identité arabo-musulmane : « L'Islam est ma religion, l'Arabe est ma langue, l'Algérie est ma patrie ». Messali Hadj (Étoile Nord-africaine 1927, PPA 1939, puis MTLD) réclame l'indépendance. Ferhat Abbas veut d'abord l'assimilation, puis publie le Manifeste du 10 février 1943."
         }
       ]
     },
@@ -846,6 +1014,38 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "FLN signifie Front de Libération Nationale et ALN Armée de Libération Nationale."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la radicalisation",
+          "stepTheme": "Retenir : relier la radicalisation",
+          "stepBadge": "Retenir : relier la radicalisation",
+          "paragraphText": "Une répression sanglante pousse les nationalistes vers les armes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l03_algerie_independance_p04_relier",
+            "type": "match",
+            "prompt": "La radicalisation et la création du FLN : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "8 mai 1945",
+                "right": "Manifestations de Sétif réprimées"
+              },
+              {
+                "left": "Statut du 20 septembre 1947",
+                "right": "Assemblée de 120 députés, deux collèges"
+              },
+              {
+                "left": "CRUA (mars 1954)",
+                "right": "Donne naissance au FLN"
+              },
+              {
+                "left": "ALN",
+                "right": "Branche armée du FLN"
+              }
+            ],
+            "explanation": "Le 8 mai 1945, les manifestations de Sétif sont réprimées : plus de 8 000 morts selon l'administration, bien plus selon les nationalistes. Le statut de 1947 crée une Assemblée de 120 députés élus par deux collèges inégaux. Le CRUA, créé en mars 1954, donne naissance au FLN et à sa branche armée, l'ALN."
+          }
         }
       ],
       "exercises": [
@@ -926,6 +1126,30 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "FLN signifie Front de Libération Nationale et ALN Armée de Libération Nationale."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l03_algerie_independance_p04_relier",
+          "type": "match",
+          "prompt": "La radicalisation et la création du FLN : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "8 mai 1945",
+              "right": "Manifestations de Sétif réprimées"
+            },
+            {
+              "left": "Statut du 20 septembre 1947",
+              "right": "Assemblée de 120 députés, deux collèges"
+            },
+            {
+              "left": "CRUA (mars 1954)",
+              "right": "Donne naissance au FLN"
+            },
+            {
+              "left": "ALN",
+              "right": "Branche armée du FLN"
+            }
+          ],
+          "explanation": "Le 8 mai 1945, les manifestations de Sétif sont réprimées : plus de 8 000 morts selon l'administration, bien plus selon les nationalistes. Le statut de 1947 crée une Assemblée de 120 députés élus par deux collèges inégaux. Le CRUA, créé en mars 1954, donne naissance au FLN et à sa branche armée, l'ALN."
         }
       ]
     },
@@ -1073,6 +1297,38 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le cours qualifie la guerre d'Algérie de guerre de libération nationale, menée par les nationalistes algériens."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la guerre d'Algérie",
+          "stepTheme": "Retenir : relier la guerre d'Algérie",
+          "stepBadge": "Retenir : relier la guerre d'Algérie",
+          "paragraphText": "Près de huit ans de guerre de libération nationale.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l03_algerie_independance_p05_relier",
+            "type": "match",
+            "prompt": "La guerre d'Algérie : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Toussaint rouge",
+                "right": "Nuit du 31 octobre au 1er novembre 1954"
+              },
+              {
+                "left": "Durée de la guerre",
+                "right": "Près de huit ans (1954-1962)"
+              },
+              {
+                "left": "Quadrillage et regroupement",
+                "right": "Méthodes de l'armée française"
+              },
+              {
+                "left": "13 mai 1958",
+                "right": "Comité de Salut Public à Alger"
+              }
+            ],
+            "explanation": "La guerre commence avec la Toussaint rouge (nuit du 31 octobre au 1er novembre 1954) et dure près de huit ans. La France, non conciliante, pratique le quadrillage et le regroupement des populations. Le 13 mai 1958, le Comité de Salut Public créé à Alger appelle de Gaulle, qui revient au pouvoir."
+          }
         }
       ],
       "exercises": [
@@ -1153,6 +1409,30 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cours qualifie la guerre d'Algérie de guerre de libération nationale, menée par les nationalistes algériens."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l03_algerie_independance_p05_relier",
+          "type": "match",
+          "prompt": "La guerre d'Algérie : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Toussaint rouge",
+              "right": "Nuit du 31 octobre au 1er novembre 1954"
+            },
+            {
+              "left": "Durée de la guerre",
+              "right": "Près de huit ans (1954-1962)"
+            },
+            {
+              "left": "Quadrillage et regroupement",
+              "right": "Méthodes de l'armée française"
+            },
+            {
+              "left": "13 mai 1958",
+              "right": "Comité de Salut Public à Alger"
+            }
+          ],
+          "explanation": "La guerre commence avec la Toussaint rouge (nuit du 31 octobre au 1er novembre 1954) et dure près de huit ans. La France, non conciliante, pratique le quadrillage et le regroupement des populations. Le 13 mai 1958, le Comité de Salut Public créé à Alger appelle de Gaulle, qui revient au pouvoir."
         }
       ]
     },
@@ -1302,6 +1582,38 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le référendum d'autodétermination du 1er juillet 1962 donne 90 % de « OUI » ; l'indépendance est proclamée le 3 juillet 1962."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier de Gaulle et Évian",
+          "stepTheme": "Retenir : relier de Gaulle et Évian",
+          "stepBadge": "Retenir : relier de Gaulle et Évian",
+          "paragraphText": "De Gaulle finit par négocier avec le FLN.\nAvant de continuer, vérifie que tu sais relier chaque date à son événement, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l03_algerie_independance_p06_relier",
+            "type": "match",
+            "prompt": "De Gaulle et les accords d'Évian : relie chaque date à son événement.",
+            "pairs": [
+              {
+                "left": "4 juin 1958",
+                "right": "« Algériens, je vous ai compris ! »"
+              },
+              {
+                "left": "Avril 1961",
+                "right": "Putsch contre l'indépendance"
+              },
+              {
+                "left": "18 mars 1962",
+                "right": "Accords d'Évian"
+              },
+              {
+                "left": "3 juillet 1962",
+                "right": "Indépendance de l'Algérie"
+              }
+            ],
+            "explanation": "Le 4 juin 1958, de Gaulle lance à Alger : « Algériens, je vous ai compris ! ». Le GPRA (octobre 1958) représente le FLN. La semaine des barricades (1960), l'OAS et le putsch d'avril 1961 s'opposent à l'indépendance. Accords d'Évian le 18 mars 1962, référendum le 1er juillet (90 % de oui), indépendance le 3 juillet."
+          }
         }
       ],
       "exercises": [
@@ -1382,6 +1694,30 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le référendum d'autodétermination du 1er juillet 1962 donne 90 % de « OUI » ; l'indépendance est proclamée le 3 juillet 1962."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l03_algerie_independance_p06_relier",
+          "type": "match",
+          "prompt": "De Gaulle et les accords d'Évian : relie chaque date à son événement.",
+          "pairs": [
+            {
+              "left": "4 juin 1958",
+              "right": "« Algériens, je vous ai compris ! »"
+            },
+            {
+              "left": "Avril 1961",
+              "right": "Putsch contre l'indépendance"
+            },
+            {
+              "left": "18 mars 1962",
+              "right": "Accords d'Évian"
+            },
+            {
+              "left": "3 juillet 1962",
+              "right": "Indépendance de l'Algérie"
+            }
+          ],
+          "explanation": "Le 4 juin 1958, de Gaulle lance à Alger : « Algériens, je vous ai compris ! ». Le GPRA (octobre 1958) représente le FLN. La semaine des barricades (1960), l'OAS et le putsch d'avril 1961 s'opposent à l'indépendance. Accords d'Évian le 18 mars 1962, référendum le 1er juillet (90 % de oui), indépendance le 3 juillet."
         }
       ]
     },
@@ -1531,6 +1867,38 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La conclusion du cours est que ce sont les nationalistes algériens qui ont conquis l'indépendance."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le bilan de l'indépendance",
+          "stepTheme": "Retenir : relier le bilan de l'indépendance",
+          "stepBadge": "Retenir : relier le bilan de l'indépendance",
+          "paragraphText": "L'indépendance a été conquise, à un prix très lourd.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l03_algerie_independance_p07_relier",
+            "type": "match",
+            "prompt": "L'indépendance de l'Algérie et son bilan : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Coût humain de la guerre",
+                "right": "Environ un million de morts algériens"
+              },
+              {
+                "left": "Référendum d'autodétermination",
+                "right": "1er juillet 1962, 90 % de oui"
+              },
+              {
+                "left": "Accords d'Évian, en résumé",
+                "right": "Cessez-le-feu et État souverain"
+              },
+              {
+                "left": "Qui a conquis l'indépendance ?",
+                "right": "Les nationalistes algériens"
+              }
+            ],
+            "explanation": "La guerre a coûté environ un million de morts algériens. Les accords d'Évian prévoient un cessez-le-feu, un État indépendant et souverain, et des garanties pour les Français d'Algérie. Le référendum du 1er juillet 1962 donne 90 % de oui. L'indépendance a été conquise par les nationalistes, pas octroyée."
+          }
         }
       ],
       "exercises": [
@@ -1611,6 +1979,30 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La conclusion du cours est que ce sont les nationalistes algériens qui ont conquis l'indépendance."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l03_algerie_independance_p07_relier",
+          "type": "match",
+          "prompt": "L'indépendance de l'Algérie et son bilan : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Coût humain de la guerre",
+              "right": "Environ un million de morts algériens"
+            },
+            {
+              "left": "Référendum d'autodétermination",
+              "right": "1er juillet 1962, 90 % de oui"
+            },
+            {
+              "left": "Accords d'Évian, en résumé",
+              "right": "Cessez-le-feu et État souverain"
+            },
+            {
+              "left": "Qui a conquis l'indépendance ?",
+              "right": "Les nationalistes algériens"
+            }
+          ],
+          "explanation": "La guerre a coûté environ un million de morts algériens. Les accords d'Évian prévoient un cessez-le-feu, un État indépendant et souverain, et des garanties pour les Français d'Algérie. Le référendum du 1er juillet 1962 donne 90 % de oui. L'indépendance a été conquise par les nationalistes, pas octroyée."
         }
       ]
     }

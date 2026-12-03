@@ -162,6 +162,38 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La doctrine Jdanov, présentée en septembre 1947 à Szklarska Poreba, est la riposte soviétique à la doctrine Truman et au plan Marshall."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la rupture de 1947",
+          "stepTheme": "Retenir : relier la rupture de 1947",
+          "stepBadge": "Retenir : relier la rupture de 1947",
+          "paragraphText": "En 1947, le monde se coupe en deux blocs.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t1_l02_bipolarisation_p01_relier",
+            "type": "match",
+            "prompt": "La rupture de 1947 : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Bipolarisation",
+                "right": "Monde divisé en deux blocs opposés"
+              },
+              {
+                "left": "Doctrine Truman",
+                "right": "12 mars 1947"
+              },
+              {
+                "left": "Plan Marshall",
+                "right": "5 juin 1947"
+              },
+              {
+                "left": "Doctrine Jdanov",
+                "right": "Septembre 1947"
+              }
+            ],
+            "explanation": "La bipolarisation divise le monde en deux blocs opposés. Le 12 mars 1947, la doctrine Truman veut arrêter l'expansion du communisme ; le 5 juin, le plan Marshall propose une aide économique à l'Europe. En septembre 1947, la doctrine Jdanov est la riposte soviétique."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La doctrine Jdanov, présentée en septembre 1947 à Szklarska Poreba, est la riposte soviétique à la doctrine Truman et au plan Marshall."
+        },
+        {
+          "id": "terminale_hg_histoire_t1_l02_bipolarisation_p01_relier",
+          "type": "match",
+          "prompt": "La rupture de 1947 : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Bipolarisation",
+              "right": "Monde divisé en deux blocs opposés"
+            },
+            {
+              "left": "Doctrine Truman",
+              "right": "12 mars 1947"
+            },
+            {
+              "left": "Plan Marshall",
+              "right": "5 juin 1947"
+            },
+            {
+              "left": "Doctrine Jdanov",
+              "right": "Septembre 1947"
+            }
+          ],
+          "explanation": "La bipolarisation divise le monde en deux blocs opposés. Le 12 mars 1947, la doctrine Truman veut arrêter l'expansion du communisme ; le 5 juin, le plan Marshall propose une aide économique à l'Europe. En septembre 1947, la doctrine Jdanov est la riposte soviétique."
         }
       ]
     },
@@ -391,6 +447,38 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L'OTAN est la principale organisation militaire du bloc occidental (le Pacte de Varsovie est celle du bloc de l'Est)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les organisations des blocs",
+          "stepTheme": "Retenir : relier les organisations des blocs",
+          "stepBadge": "Retenir : relier les organisations des blocs",
+          "paragraphText": "Chaque bloc a son alliance militaire et son organisation économique.\nAvant de continuer, vérifie que tu sais relier chaque organisation à sa date, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t1_l02_bipolarisation_p02_relier",
+            "type": "match",
+            "prompt": "La structuration des deux blocs : relie chaque organisation à sa date de création.",
+            "pairs": [
+              {
+                "left": "OTAN",
+                "right": "4 avril 1949"
+              },
+              {
+                "left": "Pacte de Varsovie",
+                "right": "14 mai 1955"
+              },
+              {
+                "left": "CAEM (COMECON)",
+                "right": "25 janvier 1949"
+              },
+              {
+                "left": "OCDE",
+                "right": "1961"
+              }
+            ],
+            "explanation": "À l'Ouest : l'OTAN (traité de Washington, 4 avril 1949) est l'alliance militaire, l'OCDE (1961) l'organisation économique. À l'Est : le Pacte de Varsovie (14 mai 1955) est l'alliance militaire, le CAEM ou COMECON (25 janvier 1949) l'organisation économique."
+          }
         }
       ],
       "exercises": [
@@ -471,6 +559,30 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L'OTAN est la principale organisation militaire du bloc occidental (le Pacte de Varsovie est celle du bloc de l'Est)."
+        },
+        {
+          "id": "terminale_hg_histoire_t1_l02_bipolarisation_p02_relier",
+          "type": "match",
+          "prompt": "La structuration des deux blocs : relie chaque organisation à sa date de création.",
+          "pairs": [
+            {
+              "left": "OTAN",
+              "right": "4 avril 1949"
+            },
+            {
+              "left": "Pacte de Varsovie",
+              "right": "14 mai 1955"
+            },
+            {
+              "left": "CAEM (COMECON)",
+              "right": "25 janvier 1949"
+            },
+            {
+              "left": "OCDE",
+              "right": "1961"
+            }
+          ],
+          "explanation": "À l'Ouest : l'OTAN (traité de Washington, 4 avril 1949) est l'alliance militaire, l'OCDE (1961) l'organisation économique. À l'Est : le Pacte de Varsovie (14 mai 1955) est l'alliance militaire, le CAEM ou COMECON (25 janvier 1949) l'organisation économique."
         }
       ]
     },
@@ -620,6 +732,38 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le cours indique que le secrétaire général de l'ONU, U Thant, a joué un rôle efficace de médiateur dans la crise de Cuba."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier Berlin et Cuba",
+          "stepTheme": "Retenir : relier Berlin et Cuba",
+          "stepBadge": "Retenir : relier Berlin et Cuba",
+          "paragraphText": "Deux villes, une île : trois crises majeures.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t1_l02_bipolarisation_p03_relier",
+            "type": "match",
+            "prompt": "Les crises de Berlin et de Cuba : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Blocus de Berlin (1948-1949)",
+                "right": "Les Occidentaux répondent par un pont aérien"
+              },
+              {
+                "left": "23 mai 1949",
+                "right": "Naissance de la RFA"
+              },
+              {
+                "left": "13 août 1961",
+                "right": "Construction du mur de Berlin"
+              },
+              {
+                "left": "Crise de Cuba",
+                "right": "Des fusées soviétiques sur l'île"
+              }
+            ],
+            "explanation": "En juin 1948, Staline coupe les accès à Berlin-Ouest : les Occidentaux répondent par un pont aérien. En 1949 naissent la RFA (23 mai) puis la RDA. Pour arrêter la fuite des Allemands de l'Est, le mur est construit le 13 août 1961. En 1962, l'installation de fusées soviétiques à Cuba provoque un blocus américain."
+          }
         }
       ],
       "exercises": [
@@ -700,6 +844,30 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cours indique que le secrétaire général de l'ONU, U Thant, a joué un rôle efficace de médiateur dans la crise de Cuba."
+        },
+        {
+          "id": "terminale_hg_histoire_t1_l02_bipolarisation_p03_relier",
+          "type": "match",
+          "prompt": "Les crises de Berlin et de Cuba : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Blocus de Berlin (1948-1949)",
+              "right": "Les Occidentaux répondent par un pont aérien"
+            },
+            {
+              "left": "23 mai 1949",
+              "right": "Naissance de la RFA"
+            },
+            {
+              "left": "13 août 1961",
+              "right": "Construction du mur de Berlin"
+            },
+            {
+              "left": "Crise de Cuba",
+              "right": "Des fusées soviétiques sur l'île"
+            }
+          ],
+          "explanation": "En juin 1948, Staline coupe les accès à Berlin-Ouest : les Occidentaux répondent par un pont aérien. En 1949 naissent la RFA (23 mai) puis la RDA. Pour arrêter la fuite des Allemands de l'Est, le mur est construit le 13 août 1961. En 1962, l'installation de fusées soviétiques à Cuba provoque un blocus américain."
         }
       ]
     },
@@ -850,6 +1018,38 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Nixon se rend à Pékin en février 1972, dans le cadre de sa « diplomatie triangulaire » entre Washington, Pékin et Moscou."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la détente",
+          "stepTheme": "Retenir : relier la détente",
+          "stepBadge": "Retenir : relier la détente",
+          "paragraphText": "Les deux Grands apprennent à vivre ensemble.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t1_l02_bipolarisation_p04_relier",
+            "type": "match",
+            "prompt": "La coexistence pacifique et la détente : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Coexistence pacifique",
+                "right": "Chaque camp accepte l'existence de l'autre"
+              },
+              {
+                "left": "XXe congrès du PCUS",
+                "right": "Février 1956"
+              },
+              {
+                "left": "Traité de Moscou (août 1963)",
+                "right": "Interdit les essais nucléaires atmosphériques"
+              },
+              {
+                "left": "SALT 1",
+                "right": "Accords de désarmement de mai 1972"
+              }
+            ],
+            "explanation": "La coexistence pacifique, élaborée au XXe congrès du PCUS (février 1956), fait accepter l'existence de l'autre camp. Le traité de Moscou (août 1963) interdit les essais nucléaires dans l'atmosphère et sous la mer. Les accords SALT 1 (mai 1972) limitent les armements. Le téléphone rouge facilite le dialogue."
+          }
         }
       ],
       "exercises": [
@@ -930,6 +1130,30 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Nixon se rend à Pékin en février 1972, dans le cadre de sa « diplomatie triangulaire » entre Washington, Pékin et Moscou."
+        },
+        {
+          "id": "terminale_hg_histoire_t1_l02_bipolarisation_p04_relier",
+          "type": "match",
+          "prompt": "La coexistence pacifique et la détente : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Coexistence pacifique",
+              "right": "Chaque camp accepte l'existence de l'autre"
+            },
+            {
+              "left": "XXe congrès du PCUS",
+              "right": "Février 1956"
+            },
+            {
+              "left": "Traité de Moscou (août 1963)",
+              "right": "Interdit les essais nucléaires atmosphériques"
+            },
+            {
+              "left": "SALT 1",
+              "right": "Accords de désarmement de mai 1972"
+            }
+          ],
+          "explanation": "La coexistence pacifique, élaborée au XXe congrès du PCUS (février 1956), fait accepter l'existence de l'autre camp. Le traité de Moscou (août 1963) interdit les essais nucléaires dans l'atmosphère et sous la mer. Les accords SALT 1 (mai 1972) limitent les armements. Le téléphone rouge facilite le dialogue."
         }
       ]
     },
@@ -1080,6 +1304,38 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le 30 avril 1975, les troupes nord-vietnamiennes s'emparent de Saïgon ; la réunification est ratifiée en 1976."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la guerre du Vietnam",
+          "stepTheme": "Retenir : relier la guerre du Vietnam",
+          "stepBadge": "Retenir : relier la guerre du Vietnam",
+          "paragraphText": "Une guerre qui contrarie la détente pendant vingt ans.\nAvant de continuer, vérifie que tu sais relier chaque date à son événement, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t1_l02_bipolarisation_p05_relier",
+            "type": "match",
+            "prompt": "La deuxième guerre du Vietnam : relie chaque date à son événement.",
+            "pairs": [
+              {
+                "left": "1954",
+                "right": "Accords de Genève : partage au 17e parallèle"
+              },
+              {
+                "left": "1968",
+                "right": "Offensive du Têt"
+              },
+              {
+                "left": "1973",
+                "right": "Accords de Paris"
+              },
+              {
+                "left": "30 avril 1975",
+                "right": "Chute de Saïgon"
+              }
+            ],
+            "explanation": "Les accords de Genève (1954) partagent le Vietnam au 17e parallèle. Le FNL naît en 1960, l'incident du golfe du Tonkin (1964) lance l'escalade, l'offensive du Têt frappe le Sud en 1968. Nixon lance la vietnamisation en 1969 ; les accords de Paris (1973) permettent le retrait américain. Saïgon tombe le 30 avril 1975."
+          }
         }
       ],
       "exercises": [
@@ -1160,6 +1416,30 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le 30 avril 1975, les troupes nord-vietnamiennes s'emparent de Saïgon ; la réunification est ratifiée en 1976."
+        },
+        {
+          "id": "terminale_hg_histoire_t1_l02_bipolarisation_p05_relier",
+          "type": "match",
+          "prompt": "La deuxième guerre du Vietnam : relie chaque date à son événement.",
+          "pairs": [
+            {
+              "left": "1954",
+              "right": "Accords de Genève : partage au 17e parallèle"
+            },
+            {
+              "left": "1968",
+              "right": "Offensive du Têt"
+            },
+            {
+              "left": "1973",
+              "right": "Accords de Paris"
+            },
+            {
+              "left": "30 avril 1975",
+              "right": "Chute de Saïgon"
+            }
+          ],
+          "explanation": "Les accords de Genève (1954) partagent le Vietnam au 17e parallèle. Le FNL naît en 1960, l'incident du golfe du Tonkin (1964) lance l'escalade, l'offensive du Têt frappe le Sud en 1968. Nixon lance la vietnamisation en 1969 ; les accords de Paris (1973) permettent le retrait américain. Saïgon tombe le 30 avril 1975."
         }
       ]
     },
@@ -1310,6 +1590,38 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Boris Eltsine crée la CEI le 21 décembre 1991, regroupant 11 des anciennes républiques soviétiques."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la fin de l'URSS",
+          "stepTheme": "Retenir : relier la fin de l'URSS",
+          "stepBadge": "Retenir : relier la fin de l'URSS",
+          "paragraphText": "Les réformes de Gorbatchev voulaient sauver le communisme.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t1_l02_bipolarisation_p06_relier",
+            "type": "match",
+            "prompt": "La désagrégation de l'URSS : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Perestroïka",
+                "right": "Restructuration économique"
+              },
+              {
+                "left": "Glasnost",
+                "right": "Transparence"
+              },
+              {
+                "left": "Doctrine Brejnev",
+                "right": "Souveraineté limitée des pays de l'Est"
+              },
+              {
+                "left": "18-23 août 1991",
+                "right": "Putsch manqué des conservateurs"
+              }
+            ],
+            "explanation": "Gorbatchev lance la perestroïka (restructuration économique) et la glasnost (transparence). Dès 1987, il abandonne la doctrine Brejnev de souveraineté limitée : l'Europe de l'Est se libère. Le putsch des conservateurs (18-23 août 1991) échoue ; les républiques proclament leur indépendance et l'URSS disparaît fin 1991."
+          }
         }
       ],
       "exercises": [
@@ -1390,6 +1702,30 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Boris Eltsine crée la CEI le 21 décembre 1991, regroupant 11 des anciennes républiques soviétiques."
+        },
+        {
+          "id": "terminale_hg_histoire_t1_l02_bipolarisation_p06_relier",
+          "type": "match",
+          "prompt": "La désagrégation de l'URSS : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Perestroïka",
+              "right": "Restructuration économique"
+            },
+            {
+              "left": "Glasnost",
+              "right": "Transparence"
+            },
+            {
+              "left": "Doctrine Brejnev",
+              "right": "Souveraineté limitée des pays de l'Est"
+            },
+            {
+              "left": "18-23 août 1991",
+              "right": "Putsch manqué des conservateurs"
+            }
+          ],
+          "explanation": "Gorbatchev lance la perestroïka (restructuration économique) et la glasnost (transparence). Dès 1987, il abandonne la doctrine Brejnev de souveraineté limitée : l'Europe de l'Est se libère. Le putsch des conservateurs (18-23 août 1991) échoue ; les républiques proclament leur indépendance et l'URSS disparaît fin 1991."
         }
       ]
     },
@@ -1538,6 +1874,38 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Après la disparition de l'URSS, la Russie, l'Ukraine, le Kazakhstan et le Belarus (Biélorussie), les quatre États de la CEI détenant des armes nucléaires, adhèrent en mai 1992 au traité START."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le monde unipolaire",
+          "stepTheme": "Retenir : relier le monde unipolaire",
+          "stepBadge": "Retenir : relier le monde unipolaire",
+          "paragraphText": "Après 1991, une seule superpuissance domine.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t1_l02_bipolarisation_p07_relier",
+            "type": "match",
+            "prompt": "Un monde unipolaire dominé par les États-Unis : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Guerre froide",
+                "right": "1947-1991"
+              },
+              {
+                "left": "Monde unipolaire",
+                "right": "Dominé par une seule puissance"
+              },
+              {
+                "left": "Guerres du Golfe ou d'Irak",
+                "right": "1991 et 2003"
+              },
+              {
+                "left": "CEI",
+                "right": "Communauté des États Indépendants"
+              }
+            ],
+            "explanation": "La guerre froide dure de 1947 à 1991. Après la disparition de l'URSS, le monde devient unipolaire : les États-Unis sont la seule hyperpuissance et interviennent, par exemple dans les guerres du Golfe ou d'Irak (1991, 2003). Les anciennes républiques soviétiques forment la CEI."
+          }
         }
       ],
       "exercises": [
@@ -1618,6 +1986,30 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Après la disparition de l'URSS, la Russie, l'Ukraine, le Kazakhstan et le Belarus (Biélorussie), les quatre États de la CEI détenant des armes nucléaires, adhèrent en mai 1992 au traité START."
+        },
+        {
+          "id": "terminale_hg_histoire_t1_l02_bipolarisation_p07_relier",
+          "type": "match",
+          "prompt": "Un monde unipolaire dominé par les États-Unis : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Guerre froide",
+              "right": "1947-1991"
+            },
+            {
+              "left": "Monde unipolaire",
+              "right": "Dominé par une seule puissance"
+            },
+            {
+              "left": "Guerres du Golfe ou d'Irak",
+              "right": "1991 et 2003"
+            },
+            {
+              "left": "CEI",
+              "right": "Communauté des États Indépendants"
+            }
+          ],
+          "explanation": "La guerre froide dure de 1947 à 1991. Après la disparition de l'URSS, le monde devient unipolaire : les États-Unis sont la seule hyperpuissance et interviennent, par exemple dans les guerres du Golfe ou d'Irak (1991, 2003). Les anciennes républiques soviétiques forment la CEI."
         }
       ]
     }
