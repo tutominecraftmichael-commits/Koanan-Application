@@ -162,6 +162,38 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La biographie de la leçon explique cet éloignement par son opposition au régime du parti unique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'auteur et l'œuvre",
+          "stepTheme": "Retenir : relier l'auteur et l'œuvre",
+          "stepBadge": "Retenir : relier l'auteur et l'œuvre",
+          "paragraphText": "L'introduction présente l'auteur, puis l'œuvre, sa date et son style.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p01_relier",
+            "type": "match",
+            "prompt": "« Les soleils des indépendances » d'Ahmadou Kourouma : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Date de publication du roman",
+                "right": "1968"
+              },
+              {
+                "left": "Style du roman",
+                "right": "Transcription du malinké"
+              },
+              {
+                "left": "Ce que le roman dénonce",
+                "right": "Déchéance, misère, déceptions"
+              },
+              {
+                "left": "« Allah n'est pas obligé »",
+                "right": "Un autre roman de Kourouma, de 2000"
+              }
+            ],
+            "explanation": "« Les soleils des indépendances » paraît en 1968. Son originalité vient notamment de la transcription du malinké. Il dénonce la déchéance physique et morale, la misère et les déceptions nées des indépendances. Ne le confonds pas avec « Allah n'est pas obligé » (2000)."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La biographie de la leçon explique cet éloignement par son opposition au régime du parti unique."
+        },
+        {
+          "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p01_relier",
+          "type": "match",
+          "prompt": "« Les soleils des indépendances » d'Ahmadou Kourouma : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Date de publication du roman",
+              "right": "1968"
+            },
+            {
+              "left": "Style du roman",
+              "right": "Transcription du malinké"
+            },
+            {
+              "left": "Ce que le roman dénonce",
+              "right": "Déchéance, misère, déceptions"
+            },
+            {
+              "left": "« Allah n'est pas obligé »",
+              "right": "Un autre roman de Kourouma, de 2000"
+            }
+          ],
+          "explanation": "« Les soleils des indépendances » paraît en 1968. Son originalité vient notamment de la transcription du malinké. Il dénonce la déchéance physique et morale, la misère et les déceptions nées des indépendances. Ne le confonds pas avec « Allah n'est pas obligé » (2000)."
         }
       ]
     },
@@ -390,6 +446,38 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est la première phrase du contexte historique et littéraire de l'œuvre."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le contexte et l'axe d'étude",
+          "stepTheme": "Retenir : relier le contexte et l'axe d'étude",
+          "stepBadge": "Retenir : relier le contexte et l'axe d'étude",
+          "paragraphText": "Le roman naît d'un espoir déçu.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p02_relier",
+            "type": "match",
+            "prompt": "Contexte historique et axe d'étude des « Soleils des indépendances » : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Néocolonialisme",
+                "right": "Nouvelle forme de colonisation"
+              },
+              {
+                "left": "Les indépendances, à l'annonce",
+                "right": "Un espoir"
+              },
+              {
+                "left": "Les indépendances, une fois acquises",
+                "right": "Le déchantement"
+              },
+              {
+                "left": "Arme du roman contre ce pouvoir",
+                "right": "La satire"
+              }
+            ],
+            "explanation": "Les indépendances ont d'abord été un espoir d'émancipation. Puis les peuples ont déchanté devant un nouveau pouvoir plus répressif : le néocolonialisme. Le roman ne célèbre pas les indépendances : il les dénonce par la satire, et c'est l'axe de toute l'étude."
+          }
         }
       ],
       "exercises": [
@@ -470,6 +558,30 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est la première phrase du contexte historique et littéraire de l'œuvre."
+        },
+        {
+          "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p02_relier",
+          "type": "match",
+          "prompt": "Contexte historique et axe d'étude des « Soleils des indépendances » : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Néocolonialisme",
+              "right": "Nouvelle forme de colonisation"
+            },
+            {
+              "left": "Les indépendances, à l'annonce",
+              "right": "Un espoir"
+            },
+            {
+              "left": "Les indépendances, une fois acquises",
+              "right": "Le déchantement"
+            },
+            {
+              "left": "Arme du roman contre ce pouvoir",
+              "right": "La satire"
+            }
+          ],
+          "explanation": "Les indépendances ont d'abord été un espoir d'émancipation. Puis les peuples ont déchanté devant un nouveau pouvoir plus répressif : le néocolonialisme. Le roman ne célèbre pas les indépendances : il les dénonce par la satire, et c'est l'axe de toute l'étude."
         }
       ]
     },
@@ -617,6 +729,38 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "C'est l'exemple donné dans la partie sur le personnage dans un roman."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier roman et personnage",
+          "stepTheme": "Retenir : relier roman et personnage",
+          "stepBadge": "Retenir : relier roman et personnage",
+          "paragraphText": "Le roman imite la réalité avec des êtres de papier.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p03_relier",
+            "type": "match",
+            "prompt": "Le genre romanesque : le roman et le personnage : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Roman",
+                "right": "Genre d'imagination en prose"
+              },
+              {
+                "left": "Personnage",
+                "right": "Être de papier, en principe fictif"
+              },
+              {
+                "left": "Principal, secondaire, comparse",
+                "right": "Types de personnages"
+              },
+              {
+                "left": "Personnage d'un récit de vie de l'auteur",
+                "right": "Il peut être réel"
+              }
+            ],
+            "explanation": "Le roman est un genre d'imagination en prose qui imite la réalité. Le personnage est un être de papier, fictif en principe, qui oriente l'intrigue ; il peut être principal, secondaire ou comparse. Il peut aussi être réel quand l'auteur raconte sa propre vie."
+          }
         }
       ],
       "exercises": [
@@ -697,6 +841,30 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "C'est l'exemple donné dans la partie sur le personnage dans un roman."
+        },
+        {
+          "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p03_relier",
+          "type": "match",
+          "prompt": "Le genre romanesque : le roman et le personnage : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Roman",
+              "right": "Genre d'imagination en prose"
+            },
+            {
+              "left": "Personnage",
+              "right": "Être de papier, en principe fictif"
+            },
+            {
+              "left": "Principal, secondaire, comparse",
+              "right": "Types de personnages"
+            },
+            {
+              "left": "Personnage d'un récit de vie de l'auteur",
+              "right": "Il peut être réel"
+            }
+          ],
+          "explanation": "Le roman est un genre d'imagination en prose qui imite la réalité. Le personnage est un être de papier, fictif en principe, qui oriente l'intrigue ; il peut être principal, secondaire ou comparse. Il peut aussi être réel quand l'auteur raconte sa propre vie."
         }
       ]
     },
@@ -845,6 +1013,38 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La leçon cite Thiès parmi les espaces réels que certains romans évoquent."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier espace, temps et narration",
+          "stepTheme": "Retenir : relier espace, temps et narration",
+          "stepBadge": "Retenir : relier espace, temps et narration",
+          "paragraphText": "Espace et temps donnent l'illusion du réel ; le narrateur choisit son regard.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p04_relier",
+            "type": "match",
+            "prompt": "Le genre romanesque : espace, temps et modes de narration : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Espace romanesque",
+                "right": "Univers où évoluent les personnages"
+              },
+              {
+                "left": "Temps romanesque",
+                "right": "Malléable, réversible, raccourci"
+              },
+              {
+                "left": "Focalisation interne",
+                "right": "Le narrateur voit comme le personnage"
+              },
+              {
+                "left": "Narrateur",
+                "right": "Être fictif, distinct de l'auteur"
+              }
+            ],
+            "explanation": "L'espace romanesque est l'univers où évoluent les personnages ; le temps romanesque peut être raccourci ou bouleversé, mais les indicateurs temporels l'ancrent. En focalisation interne, le narrateur partage la vision du personnage. Le narrateur est fictif ; l'auteur est la personne réelle."
+          }
         }
       ],
       "exercises": [
@@ -925,6 +1125,30 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La leçon cite Thiès parmi les espaces réels que certains romans évoquent."
+        },
+        {
+          "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p04_relier",
+          "type": "match",
+          "prompt": "Le genre romanesque : espace, temps et modes de narration : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Espace romanesque",
+              "right": "Univers où évoluent les personnages"
+            },
+            {
+              "left": "Temps romanesque",
+              "right": "Malléable, réversible, raccourci"
+            },
+            {
+              "left": "Focalisation interne",
+              "right": "Le narrateur voit comme le personnage"
+            },
+            {
+              "left": "Narrateur",
+              "right": "Être fictif, distinct de l'auteur"
+            }
+          ],
+          "explanation": "L'espace romanesque est l'univers où évoluent les personnages ; le temps romanesque peut être raccourci ou bouleversé, mais les indicateurs temporels l'ancrent. En focalisation interne, le narrateur partage la vision du personnage. Le narrateur est fictif ; l'auteur est la personne réelle."
         }
       ]
     },
@@ -1073,6 +1297,38 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "« Bousculer, menacer, injurier » : une succession de verbes d'intensité croissante, c'est une gradation."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le récit satirique",
+          "stepTheme": "Retenir : relier le récit satirique",
+          "stepBadge": "Retenir : relier le récit satirique",
+          "paragraphText": "Temps verbaux et lexique péjoratif montrent la déchéance de Fama.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p05_relier",
+            "type": "match",
+            "prompt": "Lecture méthodique des « Soleils des indépendances » : récit satirique et déchéance de Fama : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Hypothèse générale",
+                "right": "Récit satirique de la déchéance de Fama"
+              },
+              {
+                "left": "« comprend », « rapporte », « vendent »",
+                "right": "Présent de narration"
+              },
+              {
+                "left": "« les vautours », « bande d'hyènes »",
+                "right": "Lexique péjoratif"
+              },
+              {
+                "left": "« bousculer, menacer, injurier »",
+                "right": "Gradation"
+              }
+            ],
+            "explanation": "L'hypothèse est vérifiée par deux axes : le récit satirique et la déchéance de Fama. Le présent de narration actualise le récit. « Vautours », « hyènes », « charognard » sont péjoratifs : le prince Doumbouya est tombé au bas de l'échelle. « Bousculer, menacer, injurier » forme une gradation."
+          }
         }
       ],
       "exercises": [
@@ -1153,6 +1409,30 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "« Bousculer, menacer, injurier » : une succession de verbes d'intensité croissante, c'est une gradation."
+        },
+        {
+          "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p05_relier",
+          "type": "match",
+          "prompt": "Lecture méthodique des « Soleils des indépendances » : récit satirique et déchéance de Fama : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Hypothèse générale",
+              "right": "Récit satirique de la déchéance de Fama"
+            },
+            {
+              "left": "« comprend », « rapporte », « vendent »",
+              "right": "Présent de narration"
+            },
+            {
+              "left": "« les vautours », « bande d'hyènes »",
+              "right": "Lexique péjoratif"
+            },
+            {
+              "left": "« bousculer, menacer, injurier »",
+              "right": "Gradation"
+            }
+          ],
+          "explanation": "L'hypothèse est vérifiée par deux axes : le récit satirique et la déchéance de Fama. Le présent de narration actualise le récit. « Vautours », « hyènes », « charognard » sont péjoratifs : le prince Doumbouya est tombé au bas de l'échelle. « Bousculer, menacer, injurier » forme une gradation."
         }
       ]
     },
@@ -1301,6 +1581,38 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La conclusion générale conclut à un échec total des indépendances en Afrique, illustré par la mort de Fama."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la lecture dirigée",
+          "stepTheme": "Retenir : relier la lecture dirigée",
+          "stepBadge": "Retenir : relier la lecture dirigée",
+          "paragraphText": "La déchéance de Fama se lit à plusieurs niveaux.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p06_relier",
+            "type": "match",
+            "prompt": "Lecture dirigée et conclusion générale sur la déchéance de Fama : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Fil conducteur de la lecture dirigée",
+                "right": "La déchéance de Fama"
+              },
+              {
+                "left": "« rien de pulpeux », « rien de gras »",
+                "right": "Le manque, le déclin de la dynastie"
+              },
+              {
+                "left": "Niveaux de la déchéance",
+                "right": "Sociale, dynastique, matérielle"
+              },
+              {
+                "left": "Conclusion générale",
+                "right": "Vision pessimiste des indépendances"
+              }
+            ],
+            "explanation": "Les trois fragments sont reliés par la déchéance de Fama. Les négations « rien de pulpeux, rien de gras » disent le manque et le déclin de la dynastie. La déchéance est sociale, dynastique et matérielle, pas seulement une affaire d'argent. La conclusion présente les indépendances comme un échec."
+          }
         }
       ],
       "exercises": [
@@ -1381,6 +1693,30 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La conclusion générale conclut à un échec total des indépendances en Afrique, illustré par la mort de Fama."
+        },
+        {
+          "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p06_relier",
+          "type": "match",
+          "prompt": "Lecture dirigée et conclusion générale sur la déchéance de Fama : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Fil conducteur de la lecture dirigée",
+              "right": "La déchéance de Fama"
+            },
+            {
+              "left": "« rien de pulpeux », « rien de gras »",
+              "right": "Le manque, le déclin de la dynastie"
+            },
+            {
+              "left": "Niveaux de la déchéance",
+              "right": "Sociale, dynastique, matérielle"
+            },
+            {
+              "left": "Conclusion générale",
+              "right": "Vision pessimiste des indépendances"
+            }
+          ],
+          "explanation": "Les trois fragments sont reliés par la déchéance de Fama. Les négations « rien de pulpeux, rien de gras » disent le manque et le déclin de la dynastie. La déchéance est sociale, dynastique et matérielle, pas seulement une affaire d'argent. La conclusion présente les indépendances comme un échec."
         }
       ]
     }

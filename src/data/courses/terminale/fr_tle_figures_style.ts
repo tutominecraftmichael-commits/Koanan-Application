@@ -183,6 +183,38 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le lieu Elysée remplace les décideurs qui s'y trouvent : substitution selon un lien logique, donc métonymie."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier analogie et substitution",
+          "stepTheme": "Retenir : relier analogie et substitution",
+          "stepBadge": "Retenir : relier analogie et substitution",
+          "paragraphText": "Une figure rapproche deux réalités ou remplace un mot par un autre.\nAvant de continuer, vérifie que tu sais relier chaque figure à sa définition, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l05_figures_style_p01_relier",
+            "type": "match",
+            "prompt": "Figures d'analogie et de substitution : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Métaphore",
+                "right": "Comparaison sans outil de comparaison"
+              },
+              {
+                "left": "Allégorie",
+                "right": "Idée abstraite personnifiée, souvent avec majuscule"
+              },
+              {
+                "left": "« C'est une décision de l'Elysée »",
+                "right": "Métonymie : le lieu pour les personnes"
+              },
+              {
+                "left": "Synecdoque",
+                "right": "La partie pour le tout, ou l'inverse"
+              }
+            ],
+            "explanation": "La métaphore compare sans outil de comparaison. L'allégorie personnifie une idée abstraite, souvent avec une majuscule. La métonymie remplace un mot par un autre lié logiquement : l'Elysée pour ceux qui y décident. La synecdoque désigne la partie pour le tout ou le tout pour la partie."
+          }
         }
       ],
       "exercises": [
@@ -276,6 +308,30 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le lieu Elysée remplace les décideurs qui s'y trouvent : substitution selon un lien logique, donc métonymie."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l05_figures_style_p01_relier",
+          "type": "match",
+          "prompt": "Figures d'analogie et de substitution : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Métaphore",
+              "right": "Comparaison sans outil de comparaison"
+            },
+            {
+              "left": "Allégorie",
+              "right": "Idée abstraite personnifiée, souvent avec majuscule"
+            },
+            {
+              "left": "« C'est une décision de l'Elysée »",
+              "right": "Métonymie : le lieu pour les personnes"
+            },
+            {
+              "left": "Synecdoque",
+              "right": "La partie pour le tout, ou l'inverse"
+            }
+          ],
+          "explanation": "La métaphore compare sans outil de comparaison. L'allégorie personnifie une idée abstraite, souvent avec une majuscule. La métonymie remplace un mot par un autre lié logiquement : l'Elysée pour ceux qui y décident. La synecdoque désigne la partie pour le tout ou le tout pour la partie."
         }
       ]
     },
@@ -445,6 +501,38 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La quantité de larmes est exagérée par l'image du torrent : c'est une hyperbole, qui passe ici par une métaphore de quantité."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier amplification et atténuation",
+          "stepTheme": "Retenir : relier amplification et atténuation",
+          "stepBadge": "Retenir : relier amplification et atténuation",
+          "paragraphText": "Certaines figures grossissent l'idée, d'autres l'adoucissent.\nAvant de continuer, vérifie que tu sais relier chaque figure à sa définition, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l05_figures_style_p02_relier",
+            "type": "match",
+            "prompt": "Figures d'amplification et d'atténuation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Hyperbole",
+                "right": "Exagérer une idée"
+              },
+              {
+                "left": "Gradation",
+                "right": "Progression vers un point culminant"
+              },
+              {
+                "left": "« Ce n'est pas mal »",
+                "right": "Litote"
+              },
+              {
+                "left": "Euphémisme",
+                "right": "Adoucir une réalité brutale"
+              }
+            ],
+            "explanation": "L'hyperbole exagère (« un torrent de larmes ») ; la gradation fait progresser des mots de même nature. La litote dit moins pour suggérer plus : « Ce n'est pas mal » veut dire « c'est très bien ». L'euphémisme adoucit une réalité brutale."
+          }
         }
       ],
       "exercises": [
@@ -538,6 +626,30 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La quantité de larmes est exagérée par l'image du torrent : c'est une hyperbole, qui passe ici par une métaphore de quantité."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l05_figures_style_p02_relier",
+          "type": "match",
+          "prompt": "Figures d'amplification et d'atténuation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Hyperbole",
+              "right": "Exagérer une idée"
+            },
+            {
+              "left": "Gradation",
+              "right": "Progression vers un point culminant"
+            },
+            {
+              "left": "« Ce n'est pas mal »",
+              "right": "Litote"
+            },
+            {
+              "left": "Euphémisme",
+              "right": "Adoucir une réalité brutale"
+            }
+          ],
+          "explanation": "L'hyperbole exagère (« un torrent de larmes ») ; la gradation fait progresser des mots de même nature. La litote dit moins pour suggérer plus : « Ce n'est pas mal » veut dire « c'est très bien ». L'euphémisme adoucit une réalité brutale."
         }
       ]
     },
@@ -707,6 +819,38 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Paris est répété en début de phrases successives : c'est une anaphore."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier opposition et construction",
+          "stepTheme": "Retenir : relier opposition et construction",
+          "stepBadge": "Retenir : relier opposition et construction",
+          "paragraphText": "Certaines figures opposent, d'autres réorganisent la phrase.\nAvant de continuer, vérifie que tu sais relier chaque figure à sa définition, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l05_figures_style_p03_relier",
+            "type": "match",
+            "prompt": "Figures d'opposition et de construction : relie chaque figure à sa définition.",
+            "pairs": [
+              {
+                "left": "Oxymore",
+                "right": "Termes contraires dans une même expression"
+              },
+              {
+                "left": "Antithèse",
+                "right": "Idées fortement opposées rapprochées"
+              },
+              {
+                "left": "Anaphore",
+                "right": "Répétition en début de vers ou de phrase"
+              },
+              {
+                "left": "Chiasme",
+                "right": "Structure croisée A B B A"
+              }
+            ],
+            "explanation": "L'oxymore unit deux termes contradictoires dans une même expression (« obscure clarté ») ; l'antithèse oppose des idées, parfois d'une phrase à l'autre. L'anaphore répète un mot en tête de vers ou de phrases. Le chiasme croise les termes : A B B A."
+          }
         }
       ],
       "exercises": [
@@ -800,6 +944,30 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Paris est répété en début de phrases successives : c'est une anaphore."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l05_figures_style_p03_relier",
+          "type": "match",
+          "prompt": "Figures d'opposition et de construction : relie chaque figure à sa définition.",
+          "pairs": [
+            {
+              "left": "Oxymore",
+              "right": "Termes contraires dans une même expression"
+            },
+            {
+              "left": "Antithèse",
+              "right": "Idées fortement opposées rapprochées"
+            },
+            {
+              "left": "Anaphore",
+              "right": "Répétition en début de vers ou de phrase"
+            },
+            {
+              "left": "Chiasme",
+              "right": "Structure croisée A B B A"
+            }
+          ],
+          "explanation": "L'oxymore unit deux termes contradictoires dans une même expression (« obscure clarté ») ; l'antithèse oppose des idées, parfois d'une phrase à l'autre. L'anaphore répète un mot en tête de vers ou de phrases. Le chiasme croise les termes : A B B A."
         }
       ]
     },
@@ -969,6 +1137,38 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Les termes se répondent en ordre inversé (A B B A) : c'est un chiasme."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les figures en contexte",
+          "stepTheme": "Retenir : relier les figures en contexte",
+          "stepBadge": "Retenir : relier les figures en contexte",
+          "paragraphText": "Pour nommer une figure, on repère d'abord le procédé.\nAvant de continuer, vérifie que tu sais relier chaque phrase à sa figure, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l05_figures_style_p04_relier",
+            "type": "match",
+            "prompt": "Identifier les figures de style en contexte : relie chaque phrase à sa figure.",
+            "pairs": [
+              {
+                "left": "« Elle a des cheveux de soie »",
+                "right": "Métaphore"
+              },
+              {
+                "left": "« Le temps est un grand consolateur »",
+                "right": "Allégorie"
+              },
+              {
+                "left": "« des arbustes, des champs, puis la colline entière »",
+                "right": "Gradation ascendante"
+              },
+              {
+                "left": "« Plus l'offenseur est cher et plus grande est l'offense »",
+                "right": "Chiasme"
+              }
+            ],
+            "explanation": "Les cheveux sont assimilés à la soie sans outil : métaphore. Le temps, idée abstraite, console : allégorie. Les éléments brûlés grandissent : gradation ascendante. Chez Corneille, offenseur / cher et grande / offense se croisent : chiasme."
+          }
         }
       ],
       "exercises": [
@@ -1062,6 +1262,30 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Les termes se répondent en ordre inversé (A B B A) : c'est un chiasme."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l05_figures_style_p04_relier",
+          "type": "match",
+          "prompt": "Identifier les figures de style en contexte : relie chaque phrase à sa figure.",
+          "pairs": [
+            {
+              "left": "« Elle a des cheveux de soie »",
+              "right": "Métaphore"
+            },
+            {
+              "left": "« Le temps est un grand consolateur »",
+              "right": "Allégorie"
+            },
+            {
+              "left": "« des arbustes, des champs, puis la colline entière »",
+              "right": "Gradation ascendante"
+            },
+            {
+              "left": "« Plus l'offenseur est cher et plus grande est l'offense »",
+              "right": "Chiasme"
+            }
+          ],
+          "explanation": "Les cheveux sont assimilés à la soie sans outil : métaphore. Le temps, idée abstraite, console : allégorie. Les éléments brûlés grandissent : gradation ascendante. Chez Corneille, offenseur / cher et grande / offense se croisent : chiasme."
         }
       ]
     }

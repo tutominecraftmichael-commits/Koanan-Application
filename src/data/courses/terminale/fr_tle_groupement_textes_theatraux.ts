@@ -162,6 +162,38 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "C'est l'axe indiqué à la fin de l'introduction, après la présentation de l'auteur, de l'œuvre et du contexte."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le groupement de textes",
+          "stepTheme": "Retenir : relier le groupement de textes",
+          "stepBadge": "Retenir : relier le groupement de textes",
+          "paragraphText": "Introduire un groupement, c'est présenter l'auteur, l'œuvre et l'axe d'étude.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p01_relier",
+            "type": "match",
+            "prompt": "Groupement de textes théâtraux et introduction (Senghor, « Ethiopiques ») : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Groupement de textes",
+                "right": "Quatre à six extraits d'œuvres différentes"
+              },
+              {
+                "left": "Fondateurs de la négritude",
+                "right": "Senghor, Césaire et Damas"
+              },
+              {
+                "left": "« Ethiopiques »",
+                "right": "Recueil publié en 1956"
+              },
+              {
+                "left": "Chaka",
+                "right": "Le héros du texte, pas son auteur"
+              }
+            ],
+            "explanation": "Un groupement réunit quatre à six passages d'œuvres différentes autour d'une thématique. La négritude a été créée par Senghor avec Césaire et Damas. « Ethiopiques » paraît en 1956. Chaka est le héros dont l'histoire inspire le texte ; l'auteur est Senghor."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "C'est l'axe indiqué à la fin de l'introduction, après la présentation de l'auteur, de l'œuvre et du contexte."
+        },
+        {
+          "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p01_relier",
+          "type": "match",
+          "prompt": "Groupement de textes théâtraux et introduction (Senghor, « Ethiopiques ») : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Groupement de textes",
+              "right": "Quatre à six extraits d'œuvres différentes"
+            },
+            {
+              "left": "Fondateurs de la négritude",
+              "right": "Senghor, Césaire et Damas"
+            },
+            {
+              "left": "« Ethiopiques »",
+              "right": "Recueil publié en 1956"
+            },
+            {
+              "left": "Chaka",
+              "right": "Le héros du texte, pas son auteur"
+            }
+          ],
+          "explanation": "Un groupement réunit quatre à six passages d'œuvres différentes autour d'une thématique. La négritude a été créée par Senghor avec Césaire et Damas. « Ethiopiques » paraît en 1956. Chaka est le héros dont l'histoire inspire le texte ; l'auteur est Senghor."
         }
       ]
     },
@@ -389,6 +445,38 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Phèdre est cité dans la leçon comme l'exemple de la tragédie."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les genres dramatiques",
+          "stepTheme": "Retenir : relier les genres dramatiques",
+          "stepBadge": "Retenir : relier les genres dramatiques",
+          "paragraphText": "Comédie, tragédie et drame ne visent pas le même effet.\nAvant de continuer, vérifie que tu sais relier chaque genre à sa définition, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p02_relier",
+            "type": "match",
+            "prompt": "Les genres dramatiques classiques : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Comédie",
+                "right": "Personnages de la basse classe, rire"
+              },
+              {
+                "left": "Tragédie",
+                "right": "Personnages nobles face à la fatalité"
+              },
+              {
+                "left": "Drame",
+                "right": "Ton tragique sans les règles classiques"
+              },
+              {
+                "left": "But de la tragédie",
+                "right": "Émouvoir jusqu'aux larmes"
+              }
+            ],
+            "explanation": "La comédie fait rire avec des personnages souvent de basse classe (« L'Avare »). La tragédie met des héros nobles face à la fatalité, avec un dénouement malheureux (« Phèdre ») : elle émeut jusqu'aux larmes. Le drame garde le ton tragique sans les règles classiques (« Hernani »)."
+          }
         }
       ],
       "exercises": [
@@ -469,6 +557,30 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Phèdre est cité dans la leçon comme l'exemple de la tragédie."
+        },
+        {
+          "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p02_relier",
+          "type": "match",
+          "prompt": "Les genres dramatiques classiques : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Comédie",
+              "right": "Personnages de la basse classe, rire"
+            },
+            {
+              "left": "Tragédie",
+              "right": "Personnages nobles face à la fatalité"
+            },
+            {
+              "left": "Drame",
+              "right": "Ton tragique sans les règles classiques"
+            },
+            {
+              "left": "But de la tragédie",
+              "right": "Émouvoir jusqu'aux larmes"
+            }
+          ],
+          "explanation": "La comédie fait rire avec des personnages souvent de basse classe (« L'Avare »). La tragédie met des héros nobles face à la fatalité, avec un dénouement malheureux (« Phèdre ») : elle émeut jusqu'aux larmes. Le drame garde le ton tragique sans les règles classiques (« Hernani »)."
         }
       ]
     },
@@ -617,6 +729,38 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Bernard Binlin Dadié, avec Les Voix dans le vent et Béatrice du Congo, figure dans la littérature ivoirienne."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'action dramatique",
+          "stepTheme": "Retenir : relier l'action dramatique",
+          "stepBadge": "Retenir : relier l'action dramatique",
+          "paragraphText": "L'intrigue, le schéma actantiel et les formes modernes du théâtre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p03_relier",
+            "type": "match",
+            "prompt": "Action dramatique, drame moderne et théâtre de l'absurde : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Les parties de l'intrigue",
+                "right": "Exposition, nœud, dénouement"
+              },
+              {
+                "left": "Drame moderne",
+                "right": "Mélange des genres et des tons"
+              },
+              {
+                "left": "Théâtre de l'absurde",
+                "right": "Rupture totale, absence d'histoire"
+              },
+              {
+                "left": "Rival qui convoite la même jeune fille",
+                "right": "L'opposant"
+              }
+            ],
+            "explanation": "L'intrigue comprend l'exposition, le nœud et le dénouement. Le drame moderne, au XXe siècle, mélange genres, tons et techniques. Le théâtre de l'absurde rompt avec le théâtre traditionnel. Dans le schéma actantiel, celui qui s'oppose au projet du héros est l'opposant, pas l'adjuvant."
+          }
         }
       ],
       "exercises": [
@@ -697,6 +841,30 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Bernard Binlin Dadié, avec Les Voix dans le vent et Béatrice du Congo, figure dans la littérature ivoirienne."
+        },
+        {
+          "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p03_relier",
+          "type": "match",
+          "prompt": "Action dramatique, drame moderne et théâtre de l'absurde : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Les parties de l'intrigue",
+              "right": "Exposition, nœud, dénouement"
+            },
+            {
+              "left": "Drame moderne",
+              "right": "Mélange des genres et des tons"
+            },
+            {
+              "left": "Théâtre de l'absurde",
+              "right": "Rupture totale, absence d'histoire"
+            },
+            {
+              "left": "Rival qui convoite la même jeune fille",
+              "right": "L'opposant"
+            }
+          ],
+          "explanation": "L'intrigue comprend l'exposition, le nœud et le dénouement. Le drame moderne, au XXe siècle, mélange genres, tons et techniques. Le théâtre de l'absurde rompt avec le théâtre traditionnel. Dans le schéma actantiel, celui qui s'oppose au projet du héros est l'opposant, pas l'adjuvant."
         }
       ]
     },
@@ -845,6 +1013,38 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La Voix Blanche interpelle Chaka comme poète, beau parleur et politicien."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la lecture méthodique de « Chaka »",
+          "stepTheme": "Retenir : relier la lecture méthodique de « Chaka »",
+          "stepBadge": "Retenir : relier la lecture méthodique de « Chaka »",
+          "paragraphText": "La lecture méthodique vérifie une hypothèse, axe par axe.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p04_relier",
+            "type": "match",
+            "prompt": "Lecture méthodique de « Chaka » de Senghor, premier axe : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Hypothèse générale",
+                "right": "Vérifiée axe par axe"
+              },
+              {
+                "left": "Méthode pour chaque axe",
+                "right": "Entrée, relevé, analyse, interprétation"
+              },
+              {
+                "left": "« Cette longue nuit sans sommeil »",
+                "right": "Champ lexical de la souffrance"
+              },
+              {
+                "left": "Interlocutrice de Chaka",
+                "right": "La Voix Blanche"
+              }
+            ],
+            "explanation": "On formule une hypothèse générale, puis on la vérifie axe par axe : entrée, relevé d'indices, analyse, interprétation. « Ce carcan qui étranglait toute action » et « cette longue nuit sans sommeil » relèvent de la souffrance. Chaka répond à la Voix Blanche ; le passage suit l'assassinat de Nolivé."
+          }
         }
       ],
       "exercises": [
@@ -925,6 +1125,30 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La Voix Blanche interpelle Chaka comme poète, beau parleur et politicien."
+        },
+        {
+          "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p04_relier",
+          "type": "match",
+          "prompt": "Lecture méthodique de « Chaka » de Senghor, premier axe : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Hypothèse générale",
+              "right": "Vérifiée axe par axe"
+            },
+            {
+              "left": "Méthode pour chaque axe",
+              "right": "Entrée, relevé, analyse, interprétation"
+            },
+            {
+              "left": "« Cette longue nuit sans sommeil »",
+              "right": "Champ lexical de la souffrance"
+            },
+            {
+              "left": "Interlocutrice de Chaka",
+              "right": "La Voix Blanche"
+            }
+          ],
+          "explanation": "On formule une hypothèse générale, puis on la vérifie axe par axe : entrée, relevé d'indices, analyse, interprétation. « Ce carcan qui étranglait toute action » et « cette longue nuit sans sommeil » relèvent de la souffrance. Chaka répond à la Voix Blanche ; le passage suit l'assassinat de Nolivé."
         }
       ]
     },
@@ -1072,6 +1296,38 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le patriotisme est le premier thème cité dans la conclusion, avec la bravoure, le sacrifice de soi et la dignité."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le bilan de « Chaka »",
+          "stepTheme": "Retenir : relier le bilan de « Chaka »",
+          "stepBadge": "Retenir : relier le bilan de « Chaka »",
+          "paragraphText": "Le second axe et la conclusion révèlent le sens du sacrifice de Chaka.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p05_relier",
+            "type": "match",
+            "prompt": "« Chaka » : second axe, bilan et conclusion du groupement : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Images développées sur Nolivé",
+                "right": "Métaphores filées"
+              },
+              {
+                "left": "Nolivé pour Chaka",
+                "right": "Un frein à sa mission"
+              },
+              {
+                "left": "Bilan de la lecture méthodique",
+                "right": "L'abnégation de Chaka"
+              },
+              {
+                "left": "Thèmes de la conclusion",
+                "right": "Patriotisme, bravoure, sacrifice, dignité"
+              }
+            ],
+            "explanation": "Chaka magnifie Nolivé par des métaphores filées, mais elle freinait sa mission : il a tué sa passion pour se consacrer à son peuple. C'est son abnégation. La conclusion du groupement met en relief le patriotisme, la bravoure, le sacrifice de soi et la dignité."
+          }
         }
       ],
       "exercises": [
@@ -1152,6 +1408,30 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le patriotisme est le premier thème cité dans la conclusion, avec la bravoure, le sacrifice de soi et la dignité."
+        },
+        {
+          "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p05_relier",
+          "type": "match",
+          "prompt": "« Chaka » : second axe, bilan et conclusion du groupement : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Images développées sur Nolivé",
+              "right": "Métaphores filées"
+            },
+            {
+              "left": "Nolivé pour Chaka",
+              "right": "Un frein à sa mission"
+            },
+            {
+              "left": "Bilan de la lecture méthodique",
+              "right": "L'abnégation de Chaka"
+            },
+            {
+              "left": "Thèmes de la conclusion",
+              "right": "Patriotisme, bravoure, sacrifice, dignité"
+            }
+          ],
+          "explanation": "Chaka magnifie Nolivé par des métaphores filées, mais elle freinait sa mission : il a tué sa passion pour se consacrer à son peuple. C'est son abnégation. La conclusion du groupement met en relief le patriotisme, la bravoure, le sacrifice de soi et la dignité."
         }
       ]
     }
