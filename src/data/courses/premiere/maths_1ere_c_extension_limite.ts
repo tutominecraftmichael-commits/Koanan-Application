@@ -173,6 +173,38 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le carré tend vers $0$ par valeurs positives des deux côtés : son inverse tend vers $+\\infty$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les limites infinies en un point",
+          "stepTheme": "Retenir : relier les limites infinies en un point",
+          "stepBadge": "Retenir : relier les limites infinies en un point",
+          "paragraphText": "La parité de l'exposant et le côté d'approche décident du signe de l'infini.\nAvant de continuer, vérifie que tu sais relier chaque limite à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l07_extension_limite_p01_relier",
+            "type": "match",
+            "prompt": "Limite infinie de $\\frac{1}{(x - a)^n}$ en un point $a$, avec $n$ entier non nul : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$n$ pair, en $a$",
+                "right": "$+\\infty$ des deux côtés"
+              },
+              {
+                "left": "$n$ impair, à gauche de $a$",
+                "right": "$-\\infty$"
+              },
+              {
+                "left": "$\\frac{1}{x - 4}$ à droite de $4$",
+                "right": "$+\\infty$"
+              },
+              {
+                "left": "$n$ impair, limites à gauche et à droite",
+                "right": "Opposées"
+              }
+            ],
+            "explanation": "Pour $n$ pair, $(x - a)^n$ est positif et tend vers $0$ : la limite est $+\\infty$. Pour $n$ impair, $(x - a)^n$ a le signe de $x - a$ : $+\\infty$ à droite, $-\\infty$ à gauche. Juste à droite de $4$, $x - 4$ est petit et positif : $\\frac{1}{x - 4}$ tend vers $+\\infty$."
+          }
         }
       ],
       "exercises": [
@@ -253,6 +285,30 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le carré tend vers $0$ par valeurs positives des deux côtés : son inverse tend vers $+\\infty$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l07_extension_limite_p01_relier",
+          "type": "match",
+          "prompt": "Limite infinie de $\\frac{1}{(x - a)^n}$ en un point $a$, avec $n$ entier non nul : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$n$ pair, en $a$",
+              "right": "$+\\infty$ des deux côtés"
+            },
+            {
+              "left": "$n$ impair, à gauche de $a$",
+              "right": "$-\\infty$"
+            },
+            {
+              "left": "$\\frac{1}{x - 4}$ à droite de $4$",
+              "right": "$+\\infty$"
+            },
+            {
+              "left": "$n$ impair, limites à gauche et à droite",
+              "right": "Opposées"
+            }
+          ],
+          "explanation": "Pour $n$ pair, $(x - a)^n$ est positif et tend vers $0$ : la limite est $+\\infty$. Pour $n$ impair, $(x - a)^n$ a le signe de $x - a$ : $+\\infty$ à droite, $-\\infty$ à gauche. Juste à droite de $4$, $x - 4$ est petit et positif : $\\frac{1}{x - 4}$ tend vers $+\\infty$."
         }
       ]
     },
@@ -404,6 +460,38 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Exposant impair, approche à gauche : le dénominateur tend vers $0$ par valeurs négatives, la limite est $-\\infty$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les asymptotes verticales",
+          "stepTheme": "Retenir : relier les asymptotes verticales",
+          "stepBadge": "Retenir : relier les asymptotes verticales",
+          "paragraphText": "Une limite infinie en un réel donne une asymptote verticale.\nAvant de continuer, vérifie que tu sais relier chaque élément à son asymptote, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l07_extension_limite_p02_relier",
+            "type": "match",
+            "prompt": "Asymptotes verticales : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Limite infinie en un réel $a$",
+                "right": "Asymptote verticale $x = a$"
+              },
+              {
+                "left": "$f(x) = \\frac{1}{x + 1}$",
+                "right": "Asymptote verticale $x = -1$"
+              },
+              {
+                "left": "$\\lim_{x \\to 6, x < 6} f(x) = +\\infty$",
+                "right": "Asymptote verticale $x = 6$"
+              },
+              {
+                "left": "$f(x) = \\frac{1}{(x + 2)^3}$",
+                "right": "Asymptote verticale $x = -2$"
+              }
+            ],
+            "explanation": "Dès qu'une limite de $f$ en $a$ (bilatérale, à droite ou à gauche) est infinie, la droite $x = a$ est asymptote verticale. Une seule limite infinie suffit : à gauche de $6$ pour le troisième cas. Une limite infinie en un point ne donne jamais une asymptote horizontale."
+          }
         }
       ],
       "exercises": [
@@ -484,6 +572,30 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Exposant impair, approche à gauche : le dénominateur tend vers $0$ par valeurs négatives, la limite est $-\\infty$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l07_extension_limite_p02_relier",
+          "type": "match",
+          "prompt": "Asymptotes verticales : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Limite infinie en un réel $a$",
+              "right": "Asymptote verticale $x = a$"
+            },
+            {
+              "left": "$f(x) = \\frac{1}{x + 1}$",
+              "right": "Asymptote verticale $x = -1$"
+            },
+            {
+              "left": "$\\lim_{x \\to 6, x < 6} f(x) = +\\infty$",
+              "right": "Asymptote verticale $x = 6$"
+            },
+            {
+              "left": "$f(x) = \\frac{1}{(x + 2)^3}$",
+              "right": "Asymptote verticale $x = -2$"
+            }
+          ],
+          "explanation": "Dès qu'une limite de $f$ en $a$ (bilatérale, à droite ou à gauche) est infinie, la droite $x = a$ est asymptote verticale. Une seule limite infinie suffit : à gauche de $6$ pour le troisième cas. Une limite infinie en un point ne donne jamais une asymptote horizontale."
         }
       ]
     },
@@ -643,6 +755,38 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "L’inverse d’une puissance tend vers $0$ à l’infini : $\\frac{1}{x^5}$ tend vers $0$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les limites à l'infini",
+          "stepTheme": "Retenir : relier les limites à l'infini",
+          "stepBadge": "Retenir : relier les limites à l'infini",
+          "paragraphText": "À l'infini, les puissances et leurs inverses ont des limites de référence.\nAvant de continuer, vérifie que tu sais relier chaque limite à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l07_extension_limite_p03_relier",
+            "type": "match",
+            "prompt": "Limites à l'infini des fonctions élémentaires, avec $n$ entier non nul : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\lim_{x \\to -\\infty} x^n$, $n$ pair",
+                "right": "$+\\infty$"
+              },
+              {
+                "left": "$\\lim_{x \\to -\\infty} x^n$, $n$ impair",
+                "right": "$-\\infty$"
+              },
+              {
+                "left": "$\\lim_{x \\to -\\infty} \\frac{1}{x^n}$",
+                "right": "$0$, quelle que soit la parité"
+              },
+              {
+                "left": "$\\lim_{x \\to +\\infty} f(x) = b$",
+                "right": "Asymptote horizontale $y = b$"
+              }
+            ],
+            "explanation": "En $-\\infty$, $x^n$ tend vers $+\\infty$ si $n$ est pair et vers $-\\infty$ si $n$ est impair. $\\frac{1}{x^n}$ tend toujours vers $0$ à l'infini : la parité ne joue pas. Une limite finie $b$ à l'infini donne l'asymptote horizontale $y = b$."
+          }
         }
       ],
       "exercises": [
@@ -723,6 +867,30 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "L’inverse d’une puissance tend vers $0$ à l’infini : $\\frac{1}{x^5}$ tend vers $0$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l07_extension_limite_p03_relier",
+          "type": "match",
+          "prompt": "Limites à l'infini des fonctions élémentaires, avec $n$ entier non nul : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\lim_{x \\to -\\infty} x^n$, $n$ pair",
+              "right": "$+\\infty$"
+            },
+            {
+              "left": "$\\lim_{x \\to -\\infty} x^n$, $n$ impair",
+              "right": "$-\\infty$"
+            },
+            {
+              "left": "$\\lim_{x \\to -\\infty} \\frac{1}{x^n}$",
+              "right": "$0$, quelle que soit la parité"
+            },
+            {
+              "left": "$\\lim_{x \\to +\\infty} f(x) = b$",
+              "right": "Asymptote horizontale $y = b$"
+            }
+          ],
+          "explanation": "En $-\\infty$, $x^n$ tend vers $+\\infty$ si $n$ est pair et vers $-\\infty$ si $n$ est impair. $\\frac{1}{x^n}$ tend toujours vers $0$ à l'infini : la parité ne joue pas. Une limite finie $b$ à l'infini donne l'asymptote horizontale $y = b$."
         }
       ]
     },
@@ -879,6 +1047,38 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Après simplification, il reste $x^6$, dont la limite en $+\\infty$ est $+\\infty$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier somme et produit de limites",
+          "stepTheme": "Retenir : relier somme et produit de limites",
+          "stepBadge": "Retenir : relier somme et produit de limites",
+          "paragraphText": "Somme et produit se lisent dans les tableaux, sauf les formes indéterminées.\nAvant de continuer, vérifie que tu sais relier chaque situation à sa conclusion, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l07_extension_limite_p04_relier",
+            "type": "match",
+            "prompt": "Limites de la somme et du produit de deux fonctions : relie chaque situation à sa conclusion.",
+            "pairs": [
+              {
+                "left": "$\\lim f = l$ et $\\lim g = l'$",
+                "right": "$\\lim (f + g) = l + l'$"
+              },
+              {
+                "left": "$+\\infty$ plus $-\\infty$",
+                "right": "Forme indéterminée de la somme"
+              },
+              {
+                "left": "Zéro fois l'infini",
+                "right": "Forme indéterminée du produit"
+              },
+              {
+                "left": "$x^7 \\times x^3$ en $-\\infty$",
+                "right": "$+\\infty$"
+              }
+            ],
+            "explanation": "Pour des limites finies, la limite de la somme est la somme des limites. $+\\infty - \\infty$ et $0 \\times \\infty$ sont des formes indéterminées : on transforme l'écriture. $x^7$ et $x^3$ tendent vers $-\\infty$ en $-\\infty$ : par la règle des signes, leur produit tend vers $+\\infty$."
+          }
         }
       ],
       "exercises": [
@@ -959,6 +1159,30 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Après simplification, il reste $x^6$, dont la limite en $+\\infty$ est $+\\infty$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l07_extension_limite_p04_relier",
+          "type": "match",
+          "prompt": "Limites de la somme et du produit de deux fonctions : relie chaque situation à sa conclusion.",
+          "pairs": [
+            {
+              "left": "$\\lim f = l$ et $\\lim g = l'$",
+              "right": "$\\lim (f + g) = l + l'$"
+            },
+            {
+              "left": "$+\\infty$ plus $-\\infty$",
+              "right": "Forme indéterminée de la somme"
+            },
+            {
+              "left": "Zéro fois l'infini",
+              "right": "Forme indéterminée du produit"
+            },
+            {
+              "left": "$x^7 \\times x^3$ en $-\\infty$",
+              "right": "$+\\infty$"
+            }
+          ],
+          "explanation": "Pour des limites finies, la limite de la somme est la somme des limites. $+\\infty - \\infty$ et $0 \\times \\infty$ sont des formes indéterminées : on transforme l'écriture. $x^7$ et $x^3$ tendent vers $-\\infty$ en $-\\infty$ : par la règle des signes, leur produit tend vers $+\\infty$."
         }
       ]
     },
@@ -1117,6 +1341,38 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Zéro sur zéro figure dans le tableau comme « résultat pas immédiat » ; les trois autres cas se concluent directement."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier inverse et quotient de limites",
+          "stepTheme": "Retenir : relier inverse et quotient de limites",
+          "stepBadge": "Retenir : relier inverse et quotient de limites",
+          "paragraphText": "Un quotient se pense comme un produit par l'inverse.\nAvant de continuer, vérifie que tu sais relier chaque situation à sa conclusion, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l07_extension_limite_p05_relier",
+            "type": "match",
+            "prompt": "Limites de l'inverse et du quotient : relie chaque situation à sa conclusion.",
+            "pairs": [
+              {
+                "left": "$\\lim f = l$, avec $l \\neq 0$",
+                "right": "$\\lim \\frac{1}{f} = \\frac{1}{l}$"
+              },
+              {
+                "left": "$\\lim f = +\\infty$ ou $-\\infty$",
+                "right": "$\\lim \\frac{1}{f} = 0$"
+              },
+              {
+                "left": "$f$ tend vers $0$ en restant positive",
+                "right": "$\\frac{1}{f}$ tend vers $+\\infty$"
+              },
+              {
+                "left": "$\\frac{0}{0}$ et $\\frac{\\infty}{\\infty}$",
+                "right": "Formes indéterminées du quotient"
+              }
+            ],
+            "explanation": "L'inverse d'une limite finie non nulle $l$ est $\\frac{1}{l}$ ; l'inverse d'une limite infinie est $0$ ; l'inverse d'une fonction qui tend vers $0$ en restant positive tend vers $+\\infty$. Zéro sur zéro et infini sur infini demandent une transformation."
+          }
         }
       ],
       "exercises": [
@@ -1197,6 +1453,30 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Zéro sur zéro figure dans le tableau comme « résultat pas immédiat » ; les trois autres cas se concluent directement."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l07_extension_limite_p05_relier",
+          "type": "match",
+          "prompt": "Limites de l'inverse et du quotient : relie chaque situation à sa conclusion.",
+          "pairs": [
+            {
+              "left": "$\\lim f = l$, avec $l \\neq 0$",
+              "right": "$\\lim \\frac{1}{f} = \\frac{1}{l}$"
+            },
+            {
+              "left": "$\\lim f = +\\infty$ ou $-\\infty$",
+              "right": "$\\lim \\frac{1}{f} = 0$"
+            },
+            {
+              "left": "$f$ tend vers $0$ en restant positive",
+              "right": "$\\frac{1}{f}$ tend vers $+\\infty$"
+            },
+            {
+              "left": "$\\frac{0}{0}$ et $\\frac{\\infty}{\\infty}$",
+              "right": "Formes indéterminées du quotient"
+            }
+          ],
+          "explanation": "L'inverse d'une limite finie non nulle $l$ est $\\frac{1}{l}$ ; l'inverse d'une limite infinie est $0$ ; l'inverse d'une fonction qui tend vers $0$ en restant positive tend vers $+\\infty$. Zéro sur zéro et infini sur infini demandent une transformation."
         }
       ]
     },
@@ -1374,6 +1654,38 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le quotient des monômes de plus hauts degrés donne $60$ : la population limite est $60$ dizaines de milliers, soit $600000$ habitants."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier polynômes et rationnelles à l'infini",
+          "stepTheme": "Retenir : relier polynômes et rationnelles à l'infini",
+          "stepBadge": "Retenir : relier polynômes et rationnelles à l'infini",
+          "paragraphText": "À l'infini, seuls les termes de plus haut degré comptent.\nAvant de continuer, vérifie que tu sais relier chaque limite à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l07_extension_limite_p06_relier",
+            "type": "match",
+            "prompt": "Limites à l'infini des polynômes et des fonctions rationnelles : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Polynôme à l'infini",
+                "right": "Limite de son terme de plus haut degré"
+              },
+              {
+                "left": "$-4x^3 + 2x^2 - 6x^7 + 8x - 9$ en $-\\infty$",
+                "right": "$+\\infty$"
+              },
+              {
+                "left": "$\\frac{3x + 8}{2x^2 - x + 7}$ en $+\\infty$",
+                "right": "$0$"
+              },
+              {
+                "left": "$\\frac{60x + 40}{x + 10}$ en $+\\infty$",
+                "right": "$60$"
+              }
+            ],
+            "explanation": "Le polynôme se comporte comme $-6x^7$ ; en $-\\infty$, $x^7$ tend vers $-\\infty$, donc $-6x^7$ tend vers $+\\infty$. La rationnelle se comporte comme $\\frac{3x}{2x^2} = \\frac{3}{2x}$, qui tend vers $0$. $\\frac{60x}{x} = 60$ : la population tend vers $60$. Cette règle ne vaut qu'à l'infini."
+          }
         }
       ],
       "exercises": [
@@ -1467,6 +1779,30 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le quotient des monômes de plus hauts degrés donne $60$ : la population limite est $60$ dizaines de milliers, soit $600000$ habitants."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l07_extension_limite_p06_relier",
+          "type": "match",
+          "prompt": "Limites à l'infini des polynômes et des fonctions rationnelles : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Polynôme à l'infini",
+              "right": "Limite de son terme de plus haut degré"
+            },
+            {
+              "left": "$-4x^3 + 2x^2 - 6x^7 + 8x - 9$ en $-\\infty$",
+              "right": "$+\\infty$"
+            },
+            {
+              "left": "$\\frac{3x + 8}{2x^2 - x + 7}$ en $+\\infty$",
+              "right": "$0$"
+            },
+            {
+              "left": "$\\frac{60x + 40}{x + 10}$ en $+\\infty$",
+              "right": "$60$"
+            }
+          ],
+          "explanation": "Le polynôme se comporte comme $-6x^7$ ; en $-\\infty$, $x^7$ tend vers $-\\infty$, donc $-6x^7$ tend vers $+\\infty$. La rationnelle se comporte comme $\\frac{3x}{2x^2} = \\frac{3}{2x}$, qui tend vers $0$. $\\frac{60x}{x} = 60$ : la population tend vers $60$. Cette règle ne vaut qu'à l'infini."
         }
       ]
     },
@@ -1623,6 +1959,38 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La comparaison vers $+\\infty$ exige une minoration de $f$, pas une majoration."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les comparaisons",
+          "stepTheme": "Retenir : relier les comparaisons",
+          "stepBadge": "Retenir : relier les comparaisons",
+          "paragraphText": "Pour forcer une limite infinie, on compare la fonction du bon côté.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l07_extension_limite_p07_relier",
+            "type": "match",
+            "prompt": "Propriétés de comparaison, avec $f(x) = 2x + \\cos(x^2)$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$g \\leq f$ et $g$ tend vers $+\\infty$",
+                "right": "$f$ tend vers $+\\infty$"
+              },
+              {
+                "left": "$f \\leq g$ et $g$ tend vers $-\\infty$",
+                "right": "$f$ tend vers $-\\infty$"
+              },
+              {
+                "left": "Encadrement de $f(x)$",
+                "right": "$2x - 1 \\leq f(x) \\leq 2x + 1$"
+              },
+              {
+                "left": "$\\lim_{x \\to -\\infty} (2x + 1)$",
+                "right": "$-\\infty$, donc $f$ aussi"
+              }
+            ],
+            "explanation": "Pour conclure vers $+\\infty$, on minore $f$ ; vers $-\\infty$, on la majore. Comme $-1 \\leq \\cos(x^2) \\leq 1$, on a $2x - 1 \\leq f(x) \\leq 2x + 1$. En $-\\infty$, $2x + 1$ tend vers $-\\infty$ et majore $f$ : $f$ tend vers $-\\infty$. En $+\\infty$, $2x - 1$ minore $f$ : $f$ tend vers $+\\infty$."
+          }
         }
       ],
       "exercises": [
@@ -1703,6 +2071,30 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La comparaison vers $+\\infty$ exige une minoration de $f$, pas une majoration."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l07_extension_limite_p07_relier",
+          "type": "match",
+          "prompt": "Propriétés de comparaison, avec $f(x) = 2x + \\cos(x^2)$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$g \\leq f$ et $g$ tend vers $+\\infty$",
+              "right": "$f$ tend vers $+\\infty$"
+            },
+            {
+              "left": "$f \\leq g$ et $g$ tend vers $-\\infty$",
+              "right": "$f$ tend vers $-\\infty$"
+            },
+            {
+              "left": "Encadrement de $f(x)$",
+              "right": "$2x - 1 \\leq f(x) \\leq 2x + 1$"
+            },
+            {
+              "left": "$\\lim_{x \\to -\\infty} (2x + 1)$",
+              "right": "$-\\infty$, donc $f$ aussi"
+            }
+          ],
+          "explanation": "Pour conclure vers $+\\infty$, on minore $f$ ; vers $-\\infty$, on la majore. Comme $-1 \\leq \\cos(x^2) \\leq 1$, on a $2x - 1 \\leq f(x) \\leq 2x + 1$. En $-\\infty$, $2x + 1$ tend vers $-\\infty$ et majore $f$ : $f$ tend vers $-\\infty$. En $+\\infty$, $2x - 1$ minore $f$ : $f$ tend vers $+\\infty$."
         }
       ]
     }

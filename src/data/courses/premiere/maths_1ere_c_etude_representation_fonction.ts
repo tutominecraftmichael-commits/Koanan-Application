@@ -163,6 +163,38 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
             "correctAnswerIndex": 0,
             "explanation": "C’est la définition donnée en remarque dans la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les fonctions paires",
+          "stepTheme": "Retenir : relier les fonctions paires",
+          "stepBadge": "Retenir : relier les fonctions paires",
+          "paragraphText": "Une fonction paire a un axe de symétrie vertical.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p01_relier",
+            "type": "match",
+            "prompt": "Fonctions paires et représentation graphique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$f$ paire",
+                "right": "$(OJ)$ axe de symétrie de $(C_f)$"
+              },
+              {
+                "left": "$f(x) = \\frac{2}{1 + |x|}$",
+                "right": "Fonction paire"
+              },
+              {
+                "left": "Étude d'une fonction paire",
+                "right": "Sur $D_f \\cap [0 ; +\\infty[$, puis symétrie"
+              },
+              {
+                "left": "$D_f$ non symétrique par rapport à $0$",
+                "right": "Ni paire ni impaire"
+              }
+            ],
+            "explanation": "$f$ est paire si $-x \\in D_f$ et $f(-x) = f(x)$ : sa courbe est symétrique par rapport à $(OJ)$. Pour $\\frac{2}{1 + |x|}$, $|-x| = |x|$ donc $f(-x) = f(x)$. On étudie une fonction paire sur $D_f \\cap [0 ; +\\infty[$ et on complète par symétrie. Sans ensemble symétrique, pas de parité."
+          }
         }
       ],
       "exercises": [
@@ -243,6 +275,30 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           ],
           "correctAnswerIndex": 0,
           "explanation": "C’est la définition donnée en remarque dans la leçon."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p01_relier",
+          "type": "match",
+          "prompt": "Fonctions paires et représentation graphique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$f$ paire",
+              "right": "$(OJ)$ axe de symétrie de $(C_f)$"
+            },
+            {
+              "left": "$f(x) = \\frac{2}{1 + |x|}$",
+              "right": "Fonction paire"
+            },
+            {
+              "left": "Étude d'une fonction paire",
+              "right": "Sur $D_f \\cap [0 ; +\\infty[$, puis symétrie"
+            },
+            {
+              "left": "$D_f$ non symétrique par rapport à $0$",
+              "right": "Ni paire ni impaire"
+            }
+          ],
+          "explanation": "$f$ est paire si $-x \\in D_f$ et $f(-x) = f(x)$ : sa courbe est symétrique par rapport à $(OJ)$. Pour $\\frac{2}{1 + |x|}$, $|-x| = |x|$ donc $f(-x) = f(x)$. On étudie une fonction paire sur $D_f \\cap [0 ; +\\infty[$ et on complète par symétrie. Sans ensemble symétrique, pas de parité."
         }
       ]
     },
@@ -396,6 +452,38 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
             "correctAnswerIndex": 3,
             "explanation": "$f(-x) = x^2 - 4x - 8$ diffère à la fois de $f(x)$ et de $-f(x)$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les fonctions impaires",
+          "stepTheme": "Retenir : relier les fonctions impaires",
+          "stepBadge": "Retenir : relier les fonctions impaires",
+          "paragraphText": "Une fonction impaire a un centre de symétrie.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p02_relier",
+            "type": "match",
+            "prompt": "Fonctions impaires et représentation graphique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$f$ impaire",
+                "right": "$O$ centre de symétrie de $(C_f)$"
+              },
+              {
+                "left": "$f(-x)$ pour une fonction impaire",
+                "right": "$-f(x)$"
+              },
+              {
+                "left": "$f(x) = \\frac{x}{1 + x^2}$",
+                "right": "Fonction impaire"
+              },
+              {
+                "left": "$f(x) = x^2 + 4x - 8$",
+                "right": "Ni paire ni impaire"
+              }
+            ],
+            "explanation": "$f$ est impaire si $-x \\in D_f$ et $f(-x) = -f(x)$ : sa courbe est symétrique par rapport à $O$. $\\frac{-x}{1 + (-x)^2} = -\\frac{x}{1 + x^2}$ : impaire. Pour $x^2 + 4x - 8$, $f(-x) = x^2 - 4x - 8$, qui n'est ni $f(x)$ ni $-f(x)$."
+          }
         }
       ],
       "exercises": [
@@ -476,6 +564,30 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           ],
           "correctAnswerIndex": 3,
           "explanation": "$f(-x) = x^2 - 4x - 8$ diffère à la fois de $f(x)$ et de $-f(x)$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p02_relier",
+          "type": "match",
+          "prompt": "Fonctions impaires et représentation graphique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$f$ impaire",
+              "right": "$O$ centre de symétrie de $(C_f)$"
+            },
+            {
+              "left": "$f(-x)$ pour une fonction impaire",
+              "right": "$-f(x)$"
+            },
+            {
+              "left": "$f(x) = \\frac{x}{1 + x^2}$",
+              "right": "Fonction impaire"
+            },
+            {
+              "left": "$f(x) = x^2 + 4x - 8$",
+              "right": "Ni paire ni impaire"
+            }
+          ],
+          "explanation": "$f$ est impaire si $-x \\in D_f$ et $f(-x) = -f(x)$ : sa courbe est symétrique par rapport à $O$. $\\frac{-x}{1 + (-x)^2} = -\\frac{x}{1 + x^2}$ : impaire. Pour $x^2 + 4x - 8$, $f(-x) = x^2 - 4x - 8$, qui n'est ni $f(x)$ ni $-f(x)$."
         }
       ]
     },
@@ -632,6 +744,38 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
             "correctAnswerIndex": 1,
             "explanation": "La somme égale à $2b$ est la signature du centre de symétrie $A(a ; b)$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier axes et centres de symétrie",
+          "stepTheme": "Retenir : relier axes et centres de symétrie",
+          "stepBadge": "Retenir : relier axes et centres de symétrie",
+          "paragraphText": "Un axe conserve les images, un centre fait intervenir leur somme.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p03_relier",
+            "type": "match",
+            "prompt": "Axe et centre de symétrie d'une courbe : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Axe d'équation $x = a$",
+                "right": "$f(2a - x) = f(x)$"
+              },
+              {
+                "left": "Centre $A(a ; b)$",
+                "right": "$f(2a - x) + f(x) = 2b$"
+              },
+              {
+                "left": "$f(x) = -2(x - 3)^2 + 5$",
+                "right": "Axe de symétrie $x = 3$"
+              },
+              {
+                "left": "$g(x) = (x - 2)^3 + 3$",
+                "right": "Centre de symétrie $A(2 ; 3)$"
+              }
+            ],
+            "explanation": "Pour l'axe $x = 3$ : $f(6 - x) = -2(3 - x)^2 + 5 = f(x)$. Pour le centre $A(2 ; 3)$ : $g(4 - x) + g(x) = (2 - x)^3 + 3 + (x - 2)^3 + 3 = 6 = 2 \\times 3$, car $(2 - x)^3 = -(x - 2)^3$."
+          }
         }
       ],
       "exercises": [
@@ -712,6 +856,30 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           ],
           "correctAnswerIndex": 1,
           "explanation": "La somme égale à $2b$ est la signature du centre de symétrie $A(a ; b)$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p03_relier",
+          "type": "match",
+          "prompt": "Axe et centre de symétrie d'une courbe : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Axe d'équation $x = a$",
+              "right": "$f(2a - x) = f(x)$"
+            },
+            {
+              "left": "Centre $A(a ; b)$",
+              "right": "$f(2a - x) + f(x) = 2b$"
+            },
+            {
+              "left": "$f(x) = -2(x - 3)^2 + 5$",
+              "right": "Axe de symétrie $x = 3$"
+            },
+            {
+              "left": "$g(x) = (x - 2)^3 + 3$",
+              "right": "Centre de symétrie $A(2 ; 3)$"
+            }
+          ],
+          "explanation": "Pour l'axe $x = 3$ : $f(6 - x) = -2(3 - x)^2 + 5 = f(x)$. Pour le centre $A(2 ; 3)$ : $g(4 - x) + g(x) = (2 - x)^3 + 3 + (x - 2)^3 + 3 = 6 = 2 \\times 3$, car $(2 - x)^3 = -(x - 2)^3$."
         }
       ]
     },
@@ -865,6 +1033,38 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
             "correctAnswerIndex": 2,
             "explanation": "La définition exige un réel strictement positif."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les fonctions périodiques",
+          "stepTheme": "Retenir : relier les fonctions périodiques",
+          "stepBadge": "Retenir : relier les fonctions périodiques",
+          "paragraphText": "Une fonction périodique se répète par translation horizontale.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p04_relier",
+            "type": "match",
+            "prompt": "Fonctions périodiques : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$f$ périodique de période $T$",
+                "right": "$f(x + T) = f(x)$, avec $T > 0$"
+              },
+              {
+                "left": "$\\cos$ et $\\sin$",
+                "right": "Période $2\\pi$"
+              },
+              {
+                "left": "$f(x) = \\sin(2x)$",
+                "right": "Période $\\pi$"
+              },
+              {
+                "left": "Étude d'une fonction de période $T$",
+                "right": "Sur un intervalle de longueur $T$"
+              }
+            ],
+            "explanation": "$f$ est périodique de période $T > 0$ si $f(x + T) = f(x)$. $\\cos$ et $\\sin$ ont pour période $2\\pi$. $\\sin(2(x + \\pi)) = \\sin(2x + 2\\pi) = \\sin(2x)$ : période $\\pi$. On étudie sur $[a ; a + T[$ puis on complète par translations."
+          }
         }
       ],
       "exercises": [
@@ -945,6 +1145,30 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           ],
           "correctAnswerIndex": 2,
           "explanation": "La définition exige un réel strictement positif."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p04_relier",
+          "type": "match",
+          "prompt": "Fonctions périodiques : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$f$ périodique de période $T$",
+              "right": "$f(x + T) = f(x)$, avec $T > 0$"
+            },
+            {
+              "left": "$\\cos$ et $\\sin$",
+              "right": "Période $2\\pi$"
+            },
+            {
+              "left": "$f(x) = \\sin(2x)$",
+              "right": "Période $\\pi$"
+            },
+            {
+              "left": "Étude d'une fonction de période $T$",
+              "right": "Sur un intervalle de longueur $T$"
+            }
+          ],
+          "explanation": "$f$ est périodique de période $T > 0$ si $f(x + T) = f(x)$. $\\cos$ et $\\sin$ ont pour période $2\\pi$. $\\sin(2(x + \\pi)) = \\sin(2x + 2\\pi) = \\sin(2x)$ : période $\\pi$. On étudie sur $[a ; a + T[$ puis on complète par translations."
         }
       ]
     },
@@ -1098,6 +1322,38 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
             "correctAnswerIndex": 0,
             "explanation": "La définition repose entièrement sur cette limite nulle de l’écart."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les asymptotes obliques",
+          "stepTheme": "Retenir : relier les asymptotes obliques",
+          "stepBadge": "Retenir : relier les asymptotes obliques",
+          "paragraphText": "Une asymptote oblique se prouve par un écart qui tend vers zéro.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p05_relier",
+            "type": "match",
+            "prompt": "Asymptotes obliques : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Asymptote oblique $y = ax + b$",
+                "right": "$f(x) - (ax + b)$ tend vers $0$"
+              },
+              {
+                "left": "$\\frac{2x^2 + 3x - 1}{x - 1}$",
+                "right": "$2x + 5 + \\frac{4}{x - 1}$"
+              },
+              {
+                "left": "$x - 1 + \\frac{1}{x - 2}$ en $+\\infty$",
+                "right": "Asymptote $y = x - 1$"
+              },
+              {
+                "left": "$\\frac{1}{x - 2} > 0$ pour $x > 2$",
+                "right": "Courbe au-dessus de l'asymptote"
+              }
+            ],
+            "explanation": "$(2x + 5)(x - 1) + 4 = 2x^2 + 3x - 1$ : l'écart à $y = 2x + 5$ est $\\frac{4}{x - 1}$, qui tend vers $0$. Pour $x - 1 + \\frac{1}{x - 2}$, l'écart à $y = x - 1$ est $\\frac{1}{x - 2}$ : il tend vers $0$ et il est positif pour $x > 2$, donc la courbe est au-dessus."
+          }
         }
       ],
       "exercises": [
@@ -1178,6 +1434,30 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           ],
           "correctAnswerIndex": 0,
           "explanation": "La définition repose entièrement sur cette limite nulle de l’écart."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p05_relier",
+          "type": "match",
+          "prompt": "Asymptotes obliques : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Asymptote oblique $y = ax + b$",
+              "right": "$f(x) - (ax + b)$ tend vers $0$"
+            },
+            {
+              "left": "$\\frac{2x^2 + 3x - 1}{x - 1}$",
+              "right": "$2x + 5 + \\frac{4}{x - 1}$"
+            },
+            {
+              "left": "$x - 1 + \\frac{1}{x - 2}$ en $+\\infty$",
+              "right": "Asymptote $y = x - 1$"
+            },
+            {
+              "left": "$\\frac{1}{x - 2} > 0$ pour $x > 2$",
+              "right": "Courbe au-dessus de l'asymptote"
+            }
+          ],
+          "explanation": "$(2x + 5)(x - 1) + 4 = 2x^2 + 3x - 1$ : l'écart à $y = 2x + 5$ est $\\frac{4}{x - 1}$, qui tend vers $0$. Pour $x - 1 + \\frac{1}{x - 2}$, l'écart à $y = x - 1$ est $\\frac{1}{x - 2}$ : il tend vers $0$ et il est positif pour $x > 2$, donc la courbe est au-dessus."
         }
       ]
     },
@@ -1332,6 +1612,38 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
             "correctAnswerIndex": 1,
             "explanation": "Le minimum de valeur $50$ est atteint en $x = 30$ d’après le tableau de variation."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'étude complète",
+          "stepTheme": "Retenir : relier l'étude complète",
+          "stepBadge": "Retenir : relier l'étude complète",
+          "paragraphText": "Une étude complète enchaîne limites, asymptotes, dérivée et variations.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06_relier",
+            "type": "match",
+            "prompt": "Étude de $f(x) = \\frac{2x - 1}{x + 1}$ et coût $U(x) = x - 10 + \\frac{900}{x}$ sur $[10 ; 100]$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Droite $y = 2$",
+                "right": "Asymptote horizontale de $f$"
+              },
+              {
+                "left": "Droite $x = -1$",
+                "right": "Asymptote verticale de $f$"
+              },
+              {
+                "left": "$f'(x)$",
+                "right": "$\\frac{3}{(x + 1)^2}$"
+              },
+              {
+                "left": "Minimum de $U$",
+                "right": "$50$, atteint en $x = 30$"
+              }
+            ],
+            "explanation": "En $\\pm\\infty$, $f$ tend vers $2$ : asymptote $y = 2$ ; en $-1$, la limite est infinie : asymptote $x = -1$. $f'(x) = \\frac{2(x + 1) - (2x - 1)}{(x + 1)^2} = \\frac{3}{(x + 1)^2} > 0$. $U'(x) = 1 - \\frac{900}{x^2}$ s'annule en $30$ : $U(30) = 30 - 10 + 30 = 50$."
+          }
         }
       ],
       "exercises": [
@@ -1412,6 +1724,30 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le minimum de valeur $50$ est atteint en $x = 30$ d’après le tableau de variation."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06_relier",
+          "type": "match",
+          "prompt": "Étude de $f(x) = \\frac{2x - 1}{x + 1}$ et coût $U(x) = x - 10 + \\frac{900}{x}$ sur $[10 ; 100]$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Droite $y = 2$",
+              "right": "Asymptote horizontale de $f$"
+            },
+            {
+              "left": "Droite $x = -1$",
+              "right": "Asymptote verticale de $f$"
+            },
+            {
+              "left": "$f'(x)$",
+              "right": "$\\frac{3}{(x + 1)^2}$"
+            },
+            {
+              "left": "Minimum de $U$",
+              "right": "$50$, atteint en $x = 30$"
+            }
+          ],
+          "explanation": "En $\\pm\\infty$, $f$ tend vers $2$ : asymptote $y = 2$ ; en $-1$, la limite est infinie : asymptote $x = -1$. $f'(x) = \\frac{2(x + 1) - (2x - 1)}{(x + 1)^2} = \\frac{3}{(x + 1)^2} > 0$. $U'(x) = 1 - \\frac{900}{x^2}$ s'annule en $30$ : $U(30) = 30 - 10 + 30 = 50$."
         }
       ]
     }
