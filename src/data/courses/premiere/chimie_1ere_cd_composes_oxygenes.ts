@@ -170,6 +170,38 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le –OH en position 1 donne CH₃–CH₂–CH₂–OH ; la première formule est celle du propan-2-ol."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les alcools",
+          "stepTheme": "Retenir : relier les alcools",
+          "stepBadge": "Retenir : relier les alcools",
+          "paragraphText": "Un groupe –OH sur un carbone tétragonal.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l05_composes_oxygenes_p01_relier",
+            "type": "match",
+            "prompt": "Les alcools : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Groupe fonctionnel des alcools",
+                "right": "–OH, groupe hydroxyle"
+              },
+              {
+                "left": "Formule brute d'un alcool saturé",
+                "right": "$\\mathrm{C_nH_{2n+2}O}$"
+              },
+              {
+                "left": "Terminaison du nom",
+                "right": "« ol »"
+              },
+              {
+                "left": "Propan-1-ol",
+                "right": "CH₃–CH₂–CH₂–OH"
+              }
+            ],
+            "explanation": "Un alcool porte un groupe hydroxyle –OH sur un carbone tétragonal. Formule brute : $\\mathrm{C_nH_{2n+2}O}$. On remplace le « e » de l'alcane par « ol », précédé de l'indice le plus petit possible du carbone fonctionnel : propan-1-ol, CH₃–CH₂–CH₂–OH."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le –OH en position 1 donne CH₃–CH₂–CH₂–OH ; la première formule est celle du propan-2-ol."
+        },
+        {
+          "id": "premiere_c_chimie_l05_composes_oxygenes_p01_relier",
+          "type": "match",
+          "prompt": "Les alcools : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Groupe fonctionnel des alcools",
+              "right": "–OH, groupe hydroxyle"
+            },
+            {
+              "left": "Formule brute d'un alcool saturé",
+              "right": "$\\mathrm{C_nH_{2n+2}O}$"
+            },
+            {
+              "left": "Terminaison du nom",
+              "right": "« ol »"
+            },
+            {
+              "left": "Propan-1-ol",
+              "right": "CH₃–CH₂–CH₂–OH"
+            }
+          ],
+          "explanation": "Un alcool porte un groupe hydroxyle –OH sur un carbone tétragonal. Formule brute : $\\mathrm{C_nH_{2n+2}O}$. On remplace le « e » de l'alcane par « ol », précédé de l'indice le plus petit possible du carbone fonctionnel : propan-1-ol, CH₃–CH₂–CH₂–OH."
         }
       ]
     },
@@ -408,6 +464,38 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les deux groupes alkyles, éthyle et propyle, sont de part et d'autre de l'oxygène."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les éthers-oxydes",
+          "stepTheme": "Retenir : relier les éthers-oxydes",
+          "stepBadge": "Retenir : relier les éthers-oxydes",
+          "paragraphText": "Un oxygène entre deux carbones, et pas de –OH.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l05_composes_oxygenes_p02_relier",
+            "type": "match",
+            "prompt": "Les éthers-oxydes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Formule générale d'un éther-oxyde",
+                "right": "$\\mathrm{R_1-O-R_2}$"
+              },
+              {
+                "left": "$\\mathrm{C_3H_8O}$",
+                "right": "Alcool ou éther-oxyde"
+              },
+              {
+                "left": "Première façon de nommer",
+                "right": "« oxyde de … et de … »"
+              },
+              {
+                "left": "Seconde façon de nommer",
+                "right": "Petit groupe en « oxy » + alcane"
+              }
+            ],
+            "explanation": "Un éther-oxyde a un oxygène lié à deux carbones : $\\mathrm{R_1-O-R_2}$. Sa formule brute $\\mathrm{C_nH_{2n+2}O}$ est celle des alcools : $\\mathrm{C_3H_8O}$ peut être un alcool ou un éther-oxyde. On le nomme « oxyde de … et de … » ou avec « oxy » : méthoxyéthane."
+          }
         }
       ],
       "exercises": [
@@ -488,6 +576,30 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les deux groupes alkyles, éthyle et propyle, sont de part et d'autre de l'oxygène."
+        },
+        {
+          "id": "premiere_c_chimie_l05_composes_oxygenes_p02_relier",
+          "type": "match",
+          "prompt": "Les éthers-oxydes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Formule générale d'un éther-oxyde",
+              "right": "$\\mathrm{R_1-O-R_2}$"
+            },
+            {
+              "left": "$\\mathrm{C_3H_8O}$",
+              "right": "Alcool ou éther-oxyde"
+            },
+            {
+              "left": "Première façon de nommer",
+              "right": "« oxyde de … et de … »"
+            },
+            {
+              "left": "Seconde façon de nommer",
+              "right": "Petit groupe en « oxy » + alcane"
+            }
+          ],
+          "explanation": "Un éther-oxyde a un oxygène lié à deux carbones : $\\mathrm{R_1-O-R_2}$. Sa formule brute $\\mathrm{C_nH_{2n+2}O}$ est celle des alcools : $\\mathrm{C_3H_8O}$ peut être un alcool ou un éther-oxyde. On le nomme « oxyde de … et de … » ou avec « oxy » : méthoxyéthane."
         }
       ]
     },
@@ -646,6 +758,38 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Trois carbones et un groupe –CHO terminal : CH₃–CH₂–CHO. La première formule est la propanone, une cétone."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les aldéhydes",
+          "stepTheme": "Retenir : relier les aldéhydes",
+          "stepBadge": "Retenir : relier les aldéhydes",
+          "paragraphText": "Le groupe –CHO est toujours en bout de chaîne.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l05_composes_oxygenes_p03_relier",
+            "type": "match",
+            "prompt": "Les aldéhydes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Groupe fonctionnel des aldéhydes",
+                "right": "–CHO"
+              },
+              {
+                "left": "Formule brute des aldéhydes",
+                "right": "$\\mathrm{C_nH_{2n}O}$"
+              },
+              {
+                "left": "Terminaison du nom",
+                "right": "« al »"
+              },
+              {
+                "left": "Numéro du carbone fonctionnel",
+                "right": "Toujours 1"
+              }
+            ],
+            "explanation": "Un aldéhyde porte le groupe –CHO, toujours en bout de chaîne : son carbone est le n°1, donc on ne précise pas d'indice. Formule brute : $\\mathrm{C_nH_{2n}O}$. Nom en « al » : propanal CH₃–CH₂–CHO, 2-méthylbutanal CH₃–CH₂–CH(CH₃)–CHO."
+          }
         }
       ],
       "exercises": [
@@ -726,6 +870,30 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Trois carbones et un groupe –CHO terminal : CH₃–CH₂–CHO. La première formule est la propanone, une cétone."
+        },
+        {
+          "id": "premiere_c_chimie_l05_composes_oxygenes_p03_relier",
+          "type": "match",
+          "prompt": "Les aldéhydes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Groupe fonctionnel des aldéhydes",
+              "right": "–CHO"
+            },
+            {
+              "left": "Formule brute des aldéhydes",
+              "right": "$\\mathrm{C_nH_{2n}O}$"
+            },
+            {
+              "left": "Terminaison du nom",
+              "right": "« al »"
+            },
+            {
+              "left": "Numéro du carbone fonctionnel",
+              "right": "Toujours 1"
+            }
+          ],
+          "explanation": "Un aldéhyde porte le groupe –CHO, toujours en bout de chaîne : son carbone est le n°1, donc on ne précise pas d'indice. Formule brute : $\\mathrm{C_nH_{2n}O}$. Nom en « al » : propanal CH₃–CH₂–CHO, 2-méthylbutanal CH₃–CH₂–CH(CH₃)–CHO."
         }
       ]
     },
@@ -884,6 +1052,38 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'indice placé avant « one » est celui du carbone fonctionnel : ici 2."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les cétones",
+          "stepTheme": "Retenir : relier les cétones",
+          "stepBadge": "Retenir : relier les cétones",
+          "paragraphText": "Le carbonyle est au milieu de la chaîne.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l05_composes_oxygenes_p04_relier",
+            "type": "match",
+            "prompt": "Les cétones et les composés carbonylés : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Terminaison du nom d'une cétone",
+                "right": "« one »"
+              },
+              {
+                "left": "Groupe carbonyle",
+                "right": "C=O"
+              },
+              {
+                "left": "Composés carbonylés",
+                "right": "Aldéhydes et cétones"
+              },
+              {
+                "left": "CH₃–CO–CH₂–CH₃",
+                "right": "Butan-2-one"
+              }
+            ],
+            "explanation": "Une cétone a un groupe C=O lié à deux carbones, à l'intérieur de la chaîne. Nom en « one » avec l'indice du carbone fonctionnel : butan-2-one CH₃–CO–CH₂–CH₃. Aldéhydes et cétones partagent le groupe carbonyle et la formule $\\mathrm{C_nH_{2n}O}$ : propanal et propanone ont la même formule $\\mathrm{C_3H_6O}$."
+          }
         }
       ],
       "exercises": [
@@ -964,6 +1164,30 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'indice placé avant « one » est celui du carbone fonctionnel : ici 2."
+        },
+        {
+          "id": "premiere_c_chimie_l05_composes_oxygenes_p04_relier",
+          "type": "match",
+          "prompt": "Les cétones et les composés carbonylés : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Terminaison du nom d'une cétone",
+              "right": "« one »"
+            },
+            {
+              "left": "Groupe carbonyle",
+              "right": "C=O"
+            },
+            {
+              "left": "Composés carbonylés",
+              "right": "Aldéhydes et cétones"
+            },
+            {
+              "left": "CH₃–CO–CH₂–CH₃",
+              "right": "Butan-2-one"
+            }
+          ],
+          "explanation": "Une cétone a un groupe C=O lié à deux carbones, à l'intérieur de la chaîne. Nom en « one » avec l'indice du carbone fonctionnel : butan-2-one CH₃–CO–CH₂–CH₃. Aldéhydes et cétones partagent le groupe carbonyle et la formule $\\mathrm{C_nH_{2n}O}$ : propanal et propanone ont la même formule $\\mathrm{C_3H_6O}$."
         }
       ]
     },
@@ -1122,6 +1346,38 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le groupe –COOH en bout d'une chaîne à 2 autres carbones donne CH₃–CH₂–COOH."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les acides carboxyliques",
+          "stepTheme": "Retenir : relier les acides carboxyliques",
+          "stepBadge": "Retenir : relier les acides carboxyliques",
+          "paragraphText": "Le groupe –COOH est toujours en position 1.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l05_composes_oxygenes_p05_relier",
+            "type": "match",
+            "prompt": "Les acides carboxyliques : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Groupe carboxyle",
+                "right": "–COOH"
+              },
+              {
+                "left": "Formule brute d'un acide saturé",
+                "right": "$\\mathrm{C_nH_{2n}O_2}$"
+              },
+              {
+                "left": "Nom d'un acide",
+                "right": "« acide » + racine en « oïque »"
+              },
+              {
+                "left": "CH₃–CH₂–COOH",
+                "right": "Acide propanoïque"
+              }
+            ],
+            "explanation": "Un acide carboxylique porte le groupe carboxyle –COOH, qui réunit C=O et –OH sur le même carbone, toujours numéroté 1. Formule générale R–COOH, formule brute $\\mathrm{C_nH_{2n}O_2}$. Nom : « acide » + racine en « oïque » : acide propanoïque CH₃–CH₂–COOH."
+          }
         }
       ],
       "exercises": [
@@ -1202,6 +1458,30 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le groupe –COOH en bout d'une chaîne à 2 autres carbones donne CH₃–CH₂–COOH."
+        },
+        {
+          "id": "premiere_c_chimie_l05_composes_oxygenes_p05_relier",
+          "type": "match",
+          "prompt": "Les acides carboxyliques : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Groupe carboxyle",
+              "right": "–COOH"
+            },
+            {
+              "left": "Formule brute d'un acide saturé",
+              "right": "$\\mathrm{C_nH_{2n}O_2}$"
+            },
+            {
+              "left": "Nom d'un acide",
+              "right": "« acide » + racine en « oïque »"
+            },
+            {
+              "left": "CH₃–CH₂–COOH",
+              "right": "Acide propanoïque"
+            }
+          ],
+          "explanation": "Un acide carboxylique porte le groupe carboxyle –COOH, qui réunit C=O et –OH sur le même carbone, toujours numéroté 1. Formule générale R–COOH, formule brute $\\mathrm{C_nH_{2n}O_2}$. Nom : « acide » + racine en « oïque » : acide propanoïque CH₃–CH₂–COOH."
         }
       ]
     },
@@ -1360,6 +1640,38 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Formé à partir d'acide butanoïque et d'éthanol, de formule C₆H₁₂O₂ : c'est un ester, le butanoate d'éthyle."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les esters",
+          "stepTheme": "Retenir : relier les esters",
+          "stepBadge": "Retenir : relier les esters",
+          "paragraphText": "Le nom d'un ester a deux morceaux.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l05_composes_oxygenes_p06_relier",
+            "type": "match",
+            "prompt": "Les esters (exemple : arôme d'ananas de masse molaire 116 g/mol, formé d'acide butanoïque et d'éthanol) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Groupe des esters",
+                "right": "–COO– lié à un autre carbone"
+              },
+              {
+                "left": "Partie « oate » du nom",
+                "right": "Vient de l'acide"
+              },
+              {
+                "left": "CH₃–COO–CH₃",
+                "right": "Éthanoate de méthyle"
+              },
+              {
+                "left": "Arôme d'ananas",
+                "right": "Butanoate d'éthyle"
+              }
+            ],
+            "explanation": "Un ester porte le groupe –COO–, le second oxygène étant lié à un carbone. Son nom : « …oate » (de l'acide) « de …yle » (le groupe lié au second oxygène) : CH₃–COO–CH₃ est l'éthanoate de méthyle. Acide butanoïque + éthanol : butanoate d'éthyle, $\\mathrm{C_6H_{12}O_2}$, $M = 14 \\times 6 + 32 = 116$ g/mol."
+          }
         }
       ],
       "exercises": [
@@ -1440,6 +1752,30 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Formé à partir d'acide butanoïque et d'éthanol, de formule C₆H₁₂O₂ : c'est un ester, le butanoate d'éthyle."
+        },
+        {
+          "id": "premiere_c_chimie_l05_composes_oxygenes_p06_relier",
+          "type": "match",
+          "prompt": "Les esters (exemple : arôme d'ananas de masse molaire 116 g/mol, formé d'acide butanoïque et d'éthanol) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Groupe des esters",
+              "right": "–COO– lié à un autre carbone"
+            },
+            {
+              "left": "Partie « oate » du nom",
+              "right": "Vient de l'acide"
+            },
+            {
+              "left": "CH₃–COO–CH₃",
+              "right": "Éthanoate de méthyle"
+            },
+            {
+              "left": "Arôme d'ananas",
+              "right": "Butanoate d'éthyle"
+            }
+          ],
+          "explanation": "Un ester porte le groupe –COO–, le second oxygène étant lié à un carbone. Son nom : « …oate » (de l'acide) « de …yle » (le groupe lié au second oxygène) : CH₃–COO–CH₃ est l'éthanoate de méthyle. Acide butanoïque + éthanol : butanoate d'éthyle, $\\mathrm{C_6H_{12}O_2}$, $M = 14 \\times 6 + 32 = 116$ g/mol."
         }
       ]
     },
@@ -1593,6 +1929,38 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "De $M = 88\\ \\mathrm{g/mol}$ et $M = 14x + 32$, on tire $14x = 56$, donc $x = 4$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les usages",
+          "stepTheme": "Retenir : relier les usages",
+          "stepBadge": "Retenir : relier les usages",
+          "paragraphText": "Chaque famille oxygénée a ses usages.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l05_composes_oxygenes_p07_relier",
+            "type": "match",
+            "prompt": "Intérêt des composés oxygénés (exemple : composé $\\mathrm{C_xH_{2x}O_2}$ à 36,36 % d'oxygène en masse) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Formol",
+                "right": "Conservation des corps"
+              },
+              {
+                "left": "Acide éthanoïque",
+                "right": "Le vinaigre"
+              },
+              {
+                "left": "Esters",
+                "right": "Arômes et parfums"
+              },
+              {
+                "left": "Formule du composé de l'exemple",
+                "right": "$\\mathrm{C_4H_8O_2}$"
+              }
+            ],
+            "explanation": "Alcools et éthers-oxydes sont des solvants et des désinfectants ; aldéhydes et cétones servent en parfumerie, le formol à la conservation. Les acides servent dans l'alimentation (vinaigre, citron), les esters dans les arômes et les parfums. $M = \\frac{32}{0{,}3636} \\approx 88$, et $14x + 32 = 88$ donne x = 4 : $\\mathrm{C_4H_8O_2}$."
+          }
         }
       ],
       "exercises": [
@@ -1673,6 +2041,30 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "De $M = 88\\ \\mathrm{g/mol}$ et $M = 14x + 32$, on tire $14x = 56$, donc $x = 4$."
+        },
+        {
+          "id": "premiere_c_chimie_l05_composes_oxygenes_p07_relier",
+          "type": "match",
+          "prompt": "Intérêt des composés oxygénés (exemple : composé $\\mathrm{C_xH_{2x}O_2}$ à 36,36 % d'oxygène en masse) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Formol",
+              "right": "Conservation des corps"
+            },
+            {
+              "left": "Acide éthanoïque",
+              "right": "Le vinaigre"
+            },
+            {
+              "left": "Esters",
+              "right": "Arômes et parfums"
+            },
+            {
+              "left": "Formule du composé de l'exemple",
+              "right": "$\\mathrm{C_4H_8O_2}$"
+            }
+          ],
+          "explanation": "Alcools et éthers-oxydes sont des solvants et des désinfectants ; aldéhydes et cétones servent en parfumerie, le formol à la conservation. Les acides servent dans l'alimentation (vinaigre, citron), les esters dans les arômes et les parfums. $M = \\frac{32}{0{,}3636} \\approx 88$, et $14x + 32 = 88$ donne x = 4 : $\\mathrm{C_4H_8O_2}$."
         }
       ]
     }

@@ -165,6 +165,38 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Les sédiments organiques sont les débris de matières organiques déposés au fond des océans, des mers et des lacs."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'origine du pétrole",
+          "stepTheme": "Retenir : relier l'origine du pétrole",
+          "stepBadge": "Retenir : relier l'origine du pétrole",
+          "paragraphText": "Des débris organiques enfouis pendant des millions d'années.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p01_relier",
+            "type": "match",
+            "prompt": "Origine et composition du pétrole et des gaz naturels : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Origine du pétrole",
+                "right": "Matières organiques décomposées"
+              },
+              {
+                "left": "Conditions de la transformation",
+                "right": "À l'abri de l'air, avec des bactéries"
+              },
+              {
+                "left": "Constituant principal des gaz naturels",
+                "right": "Le méthane"
+              },
+              {
+                "left": "Constituants principaux du pétrole",
+                "right": "Les alcanes"
+              }
+            ],
+            "explanation": "Pétrole et gaz naturels viennent de matières organiques animales ou végétales, déposées en sédiments puis enfouies et décomposées lentement à l'abri de l'air sous l'action des bactéries. Les gaz naturels sont à 90 % du méthane ; le pétrole, liquide, est surtout fait d'alcanes."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les sédiments organiques sont les débris de matières organiques déposés au fond des océans, des mers et des lacs."
+        },
+        {
+          "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p01_relier",
+          "type": "match",
+          "prompt": "Origine et composition du pétrole et des gaz naturels : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Origine du pétrole",
+              "right": "Matières organiques décomposées"
+            },
+            {
+              "left": "Conditions de la transformation",
+              "right": "À l'abri de l'air, avec des bactéries"
+            },
+            {
+              "left": "Constituant principal des gaz naturels",
+              "right": "Le méthane"
+            },
+            {
+              "left": "Constituants principaux du pétrole",
+              "right": "Les alcanes"
+            }
+          ],
+          "explanation": "Pétrole et gaz naturels viennent de matières organiques animales ou végétales, déposées en sédiments puis enfouies et décomposées lentement à l'abri de l'air sous l'action des bactéries. Les gaz naturels sont à 90 % du méthane ; le pétrole, liquide, est surtout fait d'alcanes."
         }
       ]
     },
@@ -392,6 +448,38 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le raffinage associe le fractionnement (séparation) et deux traitements chimiques : le craquage et le reformage."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le raffinage",
+          "stepTheme": "Retenir : relier le raffinage",
+          "stepBadge": "Retenir : relier le raffinage",
+          "paragraphText": "Le pétrole brut est inutilisable tel quel.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p02_relier",
+            "type": "match",
+            "prompt": "Le raffinage et le fractionnement du pétrole : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Raffinage",
+                "right": "Fractionnement, craquage et reformage"
+              },
+              {
+                "left": "Fractionnement",
+                "right": "Trier selon la température d'ébullition"
+              },
+              {
+                "left": "Lieu du fractionnement",
+                "right": "La colonne à plateaux"
+              },
+              {
+                "left": "Effet du fractionnement sur les molécules",
+                "right": "Aucun changement chimique"
+              }
+            ],
+            "explanation": "Le raffinage comprend trois opérations : fractionnement, craquage et reformage. Le fractionnement (distillation fractionnée) sépare les constituants selon leur température d'ébullition, dans une colonne à plateaux. Il trie les molécules sans les transformer ; craquage et reformage, eux, sont chimiques."
+          }
         }
       ],
       "exercises": [
@@ -472,6 +560,30 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le raffinage associe le fractionnement (séparation) et deux traitements chimiques : le craquage et le reformage."
+        },
+        {
+          "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p02_relier",
+          "type": "match",
+          "prompt": "Le raffinage et le fractionnement du pétrole : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Raffinage",
+              "right": "Fractionnement, craquage et reformage"
+            },
+            {
+              "left": "Fractionnement",
+              "right": "Trier selon la température d'ébullition"
+            },
+            {
+              "left": "Lieu du fractionnement",
+              "right": "La colonne à plateaux"
+            },
+            {
+              "left": "Effet du fractionnement sur les molécules",
+              "right": "Aucun changement chimique"
+            }
+          ],
+          "explanation": "Le raffinage comprend trois opérations : fractionnement, craquage et reformage. Le fractionnement (distillation fractionnée) sépare les constituants selon leur température d'ébullition, dans une colonne à plateaux. Il trie les molécules sans les transformer ; craquage et reformage, eux, sont chimiques."
         }
       ]
     },
@@ -630,6 +742,38 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le méthylpropène, produit de la voie à 60 %, est majoritaire ; $2{,}07\\ \\%$ est le dihydrogène, $28{,}96\\ \\%$ le propène et $11{,}03\\ \\%$ le méthane."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier craquage et reformage",
+          "stepTheme": "Retenir : relier craquage et reformage",
+          "stepBadge": "Retenir : relier craquage et reformage",
+          "paragraphText": "Le craquage casse, le reformage réorganise.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p03_relier",
+            "type": "match",
+            "prompt": "Le craquage et le reformage (exemple : craquage du butane, 60 % puis 40 %) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Craquage",
+                "right": "Hydrocarbures lourds en légers"
+              },
+              {
+                "left": "Reformage",
+                "right": "Change la structure, même nombre de C"
+              },
+              {
+                "left": "But du reformage",
+                "right": "Améliorer l'indice d'octane"
+              },
+              {
+                "left": "Craquage du butane, réaction à 40 %",
+                "right": "Propène et méthane"
+              }
+            ],
+            "explanation": "Le craquage transforme des hydrocarbures lourds en légers : le nombre de carbones diminue. Le reformage modifie la structure sans changer le nombre de carbones, pour améliorer l'indice d'octane des essences. Butane : 60 % donnent méthylpropène + dihydrogène, 40 % donnent propène + méthane."
+          }
         }
       ],
       "exercises": [
@@ -710,6 +854,30 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le méthylpropène, produit de la voie à 60 %, est majoritaire ; $2{,}07\\ \\%$ est le dihydrogène, $28{,}96\\ \\%$ le propène et $11{,}03\\ \\%$ le méthane."
+        },
+        {
+          "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p03_relier",
+          "type": "match",
+          "prompt": "Le craquage et le reformage (exemple : craquage du butane, 60 % puis 40 %) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Craquage",
+              "right": "Hydrocarbures lourds en légers"
+            },
+            {
+              "left": "Reformage",
+              "right": "Change la structure, même nombre de C"
+            },
+            {
+              "left": "But du reformage",
+              "right": "Améliorer l'indice d'octane"
+            },
+            {
+              "left": "Craquage du butane, réaction à 40 %",
+              "right": "Propène et méthane"
+            }
+          ],
+          "explanation": "Le craquage transforme des hydrocarbures lourds en légers : le nombre de carbones diminue. Le reformage modifie la structure sans changer le nombre de carbones, pour améliorer l'indice d'octane des essences. Butane : 60 % donnent méthylpropène + dihydrogène, 40 % donnent propène + méthane."
         }
       ]
     },
@@ -857,6 +1025,38 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Les GPL (butane, propane) sont utilisés en bouteilles pour la cuisson des aliments et le chauffage domestique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les produits dérivés",
+          "stepTheme": "Retenir : relier les produits dérivés",
+          "stepBadge": "Retenir : relier les produits dérivés",
+          "paragraphText": "Le pétrole ne sert pas qu'à brûler.\nAvant de continuer, vérifie que tu sais relier chaque produit à son usage, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p04_relier",
+            "type": "match",
+            "prompt": "L'utilité de quelques produits dérivés du pétrole : relie chaque produit à son usage.",
+            "pairs": [
+              {
+                "left": "Carburants",
+                "right": "Faire fonctionner les moteurs"
+              },
+              {
+                "left": "Bitume",
+                "right": "Revêtement des routes"
+              },
+              {
+                "left": "Matières plastiques",
+                "right": "Emballages et tuyauteries"
+              },
+              {
+                "left": "GPL (butane, propane)",
+                "right": "Gaz en bouteilles pour cuisiner"
+              }
+            ],
+            "explanation": "Les produits dérivés du pétrole sont obtenus après raffinage. Les carburants (essence, gasoil) font fonctionner les moteurs ; le bitume recouvre les routes ; les plastiques servent d'emballages, de tuyauteries et de mobilier. Les GPL, butane et propane, sont vendus en bouteilles pour la cuisine. Il y a aussi des médicaments, détergents et fibres."
+          }
         }
       ],
       "exercises": [
@@ -937,6 +1137,30 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les GPL (butane, propane) sont utilisés en bouteilles pour la cuisson des aliments et le chauffage domestique."
+        },
+        {
+          "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p04_relier",
+          "type": "match",
+          "prompt": "L'utilité de quelques produits dérivés du pétrole : relie chaque produit à son usage.",
+          "pairs": [
+            {
+              "left": "Carburants",
+              "right": "Faire fonctionner les moteurs"
+            },
+            {
+              "left": "Bitume",
+              "right": "Revêtement des routes"
+            },
+            {
+              "left": "Matières plastiques",
+              "right": "Emballages et tuyauteries"
+            },
+            {
+              "left": "GPL (butane, propane)",
+              "right": "Gaz en bouteilles pour cuisiner"
+            }
+          ],
+          "explanation": "Les produits dérivés du pétrole sont obtenus après raffinage. Les carburants (essence, gasoil) font fonctionner les moteurs ; le bitume recouvre les routes ; les plastiques servent d'emballages, de tuyauteries et de mobilier. Les GPL, butane et propane, sont vendus en bouteilles pour la cuisine. Il y a aussi des médicaments, détergents et fibres."
         }
       ]
     },
@@ -1084,6 +1308,38 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le secteur de la construction routière utilise l'essentiel de la production mondiale de bitume."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'impact du pétrole",
+          "stepTheme": "Retenir : relier l'impact du pétrole",
+          "stepBadge": "Retenir : relier l'impact du pétrole",
+          "paragraphText": "Le pétrole pollue et s'épuise.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p05_relier",
+            "type": "match",
+            "prompt": "L'impact environnemental des produits pétroliers : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Marée noire",
+                "right": "Produits pétroliers déversés en mer"
+              },
+              {
+                "left": "Combustion des carburants",
+                "right": "Rejette du dioxyde de carbone"
+              },
+              {
+                "left": "Ressource non renouvelable",
+                "right": "Met des millions d'années à se former"
+              },
+              {
+                "left": "Produits phytosanitaires",
+                "right": "Appauvrissent les sols"
+              }
+            ],
+            "explanation": "Le pétrole pollue quand il se répand (marées noires lors du transport) et quand il brûle (dioxyde de carbone). Les produits phytosanitaires polluent et appauvrissent les sols. Le pétrole met des millions d'années à se former : c'est une ressource non renouvelable, consommée plus vite qu'elle n'est produite."
+          }
         }
       ],
       "exercises": [
@@ -1164,6 +1420,30 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le secteur de la construction routière utilise l'essentiel de la production mondiale de bitume."
+        },
+        {
+          "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p05_relier",
+          "type": "match",
+          "prompt": "L'impact environnemental des produits pétroliers : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Marée noire",
+              "right": "Produits pétroliers déversés en mer"
+            },
+            {
+              "left": "Combustion des carburants",
+              "right": "Rejette du dioxyde de carbone"
+            },
+            {
+              "left": "Ressource non renouvelable",
+              "right": "Met des millions d'années à se former"
+            },
+            {
+              "left": "Produits phytosanitaires",
+              "right": "Appauvrissent les sols"
+            }
+          ],
+          "explanation": "Le pétrole pollue quand il se répand (marées noires lors du transport) et quand il brûle (dioxyde de carbone). Les produits phytosanitaires polluent et appauvrissent les sols. Le pétrole met des millions d'années à se former : c'est une ressource non renouvelable, consommée plus vite qu'elle n'est produite."
         }
       ]
     }
