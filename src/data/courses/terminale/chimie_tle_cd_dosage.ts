@@ -166,6 +166,38 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'acide fort apporte H₃O⁺, qui réagit totalement avec la base faible : B + H₃O⁺ → BH⁺ + H₂O."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées du dosage",
+          "stepTheme": "Retenir : relier les idées du dosage",
+          "stepBadge": "Retenir : relier les idées du dosage",
+          "paragraphText": "Le dosage est une technique précise, qui exige une réaction bien choisie.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l11_dosage_p01_relier",
+            "type": "match",
+            "prompt": "Dosage acido-basique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "But d'un dosage",
+                "right": "Trouver une concentration inconnue"
+              },
+              {
+                "left": "Réaction de dosage",
+                "right": "Unique, rapide et totale"
+              },
+              {
+                "left": "Dosage pH-métrique",
+                "right": "On suit le pH au pH-mètre"
+              },
+              {
+                "left": "Dosage colorimétrique",
+                "right": "On repère le virage d'un indicateur"
+              }
+            ],
+            "explanation": "Un dosage détermine la concentration inconnue d'une espèce grâce à une réaction unique, rapide et totale avec un réactif de concentration connue. On suit soit le pH au pH-mètre (dosage pH-métrique), soit le virage d'un indicateur coloré (dosage colorimétrique)."
+          }
         }
       ],
       "exercises": [
@@ -246,6 +278,30 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'acide fort apporte H₃O⁺, qui réagit totalement avec la base faible : B + H₃O⁺ → BH⁺ + H₂O."
+        },
+        {
+          "id": "terminale_c_chimie_l11_dosage_p01_relier",
+          "type": "match",
+          "prompt": "Dosage acido-basique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "But d'un dosage",
+              "right": "Trouver une concentration inconnue"
+            },
+            {
+              "left": "Réaction de dosage",
+              "right": "Unique, rapide et totale"
+            },
+            {
+              "left": "Dosage pH-métrique",
+              "right": "On suit le pH au pH-mètre"
+            },
+            {
+              "left": "Dosage colorimétrique",
+              "right": "On repère le virage d'un indicateur"
+            }
+          ],
+          "explanation": "Un dosage détermine la concentration inconnue d'une espèce grâce à une réaction unique, rapide et totale avec un réactif de concentration connue. On suit soit le pH au pH-mètre (dosage pH-métrique), soit le virage d'un indicateur coloré (dosage colorimétrique)."
         }
       ]
     },
@@ -398,6 +454,38 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "À l'équivalence, il reste surtout l'ion éthanoate, une base faible : le mélange est basique, avec un pH d'environ 8,8."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les étapes du dosage du vinaigre",
+          "stepTheme": "Retenir : relier les étapes du dosage du vinaigre",
+          "stepBadge": "Retenir : relier les étapes du dosage du vinaigre",
+          "paragraphText": "Le dosage du vinaigre par la soude est l'exemple type du dosage colorimétrique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l11_dosage_p02_relier",
+            "type": "match",
+            "prompt": "Dosage d'un vinaigre dilué par la soude avec la phénolphtaléine : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Solution placée dans l'Erlenmeyer",
+                "right": "Le vinaigre dilué"
+              },
+              {
+                "left": "Solution placée dans la burette",
+                "right": "La soude"
+              },
+              {
+                "left": "Virage persistant de l'indicateur",
+                "right": "L'équivalence"
+              },
+              {
+                "left": "À l'équivalence",
+                "right": "Ca·Va = Cb·VbE"
+              }
+            ],
+            "explanation": "Le vinaigre dilué, avec quelques gouttes de phénolphtaléine, est dans l'Erlenmeyer ; la soude est versée à la burette. Le passage persistant de l'incolore au rose violacé marque l'équivalence, où nA = nB, soit Ca·Va = Cb·VbE."
+          }
         }
       ],
       "exercises": [
@@ -478,6 +566,30 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "À l'équivalence, il reste surtout l'ion éthanoate, une base faible : le mélange est basique, avec un pH d'environ 8,8."
+        },
+        {
+          "id": "terminale_c_chimie_l11_dosage_p02_relier",
+          "type": "match",
+          "prompt": "Dosage d'un vinaigre dilué par la soude avec la phénolphtaléine : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Solution placée dans l'Erlenmeyer",
+              "right": "Le vinaigre dilué"
+            },
+            {
+              "left": "Solution placée dans la burette",
+              "right": "La soude"
+            },
+            {
+              "left": "Virage persistant de l'indicateur",
+              "right": "L'équivalence"
+            },
+            {
+              "left": "À l'équivalence",
+              "right": "Ca·Va = Cb·VbE"
+            }
+          ],
+          "explanation": "Le vinaigre dilué, avec quelques gouttes de phénolphtaléine, est dans l'Erlenmeyer ; la soude est versée à la burette. Le passage persistant de l'incolore au rose violacé marque l'équivalence, où nA = nB, soit Ca·Va = Cb·VbE."
         }
       ]
     },
@@ -624,6 +736,38 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Pour un couple acide faible/base faible, on ne peut pas conclure a priori sur la zone d'équivalence : un calcul avec les pKa est nécessaire."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier chaque dosage à son indicateur",
+          "stepTheme": "Retenir : relier chaque dosage à son indicateur",
+          "stepBadge": "Retenir : relier chaque dosage à son indicateur",
+          "paragraphText": "Le bon indicateur est celui dont la zone de virage contient le pH à l'équivalence.\nAvant de continuer, vérifie que tu sais lequel choisir, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l11_dosage_p03_relier",
+            "type": "match",
+            "prompt": "Choix de l'indicateur coloré : relie chaque dosage à l'indicateur adapté.",
+            "pairs": [
+              {
+                "left": "Acide fort par base forte (pHE = 7)",
+                "right": "Bleu de bromothymol"
+              },
+              {
+                "left": "Acide faible par base forte (pHE > 7)",
+                "right": "Phénolphtaléine"
+              },
+              {
+                "left": "Base faible par acide fort (pHE < 7)",
+                "right": "Hélianthine"
+              },
+              {
+                "left": "Critère de choix",
+                "right": "pHE dans la zone de virage"
+              }
+            ],
+            "explanation": "On choisit l'indicateur dont la zone de virage contient le pH à l'équivalence : BBT (6,0 – 7,6) pour fort/fort, phénolphtaléine (8,2 – 10) pour un acide faible dosé par une base forte, hélianthine (3,1 – 4,4) pour une base faible dosée par un acide fort."
+          }
         }
       ],
       "exercises": [
@@ -704,6 +848,30 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Pour un couple acide faible/base faible, on ne peut pas conclure a priori sur la zone d'équivalence : un calcul avec les pKa est nécessaire."
+        },
+        {
+          "id": "terminale_c_chimie_l11_dosage_p03_relier",
+          "type": "match",
+          "prompt": "Choix de l'indicateur coloré : relie chaque dosage à l'indicateur adapté.",
+          "pairs": [
+            {
+              "left": "Acide fort par base forte (pHE = 7)",
+              "right": "Bleu de bromothymol"
+            },
+            {
+              "left": "Acide faible par base forte (pHE > 7)",
+              "right": "Phénolphtaléine"
+            },
+            {
+              "left": "Base faible par acide fort (pHE < 7)",
+              "right": "Hélianthine"
+            },
+            {
+              "left": "Critère de choix",
+              "right": "pHE dans la zone de virage"
+            }
+          ],
+          "explanation": "On choisit l'indicateur dont la zone de virage contient le pH à l'équivalence : BBT (6,0 – 7,6) pour fort/fort, phénolphtaléine (8,2 – 10) pour un acide faible dosé par une base forte, hélianthine (3,1 – 4,4) pour une base faible dosée par un acide fort."
         }
       ]
     },
@@ -862,6 +1030,38 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "[Na⁺] ≈ 56 × 10⁻³ mol/L ; 1,6 × 10⁻⁹ mol/L est [H₃O⁺] et 6,25 × 10⁻⁶ mol/L est [OH⁻]."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les calculs à l'équivalence",
+          "stepTheme": "Retenir : relier les calculs à l'équivalence",
+          "stepBadge": "Retenir : relier les calculs à l'équivalence",
+          "paragraphText": "À l'équivalence, quelques calculs donnent toutes les concentrations.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l11_dosage_p04_relier",
+            "type": "match",
+            "prompt": "Dosage d'un acide (Va) par une base (Cb), volume équivalent VbE : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Concentration de l'acide dosé",
+                "right": "Ca = Cb·VbE/Va"
+              },
+              {
+                "left": "Solution commerciale diluée k fois",
+                "right": "C₀ = k × Ca"
+              },
+              {
+                "left": "[Na⁺] à l'équivalence",
+                "right": "Cb·VbE/(Va + VbE)"
+              },
+              {
+                "left": "[CH₃COOH] à l'équivalence",
+                "right": "Presque nulle"
+              }
+            ],
+            "explanation": "À l'équivalence, Ca·Va = Cb·VbE donne Ca = Cb·VbE/Va ; si la solution a été diluée k fois, la solution commerciale vaut C₀ = k × Ca. L'ion Na⁺, spectateur, a pour concentration Cb·VbE/(Va + VbE) ; l'acide a presque entièrement réagi."
+          }
         }
       ],
       "exercises": [
@@ -942,6 +1142,30 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "[Na⁺] ≈ 56 × 10⁻³ mol/L ; 1,6 × 10⁻⁹ mol/L est [H₃O⁺] et 6,25 × 10⁻⁶ mol/L est [OH⁻]."
+        },
+        {
+          "id": "terminale_c_chimie_l11_dosage_p04_relier",
+          "type": "match",
+          "prompt": "Dosage d'un acide (Va) par une base (Cb), volume équivalent VbE : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Concentration de l'acide dosé",
+              "right": "Ca = Cb·VbE/Va"
+            },
+            {
+              "left": "Solution commerciale diluée k fois",
+              "right": "C₀ = k × Ca"
+            },
+            {
+              "left": "[Na⁺] à l'équivalence",
+              "right": "Cb·VbE/(Va + VbE)"
+            },
+            {
+              "left": "[CH₃COOH] à l'équivalence",
+              "right": "Presque nulle"
+            }
+          ],
+          "explanation": "À l'équivalence, Ca·Va = Cb·VbE donne Ca = Cb·VbE/Va ; si la solution a été diluée k fois, la solution commerciale vaut C₀ = k × Ca. L'ion Na⁺, spectateur, a pour concentration Cb·VbE/(Va + VbE) ; l'acide a presque entièrement réagi."
         }
       ]
     },
@@ -1095,6 +1319,38 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Dosage acide fort / base forte : pHE = 7, et 6 < 7 < 7,6 : la zone de virage du BBT contient le pH d'équivalence."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les étapes du dosage pH-métrique",
+          "stepTheme": "Retenir : relier les étapes du dosage pH-métrique",
+          "stepBadge": "Retenir : relier les étapes du dosage pH-métrique",
+          "paragraphText": "Le dosage pH-métrique s'exploite toujours dans le même ordre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l11_dosage_p05_relier",
+            "type": "match",
+            "prompt": "Dosage pH-métrique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Courbe tracée",
+                "right": "pH = f(V)"
+              },
+              {
+                "left": "Méthode des tangentes parallèles",
+                "right": "Trouver le point d'équivalence"
+              },
+              {
+                "left": "pH d'une solution d'acide fort",
+                "right": "−log CA"
+              },
+              {
+                "left": "Dosage d'un acide fort par une base forte",
+                "right": "Indicateur : le BBT"
+              }
+            ],
+            "explanation": "On trace pH = f(V) puis, par la méthode des tangentes parallèles, on trouve le point d'équivalence (VE, pHE), qui donne la concentration. Pour un acide fort, pH = −log CA ; son dosage par une base forte a pHE = 7 : on choisit le BBT."
+          }
         }
       ],
       "exercises": [
@@ -1175,6 +1431,30 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Dosage acide fort / base forte : pHE = 7, et 6 < 7 < 7,6 : la zone de virage du BBT contient le pH d'équivalence."
+        },
+        {
+          "id": "terminale_c_chimie_l11_dosage_p05_relier",
+          "type": "match",
+          "prompt": "Dosage pH-métrique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Courbe tracée",
+              "right": "pH = f(V)"
+            },
+            {
+              "left": "Méthode des tangentes parallèles",
+              "right": "Trouver le point d'équivalence"
+            },
+            {
+              "left": "pH d'une solution d'acide fort",
+              "right": "−log CA"
+            },
+            {
+              "left": "Dosage d'un acide fort par une base forte",
+              "right": "Indicateur : le BBT"
+            }
+          ],
+          "explanation": "On trace pH = f(V) puis, par la méthode des tangentes parallèles, on trouve le point d'équivalence (VE, pHE), qui donne la concentration. Pour un acide fort, pH = −log CA ; son dosage par une base forte a pHE = 7 : on choisit le BBT."
         }
       ]
     },
@@ -1328,6 +1608,38 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le dosage permet de contrôler la teneur réelle en acide éthanoïque d'un vinaigre du commerce."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les réflexes des applications",
+          "stepTheme": "Retenir : relier les réflexes des applications",
+          "stepBadge": "Retenir : relier les réflexes des applications",
+          "paragraphText": "Les exercices de dosage de produits réels suivent toujours la même chaîne.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l11_dosage_p06_relier",
+            "type": "match",
+            "prompt": "Dosages appliqués (acide benzoïque, vinaigre du commerce) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Mélange à l'équivalence acide faible / soude",
+                "right": "Basique"
+              },
+              {
+                "left": "Résultat du dosage d'une solution diluée",
+                "right": "Concentration de la solution diluée"
+              },
+              {
+                "left": "Pour revenir au produit commercial",
+                "right": "Multiplier par le facteur de dilution"
+              },
+              {
+                "left": "Intérêt du dosage",
+                "right": "Contrôler la qualité d'un produit"
+              }
+            ],
+            "explanation": "À l'équivalence du dosage d'un acide faible par la soude, il reste la base conjuguée : le mélange est basique. Le dosage donne la concentration de la solution diluée ; on multiplie par le facteur de dilution pour retrouver le produit du commerce. Le dosage sert à contrôler la qualité."
+          }
         }
       ],
       "exercises": [
@@ -1408,6 +1720,30 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le dosage permet de contrôler la teneur réelle en acide éthanoïque d'un vinaigre du commerce."
+        },
+        {
+          "id": "terminale_c_chimie_l11_dosage_p06_relier",
+          "type": "match",
+          "prompt": "Dosages appliqués (acide benzoïque, vinaigre du commerce) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Mélange à l'équivalence acide faible / soude",
+              "right": "Basique"
+            },
+            {
+              "left": "Résultat du dosage d'une solution diluée",
+              "right": "Concentration de la solution diluée"
+            },
+            {
+              "left": "Pour revenir au produit commercial",
+              "right": "Multiplier par le facteur de dilution"
+            },
+            {
+              "left": "Intérêt du dosage",
+              "right": "Contrôler la qualité d'un produit"
+            }
+          ],
+          "explanation": "À l'équivalence du dosage d'un acide faible par la soude, il reste la base conjuguée : le mélange est basique. Le dosage donne la concentration de la solution diluée ; on multiplie par le facteur de dilution pour retrouver le produit du commerce. Le dosage sert à contrôler la qualité."
         }
       ]
     }

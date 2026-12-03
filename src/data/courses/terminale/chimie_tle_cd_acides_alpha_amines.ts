@@ -170,6 +170,38 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Avec deux carbones, le carbone α porte NH₂ et COOH, et il reste R = H : H₂N–CH₂–COOH."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les acides α-aminés",
+          "stepTheme": "Retenir : relier les acides α-aminés",
+          "stepBadge": "Retenir : relier les acides α-aminés",
+          "paragraphText": "Les acides α-aminés sont les briques des protéines.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l12_acides_alpha_amines_p01_relier",
+            "type": "match",
+            "prompt": "Acides α-aminés : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Acide α-aminé",
+                "right": "–COOH et –NH₂ sur le même carbone"
+              },
+              {
+                "left": "Glycine",
+                "right": "H₂N–CH₂–COOH (R = H)"
+              },
+              {
+                "left": "Alanine",
+                "right": "Acide 2-aminopropanoïque"
+              },
+              {
+                "left": "Rôle biologique",
+                "right": "Constituants des protéines"
+              }
+            ],
+            "explanation": "Un acide α-aminé porte une fonction acide et une fonction amine sur le même carbone : R–CH(NH₂)–COOH. La glycine (R = H) est la plus simple ; l'alanine est l'acide 2-aminopropanoïque. Ce sont les constituants des protéines."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Avec deux carbones, le carbone α porte NH₂ et COOH, et il reste R = H : H₂N–CH₂–COOH."
+        },
+        {
+          "id": "terminale_c_chimie_l12_acides_alpha_amines_p01_relier",
+          "type": "match",
+          "prompt": "Acides α-aminés : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Acide α-aminé",
+              "right": "–COOH et –NH₂ sur le même carbone"
+            },
+            {
+              "left": "Glycine",
+              "right": "H₂N–CH₂–COOH (R = H)"
+            },
+            {
+              "left": "Alanine",
+              "right": "Acide 2-aminopropanoïque"
+            },
+            {
+              "left": "Rôle biologique",
+              "right": "Constituants des protéines"
+            }
+          ],
+          "explanation": "Un acide α-aminé porte une fonction acide et une fonction amine sur le même carbone : R–CH(NH₂)–COOH. La glycine (R = H) est la plus simple ; l'alanine est l'acide 2-aminopropanoïque. Ce sont les constituants des protéines."
         }
       ]
     },
@@ -407,6 +463,38 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "En milieu acide, l'amphion capte un proton H⁺ sur COO⁻ : capter un proton, c'est le comportement d'une base."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les formes selon le milieu",
+          "stepTheme": "Retenir : relier les formes selon le milieu",
+          "stepBadge": "Retenir : relier les formes selon le milieu",
+          "paragraphText": "Un acide α-aminé change de forme selon le pH du milieu.\nAvant de continuer, vérifie que tu sais laquelle domine dans chaque cas, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l12_acides_alpha_amines_p02_relier",
+            "type": "match",
+            "prompt": "Propriétés acido-basiques d'un acide α-aminé : relie chaque cas à la forme qui prédomine.",
+            "pairs": [
+              {
+                "left": "À l'état pur",
+                "right": "Amphion (zwitterion)"
+              },
+              {
+                "left": "Milieu très acide",
+                "right": "Cation NH₃⁺–CH(R)–COOH"
+              },
+              {
+                "left": "Milieu très basique",
+                "right": "Anion NH₂–CH(R)–COO⁻"
+              },
+              {
+                "left": "Amphion",
+                "right": "Ion dipolaire : NH₃⁺ et COO⁻"
+              }
+            ],
+            "explanation": "À l'état pur, l'acide α-aminé est un amphion, ion dipolaire NH₃⁺–CH(R)–COO⁻. En milieu acide, il capte un proton et devient un cation ; en milieu basique, il en cède un et devient un anion : il est amphotère."
+          }
         }
       ],
       "exercises": [
@@ -487,6 +575,30 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "En milieu acide, l'amphion capte un proton H⁺ sur COO⁻ : capter un proton, c'est le comportement d'une base."
+        },
+        {
+          "id": "terminale_c_chimie_l12_acides_alpha_amines_p02_relier",
+          "type": "match",
+          "prompt": "Propriétés acido-basiques d'un acide α-aminé : relie chaque cas à la forme qui prédomine.",
+          "pairs": [
+            {
+              "left": "À l'état pur",
+              "right": "Amphion (zwitterion)"
+            },
+            {
+              "left": "Milieu très acide",
+              "right": "Cation NH₃⁺–CH(R)–COOH"
+            },
+            {
+              "left": "Milieu très basique",
+              "right": "Anion NH₂–CH(R)–COO⁻"
+            },
+            {
+              "left": "Amphion",
+              "right": "Ion dipolaire : NH₃⁺ et COO⁻"
+            }
+          ],
+          "explanation": "À l'état pur, l'acide α-aminé est un amphion, ion dipolaire NH₃⁺–CH(R)–COO⁻. En milieu acide, il capte un proton et devient un cation ; en milieu basique, il en cède un et devient un anion : il est amphotère."
         }
       ]
     },
@@ -640,6 +752,38 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Selon l'acide aminé dont le –COOH réagit, on obtient ALA–GLY ou GLY–ALA : deux dipeptides isomères, de même formule brute mais d'ordre différent."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées de la liaison peptidique",
+          "stepTheme": "Retenir : relier les idées de la liaison peptidique",
+          "stepBadge": "Retenir : relier les idées de la liaison peptidique",
+          "paragraphText": "Deux acides α-aminés peuvent s'unir par une liaison peptidique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l12_acides_alpha_amines_p03_relier",
+            "type": "match",
+            "prompt": "Liaison peptidique et dipeptides : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Liaison peptidique",
+                "right": "–CO–NH–"
+              },
+              {
+                "left": "Molécule éliminée lors de la condensation",
+                "right": "H₂O"
+              },
+              {
+                "left": "Hydrolyse d'un dipeptide",
+                "right": "Redonne les deux acides α-aminés"
+              },
+              {
+                "left": "ALAGLY et GLYALA",
+                "right": "Deux dipeptides différents"
+              }
+            ],
+            "explanation": "La condensation du –COOH d'un acide α-aminé avec le –NH₂ d'un autre forme la liaison peptidique –CO–NH– et élimine une molécule d'eau. L'hydrolyse coupe cette liaison. L'ordre compte : ALAGLY et GLYALA sont deux dipeptides différents."
+          }
         }
       ],
       "exercises": [
@@ -720,6 +864,30 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Selon l'acide aminé dont le –COOH réagit, on obtient ALA–GLY ou GLY–ALA : deux dipeptides isomères, de même formule brute mais d'ordre différent."
+        },
+        {
+          "id": "terminale_c_chimie_l12_acides_alpha_amines_p03_relier",
+          "type": "match",
+          "prompt": "Liaison peptidique et dipeptides : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Liaison peptidique",
+              "right": "–CO–NH–"
+            },
+            {
+              "left": "Molécule éliminée lors de la condensation",
+              "right": "H₂O"
+            },
+            {
+              "left": "Hydrolyse d'un dipeptide",
+              "right": "Redonne les deux acides α-aminés"
+            },
+            {
+              "left": "ALAGLY et GLYALA",
+              "right": "Deux dipeptides différents"
+            }
+          ],
+          "explanation": "La condensation du –COOH d'un acide α-aminé avec le –NH₂ d'un autre forme la liaison peptidique –CO–NH– et élimine une molécule d'eau. L'hydrolyse coupe cette liaison. L'ordre compte : ALAGLY et GLYALA sont deux dipeptides différents."
         }
       ]
     },
@@ -867,6 +1035,38 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Neuf acides aminés protéinogènes sont essentiels pour l'homme : ils doivent être apportés par l'alimentation."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier peptides et protéines",
+          "stepTheme": "Retenir : relier peptides et protéines",
+          "stepBadge": "Retenir : relier peptides et protéines",
+          "paragraphText": "Des chaînes d'acides aminés de plus en plus longues forment les protéines.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l12_acides_alpha_amines_p04_relier",
+            "type": "match",
+            "prompt": "Peptides et protéines : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Réaction de Biuret",
+                "right": "Caractérise la liaison peptidique"
+              },
+              {
+                "left": "Biuret positif",
+                "right": "Au moins deux liaisons peptidiques"
+              },
+              {
+                "left": "Acides aminés protéinogènes",
+                "right": "22"
+              },
+              {
+                "left": "Acides aminés essentiels pour l'homme",
+                "right": "9"
+              }
+            ],
+            "explanation": "La réaction de Biuret caractérise la liaison peptidique, mais il faut au moins deux liaisons (un tripeptide) : un dipeptide ne suffit pas. Les protéines du vivant sont faites de 22 acides aminés protéinogènes, dont 9 sont essentiels pour l'homme."
+          }
         }
       ],
       "exercises": [
@@ -947,6 +1147,30 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Neuf acides aminés protéinogènes sont essentiels pour l'homme : ils doivent être apportés par l'alimentation."
+        },
+        {
+          "id": "terminale_c_chimie_l12_acides_alpha_amines_p04_relier",
+          "type": "match",
+          "prompt": "Peptides et protéines : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Réaction de Biuret",
+              "right": "Caractérise la liaison peptidique"
+            },
+            {
+              "left": "Biuret positif",
+              "right": "Au moins deux liaisons peptidiques"
+            },
+            {
+              "left": "Acides aminés protéinogènes",
+              "right": "22"
+            },
+            {
+              "left": "Acides aminés essentiels pour l'homme",
+              "right": "9"
+            }
+          ],
+          "explanation": "La réaction de Biuret caractérise la liaison peptidique, mais il faut au moins deux liaisons (un tripeptide) : un dipeptide ne suffit pas. Les protéines du vivant sont faites de 22 acides aminés protéinogènes, dont 9 sont essentiels pour l'homme."
         }
       ]
     },
@@ -1100,6 +1324,38 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "14n + 1 = 15 donne n = 1 : R est le groupe méthyle CH₃–."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les étapes de l'identification",
+          "stepTheme": "Retenir : relier les étapes de l'identification",
+          "stepBadge": "Retenir : relier les étapes de l'identification",
+          "paragraphText": "Identifier un acide α-aminé se fait à partir de sa composition.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l12_acides_alpha_amines_p05_relier",
+            "type": "match",
+            "prompt": "Identification d'un acide α-aminé : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Pourcentages massiques et 2 oxygènes",
+                "right": "La formule brute"
+              },
+              {
+                "left": "C₃H₇NO₂",
+                "right": "L'alanine"
+              },
+              {
+                "left": "Masse d'un alkyle saturé CₙH₂ₙ₊₁",
+                "right": "14n + 1"
+              },
+              {
+                "left": "Valine",
+                "right": "Acide 2-amino-3-méthylbutanoïque"
+              }
+            ],
+            "explanation": "Les pourcentages massiques, avec deux atomes d'oxygène, donnent la formule brute ; C₃H₇NO₂ ne correspond qu'à un seul acide α-aminé, l'alanine. Un alkyle saturé CₙH₂ₙ₊₁ a une masse de 14n + 1 g/mol. La valine est l'acide 2-amino-3-méthylbutanoïque."
+          }
         }
       ],
       "exercises": [
@@ -1180,6 +1436,30 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "14n + 1 = 15 donne n = 1 : R est le groupe méthyle CH₃–."
+        },
+        {
+          "id": "terminale_c_chimie_l12_acides_alpha_amines_p05_relier",
+          "type": "match",
+          "prompt": "Identification d'un acide α-aminé : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Pourcentages massiques et 2 oxygènes",
+              "right": "La formule brute"
+            },
+            {
+              "left": "C₃H₇NO₂",
+              "right": "L'alanine"
+            },
+            {
+              "left": "Masse d'un alkyle saturé CₙH₂ₙ₊₁",
+              "right": "14n + 1"
+            },
+            {
+              "left": "Valine",
+              "right": "Acide 2-amino-3-méthylbutanoïque"
+            }
+          ],
+          "explanation": "Les pourcentages massiques, avec deux atomes d'oxygène, donnent la formule brute ; C₃H₇NO₂ ne correspond qu'à un seul acide α-aminé, l'alanine. Un alkyle saturé CₙH₂ₙ₊₁ a une masse de 14n + 1 g/mol. La valine est l'acide 2-amino-3-méthylbutanoïque."
         }
       ]
     },
@@ -1327,6 +1607,38 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Dans ALAGLY, l'alanine N-terminale garde son groupe –NH₂ libre ; son groupe –CO₂H a formé la liaison peptidique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les étapes de la synthèse dirigée",
+          "stepTheme": "Retenir : relier les étapes de la synthèse dirigée",
+          "stepBadge": "Retenir : relier les étapes de la synthèse dirigée",
+          "paragraphText": "Pour obtenir un seul dipeptide, il faut diriger la synthèse.\nAvant de continuer, vérifie que tu sais relier chaque étape à son rôle, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l12_acides_alpha_amines_p06_relier",
+            "type": "match",
+            "prompt": "Synthèse dirigée du dipeptide ALA-GLY (alanine en N-terminal) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Bloquer l'amine de l'alanine",
+                "right": "Elle ne réagira pas"
+              },
+              {
+                "left": "Bloquer l'acide de la glycine",
+                "right": "Il ne réagira pas"
+              },
+              {
+                "left": "Activer l'acide de l'alanine",
+                "right": "Il formera la liaison peptidique"
+              },
+              {
+                "left": "Dernière étape",
+                "right": "Débloquer les fonctions protégées"
+              }
+            ],
+            "explanation": "Pour obtenir uniquement ALA-GLY, on bloque les fonctions qui ne doivent pas réagir (amine de l'alanine, acide de la glycine), on active celles qui doivent former la liaison (acide de l'alanine, amine de la glycine), puis on débloque les fonctions protégées."
+          }
         }
       ],
       "exercises": [
@@ -1407,6 +1719,30 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Dans ALAGLY, l'alanine N-terminale garde son groupe –NH₂ libre ; son groupe –CO₂H a formé la liaison peptidique."
+        },
+        {
+          "id": "terminale_c_chimie_l12_acides_alpha_amines_p06_relier",
+          "type": "match",
+          "prompt": "Synthèse dirigée du dipeptide ALA-GLY (alanine en N-terminal) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Bloquer l'amine de l'alanine",
+              "right": "Elle ne réagira pas"
+            },
+            {
+              "left": "Bloquer l'acide de la glycine",
+              "right": "Il ne réagira pas"
+            },
+            {
+              "left": "Activer l'acide de l'alanine",
+              "right": "Il formera la liaison peptidique"
+            },
+            {
+              "left": "Dernière étape",
+              "right": "Débloquer les fonctions protégées"
+            }
+          ],
+          "explanation": "Pour obtenir uniquement ALA-GLY, on bloque les fonctions qui ne doivent pas réagir (amine de l'alanine, acide de la glycine), on active celles qui doivent former la liaison (acide de l'alanine, amine de la glycine), puis on débloque les fonctions protégées."
         }
       ]
     }
