@@ -136,6 +136,38 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La testostérone est déversée dans le sang et agit sur des cellules cibles : c’est le rôle endocrine."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les expériences sur les testicules",
+          "stepTheme": "Retenir : relier les expériences sur les testicules",
+          "stepBadge": "Retenir : relier les expériences sur les testicules",
+          "paragraphText": "Chaque lot de rats révèle un rôle des testicules.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l02_fonctions_gonades_p01_relier",
+            "type": "match",
+            "prompt": "Rats castrés, ligaturés ou traités par des extraits testiculaires : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Rat castré",
+                "right": "Stérile, caractères sexuels en régression"
+              },
+              {
+                "left": "Rat castré + extraits testiculaires",
+                "right": "Caractères sexuels maintenus"
+              },
+              {
+                "left": "Rôle exocrine des testicules",
+                "right": "Production des spermatozoïdes"
+              },
+              {
+                "left": "Rôle endocrine des testicules",
+                "right": "Sécrétion de testostérone dans le sang"
+              }
+            ],
+            "explanation": "La castration rend le rat stérile et fait régresser ses caractères sexuels ; la ligature des spermiductes le rend seulement stérile. Les extraits testiculaires maintiennent les caractères grâce à la testostérone, sécrétée par les cellules de Leydig. Les testicules ont donc un rôle exocrine (gamètes) et endocrine (testostérone)."
+          }
         }
       ],
       "exercises": [
@@ -203,6 +235,30 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La testostérone est déversée dans le sang et agit sur des cellules cibles : c’est le rôle endocrine."
+        },
+        {
+          "id": "premiere_d_svt_l02_fonctions_gonades_p01_relier",
+          "type": "match",
+          "prompt": "Rats castrés, ligaturés ou traités par des extraits testiculaires : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Rat castré",
+              "right": "Stérile, caractères sexuels en régression"
+            },
+            {
+              "left": "Rat castré + extraits testiculaires",
+              "right": "Caractères sexuels maintenus"
+            },
+            {
+              "left": "Rôle exocrine des testicules",
+              "right": "Production des spermatozoïdes"
+            },
+            {
+              "left": "Rôle endocrine des testicules",
+              "right": "Sécrétion de testostérone dans le sang"
+            }
+          ],
+          "explanation": "La castration rend le rat stérile et fait régresser ses caractères sexuels ; la ligature des spermiductes le rend seulement stérile. Les extraits testiculaires maintiennent les caractères grâce à la testostérone, sécrétée par les cellules de Leydig. Les testicules ont donc un rôle exocrine (gamètes) et endocrine (testostérone)."
         }
       ]
     },
@@ -329,6 +385,38 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Résultat du lot impubère castré : non-apparition des caractères sexuels secondaires."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le vocabulaire des gonades",
+          "stepTheme": "Retenir : relier le vocabulaire des gonades",
+          "stepBadge": "Retenir : relier le vocabulaire des gonades",
+          "paragraphText": "Une glande déverse son produit soit dans le sang, soit à l'extérieur.\nAvant de continuer, vérifie que tu sais relier chaque mot à sa définition, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l02_fonctions_gonades_p02_relier",
+            "type": "match",
+            "prompt": "Hormone, glandes et caractères sexuels : relie chaque mot à sa définition.",
+            "pairs": [
+              {
+                "left": "Hormone",
+                "right": "Agit par voie sanguine, à très faible dose"
+              },
+              {
+                "left": "Glande endocrine",
+                "right": "Déverse sa sécrétion dans le sang"
+              },
+              {
+                "left": "Caractères sexuels primaires",
+                "right": "Les voies génitales"
+              },
+              {
+                "left": "Caractères sexuels secondaires",
+                "right": "Traits visibles distinguant mâle et femelle"
+              }
+            ],
+            "explanation": "Une hormone, sécrétée par une glande endocrine, est transportée par le sang et agit spécifiquement, à très faible dose, sur des organes cibles. Une glande exocrine déverse son produit hors du sang. Les caractères primaires sont les voies génitales ; les secondaires, les traits visibles qui distinguent les sexes."
+          }
         }
       ],
       "exercises": [
@@ -396,6 +484,30 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Résultat du lot impubère castré : non-apparition des caractères sexuels secondaires."
+        },
+        {
+          "id": "premiere_d_svt_l02_fonctions_gonades_p02_relier",
+          "type": "match",
+          "prompt": "Hormone, glandes et caractères sexuels : relie chaque mot à sa définition.",
+          "pairs": [
+            {
+              "left": "Hormone",
+              "right": "Agit par voie sanguine, à très faible dose"
+            },
+            {
+              "left": "Glande endocrine",
+              "right": "Déverse sa sécrétion dans le sang"
+            },
+            {
+              "left": "Caractères sexuels primaires",
+              "right": "Les voies génitales"
+            },
+            {
+              "left": "Caractères sexuels secondaires",
+              "right": "Traits visibles distinguant mâle et femelle"
+            }
+          ],
+          "explanation": "Une hormone, sécrétée par une glande endocrine, est transportée par le sang et agit spécifiquement, à très faible dose, sur des organes cibles. Une glande exocrine déverse son produit hors du sang. Les caractères primaires sont les voies génitales ; les secondaires, les traits visibles qui distinguent les sexes."
         }
       ]
     },
@@ -522,6 +634,38 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les gamètes femelles produits par les ovaires sont déposés dans les trompes : leur ligature rend stérile."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le rôle des ovaires",
+          "stepTheme": "Retenir : relier le rôle des ovaires",
+          "stepBadge": "Retenir : relier le rôle des ovaires",
+          "paragraphText": "Sans ovaires, la gestation ne peut pas continuer.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l02_fonctions_gonades_p03_relier",
+            "type": "match",
+            "prompt": "Rates ovariectomisées et extraits ovariens : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Rate gravide castrée",
+                "right": "Avortement"
+              },
+              {
+                "left": "Rate gravide castrée + extraits ovariens",
+                "right": "La gestation se poursuit"
+              },
+              {
+                "left": "Œstrogènes",
+                "right": "Produits par les follicules"
+              },
+              {
+                "left": "Progestérone",
+                "right": "Produite par le corps jaune"
+              }
+            ],
+            "explanation": "Une rate gravide privée d'ovaires avorte, sauf si on lui injecte des extraits ovariens. Les ovaires sécrètent en effet des hormones : les œstrogènes, produits par les follicules, et la progestérone, produite par le corps jaune (rôle endocrine). Ils produisent aussi les gamètes femelles (rôle exocrine)."
+          }
         }
       ],
       "exercises": [
@@ -589,6 +733,30 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les gamètes femelles produits par les ovaires sont déposés dans les trompes : leur ligature rend stérile."
+        },
+        {
+          "id": "premiere_d_svt_l02_fonctions_gonades_p03_relier",
+          "type": "match",
+          "prompt": "Rates ovariectomisées et extraits ovariens : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Rate gravide castrée",
+              "right": "Avortement"
+            },
+            {
+              "left": "Rate gravide castrée + extraits ovariens",
+              "right": "La gestation se poursuit"
+            },
+            {
+              "left": "Œstrogènes",
+              "right": "Produits par les follicules"
+            },
+            {
+              "left": "Progestérone",
+              "right": "Produite par le corps jaune"
+            }
+          ],
+          "explanation": "Une rate gravide privée d'ovaires avorte, sauf si on lui injecte des extraits ovariens. Les ovaires sécrètent en effet des hormones : les œstrogènes, produits par les follicules, et la progestérone, produite par le corps jaune (rôle endocrine). Ils produisent aussi les gamètes femelles (rôle exocrine)."
         }
       ]
     },
@@ -715,6 +883,38 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Conclusion de la leçon : les testicules produisent les gamètes mâles chez les mammifères."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la structure du testicule",
+          "stepTheme": "Retenir : relier la structure du testicule",
+          "stepBadge": "Retenir : relier la structure du testicule",
+          "paragraphText": "Les cellules germinales mûrissent de la paroi vers la lumière du tube.\nAvant de continuer, vérifie que tu sais relier chaque élément à sa place ou son rôle, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l02_fonctions_gonades_p04_relier",
+            "type": "match",
+            "prompt": "La structure du testicule : relie chaque élément à sa place ou à son rôle.",
+            "pairs": [
+              {
+                "left": "Spermatogonies",
+                "right": "Contre la paroi du tube séminifère"
+              },
+              {
+                "left": "Spermatozoïdes",
+                "right": "Dans la lumière du tube"
+              },
+              {
+                "left": "Cellules de Sertoli",
+                "right": "Séparent les amas de cellules germinales"
+              },
+              {
+                "left": "Cellules de Leydig",
+                "right": "Entre les tubes séminifères"
+              }
+            ],
+            "explanation": "De la paroi vers la lumière du tube séminifère : spermatogonies, spermatocytes I, spermatocytes II, spermatides, spermatozoïdes. Les cellules de Sertoli, dans le tube, séparent les amas de cellules germinales. Les cellules de Leydig, entre les tubes, sécrètent la testostérone. Les gamètes passent ensuite dans l'épididyme."
+          }
         }
       ],
       "exercises": [
@@ -782,6 +982,30 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Conclusion de la leçon : les testicules produisent les gamètes mâles chez les mammifères."
+        },
+        {
+          "id": "premiere_d_svt_l02_fonctions_gonades_p04_relier",
+          "type": "match",
+          "prompt": "La structure du testicule : relie chaque élément à sa place ou à son rôle.",
+          "pairs": [
+            {
+              "left": "Spermatogonies",
+              "right": "Contre la paroi du tube séminifère"
+            },
+            {
+              "left": "Spermatozoïdes",
+              "right": "Dans la lumière du tube"
+            },
+            {
+              "left": "Cellules de Sertoli",
+              "right": "Séparent les amas de cellules germinales"
+            },
+            {
+              "left": "Cellules de Leydig",
+              "right": "Entre les tubes séminifères"
+            }
+          ],
+          "explanation": "De la paroi vers la lumière du tube séminifère : spermatogonies, spermatocytes I, spermatocytes II, spermatides, spermatozoïdes. Les cellules de Sertoli, dans le tube, séparent les amas de cellules germinales. Les cellules de Leydig, entre les tubes, sécrètent la testostérone. Les gamètes passent ensuite dans l'épididyme."
         }
       ]
     },
@@ -908,6 +1132,38 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "C’est la conclusion générale de la leçon."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la structure de l'ovaire",
+          "stepTheme": "Retenir : relier la structure de l'ovaire",
+          "stepBadge": "Retenir : relier la structure de l'ovaire",
+          "paragraphText": "Chaque follicule renferme un ovocyte.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l02_fonctions_gonades_p05_relier",
+            "type": "match",
+            "prompt": "Les follicules ovariens et le corps jaune : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Follicule primordial",
+                "right": "Premier stade folliculaire"
+              },
+              {
+                "left": "Follicule mûr de De Graaf",
+                "right": "Cavité en croissant autour de l'ovocyte"
+              },
+              {
+                "left": "Corps jaune",
+                "right": "Ce que devient le follicule après l'ovulation"
+              },
+              {
+                "left": "Hormone du corps jaune",
+                "right": "Progestérone"
+              }
+            ],
+            "explanation": "Les follicules évoluent du stade primordial aux stades primaire, secondaire, puis mûr de De Graaf, reconnaissable à sa cavité en croissant. Le follicule mûr libère l'ovocyte et se transforme en corps jaune, qui sécrète la progestérone."
+          }
         }
       ],
       "exercises": [
@@ -975,6 +1231,30 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "C’est la conclusion générale de la leçon."
+        },
+        {
+          "id": "premiere_d_svt_l02_fonctions_gonades_p05_relier",
+          "type": "match",
+          "prompt": "Les follicules ovariens et le corps jaune : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Follicule primordial",
+              "right": "Premier stade folliculaire"
+            },
+            {
+              "left": "Follicule mûr de De Graaf",
+              "right": "Cavité en croissant autour de l'ovocyte"
+            },
+            {
+              "left": "Corps jaune",
+              "right": "Ce que devient le follicule après l'ovulation"
+            },
+            {
+              "left": "Hormone du corps jaune",
+              "right": "Progestérone"
+            }
+          ],
+          "explanation": "Les follicules évoluent du stade primordial aux stades primaire, secondaire, puis mûr de De Graaf, reconnaissable à sa cavité en croissant. Le follicule mûr libère l'ovocyte et se transforme en corps jaune, qui sécrète la progestérone."
         }
       ]
     }
