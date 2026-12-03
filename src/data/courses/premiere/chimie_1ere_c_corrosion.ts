@@ -157,6 +157,38 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La rouille sur le fer exposé au milieu extérieur est la manifestation visible de la corrosion."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la corrosion",
+          "stepTheme": "Retenir : relier la corrosion",
+          "stepBadge": "Retenir : relier la corrosion",
+          "paragraphText": "Tous les métaux ne résistent pas de la même façon.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p01_relier",
+            "type": "match",
+            "prompt": "La corrosion des métaux : définition et comportements : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Corrosion",
+                "right": "Détérioration des matériaux par le milieu"
+              },
+              {
+                "left": "Or et platine",
+                "right": "Métaux nobles, insensibles"
+              },
+              {
+                "left": "Aluminium et zinc",
+                "right": "Protégés par une couche d'oxyde"
+              },
+              {
+                "left": "Rouille du fer",
+                "right": "Poreuse, ne protège pas"
+              }
+            ],
+            "explanation": "La corrosion est la détérioration des matériaux par des actions physico-chimiques. Les métaux nobles, comme l'or et le platine, y résistent. L'aluminium et le zinc se couvrent d'une mince couche d'oxyde imperméable qui les protège. La rouille du fer est poreuse : l'attaque continue en profondeur."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La rouille sur le fer exposé au milieu extérieur est la manifestation visible de la corrosion."
+        },
+        {
+          "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p01_relier",
+          "type": "match",
+          "prompt": "La corrosion des métaux : définition et comportements : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Corrosion",
+              "right": "Détérioration des matériaux par le milieu"
+            },
+            {
+              "left": "Or et platine",
+              "right": "Métaux nobles, insensibles"
+            },
+            {
+              "left": "Aluminium et zinc",
+              "right": "Protégés par une couche d'oxyde"
+            },
+            {
+              "left": "Rouille du fer",
+              "right": "Poreuse, ne protège pas"
+            }
+          ],
+          "explanation": "La corrosion est la détérioration des matériaux par des actions physico-chimiques. Les métaux nobles, comme l'or et le platine, y résistent. L'aluminium et le zinc se couvrent d'une mince couche d'oxyde imperméable qui les protège. La rouille du fer est poreuse : l'attaque continue en profondeur."
         }
       ]
     },
@@ -395,6 +451,38 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La micro-pile est la pile électrochimique locale dont la formation explique la corrosion électrochimique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les causes de la corrosion",
+          "stepTheme": "Retenir : relier les causes de la corrosion",
+          "stepBadge": "Retenir : relier les causes de la corrosion",
+          "paragraphText": "Dans une micro-pile, le métal le plus réducteur se dissout.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p02_relier",
+            "type": "match",
+            "prompt": "Les causes de la corrosion : chimique et électrochimique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Corrosion chimique",
+                "right": "Action directe des liquides et des gaz"
+              },
+              {
+                "left": "Corrosion électrochimique",
+                "right": "Due à une micro-pile"
+              },
+              {
+                "left": "Fer avec une inclusion de cuivre",
+                "right": "Le fer se corrode"
+              },
+              {
+                "left": "Fer avec une inclusion de zinc",
+                "right": "Le fer est protégé"
+              }
+            ],
+            "explanation": "La corrosion chimique vient de l'action directe des liquides et des gaz. La corrosion électrochimique vient de micro-piles formées à la surface humide du métal : le métal le plus réducteur se dissout. Avec une inclusion de cuivre, moins réducteur, le fer s'oxyde ; avec du zinc, plus réducteur, c'est le zinc qui s'oxyde."
+          }
         }
       ],
       "exercises": [
@@ -475,6 +563,30 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La micro-pile est la pile électrochimique locale dont la formation explique la corrosion électrochimique."
+        },
+        {
+          "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p02_relier",
+          "type": "match",
+          "prompt": "Les causes de la corrosion : chimique et électrochimique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Corrosion chimique",
+              "right": "Action directe des liquides et des gaz"
+            },
+            {
+              "left": "Corrosion électrochimique",
+              "right": "Due à une micro-pile"
+            },
+            {
+              "left": "Fer avec une inclusion de cuivre",
+              "right": "Le fer se corrode"
+            },
+            {
+              "left": "Fer avec une inclusion de zinc",
+              "right": "Le fer est protégé"
+            }
+          ],
+          "explanation": "La corrosion chimique vient de l'action directe des liquides et des gaz. La corrosion électrochimique vient de micro-piles formées à la surface humide du métal : le métal le plus réducteur se dissout. Avec une inclusion de cuivre, moins réducteur, le fer s'oxyde ; avec du zinc, plus réducteur, c'est le zinc qui s'oxyde."
         }
       ]
     },
@@ -622,6 +734,38 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La pièce est plongée dans un bain qui forme une pellicule imperméable : c’est la modification chimique de la surface."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les protections",
+          "stepTheme": "Retenir : relier les protections",
+          "stepBadge": "Retenir : relier les protections",
+          "paragraphText": "Changer l'acier, traiter sa surface ou l'isoler.\nAvant de continuer, vérifie que tu sais relier chaque protection à son principe, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p03_relier",
+            "type": "match",
+            "prompt": "Protéger par la composition, la surface traitée ou un revêtement : relie chaque protection à son principe.",
+            "pairs": [
+              {
+                "left": "Aciers inoxydables",
+                "right": "Composition modifiée (chrome, nickel)"
+              },
+              {
+                "left": "Parkérisation",
+                "right": "Phosphatation de la surface"
+              },
+              {
+                "left": "Peintures et vernis",
+                "right": "Isoler le métal du milieu"
+              },
+              {
+                "left": "Choix d'une protection",
+                "right": "La plus simple et la plus économique"
+              }
+            ],
+            "explanation": "Trois logiques : modifier la composition (aciers spéciaux au chrome, au nickel…), modifier chimiquement la surface dans un bain (passivation, parkérisation par phosphatation) ou isoler la surface (peintures, vernis, plastiques, émail). On choisit la solution la plus simple et la plus économique."
+          }
         }
       ],
       "exercises": [
@@ -702,6 +846,30 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La pièce est plongée dans un bain qui forme une pellicule imperméable : c’est la modification chimique de la surface."
+        },
+        {
+          "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p03_relier",
+          "type": "match",
+          "prompt": "Protéger par la composition, la surface traitée ou un revêtement : relie chaque protection à son principe.",
+          "pairs": [
+            {
+              "left": "Aciers inoxydables",
+              "right": "Composition modifiée (chrome, nickel)"
+            },
+            {
+              "left": "Parkérisation",
+              "right": "Phosphatation de la surface"
+            },
+            {
+              "left": "Peintures et vernis",
+              "right": "Isoler le métal du milieu"
+            },
+            {
+              "left": "Choix d'une protection",
+              "right": "La plus simple et la plus économique"
+            }
+          ],
+          "explanation": "Trois logiques : modifier la composition (aciers spéciaux au chrome, au nickel…), modifier chimiquement la surface dans un bain (passivation, parkérisation par phosphatation) ou isoler la surface (peintures, vernis, plastiques, émail). On choisit la solution la plus simple et la plus économique."
         }
       ]
     },
@@ -858,6 +1026,38 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le dépôt se fait là où la réduction a lieu : à la cathode, les ions zinc deviennent du zinc solide sur la pièce."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les dépôts métalliques",
+          "stepTheme": "Retenir : relier les dépôts métalliques",
+          "stepBadge": "Retenir : relier les dépôts métalliques",
+          "paragraphText": "Un métal plus réducteur s'oxyde à la place du fer.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p04_relier",
+            "type": "match",
+            "prompt": "Protéger par un dépôt métallique : immersion et électrolyse : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Fer galvanisé",
+                "right": "Recouvert de zinc"
+              },
+              {
+                "left": "Fer blanc",
+                "right": "Recouvert d'étain"
+              },
+              {
+                "left": "Anode du zincage",
+                "right": "$Zn \\to Zn^{2+} + 2e^-$"
+              },
+              {
+                "left": "Cathode du zincage",
+                "right": "$Zn^{2+} + 2e^- \\to Zn$"
+              }
+            ],
+            "explanation": "Par immersion dans un métal fondu plus réducteur que le fer, on obtient le fer galvanisé (zinc) ou le fer blanc (étain). Par électrolyse à anode soluble, le zincage oxyde le zinc à l'anode ($Zn \\to Zn^{2+} + 2e^-$) et le dépose sur la pièce à la cathode ($Zn^{2+} + 2e^- \\to Zn$)."
+          }
         }
       ],
       "exercises": [
@@ -938,6 +1138,30 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le dépôt se fait là où la réduction a lieu : à la cathode, les ions zinc deviennent du zinc solide sur la pièce."
+        },
+        {
+          "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p04_relier",
+          "type": "match",
+          "prompt": "Protéger par un dépôt métallique : immersion et électrolyse : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Fer galvanisé",
+              "right": "Recouvert de zinc"
+            },
+            {
+              "left": "Fer blanc",
+              "right": "Recouvert d'étain"
+            },
+            {
+              "left": "Anode du zincage",
+              "right": "$Zn \\to Zn^{2+} + 2e^-$"
+            },
+            {
+              "left": "Cathode du zincage",
+              "right": "$Zn^{2+} + 2e^- \\to Zn$"
+            }
+          ],
+          "explanation": "Par immersion dans un métal fondu plus réducteur que le fer, on obtient le fer galvanisé (zinc) ou le fer blanc (étain). Par électrolyse à anode soluble, le zincage oxyde le zinc à l'anode ($Zn \\to Zn^{2+} + 2e^-$) et le dépose sur la pièce à la cathode ($Zn^{2+} + 2e^- \\to Zn$)."
         }
       ]
     },
@@ -1095,6 +1319,38 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Seul un métal plus réducteur que le fer est oxydé préférentiellement : c’est la condition de la protection cathodique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'anode sacrifiée",
+          "stepTheme": "Retenir : relier l'anode sacrifiée",
+          "stepBadge": "Retenir : relier l'anode sacrifiée",
+          "paragraphText": "On sacrifie un métal pour sauver le fer.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p05_relier",
+            "type": "match",
+            "prompt": "La protection cathodique et l'anode sacrifiée : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Pièce en fer à protéger",
+                "right": "La cathode"
+              },
+              {
+                "left": "Anode sacrifiée",
+                "right": "Métal plus réducteur que le fer"
+              },
+              {
+                "left": "Plaques de zinc sur une coque",
+                "right": "Protègent le navire"
+              },
+              {
+                "left": "Le faraday",
+                "right": "96 500 C"
+              }
+            ],
+            "explanation": "Dans la protection cathodique, la pièce en fer est la cathode d'une pile ; l'anode, faite d'un métal plus réducteur comme le zinc, s'oxyde et se dissout à sa place : c'est l'anode sacrifiée. On protège ainsi canalisations enterrées, rails, pylônes et coques de navires. 1 F = 96 500 C."
+          }
         }
       ],
       "exercises": [
@@ -1175,6 +1431,30 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Seul un métal plus réducteur que le fer est oxydé préférentiellement : c’est la condition de la protection cathodique."
+        },
+        {
+          "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p05_relier",
+          "type": "match",
+          "prompt": "La protection cathodique et l'anode sacrifiée : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Pièce en fer à protéger",
+              "right": "La cathode"
+            },
+            {
+              "left": "Anode sacrifiée",
+              "right": "Métal plus réducteur que le fer"
+            },
+            {
+              "left": "Plaques de zinc sur une coque",
+              "right": "Protègent le navire"
+            },
+            {
+              "left": "Le faraday",
+              "right": "96 500 C"
+            }
+          ],
+          "explanation": "Dans la protection cathodique, la pièce en fer est la cathode d'une pile ; l'anode, faite d'un métal plus réducteur comme le zinc, s'oxyde et se dissout à sa place : c'est l'anode sacrifiée. On protège ainsi canalisations enterrées, rails, pylônes et coques de navires. 1 F = 96 500 C."
         }
       ]
     }

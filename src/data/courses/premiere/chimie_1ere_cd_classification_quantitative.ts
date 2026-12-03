@@ -159,6 +159,38 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "correctAnswerIndex": 0,
             "explanation": "Le voltmètre relié aux deux lames détecte une tension électrique : la pile fournit de l'énergie électrique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la pile électrochimique",
+          "stepTheme": "Retenir : relier la pile électrochimique",
+          "stepBadge": "Retenir : relier la pile électrochimique",
+          "paragraphText": "Séparer les couples pour faire circuler les électrons dans un fil.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l08_classification_quantitative_p01_relier",
+            "type": "match",
+            "prompt": "La pile électrochimique et la pile de Daniell : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Pile électrochimique",
+                "right": "Énergie chimique en énergie électrique"
+              },
+              {
+                "left": "Pont salin",
+                "right": "Assure le contact entre les deux couples"
+              },
+              {
+                "left": "Demi-pile",
+                "right": "Une électrode dans sa solution"
+              },
+              {
+                "left": "Réactifs mélangés dans un même bécher",
+                "right": "Pas de courant dans un circuit"
+              }
+            ],
+            "explanation": "Une pile transforme l'énergie chimique en énergie électrique en séparant les deux couples. La pile de Daniell associe une lame de zinc dans du sulfate de zinc et une lame de cuivre dans du sulfate de cuivre, reliées par un pont salin. Si on mélange les réactifs, les électrons s'échangent directement : aucun courant utilisable."
+          }
         }
       ],
       "exercises": [
@@ -239,6 +271,30 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le voltmètre relié aux deux lames détecte une tension électrique : la pile fournit de l'énergie électrique."
+        },
+        {
+          "id": "premiere_c_chimie_l08_classification_quantitative_p01_relier",
+          "type": "match",
+          "prompt": "La pile électrochimique et la pile de Daniell : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Pile électrochimique",
+              "right": "Énergie chimique en énergie électrique"
+            },
+            {
+              "left": "Pont salin",
+              "right": "Assure le contact entre les deux couples"
+            },
+            {
+              "left": "Demi-pile",
+              "right": "Une électrode dans sa solution"
+            },
+            {
+              "left": "Réactifs mélangés dans un même bécher",
+              "right": "Pas de courant dans un circuit"
+            }
+          ],
+          "explanation": "Une pile transforme l'énergie chimique en énergie électrique en séparant les deux couples. La pile de Daniell associe une lame de zinc dans du sulfate de zinc et une lame de cuivre dans du sulfate de cuivre, reliées par un pont salin. Si on mélange les réactifs, les électrons s'échangent directement : aucun courant utilisable."
         }
       ]
     },
@@ -423,6 +479,38 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "correctAnswerIndex": 0,
             "explanation": "L'argent est le pôle positif (potentiel le plus élevé) : les ions Ag⁺ se réduisent et se déposent en métal sur l'électrode, dont la masse augmente."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le fonctionnement de la pile de Daniell",
+          "stepTheme": "Retenir : relier le fonctionnement de la pile de Daniell",
+          "stepBadge": "Retenir : relier le fonctionnement de la pile de Daniell",
+          "paragraphText": "Le pôle négatif cède les électrons.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l08_classification_quantitative_p02_relier",
+            "type": "match",
+            "prompt": "Fonctionnement de la pile de Daniell : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Pôle négatif d'une pile",
+                "right": "Siège d'une oxydation"
+              },
+              {
+                "left": "Pôle positif d'une pile",
+                "right": "Siège d'une réduction"
+              },
+              {
+                "left": "Pôle négatif de la pile de Daniell",
+                "right": "Le zinc"
+              },
+              {
+                "left": "Bilan de la pile de Daniell",
+                "right": "$\\mathrm{Zn + Cu^{2+} \\to Cu + Zn^{2+}}$"
+              }
+            ],
+            "explanation": "Au pôle négatif, toujours une oxydation : $\\mathrm{Zn \\to Zn^{2+} + 2e^-}$. Au pôle positif, toujours une réduction : $\\mathrm{Cu^{2+} + 2e^- \\to Cu}$. Bilan : $\\mathrm{Zn + Cu^{2+} \\to Cu + Zn^{2+}}$. La lame de zinc s'use, du cuivre se dépose et la concentration en ions $\\mathrm{Cu^{2+}}$ diminue."
+          }
         }
       ],
       "exercises": [
@@ -516,6 +604,30 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'argent est le pôle positif (potentiel le plus élevé) : les ions Ag⁺ se réduisent et se déposent en métal sur l'électrode, dont la masse augmente."
+        },
+        {
+          "id": "premiere_c_chimie_l08_classification_quantitative_p02_relier",
+          "type": "match",
+          "prompt": "Fonctionnement de la pile de Daniell : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Pôle négatif d'une pile",
+              "right": "Siège d'une oxydation"
+            },
+            {
+              "left": "Pôle positif d'une pile",
+              "right": "Siège d'une réduction"
+            },
+            {
+              "left": "Pôle négatif de la pile de Daniell",
+              "right": "Le zinc"
+            },
+            {
+              "left": "Bilan de la pile de Daniell",
+              "right": "$\\mathrm{Zn + Cu^{2+} \\to Cu + Zn^{2+}}$"
+            }
+          ],
+          "explanation": "Au pôle négatif, toujours une oxydation : $\\mathrm{Zn \\to Zn^{2+} + 2e^-}$. Au pôle positif, toujours une réduction : $\\mathrm{Cu^{2+} + 2e^- \\to Cu}$. Bilan : $\\mathrm{Zn + Cu^{2+} \\to Cu + Zn^{2+}}$. La lame de zinc s'use, du cuivre se dépose et la concentration en ions $\\mathrm{Cu^{2+}}$ diminue."
         }
       ]
     },
@@ -679,6 +791,38 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "correctAnswerIndex": 1,
             "explanation": "Le cuivre, plus réducteur que l'argent, s'oxyde et passe en solution : la masse de son électrode diminue."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les autres piles",
+          "stepTheme": "Retenir : relier les autres piles",
+          "stepBadge": "Retenir : relier les autres piles",
+          "paragraphText": "Le métal le plus réducteur est toujours au pôle négatif.\nAvant de continuer, vérifie que tu sais relier chaque pile à son pôle négatif, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l08_classification_quantitative_p03_relier",
+            "type": "match",
+            "prompt": "Autres exemples de piles : relie chaque pile à son pôle négatif.",
+            "pairs": [
+              {
+                "left": "Pile cuivre et plomb",
+                "right": "Plomb"
+              },
+              {
+                "left": "Pile plomb et fer",
+                "right": "Fer"
+              },
+              {
+                "left": "Pile plomb et zinc",
+                "right": "Zinc"
+              },
+              {
+                "left": "Pile cuivre et argent",
+                "right": "Cuivre"
+              }
+            ],
+            "explanation": "Le pôle négatif est le métal le plus réducteur ; le pôle positif correspond à l'oxydant le plus fort. Cuivre-plomb : $\\mathrm{Pb + Cu^{2+} \\to Pb^{2+} + Cu}$. Plomb-fer : $\\mathrm{Fe + Pb^{2+} \\to Fe^{2+} + Pb}$. Plomb-zinc : le zinc s'oxyde. Cuivre-argent : le cuivre s'oxyde et sa masse diminue."
+          }
         }
       ],
       "exercises": [
@@ -759,6 +903,30 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le cuivre, plus réducteur que l'argent, s'oxyde et passe en solution : la masse de son électrode diminue."
+        },
+        {
+          "id": "premiere_c_chimie_l08_classification_quantitative_p03_relier",
+          "type": "match",
+          "prompt": "Autres exemples de piles : relie chaque pile à son pôle négatif.",
+          "pairs": [
+            {
+              "left": "Pile cuivre et plomb",
+              "right": "Plomb"
+            },
+            {
+              "left": "Pile plomb et fer",
+              "right": "Fer"
+            },
+            {
+              "left": "Pile plomb et zinc",
+              "right": "Zinc"
+            },
+            {
+              "left": "Pile cuivre et argent",
+              "right": "Cuivre"
+            }
+          ],
+          "explanation": "Le pôle négatif est le métal le plus réducteur ; le pôle positif correspond à l'oxydant le plus fort. Cuivre-plomb : $\\mathrm{Pb + Cu^{2+} \\to Pb^{2+} + Cu}$. Plomb-fer : $\\mathrm{Fe + Pb^{2+} \\to Fe^{2+} + Pb}$. Plomb-zinc : le zinc s'oxyde. Cuivre-argent : le cuivre s'oxyde et sa masse diminue."
         }
       ]
     },
@@ -943,6 +1111,38 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "correctAnswerIndex": 0,
             "explanation": "Le tableau donne $-0{,}44$ V pour le fer, $-0{,}13$ V pour le plomb, $0{,}34$ V pour le cuivre et $-0{,}77$ V pour le zinc."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le potentiel d'oxydoréduction",
+          "stepTheme": "Retenir : relier le potentiel d'oxydoréduction",
+          "stepBadge": "Retenir : relier le potentiel d'oxydoréduction",
+          "paragraphText": "On mesure tout par rapport à l'électrode à hydrogène.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l08_classification_quantitative_p04_relier",
+            "type": "match",
+            "prompt": "Le potentiel d'oxydoréduction : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$E^\\circ\\mathrm{(H^+/H_2)}$",
+                "right": "0 V"
+              },
+              {
+                "left": "$E^\\circ\\mathrm{(Cu^{2+}/Cu)}$",
+                "right": "0,34 V"
+              },
+              {
+                "left": "$E^\\circ\\mathrm{(Ag^+/Ag)}$",
+                "right": "0,80 V"
+              },
+              {
+                "left": "Métal plus réducteur que le dihydrogène",
+                "right": "Potentiel négatif"
+              }
+            ],
+            "explanation": "Le potentiel d'un couple est la f.é.m. de la pile qu'il forme avec l'électrode standard à hydrogène, de potentiel 0 V. Il est positif si le métal est moins réducteur que le dihydrogène (cuivre 0,34 V, argent 0,80 V), négatif sinon (fer −0,44 V). Le cuivre sert de référence secondaire, mais son potentiel n'est pas nul."
+          }
         }
       ],
       "exercises": [
@@ -1036,6 +1236,30 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le tableau donne $-0{,}44$ V pour le fer, $-0{,}13$ V pour le plomb, $0{,}34$ V pour le cuivre et $-0{,}77$ V pour le zinc."
+        },
+        {
+          "id": "premiere_c_chimie_l08_classification_quantitative_p04_relier",
+          "type": "match",
+          "prompt": "Le potentiel d'oxydoréduction : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$E^\\circ\\mathrm{(H^+/H_2)}$",
+              "right": "0 V"
+            },
+            {
+              "left": "$E^\\circ\\mathrm{(Cu^{2+}/Cu)}$",
+              "right": "0,34 V"
+            },
+            {
+              "left": "$E^\\circ\\mathrm{(Ag^+/Ag)}$",
+              "right": "0,80 V"
+            },
+            {
+              "left": "Métal plus réducteur que le dihydrogène",
+              "right": "Potentiel négatif"
+            }
+          ],
+          "explanation": "Le potentiel d'un couple est la f.é.m. de la pile qu'il forme avec l'électrode standard à hydrogène, de potentiel 0 V. Il est positif si le métal est moins réducteur que le dihydrogène (cuivre 0,34 V, argent 0,80 V), négatif sinon (fer −0,44 V). Le cuivre sert de référence secondaire, mais son potentiel n'est pas nul."
         }
       ]
     },
@@ -1215,6 +1439,38 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "correctAnswerIndex": 2,
             "explanation": "On isole le potentiel cherché dans la relation de la force électromotrice : $0{,}34 - 0{,}48 = -0{,}14$ V."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la force électromotrice",
+          "stepTheme": "Retenir : relier la force électromotrice",
+          "stepBadge": "Retenir : relier la force électromotrice",
+          "paragraphText": "La f.é.m. est une différence de potentiels.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l08_classification_quantitative_p05_relier",
+            "type": "match",
+            "prompt": "Force électromotrice et classification (potentiels : Cu 0,34 V ; Pb −0,13 V ; Zn −0,77 V ; pile cuivre-étain de f.é.m. 0,48 V, étain au pôle −) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Force électromotrice standard",
+                "right": "$E^\\circ(+) - E^\\circ(-)$"
+              },
+              {
+                "left": "F.é.m. de la pile cuivre et zinc",
+                "right": "1,11 V"
+              },
+              {
+                "left": "F.é.m. de la pile cuivre et plomb",
+                "right": "0,47 V"
+              },
+              {
+                "left": "Potentiel du couple de l'étain",
+                "right": "−0,14 V"
+              }
+            ],
+            "explanation": "$E^\\circ = E^\\circ(+) - E^\\circ(-)$, le pôle positif étant le couple de potentiel le plus élevé. Cuivre-zinc : $0{,}34 - (-0{,}77) = 1{,}11$ V. Cuivre-plomb : $0{,}34 - (-0{,}13) = 0{,}47$ V. Étain : $0{,}34 - 0{,}48 = -0{,}14$ V. Plus l'oxydant est fort, plus le potentiel est élevé."
+          }
         }
       ],
       "exercises": [
@@ -1308,6 +1564,30 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           ],
           "correctAnswerIndex": 2,
           "explanation": "On isole le potentiel cherché dans la relation de la force électromotrice : $0{,}34 - 0{,}48 = -0{,}14$ V."
+        },
+        {
+          "id": "premiere_c_chimie_l08_classification_quantitative_p05_relier",
+          "type": "match",
+          "prompt": "Force électromotrice et classification (potentiels : Cu 0,34 V ; Pb −0,13 V ; Zn −0,77 V ; pile cuivre-étain de f.é.m. 0,48 V, étain au pôle −) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Force électromotrice standard",
+              "right": "$E^\\circ(+) - E^\\circ(-)$"
+            },
+            {
+              "left": "F.é.m. de la pile cuivre et zinc",
+              "right": "1,11 V"
+            },
+            {
+              "left": "F.é.m. de la pile cuivre et plomb",
+              "right": "0,47 V"
+            },
+            {
+              "left": "Potentiel du couple de l'étain",
+              "right": "−0,14 V"
+            }
+          ],
+          "explanation": "$E^\\circ = E^\\circ(+) - E^\\circ(-)$, le pôle positif étant le couple de potentiel le plus élevé. Cuivre-zinc : $0{,}34 - (-0{,}77) = 1{,}11$ V. Cuivre-plomb : $0{,}34 - (-0{,}13) = 0{,}47$ V. Étain : $0{,}34 - 0{,}48 = -0{,}14$ V. Plus l'oxydant est fort, plus le potentiel est élevé."
         }
       ]
     },
@@ -1492,6 +1772,38 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
             "correctAnswerIndex": 2,
             "explanation": "Le zinc cède 2 électrons et chaque ion argent n'en capte qu'un : il faut donc 2 ions argent pour équilibrer le transfert d'électrons."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier prévision et piles usuelles",
+          "stepTheme": "Retenir : relier prévision et piles usuelles",
+          "stepBadge": "Retenir : relier prévision et piles usuelles",
+          "paragraphText": "L'oxydant le plus fort attaque le réducteur le plus fort.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l08_classification_quantitative_p06_relier",
+            "type": "match",
+            "prompt": "Prévision des réactions et piles usuelles : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Réaction spontanée",
+                "right": "Oxydant le plus fort + réducteur le plus fort"
+              },
+              {
+                "left": "Platine (1,2 V) dans un acide",
+                "right": "N'est pas attaqué"
+              },
+              {
+                "left": "Pile de Volta",
+                "right": "Inventée en 1800"
+              },
+              {
+                "left": "Pile usagée",
+                "right": "Ne se recharge pas"
+              }
+            ],
+            "explanation": "La seule réaction spontanée entre deux couples oppose l'oxydant le plus fort au réducteur le plus fort. Le platine (1,2 V), au-dessus du couple hydrogène, n'est pas attaqué par les acides ; le manganèse l'est. Volta invente sa pile en 1800, puis viennent la pile Leclanché et la pile alcaline. Seuls les accumulateurs se rechargent."
+          }
         }
       ],
       "exercises": [
@@ -1585,6 +1897,30 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le zinc cède 2 électrons et chaque ion argent n'en capte qu'un : il faut donc 2 ions argent pour équilibrer le transfert d'électrons."
+        },
+        {
+          "id": "premiere_c_chimie_l08_classification_quantitative_p06_relier",
+          "type": "match",
+          "prompt": "Prévision des réactions et piles usuelles : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Réaction spontanée",
+              "right": "Oxydant le plus fort + réducteur le plus fort"
+            },
+            {
+              "left": "Platine (1,2 V) dans un acide",
+              "right": "N'est pas attaqué"
+            },
+            {
+              "left": "Pile de Volta",
+              "right": "Inventée en 1800"
+            },
+            {
+              "left": "Pile usagée",
+              "right": "Ne se recharge pas"
+            }
+          ],
+          "explanation": "La seule réaction spontanée entre deux couples oppose l'oxydant le plus fort au réducteur le plus fort. Le platine (1,2 V), au-dessus du couple hydrogène, n'est pas attaqué par les acides ; le manganèse l'est. Volta invente sa pile en 1800, puis viennent la pile Leclanché et la pile alcaline. Seuls les accumulateurs se rechargent."
         }
       ]
     }
