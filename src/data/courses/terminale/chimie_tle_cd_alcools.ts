@@ -170,6 +170,38 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Un polyol est un alcool qui présente plusieurs groupes –OH dans sa structure, comme le glycol et le glycérol."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les mots des alcools",
+          "stepTheme": "Retenir : relier les mots des alcools",
+          "stepBadge": "Retenir : relier les mots des alcools",
+          "paragraphText": "Cette mini-leçon a posé ce qu'est un alcool et comment on le nomme.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l01_alcools_p01_relier",
+            "type": "match",
+            "prompt": "Les alcools : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Groupe caractéristique d'un alcool",
+                "right": "Hydroxyle –OH"
+              },
+              {
+                "left": "Formule brute générale",
+                "right": "CₙH₂ₙ₊₂O"
+              },
+              {
+                "left": "Carbone fonctionnel",
+                "right": "Celui qui porte le –OH"
+              },
+              {
+                "left": "Polyol",
+                "right": "Plusieurs groupes –OH"
+              }
+            ],
+            "explanation": "Un alcool porte un groupe hydroxyle –OH sur un carbone tétraédrique ; sa formule brute générale est CₙH₂ₙ₊₂O. Le carbone fonctionnel porte le –OH et reçoit le plus petit indice. Un polyol (comme le glycol) possède plusieurs groupes –OH."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Un polyol est un alcool qui présente plusieurs groupes –OH dans sa structure, comme le glycol et le glycérol."
+        },
+        {
+          "id": "terminale_c_chimie_l01_alcools_p01_relier",
+          "type": "match",
+          "prompt": "Les alcools : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Groupe caractéristique d'un alcool",
+              "right": "Hydroxyle –OH"
+            },
+            {
+              "left": "Formule brute générale",
+              "right": "CₙH₂ₙ₊₂O"
+            },
+            {
+              "left": "Carbone fonctionnel",
+              "right": "Celui qui porte le –OH"
+            },
+            {
+              "left": "Polyol",
+              "right": "Plusieurs groupes –OH"
+            }
+          ],
+          "explanation": "Un alcool porte un groupe hydroxyle –OH sur un carbone tétraédrique ; sa formule brute générale est CₙH₂ₙ₊₂O. Le carbone fonctionnel porte le –OH et reçoit le plus petit indice. Un polyol (comme le glycol) possède plusieurs groupes –OH."
         }
       ]
     },
@@ -413,6 +469,38 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La chaîne principale a 4 carbones (butan-), un méthyle en position 3 et le –OH en position 1 : c'est le 3-méthylbutan-1-ol. C'est un alcool primaire car le –OH est porté par un carbone en bout de chaîne."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les classes d'alcool",
+          "stepTheme": "Retenir : relier les classes d'alcool",
+          "stepBadge": "Retenir : relier les classes d'alcool",
+          "paragraphText": "La classe d'un alcool se lit sur son carbone fonctionnel.\nAvant de continuer, vérifie que tu sais relier chaque cas à la bonne classe, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l01_alcools_p02_relier",
+            "type": "match",
+            "prompt": "Classes d'alcool : relie chaque cas à la classe correspondante.",
+            "pairs": [
+              {
+                "left": "Carbone fonctionnel lié à 1 groupement alkyle",
+                "right": "Alcool primaire"
+              },
+              {
+                "left": "Carbone fonctionnel lié à 2 groupements alkyles",
+                "right": "Alcool secondaire"
+              },
+              {
+                "left": "Carbone fonctionnel lié à 3 groupements alkyles",
+                "right": "Alcool tertiaire"
+              },
+              {
+                "left": "Butan-1-ol",
+                "right": "Alcool primaire malgré ses 4 carbones"
+              }
+            ],
+            "explanation": "On compte les groupements alkyles portés par le carbone du –OH : 1 → primaire, 2 → secondaire, 3 → tertiaire. La longueur de la chaîne ne compte pas : le butan-1-ol, avec son –OH en bout de chaîne, est primaire."
+          }
         }
       ],
       "exercises": [
@@ -493,6 +581,30 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La chaîne principale a 4 carbones (butan-), un méthyle en position 3 et le –OH en position 1 : c'est le 3-méthylbutan-1-ol. C'est un alcool primaire car le –OH est porté par un carbone en bout de chaîne."
+        },
+        {
+          "id": "terminale_c_chimie_l01_alcools_p02_relier",
+          "type": "match",
+          "prompt": "Classes d'alcool : relie chaque cas à la classe correspondante.",
+          "pairs": [
+            {
+              "left": "Carbone fonctionnel lié à 1 groupement alkyle",
+              "right": "Alcool primaire"
+            },
+            {
+              "left": "Carbone fonctionnel lié à 2 groupements alkyles",
+              "right": "Alcool secondaire"
+            },
+            {
+              "left": "Carbone fonctionnel lié à 3 groupements alkyles",
+              "right": "Alcool tertiaire"
+            },
+            {
+              "left": "Butan-1-ol",
+              "right": "Alcool primaire malgré ses 4 carbones"
+            }
+          ],
+          "explanation": "On compte les groupements alkyles portés par le carbone du –OH : 1 → primaire, 2 → secondaire, 3 → tertiaire. La longueur de la chaîne ne compte pas : le butan-1-ol, avec son –OH en bout de chaîne, est primaire."
         }
       ]
     },
@@ -651,6 +763,38 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le glycol est l'éthane-1,2-diol (deux groupes –OH), obtenu par hydratation de l'oxyde d'éthylène."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les préparations des alcools",
+          "stepTheme": "Retenir : relier les préparations des alcools",
+          "stepBadge": "Retenir : relier les préparations des alcools",
+          "paragraphText": "Les alcools se préparent de plusieurs façons.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l01_alcools_p03_relier",
+            "type": "match",
+            "prompt": "Préparation des alcools : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Fermentation du glucose",
+                "right": "Éthanol + dioxyde de carbone"
+              },
+              {
+                "left": "Hydratation d'un alcène",
+                "right": "Addition d'eau sur la double liaison"
+              },
+              {
+                "left": "Règle de Markovnikov",
+                "right": "H se fixe sur le carbone le plus hydrogéné"
+              },
+              {
+                "left": "Hydratation du propène",
+                "right": "Surtout du propan-2-ol"
+              }
+            ],
+            "explanation": "La fermentation du glucose donne de l'éthanol et du CO₂. L'hydratation d'un alcène ajoute H₂O sur la double liaison ; selon Markovnikov, H se fixe sur le carbone le plus hydrogéné et –OH sur l'autre : le propène donne surtout du propan-2-ol."
+          }
         }
       ],
       "exercises": [
@@ -731,6 +875,30 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le glycol est l'éthane-1,2-diol (deux groupes –OH), obtenu par hydratation de l'oxyde d'éthylène."
+        },
+        {
+          "id": "terminale_c_chimie_l01_alcools_p03_relier",
+          "type": "match",
+          "prompt": "Préparation des alcools : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Fermentation du glucose",
+              "right": "Éthanol + dioxyde de carbone"
+            },
+            {
+              "left": "Hydratation d'un alcène",
+              "right": "Addition d'eau sur la double liaison"
+            },
+            {
+              "left": "Règle de Markovnikov",
+              "right": "H se fixe sur le carbone le plus hydrogéné"
+            },
+            {
+              "left": "Hydratation du propène",
+              "right": "Surtout du propan-2-ol"
+            }
+          ],
+          "explanation": "La fermentation du glucose donne de l'éthanol et du CO₂. L'hydratation d'un alcène ajoute H₂O sur la double liaison ; selon Markovnikov, H se fixe sur le carbone le plus hydrogéné et –OH sur l'autre : le propène donne surtout du propan-2-ol."
         }
       ]
     },
@@ -894,6 +1062,38 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le sodium transforme l'éthanol en son alcoolate, l'éthanolate de sodium, avec dégagement de dihydrogène."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier chaque réaction à son produit",
+          "stepTheme": "Retenir : relier chaque réaction à son produit",
+          "stepBadge": "Retenir : relier chaque réaction à son produit",
+          "paragraphText": "Chaque réaction des alcools donne un produit bien précis.\nAvant de continuer, vérifie que tu sais lequel, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l01_alcools_p04_relier",
+            "type": "match",
+            "prompt": "Réactions des alcools : relie chaque réaction à son produit.",
+            "pairs": [
+              {
+                "left": "Alcool + sodium",
+                "right": "Ion alcoolate et dihydrogène"
+              },
+              {
+                "left": "Déshydratation intramoléculaire",
+                "right": "Un alcène"
+              },
+              {
+                "left": "Déshydratation intermoléculaire",
+                "right": "Un éther-oxyde"
+              },
+              {
+                "left": "Combustion complète",
+                "right": "CO₂ et H₂O"
+              }
+            ],
+            "explanation": "Avec le sodium, l'alcool donne l'ion alcoolate RO⁻ et du dihydrogène. L'eau éliminée d'une seule molécule donne un alcène (intramoléculaire) ; entre deux molécules, un éther-oxyde (intermoléculaire). La combustion complète donne CO₂ et H₂O."
+          }
         }
       ],
       "exercises": [
@@ -974,6 +1174,30 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le sodium transforme l'éthanol en son alcoolate, l'éthanolate de sodium, avec dégagement de dihydrogène."
+        },
+        {
+          "id": "terminale_c_chimie_l01_alcools_p04_relier",
+          "type": "match",
+          "prompt": "Réactions des alcools : relie chaque réaction à son produit.",
+          "pairs": [
+            {
+              "left": "Alcool + sodium",
+              "right": "Ion alcoolate et dihydrogène"
+            },
+            {
+              "left": "Déshydratation intramoléculaire",
+              "right": "Un alcène"
+            },
+            {
+              "left": "Déshydratation intermoléculaire",
+              "right": "Un éther-oxyde"
+            },
+            {
+              "left": "Combustion complète",
+              "right": "CO₂ et H₂O"
+            }
+          ],
+          "explanation": "Avec le sodium, l'alcool donne l'ion alcoolate RO⁻ et du dihydrogène. L'eau éliminée d'une seule molécule donne un alcène (intramoléculaire) ; entre deux molécules, un éther-oxyde (intermoléculaire). La combustion complète donne CO₂ et H₂O."
         }
       ]
     },
@@ -1132,6 +1356,38 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le virage au jaune du bleu de bromothymol traduit un milieu acide : B est un acide carboxylique, produit de l'oxydation en excès d'un alcool primaire."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier chaque alcool à son oxydation",
+          "stepTheme": "Retenir : relier chaque alcool à son oxydation",
+          "stepBadge": "Retenir : relier chaque alcool à son oxydation",
+          "paragraphText": "La classe de l'alcool décide du produit de l'oxydation ménagée.\nAvant de continuer, vérifie que tu sais lequel dans chaque cas, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l01_alcools_p05_relier",
+            "type": "match",
+            "prompt": "Oxydation ménagée des alcools : relie chaque cas au produit obtenu.",
+            "pairs": [
+              {
+                "left": "Alcool primaire, oxydant en défaut",
+                "right": "Un aldéhyde"
+              },
+              {
+                "left": "Alcool primaire, oxydant en excès",
+                "right": "Un acide carboxylique"
+              },
+              {
+                "left": "Alcool secondaire",
+                "right": "Une cétone"
+              },
+              {
+                "left": "Alcool tertiaire",
+                "right": "Pas d'oxydation ménagée"
+              }
+            ],
+            "explanation": "Un alcool primaire donne un aldéhyde si l'oxydant est en défaut, un acide carboxylique s'il est en excès ; un alcool secondaire donne une cétone ; un alcool tertiaire, dont le carbone fonctionnel ne porte pas d'hydrogène, ne s'oxyde pas."
+          }
         }
       ],
       "exercises": [
@@ -1212,6 +1468,30 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le virage au jaune du bleu de bromothymol traduit un milieu acide : B est un acide carboxylique, produit de l'oxydation en excès d'un alcool primaire."
+        },
+        {
+          "id": "terminale_c_chimie_l01_alcools_p05_relier",
+          "type": "match",
+          "prompt": "Oxydation ménagée des alcools : relie chaque cas au produit obtenu.",
+          "pairs": [
+            {
+              "left": "Alcool primaire, oxydant en défaut",
+              "right": "Un aldéhyde"
+            },
+            {
+              "left": "Alcool primaire, oxydant en excès",
+              "right": "Un acide carboxylique"
+            },
+            {
+              "left": "Alcool secondaire",
+              "right": "Une cétone"
+            },
+            {
+              "left": "Alcool tertiaire",
+              "right": "Pas d'oxydation ménagée"
+            }
+          ],
+          "explanation": "Un alcool primaire donne un aldéhyde si l'oxydant est en défaut, un acide carboxylique s'il est en excès ; un alcool secondaire donne une cétone ; un alcool tertiaire, dont le carbone fonctionnel ne porte pas d'hydrogène, ne s'oxyde pas."
         }
       ]
     },
@@ -1366,6 +1646,38 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le couple mis en jeu est MnO₄⁻/Mn²⁺ : en milieu acide, le permanganate est réduit en ion manganèse Mn²⁺."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les étapes de l'identification",
+          "stepTheme": "Retenir : relier les étapes de l'identification",
+          "stepBadge": "Retenir : relier les étapes de l'identification",
+          "paragraphText": "Identifier un alcool inconnu se fait en plusieurs étapes.\nAvant de continuer, vérifie que tu sais ce que donne chaque indice, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l01_alcools_p06_relier",
+            "type": "match",
+            "prompt": "Identification d'un alcool saturé inconnu : relie chaque indice à ce qu'il permet de trouver.",
+            "pairs": [
+              {
+                "left": "M = 14n + 18",
+                "right": "Le nombre n de carbones"
+              },
+              {
+                "left": "Pourcentage d'oxygène",
+                "right": "La masse molaire (un seul atome O)"
+              },
+              {
+                "left": "Oxydation en excès donnant un acide",
+                "right": "L'alcool est primaire"
+              },
+              {
+                "left": "Produit d'oxydation à chaîne ramifiée",
+                "right": "L'alcool est ramifié"
+              }
+            ],
+            "explanation": "Un alcool saturé a M = 14n + 18 : la masse molaire donne n. Avec un seul atome d'oxygène (16 g/mol), le pourcentage d'oxygène donne M. Un acide obtenu par oxydation en excès prouve un alcool primaire, et la chaîne du produit garde la même ramification que l'alcool."
+          }
         }
       ],
       "exercises": [
@@ -1446,6 +1758,30 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le couple mis en jeu est MnO₄⁻/Mn²⁺ : en milieu acide, le permanganate est réduit en ion manganèse Mn²⁺."
+        },
+        {
+          "id": "terminale_c_chimie_l01_alcools_p06_relier",
+          "type": "match",
+          "prompt": "Identification d'un alcool saturé inconnu : relie chaque indice à ce qu'il permet de trouver.",
+          "pairs": [
+            {
+              "left": "M = 14n + 18",
+              "right": "Le nombre n de carbones"
+            },
+            {
+              "left": "Pourcentage d'oxygène",
+              "right": "La masse molaire (un seul atome O)"
+            },
+            {
+              "left": "Oxydation en excès donnant un acide",
+              "right": "L'alcool est primaire"
+            },
+            {
+              "left": "Produit d'oxydation à chaîne ramifiée",
+              "right": "L'alcool est ramifié"
+            }
+          ],
+          "explanation": "Un alcool saturé a M = 14n + 18 : la masse molaire donne n. Avec un seul atome d'oxygène (16 g/mol), le pourcentage d'oxygène donne M. Un acide obtenu par oxydation en excès prouve un alcool primaire, et la chaîne du produit garde la même ramification que l'alcool."
         }
       ]
     }

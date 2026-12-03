@@ -175,6 +175,38 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le vinaigre contient de l'acide éthanoïque (acide acétique), CH₃–COOH."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées des acides carboxyliques",
+          "stepTheme": "Retenir : relier les idées des acides carboxyliques",
+          "stepBadge": "Retenir : relier les idées des acides carboxyliques",
+          "paragraphText": "Les acides carboxyliques ont un groupe, une formule et un nom bien à eux.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l04_acides_carboxyliques_p01_relier",
+            "type": "match",
+            "prompt": "Acides carboxyliques : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Groupe carboxyle",
+                "right": "–COOH"
+              },
+              {
+                "left": "Formule brute des monoacides",
+                "right": "CₙH₂ₙO₂"
+              },
+              {
+                "left": "Comportement dans l'eau",
+                "right": "Acide faible, partiellement dissocié"
+              },
+              {
+                "left": "Acide du vinaigre",
+                "right": "Acide éthanoïque"
+              }
+            ],
+            "explanation": "Le groupe carboxyle –COOH caractérise ces acides, de formule brute CₙH₂ₙO₂ et nommés « acide …oïque ». Ce sont des acides faibles : leur réaction avec l'eau est limitée. Le vinaigre contient de l'acide éthanoïque."
+          }
         }
       ],
       "exercises": [
@@ -255,6 +287,30 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le vinaigre contient de l'acide éthanoïque (acide acétique), CH₃–COOH."
+        },
+        {
+          "id": "terminale_c_chimie_l04_acides_carboxyliques_p01_relier",
+          "type": "match",
+          "prompt": "Acides carboxyliques : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Groupe carboxyle",
+              "right": "–COOH"
+            },
+            {
+              "left": "Formule brute des monoacides",
+              "right": "CₙH₂ₙO₂"
+            },
+            {
+              "left": "Comportement dans l'eau",
+              "right": "Acide faible, partiellement dissocié"
+            },
+            {
+              "left": "Acide du vinaigre",
+              "right": "Acide éthanoïque"
+            }
+          ],
+          "explanation": "Le groupe carboxyle –COOH caractérise ces acides, de formule brute CₙH₂ₙO₂ et nommés « acide …oïque ». Ce sont des acides faibles : leur réaction avec l'eau est limitée. Le vinaigre contient de l'acide éthanoïque."
         }
       ]
     },
@@ -413,6 +469,38 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "3 g ÷ 60 g/mol = 0,05 mol d'acide, qui donne 0,05 mol de HCl, soit 0,05 × 24 = 1,2 L."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées des chlorures d'acyle",
+          "stepTheme": "Retenir : relier les idées des chlorures d'acyle",
+          "stepBadge": "Retenir : relier les idées des chlorures d'acyle",
+          "paragraphText": "Les chlorures d'acyle sont des dérivés très réactifs des acides.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l04_acides_carboxyliques_p02_relier",
+            "type": "match",
+            "prompt": "Chlorures d'acyle : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Formule d'un chlorure d'acyle",
+                "right": "R–COCl"
+              },
+              {
+                "left": "Réactifs qui le forment à partir de l'acide",
+                "right": "SOCl₂ ou PCl₅"
+              },
+              {
+                "left": "Acide éthanoïque → chlorure",
+                "right": "Chlorure d'éthanoyle"
+              },
+              {
+                "left": "Gaz dégagé avec SOCl₂",
+                "right": "SO₂ et HCl"
+              }
+            ],
+            "explanation": "Un chlorure d'acyle a la formule R–COCl ; on l'obtient en faisant réagir l'acide avec SOCl₂ (qui dégage SO₂ et HCl) ou avec PCl₅. On le nomme en remplaçant « acide …oïque » par « chlorure de …oyle » : chlorure d'éthanoyle."
+          }
         }
       ],
       "exercises": [
@@ -493,6 +581,30 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "3 g ÷ 60 g/mol = 0,05 mol d'acide, qui donne 0,05 mol de HCl, soit 0,05 × 24 = 1,2 L."
+        },
+        {
+          "id": "terminale_c_chimie_l04_acides_carboxyliques_p02_relier",
+          "type": "match",
+          "prompt": "Chlorures d'acyle : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Formule d'un chlorure d'acyle",
+              "right": "R–COCl"
+            },
+            {
+              "left": "Réactifs qui le forment à partir de l'acide",
+              "right": "SOCl₂ ou PCl₅"
+            },
+            {
+              "left": "Acide éthanoïque → chlorure",
+              "right": "Chlorure d'éthanoyle"
+            },
+            {
+              "left": "Gaz dégagé avec SOCl₂",
+              "right": "SO₂ et HCl"
+            }
+          ],
+          "explanation": "Un chlorure d'acyle a la formule R–COCl ; on l'obtient en faisant réagir l'acide avec SOCl₂ (qui dégage SO₂ et HCl) ou avec PCl₅. On le nomme en remplaçant « acide …oïque » par « chlorure de …oyle » : chlorure d'éthanoyle."
         }
       ]
     },
@@ -645,6 +757,38 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Ses deux moitiés viennent de deux acides différents, ce que son nom indique en citant les deux."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées des anhydrides",
+          "stepTheme": "Retenir : relier les idées des anhydrides",
+          "stepBadge": "Retenir : relier les idées des anhydrides",
+          "paragraphText": "Les anhydrides d'acide se forment en retirant de l'eau à deux acides.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l04_acides_carboxyliques_p03_relier",
+            "type": "match",
+            "prompt": "Anhydrides d'acide : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Anhydride d'acide",
+                "right": "Deux acides moins une molécule d'eau"
+              },
+              {
+                "left": "Groupe caractéristique",
+                "right": "–CO–O–CO–"
+              },
+              {
+                "left": "Déshydratant utilisé",
+                "right": "P₄O₁₀, avec chauffage"
+              },
+              {
+                "left": "Anhydride + alcool",
+                "right": "Ester et acide carboxylique"
+              }
+            ],
+            "explanation": "Un anhydride résulte de l'élimination d'une molécule d'eau entre deux acides, par chauffage avec P₄O₁₀ ; son groupe est –CO–O–CO–. Avec un alcool, il donne un ester et un acide : c'est une estérification indirecte, totale et rapide."
+          }
         }
       ],
       "exercises": [
@@ -725,6 +869,30 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Ses deux moitiés viennent de deux acides différents, ce que son nom indique en citant les deux."
+        },
+        {
+          "id": "terminale_c_chimie_l04_acides_carboxyliques_p03_relier",
+          "type": "match",
+          "prompt": "Anhydrides d'acide : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Anhydride d'acide",
+              "right": "Deux acides moins une molécule d'eau"
+            },
+            {
+              "left": "Groupe caractéristique",
+              "right": "–CO–O–CO–"
+            },
+            {
+              "left": "Déshydratant utilisé",
+              "right": "P₄O₁₀, avec chauffage"
+            },
+            {
+              "left": "Anhydride + alcool",
+              "right": "Ester et acide carboxylique"
+            }
+          ],
+          "explanation": "Un anhydride résulte de l'élimination d'une molécule d'eau entre deux acides, par chauffage avec P₄O₁₀ ; son groupe est –CO–O–CO–. Avec un alcool, il donne un ester et un acide : c'est une estérification indirecte, totale et rapide."
         }
       ]
     },
@@ -888,6 +1056,38 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'azote de l'amide garde un substituant carboné venu de l'amine : l'amide obtenu est secondaire."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les voies vers les amides",
+          "stepTheme": "Retenir : relier les voies vers les amides",
+          "stepBadge": "Retenir : relier les voies vers les amides",
+          "paragraphText": "Il existe deux façons d'obtenir un amide.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l04_acides_carboxyliques_p04_relier",
+            "type": "match",
+            "prompt": "Synthèse des amides : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Groupe d'un amide non substitué",
+                "right": "–CONH₂"
+              },
+              {
+                "left": "Acide + ammoniac (1re étape)",
+                "right": "Carboxylate d'ammonium"
+              },
+              {
+                "left": "Chauffage du carboxylate d'ammonium",
+                "right": "Amide + eau"
+              },
+              {
+                "left": "Chlorure d'acyle + ammoniac",
+                "right": "Amide en une seule étape"
+              }
+            ],
+            "explanation": "Un amide non substitué porte le groupe –CONH₂. À partir de l'acide, il faut deux étapes : la réaction acide-base avec NH₃ donne un carboxylate d'ammonium, que le chauffage déshydrate en amide. Avec un chlorure d'acyle, la réaction est directe, rapide et totale."
+          }
         }
       ],
       "exercises": [
@@ -968,6 +1168,30 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'azote de l'amide garde un substituant carboné venu de l'amine : l'amide obtenu est secondaire."
+        },
+        {
+          "id": "terminale_c_chimie_l04_acides_carboxyliques_p04_relier",
+          "type": "match",
+          "prompt": "Synthèse des amides : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Groupe d'un amide non substitué",
+              "right": "–CONH₂"
+            },
+            {
+              "left": "Acide + ammoniac (1re étape)",
+              "right": "Carboxylate d'ammonium"
+            },
+            {
+              "left": "Chauffage du carboxylate d'ammonium",
+              "right": "Amide + eau"
+            },
+            {
+              "left": "Chlorure d'acyle + ammoniac",
+              "right": "Amide en une seule étape"
+            }
+          ],
+          "explanation": "Un amide non substitué porte le groupe –CONH₂. À partir de l'acide, il faut deux étapes : la réaction acide-base avec NH₃ donne un carboxylate d'ammonium, que le chauffage déshydrate en amide. Avec un chlorure d'acyle, la réaction est directe, rapide et totale."
         }
       ]
     },
@@ -1125,6 +1349,38 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "« Oate » est le suffixe des esters (éthanoate de méthyle) ; « oyle » est celui des chlorures d'acyle."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les deux estérifications",
+          "stepTheme": "Retenir : relier les deux estérifications",
+          "stepBadge": "Retenir : relier les deux estérifications",
+          "paragraphText": "Estérification directe et indirecte ont des propriétés opposées.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l04_acides_carboxyliques_p05_relier",
+            "type": "match",
+            "prompt": "Estérifications : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Acide + alcool",
+                "right": "Lente, athermique, limitée"
+              },
+              {
+                "left": "Chlorure d'acyle + alcool",
+                "right": "Rapide, totale, exothermique"
+              },
+              {
+                "left": "Ester + eau",
+                "right": "Hydrolyse"
+              },
+              {
+                "left": "Éthanoate de méthyle",
+                "right": "Ester de l'acide éthanoïque et du méthanol"
+              }
+            ],
+            "explanation": "L'estérification directe (acide + alcool) est lente, athermique, réversible et limitée ; son inverse est l'hydrolyse de l'ester. L'estérification indirecte (chlorure d'acyle ou anhydride + alcool) est rapide, totale et exothermique. L'éthanoate de méthyle vient de l'acide éthanoïque et du méthanol."
+          }
         }
       ],
       "exercises": [
@@ -1205,6 +1461,30 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "« Oate » est le suffixe des esters (éthanoate de méthyle) ; « oyle » est celui des chlorures d'acyle."
+        },
+        {
+          "id": "terminale_c_chimie_l04_acides_carboxyliques_p05_relier",
+          "type": "match",
+          "prompt": "Estérifications : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Acide + alcool",
+              "right": "Lente, athermique, limitée"
+            },
+            {
+              "left": "Chlorure d'acyle + alcool",
+              "right": "Rapide, totale, exothermique"
+            },
+            {
+              "left": "Ester + eau",
+              "right": "Hydrolyse"
+            },
+            {
+              "left": "Éthanoate de méthyle",
+              "right": "Ester de l'acide éthanoïque et du méthanol"
+            }
+          ],
+          "explanation": "L'estérification directe (acide + alcool) est lente, athermique, réversible et limitée ; son inverse est l'hydrolyse de l'ester. L'estérification indirecte (chlorure d'acyle ou anhydride + alcool) est rapide, totale et exothermique. L'éthanoate de méthyle vient de l'acide éthanoïque et du méthanol."
         }
       ]
     },
@@ -1358,6 +1638,38 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La voie indirecte (chlorure d'acyle + alcool) est rapide, totale et exothermique, contrairement à l'estérification directe."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les étapes de l'identification",
+          "stepTheme": "Retenir : relier les étapes de l'identification",
+          "stepBadge": "Retenir : relier les étapes de l'identification",
+          "paragraphText": "Pour identifier un ester, on le coupe en deux, puis on recolle les morceaux.\nAvant de continuer, vérifie que tu sais ce que donne chaque indice, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l04_acides_carboxyliques_p06_relier",
+            "type": "match",
+            "prompt": "Identification d'un ester saturé inconnu : relie chaque indice à ce qu'il permet de conclure.",
+            "pairs": [
+              {
+                "left": "M = 14n + 32",
+                "right": "Masse molaire d'un ester saturé"
+              },
+              {
+                "left": "Hydrolyse de l'ester",
+                "right": "Un acide et un alcool"
+              },
+              {
+                "left": "Le BBT vire au jaune",
+                "right": "Le produit est un acide"
+              },
+              {
+                "left": "Oxydation de l'alcool : DNPH +, Fehling −",
+                "right": "L'alcool est secondaire"
+              }
+            ],
+            "explanation": "Un ester saturé a M = 14n + 32 (deux atomes d'oxygène). Son hydrolyse donne un acide (le BBT vire au jaune) et un alcool. Si l'oxydation de l'alcool donne une cétone (DNPH positive, Fehling négative), l'alcool est secondaire. On recolle ensuite les deux parties."
+          }
         }
       ],
       "exercises": [
@@ -1438,6 +1750,30 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La voie indirecte (chlorure d'acyle + alcool) est rapide, totale et exothermique, contrairement à l'estérification directe."
+        },
+        {
+          "id": "terminale_c_chimie_l04_acides_carboxyliques_p06_relier",
+          "type": "match",
+          "prompt": "Identification d'un ester saturé inconnu : relie chaque indice à ce qu'il permet de conclure.",
+          "pairs": [
+            {
+              "left": "M = 14n + 32",
+              "right": "Masse molaire d'un ester saturé"
+            },
+            {
+              "left": "Hydrolyse de l'ester",
+              "right": "Un acide et un alcool"
+            },
+            {
+              "left": "Le BBT vire au jaune",
+              "right": "Le produit est un acide"
+            },
+            {
+              "left": "Oxydation de l'alcool : DNPH +, Fehling −",
+              "right": "L'alcool est secondaire"
+            }
+          ],
+          "explanation": "Un ester saturé a M = 14n + 32 (deux atomes d'oxygène). Son hydrolyse donne un acide (le BBT vire au jaune) et un alcool. Si l'oxydation de l'alcool donne une cétone (DNPH positive, Fehling négative), l'alcool est secondaire. On recolle ensuite les deux parties."
         }
       ]
     }

@@ -174,6 +174,38 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'acétone est la propan-2-one (propanone), une cétone couramment employée comme solvant polaire aprotique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier aldéhydes et cétones",
+          "stepTheme": "Retenir : relier aldéhydes et cétones",
+          "stepBadge": "Retenir : relier aldéhydes et cétones",
+          "paragraphText": "Aldéhydes et cétones portent le même groupe, mais pas au même endroit.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l02_carbonyles_p01_relier",
+            "type": "match",
+            "prompt": "Composés carbonylés : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Groupe carbonyle",
+                "right": "C=O"
+              },
+              {
+                "left": "Aldéhyde",
+                "right": "R–CHO : carbonyle en bout de chaîne"
+              },
+              {
+                "left": "Cétone",
+                "right": "R₁–CO–R₂ : carbonyle dans la chaîne"
+              },
+              {
+                "left": "Formule brute générale",
+                "right": "CₙH₂ₙO"
+              }
+            ],
+            "explanation": "Le groupe carbonyle est C=O. Dans un aldéhyde (R–CHO), il est en bout de chaîne et lié à un H ; dans une cétone (R₁–CO–R₂), il est lié à deux groupements alkyles. Tous deux ont la formule brute CₙH₂ₙO."
+          }
         }
       ],
       "exercises": [
@@ -254,6 +286,30 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'acétone est la propan-2-one (propanone), une cétone couramment employée comme solvant polaire aprotique."
+        },
+        {
+          "id": "terminale_c_chimie_l02_carbonyles_p01_relier",
+          "type": "match",
+          "prompt": "Composés carbonylés : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Groupe carbonyle",
+              "right": "C=O"
+            },
+            {
+              "left": "Aldéhyde",
+              "right": "R–CHO : carbonyle en bout de chaîne"
+            },
+            {
+              "left": "Cétone",
+              "right": "R₁–CO–R₂ : carbonyle dans la chaîne"
+            },
+            {
+              "left": "Formule brute générale",
+              "right": "CₙH₂ₙO"
+            }
+          ],
+          "explanation": "Le groupe carbonyle est C=O. Dans un aldéhyde (R–CHO), il est en bout de chaîne et lié à un H ; dans une cétone (R₁–CO–R₂), il est lié à deux groupements alkyles. Tous deux ont la formule brute CₙH₂ₙO."
         }
       ]
     },
@@ -401,6 +457,38 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le carbonyle reçoit l'indice le plus faible, ici 2 : c'est la butan-2-one (butanone)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les règles de nomenclature",
+          "stepTheme": "Retenir : relier les règles de nomenclature",
+          "stepBadge": "Retenir : relier les règles de nomenclature",
+          "paragraphText": "Aldéhydes et cétones se nomment avec deux suffixes différents.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l02_carbonyles_p02_relier",
+            "type": "match",
+            "prompt": "Nomenclature des composés carbonylés : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Suffixe d'un aldéhyde",
+                "right": "« al »"
+              },
+              {
+                "left": "Suffixe d'une cétone",
+                "right": "« one »"
+              },
+              {
+                "left": "H–CHO",
+                "right": "Méthanal"
+              },
+              {
+                "left": "CH₃–CO–CH₂–CH₃",
+                "right": "Butan-2-one"
+              }
+            ],
+            "explanation": "Un aldéhyde prend le suffixe « al » (carbone fonctionnel toujours n° 1, sans indice) ; une cétone prend « one », avec l'indice le plus faible pour le carbone fonctionnel. H–CHO est le méthanal ; CH₃–CO–CH₂–CH₃ est la butan-2-one."
+          }
         }
       ],
       "exercises": [
@@ -481,6 +569,30 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le carbonyle reçoit l'indice le plus faible, ici 2 : c'est la butan-2-one (butanone)."
+        },
+        {
+          "id": "terminale_c_chimie_l02_carbonyles_p02_relier",
+          "type": "match",
+          "prompt": "Nomenclature des composés carbonylés : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Suffixe d'un aldéhyde",
+              "right": "« al »"
+            },
+            {
+              "left": "Suffixe d'une cétone",
+              "right": "« one »"
+            },
+            {
+              "left": "H–CHO",
+              "right": "Méthanal"
+            },
+            {
+              "left": "CH₃–CO–CH₂–CH₃",
+              "right": "Butan-2-one"
+            }
+          ],
+          "explanation": "Un aldéhyde prend le suffixe « al » (carbone fonctionnel toujours n° 1, sans indice) ; une cétone prend « one », avec l'indice le plus faible pour le carbone fonctionnel. H–CHO est le méthanal ; CH₃–CO–CH₂–CH₃ est la butan-2-one."
         }
       ]
     },
@@ -628,6 +740,38 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le test commun à la DNPH établit d'abord la présence du groupe carbonyle ; les autres tests servent ensuite à différencier."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées du test à la DNPH",
+          "stepTheme": "Retenir : relier les idées du test à la DNPH",
+          "stepBadge": "Retenir : relier les idées du test à la DNPH",
+          "paragraphText": "Le test à la 2,4-DNPH est le premier test à faire sur un composé inconnu.\nAvant de continuer, vérifie que tu sais ce qu'il montre, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l02_carbonyles_p03_relier",
+            "type": "match",
+            "prompt": "Test à la 2,4-DNPH : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Réactif du test commun",
+                "right": "La 2,4-DNPH"
+              },
+              {
+                "left": "Résultat positif",
+                "right": "Précipité jaune-orangé"
+              },
+              {
+                "left": "Ce que prouve un test positif",
+                "right": "Un composé carbonylé"
+              },
+              {
+                "left": "Ce que le test ne dit pas",
+                "right": "Aldéhyde ou cétone"
+              }
+            ],
+            "explanation": "La 2,4-dinitrophénylhydrazine donne un précipité jaune-orangé avec tous les composés carbonylés. Un test positif prouve la présence du groupe C=O, mais ne permet pas de savoir si c'est un aldéhyde ou une cétone."
+          }
         }
       ],
       "exercises": [
@@ -708,6 +852,30 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le test commun à la DNPH établit d'abord la présence du groupe carbonyle ; les autres tests servent ensuite à différencier."
+        },
+        {
+          "id": "terminale_c_chimie_l02_carbonyles_p03_relier",
+          "type": "match",
+          "prompt": "Test à la 2,4-DNPH : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Réactif du test commun",
+              "right": "La 2,4-DNPH"
+            },
+            {
+              "left": "Résultat positif",
+              "right": "Précipité jaune-orangé"
+            },
+            {
+              "left": "Ce que prouve un test positif",
+              "right": "Un composé carbonylé"
+            },
+            {
+              "left": "Ce que le test ne dit pas",
+              "right": "Aldéhyde ou cétone"
+            }
+          ],
+          "explanation": "La 2,4-dinitrophénylhydrazine donne un précipité jaune-orangé avec tous les composés carbonylés. Un test positif prouve la présence du groupe C=O, mais ne permet pas de savoir si c'est un aldéhyde ou une cétone."
         }
       ]
     },
@@ -856,6 +1024,38 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L'éthanal est un aldéhyde : il réduit le réactif de Tollens et donne un miroir d'argent."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier chaque test à son résultat",
+          "stepTheme": "Retenir : relier chaque test à son résultat",
+          "stepBadge": "Retenir : relier chaque test à son résultat",
+          "paragraphText": "Trois tests permettent de reconnaître un aldéhyde.\nAvant de continuer, vérifie que tu sais ce que donne chacun, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l02_carbonyles_p04_relier",
+            "type": "match",
+            "prompt": "Tests des aldéhydes : relie chaque test à ce qu'on observe avec un aldéhyde.",
+            "pairs": [
+              {
+                "left": "Réactif de Schiff",
+                "right": "Vire au rose"
+              },
+              {
+                "left": "Réactif de Tollens",
+                "right": "Miroir d'argent"
+              },
+              {
+                "left": "Liqueur de Fehling",
+                "right": "Précipité rouge brique"
+              },
+              {
+                "left": "Une cétone avec ces trois tests",
+                "right": "Rien ne se passe"
+              }
+            ],
+            "explanation": "Avec un aldéhyde, le réactif de Schiff vire au rose, le réactif de Tollens donne un miroir d'argent et la liqueur de Fehling un précipité rouge brique (Cu₂O). Les cétones ne réagissent avec aucun de ces trois réactifs."
+          }
         }
       ],
       "exercises": [
@@ -936,6 +1136,30 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L'éthanal est un aldéhyde : il réduit le réactif de Tollens et donne un miroir d'argent."
+        },
+        {
+          "id": "terminale_c_chimie_l02_carbonyles_p04_relier",
+          "type": "match",
+          "prompt": "Tests des aldéhydes : relie chaque test à ce qu'on observe avec un aldéhyde.",
+          "pairs": [
+            {
+              "left": "Réactif de Schiff",
+              "right": "Vire au rose"
+            },
+            {
+              "left": "Réactif de Tollens",
+              "right": "Miroir d'argent"
+            },
+            {
+              "left": "Liqueur de Fehling",
+              "right": "Précipité rouge brique"
+            },
+            {
+              "left": "Une cétone avec ces trois tests",
+              "right": "Rien ne se passe"
+            }
+          ],
+          "explanation": "Avec un aldéhyde, le réactif de Schiff vire au rose, le réactif de Tollens donne un miroir d'argent et la liqueur de Fehling un précipité rouge brique (Cu₂O). Les cétones ne réagissent avec aucun de ces trois réactifs."
         }
       ]
     },
@@ -1099,6 +1323,38 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'aldéhyde cède 2 électrons, et chaque ion diammine argent n'en capte qu'un : il se forme 2 atomes d'argent."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les équations des aldéhydes",
+          "stepTheme": "Retenir : relier les équations des aldéhydes",
+          "stepBadge": "Retenir : relier les équations des aldéhydes",
+          "paragraphText": "Les équations des tests de Tollens et de Fehling suivent la même logique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l02_carbonyles_p05_relier",
+            "type": "match",
+            "prompt": "Oxydoréduction des aldéhydes (tests de Tollens et Fehling) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Aldéhyde oxydé",
+                "right": "Ion carboxylate R–COO⁻"
+              },
+              {
+                "left": "Réduction dans le test de Tollens",
+                "right": "Argent métallique Ag"
+              },
+              {
+                "left": "Réduction dans le test de Fehling",
+                "right": "Oxyde de cuivre I : Cu₂O"
+              },
+              {
+                "left": "Milieu de ces réactions",
+                "right": "Basique"
+              }
+            ],
+            "explanation": "L'aldéhyde est oxydé en ion carboxylate R–COO⁻ ; l'ion diammine argent est réduit en argent (Tollens), les ions Cu²⁺ en Cu₂O (Fehling). Ces réactions se font en milieu basique : on équilibre avec des ions OH⁻."
+          }
         }
       ],
       "exercises": [
@@ -1179,6 +1435,30 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'aldéhyde cède 2 électrons, et chaque ion diammine argent n'en capte qu'un : il se forme 2 atomes d'argent."
+        },
+        {
+          "id": "terminale_c_chimie_l02_carbonyles_p05_relier",
+          "type": "match",
+          "prompt": "Oxydoréduction des aldéhydes (tests de Tollens et Fehling) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Aldéhyde oxydé",
+              "right": "Ion carboxylate R–COO⁻"
+            },
+            {
+              "left": "Réduction dans le test de Tollens",
+              "right": "Argent métallique Ag"
+            },
+            {
+              "left": "Réduction dans le test de Fehling",
+              "right": "Oxyde de cuivre I : Cu₂O"
+            },
+            {
+              "left": "Milieu de ces réactions",
+              "right": "Basique"
+            }
+          ],
+          "explanation": "L'aldéhyde est oxydé en ion carboxylate R–COO⁻ ; l'ion diammine argent est réduit en argent (Tollens), les ions Cu²⁺ en Cu₂O (Fehling). Ces réactions se font en milieu basique : on équilibre avec des ions OH⁻."
         }
       ]
     },
@@ -1333,6 +1613,38 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Être carbonylé (DNPH) et réducteur est la signature d'un aldéhyde ; les cétones ne sont pas réductrices."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les étapes de l'identification",
+          "stepTheme": "Retenir : relier les étapes de l'identification",
+          "stepBadge": "Retenir : relier les étapes de l'identification",
+          "paragraphText": "Identifier un composé carbonylé inconnu se fait en suivant une méthode.\nAvant de continuer, vérifie que tu sais ce que donne chaque étape, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l02_carbonyles_p06_relier",
+            "type": "match",
+            "prompt": "Identification d'un composé carbonylé inconnu : relie chaque indice à ce qu'il permet de conclure.",
+            "pairs": [
+              {
+                "left": "M = 14n + 16",
+                "right": "Le nombre n de carbones"
+              },
+              {
+                "left": "DNPH positive",
+                "right": "Composé carbonylé"
+              },
+              {
+                "left": "DNPH positive et Fehling positif",
+                "right": "Un aldéhyde"
+              },
+              {
+                "left": "DNPH positive et Fehling négatif",
+                "right": "Une cétone"
+              }
+            ],
+            "explanation": "Pour CₙH₂ₙO, M = 14n + 16 donne n. La DNPH établit la famille carbonylée ; Fehling tranche ensuite : positif pour un aldéhyde, négatif pour une cétone. La structure de la chaîne donne enfin le nom."
+          }
         }
       ],
       "exercises": [
@@ -1413,6 +1725,30 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Être carbonylé (DNPH) et réducteur est la signature d'un aldéhyde ; les cétones ne sont pas réductrices."
+        },
+        {
+          "id": "terminale_c_chimie_l02_carbonyles_p06_relier",
+          "type": "match",
+          "prompt": "Identification d'un composé carbonylé inconnu : relie chaque indice à ce qu'il permet de conclure.",
+          "pairs": [
+            {
+              "left": "M = 14n + 16",
+              "right": "Le nombre n de carbones"
+            },
+            {
+              "left": "DNPH positive",
+              "right": "Composé carbonylé"
+            },
+            {
+              "left": "DNPH positive et Fehling positif",
+              "right": "Un aldéhyde"
+            },
+            {
+              "left": "DNPH positive et Fehling négatif",
+              "right": "Une cétone"
+            }
+          ],
+          "explanation": "Pour CₙH₂ₙO, M = 14n + 16 donne n. La DNPH établit la famille carbonylée ; Fehling tranche ensuite : positif pour un aldéhyde, négatif pour une cétone. La structure de la chaîne donne enfin le nom."
         }
       ]
     }
