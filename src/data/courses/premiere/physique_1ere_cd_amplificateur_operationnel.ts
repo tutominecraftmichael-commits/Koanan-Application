@@ -159,6 +159,38 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "correctAnswerIndex": 1,
             "explanation": "Le signal entre par E- (borne 2) ou E+ (borne 3) ; l'alimentation (bornes 4 et 7) ne fait que fournir l'énergie au composant."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les bornes de l'AO",
+          "stepTheme": "Retenir : relier les bornes de l'AO",
+          "stepBadge": "Retenir : relier les bornes de l'AO",
+          "paragraphText": "Chaque borne du boîtier a un rôle précis.\nAvant de continuer, vérifie que tu sais relier chaque borne à son rôle, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l12_amplificateur_operationnel_p01_relier",
+            "type": "match",
+            "prompt": "Les bornes du boîtier de l'amplificateur opérationnel : relie chaque borne à son rôle.",
+            "pairs": [
+              {
+                "left": "Borne 2",
+                "right": "Entrée inverseuse E−"
+              },
+              {
+                "left": "Borne 3",
+                "right": "Entrée non inverseuse E+"
+              },
+              {
+                "left": "Borne 6",
+                "right": "La sortie"
+              },
+              {
+                "left": "Bornes 4 et 7",
+                "right": "L'alimentation"
+              }
+            ],
+            "explanation": "L'AO est un circuit intégré linéaire à huit bornes, repérées grâce à une encoche. Borne 2 : entrée inverseuse E− ; borne 3 : entrée non inverseuse E+ ; borne 6 : sortie ; bornes 4 et 7 : alimentation $-V_{cc}$ et $+V_{cc}$ ; bornes 1 et 5 : offset ; borne 8 : non connectée."
+          }
         }
       ],
       "exercises": [
@@ -239,6 +271,30 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le signal entre par E- (borne 2) ou E+ (borne 3) ; l'alimentation (bornes 4 et 7) ne fait que fournir l'énergie au composant."
+        },
+        {
+          "id": "premiere_c_physique_l12_amplificateur_operationnel_p01_relier",
+          "type": "match",
+          "prompt": "Les bornes du boîtier de l'amplificateur opérationnel : relie chaque borne à son rôle.",
+          "pairs": [
+            {
+              "left": "Borne 2",
+              "right": "Entrée inverseuse E−"
+            },
+            {
+              "left": "Borne 3",
+              "right": "Entrée non inverseuse E+"
+            },
+            {
+              "left": "Borne 6",
+              "right": "La sortie"
+            },
+            {
+              "left": "Bornes 4 et 7",
+              "right": "L'alimentation"
+            }
+          ],
+          "explanation": "L'AO est un circuit intégré linéaire à huit bornes, repérées grâce à une encoche. Borne 2 : entrée inverseuse E− ; borne 3 : entrée non inverseuse E+ ; borne 6 : sortie ; bornes 4 et 7 : alimentation $-V_{cc}$ et $+V_{cc}$ ; bornes 1 et 5 : offset ; borne 8 : non connectée."
         }
       ]
     },
@@ -397,6 +453,38 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "correctAnswerIndex": 1,
             "explanation": "En régime linéaire, Us est proportionnelle à l'entrée : l'AO amplifie ; en régime saturé, la sortie ne prend que deux valeurs : l'AO compare."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les deux régimes",
+          "stepTheme": "Retenir : relier les deux régimes",
+          "stepBadge": "Retenir : relier les deux régimes",
+          "paragraphText": "La caractéristique a une partie centrale et deux paliers.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l12_amplificateur_operationnel_p02_relier",
+            "type": "match",
+            "prompt": "La caractéristique $U_s = f(U_d)$ : régimes linéaire et saturé : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Tension différentielle",
+                "right": "$U_d = V_+ - V_-$"
+              },
+              {
+                "left": "Régime linéaire",
+                "right": "$U_s = G \\times U_d$"
+              },
+              {
+                "left": "Régime saturé",
+                "right": "$U_s = \\pm V_{sat}$"
+              },
+              {
+                "left": "Gain de l'AO idéal",
+                "right": "Infini"
+              }
+            ],
+            "explanation": "$U_d = V_+ - V_-$. En régime linéaire, $U_s = G \\times U_d$ avec un gain très grand, infini pour l'AO idéal : l'AO amplifie. En régime saturé, $U_s = \\pm V_{sat}$, toujours en dessous de l'alimentation : l'AO compare. Même en linéaire, $U_s$ ne dépasse jamais $V_{sat}$."
+          }
         }
       ],
       "exercises": [
@@ -477,6 +565,30 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           ],
           "correctAnswerIndex": 1,
           "explanation": "En régime linéaire, Us est proportionnelle à l'entrée : l'AO amplifie ; en régime saturé, la sortie ne prend que deux valeurs : l'AO compare."
+        },
+        {
+          "id": "premiere_c_physique_l12_amplificateur_operationnel_p02_relier",
+          "type": "match",
+          "prompt": "La caractéristique $U_s = f(U_d)$ : régimes linéaire et saturé : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Tension différentielle",
+              "right": "$U_d = V_+ - V_-$"
+            },
+            {
+              "left": "Régime linéaire",
+              "right": "$U_s = G \\times U_d$"
+            },
+            {
+              "left": "Régime saturé",
+              "right": "$U_s = \\pm V_{sat}$"
+            },
+            {
+              "left": "Gain de l'AO idéal",
+              "right": "Infini"
+            }
+          ],
+          "explanation": "$U_d = V_+ - V_-$. En régime linéaire, $U_s = G \\times U_d$ avec un gain très grand, infini pour l'AO idéal : l'AO amplifie. En régime saturé, $U_s = \\pm V_{sat}$, toujours en dessous de l'alimentation : l'AO compare. Même en linéaire, $U_s$ ne dépasse jamais $V_{sat}$."
         }
       ]
     },
@@ -630,6 +742,38 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "correctAnswerIndex": 2,
             "explanation": "U+ = Ue (entrée sur E+) et U- = Us (sortie reliée à E-) ; comme U- = U+ en régime linéaire idéal, Us = Ue."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les propriétés de l'AO idéal",
+          "stepTheme": "Retenir : relier les propriétés de l'AO idéal",
+          "stepBadge": "Retenir : relier les propriétés de l'AO idéal",
+          "paragraphText": "Trois propriétés suffisent pour étudier un montage.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l12_amplificateur_operationnel_p03_relier",
+            "type": "match",
+            "prompt": "L'AO idéal en régime linéaire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Résistance d'entrée",
+                "right": "Infinie"
+              },
+              {
+                "left": "Courants d'entrée",
+                "right": "$i_+ = i_- = 0$"
+              },
+              {
+                "left": "Tension différentielle en linéaire",
+                "right": "$U_d = 0$"
+              },
+              {
+                "left": "Tension de sortie",
+                "right": "Pas forcément nulle"
+              }
+            ],
+            "explanation": "L'AO idéal a une résistance d'entrée infinie : les courants d'entrée sont nuls, $i_+ = i_- = 0$. En régime linéaire, $U_d = 0$, donc $U_+ = U_-$. Attention : $U_d = 0$ concerne les entrées ; la sortie peut prendre n'importe quelle valeur entre $-V_{sat}$ et $+V_{sat}$."
+          }
         }
       ],
       "exercises": [
@@ -710,6 +854,30 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           ],
           "correctAnswerIndex": 2,
           "explanation": "U+ = Ue (entrée sur E+) et U- = Us (sortie reliée à E-) ; comme U- = U+ en régime linéaire idéal, Us = Ue."
+        },
+        {
+          "id": "premiere_c_physique_l12_amplificateur_operationnel_p03_relier",
+          "type": "match",
+          "prompt": "L'AO idéal en régime linéaire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Résistance d'entrée",
+              "right": "Infinie"
+            },
+            {
+              "left": "Courants d'entrée",
+              "right": "$i_+ = i_- = 0$"
+            },
+            {
+              "left": "Tension différentielle en linéaire",
+              "right": "$U_d = 0$"
+            },
+            {
+              "left": "Tension de sortie",
+              "right": "Pas forcément nulle"
+            }
+          ],
+          "explanation": "L'AO idéal a une résistance d'entrée infinie : les courants d'entrée sont nuls, $i_+ = i_- = 0$. En régime linéaire, $U_d = 0$, donc $U_+ = U_-$. Attention : $U_d = 0$ concerne les entrées ; la sortie peut prendre n'importe quelle valeur entre $-V_{sat}$ et $+V_{sat}$."
         }
       ]
     },
@@ -868,6 +1036,38 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "correctAnswerIndex": 1,
             "explanation": "Us et Ue sont de signes opposés : la sortie est inversée. C'est pour cela que le gain se définit avec des valeurs absolues."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier suiveur et inverseur",
+          "stepTheme": "Retenir : relier suiveur et inverseur",
+          "stepBadge": "Retenir : relier suiveur et inverseur",
+          "paragraphText": "Le suiveur recopie, l'inverseur amplifie et change le signe.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l12_amplificateur_operationnel_p04_relier",
+            "type": "match",
+            "prompt": "Montages suiveur et amplificateur inverseur (exemple : $R_2 = 2R_1$, $U_e = 2$ V) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Montage suiveur",
+                "right": "$U_s = U_e$"
+              },
+              {
+                "left": "Montage inverseur",
+                "right": "$U_s = -\\frac{R_2}{R_1} \\times U_e$"
+              },
+              {
+                "left": "Gain en tension de l'inverseur",
+                "right": "$\\frac{R_2}{R_1}$"
+              },
+              {
+                "left": "$U_s$ de l'inverseur de l'exemple",
+                "right": "−4 V"
+              }
+            ],
+            "explanation": "Suiveur : $U_s = U_e$, gain 1, sans inversion. Inverseur : $U_s = -\\frac{R_2}{R_1} U_e$ ; le gain en tension $\\frac{|U_s|}{|U_e|} = \\frac{R_2}{R_1}$ est positif, le signe moins indique l'inversion. Avec $R_2 = 2R_1$ et $U_e = 2$ V : $U_s = -2 \\times 2 = -4$ V."
+          }
         }
       ],
       "exercises": [
@@ -948,6 +1148,30 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           ],
           "correctAnswerIndex": 1,
           "explanation": "Us et Ue sont de signes opposés : la sortie est inversée. C'est pour cela que le gain se définit avec des valeurs absolues."
+        },
+        {
+          "id": "premiere_c_physique_l12_amplificateur_operationnel_p04_relier",
+          "type": "match",
+          "prompt": "Montages suiveur et amplificateur inverseur (exemple : $R_2 = 2R_1$, $U_e = 2$ V) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Montage suiveur",
+              "right": "$U_s = U_e$"
+            },
+            {
+              "left": "Montage inverseur",
+              "right": "$U_s = -\\frac{R_2}{R_1} \\times U_e$"
+            },
+            {
+              "left": "Gain en tension de l'inverseur",
+              "right": "$\\frac{R_2}{R_1}$"
+            },
+            {
+              "left": "$U_s$ de l'inverseur de l'exemple",
+              "right": "−4 V"
+            }
+          ],
+          "explanation": "Suiveur : $U_s = U_e$, gain 1, sans inversion. Inverseur : $U_s = -\\frac{R_2}{R_1} U_e$ ; le gain en tension $\\frac{|U_s|}{|U_e|} = \\frac{R_2}{R_1}$ est positif, le signe moins indique l'inversion. Avec $R_2 = 2R_1$ et $U_e = 2$ V : $U_s = -2 \\times 2 = -4$ V."
         }
       ]
     },
@@ -1106,6 +1330,38 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "correctAnswerIndex": 2,
             "explanation": "(R1 + R2)/R1 = 1 + R2/R1 : c'est le gain du non inverseur, et la sortie garde le signe de l'entrée."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier non inverseur et sommateur",
+          "stepTheme": "Retenir : relier non inverseur et sommateur",
+          "stepBadge": "Retenir : relier non inverseur et sommateur",
+          "paragraphText": "Le non inverseur garde le signe ; le sommateur additionne puis inverse.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l12_amplificateur_operationnel_p05_relier",
+            "type": "match",
+            "prompt": "Montages non inverseur et sommateur inverseur (exemples : $R_2 = 2R_1$ ; sommateur à trois résistances égales avec $U_1 = 4$ V et $U_2 = 6$ V) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Gain du non inverseur",
+                "right": "$1 + \\frac{R_2}{R_1}$"
+              },
+              {
+                "left": "Gain du non inverseur pour $R_2 = 2R_1$",
+                "right": "3"
+              },
+              {
+                "left": "Sommateur à résistances égales",
+                "right": "$U_s = -(U_1 + U_2)$"
+              },
+              {
+                "left": "$U_s$ du sommateur de l'exemple",
+                "right": "−10 V"
+              }
+            ],
+            "explanation": "Non inverseur : $G = 1 + \\frac{R_2}{R_1}$, toujours supérieur à 1, et $U_s$ garde le signe de $U_e$. Avec $R_2 = 2R_1$ : $G = 3$. Sommateur : $U_s = -R_3 (\\frac{U_1}{R_1} + \\frac{U_2}{R_2})$ ; avec trois résistances égales, $U_s = -(4 + 6) = -10$ V."
+          }
         }
       ],
       "exercises": [
@@ -1186,6 +1442,30 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           ],
           "correctAnswerIndex": 2,
           "explanation": "(R1 + R2)/R1 = 1 + R2/R1 : c'est le gain du non inverseur, et la sortie garde le signe de l'entrée."
+        },
+        {
+          "id": "premiere_c_physique_l12_amplificateur_operationnel_p05_relier",
+          "type": "match",
+          "prompt": "Montages non inverseur et sommateur inverseur (exemples : $R_2 = 2R_1$ ; sommateur à trois résistances égales avec $U_1 = 4$ V et $U_2 = 6$ V) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Gain du non inverseur",
+              "right": "$1 + \\frac{R_2}{R_1}$"
+            },
+            {
+              "left": "Gain du non inverseur pour $R_2 = 2R_1$",
+              "right": "3"
+            },
+            {
+              "left": "Sommateur à résistances égales",
+              "right": "$U_s = -(U_1 + U_2)$"
+            },
+            {
+              "left": "$U_s$ du sommateur de l'exemple",
+              "right": "−10 V"
+            }
+          ],
+          "explanation": "Non inverseur : $G = 1 + \\frac{R_2}{R_1}$, toujours supérieur à 1, et $U_s$ garde le signe de $U_e$. Avec $R_2 = 2R_1$ : $G = 3$. Sommateur : $U_s = -R_3 (\\frac{U_1}{R_1} + \\frac{U_2}{R_2})$ ; avec trois résistances égales, $U_s = -(4 + 6) = -10$ V."
         }
       ]
     },
@@ -1339,6 +1619,38 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
             "correctAnswerIndex": 2,
             "explanation": "Comparer, c'est donner une sortie à deux états (±Vsat) : c'est le régime saturé. L'amplification se fait en régime linéaire."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le comparateur",
+          "stepTheme": "Retenir : relier le comparateur",
+          "stepBadge": "Retenir : relier le comparateur",
+          "paragraphText": "En saturé, le signe de $U_d$ décide de la sortie.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l12_amplificateur_operationnel_p06_relier",
+            "type": "match",
+            "prompt": "L'AO en régime saturé et le comparateur ($U_1$ : référence, $U_2$ : tension à comparer, $U_d = U_2 - U_1$) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$U_2 > U_1$",
+                "right": "$U_s = +V_{sat}$"
+              },
+              {
+                "left": "$U_1 > U_2$",
+                "right": "$U_s = -V_{sat}$"
+              },
+              {
+                "left": "$U_d$ en régime saturé",
+                "right": "Non nulle"
+              },
+              {
+                "left": "Usage du régime saturé",
+                "right": "Comparer des tensions"
+              }
+            ],
+            "explanation": "En régime saturé, la sortie n'a que deux états, $+V_{sat}$ ou $-V_{sat}$, et $U_d \\neq 0$. Dans le comparateur, $U_d = U_2 - U_1$ : si $U_2 > U_1$, $U_d > 0$ et $U_s = +V_{sat}$ ; si $U_1 > U_2$, $U_s = -V_{sat}$. On amplifie en linéaire, on compare en saturé."
+          }
         }
       ],
       "exercises": [
@@ -1419,6 +1731,30 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           ],
           "correctAnswerIndex": 2,
           "explanation": "Comparer, c'est donner une sortie à deux états (±Vsat) : c'est le régime saturé. L'amplification se fait en régime linéaire."
+        },
+        {
+          "id": "premiere_c_physique_l12_amplificateur_operationnel_p06_relier",
+          "type": "match",
+          "prompt": "L'AO en régime saturé et le comparateur ($U_1$ : référence, $U_2$ : tension à comparer, $U_d = U_2 - U_1$) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$U_2 > U_1$",
+              "right": "$U_s = +V_{sat}$"
+            },
+            {
+              "left": "$U_1 > U_2$",
+              "right": "$U_s = -V_{sat}$"
+            },
+            {
+              "left": "$U_d$ en régime saturé",
+              "right": "Non nulle"
+            },
+            {
+              "left": "Usage du régime saturé",
+              "right": "Comparer des tensions"
+            }
+          ],
+          "explanation": "En régime saturé, la sortie n'a que deux états, $+V_{sat}$ ou $-V_{sat}$, et $U_d \\neq 0$. Dans le comparateur, $U_d = U_2 - U_1$ : si $U_2 > U_1$, $U_d > 0$ et $U_s = +V_{sat}$ ; si $U_1 > U_2$, $U_s = -V_{sat}$. On amplifie en linéaire, on compare en saturé."
         }
       ]
     }

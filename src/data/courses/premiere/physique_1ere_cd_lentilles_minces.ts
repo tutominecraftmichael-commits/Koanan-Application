@@ -159,6 +159,38 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Une épaisseur plus grande aux bords qu'au centre, c'est le profil d'une lentille divergente."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les types de lentilles",
+          "stepTheme": "Retenir : relier les types de lentilles",
+          "stepBadge": "Retenir : relier les types de lentilles",
+          "paragraphText": "L'épaisseur au centre ou aux bords décide du type.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l05_lentilles_minces_p01_relier",
+            "type": "match",
+            "prompt": "Définitions et types de lentilles : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Lentille",
+                "right": "Milieu transparent limité par des calottes sphériques"
+              },
+              {
+                "left": "Lentille mince",
+                "right": "Épaisseur négligeable devant les rayons"
+              },
+              {
+                "left": "Lentille convergente",
+                "right": "Bords minces, centre épais"
+              },
+              {
+                "left": "Lentille divergente",
+                "right": "Bords épais, centre mince"
+              }
+            ],
+            "explanation": "Une lentille est un milieu transparent limité par deux calottes sphériques, ou une calotte et un plan. Elle est mince si son épaisseur est négligeable devant les rayons des calottes. Convergente : centre épais, bords minces. Divergente : bords épais, centre mince. Les verres de lunettes sont des lentilles minces."
+          }
         }
       ],
       "exercises": [
@@ -239,6 +271,30 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Une épaisseur plus grande aux bords qu'au centre, c'est le profil d'une lentille divergente."
+        },
+        {
+          "id": "premiere_c_physique_l05_lentilles_minces_p01_relier",
+          "type": "match",
+          "prompt": "Définitions et types de lentilles : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Lentille",
+              "right": "Milieu transparent limité par des calottes sphériques"
+            },
+            {
+              "left": "Lentille mince",
+              "right": "Épaisseur négligeable devant les rayons"
+            },
+            {
+              "left": "Lentille convergente",
+              "right": "Bords minces, centre épais"
+            },
+            {
+              "left": "Lentille divergente",
+              "right": "Bords épais, centre mince"
+            }
+          ],
+          "explanation": "Une lentille est un milieu transparent limité par deux calottes sphériques, ou une calotte et un plan. Elle est mince si son épaisseur est négligeable devant les rayons des calottes. Convergente : centre épais, bords minces. Divergente : bords épais, centre mince. Les verres de lunettes sont des lentilles minces."
         }
       ]
     },
@@ -407,6 +463,38 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les rayons émergents divergent : ils ne se coupent pas réellement, mais leurs prolongements se coupent en F'. Le foyer image d'une divergente est virtuel."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les rayons particuliers",
+          "stepTheme": "Retenir : relier les rayons particuliers",
+          "stepBadge": "Retenir : relier les rayons particuliers",
+          "paragraphText": "Trois rayons ont une marche connue d'avance.\nAvant de continuer, vérifie que tu sais relier chaque rayon à sa marche, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l05_lentilles_minces_p02_relier",
+            "type": "match",
+            "prompt": "Centre optique et foyers principaux d'une lentille convergente : relie chaque rayon à sa marche.",
+            "pairs": [
+              {
+                "left": "Rayon passant par O",
+                "right": "N'est pas dévié"
+              },
+              {
+                "left": "Rayon parallèle à l'axe",
+                "right": "Émerge en passant par F'"
+              },
+              {
+                "left": "Rayon passant par F",
+                "right": "Émerge parallèle à l'axe"
+              },
+              {
+                "left": "Foyers d'une lentille divergente",
+                "right": "Virtuels"
+              }
+            ],
+            "explanation": "Un rayon passant par le centre optique O n'est pas dévié. Pour une convergente, un rayon parallèle à l'axe émerge en passant par le foyer image F', et un rayon passant par le foyer objet F émerge parallèle à l'axe. Pour une divergente, les foyers sont virtuels : un rayon parallèle semble venir de F'."
+          }
         }
       ],
       "exercises": [
@@ -500,6 +588,30 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les rayons émergents divergent : ils ne se coupent pas réellement, mais leurs prolongements se coupent en F'. Le foyer image d'une divergente est virtuel."
+        },
+        {
+          "id": "premiere_c_physique_l05_lentilles_minces_p02_relier",
+          "type": "match",
+          "prompt": "Centre optique et foyers principaux d'une lentille convergente : relie chaque rayon à sa marche.",
+          "pairs": [
+            {
+              "left": "Rayon passant par O",
+              "right": "N'est pas dévié"
+            },
+            {
+              "left": "Rayon parallèle à l'axe",
+              "right": "Émerge en passant par F'"
+            },
+            {
+              "left": "Rayon passant par F",
+              "right": "Émerge parallèle à l'axe"
+            },
+            {
+              "left": "Foyers d'une lentille divergente",
+              "right": "Virtuels"
+            }
+          ],
+          "explanation": "Un rayon passant par le centre optique O n'est pas dévié. Pour une convergente, un rayon parallèle à l'axe émerge en passant par le foyer image F', et un rayon passant par le foyer objet F émerge parallèle à l'axe. Pour une divergente, les foyers sont virtuels : un rayon parallèle semble venir de F'."
         }
       ]
     },
@@ -658,6 +770,38 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La vergence est négative, donc la lentille est divergente : elle est plus épaisse à ses bords qu'à son centre."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la vergence",
+          "stepTheme": "Retenir : relier la vergence",
+          "stepBadge": "Retenir : relier la vergence",
+          "paragraphText": "Le signe de la vergence donne le type de lentille.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l05_lentilles_minces_p03_relier",
+            "type": "match",
+            "prompt": "Distance focale et vergence (exemple : lentille de vergence −5 δ) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Vergence",
+                "right": "$C = \\frac{1}{\\overline{OF'}}$"
+              },
+              {
+                "left": "Unité de la vergence",
+                "right": "La dioptrie (δ)"
+              },
+              {
+                "left": "Vergence négative",
+                "right": "Lentille divergente"
+              },
+              {
+                "left": "$\\overline{OF'}$ pour −5 δ",
+                "right": "−20 cm"
+              }
+            ],
+            "explanation": "La vergence est $C = \\frac{1}{\\overline{OF'}}$, avec $\\overline{OF'}$ en mètres ; elle s'exprime en dioptries. Positive pour une convergente, négative pour une divergente. Pour −5 δ : $\\overline{OF'} = \\frac{1}{-5} = -0{,}2$ m $= -20$ cm, lentille divergente."
+          }
         }
       ],
       "exercises": [
@@ -738,6 +882,30 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La vergence est négative, donc la lentille est divergente : elle est plus épaisse à ses bords qu'à son centre."
+        },
+        {
+          "id": "premiere_c_physique_l05_lentilles_minces_p03_relier",
+          "type": "match",
+          "prompt": "Distance focale et vergence (exemple : lentille de vergence −5 δ) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Vergence",
+              "right": "$C = \\frac{1}{\\overline{OF'}}$"
+            },
+            {
+              "left": "Unité de la vergence",
+              "right": "La dioptrie (δ)"
+            },
+            {
+              "left": "Vergence négative",
+              "right": "Lentille divergente"
+            },
+            {
+              "left": "$\\overline{OF'}$ pour −5 δ",
+              "right": "−20 cm"
+            }
+          ],
+          "explanation": "La vergence est $C = \\frac{1}{\\overline{OF'}}$, avec $\\overline{OF'}$ en mètres ; elle s'exprime en dioptries. Positive pour une convergente, négative pour une divergente. Pour −5 δ : $\\overline{OF'} = \\frac{1}{-5} = -0{,}2$ m $= -20$ cm, lentille divergente."
         }
       ]
     },
@@ -886,6 +1054,38 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Avec une loupe, l'image ne se recueille pas sur un écran (virtuelle) et l'œil voit l'objet droit et agrandi (non renversée)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les images",
+          "stepTheme": "Retenir : relier les images",
+          "stepBadge": "Retenir : relier les images",
+          "paragraphText": "Une image réelle se projette, une image virtuelle non.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l05_lentilles_minces_p04_relier",
+            "type": "match",
+            "prompt": "Construction de l'image d'un objet par une lentille : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Image réelle",
+                "right": "Les rayons émergents se coupent"
+              },
+              {
+                "left": "Image virtuelle",
+                "right": "Leurs prolongements se coupent"
+              },
+              {
+                "left": "Appareil photo",
+                "right": "Image réelle et renversée"
+              },
+              {
+                "left": "Loupe",
+                "right": "Image virtuelle et droite"
+              }
+            ],
+            "explanation": "Deux rayons particuliers issus d'un même point suffisent pour construire l'image. Si les rayons émergents se coupent, l'image est réelle et se recueille sur un écran (appareil photo : image renversée). Si seuls leurs prolongements se coupent, l'image est virtuelle (loupe : image droite)."
+          }
         }
       ],
       "exercises": [
@@ -966,6 +1166,30 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Avec une loupe, l'image ne se recueille pas sur un écran (virtuelle) et l'œil voit l'objet droit et agrandi (non renversée)."
+        },
+        {
+          "id": "premiere_c_physique_l05_lentilles_minces_p04_relier",
+          "type": "match",
+          "prompt": "Construction de l'image d'un objet par une lentille : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Image réelle",
+              "right": "Les rayons émergents se coupent"
+            },
+            {
+              "left": "Image virtuelle",
+              "right": "Leurs prolongements se coupent"
+            },
+            {
+              "left": "Appareil photo",
+              "right": "Image réelle et renversée"
+            },
+            {
+              "left": "Loupe",
+              "right": "Image virtuelle et droite"
+            }
+          ],
+          "explanation": "Deux rayons particuliers issus d'un même point suffisent pour construire l'image. Si les rayons émergents se coupent, l'image est réelle et se recueille sur un écran (appareil photo : image renversée). Si seuls leurs prolongements se coupent, l'image est virtuelle (loupe : image droite)."
         }
       ]
     },
@@ -1125,6 +1349,38 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "γ = 33 divisé par (−50) ≈ −0,67 < 0 : image renversée ; |γ| < 1 : hauteur 10 × 0,67 ≈ 6,7 cm, image plus petite."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier conjugaison et grandissement",
+          "stepTheme": "Retenir : relier conjugaison et grandissement",
+          "stepBadge": "Retenir : relier conjugaison et grandissement",
+          "paragraphText": "La conjugaison donne la position, le grandissement le sens et la taille.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l05_lentilles_minces_p05_relier",
+            "type": "match",
+            "prompt": "Grandissement et formule de conjugaison (exemple : $\\overline{OA} = -50$ cm, $\\overline{OF'} = +20$ cm) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\gamma > 0$",
+                "right": "Image droite"
+              },
+              {
+                "left": "$\\gamma < 0$",
+                "right": "Image renversée"
+              },
+              {
+                "left": "Position de l'image",
+                "right": "$\\overline{OA'} \\approx +33$ cm"
+              },
+              {
+                "left": "Grandissement de l'exemple",
+                "right": "Environ −0,67"
+              }
+            ],
+            "explanation": "$\\frac{1}{\\overline{OA'}} = \\frac{1}{20} + \\frac{1}{-50} = 0{,}05 - 0{,}02 = 0{,}03$, donc $\\overline{OA'} \\approx +33$ cm. $\\gamma = \\frac{\\overline{OA'}}{\\overline{OA}} = \\frac{33}{-50} \\approx -0{,}67$ : le signe négatif indique une image renversée, $|\\gamma| < 1$ une image plus petite."
+          }
         }
       ],
       "exercises": [
@@ -1205,6 +1461,30 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "γ = 33 divisé par (−50) ≈ −0,67 < 0 : image renversée ; |γ| < 1 : hauteur 10 × 0,67 ≈ 6,7 cm, image plus petite."
+        },
+        {
+          "id": "premiere_c_physique_l05_lentilles_minces_p05_relier",
+          "type": "match",
+          "prompt": "Grandissement et formule de conjugaison (exemple : $\\overline{OA} = -50$ cm, $\\overline{OF'} = +20$ cm) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\gamma > 0$",
+              "right": "Image droite"
+            },
+            {
+              "left": "$\\gamma < 0$",
+              "right": "Image renversée"
+            },
+            {
+              "left": "Position de l'image",
+              "right": "$\\overline{OA'} \\approx +33$ cm"
+            },
+            {
+              "left": "Grandissement de l'exemple",
+              "right": "Environ −0,67"
+            }
+          ],
+          "explanation": "$\\frac{1}{\\overline{OA'}} = \\frac{1}{20} + \\frac{1}{-50} = 0{,}05 - 0{,}02 = 0{,}03$, donc $\\overline{OA'} \\approx +33$ cm. $\\gamma = \\frac{\\overline{OA'}}{\\overline{OA}} = \\frac{33}{-50} \\approx -0{,}67$ : le signe négatif indique une image renversée, $|\\gamma| < 1$ une image plus petite."
         }
       ]
     },
@@ -1358,6 +1638,38 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Une loupe donne une image droite (γ > 0) et agrandie (γ > 1) : ce sont les deux conditions qui justifient son usage."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les lentilles accolées",
+          "stepTheme": "Retenir : relier les lentilles accolées",
+          "stepBadge": "Retenir : relier les lentilles accolées",
+          "paragraphText": "Lentilles accolées : les vergences s'additionnent avec leur signe.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l05_lentilles_minces_p06_relier",
+            "type": "match",
+            "prompt": "Lentilles accolées et applications (exemples : −5 δ et +5 δ accolées ; objet à 4 cm d'une convergente de focale 10 cm) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Théorème des vergences",
+                "right": "$C = C_1 + C_2$"
+              },
+              {
+                "left": "−5 δ et +5 δ accolées",
+                "right": "0 δ"
+              },
+              {
+                "left": "Verre correcteur de la myopie",
+                "right": "Lentille divergente"
+              },
+              {
+                "left": "Objet à 4 cm, focale 10 cm",
+                "right": "$\\gamma \\approx 1{,}67$ : usage en loupe"
+              }
+            ],
+            "explanation": "Deux lentilles accolées équivalent à une lentille de vergence $C = C_1 + C_2$ : $-5 + 5 = 0$ δ. Le myope porte une lentille divergente. Objet entre le foyer et la lentille : $\\frac{1}{\\overline{OA'}} = \\frac{1}{10} + \\frac{1}{-4} = -0{,}15$, $\\overline{OA'} \\approx -6{,}67$ cm et $\\gamma = \\frac{-6{,}67}{-4} \\approx 1{,}67 > 1$ : c'est une loupe."
+          }
         }
       ],
       "exercises": [
@@ -1438,6 +1750,30 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Une loupe donne une image droite (γ > 0) et agrandie (γ > 1) : ce sont les deux conditions qui justifient son usage."
+        },
+        {
+          "id": "premiere_c_physique_l05_lentilles_minces_p06_relier",
+          "type": "match",
+          "prompt": "Lentilles accolées et applications (exemples : −5 δ et +5 δ accolées ; objet à 4 cm d'une convergente de focale 10 cm) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Théorème des vergences",
+              "right": "$C = C_1 + C_2$"
+            },
+            {
+              "left": "−5 δ et +5 δ accolées",
+              "right": "0 δ"
+            },
+            {
+              "left": "Verre correcteur de la myopie",
+              "right": "Lentille divergente"
+            },
+            {
+              "left": "Objet à 4 cm, focale 10 cm",
+              "right": "$\\gamma \\approx 1{,}67$ : usage en loupe"
+            }
+          ],
+          "explanation": "Deux lentilles accolées équivalent à une lentille de vergence $C = C_1 + C_2$ : $-5 + 5 = 0$ δ. Le myope porte une lentille divergente. Objet entre le foyer et la lentille : $\\frac{1}{\\overline{OA'}} = \\frac{1}{10} + \\frac{1}{-4} = -0{,}15$, $\\overline{OA'} \\approx -6{,}67$ cm et $\\gamma = \\frac{-6{,}67}{-4} \\approx 1{,}67 > 1$ : c'est une loupe."
         }
       ]
     }
