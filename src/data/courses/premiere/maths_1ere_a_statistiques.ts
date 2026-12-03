@@ -170,6 +170,38 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "On additionne : $12 + 28 + 32 + 24 + 8 = 104$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier centre, amplitude et densité",
+          "stepTheme": "Retenir : relier centre, amplitude et densité",
+          "stepBadge": "Retenir : relier centre, amplitude et densité",
+          "paragraphText": "Chaque classe a un centre, une amplitude et une densité.\nAvant de continuer, vérifie que tu sais relier chaque élément à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l06_statistiques_p01_relier",
+            "type": "match",
+            "prompt": "Série en classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$ d'effectifs $12$, $28$, $32$, $24$, $8$ : relie chaque élément à sa valeur ou à sa définition.",
+            "pairs": [
+              {
+                "left": "Centre de $[5 ; 8[$",
+                "right": "$6{,}5$"
+              },
+              {
+                "left": "Amplitude de $[8 ; 13[$",
+                "right": "$5$"
+              },
+              {
+                "left": "Densité d'une classe",
+                "right": "Effectif divisé par l'amplitude"
+              },
+              {
+                "left": "Effectif total $N$",
+                "right": "$104$"
+              }
+            ],
+            "explanation": "Le centre est le milieu des bornes : $\\frac{5 + 8}{2} = 6{,}5$. L'amplitude est l'écart des bornes : $13 - 8 = 5$ (le centre de $[8 ; 13[$ vaut $10{,}5$). La densité est l'effectif divisé par l'amplitude. $N = 12 + 28 + 32 + 24 + 8 = 104$."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "On additionne : $12 + 28 + 32 + 24 + 8 = 104$."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l06_statistiques_p01_relier",
+          "type": "match",
+          "prompt": "Série en classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$ d'effectifs $12$, $28$, $32$, $24$, $8$ : relie chaque élément à sa valeur ou à sa définition.",
+          "pairs": [
+            {
+              "left": "Centre de $[5 ; 8[$",
+              "right": "$6{,}5$"
+            },
+            {
+              "left": "Amplitude de $[8 ; 13[$",
+              "right": "$5$"
+            },
+            {
+              "left": "Densité d'une classe",
+              "right": "Effectif divisé par l'amplitude"
+            },
+            {
+              "left": "Effectif total $N$",
+              "right": "$104$"
+            }
+          ],
+          "explanation": "Le centre est le milieu des bornes : $\\frac{5 + 8}{2} = 6{,}5$. L'amplitude est l'écart des bornes : $13 - 8 = 5$ (le centre de $[8 ; 13[$ vaut $10{,}5$). La densité est l'effectif divisé par l'amplitude. $N = 12 + 28 + 32 + 24 + 8 = 104$."
         }
       ]
     },
@@ -403,6 +459,38 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La formule de la leçon utilise les centres $c_i$ des classes, pondérés par les effectifs."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier classe modale et moyenne",
+          "stepTheme": "Retenir : relier classe modale et moyenne",
+          "stepBadge": "Retenir : relier classe modale et moyenne",
+          "paragraphText": "La classe modale se repère par la densité, la moyenne se calcule avec les centres.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l06_statistiques_p02_relier",
+            "type": "match",
+            "prompt": "Série en classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$ d'effectifs $12$, $28$, $32$, $24$, $8$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Classe modale",
+                "right": "Classe de densité maximale"
+              },
+              {
+                "left": "Classe modale de cette série",
+                "right": "$[13 ; 14[$"
+              },
+              {
+                "left": "Classes de même amplitude",
+                "right": "Modale : celle de plus grand effectif"
+              },
+              {
+                "left": "Moyenne de cette série",
+                "right": "$\\bar{x} \\approx 9{,}79$"
+              }
+            ],
+            "explanation": "Densités : $\\frac{12}{4} = 3$, $\\frac{28}{3} \\approx 9{,}3$, $\\frac{32}{5} = 6{,}4$, $\\frac{24}{1} = 24$, $\\frac{8}{7} \\approx 1{,}1$ : la classe modale est $[13 ; 14[$. Avec les centres $3$ ; $6{,}5$ ; $10{,}5$ ; $13{,}5$ ; $17{,}5$ : $\\bar{x} = \\frac{36 + 182 + 336 + 324 + 140}{104} = \\frac{1018}{104} \\approx 9{,}79$."
+          }
         }
       ],
       "exercises": [
@@ -483,6 +571,30 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La formule de la leçon utilise les centres $c_i$ des classes, pondérés par les effectifs."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l06_statistiques_p02_relier",
+          "type": "match",
+          "prompt": "Série en classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$ d'effectifs $12$, $28$, $32$, $24$, $8$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Classe modale",
+              "right": "Classe de densité maximale"
+            },
+            {
+              "left": "Classe modale de cette série",
+              "right": "$[13 ; 14[$"
+            },
+            {
+              "left": "Classes de même amplitude",
+              "right": "Modale : celle de plus grand effectif"
+            },
+            {
+              "left": "Moyenne de cette série",
+              "right": "$\\bar{x} \\approx 9{,}79$"
+            }
+          ],
+          "explanation": "Densités : $\\frac{12}{4} = 3$, $\\frac{28}{3} \\approx 9{,}3$, $\\frac{32}{5} = 6{,}4$, $\\frac{24}{1} = 24$, $\\frac{8}{7} \\approx 1{,}1$ : la classe modale est $[13 ; 14[$. Avec les centres $3$ ; $6{,}5$ ; $10{,}5$ ; $13{,}5$ ; $17{,}5$ : $\\bar{x} = \\frac{36 + 182 + 336 + 324 + 140}{104} = \\frac{1018}{104} \\approx 9{,}79$."
         }
       ]
     },
@@ -636,6 +748,38 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La médiane sépare la série en deux familles de même effectif ; la moyenne est une somme pondérée divisée par $N$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la médiane",
+          "stepTheme": "Retenir : relier la médiane",
+          "stepBadge": "Retenir : relier la médiane",
+          "paragraphText": "La médiane se cherche au rang $\\frac{N}{2}$ dans les effectifs cumulés.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l06_statistiques_p03_relier",
+            "type": "match",
+            "prompt": "Médiane de la série de classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$, d'effectifs cumulés $12$, $40$, $72$, $96$, $104$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Rang de la médiane",
+                "right": "$\\frac{104}{2} = 52$"
+              },
+              {
+                "left": "Cumuls qui encadrent ce rang",
+                "right": "$40$ et $72$"
+              },
+              {
+                "left": "Classe de la médiane",
+                "right": "$[8 ; 13[$"
+              },
+              {
+                "left": "Interpolation linéaire",
+                "right": "$\\frac{M_e - 8}{13 - 8} = \\frac{52 - 40}{72 - 40}$"
+              }
+            ],
+            "explanation": "Le rang $52$ est compris entre les cumuls $40$ et $72$ : la médiane est dans $[8 ; 13[$. L'interpolation donne $M_e = 8 + 5 \\times \\frac{12}{32}$, soit environ $9{,}87$ selon la leçon. Graphiquement, c'est l'abscisse du point de la courbe cumulative d'ordonnée $52$."
+          }
         }
       ],
       "exercises": [
@@ -716,6 +860,30 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La médiane sépare la série en deux familles de même effectif ; la moyenne est une somme pondérée divisée par $N$."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l06_statistiques_p03_relier",
+          "type": "match",
+          "prompt": "Médiane de la série de classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$, d'effectifs cumulés $12$, $40$, $72$, $96$, $104$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Rang de la médiane",
+              "right": "$\\frac{104}{2} = 52$"
+            },
+            {
+              "left": "Cumuls qui encadrent ce rang",
+              "right": "$40$ et $72$"
+            },
+            {
+              "left": "Classe de la médiane",
+              "right": "$[8 ; 13[$"
+            },
+            {
+              "left": "Interpolation linéaire",
+              "right": "$\\frac{M_e - 8}{13 - 8} = \\frac{52 - 40}{72 - 40}$"
+            }
+          ],
+          "explanation": "Le rang $52$ est compris entre les cumuls $40$ et $72$ : la médiane est dans $[8 ; 13[$. L'interpolation donne $M_e = 8 + 5 \\times \\frac{12}{32}$, soit environ $9{,}87$ selon la leçon. Graphiquement, c'est l'abscisse du point de la courbe cumulative d'ordonnée $52$."
         }
       ]
     },
@@ -863,6 +1031,38 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "C'est $25$ pour cent de l'effectif total : un rang à situer dans les cumuls, pas la valeur du quartile."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les quartiles",
+          "stepTheme": "Retenir : relier les quartiles",
+          "stepBadge": "Retenir : relier les quartiles",
+          "paragraphText": "Les quartiles se cherchent aux rangs $25$ % et $75$ % de l'effectif.\nAvant de continuer, vérifie que tu sais relier chaque élément à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l06_statistiques_p04_relier",
+            "type": "match",
+            "prompt": "Quartiles de la série de classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$, d'effectifs cumulés $12$, $40$, $72$, $96$, $104$ : relie chaque élément à sa valeur.",
+            "pairs": [
+              {
+                "left": "Rang de $Q_1$",
+                "right": "$26$"
+              },
+              {
+                "left": "Rang de $Q_3$",
+                "right": "$78$"
+              },
+              {
+                "left": "$Q_1$ par interpolation",
+                "right": "$6{,}5$, dans $[5 ; 8[$"
+              },
+              {
+                "left": "$Q_3$ par interpolation",
+                "right": "$13{,}25$, dans $[13 ; 14[$"
+              }
+            ],
+            "explanation": "$25$ % de $104$ donne le rang $26$, entre les cumuls $12$ et $40$ : $Q_1 = 5 + 3 \\times \\frac{26 - 12}{28} = 5 + 1{,}5 = 6{,}5$. $75$ % de $104$ donne le rang $78$, entre $72$ et $96$ : $Q_3 = 13 + 1 \\times \\frac{78 - 72}{24} = 13{,}25$. Un rang n'est pas une valeur."
+          }
         }
       ],
       "exercises": [
@@ -943,6 +1143,30 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "C'est $25$ pour cent de l'effectif total : un rang à situer dans les cumuls, pas la valeur du quartile."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l06_statistiques_p04_relier",
+          "type": "match",
+          "prompt": "Quartiles de la série de classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$, d'effectifs cumulés $12$, $40$, $72$, $96$, $104$ : relie chaque élément à sa valeur.",
+          "pairs": [
+            {
+              "left": "Rang de $Q_1$",
+              "right": "$26$"
+            },
+            {
+              "left": "Rang de $Q_3$",
+              "right": "$78$"
+            },
+            {
+              "left": "$Q_1$ par interpolation",
+              "right": "$6{,}5$, dans $[5 ; 8[$"
+            },
+            {
+              "left": "$Q_3$ par interpolation",
+              "right": "$13{,}25$, dans $[13 ; 14[$"
+            }
+          ],
+          "explanation": "$25$ % de $104$ donne le rang $26$, entre les cumuls $12$ et $40$ : $Q_1 = 5 + 3 \\times \\frac{26 - 12}{28} = 5 + 1{,}5 = 6{,}5$. $75$ % de $104$ donne le rang $78$, entre $72$ et $96$ : $Q_3 = 13 + 1 \\times \\frac{78 - 72}{24} = 13{,}25$. Un rang n'est pas une valeur."
         }
       ]
     },
@@ -1090,6 +1314,38 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "On additionne les trois premières fréquences : on obtient $0{,}75$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les représentations graphiques",
+          "stepTheme": "Retenir : relier les représentations graphiques",
+          "stepBadge": "Retenir : relier les représentations graphiques",
+          "paragraphText": "Une série en classes se représente de plusieurs façons.\nAvant de continuer, vérifie que tu sais relier chaque représentation à sa construction, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l06_statistiques_p05_relier",
+            "type": "match",
+            "prompt": "Histogramme, polygones et courbes cumulatives : relie chaque représentation à sa construction.",
+            "pairs": [
+              {
+                "left": "Histogramme",
+                "right": "Rectangles d'aire proportionnelle à l'effectif"
+              },
+              {
+                "left": "Polygone des effectifs",
+                "right": "Milieux des côtés supérieurs joints"
+              },
+              {
+                "left": "Courbe cumulative",
+                "right": "Points des effectifs cumulés reliés"
+              },
+              {
+                "left": "Médiane sur la courbe cumulative",
+                "right": "Abscisse du point d'ordonnée $\\frac{N}{2}$"
+              }
+            ],
+            "explanation": "Dans un histogramme, l'aire de chaque rectangle est proportionnelle à l'effectif (ou à la fréquence) de sa classe. Le polygone joint les milieux des côtés supérieurs des rectangles. La courbe cumulative relie les effectifs cumulés aux bornes des classes ; la médiane y correspond à l'ordonnée $\\frac{N}{2}$."
+          }
         }
       ],
       "exercises": [
@@ -1170,6 +1426,30 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "On additionne les trois premières fréquences : on obtient $0{,}75$."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l06_statistiques_p05_relier",
+          "type": "match",
+          "prompt": "Histogramme, polygones et courbes cumulatives : relie chaque représentation à sa construction.",
+          "pairs": [
+            {
+              "left": "Histogramme",
+              "right": "Rectangles d'aire proportionnelle à l'effectif"
+            },
+            {
+              "left": "Polygone des effectifs",
+              "right": "Milieux des côtés supérieurs joints"
+            },
+            {
+              "left": "Courbe cumulative",
+              "right": "Points des effectifs cumulés reliés"
+            },
+            {
+              "left": "Médiane sur la courbe cumulative",
+              "right": "Abscisse du point d'ordonnée $\\frac{N}{2}$"
+            }
+          ],
+          "explanation": "Dans un histogramme, l'aire de chaque rectangle est proportionnelle à l'effectif (ou à la fréquence) de sa classe. Le polygone joint les milieux des côtés supérieurs des rectangles. La courbe cumulative relie les effectifs cumulés aux bornes des classes ; la médiane y correspond à l'ordonnée $\\frac{N}{2}$."
         }
       ]
     },
@@ -1328,6 +1608,38 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'écart type est la racine carrée de la variance $988{,}77$ : environ $31{,}44$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier variance et écart type",
+          "stepTheme": "Retenir : relier variance et écart type",
+          "stepBadge": "Retenir : relier variance et écart type",
+          "paragraphText": "La variance et l'écart type mesurent la dispersion.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l06_statistiques_p06_relier",
+            "type": "match",
+            "prompt": "Temps de sport de $125$ élèves, de moyenne $39{,}84$, avec $\\sum n_i c_i^2 = 322\\,000$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\sigma$",
+                "right": "$\\sqrt{V}$"
+              },
+              {
+                "left": "Autre formule de $V$",
+                "right": "Moyenne des $c_i^2$ moins $\\bar{x}^2$"
+              },
+              {
+                "left": "$\\frac{322\\,000}{125} - 39{,}84^2$",
+                "right": "$V \\approx 988{,}77$"
+              },
+              {
+                "left": "Écart type du temps de sport",
+                "right": "$\\sigma \\approx 31{,}44$"
+              }
+            ],
+            "explanation": "$V = \\frac{1}{N}(n_1 c_1^2 + \\ldots + n_p c_p^2) - \\bar{x}^2$ : $\\frac{322\\,000}{125} = 2576$ et $39{,}84^2 \\approx 1587{,}23$, d'où $V \\approx 988{,}77$. L'écart type est sa racine carrée : $\\sigma \\approx 31{,}44$. Ne donne pas la variance quand on demande l'écart type."
+          }
         }
       ],
       "exercises": [
@@ -1408,6 +1720,30 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'écart type est la racine carrée de la variance $988{,}77$ : environ $31{,}44$."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l06_statistiques_p06_relier",
+          "type": "match",
+          "prompt": "Temps de sport de $125$ élèves, de moyenne $39{,}84$, avec $\\sum n_i c_i^2 = 322\\,000$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\sigma$",
+              "right": "$\\sqrt{V}$"
+            },
+            {
+              "left": "Autre formule de $V$",
+              "right": "Moyenne des $c_i^2$ moins $\\bar{x}^2$"
+            },
+            {
+              "left": "$\\frac{322\\,000}{125} - 39{,}84^2$",
+              "right": "$V \\approx 988{,}77$"
+            },
+            {
+              "left": "Écart type du temps de sport",
+              "right": "$\\sigma \\approx 31{,}44$"
+            }
+          ],
+          "explanation": "$V = \\frac{1}{N}(n_1 c_1^2 + \\ldots + n_p c_p^2) - \\bar{x}^2$ : $\\frac{322\\,000}{125} = 2576$ et $39{,}84^2 \\approx 1587{,}23$, d'où $V \\approx 988{,}77$. L'écart type est sa racine carrée : $\\sigma \\approx 31{,}44$. Ne donne pas la variance quand on demande l'écart type."
         }
       ]
     },
@@ -1566,6 +1902,38 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L'écart interquartile mesure un écart entre deux valeurs : c'est une caractéristique de dispersion."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les écarts",
+          "stepTheme": "Retenir : relier les écarts",
+          "stepBadge": "Retenir : relier les écarts",
+          "paragraphText": "Deux autres écarts mesurent la dispersion d'une série.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l06_statistiques_p07_relier",
+            "type": "match",
+            "prompt": "Temps de sport de $125$ élèves, avec $Q_1 \\approx 17{,}86$ et $Q_3 \\approx 51{,}83$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Écart absolu moyen $e_m$",
+                "right": "Moyenne des écarts $|c_i - \\bar{x}|$"
+              },
+              {
+                "left": "Écart interquartile",
+                "right": "$Q_3 - Q_1$"
+              },
+              {
+                "left": "Écart interquartile de cette série",
+                "right": "$\\approx 33{,}97$"
+              },
+              {
+                "left": "Moyenne et médiane",
+                "right": "Caractéristiques de position"
+              }
+            ],
+            "explanation": "L'écart absolu moyen est la moyenne pondérée des écarts $|c_i - \\bar{x}|$. L'écart interquartile est $Q_3 - Q_1 \\approx 51{,}83 - 17{,}86 = 33{,}97$. La moyenne et la médiane situent la série (position) ; variance, écart type et écarts mesurent sa dispersion."
+          }
         }
       ],
       "exercises": [
@@ -1646,6 +2014,30 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'écart interquartile mesure un écart entre deux valeurs : c'est une caractéristique de dispersion."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l06_statistiques_p07_relier",
+          "type": "match",
+          "prompt": "Temps de sport de $125$ élèves, avec $Q_1 \\approx 17{,}86$ et $Q_3 \\approx 51{,}83$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Écart absolu moyen $e_m$",
+              "right": "Moyenne des écarts $|c_i - \\bar{x}|$"
+            },
+            {
+              "left": "Écart interquartile",
+              "right": "$Q_3 - Q_1$"
+            },
+            {
+              "left": "Écart interquartile de cette série",
+              "right": "$\\approx 33{,}97$"
+            },
+            {
+              "left": "Moyenne et médiane",
+              "right": "Caractéristiques de position"
+            }
+          ],
+          "explanation": "L'écart absolu moyen est la moyenne pondérée des écarts $|c_i - \\bar{x}|$. L'écart interquartile est $Q_3 - Q_1 \\approx 51{,}83 - 17{,}86 = 33{,}97$. La moyenne et la médiane situent la série (position) ; variance, écart type et écarts mesurent sa dispersion."
         }
       ]
     }

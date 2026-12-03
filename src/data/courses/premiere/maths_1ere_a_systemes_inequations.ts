@@ -164,6 +164,38 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "On calcule $3 - 3 - 5 = -5$ : l'inégalité stricte n'est pas vérifiée, le couple n'est pas solution."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les couples solutions",
+          "stepTheme": "Retenir : relier les couples solutions",
+          "stepBadge": "Retenir : relier les couples solutions",
+          "paragraphText": "Une inéquation à deux inconnues se teste couple par couple.\nAvant de continuer, vérifie que tu sais relier chaque test à sa conclusion, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p01_relier",
+            "type": "match",
+            "prompt": "Inéquations du premier degré dans $\\mathbb{R} \\times \\mathbb{R}$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$(2 ; 1)$ dans $2x - y - 2 > 0$",
+                "right": "Solution : $4 - 1 - 2 = 1 > 0$"
+              },
+              {
+                "left": "$(3 ; 3)$ dans $x - y - 5 > 0$",
+                "right": "Pas solution : $3 - 3 - 5 = -5$"
+              },
+              {
+                "left": "$3y \\leq 0$",
+                "right": "Inéquation à une seule inconnue visible"
+              },
+              {
+                "left": "Forme générale",
+                "right": "$ax + by + c < 0$, $a$, $b$, $c$ non tous nuls"
+              }
+            ],
+            "explanation": "On remplace $x$ et $y$, on calcule, on compare : $(2 ; 1)$ donne $1 > 0$, il est solution ; $(3 ; 3)$ donne $-5$, il ne l'est pas. Une inéquation comme $3y \\leq 0$ reste une inéquation du premier degré dans $\\mathbb{R} \\times \\mathbb{R}$, avec $a = 0$."
+          }
         }
       ],
       "exercises": [
@@ -244,6 +276,30 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "On calcule $3 - 3 - 5 = -5$ : l'inégalité stricte n'est pas vérifiée, le couple n'est pas solution."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p01_relier",
+          "type": "match",
+          "prompt": "Inéquations du premier degré dans $\\mathbb{R} \\times \\mathbb{R}$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$(2 ; 1)$ dans $2x - y - 2 > 0$",
+              "right": "Solution : $4 - 1 - 2 = 1 > 0$"
+            },
+            {
+              "left": "$(3 ; 3)$ dans $x - y - 5 > 0$",
+              "right": "Pas solution : $3 - 3 - 5 = -5$"
+            },
+            {
+              "left": "$3y \\leq 0$",
+              "right": "Inéquation à une seule inconnue visible"
+            },
+            {
+              "left": "Forme générale",
+              "right": "$ax + by + c < 0$, $a$, $b$, $c$ non tous nuls"
+            }
+          ],
+          "explanation": "On remplace $x$ et $y$, on calcule, on compare : $(2 ; 1)$ donne $1 > 0$, il est solution ; $(3 ; 3)$ donne $-5$, il ne l'est pas. Une inéquation comme $3y \\leq 0$ reste une inéquation du premier degré dans $\\mathbb{R} \\times \\mathbb{R}$, avec $a = 0$."
         }
       ]
     },
@@ -391,6 +447,38 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le demi-plan solution est celui qui contient l'origine, qui vérifie $0 + 0 < 3$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la résolution graphique",
+          "stepTheme": "Retenir : relier la résolution graphique",
+          "stepBadge": "Retenir : relier la résolution graphique",
+          "paragraphText": "Les solutions d'une inéquation forment une région du plan.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p02_relier",
+            "type": "match",
+            "prompt": "Résolution graphique d'une inéquation $ax + by + c < 0$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ensemble des solutions",
+                "right": "Un demi-plan"
+              },
+              {
+                "left": "Inégalité large",
+                "right": "Droite frontière incluse"
+              },
+              {
+                "left": "Inégalité stricte",
+                "right": "Droite frontière exclue"
+              },
+              {
+                "left": "$x + y < 3$ testée en $O(0 ; 0)$",
+                "right": "$0 < 3$ : on garde le demi-plan de $O$"
+              }
+            ],
+            "explanation": "Les solutions forment un demi-plan limité par la droite d'équation $ax + by + c = 0$, incluse seulement si l'inégalité est large. On teste un point simple, souvent $O$ : pour $x + y < 3$, $0 < 3$ est vrai, donc le demi-plan contenant $O$ est solution."
+          }
         }
       ],
       "exercises": [
@@ -471,6 +559,30 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le demi-plan solution est celui qui contient l'origine, qui vérifie $0 + 0 < 3$."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p02_relier",
+          "type": "match",
+          "prompt": "Résolution graphique d'une inéquation $ax + by + c < 0$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ensemble des solutions",
+              "right": "Un demi-plan"
+            },
+            {
+              "left": "Inégalité large",
+              "right": "Droite frontière incluse"
+            },
+            {
+              "left": "Inégalité stricte",
+              "right": "Droite frontière exclue"
+            },
+            {
+              "left": "$x + y < 3$ testée en $O(0 ; 0)$",
+              "right": "$0 < 3$ : on garde le demi-plan de $O$"
+            }
+          ],
+          "explanation": "Les solutions forment un demi-plan limité par la droite d'équation $ax + by + c = 0$, incluse seulement si l'inégalité est large. On teste un point simple, souvent $O$ : pour $x + y < 3$, $0 < 3$ est vrai, donc le demi-plan contenant $O$ est solution."
         }
       ]
     },
@@ -618,6 +730,38 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La leçon : les solutions du système forment l'intersection des demi-plans des deux inéquations."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les solutions d'un système",
+          "stepTheme": "Retenir : relier les solutions d'un système",
+          "stepBadge": "Retenir : relier les solutions d'un système",
+          "paragraphText": "Un couple est solution d'un système s'il convient à toutes les inéquations.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p03_relier",
+            "type": "match",
+            "prompt": "Système formé de $x + y - 2 < 0$ et $-x + 2y - 6 < 0$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Solution d'un système",
+                "right": "Solution de chaque inéquation"
+              },
+              {
+                "left": "$(-1 ; 1)$ dans $x + y - 2 < 0$",
+                "right": "$-2 < 0$ : vérifiée"
+              },
+              {
+                "left": "$(-1 ; 1)$ dans $-x + 2y - 6 < 0$",
+                "right": "$-3 < 0$ : vérifiée"
+              },
+              {
+                "left": "Ensemble des solutions",
+                "right": "Intersection des demi-plans"
+              }
+            ],
+            "explanation": "Pour $(-1 ; 1)$ : $-1 + 1 - 2 = -2 < 0$ et $1 + 2 - 6 = -3 < 0$ ; les deux inéquations sont vérifiées, donc le couple est solution du système. Une seule inéquation vérifiée ne suffit pas. Graphiquement, les solutions forment l'intersection des demi-plans."
+          }
         }
       ],
       "exercises": [
@@ -698,6 +842,30 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La leçon : les solutions du système forment l'intersection des demi-plans des deux inéquations."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p03_relier",
+          "type": "match",
+          "prompt": "Système formé de $x + y - 2 < 0$ et $-x + 2y - 6 < 0$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Solution d'un système",
+              "right": "Solution de chaque inéquation"
+            },
+            {
+              "left": "$(-1 ; 1)$ dans $x + y - 2 < 0$",
+              "right": "$-2 < 0$ : vérifiée"
+            },
+            {
+              "left": "$(-1 ; 1)$ dans $-x + 2y - 6 < 0$",
+              "right": "$-3 < 0$ : vérifiée"
+            },
+            {
+              "left": "Ensemble des solutions",
+              "right": "Intersection des demi-plans"
+            }
+          ],
+          "explanation": "Pour $(-1 ; 1)$ : $-1 + 1 - 2 = -2 < 0$ et $1 + 2 - 6 = -3 < 0$ ; les deux inéquations sont vérifiées, donc le couple est solution du système. Une seule inéquation vérifiée ne suffit pas. Graphiquement, les solutions forment l'intersection des demi-plans."
         }
       ]
     },
@@ -845,6 +1013,38 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Un couple de la zone doit vérifier chacune des inéquations : c'est le test de la définition."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la résolution d'un système",
+          "stepTheme": "Retenir : relier la résolution d'un système",
+          "stepBadge": "Retenir : relier la résolution d'un système",
+          "paragraphText": "Résoudre graphiquement un système suit des étapes précises.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p04_relier",
+            "type": "match",
+            "prompt": "Résolution graphique d'un système, par exemple $x + y < -2$ et $x - y > 3$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Première étape",
+                "right": "Tracer les droites frontières"
+              },
+              {
+                "left": "Deuxième étape",
+                "right": "Situer chaque demi-plan par un point test"
+              },
+              {
+                "left": "Solutions du système",
+                "right": "L'intersection, pas la réunion"
+              },
+              {
+                "left": "$(0 ; -4)$ dans ce système",
+                "right": "Solution : $-4 < -2$ et $4 > 3$"
+              }
+            ],
+            "explanation": "On trace les deux droites frontières, on situe chaque demi-plan avec un point test, puis on garde leur partie commune. Pour contrôler, on teste un point de la zone : $(0 ; -4)$ donne $0 + (-4) = -4 < -2$ et $0 - (-4) = 4 > 3$, il est bien solution."
+          }
         }
       ],
       "exercises": [
@@ -925,6 +1125,30 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Un couple de la zone doit vérifier chacune des inéquations : c'est le test de la définition."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p04_relier",
+          "type": "match",
+          "prompt": "Résolution graphique d'un système, par exemple $x + y < -2$ et $x - y > 3$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Première étape",
+              "right": "Tracer les droites frontières"
+            },
+            {
+              "left": "Deuxième étape",
+              "right": "Situer chaque demi-plan par un point test"
+            },
+            {
+              "left": "Solutions du système",
+              "right": "L'intersection, pas la réunion"
+            },
+            {
+              "left": "$(0 ; -4)$ dans ce système",
+              "right": "Solution : $-4 < -2$ et $4 > 3$"
+            }
+          ],
+          "explanation": "On trace les deux droites frontières, on situe chaque demi-plan avec un point test, puis on garde leur partie commune. Pour contrôler, on teste un point de la zone : $(0 ; -4)$ donne $0 + (-4) = -4 < -2$ et $0 - (-4) = 4 > 3$, il est bien solution."
         }
       ]
     },
@@ -1072,6 +1296,38 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Avec $5$ chemises et $4$ pantalons, le tissu utilisé est très proche des $10$ mètres disponibles : $9{,}8$ mètres d'après la correction."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la modélisation",
+          "stepTheme": "Retenir : relier la modélisation",
+          "stepBadge": "Retenir : relier la modélisation",
+          "paragraphText": "Modéliser, c'est traduire chaque contrainte par une inégalité.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p05_relier",
+            "type": "match",
+            "prompt": "Karim achète $x$ litres de jus d'orange à $600$ francs et $y$ litres de jus d'ananas à $400$ francs, avec au plus $6000$ francs : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Contrainte de budget",
+                "right": "$600x + 400y \\leq 6000$"
+              },
+              {
+                "left": "Budget divisé par $200$",
+                "right": "$3x + 2y \\leq 30$"
+              },
+              {
+                "left": "Achat $(1 ; 10)$",
+                "right": "$3 + 20 = 23 \\leq 30$ : possible"
+              },
+              {
+                "left": "Couples à retenir",
+                "right": "Coordonnées entières de la zone solution"
+              }
+            ],
+            "explanation": "Chaque phrase de contrainte devient une inégalité : le budget s'écrit $600x + 400y \\leq 6000$, soit $3x + 2y \\leq 30$ après division par $200$. Après résolution graphique, on lit les couples à coordonnées entières de la zone, comme $(1 ; 10)$ : $3 \\times 1 + 2 \\times 10 = 23 \\leq 30$."
+          }
         }
       ],
       "exercises": [
@@ -1152,6 +1408,30 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Avec $5$ chemises et $4$ pantalons, le tissu utilisé est très proche des $10$ mètres disponibles : $9{,}8$ mètres d'après la correction."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p05_relier",
+          "type": "match",
+          "prompt": "Karim achète $x$ litres de jus d'orange à $600$ francs et $y$ litres de jus d'ananas à $400$ francs, avec au plus $6000$ francs : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Contrainte de budget",
+              "right": "$600x + 400y \\leq 6000$"
+            },
+            {
+              "left": "Budget divisé par $200$",
+              "right": "$3x + 2y \\leq 30$"
+            },
+            {
+              "left": "Achat $(1 ; 10)$",
+              "right": "$3 + 20 = 23 \\leq 30$ : possible"
+            },
+            {
+              "left": "Couples à retenir",
+              "right": "Coordonnées entières de la zone solution"
+            }
+          ],
+          "explanation": "Chaque phrase de contrainte devient une inégalité : le budget s'écrit $600x + 400y \\leq 6000$, soit $3x + 2y \\leq 30$ après division par $200$. Après résolution graphique, on lit les couples à coordonnées entières de la zone, comme $(1 ; 10)$ : $3 \\times 1 + 2 \\times 10 = 23 \\leq 30$."
         }
       ]
     }
