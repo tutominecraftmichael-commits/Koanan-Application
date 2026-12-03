@@ -168,6 +168,38 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "correctAnswerIndex": 0,
             "explanation": "F = G·mU·mA/r² = 6,67 × 10⁻¹¹ × 8,84 × 10²⁵ × 1,26 × 10²¹ / (1,92 × 10⁸)² ≈ 2,015 × 10²⁰ N (r converti en mètres)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées de la loi de Newton",
+          "stepTheme": "Retenir : relier les idées de la loi de Newton",
+          "stepBadge": "Retenir : relier les idées de la loi de Newton",
+          "paragraphText": "La loi d'attraction universelle se résume en quelques idées.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l03_interaction_gravitationnelle_p01_relier",
+            "type": "match",
+            "prompt": "Loi d'attraction universelle entre deux corps A et B : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Intensité de la force",
+                "right": "G·mA·mB/r²"
+              },
+              {
+                "left": "Constante G",
+                "right": "6,67 × 10⁻¹¹ N·m²·kg⁻²"
+              },
+              {
+                "left": "La distance double",
+                "right": "La force est divisée par 4"
+              },
+              {
+                "left": "Nature des forces gravitationnelles",
+                "right": "Toujours attractives"
+              }
+            ],
+            "explanation": "F = G·mA·mB/r², avec G = 6,67 × 10⁻¹¹ N·m²·kg⁻². La force varie en 1/r² : doubler la distance la divise par 4. Contrairement aux forces électriques, les forces gravitationnelles sont toujours attractives."
+          }
         }
       ],
       "exercises": [
@@ -248,6 +280,30 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           ],
           "correctAnswerIndex": 0,
           "explanation": "F = G·mU·mA/r² = 6,67 × 10⁻¹¹ × 8,84 × 10²⁵ × 1,26 × 10²¹ / (1,92 × 10⁸)² ≈ 2,015 × 10²⁰ N (r converti en mètres)."
+        },
+        {
+          "id": "terminale_c_physique_l03_interaction_gravitationnelle_p01_relier",
+          "type": "match",
+          "prompt": "Loi d'attraction universelle entre deux corps A et B : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Intensité de la force",
+              "right": "G·mA·mB/r²"
+            },
+            {
+              "left": "Constante G",
+              "right": "6,67 × 10⁻¹¹ N·m²·kg⁻²"
+            },
+            {
+              "left": "La distance double",
+              "right": "La force est divisée par 4"
+            },
+            {
+              "left": "Nature des forces gravitationnelles",
+              "right": "Toujours attractives"
+            }
+          ],
+          "explanation": "F = G·mA·mB/r², avec G = 6,67 × 10⁻¹¹ N·m²·kg⁻². La force varie en 1/r² : doubler la distance la divise par 4. Contrairement aux forces électriques, les forces gravitationnelles sont toujours attractives."
         }
       ]
     },
@@ -406,6 +462,38 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "correctAnswerIndex": 1,
             "explanation": "g₀ = G·MT/RT² = 6,67 × 10⁻¹¹ × 6 × 10²⁴ / (6,4 × 10⁶)² ≈ 9,77 m/s²."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les formules du champ",
+          "stepTheme": "Retenir : relier les formules du champ",
+          "stepBadge": "Retenir : relier les formules du champ",
+          "paragraphText": "Le champ gravitationnel diminue quand on s'éloigne du centre de la planète.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l03_interaction_gravitationnelle_p02_relier",
+            "type": "match",
+            "prompt": "Champ gravitationnel d'une planète de masse m et de rayon R : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Champ à la surface G₀",
+                "right": "G·m/R²"
+              },
+              {
+                "left": "Champ à l'altitude z",
+                "right": "G₀·R²/(R + z)²"
+              },
+              {
+                "left": "Altitude qui augmente",
+                "right": "Le champ diminue"
+              },
+              {
+                "left": "Près du sol terrestre",
+                "right": "Champ gravitationnel ≈ champ de pesanteur"
+              }
+            ],
+            "explanation": "À la surface, G₀ = G·m/R² ; à l'altitude z, le champ vaut G₀·R²/(R + z)², donc il diminue avec l'altitude. Au voisinage de la Terre, il se confond pratiquement avec le champ de pesanteur g."
+          }
         }
       ],
       "exercises": [
@@ -486,6 +574,30 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           ],
           "correctAnswerIndex": 1,
           "explanation": "g₀ = G·MT/RT² = 6,67 × 10⁻¹¹ × 6 × 10²⁴ / (6,4 × 10⁶)² ≈ 9,77 m/s²."
+        },
+        {
+          "id": "terminale_c_physique_l03_interaction_gravitationnelle_p02_relier",
+          "type": "match",
+          "prompt": "Champ gravitationnel d'une planète de masse m et de rayon R : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Champ à la surface G₀",
+              "right": "G·m/R²"
+            },
+            {
+              "left": "Champ à l'altitude z",
+              "right": "G₀·R²/(R + z)²"
+            },
+            {
+              "left": "Altitude qui augmente",
+              "right": "Le champ diminue"
+            },
+            {
+              "left": "Près du sol terrestre",
+              "right": "Champ gravitationnel ≈ champ de pesanteur"
+            }
+          ],
+          "explanation": "À la surface, G₀ = G·m/R² ; à l'altitude z, le champ vaut G₀·R²/(R + z)², donc il diminue avec l'altitude. Au voisinage de la Terre, il se confond pratiquement avec le champ de pesanteur g."
         }
       ]
     },
@@ -639,6 +751,38 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "correctAnswerIndex": 2,
             "explanation": "Le satellite n'est soumis qu'à une force dirigée vers le centre de la Terre : sa trajectoire est plane et son plan passe par ce centre attracteur."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées du mouvement des satellites",
+          "stepTheme": "Retenir : relier les idées du mouvement des satellites",
+          "stepBadge": "Retenir : relier les idées du mouvement des satellites",
+          "paragraphText": "Le mouvement d'un satellite s'étudie avec les outils de la mécanique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l03_interaction_gravitationnelle_p03_relier",
+            "type": "match",
+            "prompt": "Satellite de la Terre en vol balistique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Référentiel d'étude",
+                "right": "Géocentrique"
+              },
+              {
+                "left": "Vol balistique",
+                "right": "Moteur coupé : seule la gravitation agit"
+              },
+              {
+                "left": "Accélération du satellite",
+                "right": "Égale au champ gravitationnel"
+              },
+              {
+                "left": "Orbite circulaire",
+                "right": "Mouvement circulaire uniforme"
+              }
+            ],
+            "explanation": "On étudie un satellite terrestre dans le référentiel géocentrique. En vol balistique, seule la force gravitationnelle agit : le TCI donne aG = champ gravitationnel, indépendamment de la masse. Sur une orbite circulaire, dv/dt = 0 : le mouvement est uniforme."
+          }
         }
       ],
       "exercises": [
@@ -719,6 +863,30 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le satellite n'est soumis qu'à une force dirigée vers le centre de la Terre : sa trajectoire est plane et son plan passe par ce centre attracteur."
+        },
+        {
+          "id": "terminale_c_physique_l03_interaction_gravitationnelle_p03_relier",
+          "type": "match",
+          "prompt": "Satellite de la Terre en vol balistique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Référentiel d'étude",
+              "right": "Géocentrique"
+            },
+            {
+              "left": "Vol balistique",
+              "right": "Moteur coupé : seule la gravitation agit"
+            },
+            {
+              "left": "Accélération du satellite",
+              "right": "Égale au champ gravitationnel"
+            },
+            {
+              "left": "Orbite circulaire",
+              "right": "Mouvement circulaire uniforme"
+            }
+          ],
+          "explanation": "On étudie un satellite terrestre dans le référentiel géocentrique. En vol balistique, seule la force gravitationnelle agit : le TCI donne aG = champ gravitationnel, indépendamment de la masse. Sur une orbite circulaire, dv/dt = 0 : le mouvement est uniforme."
         }
       ]
     },
@@ -877,6 +1045,38 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "correctAnswerIndex": 1,
             "explanation": "La distance se mesure depuis le centre de la Terre : r = RT + h."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les formules du satellite",
+          "stepTheme": "Retenir : relier les formules du satellite",
+          "stepBadge": "Retenir : relier les formules du satellite",
+          "paragraphText": "Vitesse et période d'un satellite ne dépendent que du rayon de son orbite.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l03_interaction_gravitationnelle_p04_relier",
+            "type": "match",
+            "prompt": "Satellite en orbite circulaire de rayon r autour de la Terre (masse MT) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Vitesse v",
+                "right": "√(G·MT/r)"
+              },
+              {
+                "left": "Période T",
+                "right": "2π√(r³/(G·MT))"
+              },
+              {
+                "left": "Orbite plus haute",
+                "right": "Satellite plus lent"
+              },
+              {
+                "left": "Rayon de l'orbite r",
+                "right": "Rayon terrestre + altitude"
+              }
+            ],
+            "explanation": "v = √(G·MT/r) et T = 2π√(r³/(G·MT)) : plus l'orbite est haute, plus le satellite est lent et plus sa période est longue. Attention : r se mesure depuis le centre de la Terre, r = RT + altitude."
+          }
         }
       ],
       "exercises": [
@@ -957,6 +1157,30 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           ],
           "correctAnswerIndex": 1,
           "explanation": "La distance se mesure depuis le centre de la Terre : r = RT + h."
+        },
+        {
+          "id": "terminale_c_physique_l03_interaction_gravitationnelle_p04_relier",
+          "type": "match",
+          "prompt": "Satellite en orbite circulaire de rayon r autour de la Terre (masse MT) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Vitesse v",
+              "right": "√(G·MT/r)"
+            },
+            {
+              "left": "Période T",
+              "right": "2π√(r³/(G·MT))"
+            },
+            {
+              "left": "Orbite plus haute",
+              "right": "Satellite plus lent"
+            },
+            {
+              "left": "Rayon de l'orbite r",
+              "right": "Rayon terrestre + altitude"
+            }
+          ],
+          "explanation": "v = √(G·MT/r) et T = 2π√(r³/(G·MT)) : plus l'orbite est haute, plus le satellite est lent et plus sa période est longue. Attention : r se mesure depuis le centre de la Terre, r = RT + altitude."
         }
       ]
     },
@@ -1111,6 +1335,38 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "correctAnswerIndex": 1,
             "explanation": "Leur immobilité apparente permet une couverture permanente d'une même zone : télécommunications et météorologie."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les conditions du géostationnaire",
+          "stepTheme": "Retenir : relier les conditions du géostationnaire",
+          "stepBadge": "Retenir : relier les conditions du géostationnaire",
+          "paragraphText": "Un satellite géostationnaire doit remplir plusieurs conditions à la fois.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l03_interaction_gravitationnelle_p05_relier",
+            "type": "match",
+            "prompt": "Satellite géostationnaire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Plan de l'orbite",
+                "right": "Plan équatorial"
+              },
+              {
+                "left": "Période",
+                "right": "23 h 56 min 4 s (86 164 s)"
+              },
+              {
+                "left": "Altitude",
+                "right": "Environ 36 000 km"
+              },
+              {
+                "left": "Intérêt",
+                "right": "Paraît immobile : communications permanentes"
+              }
+            ],
+            "explanation": "Un satellite géostationnaire tourne dans le plan équatorial, dans le même sens que la Terre et avec la même période (86 164 s). Cette période impose une seule altitude, environ 36 000 km. Immobile en apparence, il assure des communications permanentes."
+          }
         }
       ],
       "exercises": [
@@ -1191,6 +1447,30 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           ],
           "correctAnswerIndex": 1,
           "explanation": "Leur immobilité apparente permet une couverture permanente d'une même zone : télécommunications et météorologie."
+        },
+        {
+          "id": "terminale_c_physique_l03_interaction_gravitationnelle_p05_relier",
+          "type": "match",
+          "prompt": "Satellite géostationnaire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Plan de l'orbite",
+              "right": "Plan équatorial"
+            },
+            {
+              "left": "Période",
+              "right": "23 h 56 min 4 s (86 164 s)"
+            },
+            {
+              "left": "Altitude",
+              "right": "Environ 36 000 km"
+            },
+            {
+              "left": "Intérêt",
+              "right": "Paraît immobile : communications permanentes"
+            }
+          ],
+          "explanation": "Un satellite géostationnaire tourne dans le plan équatorial, dans le même sens que la Terre et avec la même période (86 164 s). Cette période impose une seule altitude, environ 36 000 km. Immobile en apparence, il assure des communications permanentes."
         }
       ]
     },
@@ -1349,6 +1629,38 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
             "correctAnswerIndex": 2,
             "explanation": "La gravitation agit toujours (elle maintient l'orbite) : c'est la chute libre permanente qui crée l'impesanteur."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les lois de Kepler",
+          "stepTheme": "Retenir : relier les lois de Kepler",
+          "stepBadge": "Retenir : relier les lois de Kepler",
+          "paragraphText": "Les trois lois de Kepler décrivent le mouvement des planètes.\nAvant de continuer, vérifie que tu sais relier chaque loi à ce qu'elle dit, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l03_interaction_gravitationnelle_p06_relier",
+            "type": "match",
+            "prompt": "Lois de Kepler et impesanteur : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Première loi",
+                "right": "Orbite elliptique, Soleil à un foyer"
+              },
+              {
+                "left": "Deuxième loi",
+                "right": "Aires égales en des durées égales"
+              },
+              {
+                "left": "Troisième loi",
+                "right": "a³/T² constant"
+              },
+              {
+                "left": "Impesanteur",
+                "right": "Objets en chute libre ensemble"
+              }
+            ],
+            "explanation": "1re loi : chaque planète décrit une ellipse dont le Soleil occupe un foyer. 2e loi : le segment Soleil-planète balaie des aires égales en des durées égales. 3e loi : a³/T² est le même pour toutes les planètes. L'impesanteur vient de ce que tous les objets ont la même accélération."
+          }
         }
       ],
       "exercises": [
@@ -1429,6 +1741,30 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           ],
           "correctAnswerIndex": 2,
           "explanation": "La gravitation agit toujours (elle maintient l'orbite) : c'est la chute libre permanente qui crée l'impesanteur."
+        },
+        {
+          "id": "terminale_c_physique_l03_interaction_gravitationnelle_p06_relier",
+          "type": "match",
+          "prompt": "Lois de Kepler et impesanteur : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Première loi",
+              "right": "Orbite elliptique, Soleil à un foyer"
+            },
+            {
+              "left": "Deuxième loi",
+              "right": "Aires égales en des durées égales"
+            },
+            {
+              "left": "Troisième loi",
+              "right": "a³/T² constant"
+            },
+            {
+              "left": "Impesanteur",
+              "right": "Objets en chute libre ensemble"
+            }
+          ],
+          "explanation": "1re loi : chaque planète décrit une ellipse dont le Soleil occupe un foyer. 2e loi : le segment Soleil-planète balaie des aires égales en des durées égales. 3e loi : a³/T² est le même pour toutes les planètes. L'impesanteur vient de ce que tous les objets ont la même accélération."
         }
       ]
     }

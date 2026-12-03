@@ -165,6 +165,38 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le GBF impose la fréquence (oscillations forcées) ; l'ampèremètre ne donne que I."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées de la courbe de résonance",
+          "stepTheme": "Retenir : relier les idées de la courbe de résonance",
+          "stepBadge": "Retenir : relier les idées de la courbe de résonance",
+          "paragraphText": "La courbe I = f(N) résume le comportement d'un circuit RLC.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l14_resonance_p01_relier",
+            "type": "match",
+            "prompt": "Courbe de résonance I = f(N) d'un circuit RLC série sous tension U constante : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Résonance d'intensité",
+                "right": "I maximale"
+              },
+              {
+                "left": "Intensité à la résonance I₀",
+                "right": "U/R"
+              },
+              {
+                "left": "R augmente",
+                "right": "Le sommet de la courbe s'abaisse"
+              },
+              {
+                "left": "Loin de la résonance",
+                "right": "Le courant devient très faible"
+              }
+            ],
+            "explanation": "À la résonance, I atteint son maximum I₀ = U/R : augmenter R abaisse le sommet sans le déplacer. Loin de la résonance, l'impédance augmente et le courant devient très faible : la courbe a une forme de cloche."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le GBF impose la fréquence (oscillations forcées) ; l'ampèremètre ne donne que I."
+        },
+        {
+          "id": "terminale_c_physique_l14_resonance_p01_relier",
+          "type": "match",
+          "prompt": "Courbe de résonance I = f(N) d'un circuit RLC série sous tension U constante : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Résonance d'intensité",
+              "right": "I maximale"
+            },
+            {
+              "left": "Intensité à la résonance I₀",
+              "right": "U/R"
+            },
+            {
+              "left": "R augmente",
+              "right": "Le sommet de la courbe s'abaisse"
+            },
+            {
+              "left": "Loin de la résonance",
+              "right": "Le courant devient très faible"
+            }
+          ],
+          "explanation": "À la résonance, I atteint son maximum I₀ = U/R : augmenter R abaisse le sommet sans le déplacer. Loin de la résonance, l'impédance augmente et le courant devient très faible : la courbe a une forme de cloche."
         }
       ]
     },
@@ -403,6 +459,38 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "LC·ω² = 1 donne C = 1/(L·4π²N²) = 1/(0,1 × 4π² × 50²) ≈ 101 µF."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la fréquence de résonance",
+          "stepTheme": "Retenir : relier la fréquence de résonance",
+          "stepBadge": "Retenir : relier la fréquence de résonance",
+          "paragraphText": "La fréquence de résonance ne dépend que de deux composants.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l14_resonance_p02_relier",
+            "type": "match",
+            "prompt": "Circuit RLC série (L, C, R) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Condition de résonance",
+                "right": "L·ω₀ = 1/(C·ω₀)"
+              },
+              {
+                "left": "Fréquence de résonance N₀",
+                "right": "1/(2π√(LC))"
+              },
+              {
+                "left": "Influence de R sur N₀",
+                "right": "Aucune"
+              },
+              {
+                "left": "L ou C augmente",
+                "right": "N₀ diminue"
+              }
+            ],
+            "explanation": "La résonance a lieu quand Lω₀ = 1/(Cω₀), soit LC·ω₀² = 1 et N₀ = 1/(2π√(LC)). Seuls L et C comptent : R n'influe pas sur N₀, et augmenter L ou C abaisse la fréquence de résonance."
+          }
         }
       ],
       "exercises": [
@@ -483,6 +571,30 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "LC·ω² = 1 donne C = 1/(L·4π²N²) = 1/(0,1 × 4π² × 50²) ≈ 101 µF."
+        },
+        {
+          "id": "terminale_c_physique_l14_resonance_p02_relier",
+          "type": "match",
+          "prompt": "Circuit RLC série (L, C, R) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Condition de résonance",
+              "right": "L·ω₀ = 1/(C·ω₀)"
+            },
+            {
+              "left": "Fréquence de résonance N₀",
+              "right": "1/(2π√(LC))"
+            },
+            {
+              "left": "Influence de R sur N₀",
+              "right": "Aucune"
+            },
+            {
+              "left": "L ou C augmente",
+              "right": "N₀ diminue"
+            }
+          ],
+          "explanation": "La résonance a lieu quand Lω₀ = 1/(Cω₀), soit LC·ω₀² = 1 et N₀ = 1/(2π√(LC)). Seuls L et C comptent : R n'influe pas sur N₀, et augmenter L ou C abaisse la fréquence de résonance."
         }
       ]
     },
@@ -641,6 +753,38 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L = 1/(C·4π²N₀²) = 1/(6,1 × 10⁻⁶ × 4π² × 148²) ≈ 0,19 H."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier ce qui se passe à la résonance",
+          "stepTheme": "Retenir : relier ce qui se passe à la résonance",
+          "stepBadge": "Retenir : relier ce qui se passe à la résonance",
+          "paragraphText": "À la résonance, le circuit RLC se comporte d'une façon très simple.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l14_resonance_p03_relier",
+            "type": "match",
+            "prompt": "Circuit RLC série à la résonance : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Impédance Z",
+                "right": "Minimale, égale à la résistance totale"
+              },
+              {
+                "left": "Déphasage φ",
+                "right": "Nul : u et i en phase"
+              },
+              {
+                "left": "Bobine de résistance r et résistor R",
+                "right": "Z = R + r"
+              },
+              {
+                "left": "Comportement global du circuit",
+                "right": "Comme un conducteur ohmique"
+              }
+            ],
+            "explanation": "À la résonance, le terme réactif s'annule : Z est minimale et égale à la résistance totale (R + r si la bobine est résistive), et φ = 0. Le circuit se comporte comme un simple conducteur ohmique."
+          }
         }
       ],
       "exercises": [
@@ -721,6 +865,30 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L = 1/(C·4π²N₀²) = 1/(6,1 × 10⁻⁶ × 4π² × 148²) ≈ 0,19 H."
+        },
+        {
+          "id": "terminale_c_physique_l14_resonance_p03_relier",
+          "type": "match",
+          "prompt": "Circuit RLC série à la résonance : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Impédance Z",
+              "right": "Minimale, égale à la résistance totale"
+            },
+            {
+              "left": "Déphasage φ",
+              "right": "Nul : u et i en phase"
+            },
+            {
+              "left": "Bobine de résistance r et résistor R",
+              "right": "Z = R + r"
+            },
+            {
+              "left": "Comportement global du circuit",
+              "right": "Comme un conducteur ohmique"
+            }
+          ],
+          "explanation": "À la résonance, le terme réactif s'annule : Z est minimale et égale à la résistance totale (R + r si la bobine est résistive), et φ = 0. Le circuit se comporte comme un simple conducteur ohmique."
         }
       ]
     },
@@ -879,6 +1047,38 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "ΔN se compare à N₀ par le facteur de qualité : Q = N₀/ΔN = 148/344 ≈ 0,43, très faible."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées de la bande passante",
+          "stepTheme": "Retenir : relier les idées de la bande passante",
+          "stepBadge": "Retenir : relier les idées de la bande passante",
+          "paragraphText": "La bande passante mesure la largeur de la courbe de résonance.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l14_resonance_p04_relier",
+            "type": "match",
+            "prompt": "Bande passante à 3 dB d'un circuit RLC série : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Bande passante",
+                "right": "Fréquences où I ≥ I₀/√2"
+              },
+              {
+                "left": "Largeur ΔN",
+                "right": "R/(2πL)"
+              },
+              {
+                "left": "R augmente",
+                "right": "La bande passante s'élargit"
+              },
+              {
+                "left": "Méthode graphique",
+                "right": "Droite horizontale d'ordonnée I₀/√2"
+              }
+            ],
+            "explanation": "La bande passante est l'intervalle des fréquences où I ≥ I₀/√2 ; sa largeur vaut ΔN = R/(2πL), qui augmente avec R. On la lit en traçant la droite d'ordonnée I₀/√2 et en relevant ses intersections N₁ et N₂ avec la courbe."
+          }
         }
       ],
       "exercises": [
@@ -959,6 +1159,30 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "ΔN se compare à N₀ par le facteur de qualité : Q = N₀/ΔN = 148/344 ≈ 0,43, très faible."
+        },
+        {
+          "id": "terminale_c_physique_l14_resonance_p04_relier",
+          "type": "match",
+          "prompt": "Bande passante à 3 dB d'un circuit RLC série : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Bande passante",
+              "right": "Fréquences où I ≥ I₀/√2"
+            },
+            {
+              "left": "Largeur ΔN",
+              "right": "R/(2πL)"
+            },
+            {
+              "left": "R augmente",
+              "right": "La bande passante s'élargit"
+            },
+            {
+              "left": "Méthode graphique",
+              "right": "Droite horizontale d'ordonnée I₀/√2"
+            }
+          ],
+          "explanation": "La bande passante est l'intervalle des fréquences où I ≥ I₀/√2 ; sa largeur vaut ΔN = R/(2πL), qui augmente avec R. On la lit en traçant la droite d'ordonnée I₀/√2 et en relevant ses intersections N₁ et N₂ avec la courbe."
         }
       ]
     },
@@ -1112,6 +1336,38 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Q = N₀/ΔN = 260/21 ≈ 12,38."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le facteur de qualité",
+          "stepTheme": "Retenir : relier le facteur de qualité",
+          "stepBadge": "Retenir : relier le facteur de qualité",
+          "paragraphText": "Le facteur de qualité indique si un circuit est sélectif.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l14_resonance_p05_relier",
+            "type": "match",
+            "prompt": "Facteur de qualité d'un circuit RLC série : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Facteur de qualité Q",
+                "right": "N₀/ΔN"
+              },
+              {
+                "left": "Autre expression de Q",
+                "right": "L·ω₀/R"
+              },
+              {
+                "left": "Q grand",
+                "right": "Résonance aiguë, circuit sélectif"
+              },
+              {
+                "left": "Circuit le plus sélectif",
+                "right": "Celui qui a la plus petite résistance"
+              }
+            ],
+            "explanation": "Q = N₀/ΔN = Lω₀/R est sans unité. Plus Q est grand, plus la bande passante est étroite et la résonance aiguë : le circuit est sélectif. Comme Q = Lω₀/R, la sélectivité augmente quand la résistance diminue."
+          }
         }
       ],
       "exercises": [
@@ -1192,6 +1448,30 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Q = N₀/ΔN = 260/21 ≈ 12,38."
+        },
+        {
+          "id": "terminale_c_physique_l14_resonance_p05_relier",
+          "type": "match",
+          "prompt": "Facteur de qualité d'un circuit RLC série : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Facteur de qualité Q",
+              "right": "N₀/ΔN"
+            },
+            {
+              "left": "Autre expression de Q",
+              "right": "L·ω₀/R"
+            },
+            {
+              "left": "Q grand",
+              "right": "Résonance aiguë, circuit sélectif"
+            },
+            {
+              "left": "Circuit le plus sélectif",
+              "right": "Celui qui a la plus petite résistance"
+            }
+          ],
+          "explanation": "Q = N₀/ΔN = Lω₀/R est sans unité. Plus Q est grand, plus la bande passante est étroite et la résonance aiguë : le circuit est sélectif. Comme Q = Lω₀/R, la sélectivité augmente quand la résistance diminue."
         }
       ]
     },
@@ -1345,6 +1625,38 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Pour capter une station de radio, on accorde un circuit dont la résonance aiguë ne laisse passer que la fréquence choisie."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier surtension et applications",
+          "stepTheme": "Retenir : relier surtension et applications",
+          "stepBadge": "Retenir : relier surtension et applications",
+          "paragraphText": "La résonance produit une surtension, utile ou dangereuse selon le cas.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l14_resonance_p06_relier",
+            "type": "match",
+            "prompt": "Surtension à la résonance d'un circuit RLC série sous tension U : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Tension UC à la résonance",
+                "right": "Q × U"
+              },
+              {
+                "left": "Q très grand",
+                "right": "Risque de claquer le condensateur"
+              },
+              {
+                "left": "Bobine en courant continu",
+                "right": "U = r·I : on mesure r"
+              },
+              {
+                "left": "Résonance aiguë en radio",
+                "right": "Capter une seule station"
+              }
+            ],
+            "explanation": "À la résonance, UC = UL = Q × U : si Q est grand, UC dépasse largement U et peut détruire le condensateur. En courant continu, une bobine se comporte comme sa résistance r. En radio, une résonance aiguë permet de sélectionner une station."
+          }
         }
       ],
       "exercises": [
@@ -1425,6 +1737,30 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Pour capter une station de radio, on accorde un circuit dont la résonance aiguë ne laisse passer que la fréquence choisie."
+        },
+        {
+          "id": "terminale_c_physique_l14_resonance_p06_relier",
+          "type": "match",
+          "prompt": "Surtension à la résonance d'un circuit RLC série sous tension U : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Tension UC à la résonance",
+              "right": "Q × U"
+            },
+            {
+              "left": "Q très grand",
+              "right": "Risque de claquer le condensateur"
+            },
+            {
+              "left": "Bobine en courant continu",
+              "right": "U = r·I : on mesure r"
+            },
+            {
+              "left": "Résonance aiguë en radio",
+              "right": "Capter une seule station"
+            }
+          ],
+          "explanation": "À la résonance, UC = UL = Q × U : si Q est grand, UC dépasse largement U et peut détruire le condensateur. En courant continu, une bobine se comporte comme sa résistance r. En radio, une résonance aiguë permet de sélectionner une station."
         }
       ]
     }

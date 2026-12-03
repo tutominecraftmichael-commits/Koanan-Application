@@ -165,6 +165,38 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le diélectrique est isolant : i = dq/dt décrit l'évolution de la charge des armatures, aucun électron ne le traverse."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les propriétés de l'AOP",
+          "stepTheme": "Retenir : relier les propriétés de l'AOP",
+          "stepBadge": "Retenir : relier les propriétés de l'AOP",
+          "paragraphText": "Tous les calculs de la leçon reposent sur les propriétés de l'AOP idéal.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l11_montages_p01_relier",
+            "type": "match",
+            "prompt": "Amplificateur opérationnel idéal : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Courants d'entrée i₊ et i₋",
+                "right": "Nuls"
+              },
+              {
+                "left": "Tension différentielle Ud (régime linéaire)",
+                "right": "Pratiquement nulle"
+              },
+              {
+                "left": "Sortie en régime linéaire",
+                "right": "Inférieure à la tension de saturation"
+              },
+              {
+                "left": "Entrée inverseuse",
+                "right": "E−"
+              }
+            ],
+            "explanation": "Pour un AOP idéal en régime linéaire : i₊ = i₋ = 0 et Ud = VE+ − VE− ≈ 0 ; la sortie reste inférieure à la tension de saturation. L'entrée inverseuse est notée E−, l'entrée non inverseuse E+."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le diélectrique est isolant : i = dq/dt décrit l'évolution de la charge des armatures, aucun électron ne le traverse."
+        },
+        {
+          "id": "terminale_c_physique_l11_montages_p01_relier",
+          "type": "match",
+          "prompt": "Amplificateur opérationnel idéal : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Courants d'entrée i₊ et i₋",
+              "right": "Nuls"
+            },
+            {
+              "left": "Tension différentielle Ud (régime linéaire)",
+              "right": "Pratiquement nulle"
+            },
+            {
+              "left": "Sortie en régime linéaire",
+              "right": "Inférieure à la tension de saturation"
+            },
+            {
+              "left": "Entrée inverseuse",
+              "right": "E−"
+            }
+          ],
+          "explanation": "Pour un AOP idéal en régime linéaire : i₊ = i₋ = 0 et Ud = VE+ − VE− ≈ 0 ; la sortie reste inférieure à la tension de saturation. L'entrée inverseuse est notée E−, l'entrée non inverseuse E+."
         }
       ]
     },
@@ -403,6 +459,38 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La dérivée d'une constante est nulle : uS = −RC × 0 = 0."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les relations du dérivateur",
+          "stepTheme": "Retenir : relier les relations du dérivateur",
+          "stepBadge": "Retenir : relier les relations du dérivateur",
+          "paragraphText": "Le montage dérivateur se reconnaît et se calcule en quelques étapes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l11_montages_p02_relier",
+            "type": "match",
+            "prompt": "Montage dérivateur (condensateur C en entrée, résistor R en réaction) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Courant d'entrée i",
+                "right": "C·due/dt"
+              },
+              {
+                "left": "Tension de sortie uS",
+                "right": "−RC·due/dt"
+              },
+              {
+                "left": "Signe moins",
+                "right": "Montage inverseur (entrée sur E−)"
+              },
+              {
+                "left": "Entrée constante",
+                "right": "Sortie nulle"
+              }
+            ],
+            "explanation": "Le courant dans le condensateur vaut i = C·due/dt et la maille de sortie donne uS = −R·i, d'où uS = −RC·due/dt. Le signe moins vient de l'entrée sur E− (montage inverseur). Une entrée constante a une dérivée nulle : la sortie vaut 0."
+          }
         }
       ],
       "exercises": [
@@ -483,6 +571,30 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La dérivée d'une constante est nulle : uS = −RC × 0 = 0."
+        },
+        {
+          "id": "terminale_c_physique_l11_montages_p02_relier",
+          "type": "match",
+          "prompt": "Montage dérivateur (condensateur C en entrée, résistor R en réaction) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Courant d'entrée i",
+              "right": "C·due/dt"
+            },
+            {
+              "left": "Tension de sortie uS",
+              "right": "−RC·due/dt"
+            },
+            {
+              "left": "Signe moins",
+              "right": "Montage inverseur (entrée sur E−)"
+            },
+            {
+              "left": "Entrée constante",
+              "right": "Sortie nulle"
+            }
+          ],
+          "explanation": "Le courant dans le condensateur vaut i = C·due/dt et la maille de sortie donne uS = −R·i, d'où uS = −RC·due/dt. Le signe moins vient de l'entrée sur E− (montage inverseur). Une entrée constante a une dérivée nulle : la sortie vaut 0."
         }
       ]
     },
@@ -636,6 +748,38 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Un montage dérivateur transforme une tension d'entrée en sa dérivée."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier formes d'onde et dérivateur",
+          "stepTheme": "Retenir : relier formes d'onde et dérivateur",
+          "stepBadge": "Retenir : relier formes d'onde et dérivateur",
+          "paragraphText": "À l'oscilloscope, le dérivateur transforme les formes d'onde d'une façon caractéristique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l11_montages_p03_relier",
+            "type": "match",
+            "prompt": "Dérivateur à l'oscilloscope : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Entrée triangulaire",
+                "right": "Sortie en créneaux"
+              },
+              {
+                "left": "Valeur d'un créneau",
+                "right": "−RC × pente de la rampe"
+              },
+              {
+                "left": "Rampes plus raides",
+                "right": "Créneaux plus hauts"
+              },
+              {
+                "left": "Usage du dérivateur",
+                "right": "Détecter les variations d'un signal"
+              }
+            ],
+            "explanation": "Chaque rampe du triangle a une pente constante, donc une dérivée constante : la sortie est en créneaux, de valeur −RC × pente. Plus la pente ou RC est grand, plus les créneaux sont hauts. Le dérivateur réagit aux variations du signal."
+          }
         }
       ],
       "exercises": [
@@ -716,6 +860,30 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Un montage dérivateur transforme une tension d'entrée en sa dérivée."
+        },
+        {
+          "id": "terminale_c_physique_l11_montages_p03_relier",
+          "type": "match",
+          "prompt": "Dérivateur à l'oscilloscope : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Entrée triangulaire",
+              "right": "Sortie en créneaux"
+            },
+            {
+              "left": "Valeur d'un créneau",
+              "right": "−RC × pente de la rampe"
+            },
+            {
+              "left": "Rampes plus raides",
+              "right": "Créneaux plus hauts"
+            },
+            {
+              "left": "Usage du dérivateur",
+              "right": "Détecter les variations d'un signal"
+            }
+          ],
+          "explanation": "Chaque rampe du triangle a une pente constante, donc une dérivée constante : la sortie est en créneaux, de valeur −RC × pente. Plus la pente ou RC est grand, plus les créneaux sont hauts. Le dérivateur réagit aux variations du signal."
         }
       ]
     },
@@ -874,6 +1042,38 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Intégrateur → « primitive » ; pour le dérivateur, le mot attendu serait « dérivée »."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les relations de l'intégrateur",
+          "stepTheme": "Retenir : relier les relations de l'intégrateur",
+          "stepBadge": "Retenir : relier les relations de l'intégrateur",
+          "paragraphText": "Le montage intégrateur fait l'opération inverse du dérivateur.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l11_montages_p04_relier",
+            "type": "match",
+            "prompt": "Montage intégrateur (résistor R en entrée, condensateur C en réaction) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Courant d'entrée i",
+                "right": "ue/R"
+              },
+              {
+                "left": "Dérivée de la sortie duS/dt",
+                "right": "−ue/(RC)"
+              },
+              {
+                "left": "Tension de sortie",
+                "right": "Proportionnelle à une primitive de ue"
+              },
+              {
+                "left": "Entrée constante",
+                "right": "Sortie en rampe"
+              }
+            ],
+            "explanation": "La maille d'entrée donne i = ue/R ; ce courant charge le condensateur et uS = −q/C, d'où duS/dt = −ue/(RC) : la sortie est proportionnelle à une primitive de l'entrée. Pour une entrée constante, la sortie est une rampe."
+          }
         }
       ],
       "exercises": [
@@ -954,6 +1154,30 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Intégrateur → « primitive » ; pour le dérivateur, le mot attendu serait « dérivée »."
+        },
+        {
+          "id": "terminale_c_physique_l11_montages_p04_relier",
+          "type": "match",
+          "prompt": "Montage intégrateur (résistor R en entrée, condensateur C en réaction) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Courant d'entrée i",
+              "right": "ue/R"
+            },
+            {
+              "left": "Dérivée de la sortie duS/dt",
+              "right": "−ue/(RC)"
+            },
+            {
+              "left": "Tension de sortie",
+              "right": "Proportionnelle à une primitive de ue"
+            },
+            {
+              "left": "Entrée constante",
+              "right": "Sortie en rampe"
+            }
+          ],
+          "explanation": "La maille d'entrée donne i = ue/R ; ce courant charge le condensateur et uS = −q/C, d'où duS/dt = −ue/(RC) : la sortie est proportionnelle à une primitive de l'entrée. Pour une entrée constante, la sortie est une rampe."
         }
       ]
     },
@@ -1107,6 +1331,38 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "En régime linéaire, il faut |uS| < Vsat : au-delà, la sortie se bloque et l'intégration n'est plus valable."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier formes d'onde et intégrateur",
+          "stepTheme": "Retenir : relier formes d'onde et intégrateur",
+          "stepBadge": "Retenir : relier formes d'onde et intégrateur",
+          "paragraphText": "À l'oscilloscope, l'intégrateur se reconnaît immédiatement.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l11_montages_p05_relier",
+            "type": "match",
+            "prompt": "Intégrateur à l'oscilloscope : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Entrée en créneaux",
+                "right": "Sortie triangulaire"
+              },
+              {
+                "left": "Pente d'une rampe de sortie",
+                "right": "−ue/(RC)"
+              },
+              {
+                "left": "Pente mesurée et ue connue",
+                "right": "Permet de calculer C"
+              },
+              {
+                "left": "Entrée constante trop longtemps",
+                "right": "L'AOP sature"
+              }
+            ],
+            "explanation": "Une entrée en créneaux donne une sortie triangulaire, de pente −ue/(RC) : mesurer cette pente permet d'en déduire C. Avec une entrée constante prolongée, la rampe finit par atteindre la tension de saturation de l'AOP."
+          }
         }
       ],
       "exercises": [
@@ -1187,6 +1443,30 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "En régime linéaire, il faut |uS| < Vsat : au-delà, la sortie se bloque et l'intégration n'est plus valable."
+        },
+        {
+          "id": "terminale_c_physique_l11_montages_p05_relier",
+          "type": "match",
+          "prompt": "Intégrateur à l'oscilloscope : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Entrée en créneaux",
+              "right": "Sortie triangulaire"
+            },
+            {
+              "left": "Pente d'une rampe de sortie",
+              "right": "−ue/(RC)"
+            },
+            {
+              "left": "Pente mesurée et ue connue",
+              "right": "Permet de calculer C"
+            },
+            {
+              "left": "Entrée constante trop longtemps",
+              "right": "L'AOP sature"
+            }
+          ],
+          "explanation": "Une entrée en créneaux donne une sortie triangulaire, de pente −ue/(RC) : mesurer cette pente permet d'en déduire C. Avec une entrée constante prolongée, la rampe finit par atteindre la tension de saturation de l'AOP."
         }
       ]
     },
@@ -1340,6 +1620,38 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Grâce aux AOP, les circuits intégrés réalisent des opérations mathématiques comme la dérivation et l'intégration."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier chaque indice au bon montage",
+          "stepTheme": "Retenir : relier chaque indice au bon montage",
+          "stepBadge": "Retenir : relier chaque indice au bon montage",
+          "paragraphText": "Pour nommer un montage, il suffit souvent d'un seul indice.\nAvant de continuer, vérifie que tu sais lequel conclure, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l11_montages_p06_relier",
+            "type": "match",
+            "prompt": "Dérivateur ou intégrateur : relie chaque indice au montage qu'il désigne.",
+            "pairs": [
+              {
+                "left": "Condensateur dans la branche d'entrée",
+                "right": "Dérivateur"
+              },
+              {
+                "left": "Condensateur en réaction",
+                "right": "Intégrateur"
+              },
+              {
+                "left": "Triangle → créneaux",
+                "right": "Dérivation"
+              },
+              {
+                "left": "Créneaux → triangle",
+                "right": "Intégration"
+              }
+            ],
+            "explanation": "La place du condensateur décide : en entrée, c'est un dérivateur ; en réaction (entre sortie et E−), c'est un intégrateur. Le dérivateur transforme un triangle en créneaux ; l'intégrateur transforme des créneaux en triangle."
+          }
         }
       ],
       "exercises": [
@@ -1420,6 +1732,30 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Grâce aux AOP, les circuits intégrés réalisent des opérations mathématiques comme la dérivation et l'intégration."
+        },
+        {
+          "id": "terminale_c_physique_l11_montages_p06_relier",
+          "type": "match",
+          "prompt": "Dérivateur ou intégrateur : relie chaque indice au montage qu'il désigne.",
+          "pairs": [
+            {
+              "left": "Condensateur dans la branche d'entrée",
+              "right": "Dérivateur"
+            },
+            {
+              "left": "Condensateur en réaction",
+              "right": "Intégrateur"
+            },
+            {
+              "left": "Triangle → créneaux",
+              "right": "Dérivation"
+            },
+            {
+              "left": "Créneaux → triangle",
+              "right": "Intégration"
+            }
+          ],
+          "explanation": "La place du condensateur décide : en entrée, c'est un dérivateur ; en réaction (entre sortie et E−), c'est un intégrateur. Le dérivateur transforme un triangle en créneaux ; l'intégrateur transforme des créneaux en triangle."
         }
       ]
     }
