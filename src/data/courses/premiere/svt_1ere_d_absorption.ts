@@ -157,6 +157,38 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La leçon distingue les vaisseaux sanguins, artériole et veinule, et le chylifère central, voie lymphatique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la villosité intestinale",
+          "stepTheme": "Retenir : relier la villosité intestinale",
+          "stepBadge": "Retenir : relier la villosité intestinale",
+          "paragraphText": "L'intestin multiplie les replis pour absorber davantage.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l12_absorption_nutriments_p01_relier",
+            "type": "match",
+            "prompt": "La villosité intestinale, lieu de l'absorption : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Villosité intestinale",
+                "right": "Repli de la paroi de l'intestin"
+              },
+              {
+                "left": "Chylifère central",
+                "right": "Vaisseau lymphatique de la villosité"
+              },
+              {
+                "left": "Cellules épithéliales",
+                "right": "Couche en doigt de gant"
+              },
+              {
+                "left": "Villosités et microvillosités",
+                "right": "Surface d'échanges très étendue"
+              }
+            ],
+            "explanation": "Chaque villosité contient des capillaires sanguins et un chylifère central, qui est un vaisseau lymphatique, le tout recouvert d'une couche de cellules épithéliales en doigt de gant. Les nombreuses villosités et microvillosités forment une très grande surface de contact par où passent les nutriments."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La leçon distingue les vaisseaux sanguins, artériole et veinule, et le chylifère central, voie lymphatique."
+        },
+        {
+          "id": "premiere_d_svt_l12_absorption_nutriments_p01_relier",
+          "type": "match",
+          "prompt": "La villosité intestinale, lieu de l'absorption : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Villosité intestinale",
+              "right": "Repli de la paroi de l'intestin"
+            },
+            {
+              "left": "Chylifère central",
+              "right": "Vaisseau lymphatique de la villosité"
+            },
+            {
+              "left": "Cellules épithéliales",
+              "right": "Couche en doigt de gant"
+            },
+            {
+              "left": "Villosités et microvillosités",
+              "right": "Surface d'échanges très étendue"
+            }
+          ],
+          "explanation": "Chaque villosité contient des capillaires sanguins et un chylifère central, qui est un vaisseau lymphatique, le tout recouvert d'une couche de cellules épithéliales en doigt de gant. Les nombreuses villosités et microvillosités forment une très grande surface de contact par où passent les nutriments."
         }
       ]
     },
@@ -383,6 +439,38 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "C’est la conclusion de la partie I de la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les voies d'absorption",
+          "stepTheme": "Retenir : relier les voies d'absorption",
+          "stepBadge": "Retenir : relier les voies d'absorption",
+          "paragraphText": "Tout dépend de la solubilité du nutriment dans l'eau.\nAvant de continuer, vérifie que tu sais relier chaque nutriment à sa voie, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l12_absorption_nutriments_p02_relier",
+            "type": "match",
+            "prompt": "Voie sanguine ou voie lymphatique : relie chaque nutriment à la voie qu'il emprunte.",
+            "pairs": [
+              {
+                "left": "Glucose",
+                "right": "Capillaires sanguins"
+              },
+              {
+                "left": "Acides gras et glycérol",
+                "right": "Chylifère central"
+              },
+              {
+                "left": "Vitamines hydrosolubles",
+                "right": "Voie sanguine, comme l'eau"
+              },
+              {
+                "left": "Vitamines liposolubles",
+                "right": "Voie lymphatique, comme les lipides"
+              }
+            ],
+            "explanation": "La voie sanguine (capillaires) reçoit l'eau, les sels minéraux, le glucose, les acides aminés et les vitamines hydrosolubles. La voie lymphatique (chylifère central) reçoit les acides gras, le glycérol et les vitamines liposolubles."
+          }
         }
       ],
       "exercises": [
@@ -463,6 +551,30 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "C’est la conclusion de la partie I de la leçon."
+        },
+        {
+          "id": "premiere_d_svt_l12_absorption_nutriments_p02_relier",
+          "type": "match",
+          "prompt": "Voie sanguine ou voie lymphatique : relie chaque nutriment à la voie qu'il emprunte.",
+          "pairs": [
+            {
+              "left": "Glucose",
+              "right": "Capillaires sanguins"
+            },
+            {
+              "left": "Acides gras et glycérol",
+              "right": "Chylifère central"
+            },
+            {
+              "left": "Vitamines hydrosolubles",
+              "right": "Voie sanguine, comme l'eau"
+            },
+            {
+              "left": "Vitamines liposolubles",
+              "right": "Voie lymphatique, comme les lipides"
+            }
+          ],
+          "explanation": "La voie sanguine (capillaires) reçoit l'eau, les sels minéraux, le glucose, les acides aminés et les vitamines hydrosolubles. La voie lymphatique (chylifère central) reçoit les acides gras, le glycérol et les vitamines liposolubles."
         }
       ]
     },
@@ -610,6 +722,38 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Osmose et dialyse sont des transports passifs : ils suivent le sens des concentrations sans dépense d’énergie."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la dialyse du fructose",
+          "stepTheme": "Retenir : relier la dialyse du fructose",
+          "stepBadge": "Retenir : relier la dialyse du fructose",
+          "paragraphText": "Un transport passif suit simplement les concentrations.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l12_absorption_nutriments_p03_relier",
+            "type": "match",
+            "prompt": "Sacs intestinaux de hamster et fructose : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Sens de passage du fructose",
+                "right": "Du plus concentré vers le moins concentré"
+              },
+              {
+                "left": "Vitesse du fructose",
+                "right": "La même dans les deux sens"
+              },
+              {
+                "left": "Dialyse",
+                "right": "Transport passif à travers une membrane"
+              },
+              {
+                "left": "Paroi intestinale ici",
+                "right": "Se comporte comme une membrane perméable"
+              }
+            ],
+            "explanation": "Le fructose traverse la paroi du compartiment le plus concentré vers le moins concentré, à la même vitesse dans les deux sens : la paroi se comporte comme une simple membrane perméable. C'est une dialyse, un transport passif, qui ne consomme pas d'énergie."
+          }
         }
       ],
       "exercises": [
@@ -690,6 +834,30 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Osmose et dialyse sont des transports passifs : ils suivent le sens des concentrations sans dépense d’énergie."
+        },
+        {
+          "id": "premiere_d_svt_l12_absorption_nutriments_p03_relier",
+          "type": "match",
+          "prompt": "Sacs intestinaux de hamster et fructose : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Sens de passage du fructose",
+              "right": "Du plus concentré vers le moins concentré"
+            },
+            {
+              "left": "Vitesse du fructose",
+              "right": "La même dans les deux sens"
+            },
+            {
+              "left": "Dialyse",
+              "right": "Transport passif à travers une membrane"
+            },
+            {
+              "left": "Paroi intestinale ici",
+              "right": "Se comporte comme une membrane perméable"
+            }
+          ],
+          "explanation": "Le fructose traverse la paroi du compartiment le plus concentré vers le moins concentré, à la même vitesse dans les deux sens : la paroi se comporte comme une simple membrane perméable. C'est une dialyse, un transport passif, qui ne consomme pas d'énergie."
         }
       ]
     },
@@ -837,6 +1005,38 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "C’est la conclusion de l’interprétation : des protéines transportent le glucose à travers la paroi."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le transport actif du glucose",
+          "stepTheme": "Retenir : relier le transport actif du glucose",
+          "stepBadge": "Retenir : relier le transport actif du glucose",
+          "paragraphText": "Deux sucres de même masse ne passent pas de la même façon.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l12_absorption_nutriments_p04_relier",
+            "type": "match",
+            "prompt": "Sacs intestinaux et glucose : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Glucose et fructose",
+                "right": "Deux hexoses de même masse molaire"
+              },
+              {
+                "left": "Glucose dans les sacs, sous azote",
+                "right": "Concentrations inchangées"
+              },
+              {
+                "left": "Transport actif",
+                "right": "Consomme de l'énergie"
+              },
+              {
+                "left": "Protéines de la paroi intestinale",
+                "right": "Font passer le glucose"
+              }
+            ],
+            "explanation": "Le glucose passe de la solution interne vers le bain bien plus vite qu'en sens inverse : la dialyse n'explique pas ce résultat. Sans oxygène (sous azote), le glucose ne passe plus. Le glucose est donc transporté activement par des protéines transporteuses, avec l'énergie produite grâce à l'oxygène."
+          }
         }
       ],
       "exercises": [
@@ -917,6 +1117,30 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "C’est la conclusion de l’interprétation : des protéines transportent le glucose à travers la paroi."
+        },
+        {
+          "id": "premiere_d_svt_l12_absorption_nutriments_p04_relier",
+          "type": "match",
+          "prompt": "Sacs intestinaux et glucose : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Glucose et fructose",
+              "right": "Deux hexoses de même masse molaire"
+            },
+            {
+              "left": "Glucose dans les sacs, sous azote",
+              "right": "Concentrations inchangées"
+            },
+            {
+              "left": "Transport actif",
+              "right": "Consomme de l'énergie"
+            },
+            {
+              "left": "Protéines de la paroi intestinale",
+              "right": "Font passer le glucose"
+            }
+          ],
+          "explanation": "Le glucose passe de la solution interne vers le bain bien plus vite qu'en sens inverse : la dialyse n'explique pas ce résultat. Sans oxygène (sous azote), le glucose ne passe plus. Le glucose est donc transporté activement par des protéines transporteuses, avec l'énergie produite grâce à l'oxygène."
         }
       ]
     }

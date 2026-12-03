@@ -157,6 +157,38 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L’hydrolyse de l’amidon par l’amylase salivaire est plus rapide que celle par l’acide chlorhydrique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la digestion de l'amidon",
+          "stepTheme": "Retenir : relier la digestion de l'amidon",
+          "stepBadge": "Retenir : relier la digestion de l'amidon",
+          "paragraphText": "Un catalyseur biologique agit plus vite qu'un acide.\nAvant de continuer, vérifie que tu sais relier chaque tube à son résultat, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l11_digestion_aliments_p01_relier",
+            "type": "match",
+            "prompt": "Empois d'amidon testé à la liqueur de Fehling : relie chaque tube ou notion à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Amidon + eau distillée",
+                "right": "Pas de précipité rouge brique"
+              },
+              {
+                "left": "Amidon + salive fraîche",
+                "right": "Précipité rouge brique abondant"
+              },
+              {
+                "left": "Amidon + acide chlorhydrique",
+                "right": "Faible précipité rouge brique"
+              },
+              {
+                "left": "Amylase salivaire",
+                "right": "Catalyseur biologique de la salive"
+              }
+            ],
+            "explanation": "La liqueur de Fehling donne un précipité rouge brique en présence de sucres réducteurs. Sans rien (eau distillée), l'amidon n'est pas hydrolysé. La salive l'hydrolyse vite grâce à l'amylase salivaire, catalyseur biologique ; l'acide chlorhydrique l'hydrolyse aussi, mais beaucoup plus lentement."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L’hydrolyse de l’amidon par l’amylase salivaire est plus rapide que celle par l’acide chlorhydrique."
+        },
+        {
+          "id": "premiere_d_svt_l11_digestion_aliments_p01_relier",
+          "type": "match",
+          "prompt": "Empois d'amidon testé à la liqueur de Fehling : relie chaque tube ou notion à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Amidon + eau distillée",
+              "right": "Pas de précipité rouge brique"
+            },
+            {
+              "left": "Amidon + salive fraîche",
+              "right": "Précipité rouge brique abondant"
+            },
+            {
+              "left": "Amidon + acide chlorhydrique",
+              "right": "Faible précipité rouge brique"
+            },
+            {
+              "left": "Amylase salivaire",
+              "right": "Catalyseur biologique de la salive"
+            }
+          ],
+          "explanation": "La liqueur de Fehling donne un précipité rouge brique en présence de sucres réducteurs. Sans rien (eau distillée), l'amidon n'est pas hydrolysé. La salive l'hydrolyse vite grâce à l'amylase salivaire, catalyseur biologique ; l'acide chlorhydrique l'hydrolyse aussi, mais beaucoup plus lentement."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "C’est la conclusion de la partie I de la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la digestion des protéines et des lipides",
+          "stepTheme": "Retenir : relier la digestion des protéines et des lipides",
+          "stepBadge": "Retenir : relier la digestion des protéines et des lipides",
+          "paragraphText": "La digestion simplifie les aliments en nutriments.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l11_digestion_aliments_p02_relier",
+            "type": "match",
+            "prompt": "La digestion des protéines et des lipides : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ninhydrine qui vire au violet",
+                "right": "Présence d'acides aminés"
+              },
+              {
+                "left": "Pepsine et trypsine",
+                "right": "Enzymes qui digèrent les protéines"
+              },
+              {
+                "left": "Lipase",
+                "right": "Lipides en acides gras et glycérol"
+              },
+              {
+                "left": "Sels biliaires",
+                "right": "Émulsionnent l'huile"
+              }
+            ],
+            "explanation": "Les protéines sont hydrolysées par la pepsine (estomac), la trypsine (intestin) et d'autres peptidases en acides aminés et oligopeptides, que la ninhydrine colore en violet. La bile, produite par le foie, émulsionne les lipides ; la lipase les transforme en acides gras et glycérol."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "C’est la conclusion de la partie I de la leçon."
+        },
+        {
+          "id": "premiere_d_svt_l11_digestion_aliments_p02_relier",
+          "type": "match",
+          "prompt": "La digestion des protéines et des lipides : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ninhydrine qui vire au violet",
+              "right": "Présence d'acides aminés"
+            },
+            {
+              "left": "Pepsine et trypsine",
+              "right": "Enzymes qui digèrent les protéines"
+            },
+            {
+              "left": "Lipase",
+              "right": "Lipides en acides gras et glycérol"
+            },
+            {
+              "left": "Sels biliaires",
+              "right": "Émulsionnent l'huile"
+            }
+          ],
+          "explanation": "Les protéines sont hydrolysées par la pepsine (estomac), la trypsine (intestin) et d'autres peptidases en acides aminés et oligopeptides, que la ninhydrine colore en violet. La bile, produite par le foie, émulsionne les lipides ; la lipase les transforme en acides gras et glycérol."
         }
       ]
     },
@@ -611,6 +723,38 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "C’est le critère de lecture décrit dans la présentation de la première série."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le pH et l'amylase",
+          "stepTheme": "Retenir : relier le pH et l'amylase",
+          "stepBadge": "Retenir : relier le pH et l'amylase",
+          "paragraphText": "Chaque enzyme a son pH préféré.\nAvant de continuer, vérifie que tu sais relier chaque milieu à son résultat, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l11_digestion_aliments_p03_relier",
+            "type": "match",
+            "prompt": "Amylase salivaire et amidon, test à la liqueur de Fehling selon le pH : relie chaque milieu à son résultat.",
+            "pairs": [
+              {
+                "left": "pH neutre",
+                "right": "Précipité rouge brique en 1 minute"
+              },
+              {
+                "left": "pH acide (acide citrique)",
+                "right": "Précipité rouge brique en 3 minutes"
+              },
+              {
+                "left": "pH basique (soude)",
+                "right": "Aucun précipité"
+              },
+              {
+                "left": "pH optimal",
+                "right": "pH où l'activité de l'enzyme est maximale"
+              }
+            ],
+            "explanation": "Avec l'amylase salivaire, le précipité rouge brique apparaît en 1 minute à pH neutre, en 3 minutes à pH acide, et jamais à pH basique. Le pH optimal de l'amylase salivaire est donc le pH neutre ; chaque enzyme a le sien (la pepsine agit en milieu acide)."
+          }
         }
       ],
       "exercises": [
@@ -691,6 +835,30 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "C’est le critère de lecture décrit dans la présentation de la première série."
+        },
+        {
+          "id": "premiere_d_svt_l11_digestion_aliments_p03_relier",
+          "type": "match",
+          "prompt": "Amylase salivaire et amidon, test à la liqueur de Fehling selon le pH : relie chaque milieu à son résultat.",
+          "pairs": [
+            {
+              "left": "pH neutre",
+              "right": "Précipité rouge brique en 1 minute"
+            },
+            {
+              "left": "pH acide (acide citrique)",
+              "right": "Précipité rouge brique en 3 minutes"
+            },
+            {
+              "left": "pH basique (soude)",
+              "right": "Aucun précipité"
+            },
+            {
+              "left": "pH optimal",
+              "right": "pH où l'activité de l'enzyme est maximale"
+            }
+          ],
+          "explanation": "Avec l'amylase salivaire, le précipité rouge brique apparaît en 1 minute à pH neutre, en 3 minutes à pH acide, et jamais à pH basique. Le pH optimal de l'amylase salivaire est donc le pH neutre ; chaque enzyme a le sien (la pepsine agit en milieu acide)."
         }
       ]
     },
@@ -838,6 +1006,38 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L’amidon persiste avec une amylase bouillie : la chaleur l’a dénaturée de façon définitive."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la température et l'amylase",
+          "stepTheme": "Retenir : relier la température et l'amylase",
+          "stepBadge": "Retenir : relier la température et l'amylase",
+          "paragraphText": "Le froid endort l'enzyme, la chaleur la détruit.\nAvant de continuer, vérifie que tu sais relier chaque condition à son résultat, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l11_digestion_aliments_p04_relier",
+            "type": "match",
+            "prompt": "Amylase salivaire et amidon au bain-marie, test à la liqueur de Fehling : relie chaque condition à son résultat.",
+            "pairs": [
+              {
+                "left": "Basse température",
+                "right": "Précipité rouge brique en 15 minutes"
+              },
+              {
+                "left": "Température du corps",
+                "right": "Précipité rouge brique en 6 minutes"
+              },
+              {
+                "left": "Température élevée",
+                "right": "Jamais de précipité"
+              },
+              {
+                "left": "Amylase bouillie puis refroidie",
+                "right": "Toujours inactive"
+              }
+            ],
+            "explanation": "La réaction est lente au froid (15 minutes), la plus rapide à la température du corps (6 minutes), nulle à température élevée. Le froid inactive l'enzyme sans la détruire ; la chaleur la dénature définitivement : une amylase bouillie ne retrouve pas son activité."
+          }
         }
       ],
       "exercises": [
@@ -918,6 +1118,30 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L’amidon persiste avec une amylase bouillie : la chaleur l’a dénaturée de façon définitive."
+        },
+        {
+          "id": "premiere_d_svt_l11_digestion_aliments_p04_relier",
+          "type": "match",
+          "prompt": "Amylase salivaire et amidon au bain-marie, test à la liqueur de Fehling : relie chaque condition à son résultat.",
+          "pairs": [
+            {
+              "left": "Basse température",
+              "right": "Précipité rouge brique en 15 minutes"
+            },
+            {
+              "left": "Température du corps",
+              "right": "Précipité rouge brique en 6 minutes"
+            },
+            {
+              "left": "Température élevée",
+              "right": "Jamais de précipité"
+            },
+            {
+              "left": "Amylase bouillie puis refroidie",
+              "right": "Toujours inactive"
+            }
+          ],
+          "explanation": "La réaction est lente au froid (15 minutes), la plus rapide à la température du corps (6 minutes), nulle à température élevée. Le froid inactive l'enzyme sans la détruire ; la chaleur la dénature définitivement : une amylase bouillie ne retrouve pas son activité."
         }
       ]
     },
@@ -1065,6 +1289,38 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Les enzymes accélèrent les réactions sans fournir d’énergie : l’affirmation est fausse."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les propriétés des enzymes",
+          "stepTheme": "Retenir : relier les propriétés des enzymes",
+          "stepBadge": "Retenir : relier les propriétés des enzymes",
+          "paragraphText": "Une enzyme, un substrat, une réaction.\nAvant de continuer, vérifie que tu sais relier chaque notion à sa définition, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l11_digestion_aliments_p05_relier",
+            "type": "match",
+            "prompt": "Les enzymes, biocatalyseurs : relie chaque notion à sa définition.",
+            "pairs": [
+              {
+                "left": "Biocatalyseur",
+                "right": "Accélère une réaction du métabolisme"
+              },
+              {
+                "left": "Spécificité de substrat",
+                "right": "Un seul type d'aliment attaqué"
+              },
+              {
+                "left": "Spécificité d'action",
+                "right": "Un seul type de réaction catalysée"
+              },
+              {
+                "left": "Complexe enzyme-substrat",
+                "right": "Substrat fixé sur un site de l'enzyme"
+              }
+            ],
+            "explanation": "Les enzymes sont des biocatalyseurs : elles accélèrent les réactions sans fournir d'énergie, dans les conditions douces du vivant. Chacune a une double spécificité : un seul substrat (l'amylase n'agit que sur l'amidon) et un seul type de réaction. La catalyse commence par la fixation du substrat sur l'enzyme."
+          }
         }
       ],
       "exercises": [
@@ -1145,6 +1401,30 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les enzymes accélèrent les réactions sans fournir d’énergie : l’affirmation est fausse."
+        },
+        {
+          "id": "premiere_d_svt_l11_digestion_aliments_p05_relier",
+          "type": "match",
+          "prompt": "Les enzymes, biocatalyseurs : relie chaque notion à sa définition.",
+          "pairs": [
+            {
+              "left": "Biocatalyseur",
+              "right": "Accélère une réaction du métabolisme"
+            },
+            {
+              "left": "Spécificité de substrat",
+              "right": "Un seul type d'aliment attaqué"
+            },
+            {
+              "left": "Spécificité d'action",
+              "right": "Un seul type de réaction catalysée"
+            },
+            {
+              "left": "Complexe enzyme-substrat",
+              "right": "Substrat fixé sur un site de l'enzyme"
+            }
+          ],
+          "explanation": "Les enzymes sont des biocatalyseurs : elles accélèrent les réactions sans fournir d'énergie, dans les conditions douces du vivant. Chacune a une double spécificité : un seul substrat (l'amylase n'agit que sur l'amidon) et un seul type de réaction. La catalyse commence par la fixation du substrat sur l'enzyme."
         }
       ]
     }
