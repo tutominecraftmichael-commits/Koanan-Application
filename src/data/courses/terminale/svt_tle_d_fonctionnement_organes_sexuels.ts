@@ -157,6 +157,38 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Après l’ovulation, le follicule rompu se transforme en corps jaune : c’est ce qui définit la phase lutéale (ou lutéinique)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les phases du cycle ovarien",
+          "stepTheme": "Retenir : relier les phases du cycle ovarien",
+          "stepBadge": "Retenir : relier les phases du cycle ovarien",
+          "paragraphText": "Le cycle ovarien enchaîne trois phases.\nAvant de continuer, vérifie que tu sais relier chaque phase à ce qui la caractérise, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p01_relier",
+            "type": "match",
+            "prompt": "Le cycle ovarien de la femme : relie chaque phase à ce qui la caractérise.",
+            "pairs": [
+              {
+                "left": "Phase folliculaire",
+                "right": "Croissance de quelques follicules"
+              },
+              {
+                "left": "Ovulation",
+                "right": "Rupture du follicule mûr"
+              },
+              {
+                "left": "Phase lutéinique",
+                "right": "Vie du corps jaune"
+              },
+              {
+                "left": "Nombre de phases du cycle ovarien",
+                "right": "Trois"
+              }
+            ],
+            "explanation": "Le cycle ovarien comprend trois phases : la phase folliculaire (croissance de quelques follicules), l'ovulation (rupture du follicule mûr qui libère l'ovocyte II), puis la phase lutéinique (formation, croissance puis régression du corps jaune)."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Après l’ovulation, le follicule rompu se transforme en corps jaune : c’est ce qui définit la phase lutéale (ou lutéinique)."
+        },
+        {
+          "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p01_relier",
+          "type": "match",
+          "prompt": "Le cycle ovarien de la femme : relie chaque phase à ce qui la caractérise.",
+          "pairs": [
+            {
+              "left": "Phase folliculaire",
+              "right": "Croissance de quelques follicules"
+            },
+            {
+              "left": "Ovulation",
+              "right": "Rupture du follicule mûr"
+            },
+            {
+              "left": "Phase lutéinique",
+              "right": "Vie du corps jaune"
+            },
+            {
+              "left": "Nombre de phases du cycle ovarien",
+              "right": "Trois"
+            }
+          ],
+          "explanation": "Le cycle ovarien comprend trois phases : la phase folliculaire (croissance de quelques follicules), l'ovulation (rupture du follicule mûr qui libère l'ovocyte II), puis la phase lutéinique (formation, croissance puis régression du corps jaune)."
         }
       ]
     },
@@ -405,6 +461,38 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le texte indique que le taux de LH augmente brusquement et atteint un pic très important juste avant l’ovulation."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les hormones du cycle",
+          "stepTheme": "Retenir : relier les hormones du cycle",
+          "stepBadge": "Retenir : relier les hormones du cycle",
+          "paragraphText": "Chaque hormone du cycle a un rôle précis.\nAvant de continuer, vérifie que tu sais relier chaque hormone à son rôle, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p02_relier",
+            "type": "match",
+            "prompt": "Cycle utérin et cycle hormonal de la femme : relie chaque hormone à son rôle.",
+            "pairs": [
+              {
+                "left": "Œstrogènes",
+                "right": "Reconstruisent l'endomètre"
+              },
+              {
+                "left": "Progestérone",
+                "right": "Prépare l'utérus à l'embryon"
+              },
+              {
+                "left": "FSH",
+                "right": "Croissance des follicules"
+              },
+              {
+                "left": "LH",
+                "right": "Déclenche l'ovulation"
+              }
+            ],
+            "explanation": "Les œstrogènes, sécrétés par les follicules, reconstruisent l'endomètre. La progestérone, sécrétée par le corps jaune, prépare l'utérus à accueillir l'embryon (dentelle utérine). La FSH stimule la croissance des follicules ; la LH, par son pic, déclenche l'ovulation."
+          }
         }
       ],
       "exercises": [
@@ -498,6 +586,30 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le texte indique que le taux de LH augmente brusquement et atteint un pic très important juste avant l’ovulation."
+        },
+        {
+          "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p02_relier",
+          "type": "match",
+          "prompt": "Cycle utérin et cycle hormonal de la femme : relie chaque hormone à son rôle.",
+          "pairs": [
+            {
+              "left": "Œstrogènes",
+              "right": "Reconstruisent l'endomètre"
+            },
+            {
+              "left": "Progestérone",
+              "right": "Prépare l'utérus à l'embryon"
+            },
+            {
+              "left": "FSH",
+              "right": "Croissance des follicules"
+            },
+            {
+              "left": "LH",
+              "right": "Déclenche l'ovulation"
+            }
+          ],
+          "explanation": "Les œstrogènes, sécrétés par les follicules, reconstruisent l'endomètre. La progestérone, sécrétée par le corps jaune, prépare l'utérus à accueillir l'embryon (dentelle utérine). La FSH stimule la croissance des follicules ; la LH, par son pic, déclenche l'ovulation."
         }
       ]
     },
@@ -666,6 +778,38 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "D’après les résultats, les œstrogènes comme la progestérone introduits dans l’hypothalamus diminuent la production de FSH et de LH."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les expériences chez la rate",
+          "stepTheme": "Retenir : relier les expériences chez la rate",
+          "stepBadge": "Retenir : relier les expériences chez la rate",
+          "paragraphText": "Des expériences sur la rate montrent qui commande l'ovaire.\nAvant de continuer, vérifie que tu sais relier chaque expérience à son résultat, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p03_relier",
+            "type": "match",
+            "prompt": "Expériences sur le complexe hypothalamo-hypophysaire de la rate : relie chaque expérience à son résultat.",
+            "pairs": [
+              {
+                "left": "Ablation de l'hypophyse",
+                "right": "Atrophie des ovaires, cycle arrêté"
+              },
+              {
+                "left": "Extraits d'hypophyse à une rate impubère",
+                "right": "Maturation folliculaire et ovulation"
+              },
+              {
+                "left": "Ablation des deux ovaires",
+                "right": "Les gonadostimulines augmentent"
+              },
+              {
+                "left": "Œstrogènes dans l'hypothalamus",
+                "right": "Atrophie des ovaires"
+              }
+            ],
+            "explanation": "Sans hypophyse, les ovaires s'atrophient ; ses extraits provoquent maturation et ovulation chez une rate impubère. L'hypophyse commande donc l'ovaire. L'ablation des ovaires fait monter les gonadostimulines, et des œstrogènes placés dans l'hypothalamus atrophient les ovaires : les hormones ovariennes freinent le complexe."
+          }
         }
       ],
       "exercises": [
@@ -759,6 +903,30 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "D’après les résultats, les œstrogènes comme la progestérone introduits dans l’hypothalamus diminuent la production de FSH et de LH."
+        },
+        {
+          "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p03_relier",
+          "type": "match",
+          "prompt": "Expériences sur le complexe hypothalamo-hypophysaire de la rate : relie chaque expérience à son résultat.",
+          "pairs": [
+            {
+              "left": "Ablation de l'hypophyse",
+              "right": "Atrophie des ovaires, cycle arrêté"
+            },
+            {
+              "left": "Extraits d'hypophyse à une rate impubère",
+              "right": "Maturation folliculaire et ovulation"
+            },
+            {
+              "left": "Ablation des deux ovaires",
+              "right": "Les gonadostimulines augmentent"
+            },
+            {
+              "left": "Œstrogènes dans l'hypothalamus",
+              "right": "Atrophie des ovaires"
+            }
+          ],
+          "explanation": "Sans hypophyse, les ovaires s'atrophient ; ses extraits provoquent maturation et ovulation chez une rate impubère. L'hypophyse commande donc l'ovaire. L'ablation des ovaires fait monter les gonadostimulines, et des œstrogènes placés dans l'hypothalamus atrophient les ovaires : les hormones ovariennes freinent le complexe."
         }
       ]
     },
@@ -907,6 +1075,38 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L’hypothalamus sécrète la GnRH (gonadolibérine), qui stimule la libération des gonadostimulines hypophysaires (FSH et LH)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la régulation chez la femme",
+          "stepTheme": "Retenir : relier la régulation chez la femme",
+          "stepBadge": "Retenir : relier la régulation chez la femme",
+          "paragraphText": "L'œstradiol agit en retour sur le complexe hypothalamo-hypophysaire.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p04_relier",
+            "type": "match",
+            "prompt": "Régulation des cycles sexuels chez la femme : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "GnRH",
+                "right": "Hormone de l'hypothalamus"
+              },
+              {
+                "left": "Œstradiol à taux modéré",
+                "right": "Freine la FSH"
+              },
+              {
+                "left": "Œstradiol en forte quantité",
+                "right": "Déclenche le pic de LH"
+              },
+              {
+                "left": "Lutéinisation",
+                "right": "Formation du corps jaune"
+              }
+            ],
+            "explanation": "L'hypothalamus commande l'hypophyse par la GnRH. À taux modéré, l'œstradiol freine la FSH (rétrocontrôle négatif) ; en forte quantité, en fin de phase folliculaire, il déclenche le pic de LH (rétrocontrôle positif). La LH provoque alors la lutéinisation : la formation du corps jaune."
+          }
         }
       ],
       "exercises": [
@@ -987,6 +1187,30 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L’hypothalamus sécrète la GnRH (gonadolibérine), qui stimule la libération des gonadostimulines hypophysaires (FSH et LH)."
+        },
+        {
+          "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p04_relier",
+          "type": "match",
+          "prompt": "Régulation des cycles sexuels chez la femme : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "GnRH",
+              "right": "Hormone de l'hypothalamus"
+            },
+            {
+              "left": "Œstradiol à taux modéré",
+              "right": "Freine la FSH"
+            },
+            {
+              "left": "Œstradiol en forte quantité",
+              "right": "Déclenche le pic de LH"
+            },
+            {
+              "left": "Lutéinisation",
+              "right": "Formation du corps jaune"
+            }
+          ],
+          "explanation": "L'hypothalamus commande l'hypophyse par la GnRH. À taux modéré, l'œstradiol freine la FSH (rétrocontrôle négatif) ; en forte quantité, en fin de phase folliculaire, il déclenche le pic de LH (rétrocontrôle positif). La LH provoque alors la lutéinisation : la formation du corps jaune."
         }
       ]
     },
@@ -1156,6 +1380,38 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La leçon précise que la testostérone ne peut stimuler la spermatogenèse que si les cellules de Sertoli sont stimulées par la FSH."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la régulation chez l'homme",
+          "stepTheme": "Retenir : relier la régulation chez l'homme",
+          "stepBadge": "Retenir : relier la régulation chez l'homme",
+          "paragraphText": "Chez l'homme, les mêmes hormones hypophysaires agissent sur d'autres cellules.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p05_relier",
+            "type": "match",
+            "prompt": "Régulation du fonctionnement des testicules : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "FSH",
+                "right": "Agit sur les cellules de Sertoli"
+              },
+              {
+                "left": "LH",
+                "right": "Agit sur les cellules de Leydig"
+              },
+              {
+                "left": "Testostérone",
+                "right": "Maintient les caractères sexuels"
+              },
+              {
+                "left": "Inhibine",
+                "right": "Freine la production de FSH"
+              }
+            ],
+            "explanation": "La FSH agit sur les cellules de Sertoli et active la spermatogenèse ; la LH stimule les cellules de Leydig, qui synthétisent la testostérone, responsable des caractères sexuels. L'inhibine, produite par les cellules de Sertoli, freine la FSH. Chez l'homme, il n'y a que des rétrocontrôles négatifs."
+          }
         }
       ],
       "exercises": [
@@ -1249,6 +1505,30 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La leçon précise que la testostérone ne peut stimuler la spermatogenèse que si les cellules de Sertoli sont stimulées par la FSH."
+        },
+        {
+          "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p05_relier",
+          "type": "match",
+          "prompt": "Régulation du fonctionnement des testicules : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "FSH",
+              "right": "Agit sur les cellules de Sertoli"
+            },
+            {
+              "left": "LH",
+              "right": "Agit sur les cellules de Leydig"
+            },
+            {
+              "left": "Testostérone",
+              "right": "Maintient les caractères sexuels"
+            },
+            {
+              "left": "Inhibine",
+              "right": "Freine la production de FSH"
+            }
+          ],
+          "explanation": "La FSH agit sur les cellules de Sertoli et active la spermatogenèse ; la LH stimule les cellules de Leydig, qui synthétisent la testostérone, responsable des caractères sexuels. L'inhibine, produite par les cellules de Sertoli, freine la FSH. Chez l'homme, il n'y a que des rétrocontrôles négatifs."
         }
       ]
     },
@@ -1418,6 +1698,38 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La conclusion de la leçon cite le planning familial, la préservation de la santé de la mère et la réduction des grossesses à risques."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les pilules contraceptives",
+          "stepTheme": "Retenir : relier les pilules contraceptives",
+          "stepBadge": "Retenir : relier les pilules contraceptives",
+          "paragraphText": "Il existe plusieurs types de pilules, qui agissent de façons différentes.\nAvant de continuer, vérifie que tu sais relier chaque pilule à ce qui la caractérise, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p06_relier",
+            "type": "match",
+            "prompt": "Les pilules contraceptives : relie chaque pilule à ce qui la caractérise.",
+            "pairs": [
+              {
+                "left": "Pilule combinée",
+                "right": "Œstrogènes et progestérone dans chaque comprimé"
+              },
+              {
+                "left": "Micropilule",
+                "right": "Progestatifs seuls, glaire imperméable"
+              },
+              {
+                "left": "Pilule du lendemain",
+                "right": "Fortes doses, empêche la nidation"
+              },
+              {
+                "left": "Pilule séquentielle",
+                "right": "D'abord des œstrogènes seuls"
+              }
+            ],
+            "explanation": "La pilule combinée contient œstrogènes et progestérone dans chaque comprimé. La pilule séquentielle commence par des comprimés d'œstrogènes seuls. La micropilule ne contient que des progestatifs et rend la glaire imperméable aux spermatozoïdes. La pilule du lendemain, très dosée, vise à empêcher la nidation."
+          }
         }
       ],
       "exercises": [
@@ -1511,6 +1823,30 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La conclusion de la leçon cite le planning familial, la préservation de la santé de la mère et la réduction des grossesses à risques."
+        },
+        {
+          "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p06_relier",
+          "type": "match",
+          "prompt": "Les pilules contraceptives : relie chaque pilule à ce qui la caractérise.",
+          "pairs": [
+            {
+              "left": "Pilule combinée",
+              "right": "Œstrogènes et progestérone dans chaque comprimé"
+            },
+            {
+              "left": "Micropilule",
+              "right": "Progestatifs seuls, glaire imperméable"
+            },
+            {
+              "left": "Pilule du lendemain",
+              "right": "Fortes doses, empêche la nidation"
+            },
+            {
+              "left": "Pilule séquentielle",
+              "right": "D'abord des œstrogènes seuls"
+            }
+          ],
+          "explanation": "La pilule combinée contient œstrogènes et progestérone dans chaque comprimé. La pilule séquentielle commence par des comprimés d'œstrogènes seuls. La micropilule ne contient que des progestatifs et rend la glaire imperméable aux spermatozoïdes. La pilule du lendemain, très dosée, vise à empêcher la nidation."
         }
       ]
     }
