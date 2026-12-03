@@ -54,6 +54,15 @@ type Screen = 'home' | 'search' | 'friends' | 'invite' | 'vs' | 'race' | 'result
 /** Adversaire affiché : élève en direct, fantôme d'une vraie partie, ou entraînement KONAN. */
 interface Opp { kind: 'live' | 'ghost' | 'training'; name: string; classLabel: string; avatarConfig: AvatarConfig | null; playedAt: number | null }
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+/** Question de course : QCM, ou « Vrai ou faux » (une réponse proposée, juste ou fausse). */
+type RaceQ = SeriesQuestion & { tf?: { proposed: string; truth: boolean } };
+/** Longueur « lue » d'un texte (sans le balisage des formules). */
+const plainLen = (s?: string) => String(s || '').replace(/\$+/g, '').replace(/\\[a-zA-Z]+/g, 'x').replace(/[{}^_\\]/g, '').replace(/\s+/g, ' ').trim().length;
+const questionSize = (q: SeriesQuestion) => plainLen(q.exercise.prompt) + Math.max(0, ...(q.exercise.options || []).map(plainLen)) * 2;
+/** Assez courte pour une course : énoncé ≤ 110 caractères, chaque réponse ≤ 42, pas de schéma ni de code. */
+const isShortQuestion = (q: SeriesQuestion) => !q.exercise.visualSchema && !q.exercise.codeSnippet
+  && plainLen(q.exercise.prompt) <= 110 && (q.exercise.options || []).length >= 2 && (q.exercise.options || []).every((o) => plainLen(o) <= 42);
 const reduceMotion = () => typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 const vibrate = (p: number | number[]) => { try { navigator.vibrate?.(p); } catch { /* facultatif */ } };
 const fmtWait = (ms: number) => { const m = Math.max(1, Math.ceil(ms / 60000)); return m >= 60 ? `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, '0')}` : `${m} min`; };
@@ -93,6 +102,9 @@ const CSS = `
   .cq-qin { animation: cqQin .3s cubic-bezier(.2,1.2,.4,1); } .cq-oshake { animation: cqOshake .4s; }
   .cq-float { animation: cqRise .9s ease-out forwards; }
 }
+/* Aucun texte ne dépasse : les formules longues passent à la ligne au lieu de faire défiler sur le côté */
+.cq-wrap .katex { white-space: normal; }
+.cq-wrap .katex-display { margin: .2em 0; overflow: hidden; }
 .cq-btn { border-bottom-width: 6px; transition: transform .06s ease, border-bottom-width .06s ease; }
 .cq-btn:active:not(:disabled) { transform: translateY(4px); border-bottom-width: 2px; }
 `;
@@ -256,10 +268,24 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
     catch { return new Map(); }
   }, [userId, gradeLevel, coursesReady]);
   const locked = !gradeLevel || scope.size === 0;
-  const buildQuestions = useCallback((): SeriesQuestion[] => {
+  const buildQuestions = useCallback((): RaceQ[] => {
     if (!gradeLevel) return [];
-    try { return buildExerciseSeries(scope, gradeLevel, getCurriculumChapters, { count: 45, levelIndex: 0 }).map((q) => ({ ...q, exercise: shuffleExerciseOptions(q.exercise) })); }
+    let pool: SeriesQuestion[] = [];
+    try { pool = buildExerciseSeries(scope, gradeLevel, getCurriculumChapters, { count: 120, levelIndex: 0 }).map((q) => ({ ...q, exercise: shuffleExerciseOptions(q.exercise) })); }
     catch { return []; }
+    // C'est une course : seulement des questions courtes (énoncé bref, réponses brèves, sans schéma ni code)
+    const short = pool.filter(isShortQuestion);
+    const chosen = (short.length >= 12 ? short : [...pool].sort((a, b) => questionSize(a) - questionSize(b))).slice(0, 45);
+    // Environ une question sur trois devient un « Vrai ou faux » : une réponse proposée, juste ou fausse
+    return chosen.map((q, i) => {
+      const opts = q.exercise.options || [];
+      const right = q.exercise.correctAnswerIndex ?? 0;
+      if (i % 3 !== 2 || opts.length < 2) return q;
+      const truth = Math.random() < 0.5;
+      const wrongs = opts.map((_, k) => k).filter((k) => k !== right);
+      const proposed = truth ? opts[right] : opts[wrongs[Math.floor(Math.random() * wrongs.length)]];
+      return { ...q, tf: { proposed, truth } };
+    });
   }, [scope, gradeLevel]);
 
   const toggleMute = () => { unlockRaceAudio(); const m = !muted; setMuted(m); setRaceMuted(m); };
@@ -399,7 +425,7 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
     // En direct : position réelle de l'adversaire (le pion la rattrape case par case), coups envoyés pas encore confirmés
     oppTarget: 0, oppBusy: false, pending: 0,
     applyView: null as null | ((v: Pick<DuelLiveView, 'pos' | 'status' | 'winner' | 'reason' | 'reaction' | 'rewards'>) => void) });
-  const [questions, setQuestions] = useState<SeriesQuestion[]>([]);
+  const [questions, setQuestions] = useState<RaceQ[]>([]);
   const [qi, setQi] = useState(0);
   const [answer, setAnswer] = useState<{ chosen: number; good: boolean } | null>(null);
   const [hud, setHud] = useState({ me: 0, opp: 0, combo: 0 });
@@ -539,7 +565,8 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
   const choose = (optIndex: number, el?: HTMLElement | null) => {
     const R = race.current; const q = questions[qi];
     if (!q || answer || R.over) return;
-    const good = optIndex === q.exercise.correctAnswerIndex;
+    // Vrai ou faux : bouton 0 = « Vrai », 1 = « Faux »
+    const good = optIndex === (q.tf ? (q.tf.truth ? 0 : 1) : q.exercise.correctAnswerIndex);
     const nowT = performance.now(); R.times.push(nowT - R.qStart);
     setAnswer({ chosen: optIndex, good });
     const rect = el?.getBoundingClientRect();
@@ -782,11 +809,11 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
             <div className="cq-shake relative h-[330px] rounded-[26px] overflow-hidden">
               <div className="cq-vsl absolute inset-0 grid content-center justify-items-start gap-2 pl-5 text-white bg-gradient-to-br from-[#1C8DF0] to-[#0B5FA8]" style={{ clipPath: 'polygon(0 0, 62% 0, 38% 100%, 0 100%)' }}>
                 <span className="rounded-full ring-[5px] ring-white shadow-xl"><AvatarV2 config={avatarConfig} seed={avatarSeed} size={108} /></span>
-                <b className="text-2xl font-black leading-none">{playerName || 'Toi'}</b><span className="text-xs font-extrabold opacity-90 max-w-[150px]">{playerClass}</span>
+                <b className="max-w-[38%] text-[clamp(14px,4vw,21px)] font-black leading-[1.15] line-clamp-3 [overflow-wrap:anywhere]">{playerName || 'Toi'}</b><span className="max-w-[38%] text-xs font-extrabold opacity-90 line-clamp-2 [overflow-wrap:anywhere]">{playerClass}</span>
               </div>
               <div className="cq-vsr absolute inset-0 grid content-center justify-items-end gap-2 pr-5 text-white text-right bg-gradient-to-br from-[#E8457E] to-[#A62457]" style={{ clipPath: 'polygon(62% 0, 100% 0, 100% 100%, 38% 100%)' }}>
                 <span className="rounded-full ring-[5px] ring-white shadow-xl"><OppFace opp={opp} size={108} /></span>
-                <b className="text-2xl font-black leading-none">{oppName}</b><span className="text-xs font-extrabold opacity-90 max-w-[150px]">{[opp.classLabel, oppSub].filter(Boolean).join(' · ')}</span>
+                <b className="max-w-[38%] text-[clamp(14px,4vw,21px)] font-black leading-[1.15] line-clamp-3 [overflow-wrap:anywhere]">{oppName}</b><span className="max-w-[38%] text-xs font-extrabold opacity-90 line-clamp-2 [overflow-wrap:anywhere]">{[opp.classLabel, oppSub].filter(Boolean).join(' · ')}</span>
               </div>
               <div className="cq-vsmid absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-6xl font-black text-amber-400 [text-shadow:0_4px_0_#7a4a00,0_0_24px_rgba(255,190,60,.8)]">VS</div>
               {count && <div className="absolute inset-0 grid place-items-center bg-[rgba(5,10,25,.45)]"><span key={count} className={`cq-count text-[110px] font-black leading-none ${count === 'GO !' ? 'text-amber-400' : 'text-white'} [text-shadow:0_6px_0_rgba(0,0,0,.3)]`}>{count}</span></div>}
@@ -807,30 +834,42 @@ export const CourseAuxQuestionsView: React.FC<CourseAuxQuestionsViewProps> = ({
               {banner && <div className="cq-banner absolute left-1/2 top-3 -translate-x-1/2 whitespace-nowrap rounded-full bg-amber-400 px-4 py-1.5 text-lg font-black text-[#3B2400] shadow-[0_4px_0_#C77700]">Dernière ligne droite !</div>}
               {status && <div className={`absolute left-1/2 bottom-2 -translate-x-1/2 whitespace-nowrap rounded-full bg-white px-3.5 py-1 text-sm font-black shadow-[0_3px_0_#C3D2E3] ${status.tone === 'me' ? 'text-sky-700' : status.tone === 'opp' ? 'text-pink-700' : 'text-rose-700'}`} aria-live="polite">{status.text}</div>}
             </div>
-            {questions[qi] && (
-              <section key={qi} className="cq-qin rounded-[22px] border-2 border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900 p-3.5 flex flex-col gap-2.5">
-                <div className="flex items-center gap-2">
-                  <span className="px-2.5 py-0.5 rounded-full bg-sky-50 dark:bg-sky-500/15 text-[11px] font-black text-sky-700 dark:text-sky-300 truncate">{questions[qi].subjectName} · {questions[qi].pointTitle}</span>
-                  <span className="flex-1" />
-                  {hud.combo >= 3 && <span className="inline-flex items-center gap-1 text-amber-600 dark:text-amber-300 font-black text-sm shrink-0"><Flame className="w-4 h-4 fill-current" />Série ×{hud.combo}</span>}
-                </div>
-                <div className="text-lg font-black leading-snug"><MathRenderer text={questions[qi].exercise.prompt} /></div>
-                <div className="grid gap-2">
-                  {(questions[qi].exercise.options || []).map((opt, i) => {
-                    const isRight = i === questions[qi].exercise.correctAnswerIndex;
-                    const tone = !answer ? 'bg-white dark:bg-slate-900 border-slate-200 dark:border-white/10'
-                      : isRight ? 'bg-emerald-50 dark:bg-emerald-500/15 border-emerald-500 border-b-emerald-700'
-                        : i === answer.chosen ? 'cq-oshake bg-rose-50 dark:bg-rose-500/15 border-rose-500 border-b-rose-700' : 'opacity-50 bg-white dark:bg-slate-900 border-slate-200 dark:border-white/10';
-                    return (
-                      <button key={i} type="button" data-cq-opt={i} disabled={Boolean(answer)} onClick={(e) => choose(i, e.currentTarget)} className={`cq-btn min-h-[48px] rounded-2xl border-2 px-3 py-2 text-left text-[15px] font-extrabold flex items-center gap-2.5 cursor-pointer disabled:cursor-default ${tone}`}>
+            {questions[qi] && (() => {
+              const cq = questions[qi];
+              const tf = cq.tf;
+              const options = tf ? ['Vrai', 'Faux'] : (cq.exercise.options || []);
+              const rightIndex = tf ? (tf.truth ? 0 : 1) : cq.exercise.correctAnswerIndex;
+              const toneOf = (i: number) => (!answer ? 'bg-white dark:bg-slate-900 border-slate-200 dark:border-white/10'
+                : i === rightIndex ? 'bg-emerald-50 dark:bg-emerald-500/15 border-emerald-500 border-b-emerald-700'
+                  : i === answer.chosen ? 'cq-oshake bg-rose-50 dark:bg-rose-500/15 border-rose-500 border-b-rose-700' : 'opacity-50 bg-white dark:bg-slate-900 border-slate-200 dark:border-white/10');
+              return (
+                <section key={qi} className="cq-qin cq-wrap rounded-[22px] border-2 border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900 p-3.5 flex flex-col gap-2.5 min-w-0 overflow-hidden">
+                  <div className="flex items-center gap-2 min-w-0">
+                    {tf
+                      ? <span className="px-2.5 py-0.5 rounded-full bg-fuchsia-100 dark:bg-fuchsia-500/20 text-[11px] font-black uppercase tracking-wide text-fuchsia-700 dark:text-fuchsia-300 shrink-0">Vrai ou faux ?</span>
+                      : <span className="px-2.5 py-0.5 rounded-full bg-sky-50 dark:bg-sky-500/15 text-[11px] font-black text-sky-700 dark:text-sky-300 truncate min-w-0">{cq.subjectName} · {cq.pointTitle}</span>}
+                    <span className="flex-1" />
+                    {hud.combo >= 3 && <span className="inline-flex items-center gap-1 text-amber-600 dark:text-amber-300 font-black text-sm shrink-0"><Flame className="w-4 h-4 fill-current" />Série ×{hud.combo}</span>}
+                  </div>
+                  <div className="text-lg font-black leading-snug [overflow-wrap:anywhere]"><MathRenderer text={cq.exercise.prompt} /></div>
+                  {tf && (
+                    <div className="rounded-2xl border-2 border-dashed border-fuchsia-300 dark:border-fuchsia-400/40 bg-fuchsia-50/60 dark:bg-fuchsia-500/10 px-3 py-2 text-[15px] font-extrabold [overflow-wrap:anywhere]">
+                      <span className="text-xs font-black text-fuchsia-700 dark:text-fuchsia-300 block">Réponse proposée</span>
+                      <MathRenderer text={tf.proposed} />
+                    </div>
+                  )}
+                  <div className={tf ? 'grid grid-cols-2 gap-2' : 'grid gap-2'}>
+                    {options.map((opt, i) => (
+                      <button key={i} type="button" data-cq-opt={i} disabled={Boolean(answer)} onClick={(e) => choose(i, e.currentTarget)}
+                        className={`cq-btn min-h-[48px] rounded-2xl border-2 px-3 py-2 text-[15px] font-extrabold flex items-center gap-2.5 cursor-pointer disabled:cursor-default min-w-0 ${tf ? 'justify-center text-lg' : 'text-left'} ${toneOf(i)}`}>
                         <kbd className="shrink-0 text-[11px] font-black text-slate-500 border-2 border-slate-200 dark:border-white/15 rounded-lg px-1.5">{i + 1}</kbd>
-                        <span className="min-w-0"><MathRenderer text={opt} /></span>
+                        <span className="min-w-0 flex-1 whitespace-normal [overflow-wrap:anywhere]">{tf ? opt : <MathRenderer text={opt} />}</span>
                       </button>
-                    );
-                  })}
-                </div>
-              </section>
-            )}
+                    ))}
+                  </div>
+                </section>
+              );
+            })()}
             <div className="flex gap-2 justify-center flex-wrap">
               {['Bien joué !', 'Aïe !', 'Allez !'].map((r) => (
                 <button key={r} type="button" onClick={() => { const t = Date.now(); if (t < race.current.reactCd) return; race.current.reactCd = t + 1500; raceSfx.react(); say('me', r); if (mode === 'live' && live.current) void duelReactApi(live.current.matchId, r); }} className="cq-btn min-h-[40px] px-3.5 rounded-2xl border-2 border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900 text-sm font-black cursor-pointer" style={{ borderBottomWidth: 4 }}>{r}</button>
