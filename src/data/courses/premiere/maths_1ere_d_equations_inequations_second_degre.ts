@@ -185,6 +185,38 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
             "correctAnswerIndex": 2,
             "explanation": "La forme factorisée est $a(x - x_1)(x - x_2)$ : ici $a = 2$."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier discriminants et zéros",
+          "stepTheme": "Retenir : relier discriminants et zéros",
+          "stepBadge": "Retenir : relier discriminants et zéros",
+          "paragraphText": "Le signe de $\\Delta$ décide du nombre de zéros, et la forme factorisée garde le coefficient $a$ devant.\nAvant de continuer, vérifie que tu sais relier chaque polynôme à son résultat, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p01_relier",
+            "type": "match",
+            "prompt": "Polynômes du second degré $ax^2 + bx + c$ et discriminant $\\Delta = b^2 - 4ac$ : relie chaque élément à son résultat.",
+            "pairs": [
+              {
+                "left": "$\\Delta$ de $3x^2 + 2x - 4$",
+                "right": "$52$"
+              },
+              {
+                "left": "$\\Delta$ de $-2x^2 + x - 3$",
+                "right": "$-23$ : aucun zéro"
+              },
+              {
+                "left": "$\\Delta = 0$",
+                "right": "Zéro double $\\frac{-b}{2a}$"
+              },
+              {
+                "left": "Forme factorisée de $2x^2 + 3x - 5$",
+                "right": "$2(x + \\frac{5}{2})(x - 1)$"
+              }
+            ],
+            "explanation": "$2^2 - 4 \\times 3 \\times (-4) = 4 + 48 = 52$ ; $1 - 4 \\times (-2) \\times (-3) = 1 - 24 = -23$. Si $\\Delta = 0$, le zéro double est $\\frac{-b}{2a}$. Les zéros de $2x^2 + 3x - 5$ sont $-\\frac{5}{2}$ et $1$, et on garde le facteur $2$ devant."
+          }
         }
       ],
       "exercises": [
@@ -278,6 +310,30 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           ],
           "correctAnswerIndex": 2,
           "explanation": "La forme factorisée est $a(x - x_1)(x - x_2)$ : ici $a = 2$."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p01_relier",
+          "type": "match",
+          "prompt": "Polynômes du second degré $ax^2 + bx + c$ et discriminant $\\Delta = b^2 - 4ac$ : relie chaque élément à son résultat.",
+          "pairs": [
+            {
+              "left": "$\\Delta$ de $3x^2 + 2x - 4$",
+              "right": "$52$"
+            },
+            {
+              "left": "$\\Delta$ de $-2x^2 + x - 3$",
+              "right": "$-23$ : aucun zéro"
+            },
+            {
+              "left": "$\\Delta = 0$",
+              "right": "Zéro double $\\frac{-b}{2a}$"
+            },
+            {
+              "left": "Forme factorisée de $2x^2 + 3x - 5$",
+              "right": "$2(x + \\frac{5}{2})(x - 1)$"
+            }
+          ],
+          "explanation": "$2^2 - 4 \\times 3 \\times (-4) = 4 + 48 = 52$ ; $1 - 4 \\times (-2) \\times (-3) = 1 - 24 = -23$. Si $\\Delta = 0$, le zéro double est $\\frac{-b}{2a}$. Les zéros de $2x^2 + 3x - 5$ sont $-\\frac{5}{2}$ et $1$, et on garde le facteur $2$ devant."
         }
       ]
     },
@@ -431,6 +487,38 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
             "correctAnswerIndex": 1,
             "explanation": "Aucun point d’intersection, donc aucune solution."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier équations et solutions",
+          "stepTheme": "Retenir : relier équations et solutions",
+          "stepBadge": "Retenir : relier équations et solutions",
+          "paragraphText": "Résoudre une équation du second degré, c'est chercher les zéros du polynôme, par le calcul ou sur le graphique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p02_relier",
+            "type": "match",
+            "prompt": "Équations du second degré $ax^2 + bx + c = 0$, résolues par le calcul ou graphiquement : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$-x^2 + x + 2 = 0$",
+                "right": "$S = \\{-1 ; 2\\}$"
+              },
+              {
+                "left": "$a$ et $c$ de signes contraires",
+                "right": "Deux solutions distinctes"
+              },
+              {
+                "left": "Solutions de $f(x) = 0$ sur un graphique",
+                "right": "Abscisses des points de la courbe sur l'axe"
+              },
+              {
+                "left": "Courbe qui ne coupe pas l'axe des abscisses",
+                "right": "$S = \\emptyset$"
+              }
+            ],
+            "explanation": "Pour $-x^2 + x + 2 = 0$, $\\Delta = 1 + 8 = 9$, d'où $-1$ et $2$. Si $a$ et $c$ sont de signes contraires, $-4ac > 0$, donc $\\Delta > 0$. Graphiquement, on lit les abscisses des points d'intersection avec l'axe ; sans intersection, pas de solution."
+          }
         }
       ],
       "exercises": [
@@ -511,6 +599,30 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           ],
           "correctAnswerIndex": 1,
           "explanation": "Aucun point d’intersection, donc aucune solution."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p02_relier",
+          "type": "match",
+          "prompt": "Équations du second degré $ax^2 + bx + c = 0$, résolues par le calcul ou graphiquement : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$-x^2 + x + 2 = 0$",
+              "right": "$S = \\{-1 ; 2\\}$"
+            },
+            {
+              "left": "$a$ et $c$ de signes contraires",
+              "right": "Deux solutions distinctes"
+            },
+            {
+              "left": "Solutions de $f(x) = 0$ sur un graphique",
+              "right": "Abscisses des points de la courbe sur l'axe"
+            },
+            {
+              "left": "Courbe qui ne coupe pas l'axe des abscisses",
+              "right": "$S = \\emptyset$"
+            }
+          ],
+          "explanation": "Pour $-x^2 + x + 2 = 0$, $\\Delta = 1 + 8 = 9$, d'où $-1$ et $2$. Si $a$ et $c$ sont de signes contraires, $-4ac > 0$, donc $\\Delta > 0$. Graphiquement, on lit les abscisses des points d'intersection avec l'axe ; sans intersection, pas de solution."
         }
       ]
     },
@@ -690,6 +802,38 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
             "correctAnswerIndex": 1,
             "explanation": "Somme $= -\\frac{b}{a} = -5$."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier somme, produit et solutions",
+          "stepTheme": "Retenir : relier somme, produit et solutions",
+          "stepBadge": "Retenir : relier somme, produit et solutions",
+          "paragraphText": "Somme et produit des solutions se lisent directement sur les coefficients, avec un signe à surveiller.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p03_relier",
+            "type": "match",
+            "prompt": "Solutions $x_1$ et $x_2$ de $ax^2 + bx + c = 0$, puis deux nombres de somme $S$ et de produit $P$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$x_1 + x_2$",
+                "right": "$-\\frac{b}{a}$"
+              },
+              {
+                "left": "$x_1 x_2$",
+                "right": "$\\frac{c}{a}$"
+              },
+              {
+                "left": "$x^2 + 5x + 4 = 0$, une solution valant $-1$",
+                "right": "L'autre solution vaut $-4$"
+              },
+              {
+                "left": "Deux nombres de somme $-3$ et de produit $-4$",
+                "right": "Solutions de $x^2 + 3x - 4 = 0$"
+              }
+            ],
+            "explanation": "La somme vaut $-\\frac{b}{a}$ et le produit $\\frac{c}{a}$. Pour $x^2 + 5x + 4 = 0$ : $-1 + x_2 = -5$ donne $x_2 = -4$. Avec $S = -3$ et $P = -4$, $S^2 - 4P = 25 \\geq 0$ : les nombres sont les solutions de $x^2 - Sx + P = 0$, ici $1$ et $-4$."
+          }
         }
       ],
       "exercises": [
@@ -783,6 +927,30 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           ],
           "correctAnswerIndex": 1,
           "explanation": "Somme $= -\\frac{b}{a} = -5$."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p03_relier",
+          "type": "match",
+          "prompt": "Solutions $x_1$ et $x_2$ de $ax^2 + bx + c = 0$, puis deux nombres de somme $S$ et de produit $P$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$x_1 + x_2$",
+              "right": "$-\\frac{b}{a}$"
+            },
+            {
+              "left": "$x_1 x_2$",
+              "right": "$\\frac{c}{a}$"
+            },
+            {
+              "left": "$x^2 + 5x + 4 = 0$, une solution valant $-1$",
+              "right": "L'autre solution vaut $-4$"
+            },
+            {
+              "left": "Deux nombres de somme $-3$ et de produit $-4$",
+              "right": "Solutions de $x^2 + 3x - 4 = 0$"
+            }
+          ],
+          "explanation": "La somme vaut $-\\frac{b}{a}$ et le produit $\\frac{c}{a}$. Pour $x^2 + 5x + 4 = 0$ : $-1 + x_2 = -5$ donne $x_2 = -4$. Avec $S = -3$ et $P = -4$, $S^2 - 4P = 25 \\geq 0$ : les nombres sont les solutions de $x^2 - Sx + P = 0$, ici $1$ et $-4$."
         }
       ]
     },
@@ -930,6 +1098,38 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
             "correctAnswerIndex": 1,
             "explanation": "$2$ est entre les racines $1$ et $3$ : le signe est celui de $-a$, donc négatif. On vérifie : $P(2) = -2$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier polynômes et signes",
+          "stepTheme": "Retenir : relier polynômes et signes",
+          "stepBadge": "Retenir : relier polynômes et signes",
+          "paragraphText": "Le signe de $a$ à l'extérieur des racines, le signe contraire entre elles.\nAvant de continuer, vérifie que tu sais relier chaque cas à son signe, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p04_relier",
+            "type": "match",
+            "prompt": "Signe d'un polynôme du second degré de coefficient dominant $a$ : relie chaque cas à son signe.",
+            "pairs": [
+              {
+                "left": "$\\Delta > 0$, entre les racines",
+                "right": "Signe de $-a$"
+              },
+              {
+                "left": "$\\Delta < 0$",
+                "right": "Signe de $a$ sur tout $\\mathbb{R}$"
+              },
+              {
+                "left": "$2x^2 - 8x + 6$ sur $]3 ; +\\infty[$",
+                "right": "Strictement positif"
+              },
+              {
+                "left": "$-x^2 + 10x - 25$",
+                "right": "Nul en $5$, négatif ailleurs"
+              }
+            ],
+            "explanation": "$2x^2 - 8x + 6$ a pour zéros $1$ et $3$ et $a = 2 > 0$ : positif à l'extérieur, négatif sur $]1 ; 3[$. $-x^2 + 10x - 25 = -(x - 5)^2$ : zéro double $5$, signe de $a = -1$ ailleurs. Sans zéro, le polynôme garde le signe de $a$."
+          }
         }
       ],
       "exercises": [
@@ -1010,6 +1210,30 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           ],
           "correctAnswerIndex": 1,
           "explanation": "$2$ est entre les racines $1$ et $3$ : le signe est celui de $-a$, donc négatif. On vérifie : $P(2) = -2$."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p04_relier",
+          "type": "match",
+          "prompt": "Signe d'un polynôme du second degré de coefficient dominant $a$ : relie chaque cas à son signe.",
+          "pairs": [
+            {
+              "left": "$\\Delta > 0$, entre les racines",
+              "right": "Signe de $-a$"
+            },
+            {
+              "left": "$\\Delta < 0$",
+              "right": "Signe de $a$ sur tout $\\mathbb{R}$"
+            },
+            {
+              "left": "$2x^2 - 8x + 6$ sur $]3 ; +\\infty[$",
+              "right": "Strictement positif"
+            },
+            {
+              "left": "$-x^2 + 10x - 25$",
+              "right": "Nul en $5$, négatif ailleurs"
+            }
+          ],
+          "explanation": "$2x^2 - 8x + 6$ a pour zéros $1$ et $3$ et $a = 2 > 0$ : positif à l'extérieur, négatif sur $]1 ; 3[$. $-x^2 + 10x - 25 = -(x - 5)^2$ : zéro double $5$, signe de $a = -1$ ailleurs. Sans zéro, le polynôme garde le signe de $a$."
         }
       ]
     },
@@ -1157,6 +1381,38 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
             "correctAnswerIndex": 1,
             "explanation": "En $1$ et en $\\frac{3}{2}$, le polynôme vaut $0$, ce qui ne satisfait pas l’inégalité stricte."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier inéquations et ensembles de solutions",
+          "stepTheme": "Retenir : relier inéquations et ensembles de solutions",
+          "stepBadge": "Retenir : relier inéquations et ensembles de solutions",
+          "paragraphText": "Une inéquation se lit dans le tableau de signes ; les bornes dépendent du type d'inégalité.\nAvant de continuer, vérifie que tu sais relier chaque inéquation à ses solutions, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p05_relier",
+            "type": "match",
+            "prompt": "Inéquations du second degré dans $\\mathbb{R}$ : relie chaque inéquation ou règle à son ensemble de solutions.",
+            "pairs": [
+              {
+                "left": "$2x^2 - 5x + 3 < 0$",
+                "right": "$]1 ; \\frac{3}{2}[$"
+              },
+              {
+                "left": "$-x^2 - 4x - 4 \\geq 0$",
+                "right": "$\\{-2\\}$"
+              },
+              {
+                "left": "$x^2 + x + 2 > 0$",
+                "right": "$\\mathbb{R}$ tout entier"
+              },
+              {
+                "left": "Inégalité stricte",
+                "right": "Zéros exclus des solutions"
+              }
+            ],
+            "explanation": "$2x^2 - 5x + 3$ ($\\Delta = 1$, zéros $1$ et $\\frac{3}{2}$) est négatif entre ses racines, bornes exclues. $-x^2 - 4x - 4 = -(x + 2)^2$ n'est positif ou nul qu'en $-2$. $x^2 + x + 2$ a $\\Delta = -7$ et $a > 0$ : toujours positif."
+          }
         }
       ],
       "exercises": [
@@ -1237,6 +1493,30 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           ],
           "correctAnswerIndex": 1,
           "explanation": "En $1$ et en $\\frac{3}{2}$, le polynôme vaut $0$, ce qui ne satisfait pas l’inégalité stricte."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p05_relier",
+          "type": "match",
+          "prompt": "Inéquations du second degré dans $\\mathbb{R}$ : relie chaque inéquation ou règle à son ensemble de solutions.",
+          "pairs": [
+            {
+              "left": "$2x^2 - 5x + 3 < 0$",
+              "right": "$]1 ; \\frac{3}{2}[$"
+            },
+            {
+              "left": "$-x^2 - 4x - 4 \\geq 0$",
+              "right": "$\\{-2\\}$"
+            },
+            {
+              "left": "$x^2 + x + 2 > 0$",
+              "right": "$\\mathbb{R}$ tout entier"
+            },
+            {
+              "left": "Inégalité stricte",
+              "right": "Zéros exclus des solutions"
+            }
+          ],
+          "explanation": "$2x^2 - 5x + 3$ ($\\Delta = 1$, zéros $1$ et $\\frac{3}{2}$) est négatif entre ses racines, bornes exclues. $-x^2 - 4x - 4 = -(x + 2)^2$ n'est positif ou nul qu'en $-2$. $x^2 + x + 2$ a $\\Delta = -7$ et $a > 0$ : toujours positif."
         }
       ]
     },
@@ -1391,6 +1671,38 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
             "correctAnswerIndex": 1,
             "explanation": "Les valeurs de $X$ sont $\\frac{1}{2}$ et $1$ : $x^2 = \\frac{1}{2}$ donne $\\pm \\frac{\\sqrt{2}}{2}$ et $x^2 = 1$ donne $\\pm 1$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les étapes d'une équation bicarrée",
+          "stepTheme": "Retenir : relier les étapes d'une équation bicarrée",
+          "stepBadge": "Retenir : relier les étapes d'une équation bicarrée",
+          "paragraphText": "Une bicarrée devient une équation du second degré grâce à un changement d'inconnue.\nAvant de continuer, vérifie que tu sais relier chaque étape à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p06_relier",
+            "type": "match",
+            "prompt": "Équation bicarrée, exemple $2x^4 - 3x^2 + 1 = 0$ : relie chaque étape à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Forme d'une équation bicarrée",
+                "right": "$ax^4 + bx^2 + c = 0$"
+              },
+              {
+                "left": "$2X^2 - 3X + 1 = 0$",
+                "right": "$X = \\frac{1}{2}$ ou $X = 1$"
+              },
+              {
+                "left": "$x^2 = \\frac{1}{2}$",
+                "right": "$x = \\pm\\frac{\\sqrt{2}}{2}$"
+              },
+              {
+                "left": "Une solution $X < 0$",
+                "right": "Aucune valeur de $x$"
+              }
+            ],
+            "explanation": "On pose $X = x^2$ : $2X^2 - 3X + 1 = 0$ a pour discriminant $1$, d'où $X = \\frac{1}{2}$ ou $X = 1$. Chaque $X$ positif donne deux $x$ opposés : $\\pm\\frac{\\sqrt{2}}{2}$ et $\\pm 1$. Un $X$ négatif ne donne rien, car $x^2 \\geq 0$."
+          }
         }
       ],
       "exercises": [
@@ -1471,6 +1783,30 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les valeurs de $X$ sont $\\frac{1}{2}$ et $1$ : $x^2 = \\frac{1}{2}$ donne $\\pm \\frac{\\sqrt{2}}{2}$ et $x^2 = 1$ donne $\\pm 1$."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p06_relier",
+          "type": "match",
+          "prompt": "Équation bicarrée, exemple $2x^4 - 3x^2 + 1 = 0$ : relie chaque étape à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Forme d'une équation bicarrée",
+              "right": "$ax^4 + bx^2 + c = 0$"
+            },
+            {
+              "left": "$2X^2 - 3X + 1 = 0$",
+              "right": "$X = \\frac{1}{2}$ ou $X = 1$"
+            },
+            {
+              "left": "$x^2 = \\frac{1}{2}$",
+              "right": "$x = \\pm\\frac{\\sqrt{2}}{2}$"
+            },
+            {
+              "left": "Une solution $X < 0$",
+              "right": "Aucune valeur de $x$"
+            }
+          ],
+          "explanation": "On pose $X = x^2$ : $2X^2 - 3X + 1 = 0$ a pour discriminant $1$, d'où $X = \\frac{1}{2}$ ou $X = 1$. Chaque $X$ positif donne deux $x$ opposés : $\\pm\\frac{\\sqrt{2}}{2}$ et $\\pm 1$. Un $X$ négatif ne donne rien, car $x^2 \\geq 0$."
         }
       ]
     },
@@ -1650,6 +1986,38 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
             "correctAnswerIndex": 1,
             "explanation": "Une solution du système doit vérifier à la fois les conditions de signe et l’équation élevée au carré."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier équations irrationnelles et solutions",
+          "stepTheme": "Retenir : relier équations irrationnelles et solutions",
+          "stepBadge": "Retenir : relier équations irrationnelles et solutions",
+          "paragraphText": "Avec une racine carrée, les conditions passent avant l'élévation au carré.\nAvant de continuer, vérifie que tu sais relier chaque équation ou inéquation à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p07_relier",
+            "type": "match",
+            "prompt": "Équations et inéquations irrationnelles d'inconnue réelle $x$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\sqrt{P(x)} = Q(x)$",
+                "right": "$Q(x) \\geq 0$ et $P(x) = (Q(x))^2$"
+              },
+              {
+                "left": "$\\sqrt{x^2 - 1} = x + 2$",
+                "right": "$x = -\\frac{5}{4}$"
+              },
+              {
+                "left": "$\\sqrt{x^2 + 5x + 3} < 2x + 1$",
+                "right": "$]1 ; +\\infty[$"
+              },
+              {
+                "left": "$\\sqrt{2 - x} \\geq x + 4$",
+                "right": "$]-\\infty ; -2]$"
+              }
+            ],
+            "explanation": "Sans la condition $Q(x) \\geq 0$, on risque des solutions parasites. $x^2 - 1 = (x + 2)^2$ donne $4x = -5$, soit $x = -\\frac{5}{4}$, qui vérifie $x + 2 \\geq 0$. Les deux inéquations se résolvent par les systèmes de conditions de la leçon."
+          }
         }
       ],
       "exercises": [
@@ -1743,6 +2111,30 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           ],
           "correctAnswerIndex": 1,
           "explanation": "Une solution du système doit vérifier à la fois les conditions de signe et l’équation élevée au carré."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p07_relier",
+          "type": "match",
+          "prompt": "Équations et inéquations irrationnelles d'inconnue réelle $x$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\sqrt{P(x)} = Q(x)$",
+              "right": "$Q(x) \\geq 0$ et $P(x) = (Q(x))^2$"
+            },
+            {
+              "left": "$\\sqrt{x^2 - 1} = x + 2$",
+              "right": "$x = -\\frac{5}{4}$"
+            },
+            {
+              "left": "$\\sqrt{x^2 + 5x + 3} < 2x + 1$",
+              "right": "$]1 ; +\\infty[$"
+            },
+            {
+              "left": "$\\sqrt{2 - x} \\geq x + 4$",
+              "right": "$]-\\infty ; -2]$"
+            }
+          ],
+          "explanation": "Sans la condition $Q(x) \\geq 0$, on risque des solutions parasites. $x^2 - 1 = (x + 2)^2$ donne $4x = -5$, soit $x = -\\frac{5}{4}$, qui vérifie $x + 2 \\geq 0$. Les deux inéquations se résolvent par les systèmes de conditions de la leçon."
         }
       ]
     }
