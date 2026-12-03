@@ -165,6 +165,38 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La dérivabilité en $a$ se lit sur la tangente au point d'abscisse $a$ : elle doit exister et ne pas être verticale."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier tangente et nombre dérivé",
+          "stepTheme": "Retenir : relier tangente et nombre dérivé",
+          "stepBadge": "Retenir : relier tangente et nombre dérivé",
+          "paragraphText": "Le nombre dérivé se lit sur la tangente.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p01_relier",
+            "type": "match",
+            "prompt": "Tangente et nombre dérivé d'une fonction $f$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$f'(a)$",
+                "right": "Coefficient directeur de la tangente en $a$"
+              },
+              {
+                "left": "Tangente en $A(1 ; 3)$ de coefficient $2$",
+                "right": "$f'(1) = 2$"
+              },
+              {
+                "left": "Tangente verticale en $-1$",
+                "right": "$f$ non dérivable en $-1$"
+              },
+              {
+                "left": "Coefficient directeur de $(AM)$",
+                "right": "$\\frac{f(x) - f(a)}{x - a}$"
+              }
+            ],
+            "explanation": "Quand $M$ se rapproche de $A$ sur la courbe, la sécante $(AM)$, de coefficient directeur $\\frac{f(x) - f(a)}{x - a}$, tend vers la tangente en $A$. Le nombre dérivé $f'(a)$ est le coefficient directeur de cette tangente : $f'(1) = 2$ dans l'exemple. Une tangente verticale n'a pas de coefficient directeur : $f$ n'y est pas dérivable."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La dérivabilité en $a$ se lit sur la tangente au point d'abscisse $a$ : elle doit exister et ne pas être verticale."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p01_relier",
+          "type": "match",
+          "prompt": "Tangente et nombre dérivé d'une fonction $f$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$f'(a)$",
+              "right": "Coefficient directeur de la tangente en $a$"
+            },
+            {
+              "left": "Tangente en $A(1 ; 3)$ de coefficient $2$",
+              "right": "$f'(1) = 2$"
+            },
+            {
+              "left": "Tangente verticale en $-1$",
+              "right": "$f$ non dérivable en $-1$"
+            },
+            {
+              "left": "Coefficient directeur de $(AM)$",
+              "right": "$\\frac{f(x) - f(a)}{x - a}$"
+            }
+          ],
+          "explanation": "Quand $M$ se rapproche de $A$ sur la courbe, la sécante $(AM)$, de coefficient directeur $\\frac{f(x) - f(a)}{x - a}$, tend vers la tangente en $A$. Le nombre dérivé $f'(a)$ est le coefficient directeur de cette tangente : $f'(1) = 2$ dans l'exemple. Une tangente verticale n'a pas de coefficient directeur : $f$ n'y est pas dérivable."
         }
       ]
     },
@@ -402,6 +458,38 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le tableau de référence donne $3x^2$ pour la dérivée de $x^3$ : l'affirmation est fausse."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les dérivées de référence",
+          "stepTheme": "Retenir : relier les dérivées de référence",
+          "stepBadge": "Retenir : relier les dérivées de référence",
+          "paragraphText": "Le tableau des dérivées de référence se connaît par cœur.\nAvant de continuer, vérifie que tu sais relier chaque fonction à sa dérivée, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p02_relier",
+            "type": "match",
+            "prompt": "Les fonctions de référence (avec $k$ un réel) : relie chaque fonction à sa dérivée.",
+            "pairs": [
+              {
+                "left": "$x \\mapsto k$",
+                "right": "$x \\mapsto 0$"
+              },
+              {
+                "left": "$x \\mapsto x^2$",
+                "right": "$x \\mapsto 2x$"
+              },
+              {
+                "left": "$x \\mapsto x^3$",
+                "right": "$x \\mapsto 3x^2$"
+              },
+              {
+                "left": "$x \\mapsto \\frac{1}{x}$",
+                "right": "$x \\mapsto -\\frac{1}{x^2}$"
+              }
+            ],
+            "explanation": "La dérivée d'une constante est nulle. $(x^2)' = 2x$ et $(x^3)' = 3x^2$ sur $\\mathbb{R}$. $\\left(\\frac{1}{x}\\right)' = -\\frac{1}{x^2}$ sur $]-\\infty ; 0[$ et sur $]0 ; +\\infty[$. Attention : $-\\frac{1}{x^2}$ est la dérivée de $\\frac{1}{x}$, pas son inverse."
+          }
         }
       ],
       "exercises": [
@@ -482,6 +570,30 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le tableau de référence donne $3x^2$ pour la dérivée de $x^3$ : l'affirmation est fausse."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p02_relier",
+          "type": "match",
+          "prompt": "Les fonctions de référence (avec $k$ un réel) : relie chaque fonction à sa dérivée.",
+          "pairs": [
+            {
+              "left": "$x \\mapsto k$",
+              "right": "$x \\mapsto 0$"
+            },
+            {
+              "left": "$x \\mapsto x^2$",
+              "right": "$x \\mapsto 2x$"
+            },
+            {
+              "left": "$x \\mapsto x^3$",
+              "right": "$x \\mapsto 3x^2$"
+            },
+            {
+              "left": "$x \\mapsto \\frac{1}{x}$",
+              "right": "$x \\mapsto -\\frac{1}{x^2}$"
+            }
+          ],
+          "explanation": "La dérivée d'une constante est nulle. $(x^2)' = 2x$ et $(x^3)' = 3x^2$ sur $\\mathbb{R}$. $\\left(\\frac{1}{x}\\right)' = -\\frac{1}{x^2}$ sur $]-\\infty ; 0[$ et sur $]0 ; +\\infty[$. Attention : $-\\frac{1}{x^2}$ est la dérivée de $\\frac{1}{x}$, pas son inverse."
         }
       ]
     },
@@ -640,6 +752,38 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "On dérive $2 \\times \\frac{1}{x}$ : la dérivée est $2 \\times \\left(-\\frac{1}{x^2}\\right) = -\\frac{2}{x^2}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les dérivées des opérations",
+          "stepTheme": "Retenir : relier les dérivées des opérations",
+          "stepBadge": "Retenir : relier les dérivées des opérations",
+          "paragraphText": "Produit et quotient ont des formules à deux termes.\nAvant de continuer, vérifie que tu sais relier chaque expression à sa dérivée, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p03_relier",
+            "type": "match",
+            "prompt": "Dérivées et opérations, avec $u$ et $v$ dérivables et $k$ un réel : relie chaque expression à sa dérivée.",
+            "pairs": [
+              {
+                "left": "$(uv)'$",
+                "right": "$u'v + uv'$"
+              },
+              {
+                "left": "$\\left(\\frac{u}{v}\\right)'$",
+                "right": "$\\frac{u'v - uv'}{v^2}$"
+              },
+              {
+                "left": "$(ku)'$",
+                "right": "$ku'$"
+              },
+              {
+                "left": "$Q(x) = x + x^3$",
+                "right": "$Q'(x) = 1 + 3x^2$"
+              }
+            ],
+            "explanation": "$(u + v)' = u' + v'$ et $(ku)' = ku'$. Le produit et le quotient ont deux termes : $(uv)' = u'v + uv'$ et $\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}$ là où $v \\neq 0$. Pour $Q(x) = x + x^3$, on dérive terme à terme : $Q'(x) = 1 + 3x^2$."
+          }
         }
       ],
       "exercises": [
@@ -720,6 +864,30 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "On dérive $2 \\times \\frac{1}{x}$ : la dérivée est $2 \\times \\left(-\\frac{1}{x^2}\\right) = -\\frac{2}{x^2}$."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p03_relier",
+          "type": "match",
+          "prompt": "Dérivées et opérations, avec $u$ et $v$ dérivables et $k$ un réel : relie chaque expression à sa dérivée.",
+          "pairs": [
+            {
+              "left": "$(uv)'$",
+              "right": "$u'v + uv'$"
+            },
+            {
+              "left": "$\\left(\\frac{u}{v}\\right)'$",
+              "right": "$\\frac{u'v - uv'}{v^2}$"
+            },
+            {
+              "left": "$(ku)'$",
+              "right": "$ku'$"
+            },
+            {
+              "left": "$Q(x) = x + x^3$",
+              "right": "$Q'(x) = 1 + 3x^2$"
+            }
+          ],
+          "explanation": "$(u + v)' = u' + v'$ et $(ku)' = ku'$. Le produit et le quotient ont deux termes : $(uv)' = u'v + uv'$ et $\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}$ là où $v \\neq 0$. Pour $Q(x) = x + x^3$, on dérive terme à terme : $Q'(x) = 1 + 3x^2$."
         }
       ]
     },
@@ -873,6 +1041,38 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "On remplace : $y = h'(0)(x - 0) + h(0) = -3x + 5$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les équations de tangentes",
+          "stepTheme": "Retenir : relier les équations de tangentes",
+          "stepBadge": "Retenir : relier les équations de tangentes",
+          "paragraphText": "Pour la tangente en $a$, il suffit de deux nombres.\nAvant de continuer, vérifie que tu sais relier chaque situation à sa tangente, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p04_relier",
+            "type": "match",
+            "prompt": "Équation de la tangente à une courbe : relie chaque situation à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Tangente en $a$",
+                "right": "$y = f'(a)(x - a) + f(a)$"
+              },
+              {
+                "left": "$f'(a) = 0$",
+                "right": "Tangente parallèle à l'axe des abscisses"
+              },
+              {
+                "left": "$f(x) = -x^3 + 1$, tangente en $1$",
+                "right": "$y = -3x + 3$"
+              },
+              {
+                "left": "$h(x) = x^3 - 3x + 5$, tangente en $0$",
+                "right": "$y = -3x + 5$"
+              }
+            ],
+            "explanation": "La tangente en $a$ a pour équation $y = f'(a)(x - a) + f(a)$ ; si $f'(a) = 0$, elle est horizontale. Pour $f(x) = -x^3 + 1$ : $f'(x) = -3x^2$, $f'(1) = -3$, $f(1) = 0$, donc $y = -3(x - 1) = -3x + 3$. Pour $h$ : $h'(0) = -3$ et $h(0) = 5$, donc $y = -3x + 5$."
+          }
         }
       ],
       "exercises": [
@@ -953,6 +1153,30 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "On remplace : $y = h'(0)(x - 0) + h(0) = -3x + 5$."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p04_relier",
+          "type": "match",
+          "prompt": "Équation de la tangente à une courbe : relie chaque situation à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Tangente en $a$",
+              "right": "$y = f'(a)(x - a) + f(a)$"
+            },
+            {
+              "left": "$f'(a) = 0$",
+              "right": "Tangente parallèle à l'axe des abscisses"
+            },
+            {
+              "left": "$f(x) = -x^3 + 1$, tangente en $1$",
+              "right": "$y = -3x + 3$"
+            },
+            {
+              "left": "$h(x) = x^3 - 3x + 5$, tangente en $0$",
+              "right": "$y = -3x + 5$"
+            }
+          ],
+          "explanation": "La tangente en $a$ a pour équation $y = f'(a)(x - a) + f(a)$ ; si $f'(a) = 0$, elle est horizontale. Pour $f(x) = -x^3 + 1$ : $f'(x) = -3x^2$, $f'(1) = -3$, $f(1) = 0$, donc $y = -3(x - 1) = -3x + 3$. Pour $h$ : $h'(0) = -3$ et $h(0) = 5$, donc $y = -3x + 5$."
         }
       ]
     },
@@ -1100,6 +1324,38 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La fonction $B$ atteint son maximum au point d'abscisse $15$ : il faut produire $15$ pièces."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier dérivée et sens de variation",
+          "stepTheme": "Retenir : relier dérivée et sens de variation",
+          "stepBadge": "Retenir : relier dérivée et sens de variation",
+          "paragraphText": "Le signe de la dérivée donne le sens de variation.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p05_relier",
+            "type": "match",
+            "prompt": "Sens de variation d'une fonction $f$ dérivable sur un intervalle ouvert $I$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$f'(x) \\geq 0$ sur $I$",
+                "right": "$f$ croissante sur $I$"
+              },
+              {
+                "left": "$f'(x) \\leq 0$ sur $I$",
+                "right": "$f$ décroissante sur $I$"
+              },
+              {
+                "left": "$f'(x) = 0$ sur $I$",
+                "right": "$f$ constante sur $I$"
+              },
+              {
+                "left": "$B(x) = -2x^2 + 60x - 400$",
+                "right": "$B'(x) = -4x + 60$"
+              }
+            ],
+            "explanation": "Dérivée positive : la fonction croît ; négative : elle décroît ; nulle partout : elle est constante. Pour le bénéfice $B(x) = -2x^2 + 60x - 400$ sur $[0 ; 30]$, $B'(x) = -4x + 60$ s'annule en $15$ : $B$ croît sur $[0 ; 15]$ puis décroît sur $[15 ; 30]$."
+          }
         }
       ],
       "exercises": [
@@ -1180,6 +1436,30 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La fonction $B$ atteint son maximum au point d'abscisse $15$ : il faut produire $15$ pièces."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p05_relier",
+          "type": "match",
+          "prompt": "Sens de variation d'une fonction $f$ dérivable sur un intervalle ouvert $I$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$f'(x) \\geq 0$ sur $I$",
+              "right": "$f$ croissante sur $I$"
+            },
+            {
+              "left": "$f'(x) \\leq 0$ sur $I$",
+              "right": "$f$ décroissante sur $I$"
+            },
+            {
+              "left": "$f'(x) = 0$ sur $I$",
+              "right": "$f$ constante sur $I$"
+            },
+            {
+              "left": "$B(x) = -2x^2 + 60x - 400$",
+              "right": "$B'(x) = -4x + 60$"
+            }
+          ],
+          "explanation": "Dérivée positive : la fonction croît ; négative : elle décroît ; nulle partout : elle est constante. Pour le bénéfice $B(x) = -2x^2 + 60x - 400$ sur $[0 ; 30]$, $B'(x) = -4x + 60$ s'annule en $15$ : $B$ croît sur $[0 ; 15]$ puis décroît sur $[15 ; 30]$."
         }
       ]
     },
@@ -1327,6 +1607,38 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "En $-1$, la dérivée s'annule et change de signe ; en $1$, elle s'annule sans changer de signe."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier dérivée et extremum",
+          "stepTheme": "Retenir : relier dérivée et extremum",
+          "stepBadge": "Retenir : relier dérivée et extremum",
+          "paragraphText": "Un extremum relatif demande deux conditions ensemble.\nAvant de continuer, vérifie que tu sais relier chaque comportement de la dérivée à sa conclusion, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_relier",
+            "type": "match",
+            "prompt": "Extremum relatif d'une fonction dérivable : relie chaque comportement de la dérivée à sa conclusion.",
+            "pairs": [
+              {
+                "left": "$f'$ s'annule en changeant de signe",
+                "right": "Extremum relatif"
+              },
+              {
+                "left": "$f'$ passe du positif au négatif",
+                "right": "Maximum relatif"
+              },
+              {
+                "left": "$f'$ passe du négatif au positif",
+                "right": "Minimum relatif"
+              },
+              {
+                "left": "$f'$ s'annule sans changer de signe",
+                "right": "Pas d'extremum"
+              }
+            ],
+            "explanation": "Si $f'$ s'annule en $x_0$ en changeant de signe, $f$ admet un extremum relatif en $x_0$. Du positif au négatif, la fonction monte puis descend : maximum. Du négatif au positif : minimum. Si $f'$ s'annule sans changer de signe, il n'y a pas d'extremum."
+          }
         }
       ],
       "exercises": [
@@ -1407,6 +1719,30 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "En $-1$, la dérivée s'annule et change de signe ; en $1$, elle s'annule sans changer de signe."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_relier",
+          "type": "match",
+          "prompt": "Extremum relatif d'une fonction dérivable : relie chaque comportement de la dérivée à sa conclusion.",
+          "pairs": [
+            {
+              "left": "$f'$ s'annule en changeant de signe",
+              "right": "Extremum relatif"
+            },
+            {
+              "left": "$f'$ passe du positif au négatif",
+              "right": "Maximum relatif"
+            },
+            {
+              "left": "$f'$ passe du négatif au positif",
+              "right": "Minimum relatif"
+            },
+            {
+              "left": "$f'$ s'annule sans changer de signe",
+              "right": "Pas d'extremum"
+            }
+          ],
+          "explanation": "Si $f'$ s'annule en $x_0$ en changeant de signe, $f$ admet un extremum relatif en $x_0$. Du positif au négatif, la fonction monte puis descend : maximum. Du négatif au positif : minimum. Si $f'$ s'annule sans changer de signe, il n'y a pas d'extremum."
         }
       ]
     }

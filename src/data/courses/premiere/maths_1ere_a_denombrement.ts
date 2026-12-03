@@ -165,6 +165,38 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "On calcule $Card(E) - Card(A) = 10 - 6 = 4$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier cardinal et complémentaire",
+          "stepTheme": "Retenir : relier cardinal et complémentaire",
+          "stepBadge": "Retenir : relier cardinal et complémentaire",
+          "paragraphText": "Le cardinal d'un complémentaire se calcule sans rien lister.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l02_denombrement_p01_relier",
+            "type": "match",
+            "prompt": "Cardinal et complémentaire, avec $E = \\{1 ; 2 ; 3 ; 4 ; 5 ; 7 ; 8 ; 9 ; 10 ; 11\\}$ et $A$ l'ensemble des nombres impairs de $E$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$Card(E)$",
+                "right": "Nombre d'éléments de $E$"
+              },
+              {
+                "left": "$\\bar{A}$",
+                "right": "Éléments de $E$ qui ne sont pas dans $A$"
+              },
+              {
+                "left": "$Card(\\bar{A})$ en général",
+                "right": "$Card(E) - Card(A)$"
+              },
+              {
+                "left": "$Card(E) = 10$ et $Card(A) = 6$",
+                "right": "$Card(\\bar{A}) = 4$"
+              }
+            ],
+            "explanation": "Le cardinal d'un ensemble fini est son nombre d'éléments. Le complémentaire $\\bar{A}$ de $A$ dans $E$ contient les éléments de $E$ qui ne sont pas dans $A$, et $Card(\\bar{A}) = Card(E) - Card(A)$. Ici $A = \\{1 ; 3 ; 5 ; 7 ; 9 ; 11\\}$, donc $Card(\\bar{A}) = 10 - 6 = 4$ : $\\bar{A} = \\{2 ; 4 ; 8 ; 10\\}$."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "On calcule $Card(E) - Card(A) = 10 - 6 = 4$."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l02_denombrement_p01_relier",
+          "type": "match",
+          "prompt": "Cardinal et complémentaire, avec $E = \\{1 ; 2 ; 3 ; 4 ; 5 ; 7 ; 8 ; 9 ; 10 ; 11\\}$ et $A$ l'ensemble des nombres impairs de $E$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$Card(E)$",
+              "right": "Nombre d'éléments de $E$"
+            },
+            {
+              "left": "$\\bar{A}$",
+              "right": "Éléments de $E$ qui ne sont pas dans $A$"
+            },
+            {
+              "left": "$Card(\\bar{A})$ en général",
+              "right": "$Card(E) - Card(A)$"
+            },
+            {
+              "left": "$Card(E) = 10$ et $Card(A) = 6$",
+              "right": "$Card(\\bar{A}) = 4$"
+            }
+          ],
+          "explanation": "Le cardinal d'un ensemble fini est son nombre d'éléments. Le complémentaire $\\bar{A}$ de $A$ dans $E$ contient les éléments de $E$ qui ne sont pas dans $A$, et $Card(\\bar{A}) = Card(E) - Card(A)$. Ici $A = \\{1 ; 3 ; 5 ; 7 ; 9 ; 11\\}$, donc $Card(\\bar{A}) = 10 - 6 = 4$ : $\\bar{A} = \\{2 ; 4 ; 8 ; 10\\}$."
         }
       ]
     },
@@ -398,6 +454,38 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le premier élément $\\gamma$ est dans $C$ et le second $b$ est dans $A$ : le couple est dans $C \\times A$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le produit cartésien",
+          "stepTheme": "Retenir : relier le produit cartésien",
+          "stepBadge": "Retenir : relier le produit cartésien",
+          "paragraphText": "Le cardinal d'un produit cartésien se calcule par une multiplication.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l02_denombrement_p02_relier",
+            "type": "match",
+            "prompt": "Le produit cartésien de deux ensembles finis, avec $A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$A \\times B$",
+                "right": "Ensemble des couples d'un élément de $A$ et de $B$"
+              },
+              {
+                "left": "$Card(A \\times B)$ en général",
+                "right": "$Card(A) \\times Card(B)$"
+              },
+              {
+                "left": "$Card(A) = 3$ et $Card(B) = 4$",
+                "right": "$Card(A \\times B) = 12$"
+              },
+              {
+                "left": "$(a ; b)$ et $(b ; a)$",
+                "right": "Couples différents en général"
+              }
+            ],
+            "explanation": "$A \\times B$ est l'ensemble des couples $(x ; y)$ avec $x \\in A$ et $y \\in B$ ; dans un couple, l'ordre compte. Son cardinal est le produit des cardinaux : $3 \\times 4 = 12$ couples, qu'on peut lister avec un arbre ou un tableau à double entrée."
+          }
         }
       ],
       "exercises": [
@@ -478,6 +566,30 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le premier élément $\\gamma$ est dans $C$ et le second $b$ est dans $A$ : le couple est dans $C \\times A$."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l02_denombrement_p02_relier",
+          "type": "match",
+          "prompt": "Le produit cartésien de deux ensembles finis, avec $A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$A \\times B$",
+              "right": "Ensemble des couples d'un élément de $A$ et de $B$"
+            },
+            {
+              "left": "$Card(A \\times B)$ en général",
+              "right": "$Card(A) \\times Card(B)$"
+            },
+            {
+              "left": "$Card(A) = 3$ et $Card(B) = 4$",
+              "right": "$Card(A \\times B) = 12$"
+            },
+            {
+              "left": "$(a ; b)$ et $(b ; a)$",
+              "right": "Couples différents en général"
+            }
+          ],
+          "explanation": "$A \\times B$ est l'ensemble des couples $(x ; y)$ avec $x \\in A$ et $y \\in B$ ; dans un couple, l'ordre compte. Son cardinal est le produit des cardinaux : $3 \\times 4 = 12$ couples, qu'on peut lister avec un arbre ou un tableau à double entrée."
         }
       ]
     },
@@ -631,6 +743,38 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Ses cinq éléments sont tous dans $A$ : c'est une $5$-liste, les répétitions étant permises."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les p-listes",
+          "stepTheme": "Retenir : relier les p-listes",
+          "stepBadge": "Retenir : relier les p-listes",
+          "paragraphText": "Dans une $p$-liste, l'ordre compte et les répétitions sont permises.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l02_denombrement_p03_relier",
+            "type": "match",
+            "prompt": "Les $p$-listes d'un ensemble fini : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$p$-liste",
+                "right": "L'ordre compte, répétitions permises"
+              },
+              {
+                "left": "Nombre de $p$-listes de $n$ éléments",
+                "right": "$n^p$"
+              },
+              {
+                "left": "$Card(E) = 6$ : cardinal de $E^3$",
+                "right": "$6^3 = 216$"
+              },
+              {
+                "left": "$2$-liste",
+                "right": "Un couple, avec répétition possible"
+              }
+            ],
+            "explanation": "Une $p$-liste d'un ensemble $E$ est un élément de $E^p$ : l'ordre compte et un même élément peut se répéter. Chaque position offre $n$ choix, d'où $n^p$ listes. Pour $Card(E) = 6$, $Card(E^3) = 6 \\times 6 \\times 6 = 216$. Une $2$-liste est simplement un couple."
+          }
         }
       ],
       "exercises": [
@@ -711,6 +855,30 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Ses cinq éléments sont tous dans $A$ : c'est une $5$-liste, les répétitions étant permises."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l02_denombrement_p03_relier",
+          "type": "match",
+          "prompt": "Les $p$-listes d'un ensemble fini : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$p$-liste",
+              "right": "L'ordre compte, répétitions permises"
+            },
+            {
+              "left": "Nombre de $p$-listes de $n$ éléments",
+              "right": "$n^p$"
+            },
+            {
+              "left": "$Card(E) = 6$ : cardinal de $E^3$",
+              "right": "$6^3 = 216$"
+            },
+            {
+              "left": "$2$-liste",
+              "right": "Un couple, avec répétition possible"
+            }
+          ],
+          "explanation": "Une $p$-liste d'un ensemble $E$ est un élément de $E^p$ : l'ordre compte et un même élément peut se répéter. Chaque position offre $n$ choix, d'où $n^p$ listes. Pour $Card(E) = 6$, $Card(E^3) = 6 \\times 6 \\times 6 = 216$. Une $2$-liste est simplement un couple."
         }
       ]
     },
@@ -864,6 +1032,38 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "On calcule $A_4^2 = 4 \\times 3 = 12$ arrangements de deux éléments."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les arrangements",
+          "stepTheme": "Retenir : relier les arrangements",
+          "stepBadge": "Retenir : relier les arrangements",
+          "paragraphText": "Un arrangement range des éléments distincts dans un ordre précis.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l02_denombrement_p04_relier",
+            "type": "match",
+            "prompt": "Les arrangements : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Arrangement",
+                "right": "Ordre important, éléments distincts"
+              },
+              {
+                "left": "$A_n^p$",
+                "right": "$n \\times (n - 1) \\times \\ldots \\times (n - p + 1)$"
+              },
+              {
+                "left": "$A_6^3$",
+                "right": "$6 \\times 5 \\times 4 = 120$"
+              },
+              {
+                "left": "$(1 ; 4 ; 3 ; 1)$ dans $\\{0 ; 1 ; 3 ; 4\\}$",
+                "right": "Pas un arrangement : $1$ se répète"
+              }
+            ],
+            "explanation": "Un arrangement de $p$ éléments d'un ensemble à $n$ éléments ($p \\leq n$) est une liste ordonnée d'éléments distincts. Leur nombre est le produit de $p$ facteurs décroissants depuis $n$ : $A_6^3 = 6 \\times 5 \\times 4 = 120$. Une liste où un élément se répète n'est pas un arrangement."
+          }
         }
       ],
       "exercises": [
@@ -944,6 +1144,30 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "On calcule $A_4^2 = 4 \\times 3 = 12$ arrangements de deux éléments."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l02_denombrement_p04_relier",
+          "type": "match",
+          "prompt": "Les arrangements : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Arrangement",
+              "right": "Ordre important, éléments distincts"
+            },
+            {
+              "left": "$A_n^p$",
+              "right": "$n \\times (n - 1) \\times \\ldots \\times (n - p + 1)$"
+            },
+            {
+              "left": "$A_6^3$",
+              "right": "$6 \\times 5 \\times 4 = 120$"
+            },
+            {
+              "left": "$(1 ; 4 ; 3 ; 1)$ dans $\\{0 ; 1 ; 3 ; 4\\}$",
+              "right": "Pas un arrangement : $1$ se répète"
+            }
+          ],
+          "explanation": "Un arrangement de $p$ éléments d'un ensemble à $n$ éléments ($p \\leq n$) est une liste ordonnée d'éléments distincts. Leur nombre est le produit de $p$ facteurs décroissants depuis $n$ : $A_6^3 = 6 \\times 5 \\times 4 = 120$. Une liste où un élément se répète n'est pas un arrangement."
         }
       ]
     },
@@ -1101,6 +1325,38 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "On calcule $4! = 4 \\times 3 \\times 2 \\times 1 = 24$ permutations."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier factorielles et permutations",
+          "stepTheme": "Retenir : relier factorielles et permutations",
+          "stepBadge": "Retenir : relier factorielles et permutations",
+          "paragraphText": "Les factorielles simplifient le calcul des arrangements et des permutations.\nAvant de continuer, vérifie que tu sais relier chaque expression à sa valeur ou à sa formule, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l02_denombrement_p05_relier",
+            "type": "match",
+            "prompt": "Factorielle et permutations : relie chaque expression à sa valeur ou à sa formule.",
+            "pairs": [
+              {
+                "left": "$n!$",
+                "right": "$n \\times (n - 1) \\times \\ldots \\times 2 \\times 1$"
+              },
+              {
+                "left": "$\\frac{8!}{5!}$",
+                "right": "$8 \\times 7 \\times 6 = 336$"
+              },
+              {
+                "left": "$A_n^p$ avec des factorielles",
+                "right": "$\\frac{n!}{(n - p)!}$"
+              },
+              {
+                "left": "Permutations de $4$ éléments",
+                "right": "$4! = 24$"
+              }
+            ],
+            "explanation": "$n!$ est le produit des entiers de $1$ à $n$. Dans $\\frac{8!}{5!}$, il ne reste que les facteurs au-dessus de $5$ : $8 \\times 7 \\times 6 = 336$. On a $A_n^p = \\frac{n!}{(n - p)!}$. Une permutation range tous les éléments : il y en a $n!$, soit $4! = 24$ pour $4$ éléments."
+          }
         }
       ],
       "exercises": [
@@ -1181,6 +1437,30 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "On calcule $4! = 4 \\times 3 \\times 2 \\times 1 = 24$ permutations."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l02_denombrement_p05_relier",
+          "type": "match",
+          "prompt": "Factorielle et permutations : relie chaque expression à sa valeur ou à sa formule.",
+          "pairs": [
+            {
+              "left": "$n!$",
+              "right": "$n \\times (n - 1) \\times \\ldots \\times 2 \\times 1$"
+            },
+            {
+              "left": "$\\frac{8!}{5!}$",
+              "right": "$8 \\times 7 \\times 6 = 336$"
+            },
+            {
+              "left": "$A_n^p$ avec des factorielles",
+              "right": "$\\frac{n!}{(n - p)!}$"
+            },
+            {
+              "left": "Permutations de $4$ éléments",
+              "right": "$4! = 24$"
+            }
+          ],
+          "explanation": "$n!$ est le produit des entiers de $1$ à $n$. Dans $\\frac{8!}{5!}$, il ne reste que les facteurs au-dessus de $5$ : $8 \\times 7 \\times 6 = 336$. On a $A_n^p = \\frac{n!}{(n - p)!}$. Une permutation range tous les éléments : il y en a $n!$, soit $4! = 24$ pour $4$ éléments."
         }
       ]
     },
@@ -1334,6 +1614,38 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "On calcule $C_{18}^3 \\times C_{18}^2 = 816 \\times 153 = 124 848$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les combinaisons",
+          "stepTheme": "Retenir : relier les combinaisons",
+          "stepBadge": "Retenir : relier les combinaisons",
+          "paragraphText": "Une combinaison est un sous-ensemble : l'ordre ne compte pas.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l02_denombrement_p06_relier",
+            "type": "match",
+            "prompt": "Les combinaisons, avec une classe de $36$ élèves : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Combinaison",
+                "right": "Sous-ensemble : l'ordre ne compte pas"
+              },
+              {
+                "left": "$C_n^p$",
+                "right": "$\\frac{n!}{p!(n - p)!}$"
+              },
+              {
+                "left": "$C_n^0$ et $C_n^n$",
+                "right": "Valent $1$"
+              },
+              {
+                "left": "Équipe de $5$ élèves parmi les $36$",
+                "right": "$C_{36}^5$ équipes"
+              }
+            ],
+            "explanation": "Une combinaison de $p$ éléments est un sous-ensemble : $\\{1 ; 0 ; 2\\}$ et $\\{0 ; 1 ; 2\\}$ sont la même. On divise l'arrangement par $p!$ : $C_n^p = \\frac{A_n^p}{p!} = \\frac{n!}{p!(n - p)!}$, avec $C_n^0 = C_n^n = 1$ et $C_n^1 = n$. Une équipe de $5$ élèves parmi $36$ est une combinaison : il y en a $C_{36}^5$."
+          }
         }
       ],
       "exercises": [
@@ -1414,6 +1726,30 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "On calcule $C_{18}^3 \\times C_{18}^2 = 816 \\times 153 = 124 848$."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l02_denombrement_p06_relier",
+          "type": "match",
+          "prompt": "Les combinaisons, avec une classe de $36$ élèves : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Combinaison",
+              "right": "Sous-ensemble : l'ordre ne compte pas"
+            },
+            {
+              "left": "$C_n^p$",
+              "right": "$\\frac{n!}{p!(n - p)!}$"
+            },
+            {
+              "left": "$C_n^0$ et $C_n^n$",
+              "right": "Valent $1$"
+            },
+            {
+              "left": "Équipe de $5$ élèves parmi les $36$",
+              "right": "$C_{36}^5$ équipes"
+            }
+          ],
+          "explanation": "Une combinaison de $p$ éléments est un sous-ensemble : $\\{1 ; 0 ; 2\\}$ et $\\{0 ; 1 ; 2\\}$ sont la même. On divise l'arrangement par $p!$ : $C_n^p = \\frac{A_n^p}{p!} = \\frac{n!}{p!(n - p)!}$, avec $C_n^0 = C_n^n = 1$ et $C_n^1 = n$. Une équipe de $5$ élèves parmi $36$ est une combinaison : il y en a $C_{36}^5$."
         }
       ]
     },
@@ -1577,6 +1913,38 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Tirage successif avec remise : on compte les $3$-uplets, soit $10^3 = 1000$ tirages."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les modèles de tirage",
+          "stepTheme": "Retenir : relier les modèles de tirage",
+          "stepBadge": "Retenir : relier les modèles de tirage",
+          "paragraphText": "Le type de tirage décide de l'outil de dénombrement.\nAvant de continuer, vérifie que tu sais relier chaque tirage de $p$ boules parmi $n$ à son nombre, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l02_denombrement_p07_relier",
+            "type": "match",
+            "prompt": "Modélisation : une urne contient $n$ boules et on en tire $p$. Relie chaque tirage au nombre de tirages possibles.",
+            "pairs": [
+              {
+                "left": "Tirage simultané",
+                "right": "$C_n^p$"
+              },
+              {
+                "left": "Tirage successif avec remise",
+                "right": "$n^p$"
+              },
+              {
+                "left": "Tirage successif sans remise",
+                "right": "$A_n^p$"
+              },
+              {
+                "left": "$3$ boules avec remise, urne de $10$",
+                "right": "$10^3 = 1000$"
+              }
+            ],
+            "explanation": "Tirage simultané : l'ordre ne compte pas, on utilise les combinaisons $C_n^p$. Successif avec remise : l'ordre compte et les répétitions sont possibles, d'où $n^p$. Successif sans remise : l'ordre compte sans répétition, d'où $A_n^p$. Avec $10$ boules et $3$ tirages avec remise : $10^3 = 1000$ tirages."
+          }
         }
       ],
       "exercises": [
@@ -1657,6 +2025,30 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Tirage successif avec remise : on compte les $3$-uplets, soit $10^3 = 1000$ tirages."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l02_denombrement_p07_relier",
+          "type": "match",
+          "prompt": "Modélisation : une urne contient $n$ boules et on en tire $p$. Relie chaque tirage au nombre de tirages possibles.",
+          "pairs": [
+            {
+              "left": "Tirage simultané",
+              "right": "$C_n^p$"
+            },
+            {
+              "left": "Tirage successif avec remise",
+              "right": "$n^p$"
+            },
+            {
+              "left": "Tirage successif sans remise",
+              "right": "$A_n^p$"
+            },
+            {
+              "left": "$3$ boules avec remise, urne de $10$",
+              "right": "$10^3 = 1000$"
+            }
+          ],
+          "explanation": "Tirage simultané : l'ordre ne compte pas, on utilise les combinaisons $C_n^p$. Successif avec remise : l'ordre compte et les répétitions sont possibles, d'où $n^p$. Successif sans remise : l'ordre compte sans répétition, d'où $A_n^p$. Avec $10$ boules et $3$ tirages avec remise : $10^3 = 1000$ tirages."
         }
       ]
     }
