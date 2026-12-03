@@ -137,6 +137,38 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La leçon précise que les gamètes transmettent les chromosomes des parents à la cellule-œuf."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le vocabulaire de l'hérédité",
+          "stepTheme": "Retenir : relier le vocabulaire de l'hérédité",
+          "stepBadge": "Retenir : relier le vocabulaire de l'hérédité",
+          "paragraphText": "Ce qui se voit n'est pas ce qui est écrit dans les gènes.\nAvant de continuer, vérifie que tu sais relier chaque mot à sa définition, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p01_relier",
+            "type": "match",
+            "prompt": "La transmission héréditaire : relie chaque mot à sa définition.",
+            "pairs": [
+              {
+                "left": "Caractère héréditaire",
+                "right": "Se transmet de génération en génération"
+              },
+              {
+                "left": "Phénotype",
+                "right": "Manifestation visible d'un caractère"
+              },
+              {
+                "left": "Génotype",
+                "right": "Ensemble des gènes d'un être vivant"
+              },
+              {
+                "left": "Éléments transmis par les gamètes",
+                "right": "Les chromosomes des parents"
+              }
+            ],
+            "explanation": "Un caractère héréditaire se transmet d'une génération à l'autre ; sa manifestation visible est le phénotype. Le génotype est l'ensemble des gènes ; un gène est une portion d'ADN, à un locus, sous plusieurs formes (allèles). Les gamètes transmettent à la cellule-œuf les chromosomes des parents, donc leurs gènes."
+          }
         }
       ],
       "exercises": [
@@ -204,6 +236,30 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La leçon précise que les gamètes transmettent les chromosomes des parents à la cellule-œuf."
+        },
+        {
+          "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p01_relier",
+          "type": "match",
+          "prompt": "La transmission héréditaire : relie chaque mot à sa définition.",
+          "pairs": [
+            {
+              "left": "Caractère héréditaire",
+              "right": "Se transmet de génération en génération"
+            },
+            {
+              "left": "Phénotype",
+              "right": "Manifestation visible d'un caractère"
+            },
+            {
+              "left": "Génotype",
+              "right": "Ensemble des gènes d'un être vivant"
+            },
+            {
+              "left": "Éléments transmis par les gamètes",
+              "right": "Les chromosomes des parents"
+            }
+          ],
+          "explanation": "Un caractère héréditaire se transmet d'une génération à l'autre ; sa manifestation visible est le phénotype. Le génotype est l'ensemble des gènes ; un gène est une portion d'ADN, à un locus, sous plusieurs formes (allèles). Les gamètes transmettent à la cellule-œuf les chromosomes des parents, donc leurs gènes."
         }
       ]
     },
@@ -330,6 +386,38 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Conclusion de la vérification dans la leçon : les résultats théoriques concordent avec l’expérience."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les croisements de souris",
+          "stepTheme": "Retenir : relier les croisements de souris",
+          "stepBadge": "Retenir : relier les croisements de souris",
+          "paragraphText": "Le phénotype qui apparaît seul en F1 est le dominant.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p02_relier",
+            "type": "match",
+            "prompt": "Souris grise × souris blanche de race pure, puis grises de F1 entre elles : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Descendance du 1er croisement",
+                "right": "Tous gris"
+              },
+              {
+                "left": "Phénotype gris",
+                "right": "Dominant"
+              },
+              {
+                "left": "Descendance du 2e croisement",
+                "right": "Trois quarts gris, un quart blanc"
+              },
+              {
+                "left": "Allèle du blanc",
+                "right": "Noté en lettre minuscule"
+              }
+            ],
+            "explanation": "Le premier croisement donne des souriceaux tous gris : les parents sont de race pure et le gris est dominant. Croisées entre elles, ces souris hétérozygotes donnent trois quarts de gris et un quart de blancs : dominance complète. L'allèle récessif (blanc) s'écrit en minuscule, le dominant en majuscule."
+          }
         }
       ],
       "exercises": [
@@ -397,6 +485,30 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Conclusion de la vérification dans la leçon : les résultats théoriques concordent avec l’expérience."
+        },
+        {
+          "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p02_relier",
+          "type": "match",
+          "prompt": "Souris grise × souris blanche de race pure, puis grises de F1 entre elles : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Descendance du 1er croisement",
+              "right": "Tous gris"
+            },
+            {
+              "left": "Phénotype gris",
+              "right": "Dominant"
+            },
+            {
+              "left": "Descendance du 2e croisement",
+              "right": "Trois quarts gris, un quart blanc"
+            },
+            {
+              "left": "Allèle du blanc",
+              "right": "Noté en lettre minuscule"
+            }
+          ],
+          "explanation": "Le premier croisement donne des souriceaux tous gris : les parents sont de race pure et le gris est dominant. Croisées entre elles, ces souris hétérozygotes donnent trois quarts de gris et un quart de blancs : dominance complète. L'allèle récessif (blanc) s'écrit en minuscule, le dominant en majuscule."
         }
       ]
     },
@@ -523,6 +635,38 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La leçon oppose les deux situations : deux moitiés pour hétérozygote contre récessif."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le croisement test",
+          "stepTheme": "Retenir : relier le croisement test",
+          "stepBadge": "Retenir : relier le croisement test",
+          "paragraphText": "Croiser avec un récessif révèle les gamètes de l'autre parent.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p03_relier",
+            "type": "match",
+            "prompt": "Souris blanche × souris grise de F1 : on obtient environ moitié gris, moitié blancs. Relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Souris blanche",
+                "right": "Homozygote récessive"
+              },
+              {
+                "left": "Souris grise de F1",
+                "right": "Hétérozygote"
+              },
+              {
+                "left": "Moitié gris, moitié blancs",
+                "right": "Reflète les gamètes de l'hétérozygote"
+              },
+              {
+                "left": "Deux hétérozygotes croisés entre eux",
+                "right": "Trois quarts et un quart"
+              }
+            ],
+            "explanation": "Croisée avec un homozygote récessif (la souris blanche), la souris grise de F1 donne deux moitiés : elle est hétérozygote, et chaque classe de descendants correspond à un de ses gamètes. Ne pas confondre avec deux hétérozygotes croisés entre eux, qui donnent trois quarts et un quart."
+          }
         }
       ],
       "exercises": [
@@ -590,6 +734,30 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La leçon oppose les deux situations : deux moitiés pour hétérozygote contre récessif."
+        },
+        {
+          "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p03_relier",
+          "type": "match",
+          "prompt": "Souris blanche × souris grise de F1 : on obtient environ moitié gris, moitié blancs. Relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Souris blanche",
+              "right": "Homozygote récessive"
+            },
+            {
+              "left": "Souris grise de F1",
+              "right": "Hétérozygote"
+            },
+            {
+              "left": "Moitié gris, moitié blancs",
+              "right": "Reflète les gamètes de l'hétérozygote"
+            },
+            {
+              "left": "Deux hétérozygotes croisés entre eux",
+              "right": "Trois quarts et un quart"
+            }
+          ],
+          "explanation": "Croisée avec un homozygote récessif (la souris blanche), la souris grise de F1 donne deux moitiés : elle est hétérozygote, et chaque classe de descendants correspond à un de ses gamètes. Ne pas confondre avec deux hétérozygotes croisés entre eux, qui donnent trois quarts et un quart."
         }
       ]
     },
@@ -716,6 +884,38 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La leçon identifie le rose, à la fréquence d’une moitié, comme le phénotype intermédiaire."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les croisements de belles de nuit",
+          "stepTheme": "Retenir : relier les croisements de belles de nuit",
+          "stepBadge": "Retenir : relier les croisements de belles de nuit",
+          "paragraphText": "Un phénotype intermédiaire signale la codominance.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p04_relier",
+            "type": "match",
+            "prompt": "Belle de nuit rouge × belle de nuit blanche, puis roses entre elles : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "1er croisement, rouge × blanc",
+                "right": "Toutes les fleurs roses"
+              },
+              {
+                "left": "Roses croisées entre elles",
+                "right": "Un quart, une moitié, un quart"
+              },
+              {
+                "left": "Phénotype de fréquence une moitié",
+                "right": "Le phénotype intermédiaire"
+              },
+              {
+                "left": "Allèles rouge et blanc",
+                "right": "Codominants"
+              }
+            ],
+            "explanation": "Le croisement rouge × blanc donne des fleurs toutes roses : un nouveau phénotype, intermédiaire. Les roses, hétérozygotes, donnent entre elles un quart de rouges, une moitié de roses et un quart de blanches. Le phénotype qui sort à une moitié est l'intermédiaire : les allèles sont codominants."
+          }
         }
       ],
       "exercises": [
@@ -783,6 +983,30 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La leçon identifie le rose, à la fréquence d’une moitié, comme le phénotype intermédiaire."
+        },
+        {
+          "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p04_relier",
+          "type": "match",
+          "prompt": "Belle de nuit rouge × belle de nuit blanche, puis roses entre elles : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "1er croisement, rouge × blanc",
+              "right": "Toutes les fleurs roses"
+            },
+            {
+              "left": "Roses croisées entre elles",
+              "right": "Un quart, une moitié, un quart"
+            },
+            {
+              "left": "Phénotype de fréquence une moitié",
+              "right": "Le phénotype intermédiaire"
+            },
+            {
+              "left": "Allèles rouge et blanc",
+              "right": "Codominants"
+            }
+          ],
+          "explanation": "Le croisement rouge × blanc donne des fleurs toutes roses : un nouveau phénotype, intermédiaire. Les roses, hétérozygotes, donnent entre elles un quart de rouges, une moitié de roses et un quart de blanches. Le phénotype qui sort à une moitié est l'intermédiaire : les allèles sont codominants."
         }
       ]
     },
@@ -909,6 +1133,38 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Conclusion de la leçon : transmission par les chromosomes sexuels également."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'hérédité liée au sexe",
+          "stepTheme": "Retenir : relier l'hérédité liée au sexe",
+          "stepBadge": "Retenir : relier l'hérédité liée au sexe",
+          "paragraphText": "Si le résultat change avec le sens du croisement, regarde les chromosomes sexuels.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p05_relier",
+            "type": "match",
+            "prompt": "Drosophiles aux yeux rouges ou blancs, de race pure : relie chaque croisement ou notion à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Mâles yeux blancs × femelles yeux rouges",
+                "right": "Descendance toute aux yeux rouges"
+              },
+              {
+                "left": "Mâles yeux rouges × femelles yeux blancs",
+                "right": "Résultat différent selon le sexe"
+              },
+              {
+                "left": "Yeux rouges",
+                "right": "Phénotype dominant"
+              },
+              {
+                "left": "Résultat qui change selon le sens",
+                "right": "Gène lié au sexe"
+              }
+            ],
+            "explanation": "Mâles aux yeux blancs × femelles aux yeux rouges donnent une descendance homogène aux yeux rouges : le rouge est dominant. Le croisement réciproque donne des mâles et des femelles différents. Quand le résultat change selon le sens du croisement, le gène est porté par un chromosome sexuel : il est lié au sexe."
+          }
         }
       ],
       "exercises": [
@@ -976,6 +1232,30 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Conclusion de la leçon : transmission par les chromosomes sexuels également."
+        },
+        {
+          "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p05_relier",
+          "type": "match",
+          "prompt": "Drosophiles aux yeux rouges ou blancs, de race pure : relie chaque croisement ou notion à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Mâles yeux blancs × femelles yeux rouges",
+              "right": "Descendance toute aux yeux rouges"
+            },
+            {
+              "left": "Mâles yeux rouges × femelles yeux blancs",
+              "right": "Résultat différent selon le sexe"
+            },
+            {
+              "left": "Yeux rouges",
+              "right": "Phénotype dominant"
+            },
+            {
+              "left": "Résultat qui change selon le sens",
+              "right": "Gène lié au sexe"
+            }
+          ],
+          "explanation": "Mâles aux yeux blancs × femelles aux yeux rouges donnent une descendance homogène aux yeux rouges : le rouge est dominant. Le croisement réciproque donne des mâles et des femelles différents. Quand le résultat change selon le sens du croisement, le gène est porté par un chromosome sexuel : il est lié au sexe."
         }
       ]
     },
@@ -1102,6 +1382,38 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C’est la conclusion générale de la leçon."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les règles de lecture d'une ségrégation",
+          "stepTheme": "Retenir : relier les règles de lecture d'une ségrégation",
+          "stepBadge": "Retenir : relier les règles de lecture d'une ségrégation",
+          "paragraphText": "La proportion des descendants trahit le type de transmission.\nAvant de continuer, vérifie que tu sais relier chaque résultat à sa conclusion, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p06_relier",
+            "type": "match",
+            "prompt": "Lire une ségrégation : relie chaque résultat de croisement à sa conclusion.",
+            "pairs": [
+              {
+                "left": "Trois quarts et un quart",
+                "right": "Dominance complète, autosomale"
+              },
+              {
+                "left": "Deux moitiés avec un parent récessif",
+                "right": "L'autre parent est hétérozygote"
+              },
+              {
+                "left": "Un quart, une moitié, un quart",
+                "right": "Codominance"
+              },
+              {
+                "left": "Résultats différents selon le sens",
+                "right": "Allèles liés au sexe"
+              }
+            ],
+            "explanation": "Trois règles et un test : trois quarts–un quart signe une dominance complète entre deux hétérozygotes ; deux moitiés avec un récessif révèlent un hétérozygote ; un quart–une moitié–un quart signe la codominance ; un résultat qui change selon le sens du croisement signe un gène lié au sexe."
+          }
         }
       ],
       "exercises": [
@@ -1169,6 +1481,30 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C’est la conclusion générale de la leçon."
+        },
+        {
+          "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p06_relier",
+          "type": "match",
+          "prompt": "Lire une ségrégation : relie chaque résultat de croisement à sa conclusion.",
+          "pairs": [
+            {
+              "left": "Trois quarts et un quart",
+              "right": "Dominance complète, autosomale"
+            },
+            {
+              "left": "Deux moitiés avec un parent récessif",
+              "right": "L'autre parent est hétérozygote"
+            },
+            {
+              "left": "Un quart, une moitié, un quart",
+              "right": "Codominance"
+            },
+            {
+              "left": "Résultats différents selon le sens",
+              "right": "Allèles liés au sexe"
+            }
+          ],
+          "explanation": "Trois règles et un test : trois quarts–un quart signe une dominance complète entre deux hétérozygotes ; deux moitiés avec un récessif révèlent un hétérozygote ; un quart–une moitié–un quart signe la codominance ; un résultat qui change selon le sens du croisement signe un gène lié au sexe."
         }
       ]
     }

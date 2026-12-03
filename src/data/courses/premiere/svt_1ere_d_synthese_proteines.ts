@@ -136,6 +136,38 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Analyse et conclusion de la leçon sur les acteurs de la synthèse."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier ADN, ARN et ribosome",
+          "stepTheme": "Retenir : relier ADN, ARN et ribosome",
+          "stepBadge": "Retenir : relier ADN, ARN et ribosome",
+          "paragraphText": "Un acide à deux brins, un autre à un seul brin.\nAvant de continuer, vérifie que tu sais relier chaque acteur à sa description, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l05_synthese_proteines_p01_relier",
+            "type": "match",
+            "prompt": "ADN, ARN et ribosome : relie chaque acteur à sa description.",
+            "pairs": [
+              {
+                "left": "ADN",
+                "right": "Deux brins complémentaires, dans le noyau"
+              },
+              {
+                "left": "ARN",
+                "right": "Un seul brin, trois types"
+              },
+              {
+                "left": "ARN de transfert",
+                "right": "Porte un anticodon et un acide aminé"
+              },
+              {
+                "left": "Ribosome",
+                "right": "Deux sous-unités, petite et grande"
+              }
+            ],
+            "explanation": "L'ADN est bicaténaire et se trouve dans le noyau. L'ARN est monocaténaire et existe sous trois formes : messager, de transfert et ribosomial. L'ARN de transfert porte un anticodon et l'acide aminé correspondant. Le ribosome, formé de deux sous-unités, est le lieu de l'assemblage dans le cytoplasme."
+          }
         }
       ],
       "exercises": [
@@ -203,6 +235,30 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Analyse et conclusion de la leçon sur les acteurs de la synthèse."
+        },
+        {
+          "id": "premiere_d_svt_l05_synthese_proteines_p01_relier",
+          "type": "match",
+          "prompt": "ADN, ARN et ribosome : relie chaque acteur à sa description.",
+          "pairs": [
+            {
+              "left": "ADN",
+              "right": "Deux brins complémentaires, dans le noyau"
+            },
+            {
+              "left": "ARN",
+              "right": "Un seul brin, trois types"
+            },
+            {
+              "left": "ARN de transfert",
+              "right": "Porte un anticodon et un acide aminé"
+            },
+            {
+              "left": "Ribosome",
+              "right": "Deux sous-unités, petite et grande"
+            }
+          ],
+          "explanation": "L'ADN est bicaténaire et se trouve dans le noyau. L'ARN est monocaténaire et existe sous trois formes : messager, de transfert et ribosomial. L'ARN de transfert porte un anticodon et l'acide aminé correspondant. Le ribosome, formé de deux sous-unités, est le lieu de l'assemblage dans le cytoplasme."
         }
       ]
     },
@@ -329,6 +385,38 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La leçon définit la redondance par la pluralité des codons pour un même acide aminé."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les propriétés du code génétique",
+          "stepTheme": "Retenir : relier les propriétés du code génétique",
+          "stepBadge": "Retenir : relier les propriétés du code génétique",
+          "paragraphText": "Le code est le même chez presque tous les êtres vivants.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l05_synthese_proteines_p02_relier",
+            "type": "match",
+            "prompt": "Codons, redondance et universalité du code génétique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Code redondant",
+                "right": "Plusieurs codons pour un acide aminé"
+              },
+              {
+                "left": "Code non ambigu",
+                "right": "Un codon pour un seul acide aminé"
+              },
+              {
+                "left": "Code universel",
+                "right": "Le même pour tous les êtres vivants"
+              },
+              {
+                "left": "61 codons sur 64",
+                "right": "Désignent un acide aminé"
+              }
+            ],
+            "explanation": "Sur 64 codons, 61 désignent un acide aminé et 3 (UAA, UAG, UGA) sont des codons stop ; AUG est le codon initiateur. Le code est redondant (plusieurs codons pour un même acide aminé), non ambigu (un codon = un seul acide aminé) et universel."
+          }
         }
       ],
       "exercises": [
@@ -396,6 +484,30 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La leçon définit la redondance par la pluralité des codons pour un même acide aminé."
+        },
+        {
+          "id": "premiere_d_svt_l05_synthese_proteines_p02_relier",
+          "type": "match",
+          "prompt": "Codons, redondance et universalité du code génétique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Code redondant",
+              "right": "Plusieurs codons pour un acide aminé"
+            },
+            {
+              "left": "Code non ambigu",
+              "right": "Un codon pour un seul acide aminé"
+            },
+            {
+              "left": "Code universel",
+              "right": "Le même pour tous les êtres vivants"
+            },
+            {
+              "left": "61 codons sur 64",
+              "right": "Désignent un acide aminé"
+            }
+          ],
+          "explanation": "Sur 64 codons, 61 désignent un acide aminé et 3 (UAA, UAG, UGA) sont des codons stop ; AUG est le codon initiateur. Le code est redondant (plusieurs codons pour un même acide aminé), non ambigu (un codon = un seul acide aminé) et universel."
         }
       ]
     },
@@ -523,6 +635,38 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La transcription précède la traduction : l’ARN messager est formé dans le noyau avant d’être traduit dans le cytoplasme."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la copie de l'ADN en ARN",
+          "stepTheme": "Retenir : relier la copie de l'ADN en ARN",
+          "stepBadge": "Retenir : relier la copie de l'ADN en ARN",
+          "paragraphText": "La transcription vient toujours avant la traduction.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l05_synthese_proteines_p03_relier",
+            "type": "match",
+            "prompt": "La transcription dans le noyau : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Gène",
+                "right": "Portion d'ADN qui code une protéine"
+              },
+              {
+                "left": "Brin codant ou transcrit",
+                "right": "Sert de matrice"
+              },
+              {
+                "left": "Base de l'ARN en face de l'adénine",
+                "right": "Uracile"
+              },
+              {
+                "left": "Ordre des étapes",
+                "right": "Transcription, puis traduction"
+              }
+            ],
+            "explanation": "Un gène est une portion d'ADN qui code une protéine. Dans le noyau, l'ADN s'ouvre et l'enzyme de transcription copie le brin transcrit par complémentarité : en face de l'adénine, l'ARN place l'uracile (et non la thymine). L'ARNm formé sort ensuite du noyau pour être traduit."
+          }
         }
       ],
       "exercises": [
@@ -590,6 +734,30 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La transcription précède la traduction : l’ARN messager est formé dans le noyau avant d’être traduit dans le cytoplasme."
+        },
+        {
+          "id": "premiere_d_svt_l05_synthese_proteines_p03_relier",
+          "type": "match",
+          "prompt": "La transcription dans le noyau : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Gène",
+              "right": "Portion d'ADN qui code une protéine"
+            },
+            {
+              "left": "Brin codant ou transcrit",
+              "right": "Sert de matrice"
+            },
+            {
+              "left": "Base de l'ARN en face de l'adénine",
+              "right": "Uracile"
+            },
+            {
+              "left": "Ordre des étapes",
+              "right": "Transcription, puis traduction"
+            }
+          ],
+          "explanation": "Un gène est une portion d'ADN qui code une protéine. Dans le noyau, l'ADN s'ouvre et l'enzyme de transcription copie le brin transcrit par complémentarité : en face de l'adénine, l'ARN place l'uracile (et non la thymine). L'ARNm formé sort ensuite du noyau pour être traduit."
         }
       ]
     },
@@ -716,6 +884,38 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Description de la terminaison dans la leçon : arrêt au codon stop et dissociation."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les sites et étapes de la traduction",
+          "stepTheme": "Retenir : relier les sites et étapes de la traduction",
+          "stepBadge": "Retenir : relier les sites et étapes de la traduction",
+          "paragraphText": "Le ribosome a deux places pour les ARN de transfert.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l05_synthese_proteines_p04_relier",
+            "type": "match",
+            "prompt": "La traduction au ribosome : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Site P",
+                "right": "Accueille le premier ARNt, porteur de méthionine"
+              },
+              {
+                "left": "Site A",
+                "right": "Reçoit chaque nouvel ARNt"
+              },
+              {
+                "left": "Anticodon",
+                "right": "Reconnaît le codon de l'ARNm"
+              },
+              {
+                "left": "Codon stop",
+                "right": "Fin de la traduction"
+              }
+            ],
+            "explanation": "Dans le cytoplasme, la traduction commence au codon AUG : l'ARNt porteur de méthionine se place au site P. À l'élongation, chaque nouvel ARNt arrive au site A, son anticodon reconnaît le codon, une liaison peptidique se forme et le ribosome avance. Au codon stop, la traduction s'arrête."
+          }
         }
       ],
       "exercises": [
@@ -783,6 +983,30 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Description de la terminaison dans la leçon : arrêt au codon stop et dissociation."
+        },
+        {
+          "id": "premiere_d_svt_l05_synthese_proteines_p04_relier",
+          "type": "match",
+          "prompt": "La traduction au ribosome : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Site P",
+              "right": "Accueille le premier ARNt, porteur de méthionine"
+            },
+            {
+              "left": "Site A",
+              "right": "Reçoit chaque nouvel ARNt"
+            },
+            {
+              "left": "Anticodon",
+              "right": "Reconnaît le codon de l'ARNm"
+            },
+            {
+              "left": "Codon stop",
+              "right": "Fin de la traduction"
+            }
+          ],
+          "explanation": "Dans le cytoplasme, la traduction commence au codon AUG : l'ARNt porteur de méthionine se place au site P. À l'élongation, chaque nouvel ARNt arrive au site A, son anticodon reconnaît le codon, une liaison peptidique se forme et le ribosome avance. Au codon stop, la traduction s'arrête."
         }
       ]
     },
@@ -910,6 +1134,38 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Conclusion générale de la leçon : les protéines expriment les caractères déterminés par les gènes."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le mécanisme complet",
+          "stepTheme": "Retenir : relier le mécanisme complet",
+          "stepBadge": "Retenir : relier le mécanisme complet",
+          "paragraphText": "C'est la protéine qui fait apparaître le caractère.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l05_synthese_proteines_p05_relier",
+            "type": "match",
+            "prompt": "De l'ADN au caractère : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Lieu de la transcription",
+                "right": "Le noyau"
+              },
+              {
+                "left": "Lieu de la traduction",
+                "right": "Le cytoplasme"
+              },
+              {
+                "left": "Protéine",
+                "right": "Chaîne d'acides aminés"
+              },
+              {
+                "left": "Bases de l'ARN",
+                "right": "Adénine, uracile, cytosine, guanine"
+              }
+            ],
+            "explanation": "La synthèse des protéines se fait en deux étapes : la transcription, dans le noyau, puis la traduction, dans le cytoplasme. La protéine est un assemblage d'acides aminés dans l'ordre des codons de l'ARNm ; c'est elle qui fait s'exprimer le caractère porté par le gène. L'ARN contient A, U, C et G."
+          }
         }
       ],
       "exercises": [
@@ -977,6 +1233,30 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Conclusion générale de la leçon : les protéines expriment les caractères déterminés par les gènes."
+        },
+        {
+          "id": "premiere_d_svt_l05_synthese_proteines_p05_relier",
+          "type": "match",
+          "prompt": "De l'ADN au caractère : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Lieu de la transcription",
+              "right": "Le noyau"
+            },
+            {
+              "left": "Lieu de la traduction",
+              "right": "Le cytoplasme"
+            },
+            {
+              "left": "Protéine",
+              "right": "Chaîne d'acides aminés"
+            },
+            {
+              "left": "Bases de l'ARN",
+              "right": "Adénine, uracile, cytosine, guanine"
+            }
+          ],
+          "explanation": "La synthèse des protéines se fait en deux étapes : la transcription, dans le noyau, puis la traduction, dans le cytoplasme. La protéine est un assemblage d'acides aminés dans l'ordre des codons de l'ARNm ; c'est elle qui fait s'exprimer le caractère porté par le gène. L'ARN contient A, U, C et G."
         }
       ]
     }

@@ -136,6 +136,38 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "C’est l’explication donnée à la fin de l’interprétation de l’expérience sur la lumière."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la lumière et la photosynthèse",
+          "stepTheme": "Retenir : relier la lumière et la photosynthèse",
+          "stepBadge": "Retenir : relier la lumière et la photosynthèse",
+          "paragraphText": "La fougère et la tomate n'aiment pas la même lumière.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l10_production_matiere_organique_p01_relier",
+            "type": "match",
+            "prompt": "Lumière et production de matière organique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Point de compensation lumineux",
+                "right": "Dioxygène produit = dioxygène consommé"
+              },
+              {
+                "left": "Éclairement nul ou très faible",
+                "right": "Intensité photosynthétique négative"
+              },
+              {
+                "left": "Fougère",
+                "right": "Plante sciaphile, maximum à faible éclairement"
+              },
+              {
+                "left": "Tomate",
+                "right": "Plante héliophile, maximum à fort éclairement"
+              }
+            ],
+            "explanation": "Au point de compensation, la photosynthèse produit autant de dioxygène que la respiration en consomme ; en dessous, l'intensité est négative. Au-delà, la lumière stimule la photosynthèse jusqu'à un maximum : précoce chez la fougère (sciaphile), qui baisse ensuite, plus tardif chez la tomate (héliophile), qui reste constante."
+          }
         }
       ],
       "exercises": [
@@ -203,6 +235,30 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "C’est l’explication donnée à la fin de l’interprétation de l’expérience sur la lumière."
+        },
+        {
+          "id": "premiere_d_svt_l10_production_matiere_organique_p01_relier",
+          "type": "match",
+          "prompt": "Lumière et production de matière organique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Point de compensation lumineux",
+              "right": "Dioxygène produit = dioxygène consommé"
+            },
+            {
+              "left": "Éclairement nul ou très faible",
+              "right": "Intensité photosynthétique négative"
+            },
+            {
+              "left": "Fougère",
+              "right": "Plante sciaphile, maximum à faible éclairement"
+            },
+            {
+              "left": "Tomate",
+              "right": "Plante héliophile, maximum à fort éclairement"
+            }
+          ],
+          "explanation": "Au point de compensation, la photosynthèse produit autant de dioxygène que la respiration en consomme ; en dessous, l'intensité est négative. Au-delà, la lumière stimule la photosynthèse jusqu'à un maximum : précoce chez la fougère (sciaphile), qui baisse ensuite, plus tardif chez la tomate (héliophile), qui reste constante."
         }
       ]
     },
@@ -329,6 +385,38 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "C’est l’interprétation de la fin de la courbe de température."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier CO₂, température et photosynthèse",
+          "stepTheme": "Retenir : relier CO₂, température et photosynthèse",
+          "stepBadge": "Retenir : relier CO₂, température et photosynthèse",
+          "paragraphText": "Le froid bloque les enzymes, la chaleur les détruit.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l10_production_matiere_organique_p02_relier",
+            "type": "match",
+            "prompt": "Production de matière organique, dioxyde de carbone et température : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ralentissement malgré plus de CO₂",
+                "right": "Structures photosynthétiques saturées"
+              },
+              {
+                "left": "Facteur limitant",
+                "right": "Sa faible valeur bride la photosynthèse"
+              },
+              {
+                "left": "Intensité nulle à 0 degré",
+                "right": "Enzymes inhibées"
+              },
+              {
+                "left": "Chute au-delà de l'optimum",
+                "right": "Enzymes dénaturées"
+              }
+            ],
+            "explanation": "Plus de dioxyde de carbone accroît le dégagement de dioxygène, jusqu'à saturation des structures : le CO₂ peut être un facteur limitant. À 0 degré, les enzymes sont inhibées et l'intensité est nulle ; au-delà de l'optimum, la chaleur les dénature. Inhibition et dénaturation ne sont pas la même chose."
+          }
         }
       ],
       "exercises": [
@@ -396,6 +484,30 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "C’est l’interprétation de la fin de la courbe de température."
+        },
+        {
+          "id": "premiere_d_svt_l10_production_matiere_organique_p02_relier",
+          "type": "match",
+          "prompt": "Production de matière organique, dioxyde de carbone et température : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ralentissement malgré plus de CO₂",
+              "right": "Structures photosynthétiques saturées"
+            },
+            {
+              "left": "Facteur limitant",
+              "right": "Sa faible valeur bride la photosynthèse"
+            },
+            {
+              "left": "Intensité nulle à 0 degré",
+              "right": "Enzymes inhibées"
+            },
+            {
+              "left": "Chute au-delà de l'optimum",
+              "right": "Enzymes dénaturées"
+            }
+          ],
+          "explanation": "Plus de dioxyde de carbone accroît le dégagement de dioxygène, jusqu'à saturation des structures : le CO₂ peut être un facteur limitant. À 0 degré, les enzymes sont inhibées et l'intensité est nulle ; au-delà de l'optimum, la chaleur les dénature. Inhibition et dénaturation ne sont pas la même chose."
         }
       ]
     },
@@ -522,6 +634,38 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La leçon distingue chlorophylle a et b vertes, xanthophylles jaunes et carotène jaune orangé."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier chloroplastes et pigments",
+          "stepTheme": "Retenir : relier chloroplastes et pigments",
+          "stepBadge": "Retenir : relier chloroplastes et pigments",
+          "paragraphText": "La chromatographie sépare les pigments de la chlorophylle brute.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l10_production_matiere_organique_p03_relier",
+            "type": "match",
+            "prompt": "Chloroplastes et extraction des pigments : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Thylakoïdes",
+                "right": "Lieu de la chlorophylle dans le chloroplaste"
+              },
+              {
+                "left": "Acétone",
+                "right": "Solvant pour extraire la chlorophylle"
+              },
+              {
+                "left": "Chlorophylles a et b",
+                "right": "Pigments verts"
+              },
+              {
+                "left": "Xanthophylles",
+                "right": "Pigments jaunes"
+              }
+            ],
+            "explanation": "Les chloroplastes, verts et arrondis, renferment la chlorophylle dans leurs thylakoïdes. On l'extrait en broyant des feuilles dans de l'acétone ; la chromatographie sépare ensuite chlorophylles a et b (vertes), xanthophylles (jaunes) et carotènes (orangés)."
+          }
         }
       ],
       "exercises": [
@@ -589,6 +733,30 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La leçon distingue chlorophylle a et b vertes, xanthophylles jaunes et carotène jaune orangé."
+        },
+        {
+          "id": "premiere_d_svt_l10_production_matiere_organique_p03_relier",
+          "type": "match",
+          "prompt": "Chloroplastes et extraction des pigments : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Thylakoïdes",
+              "right": "Lieu de la chlorophylle dans le chloroplaste"
+            },
+            {
+              "left": "Acétone",
+              "right": "Solvant pour extraire la chlorophylle"
+            },
+            {
+              "left": "Chlorophylles a et b",
+              "right": "Pigments verts"
+            },
+            {
+              "left": "Xanthophylles",
+              "right": "Pigments jaunes"
+            }
+          ],
+          "explanation": "Les chloroplastes, verts et arrondis, renferment la chlorophylle dans leurs thylakoïdes. On l'extrait en broyant des feuilles dans de l'acétone ; la chromatographie sépare ensuite chlorophylles a et b (vertes), xanthophylles (jaunes) et carotènes (orangés)."
         }
       ]
     },
@@ -715,6 +883,38 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C’est la conclusion de l’analyse des deux spectres dans la leçon."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier chlorophylle, lumière et amidon",
+          "stepTheme": "Retenir : relier chlorophylle, lumière et amidon",
+          "stepBadge": "Retenir : relier chlorophylle, lumière et amidon",
+          "paragraphText": "La chlorophylle absorbe presque toutes les couleurs, sauf une.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l10_production_matiere_organique_p04_relier",
+            "type": "match",
+            "prompt": "Feuille panachée, spectres et production d'amidon : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Partie verte à l'eau iodée",
+                "right": "Bleu violacé : amidon présent"
+              },
+              {
+                "left": "Spectre d'émission de la lumière blanche",
+                "right": "Toutes les radiations visibles"
+              },
+              {
+                "left": "Bandes sombres du spectre d'absorption",
+                "right": "Radiations absorbées par la chlorophylle"
+              },
+              {
+                "left": "Radiations vertes",
+                "right": "Non absorbées par la chlorophylle"
+              }
+            ],
+            "explanation": "Sur une feuille panachée, seule la partie verte se colore en bleu violacé à l'eau iodée : l'amidon n'est produit que là où il y a de la chlorophylle. La chlorophylle absorbe certaines radiations de la lumière blanche (bandes sombres) mais pas le vert, et convertit leur énergie en énergie chimique."
+          }
         }
       ],
       "exercises": [
@@ -782,6 +982,30 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C’est la conclusion de l’analyse des deux spectres dans la leçon."
+        },
+        {
+          "id": "premiere_d_svt_l10_production_matiere_organique_p04_relier",
+          "type": "match",
+          "prompt": "Feuille panachée, spectres et production d'amidon : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Partie verte à l'eau iodée",
+              "right": "Bleu violacé : amidon présent"
+            },
+            {
+              "left": "Spectre d'émission de la lumière blanche",
+              "right": "Toutes les radiations visibles"
+            },
+            {
+              "left": "Bandes sombres du spectre d'absorption",
+              "right": "Radiations absorbées par la chlorophylle"
+            },
+            {
+              "left": "Radiations vertes",
+              "right": "Non absorbées par la chlorophylle"
+            }
+          ],
+          "explanation": "Sur une feuille panachée, seule la partie verte se colore en bleu violacé à l'eau iodée : l'amidon n'est produit que là où il y a de la chlorophylle. La chlorophylle absorbe certaines radiations de la lumière blanche (bandes sombres) mais pas le vert, et convertit leur énergie en énergie chimique."
         }
       ]
     },
@@ -908,6 +1132,38 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "C’est l’étape 3 décrite dans l’interprétation de la phase lumineuse."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les réactions de la phase lumineuse",
+          "stepTheme": "Retenir : relier les réactions de la phase lumineuse",
+          "stepBadge": "Retenir : relier les réactions de la phase lumineuse",
+          "paragraphText": "La phase lumineuse transforme l'énergie de la lumière.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l10_production_matiere_organique_p05_relier",
+            "type": "match",
+            "prompt": "La phase claire de la photosynthèse : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Chlorophylle excitée par la lumière",
+                "right": "Devient oxydée et cède des électrons"
+              },
+              {
+                "left": "Photolyse",
+                "right": "Décomposition de l'eau"
+              },
+              {
+                "left": "Sphère pédonculée",
+                "right": "Lieu de la synthèse d'ATP"
+              },
+              {
+                "left": "Électrons et protons",
+                "right": "Réduisent le transporteur final"
+              }
+            ],
+            "explanation": "Dans les membranes des thylakoïdes, la lumière excite la chlorophylle, qui perd des électrons. La photolyse de l'eau lui en rend et libère du dioxygène. La chaîne photosynthétique conduit les électrons à la sphère pédonculée, où l'ADP devient ATP ; électrons et protons réduisent enfin le transporteur final."
+          }
         }
       ],
       "exercises": [
@@ -975,6 +1231,30 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "C’est l’étape 3 décrite dans l’interprétation de la phase lumineuse."
+        },
+        {
+          "id": "premiere_d_svt_l10_production_matiere_organique_p05_relier",
+          "type": "match",
+          "prompt": "La phase claire de la photosynthèse : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Chlorophylle excitée par la lumière",
+              "right": "Devient oxydée et cède des électrons"
+            },
+            {
+              "left": "Photolyse",
+              "right": "Décomposition de l'eau"
+            },
+            {
+              "left": "Sphère pédonculée",
+              "right": "Lieu de la synthèse d'ATP"
+            },
+            {
+              "left": "Électrons et protons",
+              "right": "Réduisent le transporteur final"
+            }
+          ],
+          "explanation": "Dans les membranes des thylakoïdes, la lumière excite la chlorophylle, qui perd des électrons. La photolyse de l'eau lui en rend et libère du dioxygène. La chaîne photosynthétique conduit les électrons à la sphère pédonculée, où l'ADP devient ATP ; électrons et protons réduisent enfin le transporteur final."
         }
       ]
     },
@@ -1107,6 +1387,38 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La conclusion cite la nourriture des êtres vivants, l’oxygène pour la respiration et la purification de l’air."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la phase obscure",
+          "stepTheme": "Retenir : relier la phase obscure",
+          "stepBadge": "Retenir : relier la phase obscure",
+          "paragraphText": "Les trioses servent à la fois à recommencer et à fabriquer.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l10_production_matiere_organique_p06_relier",
+            "type": "match",
+            "prompt": "La phase d'assimilation et l'importance de la photosynthèse : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Stroma",
+                "right": "Lieu de la phase sombre"
+              },
+              {
+                "left": "Trioses",
+                "right": "Sucres à trois carbones"
+              },
+              {
+                "left": "Devenir des trioses",
+                "right": "Glucides, lipides, protides et ribulose"
+              },
+              {
+                "left": "Dioxygène dégagé",
+                "right": "Sert à la respiration des êtres vivants"
+              }
+            ],
+            "explanation": "Dans le stroma, le CO₂ se fixe sur le ribulose diphosphate ; le sucre à six carbones obtenu donne deux trioses. Ceux-ci régénèrent le ribulose diphosphate (cycle de Calvin) et servent à fabriquer glucides, lipides et protides. La photosynthèse nourrit les êtres vivants et leur fournit l'oxygène : $\\mathrm{6CO_2 + 6H_2O \\to C_6H_{12}O_6 + 6O_2}$."
+          }
         }
       ],
       "exercises": [
@@ -1174,6 +1486,30 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La conclusion cite la nourriture des êtres vivants, l’oxygène pour la respiration et la purification de l’air."
+        },
+        {
+          "id": "premiere_d_svt_l10_production_matiere_organique_p06_relier",
+          "type": "match",
+          "prompt": "La phase d'assimilation et l'importance de la photosynthèse : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Stroma",
+              "right": "Lieu de la phase sombre"
+            },
+            {
+              "left": "Trioses",
+              "right": "Sucres à trois carbones"
+            },
+            {
+              "left": "Devenir des trioses",
+              "right": "Glucides, lipides, protides et ribulose"
+            },
+            {
+              "left": "Dioxygène dégagé",
+              "right": "Sert à la respiration des êtres vivants"
+            }
+          ],
+          "explanation": "Dans le stroma, le CO₂ se fixe sur le ribulose diphosphate ; le sucre à six carbones obtenu donne deux trioses. Ceux-ci régénèrent le ribulose diphosphate (cycle de Calvin) et servent à fabriquer glucides, lipides et protides. La photosynthèse nourrit les êtres vivants et leur fournit l'oxygène : $\\mathrm{6CO_2 + 6H_2O \\to C_6H_{12}O_6 + 6O_2}$."
         }
       ]
     }

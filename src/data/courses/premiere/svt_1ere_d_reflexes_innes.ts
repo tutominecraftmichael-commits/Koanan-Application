@@ -137,6 +137,38 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le réflexe inné se réalise sans l’intervention du cerveau : l’affirmation est fausse."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les caractères du réflexe inné",
+          "stepTheme": "Retenir : relier les caractères du réflexe inné",
+          "stepBadge": "Retenir : relier les caractères du réflexe inné",
+          "paragraphText": "Le réflexe inné se fait sans le cerveau, dès la naissance.\nAvant de continuer, vérifie que tu sais relier chaque mot à son sens, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l01_reflexes_innes_p01_relier",
+            "type": "match",
+            "prompt": "Les caractéristiques du réflexe inné : relie chaque mot à son sens.",
+            "pairs": [
+              {
+                "left": "Inéluctable",
+                "right": "On ne peut pas l'empêcher"
+              },
+              {
+                "left": "Stéréotypé",
+                "right": "Identique chez tous les individus"
+              },
+              {
+                "left": "Inné",
+                "right": "Présent dès la naissance, sans apprentissage"
+              },
+              {
+                "left": "Stimulus absolu",
+                "right": "Excitant qui déclenche le réflexe"
+              }
+            ],
+            "explanation": "Le réflexe inné est une réaction musculaire brusque, automatique, inéluctable (impossible à empêcher) et stéréotypée (la même chez tous). Il est présent dès la naissance, sans apprentissage, est déclenché par un stimulus absolu et ne fait pas intervenir le cerveau."
+          }
         }
       ],
       "exercises": [
@@ -204,6 +236,30 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le réflexe inné se réalise sans l’intervention du cerveau : l’affirmation est fausse."
+        },
+        {
+          "id": "premiere_d_svt_l01_reflexes_innes_p01_relier",
+          "type": "match",
+          "prompt": "Les caractéristiques du réflexe inné : relie chaque mot à son sens.",
+          "pairs": [
+            {
+              "left": "Inéluctable",
+              "right": "On ne peut pas l'empêcher"
+            },
+            {
+              "left": "Stéréotypé",
+              "right": "Identique chez tous les individus"
+            },
+            {
+              "left": "Inné",
+              "right": "Présent dès la naissance, sans apprentissage"
+            },
+            {
+              "left": "Stimulus absolu",
+              "right": "Excitant qui déclenche le réflexe"
+            }
+          ],
+          "explanation": "Le réflexe inné est une réaction musculaire brusque, automatique, inéluctable (impossible à empêcher) et stéréotypée (la même chez tous). Il est présent dès la naissance, sans apprentissage, est déclenché par un stimulus absolu et ne fait pas intervenir le cerveau."
         }
       ]
     },
@@ -331,6 +387,38 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Conclusion de la leçon : les mouvements réflexes innés sont effectués de manière inconsciente."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'expérience de la grenouille spinale",
+          "stepTheme": "Retenir : relier l'expérience de la grenouille spinale",
+          "stepBadge": "Retenir : relier l'expérience de la grenouille spinale",
+          "paragraphText": "Sans cerveau, la grenouille retire quand même sa patte.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l01_reflexes_innes_p02_relier",
+            "type": "match",
+            "prompt": "Grenouille spinale et solutions acidulées : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Grenouille spinale",
+                "right": "Encéphale détruit, moelle intacte"
+              },
+              {
+                "left": "Solution acidulée peu concentrée",
+                "right": "La patte ne bouge pas"
+              },
+              {
+                "left": "Solution acidulée plus concentrée",
+                "right": "Retrait brusque de la patte"
+              },
+              {
+                "left": "Conclusion de l'expérience",
+                "right": "Le réflexe est inconscient"
+              }
+            ],
+            "explanation": "Une grenouille spinale a l'encéphale détruit mais la moelle épinière intacte. Avec une solution acidulée faible, elle ne réagit pas ; au-delà d'un seuil, elle retire brusquement la patte. Le réflexe se fait donc sans cerveau, de façon inconsciente : c'est un réflexe inné."
+          }
         }
       ],
       "exercises": [
@@ -398,6 +486,30 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Conclusion de la leçon : les mouvements réflexes innés sont effectués de manière inconsciente."
+        },
+        {
+          "id": "premiere_d_svt_l01_reflexes_innes_p02_relier",
+          "type": "match",
+          "prompt": "Grenouille spinale et solutions acidulées : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Grenouille spinale",
+              "right": "Encéphale détruit, moelle intacte"
+            },
+            {
+              "left": "Solution acidulée peu concentrée",
+              "right": "La patte ne bouge pas"
+            },
+            {
+              "left": "Solution acidulée plus concentrée",
+              "right": "Retrait brusque de la patte"
+            },
+            {
+              "left": "Conclusion de l'expérience",
+              "right": "Le réflexe est inconscient"
+            }
+          ],
+          "explanation": "Une grenouille spinale a l'encéphale détruit mais la moelle épinière intacte. Avec une solution acidulée faible, elle ne réagit pas ; au-delà d'un seuil, elle retire brusquement la patte. Le réflexe se fait donc sans cerveau, de façon inconsciente : c'est un réflexe inné."
         }
       ]
     },
@@ -525,6 +637,38 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le muscle se contracte quand le message arrive : c’est l’effecteur du réflexe."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les organes du réflexe",
+          "stepTheme": "Retenir : relier les organes du réflexe",
+          "stepBadge": "Retenir : relier les organes du réflexe",
+          "paragraphText": "Chaque expérience supprime un organe pour révéler son rôle.\nAvant de continuer, vérifie que tu sais relier chaque expérience à l'organe qu'elle révèle, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l01_reflexes_innes_p03_relier",
+            "type": "match",
+            "prompt": "Grenouille spinale : relie chaque expérience à l'organe du réflexe qu'elle met en évidence.",
+            "pairs": [
+              {
+                "left": "Peau anesthésiée à l'éther",
+                "right": "Récepteur"
+              },
+              {
+                "left": "Section du nerf sciatique",
+                "right": "Conducteur"
+              },
+              {
+                "left": "Destruction de la moelle épinière",
+                "right": "Centre nerveux"
+              },
+              {
+                "left": "Contraction qui retire la patte",
+                "right": "Effecteur"
+              }
+            ],
+            "explanation": "La peau insensibilisée par l'éther ne déclenche plus le réflexe : la peau est le récepteur (l'effet de l'éther passe en 15 minutes). Sans nerf sciatique, plus de réflexe : c'est le conducteur. Sans moelle épinière, plus de réflexe : c'est le centre nerveux. Le muscle qui se contracte est l'effecteur."
+          }
         }
       ],
       "exercises": [
@@ -592,6 +736,30 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le muscle se contracte quand le message arrive : c’est l’effecteur du réflexe."
+        },
+        {
+          "id": "premiere_d_svt_l01_reflexes_innes_p03_relier",
+          "type": "match",
+          "prompt": "Grenouille spinale : relie chaque expérience à l'organe du réflexe qu'elle met en évidence.",
+          "pairs": [
+            {
+              "left": "Peau anesthésiée à l'éther",
+              "right": "Récepteur"
+            },
+            {
+              "left": "Section du nerf sciatique",
+              "right": "Conducteur"
+            },
+            {
+              "left": "Destruction de la moelle épinière",
+              "right": "Centre nerveux"
+            },
+            {
+              "left": "Contraction qui retire la patte",
+              "right": "Effecteur"
+            }
+          ],
+          "explanation": "La peau insensibilisée par l'éther ne déclenche plus le réflexe : la peau est le récepteur (l'effet de l'éther passe en 15 minutes). Sans nerf sciatique, plus de réflexe : c'est le conducteur. Sans moelle épinière, plus de réflexe : c'est le centre nerveux. Le muscle qui se contracte est l'effecteur."
         }
       ]
     },
@@ -719,6 +887,38 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L’ordre de la leçon : récepteur, conducteur sensitif, centre nerveux, conducteur moteur, effecteur."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'arc réflexe",
+          "stepTheme": "Retenir : relier l'arc réflexe",
+          "stepBadge": "Retenir : relier l'arc réflexe",
+          "paragraphText": "Le sensitif va vers le centre, le moteur en repart.\nAvant de continuer, vérifie que tu sais relier chaque élément à son rôle, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l01_reflexes_innes_p04_relier",
+            "type": "match",
+            "prompt": "L'arc réflexe et l'influx nerveux : relie chaque élément à son rôle.",
+            "pairs": [
+              {
+                "left": "Influx nerveux",
+                "right": "Message électrique parcourant les neurones"
+              },
+              {
+                "left": "Nerf sensitif",
+                "right": "Du récepteur au centre nerveux"
+              },
+              {
+                "left": "Nerf moteur",
+                "right": "Du centre nerveux à l'effecteur"
+              },
+              {
+                "left": "Arc réflexe",
+                "right": "Trajet complet de l'influx"
+              }
+            ],
+            "explanation": "Excité, le récepteur fait naître un influx nerveux. Le nerf sensitif le conduit jusqu'au centre nerveux (la moelle épinière), puis le nerf moteur le conduit jusqu'à l'effecteur (le muscle). Ce trajet récepteur → conducteur sensitif → centre → conducteur moteur → effecteur est l'arc réflexe."
+          }
         }
       ],
       "exercises": [
@@ -786,6 +986,30 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L’ordre de la leçon : récepteur, conducteur sensitif, centre nerveux, conducteur moteur, effecteur."
+        },
+        {
+          "id": "premiere_d_svt_l01_reflexes_innes_p04_relier",
+          "type": "match",
+          "prompt": "L'arc réflexe et l'influx nerveux : relie chaque élément à son rôle.",
+          "pairs": [
+            {
+              "left": "Influx nerveux",
+              "right": "Message électrique parcourant les neurones"
+            },
+            {
+              "left": "Nerf sensitif",
+              "right": "Du récepteur au centre nerveux"
+            },
+            {
+              "left": "Nerf moteur",
+              "right": "Du centre nerveux à l'effecteur"
+            },
+            {
+              "left": "Arc réflexe",
+              "right": "Trajet complet de l'influx"
+            }
+          ],
+          "explanation": "Excité, le récepteur fait naître un influx nerveux. Le nerf sensitif le conduit jusqu'au centre nerveux (la moelle épinière), puis le nerf moteur le conduit jusqu'à l'effecteur (le muscle). Ce trajet récepteur → conducteur sensitif → centre → conducteur moteur → effecteur est l'arc réflexe."
         }
       ]
     },
@@ -913,6 +1137,38 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C’est le texte même de la conclusion générale de la leçon."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le réflexe rotulien",
+          "stepTheme": "Retenir : relier le réflexe rotulien",
+          "stepBadge": "Retenir : relier le réflexe rotulien",
+          "paragraphText": "La méthode d'analyse est la même pour tous les réflexes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l01_reflexes_innes_p05_relier",
+            "type": "match",
+            "prompt": "Le médecin frappe sous la rotule d'un élève assis : la jambe se projette en avant. Relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Choc sous la rotule",
+                "right": "Stimulus"
+              },
+              {
+                "left": "Jambe projetée en avant",
+                "right": "Réponse réflexe"
+              },
+              {
+                "left": "Muscle de la cuisse",
+                "right": "Effecteur"
+              },
+              {
+                "left": "Réponse identique à chaque choc",
+                "right": "Réflexe stéréotypé"
+              }
+            ],
+            "explanation": "Le choc du marteau est le stimulus ; la jambe projetée en avant est la réponse, involontaire et toujours la même : c'est un réflexe inné, le réflexe rotulien. Pour l'analyser : le nommer, citer ses caractères, identifier les organes (récepteur, conducteurs, centre nerveux, muscle effecteur), puis décrire l'arc réflexe."
+          }
         }
       ],
       "exercises": [
@@ -980,6 +1236,30 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C’est le texte même de la conclusion générale de la leçon."
+        },
+        {
+          "id": "premiere_d_svt_l01_reflexes_innes_p05_relier",
+          "type": "match",
+          "prompt": "Le médecin frappe sous la rotule d'un élève assis : la jambe se projette en avant. Relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Choc sous la rotule",
+              "right": "Stimulus"
+            },
+            {
+              "left": "Jambe projetée en avant",
+              "right": "Réponse réflexe"
+            },
+            {
+              "left": "Muscle de la cuisse",
+              "right": "Effecteur"
+            },
+            {
+              "left": "Réponse identique à chaque choc",
+              "right": "Réflexe stéréotypé"
+            }
+          ],
+          "explanation": "Le choc du marteau est le stimulus ; la jambe projetée en avant est la réponse, involontaire et toujours la même : c'est un réflexe inné, le réflexe rotulien. Pour l'analyser : le nommer, citer ses caractères, identifier les organes (récepteur, conducteurs, centre nerveux, muscle effecteur), puis décrire l'arc réflexe."
         }
       ]
     }
