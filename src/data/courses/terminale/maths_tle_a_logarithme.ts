@@ -171,6 +171,38 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Faux : la dérivée de $\\ln$ est $x \\mapsto \\frac{1}{x}$, et non l'inverse."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la définition de ln",
+          "stepTheme": "Retenir : relier la définition de ln",
+          "stepBadge": "Retenir : relier la définition de ln",
+          "paragraphText": "La fonction logarithme népérien est définie par sa dérivée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p01_relier",
+            "type": "match",
+            "prompt": "Définition de la fonction logarithme népérien : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ensemble de définition de ln",
+                "right": "$]0 ; +\\infty[$"
+              },
+              {
+                "left": "$\\ln'(x)$",
+                "right": "$\\frac{1}{x}$"
+              },
+              {
+                "left": "$\\ln 1$",
+                "right": "$0$"
+              },
+              {
+                "left": "$\\ln$ d'un nombre négatif",
+                "right": "N'existe pas"
+              }
+            ],
+            "explanation": "ln est la fonction de dérivée $\\frac{1}{x}$ sur $]0 ; +\\infty[$ qui s'annule en $1$. Elle n'est définie que pour les nombres strictement positifs : le logarithme d'un nombre négatif n'existe pas."
+          }
         }
       ],
       "exercises": [
@@ -251,6 +283,30 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Faux : la dérivée de $\\ln$ est $x \\mapsto \\frac{1}{x}$, et non l'inverse."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p01_relier",
+          "type": "match",
+          "prompt": "Définition de la fonction logarithme népérien : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ensemble de définition de ln",
+              "right": "$]0 ; +\\infty[$"
+            },
+            {
+              "left": "$\\ln'(x)$",
+              "right": "$\\frac{1}{x}$"
+            },
+            {
+              "left": "$\\ln 1$",
+              "right": "$0$"
+            },
+            {
+              "left": "$\\ln$ d'un nombre négatif",
+              "right": "N'existe pas"
+            }
+          ],
+          "explanation": "ln est la fonction de dérivée $\\frac{1}{x}$ sur $]0 ; +\\infty[$ qui s'annule en $1$. Elle n'est définie que pour les nombres strictement positifs : le logarithme d'un nombre négatif n'existe pas."
         }
       ]
     },
@@ -407,6 +463,38 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "$4 \\ln 5 = \\ln(5^4) = \\ln(625)$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les propriétés de ln",
+          "stepTheme": "Retenir : relier les propriétés de ln",
+          "stepBadge": "Retenir : relier les propriétés de ln",
+          "paragraphText": "Le logarithme transforme les produits en sommes.\nAvant de continuer, vérifie que tu sais relier chaque expression à sa forme développée, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p02_relier",
+            "type": "match",
+            "prompt": "Propriétés algébriques de ln, pour $a > 0$ et $b > 0$ : relie chaque expression à sa forme développée.",
+            "pairs": [
+              {
+                "left": "$\\ln(a \\times b)$",
+                "right": "$\\ln a + \\ln b$"
+              },
+              {
+                "left": "$\\ln\\left(\\frac{a}{b}\\right)$",
+                "right": "$\\ln a - \\ln b$"
+              },
+              {
+                "left": "$\\ln(a^n)$",
+                "right": "$n \\ln a$"
+              },
+              {
+                "left": "$\\ln(\\sqrt{a})$",
+                "right": "$\\frac{1}{2} \\ln a$"
+              }
+            ],
+            "explanation": "ln transforme un produit en somme, un quotient en différence et une puissance en produit : $\\ln(a^n) = n \\ln a$, et $\\ln(\\sqrt{a}) = \\frac{1}{2} \\ln a$. Il n'existe aucune formule pour le logarithme d'une somme."
+          }
         }
       ],
       "exercises": [
@@ -487,6 +575,30 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "$4 \\ln 5 = \\ln(5^4) = \\ln(625)$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p02_relier",
+          "type": "match",
+          "prompt": "Propriétés algébriques de ln, pour $a > 0$ et $b > 0$ : relie chaque expression à sa forme développée.",
+          "pairs": [
+            {
+              "left": "$\\ln(a \\times b)$",
+              "right": "$\\ln a + \\ln b$"
+            },
+            {
+              "left": "$\\ln\\left(\\frac{a}{b}\\right)$",
+              "right": "$\\ln a - \\ln b$"
+            },
+            {
+              "left": "$\\ln(a^n)$",
+              "right": "$n \\ln a$"
+            },
+            {
+              "left": "$\\ln(\\sqrt{a})$",
+              "right": "$\\frac{1}{2} \\ln a$"
+            }
+          ],
+          "explanation": "ln transforme un produit en somme, un quotient en différence et une puissance en produit : $\\ln(a^n) = n \\ln a$, et $\\ln(\\sqrt{a}) = \\frac{1}{2} \\ln a$. Il n'existe aucune formule pour le logarithme d'une somme."
         }
       ]
     },
@@ -664,6 +776,38 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "On dérive terme à terme : la dérivée de $2x$ est $2$ et celle de $\\ln x$ est $\\frac{1}{x}$, donc $f'(x) = 2 + \\frac{1}{x}$, strictement positive."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les limites de ln",
+          "stepTheme": "Retenir : relier les limites de ln",
+          "stepBadge": "Retenir : relier les limites de ln",
+          "paragraphText": "La fonction ln a quatre limites de référence.\nAvant de continuer, vérifie que tu sais relier chaque limite à sa valeur, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p03_relier",
+            "type": "match",
+            "prompt": "Limites de la fonction logarithme népérien : relie chaque limite à sa valeur.",
+            "pairs": [
+              {
+                "left": "$\\lim_{x \\to +\\infty} \\ln x$",
+                "right": "$+\\infty$"
+              },
+              {
+                "left": "$\\lim_{x \\to 0^+} \\ln x$",
+                "right": "$-\\infty$"
+              },
+              {
+                "left": "$\\lim_{x \\to 0^+} x \\ln x$",
+                "right": "$0$"
+              },
+              {
+                "left": "$\\lim_{x \\to +\\infty} \\frac{\\ln x}{x}$",
+                "right": "$0$ aussi"
+              }
+            ],
+            "explanation": "ln tend vers $+\\infty$ en $+\\infty$ et vers $-\\infty$ en $0^+$. En $0^+$, $x \\ln x$ tend vers $0$ ; en $+\\infty$, $\\frac{\\ln x}{x}$ tend vers $0$. ln est strictement croissante car $\\frac{1}{x} > 0$."
+          }
         }
       ],
       "exercises": [
@@ -757,6 +901,30 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "On dérive terme à terme : la dérivée de $2x$ est $2$ et celle de $\\ln x$ est $\\frac{1}{x}$, donc $f'(x) = 2 + \\frac{1}{x}$, strictement positive."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p03_relier",
+          "type": "match",
+          "prompt": "Limites de la fonction logarithme népérien : relie chaque limite à sa valeur.",
+          "pairs": [
+            {
+              "left": "$\\lim_{x \\to +\\infty} \\ln x$",
+              "right": "$+\\infty$"
+            },
+            {
+              "left": "$\\lim_{x \\to 0^+} \\ln x$",
+              "right": "$-\\infty$"
+            },
+            {
+              "left": "$\\lim_{x \\to 0^+} x \\ln x$",
+              "right": "$0$"
+            },
+            {
+              "left": "$\\lim_{x \\to +\\infty} \\frac{\\ln x}{x}$",
+              "right": "$0$ aussi"
+            }
+          ],
+          "explanation": "ln tend vers $+\\infty$ en $+\\infty$ et vers $-\\infty$ en $0^+$. En $0^+$, $x \\ln x$ tend vers $0$ ; en $+\\infty$, $\\frac{\\ln x}{x}$ tend vers $0$. ln est strictement croissante car $\\frac{1}{x} > 0$."
         }
       ]
     },
@@ -934,6 +1102,38 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "$\\ln(2x - 3) < 1$ équivaut à $2x - 3 < e$, donc $x < \\frac{3 + e}{2}$ ; avec $V$, $S_{\\mathbb{R}} = ]\\frac{3}{2} ; \\frac{3 + e}{2}[$."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les équations avec ln",
+          "stepTheme": "Retenir : relier les équations avec ln",
+          "stepBadge": "Retenir : relier les équations avec ln",
+          "paragraphText": "Résoudre une équation avec ln commence toujours par la même étape.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p04_relier",
+            "type": "match",
+            "prompt": "Équations et inéquations avec ln : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Première étape",
+                "right": "Ensemble de validité"
+              },
+              {
+                "left": "$\\ln a = \\ln b$",
+                "right": "$a = b$, avec $a > 0$ et $b > 0$"
+              },
+              {
+                "left": "$\\ln x < 0$",
+                "right": "$0 < x < 1$"
+              },
+              {
+                "left": "$\\ln(e)$",
+                "right": "$1$"
+              }
+            ],
+            "explanation": "On commence par l'ensemble de validité (arguments strictement positifs). Ensuite, $\\ln a = \\ln b$ équivaut à $a = b$. $\\ln x$ est négatif pour $0 < x < 1$, et $\\ln(e) = 1$ permet d'écrire $1 = \\ln e$."
+          }
         }
       ],
       "exercises": [
@@ -1027,6 +1227,30 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "$\\ln(2x - 3) < 1$ équivaut à $2x - 3 < e$, donc $x < \\frac{3 + e}{2}$ ; avec $V$, $S_{\\mathbb{R}} = ]\\frac{3}{2} ; \\frac{3 + e}{2}[$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p04_relier",
+          "type": "match",
+          "prompt": "Équations et inéquations avec ln : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Première étape",
+              "right": "Ensemble de validité"
+            },
+            {
+              "left": "$\\ln a = \\ln b$",
+              "right": "$a = b$, avec $a > 0$ et $b > 0$"
+            },
+            {
+              "left": "$\\ln x < 0$",
+              "right": "$0 < x < 1$"
+            },
+            {
+              "left": "$\\ln(e)$",
+              "right": "$1$"
+            }
+          ],
+          "explanation": "On commence par l'ensemble de validité (arguments strictement positifs). Ensuite, $\\ln a = \\ln b$ équivaut à $a = b$. $\\ln x$ est négatif pour $0 < x < 1$, et $\\ln(e) = 1$ permet d'écrire $1 = \\ln e$."
         }
       ]
     },
@@ -1183,6 +1407,38 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "C'est l'hypothèse énoncée dans la leçon, pour la dérivée de $\\ln(u)$ comme pour ses primitives."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier dérivée et primitives de ln",
+          "stepTheme": "Retenir : relier dérivée et primitives de ln",
+          "stepBadge": "Retenir : relier dérivée et primitives de ln",
+          "paragraphText": "Le logarithme d'une fonction se dérive et se primitive avec une même forme.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p05_relier",
+            "type": "match",
+            "prompt": "Dérivée de $\\ln(u)$ et primitives liées à ln : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Dérivée de $\\ln(u)$",
+                "right": "$\\frac{u'}{u}$"
+              },
+              {
+                "left": "Primitive de $\\frac{u'}{u}$",
+                "right": "$\\ln(u) + \\alpha$"
+              },
+              {
+                "left": "Dérivée de $\\ln(5x + 2)$",
+                "right": "$\\frac{5}{5x + 2}$"
+              },
+              {
+                "left": "Condition sur $u$",
+                "right": "Strictement positive"
+              }
+            ],
+            "explanation": "Si $u$ est dérivable et strictement positive, $(\\ln u)' = \\frac{u'}{u}$ : pour $\\ln(5x + 2)$, on obtient $\\frac{5}{5x + 2}$. Inversement, $\\frac{u'}{u}$ a pour primitives $\\ln(u) + \\alpha$."
+          }
         }
       ],
       "exercises": [
@@ -1263,6 +1519,30 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "C'est l'hypothèse énoncée dans la leçon, pour la dérivée de $\\ln(u)$ comme pour ses primitives."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p05_relier",
+          "type": "match",
+          "prompt": "Dérivée de $\\ln(u)$ et primitives liées à ln : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Dérivée de $\\ln(u)$",
+              "right": "$\\frac{u'}{u}$"
+            },
+            {
+              "left": "Primitive de $\\frac{u'}{u}$",
+              "right": "$\\ln(u) + \\alpha$"
+            },
+            {
+              "left": "Dérivée de $\\ln(5x + 2)$",
+              "right": "$\\frac{5}{5x + 2}$"
+            },
+            {
+              "left": "Condition sur $u$",
+              "right": "Strictement positive"
+            }
+          ],
+          "explanation": "Si $u$ est dérivable et strictement positive, $(\\ln u)' = \\frac{u'}{u}$ : pour $\\ln(5x + 2)$, on obtient $\\frac{5}{5x + 2}$. Inversement, $\\frac{u'}{u}$ a pour primitives $\\ln(u) + \\alpha$."
         }
       ]
     }

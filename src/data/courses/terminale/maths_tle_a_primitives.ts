@@ -165,6 +165,38 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le terme $x^3$ produit $3x^2$ à la dérivation : la dérivée de $P$ dépasse $f$ et $P$ n'est pas une primitive."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la notion de primitive",
+          "stepTheme": "Retenir : relier la notion de primitive",
+          "stepBadge": "Retenir : relier la notion de primitive",
+          "paragraphText": "Une primitive se reconnaît à sa dérivée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p01_relier",
+            "type": "match",
+            "prompt": "Notion de primitive, avec $f(x) = 2x + 5$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$F$ primitive de $f$",
+                "right": "$F' = f$"
+              },
+              {
+                "left": "Toutes les primitives de $f$",
+                "right": "$F + c$, avec $c$ réel"
+              },
+              {
+                "left": "$x^2 + 5x - 7$",
+                "right": "Une primitive de $f$"
+              },
+              {
+                "left": "$x^2 + 5x + x^3$",
+                "right": "Pas une primitive de $f$"
+              }
+            ],
+            "explanation": "$F$ est une primitive de $f$ si $F' = f$ ; toutes les primitives sont alors de la forme $F + c$. La dérivée de $x^2 + 5x - 7$ est $2x + 5$ : c'est une primitive de $f$. Celle de $x^2 + 5x + x^3$ contient $3x^2$ en trop : ce n'en est pas une."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le terme $x^3$ produit $3x^2$ à la dérivation : la dérivée de $P$ dépasse $f$ et $P$ n'est pas une primitive."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p01_relier",
+          "type": "match",
+          "prompt": "Notion de primitive, avec $f(x) = 2x + 5$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$F$ primitive de $f$",
+              "right": "$F' = f$"
+            },
+            {
+              "left": "Toutes les primitives de $f$",
+              "right": "$F + c$, avec $c$ réel"
+            },
+            {
+              "left": "$x^2 + 5x - 7$",
+              "right": "Une primitive de $f$"
+            },
+            {
+              "left": "$x^2 + 5x + x^3$",
+              "right": "Pas une primitive de $f$"
+            }
+          ],
+          "explanation": "$F$ est une primitive de $f$ si $F' = f$ ; toutes les primitives sont alors de la forme $F + c$. La dérivée de $x^2 + 5x - 7$ est $2x + 5$ : c'est une primitive de $f$. Celle de $x^2 + 5x + x^3$ contient $3x^2$ en trop : ce n'en est pas une."
         }
       ]
     },
@@ -397,6 +453,38 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La constante se calcule : $H(-1) = 2 + c = 5$ donne $c = 3$, et non $c = 5$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la primitive sous condition",
+          "stepTheme": "Retenir : relier la primitive sous condition",
+          "stepBadge": "Retenir : relier la primitive sous condition",
+          "paragraphText": "Une condition initiale fixe la constante d'une primitive.\nAvant de continuer, vérifie que tu sais relier chaque étape à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p02_relier",
+            "type": "match",
+            "prompt": "Primitive $H$ de $g(x) = 2x - 1$ telle que $H(-1) = 5$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Forme générale de $H$",
+                "right": "$x^2 - x + c$"
+              },
+              {
+                "left": "Condition $H(-1) = 5$",
+                "right": "$2 + c = 5$"
+              },
+              {
+                "left": "Constante $c$",
+                "right": "$3$"
+              },
+              {
+                "left": "Sans condition initiale",
+                "right": "Une infinité de primitives"
+              }
+            ],
+            "explanation": "Les primitives de $g$ s'écrivent $H(x) = x^2 - x + c$. La condition $H(-1) = 5$ donne $1 + 1 + c = 5$, soit $c = 3$ : une seule primitive convient. Sans condition, il y en a une infinité."
+          }
         }
       ],
       "exercises": [
@@ -477,6 +565,30 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La constante se calcule : $H(-1) = 2 + c = 5$ donne $c = 3$, et non $c = 5$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p02_relier",
+          "type": "match",
+          "prompt": "Primitive $H$ de $g(x) = 2x - 1$ telle que $H(-1) = 5$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Forme générale de $H$",
+              "right": "$x^2 - x + c$"
+            },
+            {
+              "left": "Condition $H(-1) = 5$",
+              "right": "$2 + c = 5$"
+            },
+            {
+              "left": "Constante $c$",
+              "right": "$3$"
+            },
+            {
+              "left": "Sans condition initiale",
+              "right": "Une infinité de primitives"
+            }
+          ],
+          "explanation": "Les primitives de $g$ s'écrivent $H(x) = x^2 - x + c$. La condition $H(-1) = 5$ donne $1 + 1 + c = 5$, soit $c = 3$ : une seule primitive convient. Sans condition, il y en a une infinité."
         }
       ]
     },
@@ -641,6 +753,38 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Avec $n = 2$ : $\\frac{x^{2+1}}{2+1} + c = \\frac{1}{3} x^3 + c$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les primitives usuelles",
+          "stepTheme": "Retenir : relier les primitives usuelles",
+          "stepBadge": "Retenir : relier les primitives usuelles",
+          "paragraphText": "Les primitives des fonctions usuelles sont à connaître par cœur.\nAvant de continuer, vérifie que tu sais relier chaque fonction à ses primitives, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p03_relier",
+            "type": "match",
+            "prompt": "Primitives des fonctions usuelles : relie chaque fonction à ses primitives.",
+            "pairs": [
+              {
+                "left": "$x \\mapsto a$",
+                "right": "$x \\mapsto ax + c$"
+              },
+              {
+                "left": "$x \\mapsto x^n$",
+                "right": "$x \\mapsto \\frac{x^{n + 1}}{n + 1} + c$"
+              },
+              {
+                "left": "$x \\mapsto x^2$",
+                "right": "$x \\mapsto \\frac{1}{3} x^3 + c$"
+              },
+              {
+                "left": "Cas exclu pour $x^r$",
+                "right": "$r = -1$"
+              }
+            ],
+            "explanation": "Une constante $a$ a pour primitives $ax + c$. Pour $x^n$, on augmente l'exposant de $1$ et on divise par le nouvel exposant : $x^2$ donne $\\frac{1}{3} x^3 + c$. La formule pour $x^r$ exclut $r = -1$, qui annulerait le dénominateur."
+          }
         }
       ],
       "exercises": [
@@ -721,6 +865,30 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Avec $n = 2$ : $\\frac{x^{2+1}}{2+1} + c = \\frac{1}{3} x^3 + c$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p03_relier",
+          "type": "match",
+          "prompt": "Primitives des fonctions usuelles : relie chaque fonction à ses primitives.",
+          "pairs": [
+            {
+              "left": "$x \\mapsto a$",
+              "right": "$x \\mapsto ax + c$"
+            },
+            {
+              "left": "$x \\mapsto x^n$",
+              "right": "$x \\mapsto \\frac{x^{n + 1}}{n + 1} + c$"
+            },
+            {
+              "left": "$x \\mapsto x^2$",
+              "right": "$x \\mapsto \\frac{1}{3} x^3 + c$"
+            },
+            {
+              "left": "Cas exclu pour $x^r$",
+              "right": "$r = -1$"
+            }
+          ],
+          "explanation": "Une constante $a$ a pour primitives $ax + c$. Pour $x^n$, on augmente l'exposant de $1$ et on divise par le nouvel exposant : $x^2$ donne $\\frac{1}{3} x^3 + c$. La formule pour $x^r$ exclut $r = -1$, qui annulerait le dénominateur."
         }
       ]
     },
@@ -877,6 +1045,38 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Moins par moins donne plus : $\\left(-\\frac{5}{2}\\right) \\times \\left(-\\frac{1}{x}\\right) = \\frac{5}{2x}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier somme et produit par un réel",
+          "stepTheme": "Retenir : relier somme et produit par un réel",
+          "stepBadge": "Retenir : relier somme et produit par un réel",
+          "paragraphText": "Les primitives se combinent comme les fonctions.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p04_relier",
+            "type": "match",
+            "prompt": "Primitives d'une somme et d'un produit par un réel : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Primitive de $u + v$",
+                "right": "$U + V$"
+              },
+              {
+                "left": "Primitive de $a u$",
+                "right": "$a U$"
+              },
+              {
+                "left": "Primitive de $x^4 + x^3$",
+                "right": "$\\frac{x^5}{5} + \\frac{x^4}{4}$"
+              },
+              {
+                "left": "Primitive de $\\frac{1}{x^2}$",
+                "right": "$-\\frac{1}{x}$"
+              }
+            ],
+            "explanation": "Une primitive de $u + v$ est $U + V$, et une primitive de $au$ est $aU$. Ainsi $x^4 + x^3$ a pour primitive $\\frac{x^5}{5} + \\frac{x^4}{4}$. Attention au signe : une primitive de $\\frac{1}{x^2}$ est $-\\frac{1}{x}$."
+          }
         }
       ],
       "exercises": [
@@ -957,6 +1157,30 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Moins par moins donne plus : $\\left(-\\frac{5}{2}\\right) \\times \\left(-\\frac{1}{x}\\right) = \\frac{5}{2x}$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p04_relier",
+          "type": "match",
+          "prompt": "Primitives d'une somme et d'un produit par un réel : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Primitive de $u + v$",
+              "right": "$U + V$"
+            },
+            {
+              "left": "Primitive de $a u$",
+              "right": "$a U$"
+            },
+            {
+              "left": "Primitive de $x^4 + x^3$",
+              "right": "$\\frac{x^5}{5} + \\frac{x^4}{4}$"
+            },
+            {
+              "left": "Primitive de $\\frac{1}{x^2}$",
+              "right": "$-\\frac{1}{x}$"
+            }
+          ],
+          "explanation": "Une primitive de $u + v$ est $U + V$, et une primitive de $au$ est $aU$. Ainsi $x^4 + x^3$ a pour primitive $\\frac{x^5}{5} + \\frac{x^4}{4}$. Attention au signe : une primitive de $\\frac{1}{x^2}$ est $-\\frac{1}{x}$."
         }
       ]
     },
@@ -1113,6 +1337,38 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "$u$ est négative et il y a un facteur $-5$, d'où $x \\mapsto -5 \\ln(-3 + x) + c$, c'est-à-dire $-5 \\ln(x - 3) + c$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les formes composées",
+          "stepTheme": "Retenir : relier les formes composées",
+          "stepBadge": "Retenir : relier les formes composées",
+          "paragraphText": "Certaines fonctions se primitivent en reconnaissant une forme composée.\nAvant de continuer, vérifie que tu sais relier chaque forme à ses primitives, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p05_relier",
+            "type": "match",
+            "prompt": "Primitives de $u' u^m$ et de $\\frac{u'}{u}$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$u' u^m$, avec $m \\neq -1$",
+                "right": "$\\frac{u^{m + 1}}{m + 1}$"
+              },
+              {
+                "left": "$\\frac{u'}{u}$ avec $u > 0$",
+                "right": "$\\ln(u)$"
+              },
+              {
+                "left": "$\\frac{u'}{u}$ avec $u < 0$",
+                "right": "$\\ln(-u)$"
+              },
+              {
+                "left": "$2x(x^2 + 1)^8$",
+                "right": "$\\frac{(x^2 + 1)^9}{9}$"
+              }
+            ],
+            "explanation": "Une primitive de $u' u^m$ ($m \\neq -1$) est $\\frac{u^{m + 1}}{m + 1}$ : pour $2x(x^2 + 1)^8$, on obtient $\\frac{(x^2 + 1)^9}{9}$. Une primitive de $\\frac{u'}{u}$ est $\\ln(u)$ si $u > 0$, et $\\ln(-u)$ si $u < 0$."
+          }
         }
       ],
       "exercises": [
@@ -1193,6 +1449,30 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "$u$ est négative et il y a un facteur $-5$, d'où $x \\mapsto -5 \\ln(-3 + x) + c$, c'est-à-dire $-5 \\ln(x - 3) + c$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p05_relier",
+          "type": "match",
+          "prompt": "Primitives de $u' u^m$ et de $\\frac{u'}{u}$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$u' u^m$, avec $m \\neq -1$",
+              "right": "$\\frac{u^{m + 1}}{m + 1}$"
+            },
+            {
+              "left": "$\\frac{u'}{u}$ avec $u > 0$",
+              "right": "$\\ln(u)$"
+            },
+            {
+              "left": "$\\frac{u'}{u}$ avec $u < 0$",
+              "right": "$\\ln(-u)$"
+            },
+            {
+              "left": "$2x(x^2 + 1)^8$",
+              "right": "$\\frac{(x^2 + 1)^9}{9}$"
+            }
+          ],
+          "explanation": "Une primitive de $u' u^m$ ($m \\neq -1$) est $\\frac{u^{m + 1}}{m + 1}$ : pour $2x(x^2 + 1)^8$, on obtient $\\frac{(x^2 + 1)^9}{9}$. Une primitive de $\\frac{u'}{u}$ est $\\ln(u)$ si $u > 0$, et $\\ln(-u)$ si $u < 0$."
         }
       ]
     },
@@ -1345,6 +1625,38 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le facteur $2x + 3$ est exactement $u'$ pour $u(x) = x^2 + 3x - 1$ : les primitives sont $x \\mapsto e^{x^2 + 3x - 1} + c$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les primitives de $u' e^u$",
+          "stepTheme": "Retenir : relier les primitives de $u' e^u$",
+          "stepBadge": "Retenir : relier les primitives de $u' e^u$",
+          "paragraphText": "Devant une exponentielle composée, on vérifie le facteur placé devant.\nAvant de continuer, vérifie que tu sais relier chaque fonction à une primitive, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p06_relier",
+            "type": "match",
+            "prompt": "Primitives de la forme $u' e^u$ : relie chaque fonction à une de ses primitives.",
+            "pairs": [
+              {
+                "left": "$u' e^u$",
+                "right": "$e^u$"
+              },
+              {
+                "left": "$e^x$",
+                "right": "$e^x$ elle-même"
+              },
+              {
+                "left": "$4 e^{4x + 5}$",
+                "right": "$e^{4x + 5}$"
+              },
+              {
+                "left": "$u$ dans $4 e^{4x + 5}$",
+                "right": "$4x + 5$"
+              }
+            ],
+            "explanation": "$e^u$ est une primitive de $u' e^u$. Pour $e^x$, $u(x) = x$ et $u' = 1$ : $e^x$ est sa propre primitive. Pour $4 e^{4x + 5}$, $u(x) = 4x + 5$ et le facteur $4$ est bien $u'$ : une primitive est $e^{4x + 5}$."
+          }
         }
       ],
       "exercises": [
@@ -1425,6 +1737,30 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le facteur $2x + 3$ est exactement $u'$ pour $u(x) = x^2 + 3x - 1$ : les primitives sont $x \\mapsto e^{x^2 + 3x - 1} + c$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p06_relier",
+          "type": "match",
+          "prompt": "Primitives de la forme $u' e^u$ : relie chaque fonction à une de ses primitives.",
+          "pairs": [
+            {
+              "left": "$u' e^u$",
+              "right": "$e^u$"
+            },
+            {
+              "left": "$e^x$",
+              "right": "$e^x$ elle-même"
+            },
+            {
+              "left": "$4 e^{4x + 5}$",
+              "right": "$e^{4x + 5}$"
+            },
+            {
+              "left": "$u$ dans $4 e^{4x + 5}$",
+              "right": "$4x + 5$"
+            }
+          ],
+          "explanation": "$e^u$ est une primitive de $u' e^u$. Pour $e^x$, $u(x) = x$ et $u' = 1$ : $e^x$ est sa propre primitive. Pour $4 e^{4x + 5}$, $u(x) = 4x + 5$ et le facteur $4$ est bien $u'$ : une primitive est $e^{4x + 5}$."
         }
       ]
     },
@@ -1581,6 +1917,38 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Par définition, $[F(x)]_a^b = F(b) - F(a)$ : borne supérieure moins borne inférieure."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'intégrale",
+          "stepTheme": "Retenir : relier l'intégrale",
+          "stepBadge": "Retenir : relier l'intégrale",
+          "paragraphText": "Une intégrale se calcule à partir d'une primitive.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p07_relier",
+            "type": "match",
+            "prompt": "Intégrale d'une fonction continue : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\int_a^b f(x) \\, dx$",
+                "right": "$F(b) - F(a)$"
+              },
+              {
+                "left": "$\\int_0^1 x^2 \\, dx$",
+                "right": "$\\frac{1}{3}$"
+              },
+              {
+                "left": "$\\int_0^1 z^2 \\, dz$",
+                "right": "La même valeur : variable muette"
+              },
+              {
+                "left": "Choix de la primitive $F$",
+                "right": "Ne change pas le résultat"
+              }
+            ],
+            "explanation": "L'intégrale de $a$ à $b$ vaut $F(b) - F(a)$, quelle que soit la primitive $F$ choisie, car la constante s'élimine. $\\int_0^1 x^2 \\, dx = \\frac{1}{3}$, et la lettre de la variable n'a pas d'importance : elle est muette."
+          }
         }
       ],
       "exercises": [
@@ -1661,6 +2029,30 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Par définition, $[F(x)]_a^b = F(b) - F(a)$ : borne supérieure moins borne inférieure."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p07_relier",
+          "type": "match",
+          "prompt": "Intégrale d'une fonction continue : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\int_a^b f(x) \\, dx$",
+              "right": "$F(b) - F(a)$"
+            },
+            {
+              "left": "$\\int_0^1 x^2 \\, dx$",
+              "right": "$\\frac{1}{3}$"
+            },
+            {
+              "left": "$\\int_0^1 z^2 \\, dz$",
+              "right": "La même valeur : variable muette"
+            },
+            {
+              "left": "Choix de la primitive $F$",
+              "right": "Ne change pas le résultat"
+            }
+          ],
+          "explanation": "L'intégrale de $a$ à $b$ vaut $F(b) - F(a)$, quelle que soit la primitive $F$ choisie, car la constante s'élimine. $\\int_0^1 x^2 \\, dx = \\frac{1}{3}$, et la lettre de la variable n'a pas d'importance : elle est muette."
         }
       ]
     },
@@ -1842,6 +2234,38 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La solution de la leçon : $\\frac{9}{2} \\times 4 = 18$ cm²."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier aires et intégrales",
+          "stepTheme": "Retenir : relier aires et intégrales",
+          "stepBadge": "Retenir : relier aires et intégrales",
+          "paragraphText": "Une intégrale permet de calculer une aire, à condition de bien gérer les unités.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p08_relier",
+            "type": "match",
+            "prompt": "Calcul d'aires avec $f(x) = 2x + 1$ entre $0$ et $5$, repère de $2$ cm sur $3$ cm : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\int_0^5 (2x + 1) \\, dx$",
+                "right": "$30$ u.a."
+              },
+              {
+                "left": "Unité d'aire du repère",
+                "right": "$2 \\times 3 = 6$ cm²"
+              },
+              {
+                "left": "Aire en cm²",
+                "right": "$180$ cm²"
+              },
+              {
+                "left": "Aire entre deux courbes, $f \\geq g$",
+                "right": "$\\int_a^b [f(x) - g(x)] \\, dx$"
+              }
+            ],
+            "explanation": "$\\int_0^5 (2x + 1) \\, dx = [x^2 + x]_0^5 = 30$ unités d'aire. L'unité d'aire vaut $2 \\times 3 = 6$ cm², donc l'aire vaut $30 \\times 6 = 180$ cm². Entre deux courbes avec $f \\geq g$, l'aire est $\\int_a^b [f(x) - g(x)] \\, dx$."
+          }
         }
       ],
       "exercises": [
@@ -1935,6 +2359,30 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La solution de la leçon : $\\frac{9}{2} \\times 4 = 18$ cm²."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p08_relier",
+          "type": "match",
+          "prompt": "Calcul d'aires avec $f(x) = 2x + 1$ entre $0$ et $5$, repère de $2$ cm sur $3$ cm : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\int_0^5 (2x + 1) \\, dx$",
+              "right": "$30$ u.a."
+            },
+            {
+              "left": "Unité d'aire du repère",
+              "right": "$2 \\times 3 = 6$ cm²"
+            },
+            {
+              "left": "Aire en cm²",
+              "right": "$180$ cm²"
+            },
+            {
+              "left": "Aire entre deux courbes, $f \\geq g$",
+              "right": "$\\int_a^b [f(x) - g(x)] \\, dx$"
+            }
+          ],
+          "explanation": "$\\int_0^5 (2x + 1) \\, dx = [x^2 + x]_0^5 = 30$ unités d'aire. L'unité d'aire vaut $2 \\times 3 = 6$ cm², donc l'aire vaut $30 \\times 6 = 180$ cm². Entre deux courbes avec $f \\geq g$, l'aire est $\\int_a^b [f(x) - g(x)] \\, dx$."
         }
       ]
     }

@@ -170,6 +170,38 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Les nombres pairs entre $1$ et $6$ sont $2$, $4$ et $6$ : $A = \\{2 ; 4 ; 6\\}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le vocabulaire de base",
+          "stepTheme": "Retenir : relier le vocabulaire de base",
+          "stepBadge": "Retenir : relier le vocabulaire de base",
+          "paragraphText": "Les probabilités utilisent un vocabulaire précis.\nAvant de continuer, vérifie que tu sais relier chaque mot à sa définition, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_probabilites_l02_probabilites_p01_relier",
+            "type": "match",
+            "prompt": "Expériences aléatoires, au lancer d'un dé : relie chaque mot à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Éventualité",
+                "right": "Un résultat possible"
+              },
+              {
+                "left": "Univers $\\Omega$",
+                "right": "Toutes les éventualités"
+              },
+              {
+                "left": "Événement",
+                "right": "Sous-ensemble de l'univers"
+              },
+              {
+                "left": "« Obtenir un nombre pair »",
+                "right": "$\\{2 ; 4 ; 6\\}$"
+              }
+            ],
+            "explanation": "Une éventualité est un résultat possible ; l'univers $\\Omega$ les regroupe toutes. Un événement est un sous-ensemble de l'univers : au lancer d'un dé, « obtenir un nombre pair » est $\\{2 ; 4 ; 6\\}$."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Les nombres pairs entre $1$ et $6$ sont $2$, $4$ et $6$ : $A = \\{2 ; 4 ; 6\\}$."
+        },
+        {
+          "id": "terminale_a1_maths_probabilites_l02_probabilites_p01_relier",
+          "type": "match",
+          "prompt": "Expériences aléatoires, au lancer d'un dé : relie chaque mot à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Éventualité",
+              "right": "Un résultat possible"
+            },
+            {
+              "left": "Univers $\\Omega$",
+              "right": "Toutes les éventualités"
+            },
+            {
+              "left": "Événement",
+              "right": "Sous-ensemble de l'univers"
+            },
+            {
+              "left": "« Obtenir un nombre pair »",
+              "right": "$\\{2 ; 4 ; 6\\}$"
+            }
+          ],
+          "explanation": "Une éventualité est un résultat possible ; l'univers $\\Omega$ les regroupe toutes. Un événement est un sous-ensemble de l'univers : au lancer d'un dé, « obtenir un nombre pair » est $\\{2 ; 4 ; 6\\}$."
         }
       ]
     },
@@ -413,6 +469,38 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le contraire de pair est impair : $\\bar{A} = \\{1 ; 3 ; 5\\}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les mots et les symboles",
+          "stepTheme": "Retenir : relier les mots et les symboles",
+          "stepBadge": "Retenir : relier les mots et les symboles",
+          "paragraphText": "Chaque mot du langage courant a un symbole en probabilités.\nAvant de continuer, vérifie que tu sais relier chaque mot à son symbole, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_probabilites_l02_probabilites_p02_relier",
+            "type": "match",
+            "prompt": "Vocabulaire des probabilités : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« $A$ et $B$ »",
+                "right": "$A \\cap B$"
+              },
+              {
+                "left": "« $A$ ou $B$ »",
+                "right": "$A \\cup B$"
+              },
+              {
+                "left": "Événements incompatibles",
+                "right": "$A \\cap B = \\emptyset$"
+              },
+              {
+                "left": "Événement impossible",
+                "right": "L'ensemble vide"
+              }
+            ],
+            "explanation": "« $A$ et $B$ » est l'intersection $A \\cap B$, « $A$ ou $B$ » la réunion $A \\cup B$. Deux événements sont incompatibles si $A \\cap B = \\emptyset$. L'événement impossible est l'ensemble vide. Incompatibles ne veut pas dire contraires."
+          }
         }
       ],
       "exercises": [
@@ -493,6 +581,30 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le contraire de pair est impair : $\\bar{A} = \\{1 ; 3 ; 5\\}$."
+        },
+        {
+          "id": "terminale_a1_maths_probabilites_l02_probabilites_p02_relier",
+          "type": "match",
+          "prompt": "Vocabulaire des probabilités : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« $A$ et $B$ »",
+              "right": "$A \\cap B$"
+            },
+            {
+              "left": "« $A$ ou $B$ »",
+              "right": "$A \\cup B$"
+            },
+            {
+              "left": "Événements incompatibles",
+              "right": "$A \\cap B = \\emptyset$"
+            },
+            {
+              "left": "Événement impossible",
+              "right": "L'ensemble vide"
+            }
+          ],
+          "explanation": "« $A$ et $B$ » est l'intersection $A \\cap B$, « $A$ ou $B$ » la réunion $A \\cup B$. Deux événements sont incompatibles si $A \\cap B = \\emptyset$. L'événement impossible est l'ensemble vide. Incompatibles ne veut pas dire contraires."
         }
       ]
     },
@@ -656,6 +768,38 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le contraire de la réunion a pour probabilité $1 - 0{,}7 = 0{,}3$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les propriétés d'une probabilité",
+          "stepTheme": "Retenir : relier les propriétés d'une probabilité",
+          "stepBadge": "Retenir : relier les propriétés d'une probabilité",
+          "paragraphText": "Une probabilité obéit à quelques règles.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_probabilites_l02_probabilites_p03_relier",
+            "type": "match",
+            "prompt": "Probabilité sur un ensemble fini : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$P(\\bar{A})$",
+                "right": "$1 - P(A)$"
+              },
+              {
+                "left": "$P(A \\cup B)$",
+                "right": "$P(A) + P(B) - P(A \\cap B)$"
+              },
+              {
+                "left": "Somme des probabilités élémentaires",
+                "right": "$1$"
+              },
+              {
+                "left": "Valeurs possibles de $P(A)$",
+                "right": "Entre $0$ et $1$"
+              }
+            ],
+            "explanation": "La somme des probabilités élémentaires vaut $1$ et toute probabilité est entre $0$ et $1$. $P(\\bar{A}) = 1 - P(A)$, et $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$, pour ne pas compter deux fois l'intersection."
+          }
         }
       ],
       "exercises": [
@@ -736,6 +880,30 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le contraire de la réunion a pour probabilité $1 - 0{,}7 = 0{,}3$."
+        },
+        {
+          "id": "terminale_a1_maths_probabilites_l02_probabilites_p03_relier",
+          "type": "match",
+          "prompt": "Probabilité sur un ensemble fini : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$P(\\bar{A})$",
+              "right": "$1 - P(A)$"
+            },
+            {
+              "left": "$P(A \\cup B)$",
+              "right": "$P(A) + P(B) - P(A \\cap B)$"
+            },
+            {
+              "left": "Somme des probabilités élémentaires",
+              "right": "$1$"
+            },
+            {
+              "left": "Valeurs possibles de $P(A)$",
+              "right": "Entre $0$ et $1$"
+            }
+          ],
+          "explanation": "La somme des probabilités élémentaires vaut $1$ et toute probabilité est entre $0$ et $1$. $P(\\bar{A}) = 1 - P(A)$, et $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$, pour ne pas compter deux fois l'intersection."
         }
       ]
     },
@@ -894,6 +1062,38 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Par le contraire : la probabilité vaut $1$ diminué de $\\frac{12650}{27405}$, soit $\\frac{14755}{27405} = \\frac{2951}{5481}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'équiprobabilité",
+          "stepTheme": "Retenir : relier l'équiprobabilité",
+          "stepBadge": "Retenir : relier l'équiprobabilité",
+          "paragraphText": "Dans une situation d'équiprobabilité, le calcul se fait en comptant.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_probabilites_l02_probabilites_p04_relier",
+            "type": "match",
+            "prompt": "L'équiprobabilité : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$P(A)$ en équiprobabilité",
+                "right": "$\\frac{\\text{card}(A)}{\\text{card}(\\Omega)}$"
+              },
+              {
+                "left": "Une face d'un dé équilibré",
+                "right": "$\\frac{1}{6}$"
+              },
+              {
+                "left": "« Indiscernables au toucher »",
+                "right": "Signal d'équiprobabilité"
+              },
+              {
+                "left": "Tirage simultané",
+                "right": "On compte avec les combinaisons"
+              }
+            ],
+            "explanation": "En équiprobabilité, $P(A)$ est le nombre de cas favorables divisé par le nombre de cas possibles ; chaque face d'un dé équilibré a la probabilité $\\frac{1}{6}$. Les mots « au hasard » ou « indiscernables au toucher » signalent l'équiprobabilité ; un tirage simultané se compte avec les combinaisons."
+          }
         }
       ],
       "exercises": [
@@ -974,6 +1174,30 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Par le contraire : la probabilité vaut $1$ diminué de $\\frac{12650}{27405}$, soit $\\frac{14755}{27405} = \\frac{2951}{5481}$."
+        },
+        {
+          "id": "terminale_a1_maths_probabilites_l02_probabilites_p04_relier",
+          "type": "match",
+          "prompt": "L'équiprobabilité : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$P(A)$ en équiprobabilité",
+              "right": "$\\frac{\\text{card}(A)}{\\text{card}(\\Omega)}$"
+            },
+            {
+              "left": "Une face d'un dé équilibré",
+              "right": "$\\frac{1}{6}$"
+            },
+            {
+              "left": "« Indiscernables au toucher »",
+              "right": "Signal d'équiprobabilité"
+            },
+            {
+              "left": "Tirage simultané",
+              "right": "On compte avec les combinaisons"
+            }
+          ],
+          "explanation": "En équiprobabilité, $P(A)$ est le nombre de cas favorables divisé par le nombre de cas possibles ; chaque face d'un dé équilibré a la probabilité $\\frac{1}{6}$. Les mots « au hasard » ou « indiscernables au toucher » signalent l'équiprobabilité ; un tirage simultané se compte avec les combinaisons."
         }
       ]
     },
@@ -1133,6 +1357,38 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Trois cas sur six pour chaque valeur : la loi donne $\\frac{1}{2}$ pour $0$ et $\\frac{1}{2}$ pour $1$, comme dans le tableau de la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier variable aléatoire et loi",
+          "stepTheme": "Retenir : relier variable aléatoire et loi",
+          "stepBadge": "Retenir : relier variable aléatoire et loi",
+          "paragraphText": "Une variable aléatoire associe un nombre à chaque issue.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_probabilites_l02_probabilites_p05_relier",
+            "type": "match",
+            "prompt": "Variable aléatoire et loi de probabilité : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Variable aléatoire $X$",
+                "right": "Fonction de $\\Omega$ dans $\\mathbb{R}$"
+              },
+              {
+                "left": "$\\Omega'$",
+                "right": "Ensemble des valeurs prises par $X$"
+              },
+              {
+                "left": "$p_1 + p_2 + \\dots + p_n$",
+                "right": "$1$"
+              },
+              {
+                "left": "$\\{X = x\\}$",
+                "right": "Issues dont l'image est $x$"
+              }
+            ],
+            "explanation": "Une variable aléatoire est une fonction de $\\Omega$ dans $\\mathbb{R}$ ; $\\Omega'$ est l'ensemble de ses valeurs. $\\{X = x\\}$ est l'ensemble des issues d'image $x$. La loi associe à chaque valeur sa probabilité, et ces probabilités totalisent $1$."
+          }
         }
       ],
       "exercises": [
@@ -1213,6 +1469,30 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Trois cas sur six pour chaque valeur : la loi donne $\\frac{1}{2}$ pour $0$ et $\\frac{1}{2}$ pour $1$, comme dans le tableau de la leçon."
+        },
+        {
+          "id": "terminale_a1_maths_probabilites_l02_probabilites_p05_relier",
+          "type": "match",
+          "prompt": "Variable aléatoire et loi de probabilité : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Variable aléatoire $X$",
+              "right": "Fonction de $\\Omega$ dans $\\mathbb{R}$"
+            },
+            {
+              "left": "$\\Omega'$",
+              "right": "Ensemble des valeurs prises par $X$"
+            },
+            {
+              "left": "$p_1 + p_2 + \\dots + p_n$",
+              "right": "$1$"
+            },
+            {
+              "left": "$\\{X = x\\}$",
+              "right": "Issues dont l'image est $x$"
+            }
+          ],
+          "explanation": "Une variable aléatoire est une fonction de $\\Omega$ dans $\\mathbb{R}$ ; $\\Omega'$ est l'ensemble de ses valeurs. $\\{X = x\\}$ est l'ensemble des issues d'image $x$. La loi associe à chaque valeur sa probabilité, et ces probabilités totalisent $1$."
         }
       ]
     },
@@ -1377,6 +1657,38 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La correction donne une espérance de $\\frac{270 + 2m}{10}$ ; la condition d'atteindre $45$ conduit à $m \\geq 90$, donc la valeur minimale est $90$ F."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier espérance et jeu",
+          "stepTheme": "Retenir : relier espérance et jeu",
+          "stepBadge": "Retenir : relier espérance et jeu",
+          "paragraphText": "L'espérance d'un gain permet de juger un jeu.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_probabilites_l02_probabilites_p06_relier",
+            "type": "match",
+            "prompt": "Espérance, variance et écart type d'un gain $X$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$E(X) > 0$",
+                "right": "Jeu favorable au joueur"
+              },
+              {
+                "left": "$E(X) = 0$",
+                "right": "Jeu équitable"
+              },
+              {
+                "left": "$E(X) < 0$",
+                "right": "Jeu défavorable"
+              },
+              {
+                "left": "Écart type $\\sigma$",
+                "right": "$\\sqrt{V(X)}$"
+              }
+            ],
+            "explanation": "$E(X) = p_1 x_1 + \\dots + p_n x_n$. Si $X$ est le gain du joueur, une espérance positive donne un jeu favorable, nulle un jeu équitable, négative un jeu défavorable. L'écart type est la racine carrée de la variance."
+          }
         }
       ],
       "exercises": [
@@ -1457,6 +1769,30 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La correction donne une espérance de $\\frac{270 + 2m}{10}$ ; la condition d'atteindre $45$ conduit à $m \\geq 90$, donc la valeur minimale est $90$ F."
+        },
+        {
+          "id": "terminale_a1_maths_probabilites_l02_probabilites_p06_relier",
+          "type": "match",
+          "prompt": "Espérance, variance et écart type d'un gain $X$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$E(X) > 0$",
+              "right": "Jeu favorable au joueur"
+            },
+            {
+              "left": "$E(X) = 0$",
+              "right": "Jeu équitable"
+            },
+            {
+              "left": "$E(X) < 0$",
+              "right": "Jeu défavorable"
+            },
+            {
+              "left": "Écart type $\\sigma$",
+              "right": "$\\sqrt{V(X)}$"
+            }
+          ],
+          "explanation": "$E(X) = p_1 x_1 + \\dots + p_n x_n$. Si $X$ est le gain du joueur, une espérance positive donne un jeu favorable, nulle un jeu équitable, négative un jeu défavorable. L'écart type est la racine carrée de la variance."
         }
       ]
     }
