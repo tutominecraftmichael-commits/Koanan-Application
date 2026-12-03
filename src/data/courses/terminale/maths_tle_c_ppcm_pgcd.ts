@@ -169,6 +169,38 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "48 est un multiple de 12 : $\\text{PPCM}(48 ; 12) = 48$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le PPCM",
+          "stepTheme": "Retenir : relier le PPCM",
+          "stepBadge": "Retenir : relier le PPCM",
+          "paragraphText": "Le PPCM est le plus petit multiple commun strictement positif.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p01_relier",
+            "type": "match",
+            "prompt": "Le PPCM de deux entiers : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\text{PPCM}(4 ; 6)$",
+                "right": "$12$"
+              },
+              {
+                "left": "$\\text{PPCM}(40 ; 60)$",
+                "right": "$120$"
+              },
+              {
+                "left": "$\\text{PPCM}(a ; b) = a$",
+                "right": "$a$ est un multiple de $b$"
+              },
+              {
+                "left": "Multiples communs à $a$ et $b$",
+                "right": "Les multiples du PPCM"
+              }
+            ],
+            "explanation": "Le PPCM est le plus petit multiple commun strictement positif : $\\text{PPCM}(4 ; 6) = 12$. $\\text{PPCM}(40 ; 60) = 20 \\times \\text{PPCM}(2 ; 3) = 120$. $\\text{PPCM}(a ; b) = a$ exactement quand $a$ est multiple de $b$. Les multiples communs à $a$ et $b$ sont les multiples du PPCM."
+          }
         }
       ],
       "exercises": [
@@ -249,6 +281,30 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "48 est un multiple de 12 : $\\text{PPCM}(48 ; 12) = 48$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p01_relier",
+          "type": "match",
+          "prompt": "Le PPCM de deux entiers : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\text{PPCM}(4 ; 6)$",
+              "right": "$12$"
+            },
+            {
+              "left": "$\\text{PPCM}(40 ; 60)$",
+              "right": "$120$"
+            },
+            {
+              "left": "$\\text{PPCM}(a ; b) = a$",
+              "right": "$a$ est un multiple de $b$"
+            },
+            {
+              "left": "Multiples communs à $a$ et $b$",
+              "right": "Les multiples du PPCM"
+            }
+          ],
+          "explanation": "Le PPCM est le plus petit multiple commun strictement positif : $\\text{PPCM}(4 ; 6) = 12$. $\\text{PPCM}(40 ; 60) = 20 \\times \\text{PPCM}(2 ; 3) = 120$. $\\text{PPCM}(a ; b) = a$ exactement quand $a$ est multiple de $b$. Les multiples communs à $a$ et $b$ sont les multiples du PPCM."
         }
       ]
     },
@@ -410,6 +466,38 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Un diviseur commun à n et n+1 divise leur différence, qui vaut 1 : le PGCD est donc 1."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le PGCD",
+          "stepTheme": "Retenir : relier le PGCD",
+          "stepBadge": "Retenir : relier le PGCD",
+          "paragraphText": "Le PGCD est le plus grand diviseur commun.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p02_relier",
+            "type": "match",
+            "prompt": "Le PGCD de deux entiers : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Algorithme d'Euclide",
+                "right": "Le dernier reste non nul"
+              },
+              {
+                "left": "$\\text{PGCD}(n ; n + 1)$",
+                "right": "$1$"
+              },
+              {
+                "left": "$\\text{PGCD}(36 ; 30)$",
+                "right": "$6$"
+              },
+              {
+                "left": "Diviseurs communs à $a$ et $b$",
+                "right": "Les diviseurs du PGCD"
+              }
+            ],
+            "explanation": "Dans l'algorithme d'Euclide, le PGCD est le dernier reste non nul. Deux entiers consécutifs sont premiers entre eux : $\\text{PGCD}(n ; n + 1) = 1$. $\\text{PGCD}(36 ; 30) = 6 \\times \\text{PGCD}(6 ; 5) = 6$. Les diviseurs communs à $a$ et $b$ sont les diviseurs du PGCD."
+          }
         }
       ],
       "exercises": [
@@ -490,6 +578,30 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Un diviseur commun à n et n+1 divise leur différence, qui vaut 1 : le PGCD est donc 1."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p02_relier",
+          "type": "match",
+          "prompt": "Le PGCD de deux entiers : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Algorithme d'Euclide",
+              "right": "Le dernier reste non nul"
+            },
+            {
+              "left": "$\\text{PGCD}(n ; n + 1)$",
+              "right": "$1$"
+            },
+            {
+              "left": "$\\text{PGCD}(36 ; 30)$",
+              "right": "$6$"
+            },
+            {
+              "left": "Diviseurs communs à $a$ et $b$",
+              "right": "Les diviseurs du PGCD"
+            }
+          ],
+          "explanation": "Dans l'algorithme d'Euclide, le PGCD est le dernier reste non nul. Deux entiers consécutifs sont premiers entre eux : $\\text{PGCD}(n ; n + 1) = 1$. $\\text{PGCD}(36 ; 30) = 6 \\times \\text{PGCD}(6 ; 5) = 6$. Les diviseurs communs à $a$ et $b$ sont les diviseurs du PGCD."
         }
       ]
     },
@@ -648,6 +760,38 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "25 et 7 sont premiers entre eux : on peut simplifier par 25. Comme 25 ≡ 4 (mod 7) et 100 ≡ 2 (mod 7), on obtient 4a ≡ 2 (mod 7), soit 2a ≡ 1 (mod 7), donc a ≡ 4 (mod 7)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier Bézout et Gauss",
+          "stepTheme": "Retenir : relier Bézout et Gauss",
+          "stepBadge": "Retenir : relier Bézout et Gauss",
+          "paragraphText": "Deux théorèmes servent pour les nombres premiers entre eux.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p03_relier",
+            "type": "match",
+            "prompt": "Nombres premiers entre eux : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Théorème de Bézout",
+                "right": "$\\text{PGCD}(a ; b) = 1 \\iff au + bv = 1$"
+              },
+              {
+                "left": "Théorème de Gauss",
+                "right": "$a \\mid bc$ et $\\text{PGCD}(a ; b) = 1$ : $a \\mid c$"
+              },
+              {
+                "left": "$a$, $b > 0$ premiers entre eux",
+                "right": "$\\text{PPCM}(a ; b) = ab$"
+              },
+              {
+                "left": "$25$ et $7$",
+                "right": "Premiers entre eux, $25$ non premier"
+              }
+            ],
+            "explanation": "Bézout : $a$ et $b$ sont premiers entre eux si et seulement s'il existe $u$, $v$ tels que $au + bv = 1$. Gauss : si $a$ divise $bc$ et est premier avec $b$, alors $a$ divise $c$. Pour $a$, $b$ positifs premiers entre eux, $\\text{PPCM}(a ; b) = ab$. Premiers entre eux ne veut pas dire premiers : $25$ et $7$ le montrent."
+          }
         }
       ],
       "exercises": [
@@ -728,6 +872,30 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "25 et 7 sont premiers entre eux : on peut simplifier par 25. Comme 25 ≡ 4 (mod 7) et 100 ≡ 2 (mod 7), on obtient 4a ≡ 2 (mod 7), soit 2a ≡ 1 (mod 7), donc a ≡ 4 (mod 7)."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p03_relier",
+          "type": "match",
+          "prompt": "Nombres premiers entre eux : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Théorème de Bézout",
+              "right": "$\\text{PGCD}(a ; b) = 1 \\iff au + bv = 1$"
+            },
+            {
+              "left": "Théorème de Gauss",
+              "right": "$a \\mid bc$ et $\\text{PGCD}(a ; b) = 1$ : $a \\mid c$"
+            },
+            {
+              "left": "$a$, $b > 0$ premiers entre eux",
+              "right": "$\\text{PPCM}(a ; b) = ab$"
+            },
+            {
+              "left": "$25$ et $7$",
+              "right": "Premiers entre eux, $25$ non premier"
+            }
+          ],
+          "explanation": "Bézout : $a$ et $b$ sont premiers entre eux si et seulement s'il existe $u$, $v$ tels que $au + bv = 1$. Gauss : si $a$ divise $bc$ et est premier avec $b$, alors $a$ divise $c$. Pour $a$, $b$ positifs premiers entre eux, $\\text{PPCM}(a ; b) = ab$. Premiers entre eux ne veut pas dire premiers : $25$ et $7$ le montrent."
         }
       ]
     },
@@ -886,6 +1054,38 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "3x = 5y : par Gauss, 3 divise y et 5 divise x, donc x = 5k et y = 3k. Les solutions sont (5k ; 3k)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier PPCM × PGCD et ax + by = c",
+          "stepTheme": "Retenir : relier PPCM × PGCD et ax + by = c",
+          "stepBadge": "Retenir : relier PPCM × PGCD et ax + by = c",
+          "paragraphText": "Le PGCD décide si une équation ax + by = c a des solutions.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p04_relier",
+            "type": "match",
+            "prompt": "Relation PPCM × PGCD et équations $ax + by = c$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\text{PPCM}(a ; b) \\times \\text{PGCD}(a ; b)$",
+                "right": "$|ab|$"
+              },
+              {
+                "left": "$\\text{PPCM}(18 ; 15)$",
+                "right": "$\\frac{18 \\times 15}{3} = 90$"
+              },
+              {
+                "left": "$ax + by = c$ a des solutions",
+                "right": "$\\text{PGCD}(a ; b)$ divise $c$"
+              },
+              {
+                "left": "$ax + by = 0$",
+                "right": "Toujours des solutions"
+              }
+            ],
+            "explanation": "Pour $a$, $b$ non nuls, $\\text{PPCM} \\times \\text{PGCD} = |ab|$ ; avec $\\text{PGCD}(18 ; 15) = 3$, on trouve $\\text{PPCM}(18 ; 15) = 90$. L'équation $ax + by = c$ a des solutions entières si et seulement si le PGCD divise $c$. L'équation homogène $ax + by = 0$ en a toujours, comme $(0 ; 0)$."
+          }
         }
       ],
       "exercises": [
@@ -966,6 +1166,30 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "3x = 5y : par Gauss, 3 divise y et 5 divise x, donc x = 5k et y = 3k. Les solutions sont (5k ; 3k)."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p04_relier",
+          "type": "match",
+          "prompt": "Relation PPCM × PGCD et équations $ax + by = c$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\text{PPCM}(a ; b) \\times \\text{PGCD}(a ; b)$",
+              "right": "$|ab|$"
+            },
+            {
+              "left": "$\\text{PPCM}(18 ; 15)$",
+              "right": "$\\frac{18 \\times 15}{3} = 90$"
+            },
+            {
+              "left": "$ax + by = c$ a des solutions",
+              "right": "$\\text{PGCD}(a ; b)$ divise $c$"
+            },
+            {
+              "left": "$ax + by = 0$",
+              "right": "Toujours des solutions"
+            }
+          ],
+          "explanation": "Pour $a$, $b$ non nuls, $\\text{PPCM} \\times \\text{PGCD} = |ab|$ ; avec $\\text{PGCD}(18 ; 15) = 3$, on trouve $\\text{PPCM}(18 ; 15) = 90$. L'équation $ax + by = c$ a des solutions entières si et seulement si le PGCD divise $c$. L'équation homogène $ax + by = 0$ en a toujours, comme $(0 ; 0)$."
         }
       ]
     },
@@ -1119,6 +1343,38 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Les solutions forment la classe de 4 modulo 5 : x ≡ 4 [5], soit x = 4, 9, 14, … et aussi −1, −6, …"
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les équations ax ≡ b [n]",
+          "stepTheme": "Retenir : relier les équations ax ≡ b [n]",
+          "stepBadge": "Retenir : relier les équations ax ≡ b [n]",
+          "paragraphText": "Une équation de congruence n'a pas toujours de solution.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p05_relier",
+            "type": "match",
+            "prompt": "Équations $ax \\equiv b \\; [n]$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Condition d'existence",
+                "right": "$\\text{PGCD}(a ; n)$ divise $b$"
+              },
+              {
+                "left": "$2x \\equiv 3 \\; [5]$",
+                "right": "$x \\equiv 4 \\; [5]$"
+              },
+              {
+                "left": "$8x \\equiv 1 \\; [4]$",
+                "right": "Aucune solution"
+              },
+              {
+                "left": "Inverse de $a$ modulo $n$",
+                "right": "Se trouve avec Bézout"
+              }
+            ],
+            "explanation": "$ax \\equiv b \\; [n]$ a des solutions si et seulement si $\\text{PGCD}(a ; n)$ divise $b$. $2x \\equiv 3 \\; [5]$ donne $x \\equiv 4$, car $8 \\equiv 3 \\; [5]$. $8x \\equiv 1 \\; [4]$ n'a pas de solution : $8x$ est toujours multiple de $4$. Quand $a$ et $n$ sont premiers entre eux, Bézout donne l'inverse de $a$."
+          }
         }
       ],
       "exercises": [
@@ -1199,6 +1455,30 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les solutions forment la classe de 4 modulo 5 : x ≡ 4 [5], soit x = 4, 9, 14, … et aussi −1, −6, …"
+        },
+        {
+          "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p05_relier",
+          "type": "match",
+          "prompt": "Équations $ax \\equiv b \\; [n]$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Condition d'existence",
+              "right": "$\\text{PGCD}(a ; n)$ divise $b$"
+            },
+            {
+              "left": "$2x \\equiv 3 \\; [5]$",
+              "right": "$x \\equiv 4 \\; [5]$"
+            },
+            {
+              "left": "$8x \\equiv 1 \\; [4]$",
+              "right": "Aucune solution"
+            },
+            {
+              "left": "Inverse de $a$ modulo $n$",
+              "right": "Se trouve avec Bézout"
+            }
+          ],
+          "explanation": "$ax \\equiv b \\; [n]$ a des solutions si et seulement si $\\text{PGCD}(a ; n)$ divise $b$. $2x \\equiv 3 \\; [5]$ donne $x \\equiv 4$, car $8 \\equiv 3 \\; [5]$. $8x \\equiv 1 \\; [4]$ n'a pas de solution : $8x$ est toujours multiple de $4$. Quand $a$ et $n$ sont premiers entre eux, Bézout donne l'inverse de $a$."
         }
       ]
     },
@@ -1358,6 +1638,38 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "PGCD(29 ; 26) = 1 : 29 admet un inverse modulo 26 (c'est 9), donc le codage est bijectif et décodable."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le message codé",
+          "stepTheme": "Retenir : relier le message codé",
+          "stepBadge": "Retenir : relier le message codé",
+          "paragraphText": "Pour décoder, il faut inverser le coefficient du codage.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p06_relier",
+            "type": "match",
+            "prompt": "Codage affine modulo $26$ ($A = 0$, …, $Z = 25$) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Codage",
+                "right": "$f(x) \\equiv 29x + 13 \\; [26]$"
+              },
+              {
+                "left": "Décodage",
+                "right": "$g(y) \\equiv 9y + 13 \\; [26]$"
+              },
+              {
+                "left": "Inverse de $29$ modulo $26$",
+                "right": "$9$"
+              },
+              {
+                "left": "Mot codé NWXLP",
+                "right": "ADMIS"
+              }
+            ],
+            "explanation": "$29 \\equiv 3 \\; [26]$ et $3 \\times 9 = 27 \\equiv 1$ : l'inverse de $29$ modulo $26$ est $9$. De $y \\equiv 29x + 13$ on tire $x \\equiv 9y + 13 \\; [26]$. En appliquant $g$ à NWXLP, on obtient ADMIS. Le code marche car $29$ et $26$ sont premiers entre eux."
+          }
         }
       ],
       "exercises": [
@@ -1438,6 +1750,30 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "PGCD(29 ; 26) = 1 : 29 admet un inverse modulo 26 (c'est 9), donc le codage est bijectif et décodable."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p06_relier",
+          "type": "match",
+          "prompt": "Codage affine modulo $26$ ($A = 0$, …, $Z = 25$) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Codage",
+              "right": "$f(x) \\equiv 29x + 13 \\; [26]$"
+            },
+            {
+              "left": "Décodage",
+              "right": "$g(y) \\equiv 9y + 13 \\; [26]$"
+            },
+            {
+              "left": "Inverse de $29$ modulo $26$",
+              "right": "$9$"
+            },
+            {
+              "left": "Mot codé NWXLP",
+              "right": "ADMIS"
+            }
+          ],
+          "explanation": "$29 \\equiv 3 \\; [26]$ et $3 \\times 9 = 27 \\equiv 1$ : l'inverse de $29$ modulo $26$ est $9$. De $y \\equiv 29x + 13$ on tire $x \\equiv 9y + 13 \\; [26]$. En appliquant $g$ à NWXLP, on obtient ADMIS. Le code marche car $29$ et $26$ sont premiers entre eux."
         }
       ]
     }
