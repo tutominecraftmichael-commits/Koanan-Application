@@ -3349,6 +3349,7 @@ export function App() {
             // « Je ne comprends pas » dans la leçon : KONAN part de cette notion et de ce que dit le cours
             onNotUnderstood={tutorAvailable ? (context) => setTutorOpen({ context }) : undefined}
             onMiniLessonCompleted={() => handleRechargeKoneBattery('mini-leçon')}
+            onOpenMiniGames={() => setIsExerciseOpen(true)}
           />
         )}
 

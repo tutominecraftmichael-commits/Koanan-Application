@@ -22,7 +22,8 @@ import {
   Landmark,
   Globe,
   Mic,
-  HelpCircle
+  HelpCircle,
+  Gamepad2
 } from 'lucide-react';
 import type { TutorContext } from '../../services/tutorApi';
 import type {
@@ -91,6 +92,8 @@ export interface InteractiveTutorViewProps {
   onNotUnderstood?: (context: TutorContext) => void;
   /** Appelé dès qu'une mini-leçon (point du cours) est validée : recharge la batterie de KONÉ (+25 %). */
   onMiniLessonCompleted?: (pointId: string) => void;
+  /** Ouvre les mini-jeux (XP à gogo, Course aux Questions) sans modifier le planning du lendemain. */
+  onOpenMiniGames?: () => void;
 }
 
 /** Questions « à revoir aujourd'hui » (révision espacée), posées au début de la séance. */
@@ -365,6 +368,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   canExplain = false,
   onNotUnderstood,
   onMiniLessonCompleted,
+  onOpenMiniGames,
 }) => {
   // Feynman à la demande (Pro) : mini-leçons déjà expliquées à KONAN pendant cette séance
   const [explainedPointIds, setExplainedPointIds] = useState<Set<string>>(() => new Set());
@@ -978,6 +982,12 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   //  - s'il a vraiment travaillé (5 réponses ou plus), la prochaine séance passe à l'autre volet,
   //    exactement comme à la fin du temps.
   const alternationDoneRef = useRef<boolean>(false);
+  const sessionCompletedSentRef = useRef<boolean>(false);
+  const notifySessionCompleted = () => {
+    if (sessionCompletedSentRef.current) return;
+    sessionCompletedSentRef.current = true;
+    onSessionCompleted(studySessionId, { mistakes: mistakeCountRef.current });
+  };
   const phaseRef = useRef(phase);
   phaseRef.current = phase;
   const leaveRef = useRef<(final: boolean) => void>(() => {});
@@ -985,7 +995,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     try {
       saveWhereStopped();
       if (final && phaseRef.current === 'session_celebration' && studySessionId) {
-        onSessionCompleted(studySessionId, { mistakes: mistakeCountRef.current });
+        notifySessionCompleted();
       }
       if (final && !alternationDoneRef.current && totalExercisesAnswered >= 5) {
         alternationDoneRef.current = true;
@@ -1010,7 +1020,13 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
   // Fermeture finale et validation dans l'emploi du temps
   const handleFinishAndExit = () => {
-    onSessionCompleted(studySessionId, { mistakes: mistakeCount });
+    notifySessionCompleted();
+  };
+
+  // Validation de la séance dans le planning, puis passage direct aux mini-jeux (mode fun sans casser l'EDT)
+  const handleFinishAndPlayMiniGames = () => {
+    notifySessionCompleted();
+    onOpenMiniGames?.();
   };
 
   // Bilan honnête de la séance (affiché à la fin) : score réel et XP après erreurs
@@ -1850,14 +1866,37 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           </div>
         </div>
 
-        <button
-          type="button"
-          onClick={afterShine(handleFinishAndExit)}
-          className="relative overflow-hidden konan-btn-shine w-full sm:w-auto px-8 py-4 rounded-2xl font-black text-sm sm:text-base tracking-wide uppercase active:translate-y-1 transition-all cursor-pointer flex items-center justify-center gap-2 mx-auto konan-btn"
-        >
-          <span>Valider et Enregistrer dans mon planning</span>
-          <ArrowRight className="w-5 h-5" />
-        </button>
+        <div className="space-y-4">
+          <button
+            type="button"
+            onClick={afterShine(handleFinishAndExit)}
+            className="relative overflow-hidden konan-btn-shine w-full sm:w-auto px-8 py-4 rounded-2xl font-black text-sm sm:text-base tracking-wide uppercase active:translate-y-1 transition-all cursor-pointer flex items-center justify-center gap-2 mx-auto konan-btn"
+          >
+            <span>Valider et Enregistrer dans mon planning</span>
+            <ArrowRight className="w-5 h-5" />
+          </button>
+
+          {onOpenMiniGames && (
+            <div className="max-w-lg mx-auto pt-2 space-y-2.5 border-t border-slate-200/80 dark:border-slate-800">
+              <p className="text-xs text-slate-600 dark:text-slate-400">
+                Ton créneau d’emploi du temps est fini. Envie de continuer pour grimper dans la ligue sans toucher au planning ?
+              </p>
+              <button
+                type="button"
+                onClick={handleFinishAndPlayMiniGames}
+                className="w-full sm:w-auto mx-auto px-5 py-3 rounded-2xl border-2 border-sky-200 dark:border-sky-400/35 bg-white dark:bg-slate-900 hover:bg-sky-50 dark:hover:bg-sky-950/40 text-slate-900 dark:text-white transition cursor-pointer flex items-center justify-center gap-3 shadow-2xs"
+              >
+                <Gamepad2 className="w-5 h-5 text-sky-600 dark:text-sky-400 shrink-0" />
+                <div className="text-left">
+                  <div className="text-xs sm:text-sm font-black">Valider et jouer aux Mini-jeux</div>
+                  <div className="text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+                    XP à gogo · Course aux Questions · Ligue
+                  </div>
+                </div>
+              </button>
+            </div>
+          )}
+        </div>
       </div>
     );
   }
