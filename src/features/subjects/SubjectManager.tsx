@@ -21,6 +21,7 @@ import { Lock,
 import { ProFeatureModal } from '../../components/common/ProFeatureModal';
 import { ExamPrepPausedNotice } from '../../components/common/ExamPrepPausedNotice';
 import { isExamPrepOpenFor } from '../../lib/featureFlags';
+import { isTerminaleExamGrade } from '../../lib/exam/examPrepRules';
 import { ExamChapterPicker } from '../exam/ExamChapterPicker';
 import { matchSubjectToStemCurriculum, tryResolveGradeLevel } from '../../lib/curriculum/curriculumMatcher';
 
@@ -86,10 +87,12 @@ export const SubjectManager: React.FC<SubjectManagerProps> = ({
   gradeLevel,
   country,
 }) => {
-  // Préparation aux devoirs : classes qui ont les cours et les QCM, programme ivoirien seulement
+  // Préparation aux devoirs : classes qui ont les cours et les QCM
   const examOpenForGrade = isExamPrepOpenFor(gradeLevel, country);
-  // Devoirs et examens = KONAN Pro : un élève Gratuit ne peut ni planifier ni préparer un devoir
-  const examLockedByPlan = examOpenForGrade && planTier !== 'pro' && planTier !== 'plus';
+  // En Terminale, la planification des devoirs et les séries de 30 QCM sont accessibles gratuitement (0 coût IA) ;
+  // seuls les sujets complets 2 h avec correction IA restent réservés à KONAN Pro/Plus.
+  const isFreeTerminaleExam = isTerminaleExamGrade(gradeLevel);
+  const examLockedByPlan = examOpenForGrade && !isFreeTerminaleExam && planTier !== 'pro' && planTier !== 'plus';
   const EXAM_PREP_PAUSED = !examOpenForGrade || examLockedByPlan;
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [isProModalOpen, setIsProModalOpen] = useState(false);

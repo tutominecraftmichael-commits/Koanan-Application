@@ -164,7 +164,7 @@ const InteractiveTutorView = lazyView(() => import('./features/tutor/Interactive
 const ExamQcmView = lazyView(() => import('./features/exam/ExamQcmView').then(m => m.ExamQcmView));
 const ExamSujetView = lazyView(() => import('./features/exam/ExamSujetView').then(m => m.ExamSujetView));
 import type { StemSubjectId, CurriculumGradeLevel } from './lib/curriculum/types';
-import { formatExactDurationFrench } from './lib/exam/examPrepRules';
+import { formatExactDurationFrench, isTerminaleExamGrade } from './lib/exam/examPrepRules';
 
 export function App() {
   const [state, setState] = useState<AppState>(() => loadAppState());
@@ -2672,10 +2672,17 @@ export function App() {
     const resolvedGrade = canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw));
     const stemMatchForTutor = matchSubjectToStemCurriculum(subjectName, resolvedGrade);
 
-    // Devoirs et examens = KONAN Pro : un élève Gratuit (par exemple dont l'abonnement est fini) ne lance jamais
-    // une préparation de devoir ; on lui montre l'offre au lieu d'une erreur du serveur
-    if (session.isExamPrep && effectivePlanTier !== 'pro' && effectivePlanTier !== 'plus') {
-      showToast('La préparation aux devoirs fait partie de KONAN Pro.', 4000);
+    // Devoirs et examens : en Terminale, les séries de 30 QCM (0 coût IA) sont gratuites ;
+    // les sujets complets de 2 h avec correction IA restent réservés à KONAN Pro/Plus.
+    const isPaidPlan = effectivePlanTier === 'pro' || effectivePlanTier === 'plus';
+    const isFreeTerminaleQcm = isTerminaleExamGrade(resolvedGrade) && session.examPrepMode !== 'sujet2h';
+    if (session.isExamPrep && !isPaidPlan && !isFreeTerminaleQcm) {
+      showToast(
+        isTerminaleExamGrade(resolvedGrade)
+          ? 'Les séries de 30 QCM sont gratuites en Terminale. Les sujets complets de 2 h avec correction IA font partie de KONAN Pro.'
+          : 'La préparation aux devoirs fait partie de KONAN Pro.',
+        5500,
+      );
       setIsPlansOpen(true);
       return;
     }
@@ -3349,6 +3356,7 @@ export function App() {
             // « Je ne comprends pas » dans la leçon : KONAN part de cette notion et de ce que dit le cours
             onNotUnderstood={tutorAvailable ? (context) => setTutorOpen({ context }) : undefined}
             onMiniLessonCompleted={() => handleRechargeKoneBattery('mini-leçon')}
+            onOpenMiniGames={() => setIsExerciseOpen(true)}
           />
         )}
 

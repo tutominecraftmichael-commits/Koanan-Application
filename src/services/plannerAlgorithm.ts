@@ -9,7 +9,7 @@ import type {
 import { parseTimeToMinutes, minutesToTimeString, generateId, getDaysRemaining, getDaysRemainingFrom, isNonAcademicSubject, stripWeekAnnotations, normalizeSubjectKey } from '../lib/utils';
 import { getPacingStrategy } from '../lib/pacingStrategies';
 import { isExamPrepOpenFor, withoutPausedExamPrep } from '../lib/featureFlags';
-import { EXAM_PREP_DURATIONS, EXAM_PREP_HORIZON_DAYS, examPrepModeFor, examPrepSessionText } from '../lib/exam/examPrepRules';
+import { EXAM_PREP_DURATIONS, EXAM_PREP_HORIZON_DAYS, examPrepModeFor, examPrepSessionText, isTerminaleExamGrade } from '../lib/exam/examPrepRules';
 import { validateBackendPermissions } from '../lib/subscriptionGuard';
 import { goalPlanningFactor } from '../lib/goalPlanning';
 import type { PlanTier } from '../types';
@@ -246,8 +246,8 @@ export function generateOptimizedStudyPlan(
     : userOrTier;
 
   const resolvedTier: PlanTier = (userContext?.planTier || (userContext as any)?.tier) ?? 'free';
-  // Fonction devoirs/examens : réservée à Pro/Plus, et ouverte seulement pour certaines classes
-  const isExamFeatureAllowed = (resolvedTier === 'pro' || resolvedTier === 'plus') && isExamPrepOpenFor(examGrade, preferences.country);
+  // Fonction devoirs/examens : ouverte à Pro/Plus, et ouverte en Gratuit pour la Terminale (séries 30 QCM à 0 coût IA)
+  const isExamFeatureAllowed = (resolvedTier === 'pro' || resolvedTier === 'plus' || isTerminaleExamGrade(examGrade)) && isExamPrepOpenFor(examGrade, preferences.country);
 
   let effectivePreferences = preferences;
   if (userContext) {

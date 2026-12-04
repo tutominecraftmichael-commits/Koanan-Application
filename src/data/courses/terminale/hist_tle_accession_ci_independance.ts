@@ -44,6 +44,40 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "stepTheme": "La décolonisation",
           "stepBadge": "La décolonisation",
           "paragraphText": "• Décolonisation : processus par lequel une colonie obtient son indépendance.\nAprès la Seconde Guerre mondiale (1939-1945), elle devient irréversible en Afrique.\nEn Côte d'Ivoire, elle est marquée par la personnalité de Félix Houphouët-Boigny.",
+          "oralStory": {
+            "title": "L'accession de la Côte d'Ivoire à l'indépendance",
+            "era": "Côte d'Ivoire · 1944 – 1960",
+            "beats": [
+              {
+                "id": "ci_indep_b1",
+                "sceneKey": "colonial_treaty",
+                "heading": "1. La phase de l'espoir (1944 – 1947)",
+                "narration": "En 1944, le général de Gaulle réunit les gouverneurs français à Brazzaville : aucun Africain n'est invité, mais la conférence annonce la fin prochaine du travail forcé.",
+                "caption": "Conférence de Brazzaville (1944) : réformes sans indépendance",
+                "imageSrc": "/course-images/hist-ci-independance/scene-1-brazzaville-1944.jpg",
+                "imageAlt": "Le général de Gaulle s'adresse aux gouverneurs coloniaux lors de la conférence de Brazzaville en 1944."
+              },
+              {
+                "id": "ci_indep_b2",
+                "sceneKey": "village_chief",
+                "heading": "2. La phase de la lutte (1947 – 1950)",
+                "narration": "Entre 1947 et 1950, les Ivoiriens se mobilisent autour de Félix Houphouët-Boigny et du PDCI-RDA pour défendre leurs droits et affronter une répression sévère.",
+                "caption": "1947-1950 : mobilisation populaire en Côte d'Ivoire",
+                "imageSrc": "/course-images/hist-ci-independance/scene-2-lutte-ci-1947.jpg",
+                "imageAlt": "Un dirigeant politique ivoirien s'adresse à la foule des planteurs et citoyens réunis."
+              },
+              {
+                "id": "ci_indep_b3",
+                "sceneKey": "indirect_council",
+                "heading": "3. Collaboration et indépendance (1950 – 1960)",
+                "narration": "Après la collaboration politique des années 1950 et les étapes de la loi-cadre, la Côte d'Ivoire accède finalement à l'indépendance le 7 août 1960.",
+                "caption": "7 août 1960 : indépendance de la Côte d'Ivoire",
+                "imageSrc": "/course-images/hist-ci-independance/scene-3-independance-1960.jpg",
+                "imageAlt": "Célébration de l'indépendance à Abidjan en 1960 sous les drapeaux orange, blanc et vert."
+              }
+            ],
+            "konanPrompt": "Maintenant que tu connais les grandes étapes, réponds juste en dessous : que désigne la décolonisation ?"
+          },
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p01_q1",
             "type": "mcq",

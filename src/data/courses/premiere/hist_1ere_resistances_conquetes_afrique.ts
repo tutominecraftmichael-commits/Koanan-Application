@@ -42,6 +42,40 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           "stepTheme": "Défendre la souveraineté",
           "stepBadge": "Défendre la souveraineté",
           "paragraphText": "Les causes politiques des résistances sont liées à la défense de la souveraineté.\nLa conquête provoque un profond bouleversement de l'ordre politique ancien et porte atteinte à la dignité, à l'intégrité et à la souveraineté des États indigènes.",
+          "oralStory": {
+            "title": "Pourquoi les peuples de Côte d'Ivoire ont résisté",
+            "era": "Côte d'Ivoire · Fin XIXe – début XXe siècle",
+            "beats": [
+              {
+                "id": "ci_res_b1",
+                "sceneKey": "village_chief",
+                "heading": "1. Défendre la souveraineté et la liberté",
+                "narration": "Face aux postes de douane et aux convocations cavalières des officiers français, les rois et chefs locaux défendent d'abord l'intégrité et la liberté de leurs États.",
+                "caption": "Cause politique : défendre la souveraineté et la dignité",
+                "imageSrc": "/course-images/hist-resistances-ci/scene-1-souverainete.jpg",
+                "imageAlt": "Un chef traditionnel ivoirien accompagné de notables et guerriers fait face à deux officiers coloniaux à l'entrée d'un village."
+              },
+              {
+                "id": "ci_res_b2",
+                "sceneKey": "colonial_treaty",
+                "heading": "2. Protéger les échanges sur la lagune",
+                "narration": "Sur la côte, les peuples Alladian et Abouré refusent de perdre leur rôle d'intermédiaires commerciaux et leurs taxes lorsque les Français traitent directement avec l'intérieur.",
+                "caption": "Cause économique : rôle d'intermédiaires des peuples côtiers",
+                "imageSrc": "/course-images/hist-resistances-ci/scene-2-commerce-lagune.jpg",
+                "imageAlt": "Commerçants côtiers ivoiriens déchargeant des jarres d'huile de palme et paniers depuis des pirogues sur la lagune Ébrié."
+              },
+              {
+                "id": "ci_res_b3",
+                "sceneKey": "indirect_council",
+                "heading": "3. Préserver les sociétés et traditions islamiques",
+                "narration": "Dans le Nord, les peuples islamisés s'opposent à la conquête coloniale, perçue comme une menace pour leurs sociétés, leurs mosquées et leurs traditions religieuses.",
+                "caption": "Cause religieuse : protection des sociétés islamiques (ex. Kong)",
+                "imageSrc": "/course-images/hist-resistances-ci/scene-3-kong-traditions.jpg",
+                "imageAlt": "Notables et lettrés réunis devant une mosquée traditionnelle en banco de style Kong en Côte d'Ivoire."
+              }
+            ],
+            "konanPrompt": "Tu viens de voir les trois causes majeures des résistances. Réponds juste en dessous : quelle est la cause politique principale ?"
+          },
           "exercise": {
             "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p01_q1",
             "type": "mcq",
