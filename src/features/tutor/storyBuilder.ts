@@ -1,4 +1,5 @@
 import type { CurriculumPoint, OralStoryBeat, OralStorySpec } from '../../lib/curriculum/types';
+import { COURSE_IMAGES } from '../../data/illustrations/courseImages';
 
 const STORAGE_PREFIX = 'konan_heard_stories_v1_';
 
@@ -39,10 +40,33 @@ function cleanNarrationText(raw: string): string {
     .trim();
 }
 
+/** Trouve l'illustration associée à une mini-leçon dans COURSE_IMAGES ou sur ses étapes. */
+function findPointFallbackImage(point: CurriculumPoint): { src: string; alt?: string } | undefined {
+  if (point.visualSchema?.imageSrc) {
+    return { src: point.visualSchema.imageSrc, alt: point.visualSchema.imageAlt };
+  }
+  for (const step of point.structuredSteps || []) {
+    if (step.visualSchema?.imageSrc) {
+      return { src: step.visualSchema.imageSrc, alt: step.visualSchema.imageAlt };
+    }
+    if (step.exercise?.courseVisualSchema?.imageSrc) {
+      return { src: step.exercise.courseVisualSchema.imageSrc, alt: step.exercise.courseVisualSchema.imageAlt };
+    }
+    if (step.exercise?.id && COURSE_IMAGES[step.exercise.id]) {
+      const ci = COURSE_IMAGES[step.exercise.id];
+      return { src: ci.src, alt: ci.alt };
+    }
+  }
+  const byPoint = Object.values(COURSE_IMAGES).find((im) => im.pointId === point.id);
+  if (byPoint) return { src: byPoint.src, alt: byPoint.alt };
+  return undefined;
+}
+
 /**
  * Retourne le récit oral structuré pour n'importe quelle mini-leçon d'Histoire-Géo (toutes classes).
  * - Utilise le récit dédié s'il existe déjà dans la mini-leçon (ex. avec illustrations studio).
- * - Sinon, découpe automatiquement les étapes ou l'explication du cours en scènes orales courtes.
+ * - Sinon, découpe automatiquement les étapes ou l'explication du cours en scènes orales courtes,
+ *   et rattache toute illustration studio générée (COURSE_IMAGES ou visualSchema) à côté du récit.
  */
 export function getOralStoryForPoint(point: CurriculumPoint, chapterTitle?: string): OralStorySpec {
   const existing = point.structuredSteps?.find((s) => Boolean(s.oralStory))?.oralStory;
@@ -50,6 +74,7 @@ export function getOralStoryForPoint(point: CurriculumPoint, chapterTitle?: stri
 
   const sceneKeys: OralStoryBeat['sceneKey'][] = ['village_chief', 'colonial_treaty', 'indirect_council'];
   const beats: OralStoryBeat[] = [];
+  const pointImg = findPointFallbackImage(point);
 
   const steps = (point.structuredSteps || []).filter((s) => {
     if (s.exercise?.type === 'match') return false;
@@ -58,13 +83,21 @@ export function getOralStoryForPoint(point: CurriculumPoint, chapterTitle?: stri
   });
 
   if (steps.length > 0) {
-    // Regrouper en au plus 4 scènes fluides pour garder un récit oral vif
     const selected = steps.slice(0, 4);
     selected.forEach((step, idx) => {
       const narration = cleanNarrationText(step.paragraphText);
       if (!narration) return;
-      const img = step.visualSchema?.imageSrc || (idx === 0 ? point.visualSchema?.imageSrc : undefined);
-      const alt = step.visualSchema?.imageAlt || (idx === 0 ? point.visualSchema?.imageAlt : undefined);
+      const exImg = step.exercise?.id ? COURSE_IMAGES[step.exercise.id] : undefined;
+      const img =
+        step.visualSchema?.imageSrc ||
+        step.exercise?.courseVisualSchema?.imageSrc ||
+        exImg?.src ||
+        pointImg?.src;
+      const alt =
+        step.visualSchema?.imageAlt ||
+        step.exercise?.courseVisualSchema?.imageAlt ||
+        exImg?.alt ||
+        pointImg?.alt;
       beats.push({
         id: `${point.id}_beat_${idx + 1}`,
         sceneKey: sceneKeys[idx % sceneKeys.length],
@@ -92,8 +125,8 @@ export function getOralStoryForPoint(point: CurriculumPoint, chapterTitle?: stri
         heading: chunks.length > 1 ? `Partie ${idx + 1} sur ${chunks.length}` : point.title,
         narration: txt,
         caption: point.title,
-        imageSrc: idx === 0 ? point.visualSchema?.imageSrc : undefined,
-        imageAlt: idx === 0 ? point.visualSchema?.imageAlt : undefined,
+        imageSrc: pointImg?.src,
+        imageAlt: pointImg?.alt,
       });
     });
   }

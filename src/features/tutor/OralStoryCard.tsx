@@ -265,22 +265,51 @@ export const OralStoryCard: React.FC<OralStoryCardProps> = ({
         </span>
       </div>
 
-      {/* Scène visuelle : illustration studio animée si disponible, sinon bandeau narratif sobre avec KONAN */}
-      {currentBeat.imageSrc ? (
-        <div className="relative aspect-[16/9] w-full bg-slate-900 overflow-hidden">
-          <img
-            key={currentBeat.id}
-            src={currentBeat.imageSrc}
-            alt={currentBeat.imageAlt || currentBeat.heading}
-            className="w-full h-full object-cover object-center konan-ken-burns konan-scene-enter"
-          />
-          <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-slate-950/80 via-slate-950/30 to-transparent pointer-events-none" />
-          <div className="absolute bottom-2.5 left-3 right-3 flex items-center justify-between gap-2 pointer-events-none">
-            <span className="px-2.5 py-1 rounded-lg bg-slate-950/75 text-white text-xs font-semibold backdrop-blur-xs border border-white/10">
-              {currentBeat.caption}
-            </span>
+      {/* Corps principal : illustration À CÔTÉ de l'histoire racontée (empilé proprement sur petit écran) */}
+      <div className={currentBeat.imageSrc ? 'grid grid-cols-1 md:grid-cols-[1.12fr_1fr] items-stretch' : ''}>
+        {currentBeat.imageSrc ? (
+          <div className="relative aspect-[16/10] md:aspect-auto md:min-h-[270px] w-full bg-slate-900 overflow-hidden md:border-r border-b md:border-b-0 border-slate-200/80 dark:border-white/10">
+            <img
+              key={`${currentBeat.id}-${currentBeat.imageSrc}`}
+              src={currentBeat.imageSrc}
+              alt={currentBeat.imageAlt || currentBeat.heading}
+              className="w-full h-full object-cover object-center konan-ken-burns konan-scene-enter"
+            />
+            <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-slate-950/85 via-slate-950/35 to-transparent pointer-events-none" />
+            <div className="absolute bottom-2.5 left-3 right-3 flex items-center justify-between gap-2 pointer-events-none">
+              <span className="px-2.5 py-1 rounded-lg bg-slate-950/80 text-white text-xs font-semibold backdrop-blur-xs border border-white/10 line-clamp-2">
+                {currentBeat.caption}
+              </span>
+              {isSpeaking && (
+                <span className="shrink-0 flex items-center gap-1 px-2.5 py-1 rounded-lg bg-slate-950/80 border border-white/10 text-amber-300 text-xs font-bold">
+                  <span className="inline-flex items-end gap-0.5 h-3">
+                    <span className="w-0.5 h-3 bg-amber-300 rounded-full konan-wave" style={{ animationDelay: '0ms' }} />
+                    <span className="w-0.5 h-3 bg-amber-300 rounded-full konan-wave" style={{ animationDelay: '180ms' }} />
+                    <span className="w-0.5 h-3 bg-amber-300 rounded-full konan-wave" style={{ animationDelay: '340ms' }} />
+                  </span>
+                  En lecture
+                </span>
+              )}
+            </div>
+          </div>
+        ) : (
+          <div className="px-4 py-4 bg-gradient-to-br from-slate-900 via-slate-900 to-sky-950 text-white flex items-center justify-between gap-3 konan-scene-enter">
+            <div className="flex items-center gap-3 min-w-0">
+              <div className="shrink-0">
+                <KonanMascot pose={isSpeaking ? 'wave' : 'notes'} size={52} />
+              </div>
+              <div className="min-w-0 space-y-1">
+                <div className="inline-flex items-center gap-1.5 text-[10.5px] font-black uppercase tracking-wider text-amber-300">
+                  <BookOpen className="w-3.5 h-3.5" />
+                  <span>Histoire racontée par KONAN</span>
+                </div>
+                <div className="text-xs sm:text-sm font-bold text-slate-100 leading-snug">
+                  {currentBeat.caption}
+                </div>
+              </div>
+            </div>
             {isSpeaking && (
-              <span className="flex items-center gap-1 px-2.5 py-1 rounded-lg bg-slate-950/75 border border-white/10 text-amber-300 text-xs font-bold">
+              <span className="shrink-0 flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/10 border border-white/15 text-amber-300 text-xs font-bold">
                 <span className="inline-flex items-end gap-0.5 h-3">
                   <span className="w-0.5 h-3 bg-amber-300 rounded-full konan-wave" style={{ animationDelay: '0ms' }} />
                   <span className="w-0.5 h-3 bg-amber-300 rounded-full konan-wave" style={{ animationDelay: '180ms' }} />
@@ -290,160 +319,135 @@ export const OralStoryCard: React.FC<OralStoryCardProps> = ({
               </span>
             )}
           </div>
-        </div>
-      ) : (
-        <div className="px-4 py-4 bg-gradient-to-br from-slate-900 via-slate-900 to-sky-950 text-white flex items-center justify-between gap-3 konan-scene-enter">
-          <div className="flex items-center gap-3 min-w-0">
-            <div className="shrink-0">
-              <KonanMascot pose={isSpeaking ? 'wave' : 'notes'} size={52} />
-            </div>
-            <div className="min-w-0 space-y-1">
-              <div className="inline-flex items-center gap-1.5 text-[10.5px] font-black uppercase tracking-wider text-amber-300">
-                <BookOpen className="w-3.5 h-3.5" />
-                <span>Histoire racontée par KONAN</span>
-              </div>
-              <div className="text-xs sm:text-sm font-bold text-slate-100 leading-snug">
-                {currentBeat.caption}
-              </div>
-            </div>
-          </div>
-          {isSpeaking && (
-            <span className="shrink-0 flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/10 border border-white/15 text-amber-300 text-xs font-bold">
-              <span className="inline-flex items-end gap-0.5 h-3">
-                <span className="w-0.5 h-3 bg-amber-300 rounded-full konan-wave" style={{ animationDelay: '0ms' }} />
-                <span className="w-0.5 h-3 bg-amber-300 rounded-full konan-wave" style={{ animationDelay: '180ms' }} />
-                <span className="w-0.5 h-3 bg-amber-300 rounded-full konan-wave" style={{ animationDelay: '340ms' }} />
-              </span>
-              En lecture
-            </span>
-          )}
-        </div>
-      )}
+        )}
 
-      {/* Contrôles audio & narration lisible */}
-      <div className="p-4 space-y-3">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <div className="flex items-center gap-2">
-            {canPlayAnyVoice && (
-              <button
-                type="button"
-                onClick={() => (isSpeaking || isPreparingVoice ? stopVoice() : speakFrom(beatIndex))}
-                className={`inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-extrabold transition cursor-pointer ${
-                  isSpeaking || isPreparingVoice
-                    ? 'bg-amber-100 text-amber-900 dark:bg-amber-400/20 dark:text-amber-200 border border-amber-300 dark:border-amber-400/40'
-                    : 'bg-sky-600 hover:bg-sky-700 text-white shadow-xs'
-                }`}
-              >
-                {isPreparingVoice ? (
-                  <Loader2 className="w-3.5 h-3.5 animate-spin" />
-                ) : isSpeaking ? (
-                  <Pause className="w-3.5 h-3.5" />
-                ) : (
-                  <Volume2 className="w-3.5 h-3.5" />
+        {/* Contrôles audio & narration lisible à côté de l'illustration */}
+        <div className="p-4 flex flex-col justify-between gap-3">
+          <div className="space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2">
+                {canPlayAnyVoice && (
+                  <button
+                    type="button"
+                    onClick={() => (isSpeaking || isPreparingVoice ? stopVoice() : speakFrom(beatIndex))}
+                    className={`inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-extrabold transition cursor-pointer ${
+                      isSpeaking || isPreparingVoice
+                        ? 'bg-amber-100 text-amber-900 dark:bg-amber-400/20 dark:text-amber-200 border border-amber-300 dark:border-amber-400/40'
+                        : 'bg-sky-600 hover:bg-sky-700 text-white shadow-xs'
+                    }`}
+                  >
+                    {isPreparingVoice ? (
+                      <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                    ) : isSpeaking ? (
+                      <Pause className="w-3.5 h-3.5" />
+                    ) : (
+                      <Volume2 className="w-3.5 h-3.5" />
+                    )}
+                    <span>
+                      {isPreparingVoice
+                        ? 'KONAN prépare sa voix…'
+                        : isSpeaking
+                        ? 'Mettre en pause'
+                        : 'Écouter le récit'}
+                    </span>
+                  </button>
                 )}
-                <span>
-                  {isPreparingVoice
-                    ? 'KONAN prépare sa voix…'
-                    : isSpeaking
-                    ? 'Mettre en pause'
-                    : 'Écouter le récit'}
-                </span>
-              </button>
-            )}
 
+                <button
+                  type="button"
+                  onClick={() => {
+                    stopVoice();
+                    setBeatIndex(0);
+                    if (canPlayAnyVoice) speakFrom(0);
+                  }}
+                  title="Recommencer depuis la scène 1"
+                  className="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl text-xs font-bold border border-slate-200 dark:border-white/10 bg-white dark:bg-slate-800/80 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer"
+                >
+                  <RotateCcw className="w-3.5 h-3.5" />
+                  <span>Rejouer</span>
+                </button>
+              </div>
+
+              <div className="flex items-center gap-1.5">
+                <button
+                  type="button"
+                  disabled={beatIndex === 0}
+                  onClick={() => goToBeat(beatIndex - 1)}
+                  aria-label="Scène précédente"
+                  className="p-1.5 rounded-lg border border-slate-200 dark:border-white/10 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 disabled:opacity-35 cursor-pointer disabled:cursor-default"
+                >
+                  <ChevronLeft className="w-4 h-4" />
+                </button>
+                <div className="flex items-center gap-1 px-1">
+                  {beats.map((b, i) => (
+                    <button
+                      key={b.id}
+                      type="button"
+                      onClick={() => goToBeat(i)}
+                      aria-label={`Aller à la scène ${i + 1}`}
+                      className={`h-2 rounded-full transition-all cursor-pointer ${
+                        i === beatIndex
+                          ? 'w-5 bg-sky-600 dark:bg-sky-400'
+                          : 'w-2 bg-slate-300 dark:bg-slate-600 hover:bg-slate-400'
+                      }`}
+                    />
+                  ))}
+                </div>
+                <button
+                  type="button"
+                  disabled={isLastBeat}
+                  onClick={() => goToBeat(beatIndex + 1)}
+                  aria-label="Scène suivante"
+                  className="p-1.5 rounded-lg border border-slate-200 dark:border-white/10 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 disabled:opacity-35 cursor-pointer disabled:cursor-default"
+                >
+                  <ChevronRight className="w-4 h-4" />
+                </button>
+              </div>
+            </div>
+
+            <div className="rounded-xl bg-white dark:bg-slate-950/60 border border-slate-200/80 dark:border-white/10 p-3 space-y-1">
+              <div className="text-xs font-extrabold text-slate-900 dark:text-white">{currentBeat.heading}</div>
+              <p className="text-xs sm:text-sm leading-relaxed text-slate-700 dark:text-slate-200">
+                {currentBeat.narration}
+              </p>
+              {!canPlayAnyVoice && (
+                <p className="text-xs text-slate-500 dark:text-slate-400 pt-1">
+                  Lecture vocale indisponible sur ce navigateur — fais défiler les scènes avec les flèches.
+                </p>
+              )}
+            </div>
+
+            {(isLastBeat || heardCompleted) && (
+              <div className="flex items-center gap-2.5 px-3 py-2.5 rounded-xl bg-sky-50/90 dark:bg-sky-950/35 border border-sky-200 dark:border-sky-400/25 konan-scene-enter">
+                <div className="shrink-0">
+                  <KonanMascot pose={heardCompleted ? 'jump' : 'notes'} size={40} />
+                </div>
+                <p className="text-xs font-semibold text-sky-950 dark:text-sky-100 leading-snug">
+                  {story.konanPrompt}
+                </p>
+              </div>
+            )}
+          </div>
+
+          {onFinishStory && (
             <button
               type="button"
               onClick={() => {
                 stopVoice();
-                setBeatIndex(0);
-                if (canPlayAnyVoice) speakFrom(0);
+                try { soundFX.playClick(); } catch { /* noop */ }
+                onFinishStory();
               }}
-              title="Recommencer depuis la scène 1"
-              className="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl text-xs font-bold border border-slate-200 dark:border-white/10 bg-white dark:bg-slate-800/80 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer"
+              className={`w-full py-3.5 px-5 rounded-2xl font-black text-sm tracking-wide uppercase flex items-center justify-center gap-2 transition cursor-pointer ${
+                isLastBeat || heardCompleted
+                  ? 'bg-emerald-500 hover:bg-emerald-600 text-white shadow-[0_3px_0_#047857]'
+                  : 'border-2 border-slate-200 dark:border-white/10 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 hover:border-sky-400'
+              }`}
             >
-              <RotateCcw className="w-3.5 h-3.5" />
-              <span>Rejouer</span>
+              <span>{finishLabel}</span>
+              <ArrowRight className="w-4 h-4" />
             </button>
-          </div>
-
-          <div className="flex items-center gap-1.5">
-            <button
-              type="button"
-              disabled={beatIndex === 0}
-              onClick={() => goToBeat(beatIndex - 1)}
-              aria-label="Scène précédente"
-              className="p-1.5 rounded-lg border border-slate-200 dark:border-white/10 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 disabled:opacity-35 cursor-pointer disabled:cursor-default"
-            >
-              <ChevronLeft className="w-4 h-4" />
-            </button>
-            <div className="flex items-center gap-1 px-1">
-              {beats.map((b, i) => (
-                <button
-                  key={b.id}
-                  type="button"
-                  onClick={() => goToBeat(i)}
-                  aria-label={`Aller à la scène ${i + 1}`}
-                  className={`h-2 rounded-full transition-all cursor-pointer ${
-                    i === beatIndex
-                      ? 'w-5 bg-sky-600 dark:bg-sky-400'
-                      : 'w-2 bg-slate-300 dark:bg-slate-600 hover:bg-slate-400'
-                  }`}
-                />
-              ))}
-            </div>
-            <button
-              type="button"
-              disabled={isLastBeat}
-              onClick={() => goToBeat(beatIndex + 1)}
-              aria-label="Scène suivante"
-              className="p-1.5 rounded-lg border border-slate-200 dark:border-white/10 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 disabled:opacity-35 cursor-pointer disabled:cursor-default"
-            >
-              <ChevronRight className="w-4 h-4" />
-            </button>
-          </div>
-        </div>
-
-        <div className="rounded-xl bg-white dark:bg-slate-950/60 border border-slate-200/80 dark:border-white/10 p-3 space-y-1">
-          <div className="text-xs font-extrabold text-slate-900 dark:text-white">{currentBeat.heading}</div>
-          <p className="text-xs sm:text-sm leading-relaxed text-slate-700 dark:text-slate-200">
-            {currentBeat.narration}
-          </p>
-          {!canPlayAnyVoice && (
-            <p className="text-xs text-slate-500 dark:text-slate-400 pt-1">
-              Lecture vocale indisponible sur ce navigateur — fais défiler les scènes avec les flèches.
-            </p>
           )}
         </div>
-
-        {(isLastBeat || heardCompleted) && (
-          <div className="flex items-center gap-2.5 px-3 py-2.5 rounded-xl bg-sky-50/90 dark:bg-sky-950/35 border border-sky-200 dark:border-sky-400/25 konan-scene-enter">
-            <div className="shrink-0">
-              <KonanMascot pose={heardCompleted ? 'jump' : 'notes'} size={40} />
-            </div>
-            <p className="text-xs font-semibold text-sky-950 dark:text-sky-100 leading-snug">
-              {story.konanPrompt}
-            </p>
-          </div>
-        )}
-
-        {onFinishStory && (
-          <button
-            type="button"
-            onClick={() => {
-              stopVoice();
-              try { soundFX.playClick(); } catch { /* noop */ }
-              onFinishStory();
-            }}
-            className={`w-full py-3.5 px-5 rounded-2xl font-black text-sm tracking-wide uppercase flex items-center justify-center gap-2 transition cursor-pointer ${
-              isLastBeat || heardCompleted
-                ? 'bg-emerald-500 hover:bg-emerald-600 text-white shadow-[0_3px_0_#047857]'
-                : 'border-2 border-slate-200 dark:border-white/10 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 hover:border-sky-400'
-            }`}
-          >
-            <span>{finishLabel}</span>
-            <ArrowRight className="w-4 h-4" />
-          </button>
-        )}
       </div>
     </div>
   );

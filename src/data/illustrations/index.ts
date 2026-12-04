@@ -43,14 +43,13 @@ const IMAGE_ILLUSTRATIONS: Record<string, ExerciseIllustration> = Object.fromEnt
 );
 
 const ALL_ILLUSTRATIONS: Record<string, ExerciseIllustration> = {
-  // Ordre de priorité (le dernier gagne) : images < scènes générées < scènes dessinées à la main < figures
-  // (schéma, carte, courbe…) déjà prévues pour la même étape.
-  ...IMAGE_ILLUSTRATIONS,
+  // Ordre de priorité (le dernier gagne) : anciennes scènes SVG < figures de cours < illustrations studio (COURSE_IMAGES).
   ...GENERATED_ILLUSTRATIONS,
   ...SCENE_ILLUSTRATIONS,
   ...MATHS_2DE_C_NUMERIQUE_ILLUSTRATIONS,
   ...GEO_TERMINALE_ILLUSTRATIONS,
   ...SECONDE_A_ILLUSTRATIONS,
+  ...IMAGE_ILLUSTRATIONS,
 };
 
 /** Étapes déjà illustrées à la main (figure ou scène) : le générateur de scènes n'y touche pas. */
