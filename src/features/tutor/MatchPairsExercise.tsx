@@ -60,6 +60,10 @@ export function MatchPairsExercise({ pairs, seed, locked = false, onMistake, onC
   const rightRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const onMistakeRef = useRef(onMistake);
   onMistakeRef.current = onMistake;
+  const onCompleteRef = useRef(onComplete);
+  onCompleteRef.current = onComplete;
+  const mistakesRef = useRef(mistakes);
+  mistakesRef.current = mistakes;
 
   const allMatched = locked ? pairs.map((_, i) => i) : matched;
 
@@ -113,10 +117,13 @@ export function MatchPairsExercise({ pairs, seed, locked = false, onMistake, onC
   // Tout est relié : on rend la main (petite pause pour voir le dernier trait se dessiner)
   useEffect(() => {
     if (locked || doneRef.current || matched.length !== pairs.length) return;
-    doneRef.current = true;
-    const t = window.setTimeout(() => onComplete(mistakes), 450);
+    const t = window.setTimeout(() => {
+      if (doneRef.current) return;
+      doneRef.current = true;
+      onCompleteRef.current(mistakesRef.current);
+    }, 450);
     return () => window.clearTimeout(t);
-  }, [matched.length, pairs.length, locked, mistakes, onComplete]);
+  }, [matched.length, pairs.length, locked]);
 
   const tap = (side: 'l' | 'r', pair: number) => {
     if (locked || matched.includes(pair) || wrong) return;
