@@ -76,6 +76,12 @@ export function isExamPrepGrade(rawGrade?: string | null): boolean {
   return Boolean(grade && (EXAM_PREP_GRADES as readonly string[]).includes(grade));
 }
 
+/** Classes de Terminale : dates d'examens et séries de 30 QCM ouvertes en Gratuit (0 coût IA). */
+export function isTerminaleExamGrade(rawGrade?: string | null): boolean {
+  const grade = tryResolveGradeLevel(rawGrade || undefined);
+  return Boolean(grade && grade.startsWith('terminale_'));
+}
+
 /**
  * Semestre indiqué à la fin du nom de la matière (LMD) : « Microéconomie 2 », « Comptabilité générale II »,
  * « Macroéconomie S2 », « Anglais semestre 1 » → 2 / 2 / 2 / 1. Sans indication : null.
