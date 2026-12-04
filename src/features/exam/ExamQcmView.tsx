@@ -73,6 +73,7 @@ export const ExamQcmView: React.FC<ExamQcmViewProps> = ({ userId, session, subje
   const [answers, setAnswers] = useState<Record<string, boolean>>({});
   const [selected, setSelected] = useState<number | null>(null);
   const [checked, setChecked] = useState(false);
+  const [correctStreak, setCorrectStreak] = useState(0);
   const [startedAt, setStartedAt] = useState<number>(() => Date.now());
   const [now, setNow] = useState<number>(() => Date.now());
   const [completedAt, setCompletedAt] = useState<number | null>(null);
@@ -166,8 +167,10 @@ export const ExamQcmView: React.FC<ExamQcmViewProps> = ({ userId, session, subje
   const verify = () => {
     if (!exercise || !item || selected === null || checked) return;
     const correct = selected === exercise.correctAnswerIndex;
+    const nextStreak = correct ? correctStreak + 1 : 0;
     setChecked(true);
-    try { if (correct) soundFX.playCorrect(); else soundFX.playWrong(); } catch { /* son facultatif */ }
+    setCorrectStreak(nextStreak);
+    try { if (correct) soundFX.playCorrectCombo(nextStreak); else soundFX.playWrong(); } catch { /* son facultatif */ }
     try {
       recordAnswer(
         userId,
@@ -360,8 +363,35 @@ export const ExamQcmView: React.FC<ExamQcmViewProps> = ({ userId, session, subje
         </div>
         <div className="flex items-center gap-3">
           <div className="flex-1 h-4 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
-            <div className="h-full rounded-full bg-emerald-500 transition-all duration-500" style={{ width: `${(index / total) * 100}%` }} />
+            <div
+              className={`h-full rounded-full transition-all duration-500 ${
+                correctStreak >= 5
+                  ? 'bg-gradient-to-r from-emerald-500 to-amber-400'
+                  : correctStreak >= 3
+                    ? 'bg-gradient-to-r from-emerald-500 to-teal-300'
+                    : 'bg-emerald-500'
+              }`}
+              style={{ width: `${(index / total) * 100}%` }}
+            />
           </div>
+          {correctStreak >= 2 && (
+            <span
+              key={correctStreak}
+              className={`konan-combo-pop shrink-0 px-2.5 py-0.5 rounded-xl border text-xs font-black tabular-nums ${
+                correctStreak >= 5
+                  ? 'bg-amber-500/15 border-amber-400/50 text-amber-700 dark:text-amber-300'
+                  : correctStreak >= 3
+                    ? 'bg-orange-500/15 border-orange-400/40 text-orange-700 dark:text-orange-300'
+                    : 'bg-emerald-500/15 border-emerald-400/40 text-emerald-700 dark:text-emerald-300'
+              }`}
+            >
+              {correctStreak >= 5
+                ? `${correctStreak} d’affilée ⚡`
+                : correctStreak >= 3
+                  ? `${correctStreak} d’affilée 🔥`
+                  : `${correctStreak}×`}
+            </span>
+          )}
           <span className="text-xs font-black text-slate-600 dark:text-slate-300 tabular-nums">{index + 1} / {total}</span>
         </div>
         {overtime && (
@@ -410,7 +440,9 @@ export const ExamQcmView: React.FC<ExamQcmViewProps> = ({ userId, session, subje
                 type="button"
                 disabled={checked}
                 onClick={() => { setSelected(oIdx); try { soundFX.playClick(); } catch { /* son */ } }}
-                className={`w-full p-3.5 rounded-xl border-2 text-left text-sm font-semibold flex items-start justify-between gap-3 transition-all cursor-pointer disabled:cursor-default ${style}`}
+                className={`w-full p-3.5 rounded-xl border-2 text-left text-sm font-semibold flex items-start justify-between gap-3 transition-all cursor-pointer disabled:cursor-default ${style} ${
+                  checked && oIdx === exercise.correctAnswerIndex ? 'konan-tile-pop' : checked && isSel ? 'konan-tile-nudge' : ''
+                }`}
               >
                 <span className="flex items-start gap-3 min-w-0">
                   <span className={`w-6 h-6 rounded-lg text-xs font-black flex items-center justify-center shrink-0 ${isSel ? 'bg-sky-500 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'}`}>

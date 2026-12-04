@@ -761,9 +761,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
   const applyAnswerResult = (isCorrect: boolean, wrongPick?: string) => {
     if (!activeExercise) return;
+    const nextStreak = isCorrect ? correctStreak + 1 : 0;
     setIsAnswerChecked(true);
     setIsAnswerCorrect(isCorrect);
-    setCorrectStreak((s) => (isCorrect ? s + 1 : 0));
+    setCorrectStreak(nextStreak);
     setTotalExercisesAnswered(prev => prev + 1);
     coach.answered(isCorrect);
 
@@ -791,7 +792,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         setTotalFirstTryCorrect(prev => prev + 1);
       }
       try {
-        soundFX.playCorrect();
+        soundFX.playCorrectCombo(nextStreak);
       } catch {
         // Safe fail
       }
@@ -2028,15 +2029,41 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       {/* 1. BARRE DE PROGRESSION STYLE DUOLINGO (TOP) : toute la largeur, bien visible sur téléphone */}
       <div className="space-y-2 w-full pb-1">
         <div className="flex items-center gap-2.5 w-full">
-          {/* Barre de progression continue Style Duolingo (Couleur Bleue) */}
+          {/* Barre de progression continue Style Duolingo (dynamique selon le combo) */}
           <div className="flex-1 min-w-0 h-4 sm:h-5 bg-slate-200 dark:bg-slate-900 rounded-full overflow-hidden border border-slate-300 dark:border-slate-800/80 p-0.5 shadow-inner">
             <div
-              className="h-full rounded-full bg-emerald-400 transition-all duration-500 ease-out relative shadow-sm"
+              className={`h-full rounded-full transition-all duration-500 ease-out relative shadow-sm ${
+                correctStreak >= 5
+                  ? 'bg-gradient-to-r from-emerald-400 to-amber-400'
+                  : correctStreak >= 3
+                    ? 'bg-gradient-to-r from-emerald-400 to-teal-300'
+                    : 'bg-emerald-400'
+              }`}
               style={{ width: `${Math.min(100, Math.max(0, (barDone / barTotal) * 100))}%` }}
             >
               <div className="absolute top-0.5 left-2 right-2 h-1 bg-white/35 rounded-full" />
             </div>
           </div>
+
+          {correctStreak >= 2 && (
+            <div
+              key={correctStreak}
+              className={`konan-combo-pop shrink-0 px-2.5 py-1 rounded-xl border text-xs font-black tabular-nums whitespace-nowrap ${
+                correctStreak >= 5
+                  ? 'bg-amber-500/15 border-amber-400/50 text-amber-700 dark:text-amber-300'
+                  : correctStreak >= 3
+                    ? 'bg-orange-500/15 border-orange-400/40 text-orange-700 dark:text-orange-300'
+                    : 'bg-emerald-500/15 border-emerald-400/40 text-emerald-700 dark:text-emerald-300'
+              }`}
+              title={`${correctStreak} bonnes réponses d’affilée`}
+            >
+              {correctStreak >= 5
+                ? `${correctStreak} d’affilée ⚡`
+                : correctStreak >= 3
+                  ? `${correctStreak} d’affilée 🔥`
+                  : `${correctStreak}×`}
+            </div>
+          )}
 
           {/* Leçon de la séance (ex. « Leçon 1/3 ») : la barre, elle, avance avec les étapes de la leçon en cours */}
           <div
@@ -2227,7 +2254,15 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             {/* La mascotte et la question dans une bulle */}
             <div className="flex items-end gap-2.5">
               <div className="shrink-0 -mb-1">
-                <KonanMascot pose={isAnswerChecked ? (isAnswerCorrect ? 'jump' : 'encourage') : 'idle'} size={64} />
+                <KonanMascot
+                  key={isAnswerChecked ? `ans-${activeStepIndex}-${isAnswerCorrect ? 'ok' : 'ko'}` : 'idle'}
+                  pose={
+                    isAnswerChecked
+                      ? (isAnswerCorrect ? (correctStreak >= 5 ? 'done' : 'jump') : 'encourage')
+                      : (selectedOptionIndex !== null ? 'notes' : 'idle')
+                  }
+                  size={64}
+                />
               </div>
               <div className="flex-1 min-w-0 px-4 py-3.5 rounded-[18px] rounded-bl-[4px] bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 text-[15px] leading-relaxed font-semibold text-slate-900 dark:text-white">
                 <MathRenderer text={activeExercise.prompt} />
@@ -2282,7 +2317,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                       aria-checked={isSelected}
                       disabled={isAnswerChecked}
                       onClick={() => handleSelectOption(oIdx)}
-                      className={`w-full flex items-center gap-3 px-3.5 py-3 rounded-2xl border-2 text-left text-[15px] transition-all cursor-pointer disabled:cursor-default select-none touch-manipulation active:translate-y-[2px] ${tile}`}
+                      className={`w-full flex items-center gap-3 px-3.5 py-3 rounded-2xl border-2 text-left text-[15px] transition-all cursor-pointer disabled:cursor-default select-none touch-manipulation active:translate-y-[2px] ${tile} ${isRight ? 'konan-tile-pop' : isWrongPick ? 'konan-tile-nudge' : ''}`}
                     >
                       <span className={`w-7 h-7 rounded-[9px] border-[1.5px] text-[13px] font-extrabold flex items-center justify-center shrink-0 pointer-events-none ${key}`}>
                         {isRight ? <CheckCircle2 className="w-4 h-4 stroke-[3]" /> : letter}
@@ -2306,7 +2341,11 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                     : 'bg-slate-200 dark:bg-slate-900 text-slate-500 dark:text-slate-500 border border-slate-300 dark:border-white/10 cursor-not-allowed'
                 }`}
               >
-                {selectedOptionIndex === null ? 'Choisis une réponse' : 'Vérifier'}
+                {selectedOptionIndex === null
+                  ? 'Choisis une réponse'
+                  : (phase === 'learning' && activeStepIndex === totalSteps - 1)
+                    ? 'Vérifier · Dernière étape'
+                    : 'Vérifier'}
               </button>
             )}
 
@@ -2345,7 +2384,13 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                         {isAnswerCorrect ? (firstTry ? 'Exact, du premier coup !' : 'Exact !') : 'Pas tout à fait…'}
                       </p>
                       {isAnswerCorrect && correctStreak >= 2 && (
-                        <p className="text-xs font-bold text-emerald-700 dark:text-emerald-200">{correctStreak} bonnes réponses d’affilée</p>
+                        <p className="text-xs font-extrabold text-emerald-700 dark:text-emerald-200">
+                          {correctStreak >= 5
+                            ? `${correctStreak} d’affilée ⚡ · Imbattable !`
+                            : correctStreak >= 3
+                              ? `${correctStreak} d’affilée 🔥`
+                              : `${correctStreak} bonnes réponses d’affilée`}
+                        </p>
                       )}
                     </div>
                   </div>

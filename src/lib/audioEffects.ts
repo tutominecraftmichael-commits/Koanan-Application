@@ -216,6 +216,46 @@ class SoundFX {
   }
 
   /**
+   * Bonne réponse avec progression musicale selon la série (`streak`) :
+   * la note monte d'un cran à chaque réussite d'affilée (gamme pentatonique sobre et cristalline).
+   */
+  public playCorrectCombo(streak: number) {
+    if (this.isMuted) return;
+    if (streak <= 1) {
+      this.playCorrect();
+      return;
+    }
+    try {
+      const ctx = this.getContext();
+      if (!ctx) return;
+      this.safelyResume(ctx);
+      const out = this.outputChain(ctx, 7200, 0.9);
+      const now = ctx.currentTime + 0.01;
+      const tier = Math.min(6, Math.max(2, Math.floor(streak)));
+      const pairs: Record<number, { a: number; b: number; c?: number }> = {
+        2: { a: 880.0, b: 1174.66 }, // La 5 -> Ré 6
+        3: { a: 987.77, b: 1318.51, c: 1975.53 }, // Si 5 -> Mi 6
+        4: { a: 1046.5, b: 1567.98, c: 2093.0 }, // Do 6 -> Sol 6
+        5: { a: 1046.5, b: 1318.51, c: 1567.98 }, // Accord Do 6 -> Mi 6 -> Sol 6
+        6: { a: 1174.66, b: 1479.98, c: 1760.0 }, // Accord Ré 6 -> Fa# 6 -> La 6
+      };
+      const notes = pairs[tier];
+      this.bellTone(ctx, out, { freq: notes.a, start: now, dur: 0.19, gain: 0.19, partials: [1, 0.3, 0.1] });
+      this.bellTone(ctx, out, { freq: notes.b, start: now + 0.09, dur: 0.45, gain: 0.21, partials: [1, 0.28, 0.09] });
+      if (notes.c) {
+        this.bellTone(ctx, out, {
+          freq: notes.c,
+          start: tier >= 5 ? now + 0.18 : now + 0.13,
+          dur: tier >= 5 ? 0.55 : 0.28,
+          gain: tier >= 5 ? 0.16 : 0.05,
+        });
+      }
+    } catch {
+      // Safe fail
+    }
+  }
+
+  /**
    * Mauvaise réponse : deux notes graves et feutrées qui descendent en glissant (« bonk-bonk »).
    * On comprend tout de suite que c'est raté, sans son agressif ni décourageant.
    */
