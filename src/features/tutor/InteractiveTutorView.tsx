@@ -23,7 +23,8 @@ import {
   Globe,
   Mic,
   HelpCircle,
-  Gamepad2
+  Gamepad2,
+  Volume2
 } from 'lucide-react';
 import type { TutorContext } from '../../services/tutorApi';
 import type {
@@ -57,6 +58,7 @@ import type { ResumeBookmark, OralStorySpec, InteractiveLabSpec } from '../../li
 import { isLyceeGrade } from '../../lib/curriculum/types';
 import { OralStoryCard } from './OralStoryCard';
 import { InteractiveLabCard } from './InteractiveLabCard';
+import { getOralStoryForPoint, hasHeardStory, markStoryHeard } from './storyBuilder';
 import { KonanMascot } from '../../components/common/KonanMascot';
 import { afterShine } from '../../lib/shineClick';
 import { getCurriculumChapters, loadCurriculumFor } from '../../lib/curriculum/curriculumRegistry';
@@ -110,6 +112,7 @@ type LessonPhase =
   | 'warmup' // Révision du jour : questions dues (révision espacée), de mémoire, avant la leçon
   | 'recall' // Rappel actif : 3 questions de la mini-leçon, de mémoire, fiche cachée
   | 'intro' // Écran d'introduction animé de la mini-leçon (Présentation, Enjeu Bac/BEPC, Objectifs)
+  | 'story' // Histoire-Géo (toutes classes) : récit oral d'abord, puis questions seules sans paragraphes
   | 'learning' // Défilement continu : Cours progressif + Test de compréhension immédiat
   | 'catchup' // Boucle de rattrapage (Rappel du cours ciblé + Question manquée) pour atteindre 100%
   | 'point_celebration' // Validation d'une mini-leçon
@@ -370,6 +373,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   onMiniLessonCompleted,
   onOpenMiniGames,
 }) => {
+  const isHistoireGeo = stemSubjectId === 'histoire_geo';
   // Feynman à la demande (Pro) : mini-leçons déjà expliquées à KONAN pendant cette séance
   const [explainedPointIds, setExplainedPointIds] = useState<Set<string>>(() => new Set());
   // Rappel actif : se tester de mémoire (question avant la fiche, rappel en fin de mini-leçon)
@@ -564,7 +568,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         // Règle des 2 minutes : on se lance tout de suite dans la leçon (la révision du jour attendra)
         setWarmupItems([]);
         kickDoneRef.current = false;
-        startLearningAt(0, res.payload.itemsToReview[0]?.point);
+        startLearningAt(0, res.payload.itemsToReview[0]?.point, Boolean(res.payload.itemsToReview[0]?.isReview));
         return;
       }
       // Révision espacée : les questions dues passent en premier, puis la leçon du jour
@@ -588,7 +592,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
    * Lance les étapes d'une mini-leçon. Si un marque-page existe pour ce point (séance précédente coupée
    * par la fin du temps), on reprend à l'étape exacte, avec les étapes déjà réussies conservées.
    */
-  const startLearningAt = (fallbackIndex: number, point?: CurriculumPoint) => {
+  const startLearningAt = (fallbackIndex: number, point?: CurriculumPoint, isReviewItem = false) => {
     setTimerStarted(true);
     setSelectedOptionIndex(null);
     setIsAnswerChecked(false);
@@ -608,11 +612,20 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           return;
         }
       }
+      if (isHistoireGeo && !isReviewItem && bm.exerciseIndex === 0 && !hasHeardStory(userId, point.id)) {
+        setExerciseIndex(0);
+        setPhase('story');
+        return;
+      }
       setExerciseIndex(Math.min(bm.exerciseIndex, Math.max(0, total - 1)));
       setPhase('learning');
       return;
     }
     setExerciseIndex(fallbackIndex);
+    if (isHistoireGeo && point && !isReviewItem && !hasHeardStory(userId, point.id)) {
+      setPhase('story');
+      return;
+    }
     setPhase('learning');
   };
 
@@ -723,7 +736,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
    */
   const retrievalMode = phase === 'warmup' || phase === 'recall'
     || (isActiveRecall && (phase === 'catchup' || Boolean(currentItem?.isReview)));
-  const showCourseCard = !retrievalMode || (isAnswerChecked && !isAnswerCorrect);
+  // Histoire-Géo (toutes classes) : fini les paragraphes de cours classiques ; l'histoire est racontée avant, puis questions seules.
+  const showCourseCard = isHistoireGeo ? false : (!retrievalMode || (isAnswerChecked && !isAnswerCorrect));
 
   // KONAN réagit au comportement de l'élève pendant les questions
   const questionPhase = phase === 'learning' || phase === 'catchup' || phase === 'warmup' || phase === 'recall';
@@ -1040,7 +1054,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   // =========================================================================
   // POMODORO : chrono de VRAI travail, fin de séance, pause
   // =========================================================================
-  const timedPhase = phase === 'warmup' || phase === 'intro' || phase === 'learning' || phase === 'catchup' || phase === 'recall' || phase === 'point_celebration' || phase === 'feynman';
+  const timedPhase = phase === 'warmup' || phase === 'intro' || phase === 'story' || phase === 'learning' || phase === 'catchup' || phase === 'recall' || phase === 'point_celebration' || phase === 'feynman';
   const { isIdle: coachIdle } = coach;
   useEffect(() => {
     if (!workLimitSec || !timedPhase || !timerStarted || overtime || shortBreakEndsAt !== null) return;
@@ -2027,7 +2041,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               afterShine(() => {
                 // Time Blocking : mode concentration, l'écran entier est consacré à la matière
                 if (isTimeBlocking && activeItemIndex === 0) enterFocusMode();
-                startLearningAt(0, currentPoint);
+                startLearningAt(0, currentPoint, Boolean(currentItem?.isReview));
               })();
             }}
             className="w-full sm:w-auto px-8 py-4 rounded-2xl font-black text-sm sm:text-base tracking-wide uppercase active:translate-y-1 transition-all cursor-pointer flex items-center justify-center gap-3 mx-auto relative overflow-hidden konan-btn-shine konan-btn"
@@ -2065,6 +2079,43 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   // l'élève croyait devoir faire 8 leçons en 25 min.
   const sessionLessonTotal = Math.max(1, sessionPayload?.itemsToReview.length || 1);
   const sessionLessonNumber = Math.min(activeItemIndex + 1, sessionLessonTotal);
+
+  if (phase === 'story') {
+    const storySpec = getOralStoryForPoint(currentPoint, currentItem.chapterTitle);
+    return (
+      <div className="max-w-3xl mx-auto py-4 sm:py-6 px-3 sm:px-6 space-y-4">
+        <KonanCoachBubble message={coach.message} onDismiss={coach.dismiss} onAction={coach.imHere} />
+        {kickPrompt}
+        {pomodoroBreakOverlay}
+        <div className="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-100 dark:border-slate-800/60">
+          <div className="flex items-center gap-2 min-w-0">
+            <span
+              className="w-2.5 h-2.5 rounded-full shrink-0"
+              style={{ backgroundColor: subjectMeta.color }}
+            />
+            <span className="text-xs font-extrabold uppercase tracking-wide text-slate-700 dark:text-slate-300 break-words min-w-0">
+              {subjectTitle} • {subCategoryLabel} • Ch. {currentItem.chapterOrder} • {chapterPositionLabel(currentItem)}
+            </span>
+          </div>
+          <div className="flex items-center gap-2 shrink-0">
+            {pomodoroPill}
+            <span className="px-2.5 py-1 rounded-xl bg-blue-500/10 border border-blue-500/20 text-blue-600 dark:text-blue-400 text-xs font-black tabular-nums whitespace-nowrap">
+              Leçon {sessionLessonNumber}/{sessionLessonTotal}
+            </span>
+          </div>
+        </div>
+        <OralStoryCard
+          key={`story-${currentPoint.id}`}
+          story={storySpec}
+          finishLabel="J'ai écouté l'histoire · Passer aux questions"
+          onFinishStory={() => {
+            markStoryHeard(userId, currentPoint.id);
+            setPhase('learning');
+          }}
+        />
+      </div>
+    );
+  }
 
   return (
     <div className="max-w-3xl mx-auto py-4 sm:py-6 px-3 sm:px-6 space-y-4">
@@ -2179,6 +2230,23 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             </div>
           )}
 
+          {/* Histoire-Géo : bouton discret pour réécouter l'histoire à tout moment (zéro paragraphe de cours classique) */}
+          {isHistoireGeo && (phase === 'learning' || phase === 'catchup') && (
+            <div className="flex justify-end">
+              <button
+                type="button"
+                onClick={() => {
+                  try { soundFX.playClick(); } catch {}
+                  setPhase('story');
+                }}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-amber-300/80 dark:border-amber-400/35 bg-amber-50/90 dark:bg-amber-950/30 text-amber-900 dark:text-amber-200 text-xs font-extrabold hover:bg-amber-100 dark:hover:bg-amber-950/50 cursor-pointer"
+              >
+                <Volume2 className="w-3.5 h-3.5" />
+                <span>Réécouter l’histoire</span>
+              </button>
+            </div>
+          )}
+
           {/* PARTIE 1 : LA CARTE DE COURS PROGRESSIVE (1 POINT À LA FOIS OU ÉNONCÉ D'EXERCICE) */}
           {showCourseCard && (
           <div className={`p-4 sm:p-6 rounded-2xl border-2 space-y-4 shadow-sm ${
@@ -2223,11 +2291,6 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             {/* Support Visuel / Schéma si présent */}
             {activeCourseSlice.visualSchema && (
               <VisualSchemaRenderer schema={activeCourseSlice.visualSchema} />
-            )}
-
-            {/* Récit oral illustré (Histoire-Géo, lycée uniquement) si présent */}
-            {isLyceeGrade(gradeLevel) && activeCourseSlice.oralStory && (
-              <OralStoryCard key={`story-${activeStepIndex}-${activeCourseSlice.oralStory.title}`} story={activeCourseSlice.oralStory} />
             )}
 
             {/* Expérience de laboratoire interactive (Physique-Chimie, lycée uniquement) si présente */}
