@@ -86,12 +86,25 @@ class RootErrorBoundary extends Component<Props, State> {
 import { ThemeProvider } from './context/ThemeContext'
 import { OfflineBanner } from './components/common/OfflineBanner'
 
+const Stage2PreviewPage = React.lazy(() => import('./features/tutor/Stage2PreviewPage'));
+const isStage2Preview =
+  typeof window !== 'undefined' &&
+  new URLSearchParams(window.location.search).get('preview') === 'etape2';
+
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <RootErrorBoundary>
       <ThemeProvider>
-        <App />
-        <OfflineBanner />
+        {isStage2Preview ? (
+          <React.Suspense fallback={<div className="min-h-screen bg-[#090D16]" />}>
+            <Stage2PreviewPage />
+          </React.Suspense>
+        ) : (
+          <>
+            <App />
+            <OfflineBanner />
+          </>
+        )}
       </ThemeProvider>
     </RootErrorBoundary>
   </StrictMode>,

@@ -1073,6 +1073,34 @@ export interface PointWorkedExample {
 /** Nature pédagogique d'une étape : donne la couleur de la carte de cours (code couleur Konan). */
 export type StepKind = 'definition' | 'propriete' | 'methode' | 'piege' | 'exemple';
 
+export type OralStorySceneKey = 'village_chief' | 'colonial_treaty' | 'indirect_council';
+
+export interface OralStoryBeat {
+  id: string;
+  sceneKey: OralStorySceneKey;
+  heading: string;
+  narration: string;
+  caption: string;
+}
+
+export interface OralStorySpec {
+  title: string;
+  era?: string;
+  beats: OralStoryBeat[];
+  konanPrompt: string;
+}
+
+export interface InteractiveLabSpec {
+  labKind: 'acid_base_titration';
+  title: string;
+  subtitle?: string;
+  titrantLabel: string;
+  analyteLabel: string;
+  indicatorName: string;
+  equivalenceVolumeMl: number;
+  konanFinishNote: string;
+}
+
 export interface StructuredLessonStep {
   stepNumber: number; // 1 à N (5 à 8 étapes selon la richesse de la notion)
   /** Définition (bleu), propriété/formule (violet), méthode (vert), piège d'examen (orange), exemple (gris). */
@@ -1085,6 +1113,8 @@ export interface StructuredLessonStep {
   keyRule?: string;
   konanTip?: string;
   visualSchema?: PointVisualSchema;
+  oralStory?: OralStorySpec;
+  interactiveLab?: InteractiveLabSpec;
   exercise: InteractiveExercise;
 }
 
